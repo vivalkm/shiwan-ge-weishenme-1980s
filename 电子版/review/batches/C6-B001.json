@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C6-B001",
+  "status": "pending",
+  "volume_id": "动物_1",
+  "pdf_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "article_ids": [
+    "动物_1:004",
+    "动物_1:005",
+    "动物_1:006",
+    "动物_1:007",
+    "动物_1:008"
+  ],
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:004": "d24eb1634f9efec53a14d7450f5b4333f498971f82121c233a78f0c232100af4",
+    "动物_1:005": "3c4751a00a96c60c14298a3ee487fc6e0a25d3cffacdd103e8ebca6fcfe3f5a8",
+    "动物_1:006": "3ac6aac944ab15a0a6d683fea34ae4608b7cb14b663b7fe82a4b98c3623d18aa",
+    "动物_1:007": "01c2e689cb5e89537e792da7eaa3667124de68f65000ab13b5a4f2beedae5650",
+    "动物_1:008": "e719b383c8f4dee2ce8108dcbe61c549909b84a4b731f15ac2aebc4a3f2d0f46"
+  },
+  "created_at": "2026-12-15T20:38:55.169032+00:00",
+  "completed": [],
+  "remaining": [
+    "Confirm boundaries/mappings from full scans",
+    "Review five complete articles, figures, captions and authors",
+    "Recheck changed passages and crops, resolve findings, seal only complete articles",
+    "Update checkpoint and publish/validate"
+  ],
+  "unresolved": [],
+  "next_action": "Render candidate PDF pages 23-34 at 200-300 DPI and compare article 004 from its actual beginning. Do not mark adjacent article fragments verified."
+}

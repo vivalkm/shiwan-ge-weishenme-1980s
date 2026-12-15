@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:058",
+  "volume_id": "数学_1",
+  "legacy_n": 58,
+  "title": "怎样发现新的数学公式？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "科学研究贵在有新的发现和发明。许多发现都是由观察客观事物开始的。我国宋代著名科学家沈括就是一个善于观察、善于总结的人。他经过太行山麓时，发现那里有大量的螺蚌壳和卵石，而这些东西一般常见于海滨，于是他想到这里的陆地原来是由古代的海洋演化而来的。数学中有许多发现，也起源于观察。把观察到的大量事实，归纳总结成数学式子；然后对它进行严格的论证，证明无误的式子就上升为数学公式或定理。这是一种重要的数学发现的方法，我们应该早些学会。下面举两个具体例子。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "例1第一步，观察到下列事实第二步、总结出一般的式子。对任何正整数n，，有第三步，试用数学归纳法证明（1）。当1=1时，（1）式化为1=1，这当然是对的。设n=h时（1）式正确，即设那么，当亿二R十1时，我们有以（2）代入此式右方，即得因此，当n=尾+1时，（1）式也正确，于是（1）式得以完全证明。这样，我们便发现了一个数学公式（I）。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "例2第一步.有下列事实能被9除尽；能被9除尽；能被9除尽；能被9除尽；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "第二步，这四件事可以合并成一个结论（n+1）3+n8+（n-1）3能被9除尽。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "因为，当n=1，2，3，4时，这就是上面的四件观察到的事实。于是，我们自然地进一步提出假设：这个结论对任意正整数n都是正确的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "第三步，我们用归纳法来证明：确实是这样。当“=1时，我们已知上面的结论是正确的。现在设当n=h时它也正确，即设（た＋1）3+を＋（た-1）8=9m（m是某个正整数）（3）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "那么，当n二尾+1时，得（石+2）3+（石+1）3473=（2-1+3）3+（た+1）3+73=9［M+（R-1）+3（R-1）+3］［用到（3）式］这最后一式也是9的倍数。因此，当n二飞+2，上面的结论也正确。于是，根据数学归纳法我们发现了：对任意正整数n，（n+1）3+代3+（n-1）：都能被9除尽。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "附带的发现：由于所以，3（n2+2m）能被9除尽。这样，我们便又发现了一条新规则：对任意正整数n,n3+2n都能被3除尽。（王梓坤）",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 145,
+    "printed_last": 148,
+    "legacy_end_exclusive": 148,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "46ac5eb467ae5d06078a17bc28e191c0626b17704047d812ef2ede0583193b8c",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "然后对它进行严格的论证，证明无误的式子就上升为数学公式或定理。",
+    "rare": [
+      "梓"
+    ],
+    "easy": true,
+    "ratio": 0.0018,
+    "chars": 831,
+    "py": [
+      "kē xué yán jiū guì zài yǒu xīn de fā xiàn hé fā míng xǔ duō fā xiàn dōu shì yóu guān chá kè guān shì wù kāi shǐ de wǒ guó sòng dài zhù míng kē xué jiā shěn kuò jiù shì yí gè shàn yú guān chá shàn yú zǒng jié de rén tā jīng guò tài háng shān lù shí fā xiàn nà lǐ yǒu dà liàng de luó bàng ké hé luǎn shí ér zhè xiē dōng xī yì bān cháng jiàn yú hǎi bīn yú shì tā xiǎng dào zhè lǐ de lù dì yuán lái shì yóu gǔ dài de hǎi yáng yǎn huà ér lái de shù xué zhōng yǒu xǔ duō fā xiàn yě qǐ yuán yú guān chá bǎ guān chá dào de dà liàng shì shí guī nà zǒng jié chéng shù xué shì zi rán hòu duì tā jìn xíng yán gé de lùn zhèng zhèng míng wú wù de shì zi jiù shàng shēng wéi shù xué gōng shì huò dìng lǐ zhè shì yī zhǒng zhòng yào de shù xué fā xiàn de fāng fǎ wǒ men yīng gāi zǎo xiē xué huì xià miàn jǔ liǎng gè jù tǐ lì zi",
+      "lì dì yī bù guān chá dào xià liè shì shí dì èr bù zǒng jié chū yì bān de shì zi duì rèn hé zhèng zhěng shù yǒu dì sān bù shì yòng shù xué guī nà fǎ zhèng míng dāng shí shì huà wèi zhè dāng rán shì duì de shè shí shì zhèng què jí shè nà me dāng yì èr shí shí wǒ men yǒu yǐ dài rù cǐ shì yòu fāng jí dé yīn cǐ dāng wěi shí shì yě zhèng què yú shì shì dé yǐ wán quán zhèng míng zhè yàng wǒ men biàn fā xiàn le yí gè shù xué gōng shì",
+      "lì dì yī bù yǒu xià liè shì shí néng bèi chú jǐn néng bèi chú jǐn néng bèi chú jǐn néng bèi chú jǐn",
+      "dì èr bù zhè sì jiàn shì kě yǐ hé bìng chéng yí gè jié lùn néng bèi chú jǐn",
+      "yīn wèi dāng shí zhè jiù shì shàng miàn de sì jiàn guān chá dào de shì shí yú shì wǒ men zì rán dì jìn yí bù tí chū jiǎ shè zhè ge jié lùn duì rèn yì zhèng zhěng shù dōu shì zhèng què de",
+      "dì sān bù wǒ men yòng guī nà fǎ lái zhèng míng què shí shì zhè yàng dāng shí wǒ men yǐ zhī shàng miàn de jié lùn shì zhèng què de xiàn zài shè dāng shí tā yě zhèng què jí shè shì mǒu gè zhèng zhěng shù",
+      "nà me dāng èr wěi shí dé shí shí yòng dào shì zhè zuì hòu yī shì yě shì de bèi shù yīn cǐ dāng èr fēi shàng miàn de jié lùn yě zhèng què yú shì gēn jù shù xué guī nà fǎ wǒ men fā xiàn le duì rèn yì zhèng zhěng shù dài dōu néng bèi chú jǐn",
+      "fù dài de fā xiàn yóu yú suǒ yǐ néng bèi chú jǐn zhè yàng wǒ men biàn yòu fā xiàn le yī tiáo xīn guī zé duì rèn yì zhèng zhěng shù dōu néng bèi chú jǐn wáng zǐ kūn"
+    ]
+  }
+}

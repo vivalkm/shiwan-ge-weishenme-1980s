@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:060",
+  "volume_id": "数学_1",
+  "legacy_n": 60,
+  "title": "一对初生的兔子在一年内能繁殖多少对？",
+  "author": "路明",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "中世纪西欧经济开始繁荣，西方商人到东方来经商的逐渐地多起来，他们学习了东方文化，其中有一个意大利的数学家斐波那契（Fibonacci），在东方旅行后写出了一本《算法之书》，在这里提出了一对兔子的繁殖问题，这就是“斐波那契数”的来历。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "问题是这样的：“如果每一对兔子每月能生一对新兔，而每一对新兔在出生后的第三个月里开始生一对新兔，假定在不发生死亡情况之下，一对初生的兔子在一年末能繁殖成多少对？”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "现在先列表计算如下（去年）1/2/3在二月份里，这对兔子生了一对小兔，总共是2对；在三月份里，仍然只有原来的一对能生小兔，所以总共是3对；在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了；在五月份里，又增加了三月份出生的兔子生小兔，这一个月就能生3对，所以总共有8对；依同样的方法算出各个月份兔子的总数，如表中所列出的数目。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "从表中所列各个月份的兔子对数，我们发现了一个有趣的规律，就是后面一个月的兔子总数，恰好等于前面两个月的兔子总数的和。现在把各月份的兔子对数，排成一列数为上面这一列数就称为斐波那契数列。这数列的每项叫做斐波那契数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "前面表中各月份兔子的对数，是一步一步地推算出来的，倘使月份再长一些，仍然用这方法推算就感到不方便了。如果运用一些数学知识和数学方法，就可得到斐波那契数计算公式。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "根据斐波那契数的性质：后面那个数，总是等于它前面两个数的和。用数学归纳法就可以得出计算斐波那契数列第（m+n）项的公式：应用这个公式时，要先已知等式右边那几个数，在一般情况下，m与n可以取得接近些，对计算是有利的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "现在让我们来算两个题目：1.求斐波那契数列的第25项，即求a25。我们取m=13，16=12，使m+1=25。代入公式，得=144+83（鹽泡醬務聚智数覽鈉.）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "2.求斐波那契数列的第24项，即求G210我们取m=12,1=12，使m+1=24。代入公式，得",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 151,
+    "printed_last": 154,
+    "legacy_end_exclusive": 154,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "2c9c5ba124fe085a4c333fde83857f76d837dcf1753a6a7311117851e4040214",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "cell",
+      "astro",
+      "math"
+    ],
+    "core": [
+      "细胞",
+      "遗传信息",
+      "蛋白质"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》植物_2",
+        "p": 209,
+        "t": "为什么葱蒜一般不用种子繁殖？",
+        "c": "生命与细胞",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 94,
+        "t": "松林里的交嘴雀为什么在严冬繁殖？",
+        "c": "生命与细胞",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 246,
+        "t": "海带不会开花结子为什么也能繁殖？",
+        "c": "生命与细胞",
+        "built": true
+      }
+    ],
+    "progress": [
+      "cell",
+      "astro"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了。",
+    "rare": [
+      "斐",
+      "鹽",
+      "醬",
+      "務",
+      "覽",
+      "鈉"
+    ],
+    "easy": true,
+    "ratio": 0.0217,
+    "chars": 798,
+    "py": [
+      "zhōng shì jì xī ōu jīng jì kāi shǐ fán róng xī fāng shāng rén dào dōng fāng lái jīng shāng de zhú jiàn dì duō qǐ lái tā men xué xí le dōng fāng wén huà qí zhōng yǒu yí gè yì dà lì de shù xué jiā fěi bō nà qì zài dōng fāng lǚ xíng hòu xiě chū le yī běn suàn fǎ zhī shū zài zhè lǐ tí chū le yī duì tù zi de fán zhí wèn tí zhè jiù shì fěi bō nà qì shù de lái lì",
+      "wèn tí shì zhè yàng de rú guǒ měi yī duì tù zi měi yuè néng shēng yī duì xīn tù ér měi yī duì xīn tù zài chū shēng hòu de dì sān gè yuè lǐ kāi shǐ shēng yī duì xīn tù jiǎ dìng zài bù fā shēng sǐ wáng qíng kuàng zhī xià yī duì chū shēng de tù zi zài yī nián mò néng fán zhí chéng duō shǎo duì",
+      "xiàn zài xiān liè biǎo jì suàn rú xià qù nián zài èr yuè fèn lǐ zhè duì tù zi shēng le yī duì xiǎo tù zǒng gòng shì duì zài sān yuè fèn lǐ réng rán zhǐ yǒu yuán lái de yī duì néng shēng xiǎo tù suǒ yǐ zǒng gòng shì duì zài sì yuè fèn lǐ yīn wèi èr yuè fèn chū shēng de tù zi huì shēng xiǎo tù zi yīn cǐ zhè ge yuè shēng le duì xiǎo tù zǒng gòng jiù yǒu duì le zài wǔ yuè fèn lǐ yòu zēng jiā le sān yuè fèn chū shēng de tù zi shēng xiǎo tù zhè yí gè yuè jiù néng shēng duì suǒ yǐ zǒng gòng yǒu duì yī tóng yàng de fāng fǎ suàn chū gè gè yuè fèn tù zi de zǒng shù rú biǎo zhōng suǒ liè chū de shù mù",
+      "cóng biǎo zhōng suǒ liè gè gè yuè fèn de tù zi duì shù wǒ men fā xiàn le yí gè yǒu qù de guī lǜ jiù shì hòu miàn yí gè yuè de tù zi zǒng shù qià hǎo děng yú qián miàn liǎng gè yuè de tù zi zǒng shù de hé xiàn zài bǎ gè yuè fèn de tù zi duì shù pái chéng yī liè shù wèi shàng miàn zhè yī liè shù jiù chēng wéi fěi bō nà qì shù liè zhè shù liè de měi xiàng jiào zuò fěi bō nà qì shù",
+      "qián miàn biǎo zhōng gè yuè fèn tù zi de duì shù shì yí bù yí bù dì tuī suàn chū lái de tǎng shǐ yuè fèn zài zhǎng yī xiē réng rán yòng zhè fāng fǎ tuī suàn jiù gǎn dào bù fāng biàn le rú guǒ yùn yòng yī xiē shù xué zhī shí hé shù xué fāng fǎ jiù kě dé dào fěi bō nà qì shù jì suàn gōng shì",
+      "gēn jù fěi bō nà qì shù de xìng zhì hòu miàn nà ge shù zǒng shì děng yú tā qián miàn liǎng gè shù de hé yòng shù xué guī nà fǎ jiù kě yǐ dé chū jì suàn fěi bō nà qì shù liè dì xiàng de gōng shì yìng yòng zhè ge gōng shì shí yào xiān yǐ zhī děng shì yòu biān nà jǐ gè shù zài yì bān qíng kuàng xià yǔ kě yǐ qǔ dé jiē jìn xiē duì jì suàn shì yǒu lì de",
+      "xiàn zài ràng wǒ men lái suàn liǎng gè tí mù qiú fěi bō nà qì shù liè de dì xiàng jí qiú wǒ men qǔ shǐ dài rù gōng shì dé yán pào jiàng wù jù zhì shù lǎn nà",
+      "qiú fěi bō nà qì shù liè de dì xiàng jí qiú wǒ men qǔ shǐ dài rù gōng shì dé"
+    ]
+  }
+}

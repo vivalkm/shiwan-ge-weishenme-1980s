@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:040",
+  "volume_id": "数学_1",
+  "legacy_n": 40,
+  "title": "怎样计算用单循环制进行的比赛场数？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "用淘汰制进行球类锦标赛，比赛场数比较少，所需用时间比较短，所以，报名人数较多的个人锦标赛往往采用这种办法。淘汰制有一个缺点，那就是要获得冠军，中途不能有失。而且如果两强相遇过早，所产生的亚军和其他名次往往与实际水平不完全相符。因此，在报名单位较少的一些团体锦标赛中，往往不采用淘汰制而采用另一种比赛方法一一循环制。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "用循环制进行比赛场数该怎样计算呢？让我们仍旧举二十六届世界乒乓球锦标赛的例子。报名参加男子团体锦标赛的有26个单位，报名参加女子团体锦标赛的有19个单位。如果用单循环制进行比赛，每一个队要和另一个队比赛一场，所以在26个男子队中，每一队要进行25场比赛，26个队就有25x26场比赛。但每场比赛是两队互相交锋的，因此，这样计算就是把一场比赛算做两次了，而实际的比赛场数是25x26-325（场）。如果19个单位的女子团体赛用单循环制进行比赛，就要进行19x18=171（场）。但这样安排场次太多，费时太长。因此，这次乒乓球锦标赛采用的就不完全是单循环制，而是分组双轮单循环制。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "分组双轮单循环制是怎样的呢？譬如男子团体26个队，分成三个组，两组各9队，一组8队。在这三组中用单循环制进行比赛，产生三个分组冠军，这三队再进行第二轮的单循环赛，产生冠亚军。这样，一共的比赛场数是第一第二轮是一共是比原来325场大大减少了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "同样，女子团体赛也把19队分成三组，两组各6队，一组7队。这样，第一轮的比赛场数是第二轮是一共要比赛一般说来，单循环制的比赛，报名人数如果有“队，那么，一共比赛的场数是你不妨计算一下：在一个学校里如果有15个班级，每个班级有一队球队参加比赛，若用单循环制进行，一共要比赛几场？如果把15队分成三组，每组5队，采用分组双轮单循环制，一共要比赛几场？",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 100,
+    "printed_last": 103,
+    "legacy_end_exclusive": 103,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "5defe8372edd5616ec450bf1f347c6dbeb99e42621149ac9542edfab3862df62",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "water",
+      "info"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "water"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "但每场比赛是两队互相交锋的，因此，这样计算就是把一场比赛算做两次了，而实际的比赛场数是25x26-325（场）。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 738,
+    "py": [
+      "yòng táo tài zhì jìn xíng qiú lèi jǐn biāo sài bǐ sài chǎng shù bǐ jiào shǎo suǒ xū yòng shí jiān bǐ jiào duǎn suǒ yǐ bào míng rén shù jiào duō de gè rén jǐn biāo sài wǎng wǎng cǎi yòng zhè zhǒng bàn fǎ táo tài zhì yǒu yí gè quē diǎn nà jiù shì yào huò dé guàn jūn zhōng tú bù néng yǒu shī ér qiě rú guǒ liǎng qiáng xiāng yù guò zǎo suǒ chǎn shēng de yà jūn hé qí tā míng cì wǎng wǎng yǔ shí jì shuǐ píng bù wán quán xiāng fú yīn cǐ zài bào míng dān wèi jiào shǎo de yī xiē tuán tǐ jǐn biāo sài zhōng wǎng wǎng bù cǎi yòng táo tài zhì ér cǎi yòng lìng yī zhǒng bǐ sài fāng fǎ yī yī xún huán zhì",
+      "yòng xún huán zhì jìn xíng bǐ sài chǎng shù gāi zěn yàng jì suàn ne ràng wǒ men réng jiù jǔ èr shí liù jiè shì jiè pīng pāng qiú jǐn biāo sài de lì zi bào míng cān jiā nán zi tuán tǐ jǐn biāo sài de yǒu gè dān wèi bào míng cān jiā nǚ zǐ tuán tǐ jǐn biāo sài de yǒu gè dān wèi rú guǒ yòng dān xún huán zhì jìn xíng bǐ sài měi yí gè duì yào hé lìng yí gè duì bǐ sài yī cháng suǒ yǐ zài gè nán zi duì zhōng měi yī duì yào jìn xíng chǎng bǐ sài gè duì jiù yǒu chǎng bǐ sài dàn měi chǎng bǐ sài shì liǎng duì hù xiāng jiāo fēng de yīn cǐ zhè yàng jì suàn jiù shì bǎ yī cháng bǐ sài suàn zuò liǎng cì le ér shí jì de bǐ sài chǎng shù shì chǎng rú guǒ gè dān wèi de nǚ zǐ tuán tǐ sài yòng dān xún huán zhì jìn xíng bǐ sài jiù yào jìn xíng chǎng dàn zhè yàng ān pái chǎng cì tài duō fèi shí tài zhǎng yīn cǐ zhè cì pīng pāng qiú jǐn biāo sài cǎi yòng de jiù bù wán quán shì dān xún huán zhì ér shì fēn zǔ shuāng lún dān xún huán zhì",
+      "fēn zǔ shuāng lún dān xún huán zhì shì zěn yàng de ne pì rú nán zi tuán tǐ gè duì fēn chéng sān gè zǔ liǎng zǔ gè duì yī zǔ duì zài zhè sān zǔ zhōng yòng dān xún huán zhì jìn xíng bǐ sài chǎn shēng sān gè fēn zǔ guàn jūn zhè sān duì zài jìn xíng dì èr lún de dān xún huán sài chǎn shēng guān yà jūn zhè yàng yī gòng de bǐ sài chǎng shù shì dì yī dì èr lún shì yī gòng shì bǐ yuán lái chǎng dà dà jiǎn shǎo le",
+      "tóng yàng nǚ zǐ tuán tǐ sài yě bǎ duì fēn chéng sān zǔ liǎng zǔ gè duì yī zǔ duì zhè yàng dì yī lún de bǐ sài chǎng shù shì dì èr lún shì yī gòng yào bǐ sài yì bān shuō lái dān xún huán zhì de bǐ sài bào míng rén shù rú guǒ yǒu duì nà me yī gòng bǐ sài de chǎng shù shì nǐ bù fáng jì suàn yī xià zài yí gè xué xiào lǐ rú guǒ yǒu gè bān jí měi gè bān jí yǒu yī duì qiú duì cān jiā bǐ sài ruò yòng dān xún huán zhì jìn xíng yī gòng yào bǐ sài jǐ chǎng rú guǒ bǎ duì fēn chéng sān zǔ měi zǔ duì cǎi yòng fēn zǔ shuāng lún dān xún huán zhì yī gòng yào bǐ sài jǐ chǎng"
+    ]
+  }
+}

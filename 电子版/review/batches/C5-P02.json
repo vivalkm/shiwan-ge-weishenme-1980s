@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "C5-P02",
+  "status": "done",
+  "volume_id": "化学_1",
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "article_ids": [
+    "化学_1:001",
+    "化学_1:136"
+  ],
+  "reserved_new_article_ids": [
+    "化学_1:136"
+  ],
+  "purpose": "Merged opening articles, boundaries and formulas",
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:001": "7c6ff1a646181c3b1be089089cabd743ca3f0e890b35826909af6c5d59f93a5c"
+  },
+  "created_at": "2026-12-15T20:02:30.234749+00:00",
+  "started_at": "2026-12-15T20:08:07.700899+00:00",
+  "finished_at": "2026-12-15T20:12:44.562871+00:00",
+  "completed": [
+    "Full-page reference comparison: split molecules/atoms from elementary particles; corrected missing characters and punctuation",
+    "Restored missing water-drop/atom diagrams and full molecular figure",
+    "Second-pass comparison and evidence-bound source verification; F002 resolved"
+  ],
+  "remaining": [],
+  "findings": [
+    "F002"
+  ],
+  "rejected_suspicions": [
+    {
+      "text": "变子",
+      "decision": "Retain printed 变子 after enlarged scan check; do not substitute modern terminology."
+    },
+    {
+      "text": "反质子和质子...反中子",
+      "decision": "Preserve the historical printed claim rather than scientifically rewriting it."
+    }
+  ],
+  "second_pass_findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/化学_1/001.json",
+    "source/articles/化学_1/136.json",
+    "source/volumes/化学_1.json",
+    "source/context/illus.json",
+    "assets/restored/化学_1/",
+    "review/coverage/化学_1.json",
+    "review/findings/F002.json"
+  ],
+  "record_ids": [
+    "mapping-C5-P02",
+    "article-C5-P02-化学_1-001-d8e79aabb0",
+    "article-C5-P02-化学_1-136-5c5f38e5ce"
+  ],
+  "next_action": "Continue C5-P03 mathematics; finalize all publishing checks after the pilot."
+}

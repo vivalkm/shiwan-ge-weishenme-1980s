@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:119",
+  "volume_id": "气象_1",
+  "legacy_n": 119,
+  "title": "为什么用声音能探测大气？",
+  "author": "歲期",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "声音是人耳对大气中空气分子的疏密波动的感觉。譬如说，我们敲钟时，这口钟被敲击而发生振动，这种振动推动了邻近的空气分子，使它们发生密度的疏密变化，这种疏密的周期性变化，在空气中传播，就形成声波。当声波传到我们的耳朵中来时，我们就听到了钟的声音。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "近年来，用声音来探测大气的研究，引起了人们的注意。早在1901年，人们就发现炮弹爆炸区周围约70～90公里以外，有一个听不到爆炸声的静声区，在这个静声区以外，又有可听见爆炸声的区域。第一次世界大战期间，这种现象更引起人们的注意。人们在爆炸地点四周不同距离处，安置了许多拾音器来接收爆炸声，以研究这种反常声波的传播现象。在第二次世界大战期间，人们还曾用火箭带了爆炸物在高空爆炸，并用地面拾音器进行探测。这些探测都证明在高空约50公里处，有一个高温区存在。静声区的出现，是声波在高空传播时发生了折射的缘故。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "但近年来，利用声波探测大气的设备，主要是用“声雷达”。声雷达能测出近地面1～2公里以下的大气温度、湿度随高度的变化和它微小的脉动现象，还可测出风向、风速、锋面结构、对流热气流、逆温层等等。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "声音为什么能够探测大气的性质呢？这是因为大气能影响声波的速度、路径，以及声波振动的频率。只要我们能测出声波速率、折射情况和振动频率的变化，就可了解大气的性质情况。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "例如，声波在空中传播时，传播的速率会受空气温度、湿度和风速的影响，温度、湿度愈大，声音传播的速度也愈大。另外，顺风传声，声速就会加大；逆风传声，声速就会减小。声波传播路线，也受大气中温度分布的影响而弯曲，这称为声音的折射。根据折射情况，可以推论空气中温度的分布情况。声波又是一种疏密波，有它的振动频率，当发声或散射声波的空中质粒在传声方向上，有相对于声波接收器的运动时，接收器接收到的声波频率，就会和原来声波的频率有很大不同，这称为“多普勒频移效应”。通过测量声波多普勒频移效应，人们可以测出气流的运动。声波还会被空中悬浮物所散射。这种散射，有利于人们设计接受散射声波的仪器，以便了解声波在大气中传播过程中受大气的影响情况，从而推估大气的温度、湿度和风的分布。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 224,
+    "printed_last": 226,
+    "legacy_end_exclusive": 226,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "ec68161d515ce98dcfa12d63b8245022cdb4e821530a065e3c14f97d3b9f2d2c",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "sound",
+      "gas",
+      "heat"
+    ],
+    "core": [
+      "声波",
+      "振动",
+      "听觉"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 104,
+        "t": "为什么可用光来传送声音和图像？",
+        "c": "声音与振动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_1",
+        "p": 138,
+        "t": "耳朵为什么能听见各种声音？",
+        "c": "声音与振动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 212,
+        "t": "为什么回音壁会传播声音？",
+        "c": "声音与振动",
+        "built": true
+      }
+    ],
+    "progress": [
+      "sound",
+      "gas"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "但近年来，利用声波探测大气的设备，主要是用“声雷达”。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 877,
+    "py": [
+      "shēng yīn shì rén ěr duì dà qì zhōng kōng qì fèn zǐ de shū mì bō dòng de gǎn jué pì rú shuō wǒ men qiāo zhōng shí zhè kǒu zhōng bèi qiāo jī ér fā shēng zhèn dòng zhè zhǒng zhèn dòng tuī dòng le lín jìn de kōng qì fèn zǐ shǐ tā men fā shēng mì dù de shū mì biàn huà zhè zhǒng shū mì de zhōu qī xìng biàn huà zài kōng qì zhōng chuán bō jiù xíng chéng shēng bō dāng shēng bō chuán dào wǒ men de ěr duǒ zhōng lái shí wǒ men jiù tīng dào le zhōng de shēng yīn",
+      "jìn nián lái yòng shēng yīn lái tàn cè dà qì de yán jiū yǐn qǐ le rén men de zhù yì zǎo zài nián rén men jiù fā xiàn pào dàn bào zhà qū zhōu wéi yuē gōng lǐ yǐ wài yǒu yí gè tīng bú dào bào zhà shēng de jìng shēng qū zài zhè ge jìng shēng qū yǐ wài yòu yǒu kě tīng jiàn bào zhà shēng de qū yù dì yí cì shì jiè dà zhàn qī jiān zhè zhǒng xiàn xiàng gèng yǐn qǐ rén men de zhù yì rén men zài bào zhà dì diǎn sì zhōu bù tóng jù lí chù ān zhì le xǔ duō shí yīn qì lái jiē shōu bào zhà shēng yǐ yán jiū zhè zhǒng fǎn cháng shēng bō de chuán bō xiàn xiàng zài dì èr cì shì jiè dà zhàn qī jiān rén men hái céng yòng huǒ jiàn dài le bào zhà wù zài gāo kōng bào zhà bìng yòng dì miàn shí yīn qì jìn xíng tàn cè zhè xiē tàn cè dōu zhèng míng zài gāo kōng yuē gōng lǐ chù yǒu yí gè gāo wēn qū cún zài jìng shēng qū de chū xiàn shì shēng bō zài gāo kōng chuán bō shí fā shēng le zhé shè de yuán gù",
+      "dàn jìn nián lái lì yòng shēng bō tàn cè dà qì de shè bèi zhǔ yào shì yòng shēng léi dá shēng léi dá néng cè chū jìn dì miàn gōng lǐ yǐ xià de dà qì wēn dù shī dù suí gāo dù de biàn huà hé tā wēi xiǎo de mài dòng xiàn xiàng hái kě cè chū fēng xiàng fēng sù fēng miàn jié gòu duì liú rè qì liú nì wēn céng děng děng",
+      "shēng yīn wèi shén me néng gòu tàn cè dà qì de xìng zhì ne zhè shì yīn wèi dà qì néng yǐng xiǎng shēng bō de sù dù lù jìng yǐ jí shēng bō zhèn dòng de pín lǜ zhǐ yào wǒ men néng cè chū shēng bō sù lǜ zhé shè qíng kuàng hé zhèn dòng pín lǜ de biàn huà jiù kě liǎo jiě dà qì de xìng zhì qíng kuàng",
+      "lì rú shēng bō zài kōng zhōng chuán bō shí chuán bō de sù lǜ huì shòu kōng qì wēn dù shī dù hé fēng sù de yǐng xiǎng wēn dù shī dù yù dà shēng yīn chuán bō de sù dù yě yù dà lìng wài shùn fēng chuán shēng shēng sù jiù huì jiā dà nì fēng chuán shēng shēng sù jiù huì jiǎn xiǎo shēng bō chuán bō lù xiàn yě shòu dà qì zhōng wēn dù fēn bù de yǐng xiǎng ér wān qū zhè chēng wéi shēng yīn de zhé shè gēn jù zhé shè qíng kuàng kě yǐ tuī lùn kōng qì zhōng wēn dù de fēn bù qíng kuàng shēng bō yòu shì yī zhǒng shū mì bō yǒu tā de zhèn dòng pín lǜ dāng fā shēng huò sǎn shè shēng bō de kōng zhōng zhì lì zài chuán shēng fāng xiàng shàng yǒu xiāng duì yú shēng bō jiē shōu qì de yùn dòng shí jiē shōu qì jiē shōu dào de shēng bō pín lǜ jiù huì hé yuán lái shēng bō de pín lǜ yǒu hěn dà bù tóng zhè chēng wéi duō pǔ lēi pín yí xiào yìng tōng guò cè liáng shēng bō duō pǔ lēi pín yí xiào yìng rén men kě yǐ cè chū qì liú de yùn dòng shēng bō hái huì bèi kōng zhōng xuán fú wù suǒ sǎn shè zhè zhǒng sǎn shè yǒu lì yú rén men shè jì jiē shòu sǎn shè shēng bō de yí qì yǐ biàn liǎo jiě shēng bō zài dà qì zhōng chuán bō guò chéng zhōng shòu dà qì de yǐng xiǎng qíng kuàng cóng ér tuī gū dà qì de wēn dù shī dù hé fēng de fēn bù"
+    ]
+  }
+}

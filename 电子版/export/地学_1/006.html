@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -97,7 +101,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>在<rt>zài</rt></ruby><wbr><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>国<rt>guó</rt></ruby><wbr>，<ruby>也<rt>yě</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>几<rt>jǐ</rt></ruby><wbr><ruby>个<rt>gè</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>文<rt>wén</rt></ruby><wbr><ruby>台<rt>tái</rt></ruby><wbr><ruby>从<rt>cóng</rt></ruby><wbr><ruby>事<rt>shì</rt></ruby><wbr><ruby>这<rt>zhè</rt></ruby><wbr><ruby>方<rt>fāng</rt></ruby><wbr><ruby>面<rt>miàn</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>工<rt>gōng</rt></ruby><wbr><ruby>作<rt>zuò</rt></ruby><wbr>。<ruby>他<rt>tā</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>辛<rt>xīn</rt></ruby><wbr><ruby>勤<rt>qín</rt></ruby><wbr><ruby>劳<rt>láo</rt></ruby><wbr><ruby>动<rt>dòng</rt></ruby><wbr>，<ruby>将<rt>jiāng</rt></ruby><wbr><ruby>给<rt>gěi</rt></ruby><wbr><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>社<rt>shè</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>主<rt>zhǔ</rt></ruby><wbr><ruby>义<rt>yì</rt></ruby><wbr><ruby>事<rt>shì</rt></ruby><wbr><ruby>业<rt>yè</rt></ruby><wbr><ruby>带<rt>dài</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>益<rt>yì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>帮<rt>bāng</rt></ruby><wbr><ruby>助<rt>zhù</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>让<rt>ràng</rt></ruby><wbr><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>一<rt>yí</rt></ruby><wbr><ruby>步<rt>bù</rt></ruby><wbr><ruby>了<rt>liǎo</rt></ruby><wbr><ruby>解<rt>jiě</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>自<rt>zì</rt></ruby><wbr><ruby>然<rt>rán</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>奥<rt>ào</rt></ruby><wbr><ruby>秘<rt>mì</rt></ruby><wbr>！</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/地学_1/p014_0.jpg" alt="插图"><figcaption>原页第 14 页</figcaption></figure>
+<figure><img src="../../assets/illus/地学_1/p014_0.jpg" alt="-1989 · -0.80 · ▶53 · +0.80 · +o.g · 有人根据50多"><figcaption>-1989 · -0.80 · ▶53 · +0.80 · +o.g · 有人根据50多 · 原页第 14 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">很早就有人从理论上知道，由于地球自转的性质，它的极点不可能是固定的。</p>
@@ -114,5 +118,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">近年</span><b>看得见每一步的受力</b> · 力与运动<br>现在用高速摄像、微型力传感器和计算机仿真，可以把动物爬、飞、游时每一步的受力与能耗算出来；这些结果又被用来设计仿生机器人、抓附材料和更省能量的推进方式。<br><span class="src">来源：运动生物力学与仿生学</span></p>
 <p><span class="yr">2021</span><b>地球科学这几十年</b><br>卫星测地、地震波层析成像和深海探测，使板块运动、地球内部结构与深海环境成为可实时观测的对象；2021 年诺贝尔物理学奖还表彰了气候系统建模。<br><span class="src">来源：诺贝尔物理学奖 2021</span></p>
 </div>
-<div class="foot"><span>《地学》第 6/119 篇 · 印刷页 13—15 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》地学_1.pdf#page=26">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《地学》第 6/119 篇 · 印刷页 13—15 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》地学_1.pdf#page=26">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="005.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="007.html">下一篇 →</a></div></body></html>

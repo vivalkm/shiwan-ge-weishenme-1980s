@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:102",
+  "volume_id": "数学_1",
+  "legacy_n": 102,
+  "title": "为什么数一数堆垛的底层就能算出它的总数？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在工厂的仓库或堆栈中钢管或木材等材料，都是很整齐地堆放着的。这样不仅整齐美观，而且统计起来非常便利。譬如一堆长短粗细相同的钢管，工人同志只要数一数底层有多少根，就立刻知道这一堆钢管有多少根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "如果底层是20根，那么，倒数第二层就是19根，第三层是18根，••最上面的一层（也就是第20层）只有1根。因此，不必一根一根地数，只要把底层的根数加顶层的根数、乘以层数、再除以2，即（20+1根×20.=21根×20就得到这一堆钢管的数目是210根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "如果底层是50根，那么，总数就是（50+1）根×50_51根×50=1275根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "为什么这么一算就对了呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "其实道理也很简单。假如你在这一堆钢管旁边，再并排地放上同样一堆，只是上下倒置，那么每一层的根数恰巧是底层同顶层根数的和。譬如底层是20根，第一层是1根，这两层相加是21根；倒数第二层是19根，第二层是2根，这两层相加也是21根；这样，所有各层的总数都是21根，层数仍旧是20层。21x20所得420，就是这两堆的总数。而原来一堆钢管的根数就是这两堆总数的一半。得算式（20+1）根×20_21根×20-210根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "一般计算公式是总数=（底层根数+顶层根数）✕层数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "如果这堆材料的第一层不是一根，而是几根，又该怎样计算呢？譬如：第一层是7根，底层是20根每层仍是挨次减少1根总数是多少根？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "我们仍然可以用前面的公式来计算（底层根数＋顶层根数）×层数铅笔厂里装运铅笔，往往把运载车上的盛器做成倒置的等边三角形，这样，就很容易地计算出铅笔的枝数。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 262,
+    "printed_last": 264,
+    "legacy_end_exclusive": 264,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "6757e10e916321fe68280c217e8668465af367c308bf80504abb69c86d5b95e7",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "plant",
+      "info"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 122,
+        "t": "为什么胶合板都是单数层，而不用双数层？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_1",
+        "p": 41,
+        "t": "为什么大多数人右手的力气比左手大？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "plant"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "21x20所得420，就是这两堆的总数。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 640,
+    "py": [
+      "zài gōng chǎng de cāng kù huò duī zhàn zhōng gāng guǎn huò mù cái děng cái liào dōu shì hěn zhěng qí dì duī fàng zhe de zhè yàng bù jǐn zhěng qí měi guān ér qiě tǒng jì qǐ lái fēi cháng biàn lì pì rú yī duī cháng duǎn cū xì xiāng tóng de gāng guǎn gōng rén tóng zhì zhǐ yào shù yī shù dǐ céng yǒu duō shǎo gēn jiù lì kè zhī dào zhè yī duī gāng guǎn yǒu duō shǎo gēn",
+      "rú guǒ dǐ céng shì gēn nà me dào shǔ dì èr céng jiù shì gēn dì sān céng shì gēn zuì shàng miàn de yī céng yě jiù shì dì céng zhǐ yǒu gēn yīn cǐ bù bì yī gēn yī gēn dì shù zhǐ yào bǎ dǐ céng de gēn shù jiā dǐng céng de gēn shù chéng yǐ céng shù zài chú yǐ jí gēn gēn jiù dé dào zhè yī duī gāng guǎn de shù mù shì gēn",
+      "rú guǒ dǐ céng shì gēn nà me zǒng shù jiù shì gēn gēn gēn",
+      "wèi shén me zhè me yī suàn jiù duì le ne",
+      "qí shí dào lǐ yě hěn jiǎn dān jiǎ rú nǐ zài zhè yī duī gāng guǎn páng biān zài bìng pái dì fàng shàng tóng yàng yī duī zhǐ shì shàng xià dào zhì nà me měi yī céng de gēn shù qià qiǎo shì dǐ céng tóng dǐng céng gēn shù de hé pì rú dǐ céng shì gēn dì yī céng shì gēn zhè liǎng céng xiāng jiā shì gēn dào shǔ dì èr céng shì gēn dì èr céng shì gēn zhè liǎng céng xiāng jiā yě shì gēn zhè yàng suǒ yǒu gè céng de zǒng shù dōu shì gēn céng shù réng jiù shì céng suǒ de jiù shì zhè liǎng duī de zǒng shù ér yuán lái yī duī gāng guǎn de gēn shù jiù shì zhè liǎng duī zǒng shù de yí bàn dé suàn shì gēn gēn gēn",
+      "yì bān jì suàn gōng shì shì zǒng shù dǐ céng gēn shù dǐng céng gēn shù céng shù",
+      "rú guǒ zhè duī cái liào de dì yī céng bú shì yī gēn ér shì jǐ gēn yòu gāi zěn yàng jì suàn ne pì rú dì yī céng shì gēn dǐ céng shì gēn měi céng réng shì āi cì jiǎn shǎo gēn zǒng shù shì duō shǎo gēn",
+      "wǒ men réng rán kě yǐ yòng qián miàn de gōng shì lái jì suàn dǐ céng gēn shù dǐng céng gēn shù céng shù qiān bǐ chǎng lǐ zhuāng yùn qiān bǐ wǎng wǎng bǎ yùn zài chē shàng de chéng qì zuò chéng dào zhì de děng biān sān jiǎo xíng zhè yàng jiù hěn róng yì dì jì suàn chū qiān bǐ de zhī shù"
+    ]
+  }
+}

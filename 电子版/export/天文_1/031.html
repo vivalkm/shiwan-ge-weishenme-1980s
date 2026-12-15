@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -99,7 +103,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>严<rt>yán</rt></ruby><wbr><ruby>格<rt>gé</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>说<rt>shuō</rt></ruby><wbr>，<ruby>由<rt>yóu</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>折<rt>zhé</rt></ruby><wbr><ruby>射<rt>shè</rt></ruby><wbr><ruby>作<rt>zuò</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr>，<ruby>太<rt>tài</rt></ruby><wbr><ruby>阳<rt>yáng</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>月<rt>yuè</rt></ruby><wbr><ruby>亮<rt>liàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>圆<rt>yuán</rt></ruby><wbr><ruby>面<rt>miàn</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>初<rt>chū</rt></ruby><wbr><ruby>升<rt>shēng</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>将<rt>jiāng</rt></ruby><wbr><ruby>落<rt>luò</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>候<rt>hòu</rt></ruby><wbr>，<ruby>看<rt>kàn</rt></ruby><wbr><ruby>起<rt>qǐ</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>形<rt>xíng</rt></ruby><wbr><ruby>状<rt>zhuàng</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>略<rt>lüè</rt></ruby><wbr><ruby>微<rt>wēi</rt></ruby><wbr><ruby>变<rt>biàn</rt></ruby><wbr><ruby>扁<rt>biǎn</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>些<rt>xiē</rt></ruby><wbr>，<ruby>它<rt>tā</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>平<rt>píng</rt></ruby><wbr><ruby>均<rt>jūn</rt></ruby><wbr><ruby>直<rt>zhí</rt></ruby><wbr><ruby>径<rt>jìng</rt></ruby><wbr><ruby>比<rt>bǐ</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>升<rt>shēng</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>头<rt>tóu</rt></ruby><wbr><ruby>顶<rt>dǐng</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>反<rt>fǎn</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>要<rt>yào</rt></ruby><wbr><ruby>小<rt>xiǎo</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>些<rt>xiē</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/天文_1/p067_0.jpg" alt="插图"><figcaption>原页第 67 页</figcaption></figure>
+<figure><img src="../../assets/illus/天文_1/p067_0.jpg" alt="去就觉得太阳和月亮好象小"><figcaption>去就觉得太阳和月亮好象小 · 原页第 67 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">在日常的天文现象里，有一件事一直引起人们兴趣，那就是：太阳和月亮在初升和将落时，看起来好象总要比它们在头顶时大一些。</p>
@@ -116,5 +120,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2014 / 2023</span><b>从蓝光 LED 到阿秒光脉冲</b> · 光与颜色<br>1980 年代还没有高效蓝光 LED，白光照明靠白炽灯和荧光灯。1990 年代初发明的高效蓝光 LED 让节能白光成为现实，获 2014 年诺贝尔物理学奖；2023 年物理学奖又授予产生阿秒光脉冲、用来观察电子运动的方法。<br><span class="src">来源：诺贝尔物理学奖 2014、2023</span></p>
 <p><span class="yr">2015—2022</span><b>天文学这几十年</b><br>系外行星、引力波、黑洞成像与韦布空间望远镜（2022 年首批图像）接连改写教科书；中国嫦娥五号 2020 年带回月壤，祝融号 2021 年着陆火星。<br><span class="src">来源：NASA / LIGO / EHT / 国家航天局</span></p>
 </div>
-<div class="foot"><span>《天文》第 31/136 篇 · 印刷页 66—68 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》天文_1.pdf#page=80">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《天文》第 31/136 篇 · 印刷页 66—68 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》天文_1.pdf#page=80">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="030.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="032.html">下一篇 →</a></div></body></html>

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:112",
+  "volume_id": "数学_1",
+  "legacy_n": 112,
+  "title": "怎样用折纸法做试验？",
+  "author": "費鹤良",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在日常生活中，我们常常要碰到选择最好方案的问题。例如，一个有经验的厨师，能够选择合适配料和适当调味品，做出鲜美可口的菜肴。这里面就有一个如何配菜，以及各种调味品应加多少最好的问题。又如，一枝粉笔用到最后都要丢掉一段一定长度粉笔头，从这一点来说，粉笔做得越长越好。但是，太长了容易折断，每断一次就要浪费一个粉笔头，这样反而不合算；而且太长了，使用起来也不方便。因此，就有一个粉笔做多长为最好的问题。这两个问题都属于“优选法”的问题。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "在生产活动和科学实验中，更是经常遇到这类问题。如生产某种产品时，怎样选取合适的配方，合适的操作条件使得产品的质量好、数量多、而成本又最低？这就要找出配方、生产条件与产品的质量和数量之间的规律，因此往往需要做一系列的实验。对生产中所遇到的问题，最好是能通过尽可能少的试验，找到最好的方案来给予解决。现在，一般是用“折纸法”来安排试验，这种方法要用到一个数—-譬如，某种钢材冶炼时需要加入某种化学元素来增加它的强度。根据经验，已估计出每吨钢的加入量在1000克到2000克之间。如果每10克作一次试验的话，就要作一百次，这就费时费力，现在我们拿一张有刻度的纸条表示1000克～2000克，我们在纸条的1618处划一条线，1618这一点，实际上就是这张纸条长度的0.618倍；用算式表示，即我们取1618克化学元素加入一吨钢中做一次试验。然后把纸条对折起来，前一线（1618）落在另一面地方（即1382处），再划一条线。显然，这两条线对于纸条的中点是对称的。数值1382可以由下式计算出来这个算式一般可写为左端点＋（右端点一前一点）＝后一点我们再取1382克化学元素加入一吨钢中，再做一次试验。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "把两次试验的结果进行比较，假定1382克的强度比较高，我们就在1618处把纸条的右边一段剪掉，得下图（如果1618克的强度比较高，就在1382处剪掉左边一段）。把剩下的纸条再对折一下，在1382落在另一面的地方划一条线，根据（A）式可以计算出它应在1236处，即按1236克做试验，再和1382克的效果比较。如果仍然是1382克的效果好，就在1236处剪掉左边一段，再对折一下，又可以找到一个点——1472处。按1472克做试验，再进行比较，再剪去一段，等等。这样每次留下的纸条长度是前一次长度的0.618倍。这样，一次又一次地试验比较，逐步接近最好的加入量，直到达到我们的要求为止。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "在使用这种方法时，试验的范围是很重要的，这要根据经验，或已有的资料作出估计。当然有时候估计得不一定正确，最优点可能在估计的范围以外，那也没有关系。因为在这种情况下做试验时，“好点”必然逐个向右端点（或者左端点）靠近。如出现这种情况，我们在做过几次试验后，可直接在右端点（或左端点）做一次试验。若右端点（或左端点）的试验效果好，就必须向右（或向左）扩大范围，再进行试验，直到达到目的为止。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "对于一个因素的问题，用折纸法做16次试验，可以抵得上用“均分法”做2500多次试验所达到的精度，这就大大节约了人力和物力。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "实践证明，用这种优选法来安排试验，在选择合适的生产条件，进行新产品的试制，以及在质量达到要求情况下，降低某种原料的用量等方面，都取得了有效的成果。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "为什么用折纸法做试验时要用0.618这个数？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "我们用折纸法做试验时，要用到一个数—0.618。这个数是怎么来的呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "人们总是通过实验，来了解生产规律和自然界规律。在做试验时，经常会遇到这种情况：当影响产品的因素在某一点时，质量最好，如这种因素的数值减小，指标就下降；因素的数值增大，指标也是下降。反映这种关系的现象，我们称为“单峰”情况。如下图所示，以y表示某产品质量指标，“表示影响产品质量的某一因素。因素～取值ご*时质量指标y*最好。任选两点w，x做试验时，如试验结果少比2差（即y1<Y）那么，把么左边部分丢掉这时最好点不会被丢掉。在用折纸法做试验时，比较两次试验后，把差的一段剪掉，其道理也就在这里。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "现在的问题是要使试验的次数尽可能少，究竟先做哪一点的试验呢？若（0,1）线段表示试验范围，用折纸法做试验时，先取一点X做试验后，再取一点Y做试验，进行比较。由于在做试验时对于哪一点好所出现的可能性是一样的，因此丢了（0,Y）段和丢了（X,1）段的可能性也是相同的。这就要求两个线段一样长，即也就是说，Y是X的对称点〔对于（0,1）线段的中点来说］。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "另外，如果丢掉的是（X,1）段，留下（0,X）段，因为其中Y点已做过试验，它与原来（0,1）中已做过点X前试验相仿；也就是说，Y在（O,X）中所处位置比例，与X在（0,1）中所处的位置比例是一样的，即将（2）式代入（1）式，得方程解出方程，取其正根在优选法中的数O.618是V写-上的近似值，在做试验时說把它作为常数来使用。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "在用折纸法做试验时，不论你丢了哪一段，剩下的纸条的长度总是原来纸条长度的0.618倍，丢掉的纸条长度是原来纸条长度的0.382倍、这个方法也就是将长度为1的线段分成二部分，其分点为丫马-1，在平面几何学上称它为“黄金分割法”。因而这种“优选法”也可称为“黄金分割",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 292,
+    "printed_last": 298,
+    "legacy_end_exclusive": 298,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "707d9d7bbe83f307039f2222a9683748be5554b787bfa77dee100243a932f36d",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "energy",
+      "math",
+      "molecule"
+    ],
+    "core": [
+      "能源转换",
+      "新材料",
+      "储能"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 195,
+        "t": "玻璃上的花纹是怎样刻出来的？",
+        "c": "能源与材料",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 48,
+        "t": "纸可以做锅子吗？",
+        "c": "能源与材料",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 110,
+        "t": "糰米纸是用糯米做吗？",
+        "c": "能源与材料",
+        "built": true
+      }
+    ],
+    "progress": [
+      "energy",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "在用折纸法做试验时，比较两次试验后，把差的一段剪掉，其道理也就在这里。",
+    "rare": [
+      "肴"
+    ],
+    "easy": true,
+    "ratio": 0.0008,
+    "chars": 2097,
+    "py": [
+      "zài rì cháng shēng huó zhōng wǒ men cháng cháng yào pèng dào xuǎn zé zuì hǎo fāng àn de wèn tí lì rú yí gè yǒu jīng yàn de chú shī néng gòu xuǎn zé hé shì pèi liào hé shì dàng tiáo wèi pǐn zuò chū xiān měi kě kǒu de cài yáo zhè lǐ miàn jiù yǒu yí gè rú hé pèi cài yǐ jí gè zhǒng tiáo wèi pǐn yīng jiā duō shǎo zuì hǎo de wèn tí yòu rú yī zhī fěn bǐ yòng dào zuì hòu dōu yào diū diào yī duàn yí dìng cháng dù fěn bǐ tóu cóng zhè yì diǎn lái shuō fěn bǐ zuò dé yuè zhǎng yuè hǎo dàn shì tài zhǎng le róng yì zhé duàn měi duàn yī cì jiù yào làng fèi yí gè fěn bǐ tóu zhè yàng fǎn ér bù hé suàn ér qiě tài zhǎng le shǐ yòng qǐ lái yě bù fāng biàn yīn cǐ jiù yǒu yí gè fěn bǐ zuò duō zhǎng wèi zuì hǎo de wèn tí zhè liǎng gè wèn tí dōu shǔ yú yōu xuǎn fǎ de wèn tí",
+      "zài shēng chǎn huó dòng hé kē xué shí yàn zhōng gèng shì jīng cháng yù dào zhè lèi wèn tí rú shēng chǎn mǒu zhǒng chǎn pǐn shí zěn yàng xuǎn qǔ hé shì de pèi fāng hé shì de cāo zuò tiáo jiàn shǐ de chǎn pǐn de zhì liàng hǎo shù liàng duō ér chéng běn yòu zuì dī zhè jiù yào zhǎo chū pèi fāng shēng chǎn tiáo jiàn yǔ chǎn pǐn de zhì liàng hé shù liàng zhī jiān de guī lǜ yīn cǐ wǎng wǎng xū yào zuò yī xì liè de shí yàn duì shēng chǎn zhōng suǒ yù dào de wèn tí zuì hǎo shì néng tōng guò jǐn kě néng shǎo de shì yàn zhǎo dào zuì hǎo de fāng àn lái jǐ yǔ jiě jué xiàn zài yì bān shì yòng zhé zhǐ fǎ lái ān pái shì yàn zhè zhǒng fāng fǎ yào yòng dào yí gè shù pì rú mǒu zhǒng gāng cái yě liàn shí xū yào jiā rù mǒu zhǒng huà xué yuán sù lái zēng jiā tā de qiáng dù gēn jù jīng yàn yǐ gū jì chū měi dūn gāng de jiā rù liàng zài kè dào kè zhī jiān rú guǒ měi kè zuò yī cì shì yàn de huà jiù yào zuò yì bǎi cì zhè jiù fèi shí fèi lì xiàn zài wǒ men ná yī zhāng yǒu kè dù de zhǐ tiáo biǎo shì kè kè wǒ men zài zhǐ tiáo de chù huà yī tiáo xiàn zhè yì diǎn shí jì shàng jiù shì zhè zhāng zhǐ tiáo cháng dù de bèi yòng suàn shì biǎo shì jí wǒ men qǔ kè huà xué yuán sù jiā rù yī dūn gāng zhōng zuò yī cì shì yàn rán hòu bǎ zhǐ tiáo duì zhé qǐ lái qián yī xiàn luò zài lìng yí miàn dì fāng jí chù zài huà yī tiáo xiàn xiǎn rán zhè liǎng tiáo xiàn duì yú zhǐ tiáo de zhōng diǎn shì duì chèn de shù zhí kě yǐ yóu xià shì jì suàn chū lái zhè ge suàn shì yì bān kě xiě wèi zuǒ duān diǎn yòu duān diǎn yī qián yì diǎn hòu yì diǎn wǒ men zài qǔ kè huà xué yuán sù jiā rù yī dūn gāng zhōng zài zuò yī cì shì yàn",
+      "bǎ liǎng cì shì yàn de jié guǒ jìn xíng bǐ jiào jiǎ dìng kè de qiáng dù bǐ jiào gāo wǒ men jiù zài chù bǎ zhǐ tiáo de yòu biān yī duàn jiǎn diào dé xià tú rú guǒ kè de qiáng dù bǐ jiào gāo jiù zài chù jiǎn diào zuǒ biān yī duàn bǎ shèng xià de zhǐ tiáo zài duì zhé yī xià zài luò zài lìng yí miàn de dì fāng huà yī tiáo xiàn gēn jù shì kě yǐ jì suàn chū tā yīng zài chù jí àn kè zuò shì yàn zài hé kè de xiào guǒ bǐ jiào rú guǒ réng rán shì kè de xiào guǒ hǎo jiù zài chù jiǎn diào zuǒ biān yī duàn zài duì zhé yī xià yòu kě yǐ zhǎo dào yí gè diǎn chù àn kè zuò shì yàn zài jìn xíng bǐ jiào zài jiǎn qù yī duàn děng děng zhè yàng měi cì liú xià de zhǐ tiáo cháng dù shì qián yī cì zhǎng dù de bèi zhè yàng yī cì yòu yī cì dì shì yàn bǐ jiào zhú bù jiē jìn zuì hǎo de jiā rù liàng zhí dào dá dào wǒ men de yāo qiú wéi zhǐ",
+      "zài shǐ yòng zhè zhǒng fāng fǎ shí shì yàn de fàn wéi shì hěn zhòng yào de zhè yào gēn jù jīng yàn huò yǐ yǒu de zī liào zuò chū gū jì dāng rán yǒu shí hòu gū jì dé bù yí dìng zhèng què zuì yōu diǎn kě néng zài gū jì de fàn wéi yǐ wài nà yě méi yǒu guān xì yīn wèi zài zhè zhǒng qíng kuàng xià zuò shì yàn shí hǎo diǎn bì rán zhú gè xiàng yòu duān diǎn huò zhě zuǒ duān diǎn kào jìn rú chū xiàn zhè zhǒng qíng kuàng wǒ men zài zuò guò jǐ cì shì yàn hòu kě zhí jiē zài yòu duān diǎn huò zuǒ duān diǎn zuò yī cì shì yàn ruò yòu duān diǎn huò zuǒ duān diǎn de shì yàn xiào guǒ hǎo jiù bì xū xiàng yòu huò xiàng zuǒ kuò dà fàn wéi zài jìn xíng shì yàn zhí dào dá dào mù dì wéi zhǐ",
+      "duì yú yí gè yīn sù de wèn tí yòng zhé zhǐ fǎ zuò cì shì yàn kě yǐ dǐ de shàng yòng jūn fēn fǎ zuò duō cì shì yàn suǒ dá dào de jīng dù zhè jiù dà dà jié yuē le rén lì hé wù lì",
+      "shí jiàn zhèng míng yòng zhè zhǒng yōu xuǎn fǎ lái ān pái shì yàn zài xuǎn zé hé shì de shēng chǎn tiáo jiàn jìn xíng xīn chǎn pǐn de shì zhì yǐ jí zài zhì liàng dá dào yāo qiú qíng kuàng xià jiàng dī mǒu zhǒng yuán liào de yòng liàng děng fāng miàn dōu qǔ dé le yǒu xiào de chéng guǒ",
+      "wèi shén me yòng zhé zhǐ fǎ zuò shì yàn shí yào yòng zhè ge shù",
+      "wǒ men yòng zhé zhǐ fǎ zuò shì yàn shí yào yòng dào yí gè shù zhè ge shù shì zěn me lái de ne",
+      "rén men zǒng shì tōng guò shí yàn lái liǎo jiě shēng chǎn guī lǜ hé zì rán jiè guī lǜ zài zuò shì yàn shí jīng cháng huì yù dào zhè zhǒng qíng kuàng dāng yǐng xiǎng chǎn pǐn de yīn sù zài mǒu yì diǎn shí zhì liàng zuì hǎo rú zhè zhǒng yīn sù de shù zhí jiǎn xiǎo zhǐ biāo jiù xià jiàng yīn sù de shù zhí zēng dà zhǐ biāo yě shì xià jiàng fǎn yìng zhè zhǒng guān xì de xiàn xiàng wǒ men chēng wéi dān fēng qíng kuàng rú xià tú suǒ shì yǐ biǎo shì mǒu chǎn pǐn zhì liàng zhǐ biāo biǎo shì yǐng xiǎng chǎn pǐn zhì liàng de mǒu yī yīn sù yīn sù qǔ zhí shí zhì liàng zhǐ biāo zuì hǎo rèn xuǎn liǎng diǎn zuò shì yàn shí rú shì yàn jié guǒ shǎo bǐ chà jí nà me bǎ me zuǒ biān bù fèn diū diào zhè shí zuì hǎo diǎn bú huì bèi diū diào zài yòng zhé zhǐ fǎ zuò shì yàn shí bǐ jiào liǎng cì shì yàn hòu bǎ chà de yī duàn jiǎn diào qí dào lǐ yě jiù zài zhè lǐ",
+      "xiàn zài de wèn tí shì yào shǐ shì yàn de cì shù jǐn kě néng shǎo jiū jìng xiān zuò nǎ yì diǎn de shì yàn ne ruò xiàn duàn biǎo shì shì yàn fàn wéi yòng zhé zhǐ fǎ zuò shì yàn shí xiān qǔ yì diǎn zuò shì yàn hòu zài qǔ yì diǎn zuò shì yàn jìn xíng bǐ jiào yóu yú zài zuò shì yàn shí duì yú nǎ yì diǎn hǎo suǒ chū xiàn de kě néng xìng shì yī yàng de yīn cǐ diū le duàn hé diū le duàn de kě néng xìng yě shì xiāng tóng de zhè jiù yào qiú liǎng gè xiàn duàn yī yàng zhǎng jí yě jiù shì shuō shì de duì chèn diǎn duì yú xiàn duàn de zhōng diǎn lái shuō",
+      "lìng wài rú guǒ diū diào de shì duàn liú xià duàn yīn wèi qí zhōng diǎn yǐ zuò guò shì yàn tā yǔ yuán lái zhōng yǐ zuò guò diǎn qián shì yàn xiāng fǎng yě jiù shì shuō zài zhōng suǒ chù wèi zhì bǐ lì yǔ zài zhōng suǒ chù de wèi zhì bǐ lì shì yī yàng de jí jiāng shì dài rù shì dé fāng chéng jiě chū fāng chéng qǔ qí zhèng gēn zài yōu xuǎn fǎ zhōng de shù shì xiě shàng de jìn sì zhí zài zuò shì yàn shí shuō bǎ tā zuò wéi cháng shù lái shǐ yòng",
+      "zài yòng zhé zhǐ fǎ zuò shì yàn shí bù lùn nǐ diū le nǎ yī duàn shèng xià de zhǐ tiáo de cháng dù zǒng shì yuán lái zhǐ tiáo cháng dù de bèi diū diào de zhǐ tiáo cháng dù shì yuán lái zhǐ tiáo cháng dù de bèi zhè ge fāng fǎ yě jiù shì jiāng cháng dù wèi de xiàn duàn fēn chéng èr bù fèn qí fēn diǎn wèi yā mǎ zài píng miàn jǐ hé xué shàng chēng tā wèi huáng jīn fēn gē fǎ yīn ér zhè zhǒng yōu xuǎn fǎ yě kě chēng wéi huáng jīn fēn gē"
+    ]
+  }
+}

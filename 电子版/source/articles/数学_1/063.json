@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:063",
+  "volume_id": "数学_1",
+  "legacy_n": 63,
+  "title": "怎样解九连环？",
+  "author": "谈祥柏",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "外国文献中把九连环叫做“ChineseRing”，世界上一致公认它是人类所曾发明过的最奥妙的玩具之一。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "九连环不知道是什么时候发明的，由于年代久远，缺乏史料，许多人都认为它大概来自民间。十六世纪的大数学家、在普及三次方程解法中作出了卓越贡献的卡尔达诺在公元1550年（相当于我国明朝中叶）已经提到了九连环。后来，大数学家华利斯对九连环也作了精辟的分析。在明清二朝，上至所谓“士大夫”，下至贩夫走卒，大家都很喜欢它。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "九连环一般都用粗铅丝制成，现在从事此道的民间艺人已经寥若晨星，我们只好自己动手来做一个。它共有九个圆环，每一个环上都连着一个较细的铅丝直杆，各杆都在后一环内穿过，插在白铁皮上的一排小孔里。杆的下端都弯一小圈，使它们只能在小孔里上下移动，但脱不出来。另外再用粗铅丝做一个双股的钗。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "玩这种游戏的目的是要把九个环一个扣住一个地都套到钗上，或者从钗上把九个环都脱下来。不论是套上或脱下都不容易，要经过几百道手续，还得遵循一定规律，用数学行话来说，就是有一套“算法”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "先介绍两种基本动作。如果要把环套到钗上去，先要把环从下向上，通过钗心（如图A的虚线所示）套在钗头上，象图B那样。这一个动作除了第一环随时可做外，其余的环因为有别的环扣住，都无法套上。但有一点要注意，如果前面有一个邻接的环已经套在钗上，而所有其他前面的环都不在钗上时，那么；只要把这一个在钗上的环暂时移到钗头前面，让出钗头（如图C那样），后一环就可以套上去，再把前一个恢复原位（见图D）。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "至于环从钗上脱下的基本动作只要把上面的“上环”动作倒过来做就行了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "懂了这两种基本动作之后，我们还要多加练习，要做到不论套上或脱下都能运用自如。现在可以看出，如果只要套上第一环，只须一步手续就行了。要套上第一、二两环可先上第一环，再上第二环，因此，一共需要二步。如果要上三个环呢，手续就更麻烦了。必须先上好第一和第二两个环，还得脱下第一环，才能套上第三环，最后再上第一环，这样，一共需要五步。（为了统一起见，每移动一个环算作一步。）当环数更多时，手续必然更繁，如果一旦弄错，就会乱了套。幸而我国古代的研究家们早就考虑到了，他们根据古算的特色，创造了三句口诀，“一二一三一二一，钗头双连下第二，独环在钗上后环”。（最后五步是一二一三一；脱环时最先五步是一三一二一。）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "换句话说，移动的手续是，每八步可作为一个单元，其中的前七步一定是“一二一三一二一”，至于到底应“上”应“下”呢，这可依自然趋势而定。即：原来不在钗上的应“上”原来在钗上的应“下”。至于第八步则要看那时钗头的情况而定：如果有两环相连时，一定要脱下后一环；如果钗头只有单独的一环时，一定要套上后一环。以上就是口诀的意思，“算法”的全部奥妙就都在这里了。根据这三句口诀，解开或套上九个环，虽然有341步之多，也不费吹灰之力了。据我国古代小说记载，民间老艺人把九连环全部解开来，大约只要五分钟左右。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "1975年，在国外出版了一本专书，专门讲各式各样的数列。由于电子计算机的飞速发展，数学里有一种“离散化”倾向，因此，这本书的出版，被认为是前所未有的，得到了各方面的好评。在这本书里，也收罗着下面数列起先大家都莫名其妙，不知道它是干什么用的，因为它既非等差数列，又非等比数列，也不是一些有名的数列。但是，后来一经指点就恍然大悟了，原来它就是“九连环”数列。第一项的1，表明解开一个环只要一步，第二项的2，表明解开二个环需要二步，…•等等以此类推。由此可见，解开九个环，一共需要三百四十一步。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "数列里头的各个数，到底有什么规律？是否非得死记不可？经过人家一研究、一分析，谜底终于揭穿了。原来如果我们用“w代表上述数列中的第“项，那么，就可以得出下面的公式当1是偶数时，1n=216m-10（例如，解开八个环需要步数170，正好是解开七个环需要的步数85的二倍。）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "当n是奇数时，Wn=286m-1+10（例如，解开九个环需要步数341，等于解开八个环需要的步数170的二倍再加上1.）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "这样一来，我们有了tt，就能推出tz，有了1z，就能推出ths…正象顺藤摸瓜，这种方法就叫“递归”，是数学里一个非常重要的概念。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "上面的方法虽然好，有人却仍旧感到美中不足。他们问，如果要解开几个环，到底需要几步？有没有一个直接的计算公式呢？用数学行话来说，就是要求出一个用n来表示t的函数关系。经过前人的研究，这个式子也是有的，即当“为奇数时；当れ为偶数时。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "于是，九连环的问题就圆满解决了。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 160,
+    "printed_last": 164,
+    "legacy_end_exclusive": 164,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "f24ea4513e30c459fcdc857d5891db6da3e8917c909772dd3d4afe41b9155f1d",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "但是，后来一经指点就恍然大悟了，原来它就是“九连环”数列。",
+    "rare": [
+      "钗"
+    ],
+    "easy": true,
+    "ratio": 0.0139,
+    "chars": 1836,
+    "py": [
+      "wài guó wén xiàn zhōng bǎ jiǔ lián huán jiào zuò shì jiè shàng yí zhì gōng rèn tā shì rén lèi suǒ céng fā míng guò de zuì ào miào de wán jù zhī yī",
+      "jiǔ lián huán bù zhī dào shì shén me shí hòu fā míng de yóu yú nián dài jiǔ yuǎn quē fá shǐ liào xǔ duō rén dōu rèn wéi tā dà gài lái zì mín jiān shí liù shì jì de dà shù xué jiā zài pǔ jí sān cì fāng chéng xiè fǎ zhōng zuò chū le zhuó yuè gòng xiàn de kǎ ěr dá nuò zài gōng yuán nián xiāng dāng yú wǒ guó míng cháo zhōng yè yǐ jīng tí dào le jiǔ lián huán hòu lái dà shù xué jiā huá lì sī duì jiǔ lián huán yě zuò le jīng pì de fēn xī zài míng qīng èr cháo shàng zhì suǒ wèi shì dà fū xià zhì fàn fū zǒu zú dà jiā dōu hěn xǐ huān tā",
+      "jiǔ lián huán yì bān dōu yòng cū qiān sī zhì chéng xiàn zài cóng shì cǐ dào de mín jiān yì rén yǐ jīng liáo ruò chén xīng wǒ men zhǐ hǎo zì jǐ dòng shǒu lái zuò yí gè tā gòng yǒu jiǔ gè yuán huán měi yí gè huán shàng dōu lián zhe yí gè jiào xì de qiān sī zhí gān gè gān dōu zài hòu yī huán nèi chuān guò chā zài bái tiě pí shàng de yī pái xiǎo kǒng lǐ gān de xià duān dōu wān yī xiǎo quān shǐ tā men zhǐ néng zài xiǎo kǒng lǐ shàng xià yí dòng dàn tuō bù chū lái lìng wài zài yòng cū qiān sī zuò yí gè shuāng gǔ de chāi",
+      "wán zhè zhǒng yóu xì de mù dì shì yào bǎ jiǔ gè huán yí gè kòu zhù yí gè dì dōu tào dào chāi shàng huò zhě cóng chāi shàng bǎ jiǔ gè huán dōu tuō xià lái bù lùn shì tào shàng huò tuō xià dōu bù róng yì yào jīng guò jǐ bǎi dào shǒu xù hái dé zūn xún yí dìng guī lǜ yòng shù xué háng huà lái shuō jiù shì yǒu yī tào suàn fǎ",
+      "xiān jiè shào liǎng zhǒng jī běn dòng zuò rú guǒ yào bǎ huán tào dào chāi shàng qù xiān yào bǎ huán cóng xià xiàng shàng tōng guò chāi xīn rú tú de xū xiàn suǒ shì tào zài chāi tóu shàng xiàng tú nà yàng zhè yí gè dòng zuò chú le dì yī huán suí shí kě zuò wài qí yú de huán yīn wèi yǒu bié de huán kòu zhù dōu wú fǎ tào shàng dàn yǒu yì diǎn yào zhù yì rú guǒ qián miàn yǒu yí gè lín jiē de huán yǐ jīng tào zài chāi shàng ér suǒ yǒu qí tā qián miàn de huán dōu bù zài chāi shàng shí nà me zhǐ yào bǎ zhè yí gè zài chāi shàng de huán zàn shí yí dào chāi tóu qián miàn ràng chū chāi tóu rú tú nà yàng hòu yī huán jiù kě yǐ tào shàng qù zài bǎ qián yí gè huī fù yuán wèi jiàn tú",
+      "zhì yú huán cóng chāi shàng tuō xià de jī běn dòng zuò zhǐ yào bǎ shàng miàn de shàng huán dòng zuò dào guò lái zuò jiù xíng le",
+      "dǒng le zhè liǎng zhǒng jī běn dòng zuò zhī hòu wǒ men hái yào duō jiā liàn xí yào zuò dào bù lùn tào shàng huò tuō xià dōu néng yùn yòng zì rú xiàn zài kě yǐ kàn chū rú guǒ zhǐ yào tào shàng dì yī huán zhǐ xū yī bù shǒu xù jiù xíng le yào tào shàng dì yī èr liǎng huán kě xiān shàng dì yī huán zài shàng dì èr huán yīn cǐ yī gòng xū yào èr bù rú guǒ yào shàng sān gè huán ne shǒu xù jiù gèng má fán le bì xū xiān shàng hǎo dì yī hé dì èr liǎng gè huán hái dé tuō xià dì yī huán cái néng tào shàng dì sān huán zuì hòu zài shàng dì yī huán zhè yàng yī gòng xū yào wǔ bù wèi le tǒng yì qǐ jiàn měi yí dòng yí gè huán suàn zuò yī bù dāng huán shù gèng duō shí shǒu xù bì rán gèng fán rú guǒ yí dàn nòng cuò jiù huì luàn le tào xìng ér wǒ guó gǔ dài de yán jiū jiā men zǎo jiù kǎo lǜ dào le tā men gēn jù gǔ suàn de tè sè chuàng zào le sān jù kǒu jué yī èr yī sān yī èr yī chāi tóu shuāng lián xià dì èr dú huán zài chāi shàng hòu huán zuì hòu wǔ bù shì yī èr yī sān yī tuō huán shí zuì xiān wǔ bù shì yī sān yī èr yī",
+      "huàn jù huà shuō yí dòng de shǒu xù shì měi bā bù kě zuò wéi yí gè dān yuán qí zhōng de qián qī bù yí dìng shì yī èr yī sān yī èr yī zhì yú dào dǐ yīng shàng yīng xià ne zhè kě yī zì rán qū shì ér dìng jí yuán lái bù zài chāi shàng de yīng shàng yuán lái zài chāi shàng de yīng xià zhì yú dì bā bù zé yào kàn nà shí chāi tóu de qíng kuàng ér dìng rú guǒ yǒu liǎng huán xiāng lián shí yí dìng yào tuō xià hòu yī huán rú guǒ chāi tóu zhǐ yǒu dān dú de yī huán shí yí dìng yào tào shàng hòu yī huán yǐ shàng jiù shì kǒu jué de yì si suàn fǎ de quán bù ào miào jiù dōu zài zhè lǐ le gēn jù zhè sān jù kǒu jué jiě kāi huò tào shàng jiǔ gè huán suī rán yǒu bù zhī duō yě bù fèi chuī huī zhī lì le jù wǒ guó gǔ dài xiǎo shuō jì zǎi mín jiān lǎo yì rén bǎ jiǔ lián huán quán bù jiě kāi lái dà yuē zhǐ yào wǔ fēn zhōng zuǒ yòu",
+      "nián zài guó wài chū bǎn le yī běn zhuān shū zhuān mén jiǎng gè shì gè yàng de shù liè yóu yú diàn zi jì suàn jī de fēi sù fā zhǎn shù xué lǐ yǒu yī zhǒng lí sàn huà qīng xiàng yīn cǐ zhè běn shū de chū bǎn bèi rèn wéi shì qián suǒ wèi yǒu de dé dào le gè fāng miàn de hǎo píng zài zhè běn shū lǐ yě shōu luó zhe xià miàn shù liè qǐ xiān dà jiā dōu mò míng qí miào bù zhī dào tā shì gàn shén me yòng de yīn wèi tā jì fēi děng chā shù liè yòu fēi děng bǐ shù liè yě bú shì yī xiē yǒu míng de shù liè dàn shì hòu lái yī jīng zhǐ diǎn jiù huǎng rán dà wù le yuán lái tā jiù shì jiǔ lián huán shù liè dì yī xiàng de biǎo míng jiě kāi yí gè huán zhǐ yào yī bù dì èr xiàng de biǎo míng jiě kāi èr gè huán xū yào èr bù děng děng yǐ cǐ lèi tuī yóu cǐ kě jiàn jiě kāi jiǔ gè huán yī gòng xū yào sān bǎi sì shí yī bù",
+      "shù liè lǐ tou de gè gè shù dào dǐ yǒu shén me guī lǜ shì fǒu fēi děi sǐ jì bù kě jīng guò rén jiā yī yán jiū yī fēn xī mí dǐ zhōng yú jiē chuān le yuán lái rú guǒ wǒ men yòng dài biǎo shàng shù shù liè zhōng de dì xiàng nà me jiù kě yǐ dé chū xià miàn de gōng shì dāng shì ǒu shù shí lì rú jiě kāi bā gè huán xū yào bù shù zhèng hǎo shì jiě kāi qī gè huán xū yào de bù shù de èr bèi",
+      "dāng shì jī shù shí lì rú jiě kāi jiǔ gè huán xū yào bù shù děng yú jiě kāi bā gè huán xū yào de bù shù de èr bèi zài jiā shàng",
+      "zhè yàng yī lái wǒ men yǒu le jiù néng tuī chū yǒu le jiù néng tuī chū zhèng xiàng shùn téng mō guā zhè zhǒng fāng fǎ jiù jiào dì guī shì shù xué lǐ yí gè fēi cháng zhòng yào de gài niàn",
+      "shàng miàn de fāng fǎ suī rán hǎo yǒu rén què réng jiù gǎn dào měi zhōng bù zú tā men wèn rú guǒ yào jiě kāi jǐ gè huán dào dǐ xū yào jǐ bù yǒu méi yǒu yí gè zhí jiē de jì suàn gōng shì ne yòng shù xué háng huà lái shuō jiù shì yāo qiú chū yí gè yòng lái biǎo shì de hán shù guān xì jīng guò qián rén de yán jiū zhè ge shì zi yě shì yǒu de jí dāng wèi jī shù shí dāng wèi ǒu shù shí",
+      "yú shì jiǔ lián huán de wèn tí jiù yuán mǎn jiě jué le"
+    ]
+  }
+}

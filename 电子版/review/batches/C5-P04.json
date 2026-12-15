@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "C5-P04",
+  "status": "done",
+  "volume_id": "动物_1",
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "article_ids": [
+    "动物_1:001",
+    "动物_1:002",
+    "动物_1:003"
+  ],
+  "reserved_new_article_ids": [],
+  "purpose": "Illustrations, captions and ordinary prose",
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:001": "5b2279187eeefe835d696c2692d1590b7dc427b9f57be5bd000ce140a199f641",
+    "动物_1:002": "d9e6da02654dcac972d05e04666066e8bb68e724ee01d5f688a5e3d0024476d6",
+    "动物_1:003": "839ad0cf3418f311fb4b75857e8b0820b14445d064dfc1eea7288a60090e1b0c"
+  },
+  "created_at": "2026-12-15T20:02:30.234749+00:00",
+  "started_at": "2026-12-15T20:20:06.905686+00:00",
+  "finished_at": "2026-12-15T20:25:02.011435+00:00",
+  "completed": [
+    "Three complete articles compared and corrected",
+    "Removed tree-label contamination, repaired paragraph/headings and author 胡振湘",
+    "Restored/checked seven figures and corrected/cancelled gibberish OCR captions"
+  ],
+  "remaining": [],
+  "findings": [],
+  "rejected_suspicions": [
+    {
+      "text": "150万种",
+      "decision": "Retain the printed historical species count and classification."
+    },
+    {
+      "text": "象",
+      "decision": "Retain historical spelling rather than modernizing it."
+    }
+  ],
+  "second_pass_findings": [
+    {
+      "target": "trial figure crops",
+      "note": "Removed a footer digit and neighboring prose/figure fragments from trial crops; confirmed final label/outline integrity before sealing."
+    }
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/动物_1/001.json",
+    "source/articles/动物_1/002.json",
+    "source/articles/动物_1/003.json",
+    "source/context/illus.json",
+    "assets/restored/动物_1/",
+    "review/coverage/动物_1.json"
+  ],
+  "record_ids": [
+    "mapping-C5-P04",
+    "article-C5-P04-动物_1-001-4d78030971",
+    "article-C5-P04-动物_1-002-a65cb28dd8",
+    "article-C5-P04-动物_1-003-0ef05a0fa7"
+  ],
+  "next_action": "Continue C5-P05 physics existing articles on PDF pages 18-24."
+}

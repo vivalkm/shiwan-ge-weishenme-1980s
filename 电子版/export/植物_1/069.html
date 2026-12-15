@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -96,9 +100,9 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>仙<rt>xiān</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>掌<rt>zhǎng</rt></ruby><wbr><ruby>之<rt>zhī</rt></ruby><wbr><ruby>类<rt>lèi</rt></ruby><wbr><ruby>植<rt>zhí</rt></ruby><wbr><ruby>物<rt>wù</rt></ruby><wbr><ruby>正<rt>zhèng</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr><ruby>态<rt>tài</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>这<rt>zhè</rt></ruby><wbr><ruby>些<rt>xiē</rt></ruby><wbr><ruby>变<rt>biàn</rt></ruby><wbr><ruby>化<rt>huà</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>适<rt>shì</rt></ruby><wbr><ruby>应<rt>yìng</rt></ruby><wbr><ruby>干<rt>gān</rt></ruby><wbr><ruby>旱<rt>hàn</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>候<rt>hòu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>，<ruby>这<rt>zhè</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>仙<rt>xiān</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>掌<rt>zhǎng</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr><ruby>肉<rt>ròu</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr><ruby>刺<rt>cì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>历<rt>lì</rt></ruby><wbr>。（<ruby>许<rt>xǔ</rt></ruby><wbr><ruby>定<rt>dìng</rt></ruby><wbr><ruby>发<rt>fā</rt></ruby><wbr>）</p>
 </div>
 <div class="figs"><h2>本篇插图 · 3 幅</h2>
-<figure><img src="../../assets/illus/植物_1/p151_0.jpg" alt="插图"><figcaption>原页第 151 页</figcaption></figure>
+<figure><img src="../../assets/illus/植物_1/p151_0.jpg" alt="刺了…… · 这种变化对仙人掌之类植物大有"><figcaption>刺了…… · 这种变化对仙人掌之类植物大有 · 原页第 151 页</figcaption></figure>
 <figure><img src="../../assets/illus/植物_1/p152_0.jpg" alt="插图"><figcaption>原页第 152 页</figcaption></figure>
-<figure><img src="../../assets/illus/植物_1/p152_1.jpg" alt="插图"><figcaption>原页第 152 页</figcaption></figure>
+<figure><img src="../../assets/illus/植物_1/p152_1.jpg" alt="仙人掌之类植物正是以它体态的"><figcaption>仙人掌之类植物正是以它体态的 · 原页第 152 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">仙人掌之类植物正是以它体态的这些变化来适应干旱气候的，这就是仙人掌多肉多刺的来历。</p>
@@ -115,5 +119,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2017</span><b>看见生物材料的纳米结构</b> · 仿生与结构<br>2017 年诺贝尔化学奖授予冷冻电镜技术，让溶液中的生物大分子能被高分辨率成像。今天用冷冻电镜、同步辐射与原子力显微镜，能看清贝壳、蛛丝、甲壳的层级结构，并据此设计轻质高强的仿生材料。<br><span class="src">来源：诺贝尔化学奖 2017</span></p>
 <p><span class="yr">2017—2020</span><b>植物科学这几十年</b><br>基因组测序、基因编辑与活体成像，让光合效率、开花、抗逆等机制可被直接观测和定向改良；2017 年冷冻电镜与 2020 年 CRISPR 分别获得诺贝尔化学奖。<br><span class="src">来源：诺贝尔化学奖</span></p>
 </div>
-<div class="foot"><span>《植物（上）》第 69/136 篇 · 印刷页 151—153 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》植物_1.pdf#page=166">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《植物（上）》第 69/136 篇 · 印刷页 151—153 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》植物_1.pdf#page=166">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="068.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="070.html">下一篇 →</a></div></body></html>

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:100",
+  "volume_id": "数学_1",
+  "legacy_n": 100,
+  "title": "用什么方法落料最节约原材料？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在工业生产中，一方面要千方百计地增产，另一方面又要注意点滴的节约。在节约原材料方面确实有很大的潜力。我们来看一个如何利用数学计算以进行合理下料的例子。有个工厂要制造某种机器120台，每台机器需要三根粗细一样而长度分别为58厘米，40厘米，32厘米的轴。造这些轴的原料是长为150厘米的圆钢。你看用什么方法落料所用的原材料为最少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "第一种最简单的落料方法是：在每根圆钢上截取一套，即三种轴每种各一根，这样截去了58+40+32=130（厘米），还有残料150-130=20（厘米）。这样制造120台机器就要用掉圆钢120根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "第二种方法：先在每根圆钢上截取两根58厘米的轴余下34厘米可截一根32厘米轴，用这种截法截了60根原料后可得58厘米轴120根，32厘米轴60根，这时58厘米轴已经足够了。再在每根圆钢上截取40厘米轴3根，用去40根原材料后可得到这种轴120根，这时，40厘米的轴也够用了。最后，在每根圆钢上截取32厘米轴4根、用去15根原材料后就能得这种轴60根，连同上面已经截得的60根，一共是120根。这样，就得到了三种轴各120根，而总共用去原材料60+40+15=115（根），比第一种方法节省了5根。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "第三种方法：先在每根圆钢上截取两根58厘米轴和一根32厘米的轴，用去48根原材料后得58厘米轴96根，32厘米的轴48根；再在每根圆钢上截取58厘米轴一根，40厘米轴两根，用去了24根原材料后得58厘米的轴24根，40厘米轴48根；这时，58厘米轴已经足够，而其他两种轴都还缺72根；最后，在每根圆钢上截取40厘米、32厘米轴各两根，用去36根原材料后得这两种轴各72根。这样，总起来得到三种轴各120根，而总共用去的原材料为48+24+36=108（根），比第一种方法节约了12根，即节约了10%。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "事实证明，第三种方法是一种最节约原材料的下料方法。为什么第三种方法比前两种方法都要优越呢？这是因为，第一种方法中只考虑了三种轴每种一根配成一套的要求，它是一套一套地截取，结果使每根原材料上截下来的残料很多（20厘米），实际上也就浪费了原材料；第二种方法里虽然也考虑到截的时候把不同的轴搭配起来，以求减少残料，但还缺乏科学全盘的考虑，而只求每种轴凑满120根；而第三种方法是经过了全盘考虑，经科学计算得出的它既考虑到每种轴都要截满120根，又要求截下来的残料的总和为最少。当然，这个方法不是硬凑出来的，而是有一是萌计算过程的。这个计算过程是“线性规划”的任务。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 256,
+    "printed_last": 258,
+    "legacy_end_exclusive": 258,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "9170bd1985e67c4718193f6aa37accd8093c3f510671704904f846115b4c6ddc",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "motion",
+      "tech",
+      "plant"
+    ],
+    "core": [
+      "力学",
+      "运动方式",
+      "结构适应"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 90,
+        "t": "用什么方法走上斜坡最省力？",
+        "c": "力与运动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 63,
+        "t": "什么乌飞得最高最快？",
+        "c": "力与运动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 147,
+        "t": "什么动物跑得最快⋯？",
+        "c": "力与运动",
+        "built": true
+      }
+    ],
+    "progress": [
+      "motion",
+      "tech"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这是因为，第一种方法中只考虑了三种轴每种一根配成一套的要求，它是一套一套地截取，结果使每根原材料上截下来的残料很多（20厘米），实际上也就浪费了原材料。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1037,
+    "py": [
+      "zài gōng yè shēng chǎn zhōng yì fāng miàn yào qiān fāng bǎi jì dì zēng chǎn lìng yì fāng miàn yòu yào zhù yì diǎn dī de jié yuē zài jié yuē yuán cái liào fāng miàn què shí yǒu hěn dà de qián lì wǒ men lái kàn yí gè rú hé lì yòng shù xué jì suàn yǐ jìn xíng hé lǐ xià liào de lì zi yǒu gè gōng chǎng yào zhì zào mǒu zhǒng jī qì tái měi tái jī qì xū yào sān gēn cū xì yī yàng ér cháng dù fēn bié wèi lí mǐ lí mǐ lí mǐ de zhóu zào zhè xiē zhóu de yuán liào shì zhǎng wèi lí mǐ de yuán gāng nǐ kàn yòng shén me fāng fǎ luò liào suǒ yòng de yuán cái liào wèi zuì shǎo",
+      "dì yī zhǒng zuì jiǎn dān de luò liào fāng fǎ shì zài měi gēn yuán gāng shàng jié qǔ yī tào jí sān zhǒng zhóu měi zhǒng gè yī gēn zhè yàng jié qù le lí mǐ hái yǒu cán liào lí mǐ zhè yàng zhì zào tái jī qì jiù yào yòng diào yuán gāng gēn",
+      "dì èr zhǒng fāng fǎ xiān zài měi gēn yuán gāng shàng jié qǔ liǎng gēn lí mǐ de zhóu yú xià lí mǐ kě jié yī gēn lí mǐ zhóu yòng zhè zhǒng jié fǎ jié le gēn yuán liào hòu kě dé lí mǐ zhóu gēn lí mǐ zhóu gēn zhè shí lí mǐ zhóu yǐ jīng zú gòu le zài zài měi gēn yuán gāng shàng jié qǔ lí mǐ zhóu gēn yòng qù gēn yuán cái liào hòu kě dé dào zhè zhǒng zhóu gēn zhè shí lí mǐ de zhóu yě gòu yòng le zuì hòu zài měi gēn yuán gāng shàng jié qǔ lí mǐ zhóu gēn yòng qù gēn yuán cái liào hòu jiù néng dé zhè zhǒng zhóu gēn lián tóng shàng miàn yǐ jīng jié dé de gēn yī gòng shì gēn zhè yàng jiù dé dào le sān zhǒng zhóu gè gēn ér zǒng gòng yòng qù yuán cái liào gēn bǐ dì yī zhǒng fāng fǎ jié shěng le gēn",
+      "dì sān zhǒng fāng fǎ xiān zài měi gēn yuán gāng shàng jié qǔ liǎng gēn lí mǐ zhóu hé yī gēn lí mǐ de zhóu yòng qù gēn yuán cái liào hòu dé lí mǐ zhóu gēn lí mǐ de zhóu gēn zài zài měi gēn yuán gāng shàng jié qǔ lí mǐ zhóu yī gēn lí mǐ zhóu liǎng gēn yòng qù le gēn yuán cái liào hòu dé lí mǐ de zhóu gēn lí mǐ zhóu gēn zhè shí lí mǐ zhóu yǐ jīng zú gòu ér qí tā liǎng zhǒng zhóu dōu hái quē gēn zuì hòu zài měi gēn yuán gāng shàng jié qǔ lí mǐ lí mǐ zhóu gè liǎng gēn yòng qù gēn yuán cái liào hòu dé zhè liǎng zhǒng zhóu gè gēn zhè yàng zǒng qǐ lái de dào sān zhǒng zhóu gè gēn ér zǒng gòng yòng qù de yuán cái liào wèi gēn bǐ dì yī zhǒng fāng fǎ jié yuē le gēn jí jié yuē le",
+      "shì shí zhèng míng dì sān zhǒng fāng fǎ shì yī zhǒng zuì jié yuē yuán cái liào de xià liào fāng fǎ wèi shén me dì sān zhǒng fāng fǎ bǐ qián liǎng zhǒng fāng fǎ dōu yào yōu yuè ne zhè shì yīn wèi dì yī zhǒng fāng fǎ zhōng zhǐ kǎo lǜ le sān zhǒng zhóu měi zhǒng yī gēn pèi chéng yī tào de yāo qiú tā shì yī tào yī tào dì jié qǔ jié guǒ shǐ měi gēn yuán cái liào shàng jié xià lái de cán liào hěn duō lí mǐ shí jì shàng yě jiù làng fèi le yuán cái liào dì èr zhǒng fāng fǎ lǐ suī rán yě kǎo lǜ dào jié de shí hòu bǎ bù tóng de zhóu dā pèi qǐ lái yǐ qiú jiǎn shǎo cán liào dàn hái quē fá kē xué quán pán de kǎo lǜ ér zhǐ qiú měi zhǒng zhóu còu mǎn gēn ér dì sān zhǒng fāng fǎ shì jīng guò le quán pán kǎo lǜ jīng kē xué jì suàn dé chū de tā jì kǎo lǜ dào měi zhǒng zhóu dōu yào jié mǎn gēn yòu yāo qiú jié xià lái de cán liào de zǒng hé wèi zuì shǎo dāng rán zhè ge fāng fǎ bú shì yìng còu chū lái de ér shì yǒu yī shì méng jì suàn guò chéng de zhè ge jì suàn guò chéng shì xiàn xìng guī huà de rèn wù"
+    ]
+  }
+}

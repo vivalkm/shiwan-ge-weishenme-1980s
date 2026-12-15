@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C5-P06",
+  "status": "done",
+  "volume_id": "化学_1",
+  "pdf_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "article_ids": [
+    "化学_1:002",
+    "化学_1:003"
+  ],
+  "reserved_new_article_ids": [],
+  "purpose": "Scientific units and a comparison table",
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:002": "4866e174913f831918b69d89c22b08c8c09cf271935cd459b585a23f68b91dc6",
+    "化学_1:003": "38178758c0a071545f7f003515eb397913c844f97203e9cfb9066d8b715a550f"
+  },
+  "created_at": "2026-12-15T20:02:30.234749+00:00",
+  "started_at": "2026-12-15T20:29:41.639618+00:00",
+  "finished_at": "2026-12-15T20:33:50.238795+00:00",
+  "completed": [
+    "Two complete articles reviewed against six full pages",
+    "Separated numbered measurements, predictions, footnote and element table; restored all values and subscripts",
+    "Restored both author credits and composition/stroke assets"
+  ],
+  "remaining": [],
+  "findings": [],
+  "rejected_suspicions": [
+    {
+      "text": "107 elements; Ge(OH)2",
+      "decision": "Retain the printed historical count/formula, including scientific errors."
+    }
+  ],
+  "second_pass_findings": [
+    {
+      "target": "author and crops",
+      "note": "Zoom corrected tentative author reading to U+6E5C (shi) followed by jie; trimmed neighboring prose and preserved complete bottle/stroke/table edges."
+    },
+    {
+      "target": "article 002 p009",
+      "note": "Found another missing de before other planets during final passage recheck; corrected and resealed, keeping superseded immutable evidence."
+    }
+  ],
+  "unresolved": [],
+  "changed_files": [],
+  "record_ids": [
+    "mapping-C5-P06",
+    "article-C5-P06-化学_1-002-b85b809ea8",
+    "article-C5-P06-化学_1-003-f8e4528373"
+  ],
+  "next_action": "C5-P07 plants PDF 16-20, articles 001/002."
+}

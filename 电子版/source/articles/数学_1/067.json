@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:067",
+  "volume_id": "数学_1",
+  "legacy_n": 67,
+  "title": "为什么一个纸圈只有一面？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "一张纸一般总有正反两面。我们把一张狭长的白纸条的反面涂以黑色，并在正反两面的中央各画一根直线，然后把纸条的两端用浆糊粘合起来，使白色一面都向外面（如左图）。这样做成的纸圈，外面是白色，里面是黑色。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "如果捉一个蚂蚁放在白色的一面爬行，不许越过边线那么，这个蚂蚁爬来爬去，总是在白色的一面。相反地，如果把这个蚂蚁放在黑色的一面上，那么，它就只能老是在黑色的一面爬行了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "现在我们另外用一条同样的纸条，反面也涂以黑色，不过，在粘合两端时，把其中一端翻一个身，使黑一面向外与另一端白色的一面粘合起来，如右图的纸圈。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "那么，这个纸圈就分不出里外圈和正反面了。如果捉一个蚂蚁放在纸圈上任意一个地方，让它自由爬行，它可以不跨过边线，就能到达黑白两面所有的地方。换句话说，这个纸圈变成只有一面了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "不仅如此，这个纸圈还有一个奇怪的特点。假若沿这个纸圈中间的一根线剪开，并不会一分为二，而是成为一个较长的纸圈。如果再沿这个长的纸圈中间剪开，就成为两个互相联串的纸圈。不信，你可以试试看，这是一个很有趣的事实。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "你看，奇怪不奇怪？这样的事实是数学里所研究的一个问题，也就是著名的莫比乌斯圈。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "1+｜=一吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "我们初学算术时，就早已知道1+1=2了。这是确定无疑的。如果有人做加法而1+1的答数不是2，那就要得可是，当我们学到了二进位制的计数法以后，就知道在二进位制里1+1=10而不是1+1=2了。因为，在二进位制里，根本就没有？这个数字的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "现在这里又写了这样一个等式1+1=1。是什么道理呢？这叫做逻辑代数中的加法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "在逻辑代数里，也和二进位制一样，我们只有两个符号：1和0。但二进位制里1，确实表示是有一样东西的11是真正的数字。0表示没有，也是真正的数字。而在逻辑代数里，1和0不是数字而是符号。在通常的逻辑电路中1表示电路是通的，0表示电路是断的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "譬如有一个电路在这个电路里，E是电源，譬如是几只干电池。P是一只小的灯泡。电路里通了电，小灯泡P就发光，这个时候的符号是1。电路里断了电，小灯泡P就不发光，这个时候符号是。。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "图里的A和B是两个开关。按上了就通电，拉开了就断电。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "现在如果开关A按上，开关B拉开。那么，电路通过开关A接通了，灯泡P亮了，得1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "如果开关A拉开，开关B按上。那么，电路通过开关B接通了，灯泡P亮了，也得1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "现在如果把开关A和开关B都按上，两条电路都接通了，那就应该是1+1了。但灯泡P只能发同样的亮光。因此也还是1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "所以，用数学式子来表示，就得不是完全正确吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "text": "从这几个情况来看，开关A按上了是1，开关B按上了也是1，开关A和B一起按上了还是1，这是什么道理呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "text": "这就叫逻辑代数的加法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "text": "在我国四个现代化过程中，逻辑代数这样的数学知识，将逐步变为人人都应该知道也可以人人了解的常识了。从逻辑代数里，我们知道，0和1这些原来的数字，并不是代表数，而是代表一种情况。因此，有许多有关数字计算习惯用的法则，在逻辑代数里就发生了一些新的概念。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "text": "为什么一与口可以表示电灯开关和灯亮的关系？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "text": "在楼梯附近的电灯，我们常常在楼上、楼下各装一个双连开关。这样，在楼下开灯照亮了扶梯，人可以到楼上去把灯关掉。同样也可以在楼上开灯，而到楼下关灯。这种有趣的开关是怎么装的呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p022",
+      "kind": "paragraph",
+      "text": "这种灯用两个双连开关，一个装在楼下，一个装在楼上。每个双连开关都有上下两个接点。开关扳上的时候，电线和上点接通，扳下的时候，就和下点接通。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "text": "把楼下、楼上两个开关的上点用电线连接起来，叫做上线；两个下点用电线连接起来，叫做下线。这样，楼梯开关就装好了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "text": "当两个开关都是扳上的情况下，电从上线通过，电灯就亮了。两个开关都扳下，电从下线通过，电灯也会亮。如果是一上一下，那么，不论上线或下线，电流都不通，当然灯就不亮。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "text": "原来楼梯开关的巧妙，就在于当电灯不亮时，两个开关总是处在一个是扳上、一个扳下的情况，因此，不论在楼上或楼下扳一下，两个开关就变成同上或同下，电灯就亮了。再扳一下，又回到一上一下的情况，电灯又不亮了。所以，两个开关就象一个开关那样方便。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "text": "数学家看到这个现象，就用数目字来代表各种情况。比如当电流接通了用1表示，不接通用0表示。灯亮用1表示，灯不亮用0表示。楼下开关上点情况用x上代表，*上=1，表示上点接通，也就是表示楼下开关扳上。“上=0，表示上点不接通，也就是表示楼下开关扳下。同样，用“F表示楼下开关的下点的情况；J上、N下分别表示楼上开关上点和下点的情况。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p027",
+      "kind": "paragraph",
+      "text": "那么，开关情况和灯亮情况：的关系，可以用※=X上Y上ナXFツ下来表示，也可以把它列表如后。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p028",
+      "kind": "paragraph",
+      "text": "你看，数学家很成功地把楼样开关的各种情况，通过一个数学式，变成0和1这两个数的加法和乘法了，而且还组成有趣的逻辑关系。我们日常在使用着的楼样开关竟与数动作同扳上同扳下楼下扳上楼上扳下楼下坂下楼上板上学密切地联系起来了，你可曾想到过吗？",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 175,
+    "printed_last": 181,
+    "legacy_end_exclusive": 181,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "1388344ac6d94528cf10574a188766032b7499cdf90a119e41573a1812d5ad24",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "energy",
+      "motion",
+      "math"
+    ],
+    "core": [
+      "能源转换",
+      "新材料",
+      "储能"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 117,
+        "t": "为什么一个图书馆的书可以放进一小块玻璃里去？",
+        "c": "能源与材料",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 134,
+        "t": "照相胶卷为什么一定要用黑纸包起来？",
+        "c": "能源与材料",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 184,
+        "t": "为什么有烧不着的纸？",
+        "c": "能源与材料",
+        "built": true
+      }
+    ],
+    "progress": [
+      "energy",
+      "motion"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "原来楼梯开关的巧妙，就在于当电灯不亮时，两个开关总是处在一个是扳上、一个扳下的情况，因此，不论在楼上或楼下扳一下，两个开关就变成同上或同下，电灯就亮了。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1964,
+    "py": [
+      "yī zhāng zhǐ yì bān zǒng yǒu zhèng fǎn liǎng miàn wǒ men bǎ yī zhāng xiá cháng de bái zhǐ tiáo de fǎn miàn tú yǐ hēi sè bìng zài zhèng fǎn liǎng miàn de zhōng yāng gè huà yī gēn zhí xiàn rán hòu bǎ zhǐ tiáo de liǎng duān yòng jiāng hú zhān hé qǐ lái shǐ bái sè yí miàn dōu xiàng wài miàn rú zuǒ tú zhè yàng zuò chéng de zhǐ quān wài miàn shì bái sè lǐ miàn shì hēi sè",
+      "rú guǒ zhuō yí gè mǎ yǐ fàng zài bái sè de yí miàn pá xíng bù xǔ yuè guò biān xiàn nà me zhè ge mǎ yǐ pá lái pá qù zǒng shì zài bái sè de yí miàn xiāng fǎn dì rú guǒ bǎ zhè ge mǎ yǐ fàng zài hēi sè de yí miàn shàng nà me tā jiù zhǐ néng lǎo shì zài hēi sè de yí miàn pá xíng le",
+      "xiàn zài wǒ men lìng wài yòng yī tiáo tóng yàng de zhǐ tiáo fǎn miàn yě tú yǐ hēi sè bù guò zài zhān hé liǎng duān shí bǎ qí zhōng yī duān fān yí gè shēn shǐ hēi yí miàn xiàng wài yǔ lìng yī duān bái sè de yí miàn zhān hé qǐ lái rú yòu tú de zhǐ quān",
+      "nà me zhè ge zhǐ quān jiù fēn bù chū lǐ wài quān hé zhèng fǎn miàn le rú guǒ zhuō yí gè mǎ yǐ fàng zài zhǐ quān shàng rèn yì yí gè dì fāng ràng tā zì yóu pá xíng tā kě yǐ bù kuà guò biān xiàn jiù néng dào dá hēi bái liǎng miàn suǒ yǒu de dì fāng huàn jù huà shuō zhè ge zhǐ quān biàn chéng zhǐ yǒu yí miàn le",
+      "bù jǐn rú cǐ zhè ge zhǐ quān hái yǒu yí gè qí guài de tè diǎn jiǎ ruò yán zhè ge zhǐ quān zhōng jiān de yī gēn xiàn jiǎn kāi bìng bú huì yī fēn wéi èr ér shì chéng wéi yí gè jiào zhǎng de zhǐ quān rú guǒ zài yán zhè ge zhǎng de zhǐ quān zhōng jiān jiǎn kāi jiù chéng wéi liǎng gè hù xiāng lián chuàn de zhǐ quān bù xìn nǐ kě yǐ shì shì kàn zhè shì yí gè hěn yǒu qù de shì shí",
+      "nǐ kàn qí guài bù qí guài zhè yàng de shì shí shì shù xué lǐ suǒ yán jiū de yí gè wèn tí yě jiù shì zhù míng de mò bǐ wū sī quān",
+      "yī ma",
+      "wǒ men chū xué suàn shù shí jiù zǎo yǐ zhī dào le zhè shì què dìng wú yí de rú guǒ yǒu rén zuò jiā fǎ ér de dá shù bú shì nà jiù yào dé kě shì dāng wǒ men xué dào le èr jìn wèi zhì de jì shù fǎ yǐ hòu jiù zhī dào zài èr jìn wèi zhì lǐ ér bú shì le yīn wèi zài èr jìn wèi zhì lǐ gēn běn jiù méi yǒu zhè ge shù zì de",
+      "xiàn zài zhè lǐ yòu xiě le zhè yàng yí gè děng shì shì shén me dào lǐ ne zhè jiào zuò luó jí dài shù zhōng de jiā fǎ",
+      "zài luó jí dài shù lǐ yě hé èr jìn wèi zhì yī yàng wǒ men zhǐ yǒu liǎng gè fú hào hé dàn èr jìn wèi zhì lǐ què shí biǎo shì shì yǒu yī yàng dōng xī de shì zhēn zhèng de shù zì biǎo shì méi yǒu yě shì zhēn zhèng de shù zì ér zài luó jí dài shù lǐ hé bú shì shù zì ér shì fú hào zài tōng cháng de luó jí diàn lù zhōng biǎo shì diàn lù shì tōng de biǎo shì diàn lù shì duàn de",
+      "pì rú yǒu yí gè diàn lù zài zhè ge diàn lù lǐ shì diàn yuán pì rú shì jǐ zhī gān diàn chí shì yī zhī xiǎo de dēng pào diàn lù lǐ tōng le diàn xiǎo dēng pào jiù fā guāng zhè ge shí hòu de fú hào shì diàn lù lǐ duàn le diàn xiǎo dēng pào jiù bù fā guāng zhè ge shí hòu fú hào shì",
+      "tú lǐ de hé shì liǎng gè kāi guān àn shàng le jiù tōng diàn lā kāi le jiù duàn diàn",
+      "xiàn zài rú guǒ kāi guān àn shàng kāi guān lā kāi nà me diàn lù tōng guò kāi guān jiē tōng le dēng pào liàng le dé",
+      "rú guǒ kāi guān lā kāi kāi guān àn shàng nà me diàn lù tōng guò kāi guān jiē tōng le dēng pào liàng le yě dé",
+      "xiàn zài rú guǒ bǎ kāi guān hé kāi guān dōu àn shàng liǎng tiáo diàn lù dōu jiē tōng le nà jiù yīng gāi shì le dàn dēng pào zhǐ néng fā tóng yàng de liàng guāng yīn cǐ yě hái shì",
+      "suǒ yǐ yòng shù xué shì zi lái biǎo shì jiù dé bú shì wán quán zhèng què ma",
+      "cóng zhè jǐ gè qíng kuàng lái kàn kāi guān àn shàng le shì kāi guān àn shàng le yě shì kāi guān hé yì qǐ àn shàng le hái shì zhè shì shén me dào lǐ ne",
+      "zhè jiù jiào luó jí dài shù de jiā fǎ",
+      "zài wǒ guó sì gè xiàn dài huà guò chéng zhōng luó jí dài shù zhè yàng de shù xué zhī shí jiāng zhú bù biàn wéi rén rén dōu yīng gāi zhī dào yě kě yǐ rén rén liǎo jiě de cháng shí le cóng luó jí dài shù lǐ wǒ men zhī dào hé zhè xiē yuán lái de shù zì bìng bú shì dài biǎo shù ér shì dài biǎo yī zhǒng qíng kuàng yīn cǐ yǒu xǔ duō yǒu guān shù zì jì suàn xí guàn yòng de fǎ zé zài luó jí dài shù lǐ jiù fā shēng le yī xiē xīn de gài niàn",
+      "wèi shén me yī yǔ kǒu kě yǐ biǎo shì diàn dēng kāi guān hé dēng liàng de guān xì",
+      "zài lóu tī fù jìn de diàn dēng wǒ men cháng cháng zài lóu shàng lóu xià gè zhuāng yí gè shuāng lián kāi guān zhè yàng zài lóu xià kāi dēng zhào liàng le fú tī rén kě yǐ dào lóu shàng qù bǎ dēng guān diào tóng yàng yě kě yǐ zài lóu shàng kāi dēng ér dào lóu xià guān dēng zhè zhǒng yǒu qù de kāi guān shì zěn me zhuāng de ne",
+      "zhè zhǒng dēng yòng liǎng gè shuāng lián kāi guān yí gè zhuāng zài lóu xià yí gè zhuāng zài lóu shàng měi gè shuāng lián kāi guān dōu yǒu shàng xià liǎng gè jiē diǎn kāi guān bān shàng de shí hòu diàn xiàn hé shàng diǎn jiē tōng bān xià de shí hòu jiù hé xià diǎn jiē tōng",
+      "bǎ lóu xià lóu shàng liǎng gè kāi guān de shàng diǎn yòng diàn xiàn lián jiē qǐ lái jiào zuò shàng xiàn liǎng gè xià diǎn yòng diàn xiàn lián jiē qǐ lái jiào zuò xià xiàn zhè yàng lóu tī kāi guān jiù zhuāng hǎo le",
+      "dāng liǎng gè kāi guān dōu shì bān shàng de qíng kuàng xià diàn cóng shàng xiàn tōng guò diàn dēng jiù liàng le liǎng gè kāi guān dōu bān xià diàn cóng xià xiàn tōng guò diàn dēng yě huì liàng rú guǒ shì yī shàng yī xià nà me bù lùn shàng xiàn huò xià xiàn diàn liú dōu bù tōng dāng rán dēng jiù bù liàng",
+      "yuán lái lóu tī kāi guān de qiǎo miào jiù zài yú dāng diàn dēng bù liàng shí liǎng gè kāi guān zǒng shì chù zài yí gè shì bān shàng yí gè bān xià de qíng kuàng yīn cǐ bù lùn zài lóu shàng huò lóu xià bān yī xià liǎng gè kāi guān jiù biàn chéng tóng shàng huò tóng xià diàn dēng jiù liàng le zài bān yī xià yòu huí dào yī shàng yī xià de qíng kuàng diàn dēng yòu bù liàng le suǒ yǐ liǎng gè kāi guān jiù xiàng yí gè kāi guān nà yàng fāng biàn",
+      "shù xué jiā kàn dào zhè ge xiàn xiàng jiù yòng shù mù zì lái dài biǎo gè zhǒng qíng kuàng bǐ rú dāng diàn liú jiē tōng le yòng biǎo shì bù jiē tōng yòng biǎo shì dēng liàng yòng biǎo shì dēng bù liàng yòng biǎo shì lóu xià kāi guān shàng diǎn qíng kuàng yòng shàng dài biǎo shàng biǎo shì shàng diǎn jiē tōng yě jiù shì biǎo shì lóu xià kāi guān bān shàng shàng biǎo shì shàng diǎn bù jiē tōng yě jiù shì biǎo shì lóu xià kāi guān bān xià tóng yàng yòng biǎo shì lóu xià kāi guān de xià diǎn de qíng kuàng shàng xià fēn bié biǎo shì lóu shàng kāi guān shàng diǎn hé xià diǎn de qíng kuàng",
+      "nà me kāi guān qíng kuàng hé dēng liàng qíng kuàng de guān xì kě yǐ yòng shàng shàng xià lái biǎo shì yě kě yǐ bǎ tā liè biǎo rú hòu",
+      "nǐ kàn shù xué jiā hěn chéng gōng dì bǎ lóu yàng kāi guān de gè zhǒng qíng kuàng tōng guò yí gè shù xué shì biàn chéng hé zhè liǎng gè shù de jiā fǎ hé chéng fǎ le ér qiě hái zǔ chéng yǒu qù de luó jí guān xì wǒ men rì cháng zài shǐ yòng zhe de lóu yàng kāi guān jìng yǔ shù dòng zuò tóng bān shàng tóng bān xià lóu xià bān shàng lóu shàng bān xià lóu xià bǎn xià lóu shàng bǎn shàng xué mì qiè dì lián xì qǐ lái le nǐ kě zēng xiǎng dào guò ma"
+    ]
+  }
+}

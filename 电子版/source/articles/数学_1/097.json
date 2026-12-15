@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:097",
+  "volume_id": "数学_1",
+  "legacy_n": 97,
+  "title": "不搬动池塘四角的大树，能使池塘扩大一倍后还是正方形吗？",
+  "author": "张一鸣",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "有一正方形池塘，在它的四角上有四棵大树，现在为了扩大池塘养鱼植藕，要把原有池塘扩大一倍，但是，这四棵树不便搬动，也不能使它们淹在水里，而且扩大后的池塘还是正方形，这该怎么办呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "看来这问题有些难，可是如果你动动脑筋，按照左图中a'B'c'd'虚线开掘池塘，就能使池塘的面积增大一倍后仍是正方形的，大树也不要搬动。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "为什么呢？你能不能证明一下？让我们把面对面的两棵大树连起来，就得到ac和ba两条线，它们也就是原来池塘abca的对角线。再在a和c两点作平行于ba的线a'd和Bc'；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "在6和&两点作平行于ac线d'c'和alb'。因为ac垂直于ba，所以ala'和c'b'也就和a'b'及ca'垂直了。因此这新四边形的四条边和原来的旧正方形池塘的两条对角线都相等，所以，新四边形的每一条边自己也都相等。这样a'b'ca就是一个正方形了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "由于新正方形又被ac和ba分为4个小正方形，而4个小正方形中的一半刚好凑成了旧的正方形abcd，另一半是新掘的，所以，新正方形面积刚好等于旧正方形的2倍。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 250,
+    "printed_last": 251,
+    "legacy_end_exclusive": 251,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "ef32bfcaba110b91c302f6b38931c9ba28784bcf5f383369e11547aa79b52737",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "plant"
+    ],
+    "core": [
+      "光合作用",
+      "植物生长",
+      "繁殖"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 57,
+        "t": "为什么离子交换树脂能使海水变成淡水？",
+        "c": "植物生理",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_2",
+        "p": 6,
+        "t": "为什么温、干燥能使种子延长寿命？",
+        "c": "植物生理",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_2",
+        "p": 224,
+        "t": "为什么能使不受精的番茄花朵结出无籽果实？",
+        "c": "植物生理",
+        "built": true
+      }
+    ],
+    "progress": [
+      "plant"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "看来这问题有些难，可是如果你动动脑筋，按照左图中a'B'c'd'虚线开掘池塘，就能使池塘的面积增大一倍后仍是正方形的，大树也不要搬动。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 441,
+    "py": [
+      "yǒu yī zhèng fāng xíng chí táng zài tā de sì jiǎo shàng yǒu sì kē dà shù xiàn zài wèi le kuò dà chí táng yǎng yú zhí ǒu yào bǎ yuán yǒu chí táng kuò dà yí bèi dàn shì zhè sì kē shù bù biàn bān dòng yě bù néng shǐ tā men yān zài shuǐ lǐ ér qiě kuò dà hòu de chí táng hái shì zhèng fāng xíng zhè gāi zěn me bàn ne",
+      "kàn lái zhè wèn tí yǒu xiē nán kě shì rú guǒ nǐ dòng dòng nǎo jīn àn zhào zuǒ tú zhōng xū xiàn kāi jué chí táng jiù néng shǐ chí táng de miàn jī zēng dà yí bèi hòu réng shì zhèng fāng xíng de dà shù yě bú yào bān dòng",
+      "wèi shén me ne nǐ néng bù néng zhèng míng yī xià ràng wǒ men bǎ miàn duì miàn de liǎng kē dà shù lián qǐ lái jiù dé dào hé liǎng tiáo xiàn tā men yě jiù shì yuán lái chí táng de duì jiǎo xiàn zài zài hé liǎng diǎn zuò píng xíng yú de xiàn hé",
+      "zài hé liǎng diǎn zuò píng xíng yú xiàn hé yīn wèi chuí zhí yú suǒ yǐ hé yě jiù hé jí chuí zhí le yīn cǐ zhè xīn sì biān xíng de sì tiáo biān hé yuán lái de jiù zhèng fāng xíng chí táng de liǎng tiáo duì jiǎo xiàn dōu xiāng děng suǒ yǐ xīn sì biān xíng de měi yī tiáo biān zì jǐ yě dōu xiāng děng zhè yàng jiù shì yí gè zhèng fāng xíng le",
+      "yóu yú xīn zhēng fāng xíng yòu bèi hé fēn wéi gè xiǎo zhèng fāng xíng ér gè xiǎo zhèng fāng xíng zhōng de yí bàn gāng hǎo còu chéng le jiù de zhèng fāng xíng lìng yí bàn shì xīn jué de suǒ yǐ xīn zhēng fāng xíng miàn jī gāng hǎo děng yú jiù zhèng fāng xíng de bèi"
+    ]
+  }
+}

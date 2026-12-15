@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:045",
+  "volume_id": "数学_1",
+  "legacy_n": 45,
+  "title": "在81个零件中要找出一个废品，至少称几次？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "有一次，一个工人生产了81个零件。后来，他发觉有一个内部有砂眼的原材料也做成了成品。他想：这是一个废品，一定要把它找出来，保证产品的质量。这个废品虽然从外表面看不出来，但是它内部有空洞，比别的零件轻，一定可以用天平把它称出来。为了尽快地找到废品，这个聪明的工人想了一个很巧妙的办法，连砝码也没用，称了几次就解决了这个问题。你看，他至少要称几次？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "按照一般的想法，在天平两边的盘子里各放一个零件如果平衡，那么，没有废品；如果不平衡，那么，比较轻的一个就是废品，因此，称一次一定能决定在2个零件里有没有废品。但是，我们只要称一次也可以决定3个零件里有没有废品，因为如果在3个零件里有一个是废品只要任取其中的两个放在天平的两端，如果不平衡，废品当然找到了；如果平衡，那么，另外一个零件就是废品。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "如果在9个零件里有一个是废品，你能不能称2次就把它找出来呢？可以的，只要先把9个零件等分成三堆，每堆3个，随便取其中的两堆，分别放在天平两端，称一次就可以确定废品在哪一堆里。然后把有废品的这一堆零件，根据上面讲的方法再称一次，就可以找到废品，岂不是一共只要称2次就可以了吗！",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "根据同样的道理，这个工人把81个零件，先等分成三堆，每堆27个，取其中的两堆称一次，就可以确定废品在哪一堆里。再把这一堆又等分成三堆，每堆9个，取其中两堆再称一次。这样下去，总共只要称4次，就可以在81个零件中找出废品来了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "肯动脑筋的人一定会想到：原来81等于“4”个“3”连乘积，这里的“4”就是答数。你不妨想想，如果在243个零件中有1个废品，在729个零件中有1个废品，⋯那么，至少称几次才能把它找出来？如果零件的个数比243多，比729少，又怎样？",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 116,
+    "printed_last": 117,
+    "legacy_end_exclusive": 117,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "cbd2c29ed97824876adb546ebdf3c0cc4e3dfca55bd0e75ec09228e374d6fac1",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [],
+    "core": [
+      "数学",
+      "观察与实验"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 26,
+        "t": "为什么田螺生活在水中，而蜗牛却生活在陆地上？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 144,
+        "t": "为什么不能在有钉螺蛳的水中捉鱼或洗澡？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 223,
+        "t": "为什么常常把青、草、鲢、鳙、鲤、鲫、鳊等鱼混养在一个池里？",
+        "c": "动物行为",
+        "built": true
+      }
+    ],
+    "progress": [
+      "animal"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "你不妨想想，如果在243个零件中有1个废品，在729个零件中有1个废品，⋯那么，至少称几次才能把它找出来。",
+    "rare": [
+      "砝"
+    ],
+    "easy": true,
+    "ratio": 0.0017,
+    "chars": 708,
+    "py": [
+      "yǒu yī cì yí gè gōng rén shēng chǎn le gè líng jiàn hòu lái tā fā jué yǒu yí gè nèi bù yǒu shā yǎn de yuán cái liào yě zuò chéng le chéng pǐn tā xiǎng zhè shì yí gè fèi pǐn yí dìng yào bǎ tā zhǎo chū lái bǎo zhèng chǎn pǐn de zhì liàng zhè ge fèi pǐn suī rán cóng wài biǎo miàn kàn bù chū lái dàn shì tā nèi bù yǒu kòng dòng bǐ bié de líng jiàn qīng yí dìng kě yǐ yòng tiān píng bǎ tā chēng chū lái wèi le jǐn kuài dì zhǎo dào fèi pǐn zhè ge cōng míng de gōng rén xiǎng le yí gè hěn qiǎo miào de bàn fǎ lián fá mǎ yě méi yòng chēng le jǐ cì jiù jiě jué le zhè ge wèn tí nǐ kàn tā zhì shǎo yào chēng jǐ cì",
+      "àn zhào yì bān de xiǎng fǎ zài tiān píng liǎng biān de pán zi lǐ gè fàng yí gè líng jiàn rú guǒ píng héng nà me méi yǒu fèi pǐn rú guǒ bù píng héng nà me bǐ jiào qīng de yí gè jiù shì fèi pǐn yīn cǐ chēng yī cì yí dìng néng jué dìng zài gè líng jiàn lǐ yǒu méi yǒu fèi pǐn dàn shì wǒ men zhǐ yào chēng yī cì yě kě yǐ jué dìng gè líng jiàn lǐ yǒu méi yǒu fèi pǐn yīn wèi rú guǒ zài gè líng jiàn lǐ yǒu yí gè shì fèi pǐn zhǐ yào rèn qǔ qí zhōng de liǎng gè fàng zài tiān píng de liǎng duān rú guǒ bù píng héng fèi pǐn dāng rán zhǎo dào le rú guǒ píng héng nà me lìng wài yí gè líng jiàn jiù shì fèi pǐn",
+      "rú guǒ zài gè líng jiàn lǐ yǒu yí gè shì fèi pǐn nǐ néng bù néng chēng cì jiù bǎ tā zhǎo chū lái ne kě yǐ de zhǐ yào xiān bǎ gè líng jiàn děng fēn chéng sān duī měi duī gè suí biàn qǔ qí zhōng de liǎng duī fēn bié fàng zài tiān píng liǎng duān chēng yī cì jiù kě yǐ què dìng fèi pǐn zài nǎ yī duī lǐ rán hòu bǎ yǒu fèi pǐn de zhè yī duī líng jiàn gēn jù shàng miàn jiǎng de fāng fǎ zài chēng yī cì jiù kě yǐ zhǎo dào fèi pǐn qǐ bù shì yī gòng zhǐ yào chēng cì jiù kě yǐ le ma",
+      "gēn jù tóng yàng de dào lǐ zhè ge gōng rén bǎ gè líng jiàn xiān děng fēn chéng sān duī měi duī gè qǔ qí zhōng de liǎng duī chēng yī cì jiù kě yǐ què dìng fèi pǐn zài nǎ yī duī lǐ zài bǎ zhè yī duī yòu děng fēn chéng sān duī měi duī gè qǔ qí zhōng liǎng duī zài chēng yī cì zhè yàng xià qù zǒng gòng zhǐ yào chēng cì jiù kě yǐ zài gè líng jiàn zhōng zhǎo chū fèi pǐn lái le",
+      "kěn dòng nǎo jīn de rén yí dìng huì xiǎng dào yuán lái děng yú gè lián chéng jī zhè lǐ de jiù shì dá shù nǐ bù fáng xiǎng xiǎng rú guǒ zài gè líng jiàn zhōng yǒu gè fèi pǐn zài gè líng jiàn zhōng yǒu gè fèi pǐn nà me zhì shǎo chēng jǐ cì cái néng bǎ tā zhǎo chū lái rú guǒ líng jiàn de gè shù bǐ duō bǐ shǎo yòu zěn yàng"
+    ]
+  }
+}

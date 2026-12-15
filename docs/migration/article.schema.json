@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editable ebook article v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "volume_id", "legacy_n", "title", "author", "blocks", "source", "provenance", "verification", "publication", "legacy_generated"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^.+:[0-9]{3,}$"},
+    "volume_id": {"type": "string", "minLength": 1},
+    "legacy_n": {"type": "integer", "minimum": 1},
+    "title": {"type": "string"},
+    "author": {"type": "string"},
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "kind", "text", "pdf_pages"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["paragraph", "heading", "caption", "equation", "table", "illustration"]},
+          "text": {"type": "string"},
+          "format": {"enum": ["plain", "latex"]},
+          "asset": {"type": "string", "minLength": 1},
+          "asset_sha256": {"$ref": "#/$defs/sha256"},
+          "pdf_pages": {"oneOf": [{"type": "null"}, {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1}}]}
+        }
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["pdf_path", "pdf_sha256", "printed_start", "printed_last", "legacy_end_exclusive", "pdf_offset", "mapping_status"],
+      "properties": {
+        "pdf_path": {"type": "string", "minLength": 1},
+        "pdf_sha256": {"$ref": "#/$defs/sha256"},
+        "printed_start": {"type": "integer", "minimum": 1},
+        "printed_last": {"type": "integer", "minimum": 1},
+        "legacy_end_exclusive": {"type": "integer", "minimum": 1},
+        "pdf_offset": {"type": "integer"},
+        "mapping_status": {"enum": ["unverified", "verified", "needs_review"]}
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["baseline_path", "published_path", "published_article_sha256", "original_keys"],
+      "properties": {
+        "baseline_path": {"type": "string", "minLength": 1},
+        "published_path": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "null"}]},
+        "published_article_sha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+        "origin": {"enum": ["published_import", "scan_transcription"]},
+        "original_keys": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}
+      }
+    },
+    "verification": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "record_ids"],
+      "properties": {
+        "status": {"enum": ["unverified", "in_progress", "verified", "needs_review"]},
+        "record_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "publication": {"type": "object"},
+    "legacy_generated": {"type": "object"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

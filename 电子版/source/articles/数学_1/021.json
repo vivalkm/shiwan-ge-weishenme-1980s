@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:021",
+  "volume_id": "数学_1",
+  "legacy_n": 21,
+  "title": "整数和偶数哪一种个数多？",
+  "author": "胶忠德",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "如果你要知道今天剧场里的观众和座位是不是一样多，你不必一个个人去数，只要扫视一下剧场立刻就能知道了。可不是吗？当你看到今天剧场满座，而且还有站着看戏的人，那么，可以断定观众比座位多；如果剧场里有空位子，那就是座位比观众多；只有在剧场满座而且没有站着的人时，观众才和座位一样多。我们不管剧场有多少座位，也不管有多少观众，只要剧场满座，那么，就可肯定每一个观众坐到一个座位；也就是说，座位和观众一个对一个地对应起来。因为一一对应的两组东西，它们的个数是一样的，所以我们说：这时观众和座位一样多。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "我们一定会回答：当然整数比偶数多。而且知道是多一倍。不是吗？如果从正整数1到100来算，整数有100个而偶数却只有50个啊！",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "且慢，我们不妨用那个一一对应的方法来比较一下。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "对每一个整数一5、一4、一3、-2、-1、0、1、2、3、4、5等等来看，每一个都可以在偶数里找到它的对应的数，一5可以找—10，-4可以找一8,1可以找2,100可以找200⋯总是可以找到的，那就是说，偶数决不比整数少。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "反过来，当然每一个偶数也可以找到它对应的整数，譬如一4找一2，1002找501等等，也总可以找到，整数也不会比偶数少。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "这岂不是整数与偶数一样多吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "奇怪！为什么会得出这样的结论呢？因为我们现在讲的整数和偶数，都有无限的个数。无限个数的两个集合中，就会出现我们在有限集合中完全不同的性质。我们要知道，这种用一一对应的方法来比较无限集合中的个数多少，是近代数学里的一个重要概念哩。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 49,
+    "printed_last": 51,
+    "legacy_end_exclusive": 51,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "65333474ae2d2b3779ac4fb6b51610d0f7cf8cbb5f878dacfd54c0e2766448ac",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 122,
+        "t": "为什么胶合板都是单数层，而不用双数层？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 125,
+        "t": "为什么日食和月食每閘一定时间后重复一次？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 35,
+        "t": "四季的时间都一样长吗？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "我们要知道，这种用一一对应的方法来比较无限集合中的个数多少，是近代数学里的一个重要概念哩。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 628,
+    "py": [
+      "rú guǒ nǐ yào zhī dào jīn tiān jù chǎng lǐ de guān zhòng hé zuò wèi shì bú shì yī yàng duō nǐ bù bì yí gè gè rén qù shù zhǐ yào sǎo shì yī xià jù chǎng lì kè jiù néng zhī dào le kě bú shì ma dāng nǐ kàn dào jīn tiān jù chǎng mǎn zuò ér qiě hái yǒu zhàn zhe kàn xì de rén nà me kě yǐ duàn dìng guān zhòng bǐ zuò wèi duō rú guǒ jù chǎng lǐ yǒu kòng wèi zi nà jiù shì zuò wèi bǐ guān zhòng duō zhǐ yǒu zài jù chǎng mǎn zuò ér qiě méi yǒu zhàn zhe de rén shí guān zhòng cái hé zuò wèi yī yàng duō wǒ men bù guǎn jù chǎng yǒu duō shǎo zuò wèi yě bù guǎn yǒu duō shǎo guān zhòng zhǐ yào jù chǎng mǎn zuò nà me jiù kě kěn dìng měi yí gè guān zhòng zuò dào yí gè zuò wèi yě jiù shì shuō zuò wèi hé guān zhòng yí gè duì yí gè dì duì yìng qǐ lái yīn wèi yī yī duì yìng de liǎng zǔ dōng xī tā men de gè shù shì yī yàng de suǒ yǐ wǒ men shuō zhè shí guān zhòng hé zuò wèi yī yàng duō",
+      "wǒ men yí dìng huì huí dá dāng rán zhěng shù bǐ ǒu shù duō ér qiě zhī dào shì duō yí bèi bú shì ma rú guǒ cóng zhèng zhěng shù dào lái suàn zhěng shù yǒu gè ér ǒu shù què zhǐ yǒu gè a",
+      "qiě màn wǒ men bù fáng yòng nà ge yī yī duì yìng de fāng fǎ lái bǐ jiào yī xià",
+      "duì měi yí gè zhěng shù yī yī yī děng děng lái kàn měi yí gè dōu kě yǐ zài ǒu shù lǐ zhǎo dào tā de duì yìng de shù yī kě yǐ zhǎo kě yǐ zhǎo yī kě yǐ zhǎo kě yǐ zhǎo zǒng shì kě yǐ zhǎo dào de nà jiù shì shuō ǒu shù jué bù bǐ zhěng shù shǎo",
+      "fǎn guò lái dāng rán měi yí gè ǒu shù yě kě yǐ zhǎo dào tā duì yìng de zhěng shù pì rú yī zhǎo yī zhǎo děng děng yě zǒng kě yǐ zhǎo dào zhěng shù yě bú huì bǐ ǒu shù shǎo",
+      "zhè qǐ bù shì zhěng shù yǔ ǒu shù yī yàng duō ma",
+      "qí guài wèi shén me huì dé chū zhè yàng de jié lùn ne yīn wèi wǒ men xiàn zài jiǎng de zhěng shù hé ǒu shù dōu yǒu wú xiàn de gè shù wú xiàn gè shù de liǎng gè jí hé zhōng jiù huì chū xiàn wǒ men zài yǒu xiàn jí hé zhōng wán quán bù tóng de xìng zhì wǒ men yào zhī dào zhè zhǒng yòng yī yī duì yìng de fāng fǎ lái bǐ jiào wú xiàn jí hé zhōng de gè shù duō shǎo shì jìn dài shù xué lǐ de yí gè zhòng yào gài niàn lī"
+    ]
+  }
+}

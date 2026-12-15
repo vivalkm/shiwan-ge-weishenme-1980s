@@ -1,0 +1,35 @@
+{
+  "id": "F002",
+  "status": "resolved",
+  "severity": "high",
+  "kind": "merged_articles_and_wrong_start_page",
+  "volume_id": "化学_1",
+  "pdf_pages": [
+    15,
+    16,
+    17
+  ],
+  "printed_pages": [
+    1,
+    2,
+    3
+  ],
+  "related_article_ids": [
+    "化学_1:001"
+  ],
+  "summary": "The imported first article starts at printed page 2 but contains text beginning on printed page 1. Its title combines the molecules/atoms article with the separate elementary-particles heading visible on printed page 2.",
+  "evidence_record_ids": [
+    "mapping-化学_1-initial",
+    "article-C5-P02-化学_1-001-d8e79aabb0",
+    "article-C5-P02-化学_1-136-5c5f38e5ce"
+  ],
+  "next_action": "C5 pilot: verify the two scanned article boundaries, repair page references and split sources without renumbering existing stable IDs.",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "recorded_at": "2026-12-15T08:09:20.076015+00:00",
+  "resolved_at": "2026-12-15T20:12:44.557800+00:00",
+  "resolved_article_ids": [
+    "化学_1:001",
+    "化学_1:136"
+  ],
+  "resolution": "Retained stable ID 化学_1:001 for molecules/atoms, corrected its start to printed page 1, and restored elementary particles as new stable ID 化学_1:136 on printed pages 2-4. Checked both texts, authors, the decimal value and all three diagrams."
+}

@@ -115,6 +115,26 @@ def audit(vol, preflight=False):
 
 
 def main():
+    import source_build as S
+    if S.enabled(APP):
+        ap = argparse.ArgumentParser(description='Editable-source validation; does not certify scan fidelity')
+        ap.add_argument('--vol', required=True)
+        ap.add_argument('--preflight', action='store_true')
+        args = ap.parse_args()
+        if args.vol not in B.pipeline_conf()['volumes']:
+            ap.error('Unknown volume')
+        if args.preflight:
+            import review
+            counts = review.status(APP)
+            if counts['mapping_verified_pages'] != counts['pdf_pages'] or counts['unknown']:
+                ap.exit(2, 'PDF mapping/coverage is incomplete; continue scan review. Sampled anchors do not verify every page.\n')
+            return
+        try:
+            S.run('check')
+        except (ValueError, OSError, KeyError) as exc:
+            ap.exit(1, f'{exc}\n')
+        print('Source/data consistency passed for the collection. Scan fidelity is unverified.')
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument('--vol', required=True)
     ap.add_argument('--preflight', action='store_true')

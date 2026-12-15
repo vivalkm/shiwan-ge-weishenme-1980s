@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:084",
+  "volume_id": "数学_1",
+  "legacy_n": 84,
+  "title": "为什么人影有时比人长，有时比人短？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "晚上，你离开路灯下走去的时候，如果注意一下自己的影子，会看到有趣的现象：影子越变越长了。在阳光下也是一样，你会发现，在不同时间里有时影子比人长，有时影子比人短。这是什么道理呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "人走路时，身子总是直立的。我们可以用一根垂线AB来表示人，用一条水平线X'X代表地面，S代表光源。从S发出的光线，绝大部分都能照射到地面上，只是在三角形ACB里的所有光线，被人体遮住了，在地面上就留下了影AC是被遮住的第一根光线，可以称为临界光线。临界光线和投射面之间的交角a，叫做投射角。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "人的长度AB是不会变的，可是当人走动的时候，或者当光源移动的时候，影子的长度BC就会变动。左上图表示人从A,B1处经过A,BzAgBa等位置而到A.B、处；右上图表示光源从Si处经过Sz、Sa等位置而到S处。仔细看一下这两幅图，可以相信当AB向左移的时候，影子BC是越来越长了；当AB不动，S向上移的时候，影子BC就越来越短了。不论4B走动也好，S移动也好，有一点是相同的，那就是：投射角α越大，影子BC越短；反过来，投射角a越小，影子就越长。可是，a和BC也不是成反比关系，因为α缩小一倍，BC并不是恰巧扩大一倍。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "原来，它们组成的三角关系，可以写成三角关系式这个关系式在测量上很有用处。如果有一座很高的大楼，要想知道它的高度，只要在影子很短的时候去量一下影子的长度，再去量一下投射角的大小，就可以根据这个关系式算出大楼的高度了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "现在，你可以很容易地回答：太阳升起后，人影子什么时候最短？是上午、中午还是下午？在路灯下面，是离路灯近的时候，还是离路灯远的时候，人的影子比较长？",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 225,
+    "printed_last": 227,
+    "legacy_end_exclusive": 227,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "63017183c31d7e3fe4a7ca6fbebd75b1075dc0b9b41020d029c9d3bb7760d603",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "light",
+      "math",
+      "motion"
+    ],
+    "core": [
+      "光的反射",
+      "色彩成因",
+      "视觉"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 86,
+        "t": "为什么有时候太阳和月亮会同时在天空出现？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 181,
+        "t": "为什么电视屏幕上有时候会出现重迭的影子？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 247,
+        "t": "为什么天空中有时会出现十分明亮星星？",
+        "c": "光与颜色",
+        "built": true
+      }
+    ],
+    "progress": [
+      "light",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "在阳光下也是一样，你会发现，在不同时间里有时影子比人长，有时影子比人短。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 671,
+    "py": [
+      "wǎn shàng nǐ lí kāi lù dēng xià zǒu qù de shí hòu rú guǒ zhù yì yī xià zì jǐ de yǐng zi huì kàn dào yǒu qù de xiàn xiàng yǐng zi yuè biàn yuè zhǎng le zài yáng guāng xià yě shì yī yàng nǐ huì fā xiàn zài bù tóng shí jiān lǐ yǒu shí yǐng zi bǐ rén zhǎng yǒu shí yǐng zi bǐ rén duǎn zhè shì shén me dào lǐ ne",
+      "rén zǒu lù shí shēn zi zǒng shì zhí lì de wǒ men kě yǐ yòng yī gēn chuí xiàn lái biǎo shì rén yòng yī tiáo shuǐ píng xiàn dài biǎo dì miàn dài biǎo guāng yuán cóng fā chū de guāng xiàn jué dà bù fèn dōu néng zhào shè dào dì miàn shàng zhǐ shì zài sān jiǎo xíng lǐ de suǒ yǒu guāng xiàn bèi rén tǐ zhē zhù le zài dì miàn shàng jiù liú xià le yǐng shì bèi zhē zhù de dì yī gēn guāng xiàn kě yǐ chēng wéi lín jiè guāng xiàn lín jiè guāng xiàn hé tóu shè miàn zhī jiān de jiāo jiǎo jiào zuò tóu shè jiǎo",
+      "rén de cháng dù shì bú huì biàn de kě shì dāng rén zǒu dòng de shí hòu huò zhě dāng guāng yuán yí dòng de shí hòu yǐng zi de cháng dù jiù huì biàn dòng zuǒ shàng tú biǎo shì rén cóng chù jīng guò děng wèi zhì ér dào chù yòu shàng tú biǎo shì guāng yuán cóng chù jīng guò děng wèi zhì ér dào chù zǐ xì kàn yī xià zhè liǎng fú tú kě yǐ xiāng xìn dāng xiàng zuǒ yí de shí hòu yǐng zi shì yuè lái yuè zhǎng le dāng bù dòng xiàng shàng yí de shí hòu yǐng zi jiù yuè lái yuè duǎn le bù lùn zǒu dòng yě hǎo yí dòng yě hǎo yǒu yì diǎn shì xiāng tóng de nà jiù shì tóu shè jiǎo yuè dà yǐng zi yuè duǎn fǎn guò lái tóu shè jiǎo yuè xiǎo yǐng zi jiù yuè zhǎng kě shì hé yě bú shì chéng fǎn bǐ guān xì yīn wèi suō xiǎo yí bèi bìng bú shì qià qiǎo kuò dà yí bèi",
+      "yuán lái tā men zǔ chéng de sān jiǎo guān xì kě yǐ xiě chéng sān jiǎo guān xì shì zhè ge guān xì shì zài cè liáng shàng hěn yǒu yòng chù rú guǒ yǒu yī zuò hěn gāo de dà lóu yào xiǎng zhī dào tā de gāo dù zhǐ yào zài yǐng zi hěn duǎn de shí hòu qù liàng yī xià yǐng zi de cháng dù zài qù liàng yī xià tóu shè jiǎo de dà xiǎo jiù kě yǐ gēn jù zhè ge guān xì shì suàn chū dà lóu de gāo dù le",
+      "xiàn zài nǐ kě yǐ hěn róng yì dì huí dá tài yáng shēng qǐ hòu rén yǐng zi shén me shí hòu zuì duǎn shì shàng wǔ zhōng wǔ hái shì xià wǔ zài lù dēng xià miàn shì lí lù dēng jìn de shí hòu hái shì lí lù dēng yuǎn de shí hòu rén de yǐng zi bǐ jiào zhǎng"
+    ]
+  }
+}

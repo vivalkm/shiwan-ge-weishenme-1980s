@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:055",
+  "volume_id": "数学_1",
+  "legacy_n": 55,
+  "title": "什么是“百鸡问题？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在公元5世纪，我国一部数学著作《张邱建算经》里，有一个著名数学问题：设公鸡每只价5元，母鸡每只价3元，小鸡3只价1元。今用100元钱买鸡100只，问买公鸡、母鸡、小鸡各多少只？在数学史上这类问题就叫做“百鸡问题”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "“百鸡问题”怎样解决呢？设买公鸡x只，买母鸡y只，买小鸡z只，那么，根据已知条件列方程，有：在代数里，我们学过了多元一次方程组的解法。但在那里方程的个数与未知数的个数是相同的，方程组通常只有唯一的一组解。而“百鸡问题”则不同，它所含的方程个数少于未知数的个数。象这种方程个数少于未知数个数的问题，叫做不定方程问题。因此，“百鸡问题”就是一个一次不定方程求整数解的问题。一般地说，不定方程有无穷多组解。《张邱建算经》没有记载“百鸡问题”的具体解法，只是给出了三组答案并且说：公鸡每增加4只，母鸡要减少7只，小鸡增加3只。我们来看一看这些结论是怎样得到的。或者在（3）式中，4y和100都是4的倍数，或者因此，7x也是4的倍数，也就是说，x必须是4的倍数。我们可以顺次设x=4,8,12，并且相应地求出y=18,11,12=78,81,84。因为根据题意，x、y、2必须是小于100的正整数，所以，不定方程尽管可以有无穷多组解，但在“百鸡问题”中只能取上述三种答案。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 137,
+    "printed_last": 139,
+    "legacy_end_exclusive": 139,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "0bd3e41a1750b0943049a89b5bd021f2e8cd09dfc1c8f9acfe0b9ca5057e6ef2",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 122,
+        "t": "为什么胶合板都是单数层，而不用双数层？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因此，“百鸡问题”就是一个一次不定方程求整数解的问题。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 538,
+    "py": [
+      "zài gōng yuán shì jì wǒ guó yī bù shù xué zhù zuò zhāng qiū jiàn suàn jīng lǐ yǒu yí gè zhù míng shù xué wèn tí shè gōng jī měi zhǐ jià yuán mǔ jī měi zhǐ jià yuán xiǎo jī zhǐ jià yuán jīn yòng yuán qián mǎi jī zhǐ wèn mǎi gōng jī mǔ jī xiǎo jī gè duō shǎo zhǐ zài shù xué shǐ shàng zhè lèi wèn tí jiù jiào zuò bǎi jī wèn tí",
+      "bǎi jī wèn tí zěn yàng jiě jué ne shè mǎi gōng jī zhǐ mǎi mǔ jī zhǐ mǎi xiǎo jī zhǐ nà me gēn jù yǐ zhī tiáo jiàn liè fāng chéng yǒu zài dài shù lǐ wǒ men xué guò le duō yuán yī cì fāng chéng zǔ de xiè fǎ dàn zài nà lǐ fāng chéng de gè shù yǔ wèi zhī shù de gè shù shì xiāng tóng de fāng chéng zǔ tōng cháng zhǐ yǒu wéi yī de yī zǔ jiě ér bǎi jī wèn tí zé bù tóng tā suǒ hán de fāng chéng gè shù shǎo yú wèi zhī shù de gè shù xiàng zhè zhǒng fāng chéng gè shù shǎo yú wèi zhī shù gè shù de wèn tí jiào zuò bù dìng fāng chéng wèn tí yīn cǐ bǎi jī wèn tí jiù shì yí gè yī cì bù dìng fāng chéng qiú zhěng shù jiě de wèn tí yì bān dì shuō bù dìng fāng chéng yǒu wú qióng duō zǔ jiě zhāng qiū jiàn suàn jīng méi yǒu jì zǎi bǎi jī wèn tí de jù tǐ xiè fǎ zhǐ shì gěi chū le sān zǔ dá àn bìng qiě shuō gōng jī měi zēng jiā zhǐ mǔ jī yào jiǎn shǎo zhǐ xiǎo jī zēng jiā zhǐ wǒ men lái kàn yī kàn zhè xiē jié lùn shì zěn yàng dé dào de huò zhě zài shì zhōng hé dōu shì de bèi shù huò zhě yīn cǐ yě shì de bèi shù yě jiù shì shuō bì xū shì de bèi shù wǒ men kě yǐ shùn cì shè bìng qiě xiāng yìng dì qiú chū yīn wèi gēn jù tí yì bì xū shì xiǎo yú de zhèng zhěng shù suǒ yǐ bù dìng fāng chéng jǐn guǎn kě yǐ yǒu wú qióng duō zǔ jiě dàn zài bǎi jī wèn tí zhōng zhǐ néng qǔ shàng shù sān zhǒng dá àn"
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:109",
+  "volume_id": "数学_1",
+  "legacy_n": 109,
+  "title": "为什么用矩阵能计算游览路线数目？",
+  "author": "表二",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "小明将跟着爸爸从北京到南方旅行。他们打算游览南京、苏州、上海、杭州等四个城市。这四个城市之间，除了有铁路相通之外，苏州到杭州之间有内河轮船相通，杭州到南京则辟有航空线。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "小明的爸爸选择了这样的旅行路线：先到上海办点事，然后坐火车到杭州，从杭州乘轮船到苏州，最后到南京。旅行社同志给他们送来一张联运票，这张票正是按上述路线预先印好了的。小明问爸爸，旅行社怎么预先就知道我们会走这样的路线。爸爸回答说，旅行社同志早就计算出各种游览路线的数目，每种游览路线预先都印好票子，需要时就能立即拿来出售。爸爸还说，各种各样的游览路线非常多，在数学上利用矩阵计算，就可以很快得出结果。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "那么，旅行社同志是怎样计算的呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "先考虑最简单情况。我们把从一个城市到相邻另一个城市（单程）称做一级路。例如从上海到苏州有一条一级路，但从上海到南京没有一级路（因为中间要经过苏州或杭州）。如果我们把各城市之间的一级路数目用表格形式列出来，就是表一。表中第一行有四个数0,1,0,1，分别表示南京到苏州、杭州有一条一级路，到上海没有一级路。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "A（南京）B（苏州）C（上海）D（杭州）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "A（南京）0B（苏州）1C（上海）0D（杭州）1一级路比较单纯，一看就知道。把表一的各个数字排起来，成为四行四列方阵工。这种排成方形（或矩形）的数字阵称为矩阵，横的叫行，竖的称为列。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "现在考虑二级路。我们把连续走两段一级路称为二级路。例如从上海到南京有两条二级路：上海——苏州-—南京，上海——杭州——南京。上海到苏州有一条二级路：上海——杭州——苏州。特别是上海到上海也有两条二级路：上海—杭州——上海，上海——苏州—一上海。也就是说从一城市到相邻城市一来一回应算二级路。二级路总共有多少条？我们不妨再用观察法，把四城市之间的所有二级路都找出来，列成表二。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "列表二就比列表一吃力了，弄不好还会漏算一条。如果城市数多，问题更复杂。假使我们要考虑三级路、四级路（即连续旅行三或四段一级路所成的路线），凭观察法会越来越困难。在数学上解决这个问题的办法，是引进矩阵的乘法。那时只要把一级路矩阵T」自乘，就得到Ta:TyT=T2=Tz。那么，究竟什么是矩阵相乘呢。为了简单起见，我们先讲两行两列的矩阵乘法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "设有两个矩阵A和B我们把A.B定义为具体作法是：把A的第一行（Q11，Q.12）和B的第一列（6g6z1）中两个数先分别相乘再加起来，作为乘积矩阵C的Czt把A的第一行和B的第二列中两个数分别相乘再加起来作为Cr2，依次类推，得到Cz1和Cz，它们分别处于矩阵的四个角。下面是一个具体数字的例子。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "设4=（2g），B=（12），则现在再回到四行四列的矩阵上来。位于矩阵第：行第j列处的元素记为Cuj。我们有如下的乘法定义和两行两列矩阵的乘法一样。其中，Ci=a16+az6z1+asbs1+016643G12=011612+018622+a13632+a16423…依次类推，反正总是A的第：行和B的第j列各数字分别相乘然后相加构成Cu。这样就把矩阵的乘法定义好了。现在我们把两个一级路矩阵相乘这是因为T的第一行和T」的第一列相乘是0x0+1x1+0x0+1x1=2，第一行乘第二列得0x1+1x0+0x1+1x1=1，⋯，第二行乘第二列是1x1+0x0+1x1+1x1=3，依此类推，得到的Ti•Ti恰巧是我们计算过的表二和Ize现在让我们来计算三级路矩阵它说明从南京到南京的三级路有两条：南京——杭州——苏州——南京，以及南京——苏州——杭州——南京。而上海到南京的三级路也有两条：（1）上海——杭州-—苏州——南京，（2）上海——苏州——杭州——南京。从上海到杭州则有五条：（1）上海——苏州——南京——杭州，（2）上海——杭州——苏州——杭州，（3）上海——杭州-—南京-—杭州，（4）上海——苏州——上海——杭州，（5）上海—杭州——上海—杭州。三级路线数目又比二级路线多得多了，但用矩阵乘法很快可以算出。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "矩阵是数学中十分有用的计算工具。计算游览路线的数目只是其中很小的应用。但仅从这个例子中可以看到，它能有效地帮助我们进行计算。如果有电子计算机帮助，当游览点多，路的级数高，靠观察简直无法算得清时，矩阵计算可以大大减轻人们的劳动。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "细心的读者可能注意到我们的路线矩阵从左上角到右下角的对角线都是对称即Cj=Cji。这是因为后从上海到南京和从南京到上海的路线数目一样的缘故。可是，路线的情况可以各种各样，如何求前页下面两个交通图的路线矩阵？你不妨试试看。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 279,
+    "printed_last": 284,
+    "legacy_end_exclusive": 284,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "d1fcdb1f219e9aca0c141806b2b4e7e3a7db2082c736ecb2109cf3e9f81b0282",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "info"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 122,
+        "t": "为什么胶合板都是单数层，而不用双数层？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 167,
+        "t": "为什么袋鼠只分布在少数地区？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "info"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这是因为后从上海到南京和从南京到上海的路线数目一样的缘故。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1848,
+    "py": [
+      "xiǎo míng jiāng gēn zhe bà bà cóng běi jīng dào nán fāng lǚ xíng tā men dǎ suàn yóu lǎn nán jīng sū zhōu shàng hǎi háng zhōu děng sì gè chéng shì zhè sì gè chéng shì zhī jiān chú le yǒu tiě lù xiāng tōng zhī wài sū zhōu dào háng zhōu zhī jiān yǒu nèi hé lún chuán xiāng tōng háng zhōu dào nán jīng zé pì yǒu háng kōng xiàn",
+      "xiǎo míng de bà bà xuǎn zé le zhè yàng de lǚ xíng lù xiàn xiān dào shàng hǎi bàn diǎn shì rán hòu zuò huǒ chē dào háng zhōu cóng háng zhōu chéng lún chuán dào sū zhōu zuì hòu dào nán jīng lǚ xíng shè tóng zhì gěi tā men sòng lái yī zhāng lián yùn piào zhè zhāng piào zhèng shì àn shàng shù lù xiàn yù xiān yìn hǎo le de xiǎo míng wèn bà bà lǚ xíng shè zěn me yù xiān jiù zhī dào wǒ men huì zǒu zhè yàng de lù xiàn bà bà huí dá shuō lǚ xíng shè tóng zhì zǎo jiù jì suàn chū gè zhǒng yóu lǎn lù xiàn de shù mù měi zhǒng yóu lǎn lù xiàn yù xiān dōu yìn hǎo piào zi xū yào shí jiù néng lì jí ná lái chū shòu bà bà hái shuō gè zhǒng gè yàng de yóu lǎn lù xiàn fēi cháng duō zài shù xué shàng lì yòng jǔ zhèn jì suàn jiù kě yǐ hěn kuài dé chū jié guǒ",
+      "nà me lǚ xíng shè tóng zhì shì zěn yàng jì suàn de ne",
+      "xiān kǎo lǜ zuì jiǎn dān qíng kuàng wǒ men bǎ cóng yí gè chéng shì dào xiāng lín lìng yí gè chéng shì dān chéng chēng zuò yī jí lù lì rú cóng shàng hǎi dào sū zhōu yǒu yī tiáo yī jí lù dàn cóng shàng hǎi dào nán jīng méi yǒu yī jí lù yīn wèi zhōng jiān yào jīng guò sū zhōu huò háng zhōu rú guǒ wǒ men bǎ gè chéng shì zhī jiān de yī jí lù shù mù yòng biǎo gé xíng shì liè chū lái jiù shì biǎo yī biǎo zhōng dì yī xíng yǒu sì gè shù fēn bié biǎo shì nán jīng dào sū zhōu háng zhōu yǒu yī tiáo yī jí lù dào shàng hǎi méi yǒu yī jí lù",
+      "nán jīng sū zhōu shàng hǎi háng zhōu",
+      "nán jīng sū zhōu shàng hǎi háng zhōu yī jí lù bǐ jiào dān chún yī kàn jiù zhī dào bǎ biǎo yī de gè gè shù zì pái qǐ lái chéng wéi sì xíng sì liè fāng zhèn gōng zhè zhǒng pái chéng fāng xíng huò jǔ xíng de shù zì zhèn chēng wéi jǔ zhèn héng de jiào xíng shù de chēng wéi liè",
+      "xiàn zài kǎo lǜ èr jí lù wǒ men bǎ lián xù zǒu liǎng duàn yī jí lù chēng wéi èr jí lù lì rú cóng shàng hǎi dào nán jīng yǒu liǎng tiáo èr jí lù shàng hǎi sū zhōu nán jīng shàng hǎi háng zhōu nán jīng shàng hǎi dào sū zhōu yǒu yī tiáo èr jí lù shàng hǎi háng zhōu sū zhōu tè bié shì shàng hǎi dào shàng hǎi yě yǒu liǎng tiáo èr jí lù shàng hǎi háng zhōu shàng hǎi shàng hǎi sū zhōu yī shàng hǎi yě jiù shì shuō cóng yī chéng shì dào xiāng lín chéng shì yī lái yī huí yìng suàn èr jí lù èr jí lù zǒng gòng yǒu duō shǎo tiáo wǒ men bù fáng zài yòng guān chá fǎ bǎ sì chéng shì zhī jiān de suǒ yǒu èr jí lù dōu zhǎo chū lái liè chéng biǎo èr",
+      "liè biǎo èr jiù bǐ liè biǎo yī chī lì le nòng bù hǎo hái huì lòu suàn yī tiáo rú guǒ chéng shì shù duō wèn tí gèng fù zá jiǎ shǐ wǒ men yào kǎo lǜ sān jí lù sì jí lù jí lián xù lǚ xíng sān huò sì duàn yī jí lù suǒ chéng de lù xiàn píng guān chá fǎ huì yuè lái yuè kùn nán zài shù xué shàng jiě jué zhè ge wèn tí de bàn fǎ shì yǐn jìn jǔ zhèn de chéng fǎ nà shí zhǐ yào bǎ yī jí lù jǔ zhèn zì chéng jiù dé dào nà me jiū jìng shén me shì jǔ zhèn xiāng chéng ne wèi le jiǎn dān qǐ jiàn wǒ men xiān jiǎng liǎng xíng liǎng liè de jǔ zhèn chéng fǎ",
+      "shè yǒu liǎng gè jǔ zhèn hé wǒ men bǎ dìng yì wèi jù tǐ zuò fǎ shì bǎ de dì yī xíng hé de dì yī liè zhōng liǎng gè shù xiān fēn bié xiāng chéng zài jiā qǐ lái zuò wéi chéng jī jǔ zhèn de bǎ de dì yī xíng hé de dì èr liè zhōng liǎng gè shù fēn bié xiāng chéng zài jiā qǐ lái zuò wéi yī cì lèi tuī dé dào hé tā men fēn bié chǔ yú jǔ zhèn de sì gè jiǎo xià miàn shì yí gè jù tǐ shù zì de lì zi",
+      "shè zé xiàn zài zài huí dào sì xíng sì liè de jǔ zhèn shàng lái wèi yú jǔ zhèn dì xíng dì liè chù de yuán sù jì wèi wǒ men yǒu rú xià de chéng fǎ dìng yì hé liǎng xíng liǎng liè jǔ zhèn de chéng fǎ yī yàng qí zhōng yī cì lèi tuī fǎn zhèng zǒng shì de dì xíng hé de dì liè gè shù zì fēn bié xiāng chéng rán hòu xiāng jiā gòu chéng zhè yàng jiù bǎ jǔ zhèn de chéng fǎ dìng yì hǎo le xiàn zài wǒ men bǎ liǎng gè yī jí lù jǔ zhèn xiāng chéng zhè shì yīn wèi de dì yī xíng hé de dì yī liè xiāng chéng shì dì yī xíng chéng dì èr liè dé dì èr xíng chéng dì èr liè shì yī cǐ lèi tuī dé dào de qià qiǎo shì wǒ men jì suàn guò de biǎo èr hé xiàn zài ràng wǒ men lái jì suàn sān jí lù jǔ zhèn tā shuō míng cóng nán jīng dào nán jīng de sān jí lù yǒu liǎng tiáo nán jīng háng zhōu sū zhōu nán jīng yǐ jí nán jīng sū zhōu háng zhōu nán jīng ér shàng hǎi dào nán jīng de sān jí lù yě yǒu liǎng tiáo shàng hǎi háng zhōu sū zhōu nán jīng shàng hǎi sū zhōu háng zhōu nán jīng cóng shàng hǎi dào háng zhōu zé yǒu wǔ tiáo shàng hǎi sū zhōu nán jīng háng zhōu shàng hǎi háng zhōu sū zhōu háng zhōu shàng hǎi háng zhōu nán jīng háng zhōu shàng hǎi sū zhōu shàng hǎi háng zhōu shàng hǎi háng zhōu shàng hǎi háng zhōu sān jí lù xiàn shù mù yòu bǐ èr jí lù xiàn duō dé duō le dàn yòng jǔ zhèn chéng fǎ hěn kuài kě yǐ suàn chū",
+      "jǔ zhèn shì shù xué zhōng shí fēn yǒu yòng de jì suàn gōng jù jì suàn yóu lǎn lù xiàn de shù mù zhǐ shì qí zhōng hěn xiǎo de yìng yòng dàn jǐn cóng zhè ge lì zi zhōng kě yǐ kàn dào tā néng yǒu xiào dì bāng zhù wǒ men jìn xíng jì suàn rú guǒ yǒu diàn zi jì suàn jī bāng zhù dāng yóu lǎn diǎn duō lù de jí shù gāo kào guān chá jiǎn zhí wú fǎ suàn dé qīng shí jǔ zhèn jì suàn kě yǐ dà dà jiǎn qīng rén men de láo dòng",
+      "xì xīn de dú zhě kě néng zhù yì dào wǒ men de lù xiàn jǔ zhèn cóng zuǒ shàng jiǎo dào yòu xià jiǎo de duì jiǎo xiàn dōu shì duì chèn jí zhè shì yīn wèi hòu cóng shàng hǎi dào nán jīng hé cóng nán jīng dào shàng hǎi de lù xiàn shù mù yī yàng de yuán gù kě shì lù xiàn de qíng kuàng kě yǐ gè zhǒng gè yàng rú hé qiú qián yè xià miàn liǎng gè jiāo tōng tú de lù xiàn jǔ zhèn nǐ bù fáng shì shì kàn"
+    ]
+  }
+}

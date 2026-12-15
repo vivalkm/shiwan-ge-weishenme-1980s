@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:121",
+  "volume_id": "物理_2",
+  "legacy_n": 121,
+  "title": "电子计算机为什么算得非常快？",
+  "author": "张柏泉",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "1946年世界上出现了第一台电子计算机，到今天已有三十多年，在这不长的时间里，有了飞跃发展。现在电子计算机的运算速度，每秒钟已达到几十万次、几百万次、几千万次，甚至上亿次。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "为什么电子计算机算得这样快呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "因为电子计算机中的运算器、控制器都是由双稳态电路和各种“门”电路组成的；也就是说，它们是利用电的高速传递特性来进行计算的。我们知道，电的传递速度是每秒钟30万公里，这个速度是非常预前、如果我们叫双稳态电路变化一个状态（或者码一个“］“通过一个脉冲），所需时间只有几百万分之一秒，甚至几亿分之一秒，实际上，目前电子计算机所用的元件早已达到这一速度，甚至更快。所以，电子计算机的运算速度是非常之快的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "其次，电子计算机的运算是非常简单的。不论多么复杂的问题，只要由人事先设计好计算程序，把计算程序连同原始数据送给计算机，它就能按照人工编制的程序，一步接一步地自动对原始数据进行运算。它每次的运算都很简单。如做加法，只需做1+1,1+0,0+1,0+0，总共只有这四种情况（减法、乘法、除法也是如此）。这样简单计算，小学生也能很快地算出来。由于计算简单，运算也可以做得很简单；也就是说，所需要的双稳态电路、“门”电路比较少，计算时电子所走的路也较少，这就使运算速度加快了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "还有，当计算开始后，所有计算过程全是自动化，这也是它算得快的原因之一。目前，那些每秒钟能运算几千万次、上亿次的电子计算机，实际上不是一台计算机所达到的，往往是由几台、几十台、甚至几百台计算机联合组成、同时计算的，因此，它的速度也就很快很快了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "从电子计算机所用元件来看，一般可以分为四大类：一、电子管电子计算机，这是它第一代，目前正陆续被淘汰中；二、晶体管电子计算机，是它的第二代；三、集成电路电子计算机，是第三代；四、大规模集成电路电子计算机，是第四代。由于一代比一代的体积小，电路之间的连线也就更短，所以它们的运算速度一代比一代快了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "事实上，电子计算机的运算速度还远远没有达到电子运动的速度。这是因为在具体电子电路中，还有电阻、电容、电子管、晶体管等元件，当电子通过这些元件时，要花费一定的时间。另外，一般存贮器的速度都比较慢，因而提供运算的数据、指令，就要花掉较多的时间。还有输入、输出的设备多利用机械设备，这也使速度降低了。因此，要提高电子计算机的实际计算速度，不仅要从运算元件着手，还需要提高记忆元件、输入设备和输出设备的速度。（王诗刚）",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 211,
+    "printed_last": 213,
+    "legacy_end_exclusive": 213,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "9b6ee98fc47da2e55f4a22019982f0ece188e5a9042d96c9477eda9ae2c1e7c1",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "info",
+      "tech",
+      "math"
+    ],
+    "core": [
+      "计算",
+      "算法",
+      "智能"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 306,
+        "t": "为什么电子计算机要用二进位制？",
+        "c": "信息与智能",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 240,
+        "t": "为什么天气预报也要使用电子计算机？",
+        "c": "信息与智能",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 314,
+        "t": "十进位制与二进位制是怎样换算的。为什么电子计算机要把数表示为二进制浮点数？",
+        "c": "信息与智能",
+        "built": true
+      }
+    ],
+    "progress": [
+      "info",
+      "tech"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因为电子计算机中的运算器、控制器都是由双稳态电路和各种“门”电路组成的。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1006,
+    "py": [
+      "nián shì jiè shàng chū xiàn le dì yī tái diàn zi jì suàn jī dào jīn tiān yǐ yǒu sān shí duō nián zài zhè bù zhǎng de shí jiān lǐ yǒu le fēi yuè fā zhǎn xiàn zài diàn zi jì suàn jī de yùn suàn sù dù měi miǎo zhōng yǐ dá dào jǐ shí wàn cì jǐ bǎi wàn cì jǐ qiān wàn cì shèn zhì shàng yì cì",
+      "wèi shén me diàn zi jì suàn jī suàn dé zhè yàng kuài ne",
+      "yīn wèi diàn zi jì suàn jī zhōng de yùn suàn qì kòng zhì qì dōu shì yóu shuāng wěn tài diàn lù hé gè zhǒng mén diàn lù zǔ chéng de yě jiù shì shuō tā men shì lì yòng diàn de gāo sù chuán dì tè xìng lái jìn xíng jì suàn de wǒ men zhī dào diàn de chuán dì sù dù shì měi miǎo zhōng wàn gōng lǐ zhè ge sù dù shì fēi cháng yù qián rú guǒ wǒ men jiào shuāng wěn tài diàn lù biàn huà yí gè zhuàng tài huò zhě mǎ yí gè tōng guò yí gè mài chōng suǒ xū shí jiān zhǐ yǒu jǐ bǎi wàn fēn zhī yī miǎo shèn zhì jǐ yì fēn zhī yī miǎo shí jì shàng mù qián diàn zi jì suàn jī suǒ yòng de yuán jiàn zǎo yǐ dá dào zhè yī sù dù shèn zhì gèng kuài suǒ yǐ diàn zi jì suàn jī de yùn suàn sù dù shì fēi cháng zhī kuài de",
+      "qí cì diàn zi jì suàn jī de yùn suàn shì fēi cháng jiǎn dān de bù lùn duō me fù zá de wèn tí zhǐ yào yóu rén shì xiān shè jì hǎo jì suàn chéng xù bǎ jì suàn chéng xù lián tóng yuán shǐ shù jù sòng gěi jì suàn jī tā jiù néng àn zhào rén gōng biān zhì de chéng xù yī bù jiē yī bù dì zì dòng duì yuán shǐ shù jù jìn xíng yùn suàn tā měi cì de yùn suàn dōu hěn jiǎn dān rú zuò jiā fǎ zhǐ xū zuò zǒng gòng zhǐ yǒu zhè sì zhǒng qíng kuàng jiǎn fǎ chéng fǎ chú fǎ yě shì rú cǐ zhè yàng jiǎn dān jì suàn xiǎo xué shēng yě néng hěn kuài dì suàn chū lái yóu yú jì suàn jiǎn dān yùn suàn yě kě yǐ zuò dé hěn jiǎn dān yě jiù shì shuō suǒ xū yào de shuāng wěn tài diàn lù mén diàn lù bǐ jiào shǎo jì suàn shí diàn zi suǒ zǒu de lù yě jiào shǎo zhè jiù shǐ yùn suàn sù dù jiā kuài le",
+      "hái yǒu dāng jì suàn kāi shǐ hòu suǒ yǒu jì suàn guò chéng quán shì zì dòng huà zhè yě shì tā suàn dé kuài de yuán yīn zhī yī mù qián nà xiē měi miǎo zhōng néng yùn suàn jǐ qiān wàn cì shàng yì cì de diàn zi jì suàn jī shí jì shàng bú shì yī tái jì suàn jī suǒ dá dào de wǎng wǎng shì yóu jǐ tái jǐ shí tái shèn zhì jǐ bǎi tái jì suàn jī lián hé zǔ chéng tóng shí jì suàn de yīn cǐ tā de sù dù yě jiù hěn kuài hěn kuài le",
+      "cóng diàn zi jì suàn jī suǒ yòng yuán jiàn lái kàn yì bān kě yǐ fēn wéi sì dà lèi yī diàn zi guǎn diàn zi jì suàn jī zhè shì tā dì yí dài mù qián zhèng lù xù bèi táo tài zhōng èr jīng tǐ guǎn diàn zi jì suàn jī shì tā de dì èr dài sān jí chéng diàn lù diàn zi jì suàn jī shì dì sān dài sì dà guī mó jí chéng diàn lù diàn zi jì suàn jī shì dì sì dài yóu yú yí dài bǐ yí dài de tǐ jī xiǎo diàn lù zhī jiān de lián xiàn yě jiù gèng duǎn suǒ yǐ tā men de yùn suàn sù dù yí dài bǐ yí dài kuài le",
+      "shì shí shàng diàn zi jì suàn jī de yùn suàn sù dù hái yuǎn yuǎn méi yǒu dá dào diàn zi yùn dòng de sù dù zhè shì yīn wèi zài jù tǐ diàn zi diàn lù zhōng hái yǒu diàn zǔ diàn róng diàn zi guǎn jīng tǐ guǎn děng yuán jiàn dāng diàn zi tōng guò zhè xiē yuán jiàn shí yào huā fèi yí dìng de shí jiān lìng wài yì bān cún zhù qì de sù dù dōu bǐ jiào màn yīn ér tí gōng yùn suàn de shù jù zhǐ lìng jiù yào huā diào jiào duō de shí jiān hái yǒu shū rù shū chū de shè bèi duō lì yòng jī xiè shè bèi zhè yě shǐ sù dù jiàng dī le yīn cǐ yào tí gāo diàn zi jì suàn jī de shí jì jì suàn sù dù bù jǐn yào cóng yùn suàn yuán jiàn zhuó shǒu hái xū yào tí gāo jì yì yuán jiàn shū rù shè bèi hé shū chū shè bèi de sù dù wáng shī gāng"
+    ]
+  }
+}

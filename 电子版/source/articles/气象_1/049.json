@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:049",
+  "volume_id": "气象_1",
+  "legacy_n": 49,
+  "title": "为什么一天中最高温度出现在下午而最低温度出现在日出前？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "我们都有经验，在夏天晴朗的日子里，最热的时候不在中午，而是在中午后的几小时内。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "中午太阳对地面的照射，不是最接近直射吗？为什么最热的时候不是在中午呢？粗粗一想，似乎讲不通道理。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "天气的冷热，主要决定于空气温度高低。影响空气温度的主要因素，是由太阳辐射强度所决定的，但是，太阳光热并不是直接使气温升高的主要原因，因为空气中的各种气体直接吸收阳光的热能总共只有14%左右，有43%左右被地面吸收了。当地面吸收了太阳辐射热量后，再通过辐射、对流、乱流等形式向空气中传导出去，这种向上输送热量的结果，是使气温增高的主要原因。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "因此，地面温度的升高，主要是吸收太阳辐射能量的结果。太阳光照射到地面上，晒热了地面，地面吸收的热再放出去烘热空气，空气温度是间接从地面得到的。所以地面受热以后，还需要一段时间，才能使气温升高。虽然夏天的中午，太阳光照射地面最接近直射，地面和空气受热最强，但在中午以后，地面放出热量，仍是少于太阳所供应热量，所以地面温度仍能继续升高。一直等到地面放出的热量等于太阳所供应的热量时，地面温度才能升到最高；而近地面气温的升高，必须由地面放出的热量得到，这一切都需要时间，因此夏天最热的时候不是正午，而是午后二三点钟的时候。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "同样道理，太阳下山后，空气和地面都同时失去了太阳光热的供应，因此开始不断地散失热量，气温也就不断降低，到第二天清晨，这时地面温度下降到最低值。日出以后开始，地面直接吸收太阳热量而使温度逐渐增高。所以一般在日出前空气温度最低。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 103,
+    "printed_last": 105,
+    "legacy_end_exclusive": 105,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "7a4cd71aae82107b0a700e9b8f8baf9bb18c3cbd55eb10fa84399d73a992c384",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "heat",
+      "gas",
+      "light"
+    ],
+    "core": [
+      "热传递",
+      "物态变化",
+      "燃烧"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 15,
+        "t": "为什么有温度计里装酒精，有的装水银？",
+        "c": "热与温度",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》地学_1",
+        "p": 223,
+        "t": "地球上为什么会出现冰期，今后还会有吗？",
+        "c": "热与温度",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 22,
+        "t": "为什么水烧到沸点，温度就不会再升高了？",
+        "c": "热与温度",
+        "built": true
+      }
+    ],
+    "progress": [
+      "heat",
+      "gas"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因此，地面温度的升高，主要是吸收太阳辐射能量的结果。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 626,
+    "py": [
+      "wǒ men dōu yǒu jīng yàn zài xià tiān qíng lǎng de rì zi lǐ zuì rè de shí hòu bù zài zhōng wǔ ér shì zài zhōng wǔ hòu de jǐ xiǎo shí nèi",
+      "zhōng wǔ tài yáng duì dì miàn de zhào shè bú shì zuì jiē jìn zhí shè ma wèi shén me zuì rè de shí hòu bú shì zài zhōng wǔ ne cū cū yī xiǎng sì hū jiǎng bù tōng dào lǐ",
+      "tiān qì de lěng rè zhǔ yào jué dìng yú kōng qì wēn dù gāo dī yǐng xiǎng kōng qì wēn dù de zhǔ yào yīn sù shì yóu tài yáng fú shè qiáng dù suǒ jué dìng de dàn shì tài yáng guāng rè bìng bú shì zhí jiē shǐ qì wēn shēng gāo de zhǔ yào yuán yīn yīn wèi kōng qì zhōng de gè zhǒng qì tǐ zhí jiē xī shōu yáng guāng de rè néng zǒng gòng zhǐ yǒu zuǒ yòu yǒu zuǒ yòu bèi dì miàn xī shōu le dāng dì miàn xī shōu le tài yáng fú shè rè liàng hòu zài tōng guò fú shè duì liú luàn liú děng xíng shì xiàng kōng qì zhōng chuán dǎo chū qù zhè zhǒng xiàng shàng shū sòng rè liàng de jié guǒ shì shǐ qì wēn zēng gāo de zhǔ yào yuán yīn",
+      "yīn cǐ dì miàn wēn dù de shēng gāo zhǔ yào shì xī shōu tài yáng fú shè néng liàng de jié guǒ tài yáng guāng zhào shè dào dì miàn shàng shài rè le dì miàn dì miàn xī shōu de rè zài fàng chū qù hōng rè kōng qì kōng qì wēn dù shì jiàn jiē cóng dì miàn dé dào de suǒ yǐ dì miàn shòu rè yǐ hòu hái xū yào yī duàn shí jiān cái néng shǐ qì wēn shēng gāo suī rán xià tiān de zhōng wǔ tài yáng guāng zhào shè dì miàn zuì jiē jìn zhí shè dì miàn hé kōng qì shòu rè zuì qiáng dàn zài zhōng wǔ yǐ hòu dì miàn fàng chū rè liàng réng shì shǎo yú tài yáng suǒ gōng yìng rè liàng suǒ yǐ dì miàn wēn dù réng néng jì xù shēng gāo yì zhí děng dào dì miàn fàng chū de rè liàng děng yú tài yáng suǒ gōng yìng de rè liàng shí dì miàn wēn dù cái néng shēng dào zuì gāo ér jìn dì miàn qì wēn de shēng gāo bì xū yóu dì miàn fàng chū de rè liàng dé dào zhè yī qiè dōu xū yào shí jiān yīn cǐ xià tiān zuì rè de shí hòu bú shì zhèng wǔ ér shì wǔ hòu èr sān diǎn zhōng de shí hòu",
+      "tóng yàng dào lǐ tài yáng xià shān hòu kōng qì hé dì miàn dōu tóng shí shī qù le tài yáng guāng rè de gōng yìng yīn cǐ kāi shǐ bù duàn dì sàn shī rè liàng qì wēn yě jiù bù duàn jiàng dī dào dì èr tiān qīng chén zhè shí dì miàn wēn dù xià jiàng dào zuì dī zhí rì chū yǐ hòu kāi shǐ dì miàn zhí jiē xī shōu tài yáng rè liàng ér shǐ wēn dù zhú jiàn zēng gāo suǒ yǐ yì bān zài rì chū qián kōng qì wēn dù zuì dī"
+    ]
+  }
+}

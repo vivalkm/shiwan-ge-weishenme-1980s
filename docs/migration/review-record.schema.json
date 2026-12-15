@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Durable scan review record v1",
+  "oneOf": [
+    {"$ref": "#/$defs/mapping"},
+    {"$ref": "#/$defs/article"}
+  ],
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "mapping": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "id", "kind", "volume_id", "pdf_sha256", "reviewer", "reviewed_at", "method", "observations", "images"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "id": {"type": "string", "minLength": 1},
+        "kind": {"const": "page_mapping"},
+        "volume_id": {"type": "string", "minLength": 1},
+        "pdf_sha256": {"$ref": "#/$defs/hash"},
+        "reviewer": {"type": "string", "minLength": 1},
+        "reviewed_at": {"type": "string", "minLength": 1},
+        "method": {"type": "string", "minLength": 1},
+        "observations": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["pdf_page", "printed_page", "classification", "inclusion", "note"],
+            "properties": {
+              "pdf_page": {"type": "integer", "minimum": 1},
+              "printed_page": {"oneOf": [{"type": "null"}, {"type": "integer", "minimum": 1}]},
+              "classification": {"enum": ["body", "front_matter", "blank", "back_matter", "unknown"]},
+              "inclusion": {"enum": ["included", "excluded", "unknown"]},
+              "note": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "images": {"$ref": "#/$defs/images"}
+      }
+    },
+    "article": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "id", "kind", "article_id", "volume_id", "pdf_sha256", "content_sha256", "result", "reviewer", "reviewed_at", "method", "pdf_pages", "checks", "changes", "unresolved", "evidence", "images"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "id": {"type": "string", "minLength": 1},
+        "kind": {"const": "article_transcription"},
+        "article_id": {"type": "string", "minLength": 1},
+        "volume_id": {"type": "string", "minLength": 1},
+        "pdf_sha256": {"$ref": "#/$defs/hash"},
+        "content_sha256": {"$ref": "#/$defs/hash"},
+        "result": {"enum": ["draft", "verified", "needs_review"]},
+        "reviewer": {"type": "string"},
+        "reviewed_at": {"type": "string"},
+        "method": {"type": "string"},
+        "pdf_pages": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1}},
+        "checks": {
+          "type": "object", "additionalProperties": false,
+          "required": ["title_author", "body", "formulas_tables", "figures_captions", "omissions_duplicates", "article_boundaries"],
+          "properties": {
+            "title_author": {"type": "boolean"}, "body": {"type": "boolean"},
+            "formulas_tables": {"type": "boolean"}, "figures_captions": {"type": "boolean"},
+            "omissions_duplicates": {"type": "boolean"}, "article_boundaries": {"type": "boolean"}
+          }
+        },
+        "changes": {
+          "type": "array", "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["target", "before", "after", "why"],
+            "properties": {
+              "target": {"type": "string", "minLength": 1},
+              "before": {"type": "string"}, "after": {"type": "string"},
+              "why": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "unresolved": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "evidence": {
+          "type": "array", "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["pdf_page", "view", "note"],
+            "properties": {
+              "pdf_page": {"type": "integer", "minimum": 1},
+              "view": {"const": "full_page"},
+              "note": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "images": {"$ref": "#/$defs/images"}
+      }
+    },
+    "images": {
+      "type": "array", "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["path", "sha256", "pdf_pages"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"$ref": "#/$defs/hash"},
+          "pdf_pages": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1}}
+        }
+      }
+    }
+  }
+}

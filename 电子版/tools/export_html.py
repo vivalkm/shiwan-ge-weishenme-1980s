@@ -5,12 +5,14 @@
 由 tools/swhy.py export 调用；文件完全由数据生成，可随时重建。
 """
 import json, re, shutil, sys
+from types import SimpleNamespace
+import body_blocks
 from pathlib import Path
 
 APP = Path(__file__).resolve().parents[1]
 OUT = APP / 'export'
 sys.path.insert(0, str(APP / 'tools'))
-import build as B
+B = SimpleNamespace(vol_key=lambda stem: stem.split('》')[-1])
 
 CJK = re.compile(r'[\u4e00-\u9fff]')
 
@@ -21,7 +23,7 @@ def esc(s):
 
 
 def load_js(p):
-    s = Path(p).read_text()
+    s = Path(p).read_text(encoding='utf-8')
     return json.loads(s[s.index('=') + 1:].rstrip().rstrip(';'))
 
 
@@ -40,7 +42,7 @@ def rich(text, py):
 
 
 def clean_caption(s):
-    return ' · '.join([t for t in str(s or '').split(' · ') if re.fullmatch(r'[\u4e00-\u9fff]{2,8}', t)][:4])
+    return str(s or '')
 
 
 CSS = """
@@ -68,7 +70,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -157,8 +163,7 @@ def article_html(art, cat, concepts, subj, illus, total, stamp, nav, img_prefix)
     h = [f'<h1>{esc(art["title"])}</h1>']
     # 1) 正文（默认逐字拼音）
     h.append('<div class="body">')
-    for t, py in zip(art['paras'], art['py']):
-        h.append(f'<p>{rich(t, py)}</p>')
+    h.append(body_blocks.render(art, rich, img_prefix))
     if art.get('author'):
         h.append(f'<div class="author">（{esc(art["author"])}）</div>')
     h.append('</div>')
@@ -242,7 +247,14 @@ def book_html(key, arts, cat, concepts, subj, illus, stamp):
 
 
 
-def main():
+def main(app=None, out=None):
+    global APP, OUT
+    if app is not None:
+        APP = Path(app)
+    OUT = Path(out) if out is not None else APP / 'export'
+    import source_build
+    if source_build.enabled(APP):
+        source_build.run('check', app=APP)
     man = load_js(APP / 'data' / 'manifest.js')
     cat = load_js(APP / 'data' / 'catalog.js')
     conf = load_js(APP / 'data' / 'concepts.js')
@@ -298,7 +310,7 @@ def main():
             f'<h1>《{esc(c["name"])}》</h1><div class="navbar">{"".join(nav)}</div>' +
             f'<div class="toc">{"".join(rows)}</div>' +
             '<div class="foot"><a href="../index.html">← 全书总目录</a></div></body></html>')
-        (d / 'index.html').write_text(vol_html[key])
+        (d / 'index.html').write_text(vol_html[key], encoding='utf-8')
         if online:
             for a in arts:
                 n = a['n']
@@ -316,7 +328,7 @@ def main():
                     q = ''
                 nav2 = f'{p}　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　{q}'
                 (d / f'{n:03d}.html').write_text(
-                    page(a, c, concepts, subj, ill.get(stem, {}), tot, man.get('stamp', ''), nav2))
+                    page(a, c, concepts, subj, ill.get(stem, {}), tot, man.get('stamp', ''), nav2), encoding='utf-8')
                 made += 1
 
     # 全书总目录：14 册一览 + 每册完整篇目
@@ -333,9 +345,9 @@ def main():
         items = []
         for k, (t, p) in enumerate(c['entries'], 1):
             if online:
-                link = f'<a href="{key}/{k:03d}.html">{esc(t + "？")}</a>'
+                link = f'<a href="{key}/{k:03d}.html">{esc(t)}</a>'
             else:
-                link = f'<a href="../../{esc(c["pdf"])}#page={p + c["offset"]}">{esc(t + "？")}</a>'
+                link = f'<a href="../../{esc(c["pdf"])}#page={p + c["offset"]}">{esc(t)}</a>'
             items.append(f'<div class="{"" if online else "pending"}">{link}' +
                          f'<small>印刷页 {p}</small></div>')
         sections.append(head + '<div class="toc">' + ''.join(items) + '</div>')
@@ -348,7 +360,7 @@ def main():
         f'<p style="font-family:-apple-system,sans-serif;color:#7d8b88;font-size:12px">'
         f'共 {len(order)} 册 {total_titles} 篇；已电子化 {len(built)} 册 {made} 篇。'
         f'未电子化的册只列出目录篇名，点击可跳转到对应扫描原页。</p>' +
-        f'<div class="navbar">{jump}</div>' + ''.join(sections) + '</body></html>')
+        f'<div class="navbar">{jump}</div>' + ''.join(sections) + '</body></html>', encoding='utf-8')
     # 每册一份审阅版整本 HTML
     books = OUT / 'books'
     books.mkdir(parents=True, exist_ok=True)
@@ -359,7 +371,7 @@ def main():
         key = B.vol_key(stem)
         arts = load_js(APP / 'data' / 'vols' / f'{key}.js')['articles']
         (books / f'{key}.html').write_text(
-            book_html(key, arts, cat[stem], concepts, subj, ill.get(stem, {}), man.get('stamp', '')))
+            book_html(key, arts, cat[stem], concepts, subj, ill.get(stem, {}), man.get('stamp', '')), encoding='utf-8')
         nbooks += 1
     links = ''.join(f'<div><a href="{B.vol_key(s)}.html">《{esc(cat[s]["name"])}》</a>' +
                     f'<small>{len(load_js(APP / "data" / "vols" / (B.vol_key(s) + ".js"))["articles"])} 篇</small></div>'
@@ -373,7 +385,7 @@ def main():
         '<p style="font-family:-apple-system,sans-serif;color:#7d8b88;font-size:12px">'
         '每册一份 HTML：正文与插图在前，知识导读与当代科学进展附在每篇之后；默认带逐字拼音，右上角可关闭。'
         '篇内目录可跳转，<code>?py=0</code> 可直接以无拼音方式打开。</p>' +
-        f'<div class="toc">{links}</div></body></html>')
+        f'<div class="toc">{links}</div></body></html>', encoding='utf-8')
     print(f'生成 {made} 篇静态 HTML + {len(order)} 个册目录 + 全书总目录 + {nbooks} 份分册审阅版 HTML，位于 export/')
 
 

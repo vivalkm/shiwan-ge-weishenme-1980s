@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "chunk": "C3",
+  "status": "done",
+  "completed_at": "2026-12-15T07:51:55.913522+00:00",
+  "source_fingerprint": "b0c835cbab7754994ae249c8b7a1c6f8ee3024c8b434e16f25bc0db80ee5cc01",
+  "baseline_sha256": "169c6364ec0a80eaa1503577a9197a6a6c5423ae4ce19cec17819d2270ecabd0",
+  "totals": {
+    "volumes": 14,
+    "articles": 1828,
+    "paragraph_characters": 1382356,
+    "source_files_unchanged": 1847,
+    "original_pdf_correction_illustration_files_unchanged": 1920,
+    "scan_verified_articles": 0
+  },
+  "validation": [
+    {
+      "check": "test_import_source.py",
+      "result": "4 tests passed"
+    },
+    {
+      "check": "test_source_build.py",
+      "result": "integration test passed: isolated edits, new pinyin, reader/search/HTML fidelity, repeatability, source immutability, invalid-input rejection and stale-output detection"
+    },
+    {
+      "check": "swhy.py build; swhy.py export; swhy.py smoke",
+      "result": "passed for 1828 articles and 14 volume books; article local references resolve"
+    },
+    {
+      "check": "swhy.py status; swhy.py next; audit.py --vol 数学_1",
+      "result": "source mode current; 0 scan-verified; next requests review rather than OCR"
+    },
+    {
+      "check": "legacy tasks proof and audit --preflight",
+      "result": "rejected as expected; mapping remains unverified"
+    },
+    {
+      "check": "canonical source hashes vs import-report.json",
+      "result": "all 1847 match"
+    },
+    {
+      "check": "original PDFs, corrections and illustration files vs baseline.json",
+      "result": "all 1920 frozen file hashes match"
+    },
+    {
+      "check": "git diff --check",
+      "result": "passed"
+    }
+  ],
+  "changed_scope": [
+    "Publishing tools and reader caption/whitespace rendering",
+    "Regenerated reader/search/catalog data and HTML",
+    "Documentation and tracking"
+  ],
+  "limits": [
+    "Plain paragraph blocks only; unsupported structured blocks fail explicitly",
+    "Verified review state requires C4 evidence validation",
+    "Legacy PDF page mapping remains unverified",
+    "No combined PDFs generated and no OCR rerun"
+  ],
+  "next_chunk": "C4: PDF page inventory, mapping checks and durable review/coverage records"
+}

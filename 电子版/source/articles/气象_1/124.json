@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:124",
+  "volume_id": "气象_1",
+  "legacy_n": 124,
+  "title": "为什么天气预报也要使用电子计算机？",
+  "author": "藏期",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "解放以来，我国广大气象工作者经过反复实践，不断总结和提高对天气变化规律的认识，推动了气象科学的发展。在天气预报方面，除了广泛应用大范围天气图和群众经验来预测未来的天气以外，还利用电子计算机这一现代工具来进行天气预报。气象工作者称这种预报为“数值预报”即数值天气预报和数理统计预报。数值天气预报是应用流体力学、热力学、高等数学等来研究大气变化的物理规律；根据大气运动的特点，可以得出一套反映这些物理规律的数学方程式（即天气预报方程组），然后依据一些已知条件（如：某日某时的气压、温度、湿度、风力等等）来解这一方程组，得出天气的具体未来变化情况。这样就可以达到预报目的了。数理统计预报是应用数理统计学一些理论和方法，并根据历史上大量的气象资料，找出一些描述天气气候变化的统计规律的数理统计方程式，用它来估计长期天气趋势，也可预测几天后气象要素。这两种方法都涉及到大量的数据和算术运算，如果仅仅依靠普通计算工具，如计算尺、台式计算机等来计算，那就赶不上天气的变化，等到算出来时，已经过时，失去了天气预报的意义。由于电子计算技术的发展，为我们提供了既可靠又快速的计算工具——电子计算机，这样便可应用计算数学的一些方法，把数学方程式化为加、减、乘、除的四则运算，再把这个方程式的过程用计算机能懂的“算法语言”或“机语言”写出（即程序），连同各地气象要素的观测资料（即数据）一起输入电子计算机；在启动命令发出后，计算机就能既迅速又可靠地完成庞大而复杂的天气预报计算任务，作出天气预报。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "但是，由于天气预报方法往往在反映客观天气变化方面，还存在问题。因此，必须进一步改进大气探测，以得到具体的天气情况；并应设法作出能表达实际天气变化规律的方法，才能使利用电子计算机作出准确的天气预报。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 240,
+    "printed_last": 242,
+    "legacy_end_exclusive": 242,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "ac908b113c5489557e4e87da9376e49cfec6a0384eb50135c3f592e53189e388",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "info",
+      "tech",
+      "weather"
+    ],
+    "core": [
+      "计算",
+      "算法",
+      "智能"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 306,
+        "t": "为什么电子计算机要用二进位制？",
+        "c": "信息与智能",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 213,
+        "t": "为什么有时可把电子计算机称为电脑？",
+        "c": "信息与智能",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 209,
+        "t": "为什么制造电子计算机要采用集成电路？",
+        "c": "信息与智能",
+        "built": true
+      }
+    ],
+    "progress": [
+      "info",
+      "tech"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "在启动命令发出后，计算机就能既迅速又可靠地完成庞大而复杂的天气预报计算任务，作出天气预报。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 734,
+    "py": [
+      "jiě fàng yǐ lái wǒ guó guǎng dà qì xiàng gōng zuò zhě jīng guò fǎn fù shí jiàn bù duàn zǒng jié hé tí gāo duì tiān qì biàn huà guī lǜ de rèn shí tuī dòng le qì xiàng kē xué de fā zhǎn zài tiān qì yù bào fāng miàn chú le guǎng fàn yìng yòng dà fàn wéi tiān qì tú hé qún zhòng jīng yàn lái yù cè wèi lái de tiān qì yǐ wài hái lì yòng diàn zi jì suàn jī zhè yī xiàn dài gōng jù lái jìn xíng tiān qì yù bào qì xiàng gōng zuò zhě chēng zhè zhǒng yù bào wèi shù zhí yù bào jí shù zhí tiān qì yù bào hé shù lǐ tǒng jì yù bào shù zhí tiān qì yù bào shì yìng yòng liú tǐ lì xué rè lì xué gāo děng shù xué děng lái yán jiū dà qì biàn huà de wù lǐ guī lǜ gēn jù dà qì yùn dòng de tè diǎn kě yǐ dé chū yī tào fǎn yìng zhè xiē wù lǐ guī lǜ de shù xué fāng chéng shì jí tiān qì yù bào fāng chéng zǔ rán hòu yī jù yī xiē yǐ zhī tiáo jiàn rú mǒu rì mǒu shí de qì yā wēn dù shī dù fēng lì děng děng lái jiě zhè yī fāng chéng zǔ dé chū tiān qì de jù tǐ wèi lái biàn huà qíng kuàng zhè yàng jiù kě yǐ dá dào yù bào mù dì le shù lǐ tǒng jì yù bào shì yìng yòng shù lǐ tǒng jì xué yī xiē lǐ lùn hé fāng fǎ bìng gēn jù lì shǐ shàng dà liàng de qì xiàng zī liào zhǎo chū yī xiē miáo shù tiān qì qì hòu biàn huà de tǒng jì guī lǜ de shù lǐ tǒng jì fāng chéng shì yòng tā lái gū jì cháng qī tiān qì qū shì yě kě yù cè jǐ tiān hòu qì xiàng yào sù zhè liǎng zhǒng fāng fǎ dōu shè jí dào dà liàng de shù jù hé suàn shù yùn suàn rú guǒ jǐn jǐn yī kào pǔ tōng jì suàn gōng jù rú jì suàn chǐ tái shì jì suàn jī děng lái jì suàn nà jiù gǎn bù shàng tiān qì de biàn huà děng dào suàn chū lái shí yǐ jīng guò shí shī qù le tiān qì yù bào de yì yì yóu yú diàn zi jì suàn jì shù de fā zhǎn wèi wǒ men tí gōng le jì kě kào yòu kuài sù de jì suàn gōng jù diàn zi jì suàn jī zhè yàng biàn kě yìng yòng jì suàn shù xué de yī xiē fāng fǎ bǎ shù xué fāng chéng shì huà wèi jiā jiǎn chéng chú de sì zé yùn suàn zài bǎ zhè ge fāng chéng shì de guò chéng yòng jì suàn jī néng dǒng de suàn fǎ yǔ yán huò jī yǔ yán xiě chū jí chéng xù lián tóng gè dì qì xiàng yào sù de guān cè zī liào jí shù jù yì qǐ shū rù diàn zi jì suàn jī zài qǐ dòng mìng lìng fā chū hòu jì suàn jī jiù néng jì xùn sù yòu kě kào dì wán chéng páng dà ér fù zá de tiān qì yù bào jì suàn rèn wù zuò chū tiān qì yù bào",
+      "dàn shì yóu yú tiān qì yù bào fāng fǎ wǎng wǎng zài fǎn yìng kè guān tiān qì biàn huà fāng miàn hái cún zài wèn tí yīn cǐ bì xū jìn yí bù gǎi jìn dà qì tàn cè yǐ dé dào jù tǐ de tiān qì qíng kuàng bìng yīng shè fǎ zuò chū néng biǎo dá shí jì tiān qì biàn huà guī lǜ de fāng fǎ cái néng shǐ lì yòng diàn zi jì suàn jī zuò chū zhǔn què de tiān qì yù bào"
+    ]
+  }
+}

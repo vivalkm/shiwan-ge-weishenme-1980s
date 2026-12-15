@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:114",
+  "volume_id": "数学_1",
+  "legacy_n": 114,
+  "title": "怎样调运最合理？",
+  "author": "王安琛",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在生产安排上，经常会遇到怎样用最少的人力、物力完成一定生产任务，或是使一定人力、物力完成最多的任务。从数学的角度来说，就是在一定条件下求极小值或极大值问题。应用数学方法，往往可以帮助我们在复杂的数量关系中，找出最合理、最有效的方案。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "例如有一批工业物资，要由A1、Az、A：三个仓库调运到B、B、B、B，四个工厂去，假定每个仓库存量和每个工厂的需量以及它们之间的单位运价如下表（单位：W）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "现在要我们求出一个总的运价最省的调运方案。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "设¥11，$12，…，134分别为各个仓库到各个工厂的调运数量（xx2为仓库A，到工厂B的调运数量，*z1为仓库Ag到工厂B1的调运数量），那么，由上表可知问题就是求出这些未知量，使这些未知量满足以上方程组并且要使总运价为最小。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "凭直观和经验也能找到较好的方案，但是，现代数学有一整套方法可以把这样一类的问题解决得尽善尽美。如果先对运价表进行纵横的变换：（方框边上和下边的数字就是要变换数字）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "这个意思就是因此，总运价S=S+Sz+S'=520+205+S'=725+S'。显然，当S'最小时，S也最小。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "我们在变换后的运价表（即S'的表）上运价为0的地方逐步填上运量，尽可能不填或少填在运价不是v地方根据原来的平衡表，不难填出一个方案这里，S'=0已是最小不过了，可知总运价已经取得了最小值。这就找到了总运价最省的调运方案。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "实际问题当然不会这样简单，也不会这样凑巧，但问题越是复杂，就越要精打细算。在国民经济中，这样一类的问题是很多的，物资调运、车船调度、机床组合、作物布局、节约用料、降低成本等等，虽然不完全是上面解法可以顺利解决的，但已经有一门数学分支——线性规划专门研究这类问题，这就是安排生产可以用数学方法的道为什么人造地球卫星的周期不能任意缩短？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "人造地球卫星绕地球旋转一周所需要的时间，称为一个周期。我国第一颗人造地球卫星的周期是114分钟。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "人造地球卫星的周期，是它运动规律的一个重要因素。有时，有些人会想到，能不能任意缩短周期，使人造卫星尽快地绕地球飞行呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "我们知道，人造地球卫星绕地球运动的轨道是椭圆形它的半长轴a和半短轴6当然都应该大于地球赤道半径（R=6378公里），否则，人造地球卫星就要落到地面上了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "人们通过对天体运行的长期观察，发现行星（如地球）绕太阳运行时，行星运转周期T的平方与行星轨道的半长轴a的立方成正比，即其中ったご生か？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "从，A是一个常数，它等于引力常数同太阳质量的乘积。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "人造地球卫星绕地球运转时也要满足类似的规律，即其中，た二4双，这里，从是引力常数广利地球质量从的乘（1）式也可写作a二1下由于引力常数f=3862~厘米/秒克地球质量所以3862°✕5.98x1027厘米/秒23862°✕215x101公里1/分-✕38622✕10-14分2/公里”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "=0.184x14915044x10-14分2/公里3=2.74×10-8分2/公里”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "要使人造地球卫星不落在地面上，必须使a>R，由（2）式知Y一右＞R，因此这说明人造地球卫星绕地球运动的周期，不能小于84.3分钟。因为地球周围有一层大气包围着，当卫星运行周期接近于87分钟时，卫星就要进入离地面200公里的大气层，由于大气层的摩擦，会使卫星发热而陨落。所以卫星的运行周期不能任意缩短，而是有一定限度的。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 301,
+    "printed_last": 306,
+    "legacy_end_exclusive": 306,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "3ba3b82183fd35b363f8106cd8289200e5a3a5505388c3c6bbcb98e54f754d7b",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因为地球周围有一层大气包围着，当卫星运行周期接近于87分钟时，卫星就要进入离地面200公里的大气层，由于大气层的摩擦，会使卫星发热而陨落。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1360,
+    "py": [
+      "zài shēng chǎn ān pái shàng jīng cháng huì yù dào zěn yàng yòng zuì shǎo de rén lì wù lì wán chéng yí dìng shēng chǎn rèn wù huò shì shǐ yí dìng rén lì wù lì wán chéng zuì duō de rèn wù cóng shù xué de jiǎo dù lái shuō jiù shì zài yí dìng tiáo jiàn xià qiú jí xiǎo zhí huò jí dà zhí wèn tí yìng yòng shù xué fāng fǎ wǎng wǎng kě yǐ bāng zhù wǒ men zài fù zá de shù liàng guān xì zhōng zhǎo chū zuì hé lǐ zuì yǒu xiào de fāng àn",
+      "lì rú yǒu yī pī gōng yè wù zī yào yóu sān gè cāng kù diào yùn dào sì gè gōng chǎng qù jiǎ dìng měi gè cāng kù cún liàng hé měi gè gōng chǎng de xū liàng yǐ jí tā men zhī jiān de dān wèi yùn jià rú xià biǎo dān wèi",
+      "xiàn zài yào wǒ men qiú chū yí gè zǒng de yùn jià zuì shěng de diào yùn fāng àn",
+      "shè fēn bié wèi gè gè cāng kù dào gè gè gōng chǎng de diào yùn shù liàng wèi cāng kù dào gōng chǎng de diào yùn shù liàng wèi cāng kù dào gōng chǎng de diào yùn shù liàng nà me yóu shàng biǎo kě zhī wèn tí jiù shì qiú chū zhè xiē wèi zhī liàng shǐ zhè xiē wèi zhī liàng mǎn zú yǐ shàng fāng chéng zǔ bìng qiě yào shǐ zǒng yùn jià wèi zuì xiǎo",
+      "píng zhí guān hé jīng yàn yě néng zhǎo dào jiào hǎo de fāng àn dàn shì xiàn dài shù xué yǒu yī zhěng tào fāng fǎ kě yǐ bǎ zhè yàng yī lèi de wèn tí jiě jué dé jìn shàn jìn měi rú guǒ xiān duì yùn jià biǎo jìn xíng zòng héng de biàn huàn fāng kuāng biān shàng hé xià biān de shù zì jiù shì yào biàn huàn shù zì",
+      "zhè ge yì si jiù shì yīn cǐ zǒng yùn jià xiǎn rán dāng zuì xiǎo shí yě zuì xiǎo",
+      "wǒ men zài biàn huàn hòu de yùn jià biǎo jí de biǎo shàng yùn jià wèi de dì fāng zhú bù tián shàng yùn liàng jǐn kě néng bù tián huò shǎo tián zài yùn jià bú shì dì fāng gēn jù yuán lái de píng héng biǎo bù nán tián chū yí gè fāng àn zhè lǐ yǐ shì zuì xiǎo bù guò le kě zhī zǒng yùn jià yǐ jīng qǔ dé le zuì xiǎo zhí zhè jiù zhǎo dào le zǒng yùn jià zuì shěng de diào yùn fāng àn",
+      "shí jì wèn tí dāng rán bú huì zhè yàng jiǎn dān yě bú huì zhè yàng còu qiǎo dàn wèn tí yuè shì fù zá jiù yuè yào jīng dǎ xì suàn zài guó mín jīng jì zhōng zhè yàng yī lèi de wèn tí shì hěn duō de wù zī diào yùn chē chuán diào dù jī chuáng zǔ hé zuò wù bù jú jié yuē yòng liào jiàng dī chéng běn děng děng suī rán bù wán quán shì shàng miàn xiè fǎ kě yǐ shùn lì jiě jué de dàn yǐ jīng yǒu yī mén shù xué fēn zhī xiàn xìng guī huà zhuān mén yán jiū zhè lèi wèn tí zhè jiù shì ān pái shēng chǎn kě yǐ yòng shù xué fāng fǎ de dào wèi shén me rén zào dì qiú wèi xīng de zhōu qī bù néng rèn yì suō duǎn",
+      "rén zào dì qiú wèi xīng rào dì qiú xuán zhuǎn yī zhōu suǒ xū yào de shí jiān chēng wéi yí gè zhōu qī wǒ guó dì yī kē rén zào dì qiú wèi xīng de zhōu qī shì fēn zhōng",
+      "rén zào dì qiú wèi xīng de zhōu qī shì tā yùn dòng guī lǜ de yí gè zhòng yào yīn sù yǒu shí yǒu xiē rén huì xiǎng dào néng bù néng rèn yì suō duǎn zhōu qī shǐ rén zào wèi xīng jǐn kuài dì rào dì qiú fēi xíng ne",
+      "wǒ men zhī dào rén zào dì qiú wèi xīng rào dì qiú yùn dòng de guǐ dào shì tuǒ yuán xíng tā de bàn zhǎng zhóu hé bàn duǎn zhóu dāng rán dōu yīng gāi dà yú dì qiú chì dào bàn jìng gōng lǐ fǒu zé rén zào dì qiú wèi xīng jiù yào luò dào dì miàn shàng le",
+      "rén men tōng guò duì tiān tǐ yùn xíng de cháng qī guān chá fā xiàn xíng xīng rú dì qiú rào tài yáng yùn xíng shí xíng xīng yùn zhuàn zhōu qī de píng fāng yǔ xíng xīng guǐ dào de bàn zhǎng zhóu de lì fāng chéng zhèng bǐ jí qí zhōng shēng",
+      "cóng shì yí gè cháng shù tā děng yú yǐn lì cháng shù tóng tài yáng zhì liàng de chéng jī",
+      "rén zào dì qiú wèi xīng rào dì qiú yùn zhuàn shí yě yào mǎn zú lèi sì de guī lǜ jí qí zhōng èr shuāng zhè lǐ cóng shì yǐn lì cháng shù guǎng lì dì qiú zhì liàng cóng de chéng shì yě kě xiě zuò èr xià yóu yú yǐn lì cháng shù lí mǐ miǎo kè dì qiú zhì liàng suǒ yǐ lí mǐ miǎo gōng lǐ fēn fēn gōng lǐ",
+      "fēn gōng lǐ fēn gōng lǐ",
+      "yào shǐ rén zào dì qiú wèi xīng bù luò zài dì miàn shàng bì xū shǐ yóu shì zhī yī yòu yīn cǐ zhè shuō míng rén zào dì qiú wèi xīng rào dì qiú yùn dòng de zhōu qī bù néng xiǎo yú fēn zhōng yīn wèi dì qiú zhōu wéi yǒu yī céng dà qì bāo wéi zhe dāng wèi xīng yùn xíng zhōu qī jiē jìn yú fēn zhōng shí wèi xīng jiù yào jìn rù lí dì miàn gōng lǐ de dà qì céng yóu yú dà qì céng de mó cā huì shǐ wèi xīng fā rè ér yǔn luò suǒ yǐ wèi xīng de yùn xíng zhōu qī bù néng rèn yì suō duǎn ér shì yǒu yí dìng xiàn dù de"
+    ]
+  }
+}

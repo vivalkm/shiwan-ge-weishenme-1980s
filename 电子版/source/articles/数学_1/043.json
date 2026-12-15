@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:043",
+  "volume_id": "数学_1",
+  "legacy_n": 43,
+  "title": "怎样查出被虫鼠咬掉的文件里原来的数字？",
+  "author": "谈祥柏",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "研究历史的学者，常常要根据旧文献作细致考证工作。譬如，我国资本主义萌芽因素问题，固然从明清以来的书籍中可以知道一些当时社会的情况，然而象当时的田赋发票、帐单、当票等原始材料，对历史学家来说，是重要的第一手资料。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "可惜这些原始资料，往往由于年代久远，保存不善，有的字迹已经磨灭，有的被老鼠或蛀出哎掉了，弄得残缺不全，字迹模糊难辨。有什么办法能够了解它们本来的面目呢？这时候，数学家也许有可能帮助历史学家来弄清它们的本来数字。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "有一位学者在研究清朝康熙年间湖广地区的米价时看到一张发票，被老鼠咬了几个洞，只留下来一部分字迹可是，看不出这张发票上所开的每担米价是多少。为了搞清楚这个问题，根据一些残存的数字，应用数学就可以把它准确无误地算出来。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "他是怎样计算出来的呢？你仔细地看一看下面的计算，就清楚了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "设每担米价为银x分，共计价格为银y两二钱七分，则得到不定方程如下不定方程的解法很多，主要是连分数法本题可以求出它的一般解为（t=0，±1，土2，）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "根据史书上其他资料旁证，当时每担米价在银一两以内，所以在解中应舍弃一些数字太大或太小的解，只有当t二一4时，“数值才小于100，所以取t=一4，则因此，当时每担米的价格为银5钱9分；153担的价格，共计为银90两2钱7分。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "上面是一般性的解法，其实，就本题来说，还有一个更简单的解法设白米价格以分为单位，按照发票上残存字迹，可以排出下列算式：（草式中的＊号表示看不出数字）。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "现在我们只要运用算术知识，就可以猜出这些未知的数字来。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "首先，我们来看一下乘数的末位数字，显然，它一定等于9，否则它与被乘数末位数字3相乘，所得积的末位是不会等于7。知道了乘数的末位数字是9，就把它乘出来得到下面的式子现在我们再来看算式中的第四列数字，显然，这一排数字的末位数字一定是5，否则，它与7相加的结果，末位是得不到2的。而一个数字与3相乘的积，末位要等于5，这个数字一定等于5，因此，我们就确定了乘数的十位数字是5。既然被乘数和乘数都已经知道了，那么，这个算式中的未知数都可以算出来了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "因此，这张发票原来面目是：当时白米每担价格为银5钱9分；153担的价格，共计银90两2钱7分。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "显然，这种方法比起上面的一般性解法要容易得多了。有人以为这种方法立足于“猜”，不足为训。但是“猜”也是根据数的性质，按照严格的逻辑推理循序渐进的。国内外数学竞赛的试题中，同类问题层出不穷，应当引起我们的注怎样把1000只盘子巧装在10只箱子里？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "有一个人，把1000只盘子分装在10只箱子里，他分装得非常巧妙，不论你向他借多少只（1000以内）盘子，他总是拿几只箱子给你就对了；他从来不要打开箱子一只只地数，而这几只箱子里的盘子，正好跟你所要借的数目一样多。你想想看，他是怎样分装的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "这个聪明人，他把10只箱子分别标上号码（I）、（2）（3）、•••、（10），再在这10只箱子里，依次装进1、2、4、8、16、32、64、128、256、489只盘子。这样，1000只盘子刚好全部装进去。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "如果你要借1只盘子，他拿（1）号箱子就行了。如果你要借盘子数少于4只，他就在（1）和（2）号箱子间拿。如果少于8只，他只要在（1）至（3）号箱子间计算一下，就如数地拿出了。依次类推，如果少于512只，只要在（1）至（9）号箱子间计算一下就行了。不信，你可以试试看。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "你有没有发现，这个问题的答案还不止一个哩！譬如把（9）号箱子改成装245只，（10）号箱子改成装500只，其余的不变，也是一个正确的答案。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "尽管答案相当多，然而道理是一样的。因为每一个自然数都可以用1、2、4、8、16、32•••等数中若干个数的和来表示。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "text": "根据这一个道理，再计算一下我们知道，如果把原来的问题里的盘子数改为1023那么，只要把原来答案里的（10）号箱子改成装512只盘子就是新问题的答案了。而且新问题的答案只有这一个。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "text": "因此，这个问题里盘子数目——1000和箱子的数目——10，并不是单纯从数学角度来选择的。否则的话，盘子数应改为1023。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "text": "在这个问题里所用的数学方法和记数制度的原理是有关系。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "text": "我们常用的记数制度叫做十进位制。在十进位制中所用的位率是逢十进一的，它们是：一、十、百、千、万⋯等等，所用的数码一共有十个，它们是0.1、2•9。用了这些位率和数码就可以写出任何一个自然数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "text": "我们也可以采用二进位制，在二进位制中所用的位率是逢二进一的，它们是：一、二、四、八位⋯等等，所用数码一共只有两个，它们是0和1。用了这些位率和数码同样可以写出任何一个自然数，例如：23等于16、4、2、1的和，因此，用二进位制写出来就是10111。对于这个二进位制的数从右边向左边看，在第一、二、三、五等4个数位上的数码都是1，其他的数位上数码都是0，因此，在上面分装盘子的问题中，第1、2、3、5号四只箱子里一共有23只盘子。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 107,
+    "printed_last": 113,
+    "legacy_end_exclusive": 113,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "bf6ebfa9959e8e4efa1a21372c6a145a5eb93cf8806795c9012e30c4f3828379",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "animal",
+      "math",
+      "plant"
+    ],
+    "core": [
+      "动物行为",
+      "环境适应",
+      "生存策略"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 175,
+        "t": "鱼是怎样睡觉的？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 206,
+        "t": "蟹爪水仙是怎样栽培的？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 1,
+        "t": "动物是怎样分类的？",
+        "c": "动物行为",
+        "built": true
+      }
+    ],
+    "progress": [
+      "animal",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "而一个数字与3相乘的积，末位要等于5，这个数字一定等于5，因此，我们就确定了乘数的十位数字是5。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1986,
+    "py": [
+      "yán jiū lì shǐ de xué zhě cháng cháng yào gēn jù jiù wén xiàn zuò xì zhì kǎo zhèng gōng zuò pì rú wǒ guó zī běn zhǔ yì méng yá yīn sù wèn tí gù rán cóng míng qīng yǐ lái de shū jí zhōng kě yǐ zhī dào yī xiē dāng shí shè huì de qíng kuàng rán ér xiàng dāng shí de tián fù fā piào zhàng dān dàng piào děng yuán shǐ cái liào duì lì shǐ xué jiā lái shuō shì zhòng yào de dì yī shǒu zī liào",
+      "kě xī zhè xiē yuán shǐ zī liào wǎng wǎng yóu yú nián dài jiǔ yuǎn bǎo cún bù shàn yǒu de zì jì yǐ jīng mó miè yǒu de bèi lǎo shǔ huò zhù chū āi diào le nòng dé cán quē bù quán zì jì mó hú nán biàn yǒu shén me bàn fǎ néng gòu liǎo jiě tā men běn lái de miàn mù ne zhè shí hòu shù xué jiā yě xǔ yǒu kě néng bāng zhù lì shǐ xué jiā lái nòng qīng tā men de běn lái shù zì",
+      "yǒu yī wèi xué zhě zài yán jiū qīng cháo kāng xī nián jiān hú guǎng dì qū de mǐ jià shí kàn dào yī zhāng fā piào bèi lǎo shǔ yǎo le jǐ gè dòng zhǐ liú xià lái yī bù fèn zì jì kě shì kàn bù chū zhè zhāng fā piào shàng suǒ kāi de měi dān mǐ jià shì duō shǎo wèi le gǎo qīng chǔ zhè ge wèn tí gēn jù yī xiē cán cún de shù zì yìng yòng shù xué jiù kě yǐ bǎ tā zhǔn què wú wù dì suàn chū lái",
+      "tā shì zěn yàng jì suàn chū lái de ne nǐ zǐ xì dì kàn yī kàn xià miàn de jì suàn jiù qīng chǔ le",
+      "shè měi dān mǐ jià wèi yín fēn gòng jì jià gé wèi yín liǎng èr qián qī fēn zé dé dào bù dìng fāng chéng rú xià bù dìng fāng chéng de xiè fǎ hěn duō zhǔ yào shì lián fēn shù fǎ běn tí kě yǐ qiú chū tā de yì bān jiě wèi tǔ",
+      "gēn jù shǐ shū shàng qí tā zī liào páng zhèng dāng shí měi dān mǐ jià zài yín yī liǎng yǐ nèi suǒ yǐ zài jiě zhōng yīng shě qì yī xiē shù zì tài dà huò tài xiǎo de jiě zhǐ yǒu dāng èr yī shí shù zhí cái xiǎo yú suǒ yǐ qǔ yī zé yīn cǐ dāng shí měi dān mǐ de jià gé wèi yín qián fēn dān de jià gé gòng jì wèi yín liǎng qián fēn",
+      "shàng miàn shì yì bān xìng de xiè fǎ qí shí jiù běn tí lái shuō hái yǒu yí gè gèng jiǎn dān de xiè fǎ shè bái mǐ jià gé yǐ fēn wéi dān wèi àn zhào fā piào shàng cán cún zì jì kě yǐ pái chū xià liè suàn shì cǎo shì zhōng de hào biǎo shì kàn bù chū shù zì",
+      "xiàn zài wǒ men zhǐ yào yùn yòng suàn shù zhī shí jiù kě yǐ cāi chū zhè xiē wèi zhī de shù zì lái",
+      "shǒu xiān wǒ men lái kàn yī xià shèng shù de mò wèi shù zì xiǎn rán tā yí dìng děng yú fǒu zé tā yǔ bèi chéng shù mò wèi shù zì xiāng chéng suǒ de jī de mò wèi shì bú huì děng yú zhī dào le chéng shù de mò wèi shù zì shì jiù bǎ tā chéng chū lái de dào xià miàn de shì zi xiàn zài wǒ men zài lái kàn suàn shì zhōng de dì sì liè shù zì xiǎn rán zhè yī pái shù zì de mò wèi shù zì yí dìng shì fǒu zé tā yǔ xiāng jiā de jié guǒ mò wèi shì dé bú dào de ér yí gè shù zì yǔ xiāng chéng de jī mò wèi yào děng yú zhè ge shù zì yí dìng děng yú yīn cǐ wǒ men jiù què dìng le chéng shù de shí wèi shù zì shì jì rán bèi chéng shù hé chéng shù dōu yǐ jīng zhī dào le nà me zhè ge suàn shì zhōng de wèi zhī shù dōu kě yǐ suàn chū lái le",
+      "yīn cǐ zhè zhāng fā piào yuán lái miàn mù shì dāng shí bái mǐ měi dān jià gé wèi yín qián fēn dān de jià gé gòng jì yín liǎng qián fēn",
+      "xiǎn rán zhè zhǒng fāng fǎ bǐ qǐ shàng miàn de yì bān xìng xiè fǎ yào róng yì dé duō le yǒu rén yǐ wéi zhè zhǒng fāng fǎ lì zú yú cāi bù zú wéi xùn dàn shì cāi yě shì gēn jù shù de xìng zhì àn zhào yán gé de luó jí tuī lǐ xún xù jiàn jìn de guó nèi wài shù xué jìng sài de shì tí zhōng tóng lèi wèn tí céng chū bù qióng yīng dāng yǐn qǐ wǒ men de zhù zěn yàng bǎ zhǐ pán zi qiǎo zhuāng zài zhǐ xiāng zi lǐ",
+      "yǒu yí gè rén bǎ zhǐ pán zi fēn zhuāng zài zhǐ xiāng zi lǐ tā fēn zhuāng dé fēi cháng qiǎo miào bù lùn nǐ xiàng tā jiè duō shǎo zhǐ yǐ nèi pán zi tā zǒng shì ná jǐ zhī xiāng zi gěi nǐ jiù duì le tā cóng lái bú yào dǎ kāi xiāng zi yī zhī zhǐ dì shù ér zhè jǐ zhī xiāng zi lǐ de pán zi zhèng hǎo gēn nǐ suǒ yào jiè de shù mù yī yàng duō nǐ xiǎng xiǎng kàn tā shì zěn yàng fēn zhuāng de",
+      "zhè ge cōng míng rén tā bǎ zhǐ xiāng zi fēn bié biāo shàng hào mǎ zài zài zhè zhǐ xiāng zi lǐ yī cì zhuāng jìn zhǐ pán zi zhè yàng zhǐ pán zi gāng hǎo quán bù zhuāng jìn qù",
+      "rú guǒ nǐ yào jiè zhǐ pán zi tā ná hào xiāng zi jiù xíng le rú guǒ nǐ yào jiè pán zi shù shǎo yú zhǐ tā jiù zài hé hào xiāng zi jiān ná rú guǒ shǎo yú zhǐ tā zhǐ yào zài zhì hào xiāng zi jiān jì suàn yī xià jiù rú shù dì ná chū le yī cì lèi tuī rú guǒ shǎo yú zhǐ zhǐ yào zài zhì hào xiāng zi jiān jì suàn yī xià jiù xíng le bù xìn nǐ kě yǐ shì shì kàn",
+      "nǐ yǒu méi yǒu fā xiàn zhè ge wèn tí de dá àn hái bù zhǐ yí gè lī pì rú bǎ hào xiāng zi gǎi chéng zhuāng zhǐ hào xiāng zi gǎi chéng zhuāng zhǐ qí yú de bù biàn yě shì yí gè zhèng què de dá àn",
+      "jǐn guǎn dá àn xiāng dāng duō rán ér dào lǐ shì yī yàng de yīn wèi měi yí gè zì rán shù dōu kě yǐ yòng děng shù zhōng ruò gān gè shù de hé lái biǎo shì",
+      "gēn jù zhè yí gè dào lǐ zài jì suàn yī xià wǒ men zhī dào rú guǒ bǎ yuán lái de wèn tí lǐ de pán zi shù gǎi wéi nà me zhǐ yào bǎ yuán lái dá àn lǐ de hào xiāng zi gǎi chéng zhuāng zhǐ pán zi jiù shì xīn wèn tí de dá àn le ér qiě xīn wèn tí de dá àn zhǐ yǒu zhè yí gè",
+      "yīn cǐ zhè ge wèn tí lǐ pán zi shù mù hé xiāng zi de shù mù bìng bú shì dān chún cóng shù xué jiǎo dù lái xuǎn zé de fǒu zé de huà pán zi shù yīng gǎi wéi",
+      "zài zhè ge wèn tí lǐ suǒ yòng de shù xué fāng fǎ hé jì shù zhì dù de yuán lǐ shì yǒu guān xì",
+      "wǒ men cháng yòng de jì shù zhì dù jiào zuò shí jìn wèi zhì zài shí jìn wèi zhì zhōng suǒ yòng de wèi lǜ shì féng shí jìn yī de tā men shì yī shí bǎi qiān wàn děng děng suǒ yòng de shù mǎ yī gòng yǒu shí gè tā men shì yòng le zhè xiē wèi lǜ hé shù mǎ jiù kě yǐ xiě chū rèn hé yí gè zì rán shù",
+      "wǒ men yě kě yǐ cǎi yòng èr jìn wèi zhì zài èr jìn wèi zhì zhōng suǒ yòng de wèi lǜ shì féng èr jìn yī de tā men shì yī èr sì bā wèi děng děng suǒ yòng shù mǎ yī gòng zhǐ yǒu liǎng gè tā men shì hé yòng le zhè xiē wèi lǜ hé shù mǎ tóng yàng kě yǐ xiě chū rèn hé yí gè zì rán shù lì rú děng yú de hé yīn cǐ yòng èr jìn wèi zhì xiě chū lái jiù shì duì yú zhè ge èr jìn wèi zhì de shù cóng yòu biān xiàng zuǒ biān kàn zài dì yī èr sān wǔ děng gè shù wèi shàng de shù mǎ dōu shì qí tā de shù wèi shàng shù mǎ dōu shì yīn cǐ zài shàng miàn fēn zhuāng pán zi de wèn tí zhōng dì hào sì zhǐ xiāng zi lǐ yī gòng yǒu zhǐ pán zi"
+    ]
+  }
+}

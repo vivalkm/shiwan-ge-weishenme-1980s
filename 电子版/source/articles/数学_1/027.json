@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:027",
+  "volume_id": "数学_1",
+  "legacy_n": 27,
+  "title": "为什么三个连续奇数一定两两互素？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "两个正整数，除了1以外没有其他公约数的，这两个数就称为是互素。如果三个数中的任意两个都互素，就叫这三个数是两两互素。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "我们知道，任何一个奇数都是不能被？整除的，因此它的约数也只能是奇数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "例如，15的约数是1、3、5、15，它们都是奇数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "如果两个数都是某一个数a的倍数，那么，这两个数的差也一定是a的倍数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "例如，100与15都是5的倍数，而100与15的差85也是5的倍数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "有了这些知识，我们就能够回答上面提出的“为什么”了。首先我们证明（一）任意两个连续奇数一定互素。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "设a和a+2是任意两个连续奇数，b是它们的任意一个公约数。那么，a和a+2都是6的倍数，因此，a+2与a的差也是b的倍数，也就是说，2是6的倍数。反过来，b是2的约数，所以，6只有等于1或者2两种可能。但是，6是奇数的约数，因此，6只能是奇数不可能是偶数，所以，6等于1。这样，就证明了任意的两个连续奇数a与a+2是互素的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "其次，我们还可以证明（二）任意两个奇数a，a+4也是互素。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "理由和（一）的证明类似。设b是a，a+4的任意一个公约数，那么，6是（a+4）-a=4的一个约数，但6同时是奇数的约数，因此，6只能等于1。所以，a和a+4是互素现在设a、a+2,a十4是任意三个连续奇数。那么，根据（一），就可以知道a，a+2；a+2,a+4；都是互素。再根据（二），又可以知道a，a+4是互素的。因此，Q，a+2a+4是两两互素。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 61,
+    "printed_last": 63,
+    "legacy_end_exclusive": 63,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "6d61db68e651c6d01251cc453dc03c6ee506b24fcdf249a8d6205267f2c489ad",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 125,
+        "t": "为什么日食和月食每閘一定时间后重复一次？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 167,
+        "t": "为什么袋鼠只分布在少数地区？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "所以，a和a+4是互素现在设a、a+2,a十4是任意三个连续奇数。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 599,
+    "py": [
+      "liǎng gè zhèng zhěng shù chú le yǐ wài méi yǒu qí tā gōng yuē shù de zhè liǎng gè shù jiù chēng wéi shì hù sù rú guǒ sān gè shù zhōng de rèn yì liǎng gè dōu hù sù jiù jiào zhè sān gè shù shì liǎng liǎng hù sù",
+      "wǒ men zhī dào rèn hé yí gè jī shù dōu shì bù néng bèi zhěng chú de yīn cǐ tā de yuē shù yě zhǐ néng shì jī shù",
+      "lì rú de yuē shù shì tā men dōu shì jī shù",
+      "rú guǒ liǎng gè shù dōu shì mǒu yí gè shù de bèi shù nà me zhè liǎng gè shù de chà yě yí dìng shì de bèi shù",
+      "lì rú yǔ dōu shì de bèi shù ér yǔ de chà yě shì de bèi shù",
+      "yǒu le zhè xiē zhī shí wǒ men jiù néng gòu huí dá shàng miàn tí chū de wèi shén me le shǒu xiān wǒ men zhèng míng yī rèn yì liǎng gè lián xù jī shù yí dìng hù sù",
+      "shè hé shì rèn yì liǎng gè lián xù jī shù shì tā men de rèn yì yí gè gōng yuē shù nà me hé dōu shì de bèi shù yīn cǐ yǔ de chà yě shì de bèi shù yě jiù shì shuō shì de bèi shù fǎn guò lái shì de yuē shù suǒ yǐ zhǐ yǒu děng yú huò zhě liǎng zhǒng kě néng dàn shì shì jī shù de yuē shù yīn cǐ zhǐ néng shì jī shù bù kě néng shì ǒu shù suǒ yǐ děng yú zhè yàng jiù zhèng míng liǎo rèn yì de liǎng gè lián xù jī shù yǔ shì hù sù de",
+      "qí cì wǒ men hái kě yǐ zhèng míng èr rèn yì liǎng gè jī shù yě shì hù sù",
+      "lǐ yóu hé yī de zhèng míng lèi sì shè shì de rèn yì yí gè gōng yuē shù nà me shì de yí gè yuē shù dàn tóng shí shì jī shù de yuē shù yīn cǐ zhǐ néng děng yú suǒ yǐ hé shì hù sù xiàn zài shè shí shì rèn yì sān gè lián xù jī shù nà me gēn jù yī jiù kě yǐ zhī dào dōu shì hù sù zài gēn jù èr yòu kě yǐ zhī dào shì hù sù de yīn cǐ shì liǎng liǎng hù sù"
+    ]
+  }
+}

@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -94,7 +98,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>怎<rt>zěn</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>使<rt>shǐ</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>机<rt>jī</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>听<rt>tīng</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>视<rt>shì</rt></ruby><wbr><ruby>广<rt>guǎng</rt></ruby><wbr><ruby>播<rt>bō</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>？<ruby>只<rt>zhǐ</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>检<rt>jiǎn</rt></ruby><wbr><ruby>出<rt>chū</rt></ruby><wbr><ruby>调<rt>tiáo</rt></ruby><wbr><ruby>频<rt>pín</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>波<rt>bō</rt></ruby><wbr><ruby>调<rt>tiáo</rt></ruby><wbr><ruby>频<rt>pín</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>机<rt>jī</rt></ruby><wbr>，<ruby>才<rt>cái</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>听<rt>tīng</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>视<rt>shì</rt></ruby><wbr><ruby>广<rt>guǎng</rt></ruby><wbr><ruby>播<rt>bō</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr>。<ruby>当<rt>dāng</rt></ruby><wbr><ruby>然<rt>rán</rt></ruby><wbr>，<ruby>这<rt>zhè</rt></ruby><wbr><ruby>个<rt>ge</rt></ruby><wbr><ruby>调<rt>tiáo</rt></ruby><wbr><ruby>频<rt>pín</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>机<rt>jī</rt></ruby><wbr><ruby>还<rt>hái</rt></ruby><wbr><ruby>必<rt>bì</rt></ruby><wbr><ruby>须<rt>xū</rt></ruby><wbr><ruby>调<rt>diào</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>视<rt>shì</rt></ruby><wbr><ruby>伴<rt>bàn</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>频<rt>pín</rt></ruby><wbr><ruby>率<rt>lǜ</rt></ruby><wbr>（<ruby>或<rt>huò</rt></ruby><wbr><ruby>波<rt>bō</rt></ruby><wbr><ruby>长<rt>cháng</rt></ruby><wbr>）<ruby>范<rt>fàn</rt></ruby><wbr><ruby>围<rt>wéi</rt></ruby><wbr><ruby>内<rt>nèi</rt></ruby><wbr>，<ruby>否<rt>fǒu</rt></ruby><wbr><ruby>则<rt>zé</rt></ruby><wbr><ruby>还<rt>hái</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>不<rt>bú</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/物理_2/p174_0.jpg" alt="也检不出声音讯 · 幅度没有按声音"><figcaption>也检不出声音讯 · 幅度没有按声音 · 原页第 174 页</figcaption></figure>
+<figure><img src="../../assets/illus/物理_2/p174_0.jpg" alt="也检不出声音讯 · 幅度没有按声音 · 174"><figcaption>也检不出声音讯 · 幅度没有按声音 · 174 · 原页第 174 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">而电视广播用的是超短波，波长只有几米，因此一般收音机收不到电视广播声。</p>
@@ -111,5 +115,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2022</span><b>从电子器件到量子信息</b> · 技术与工程<br>2022 年诺贝尔物理学奖授予纠缠光子实验、确立贝尔不等式被违反并开创量子信息科学；2023 年量子点获化学奖。当年只讲「机器怎样工作」的书，今天已能接上量子通信、量子计算与纳米材料。<br><span class="src">来源：诺贝尔物理学奖 2022；诺贝尔化学奖 2023</span></p>
 <p><span class="yr">2012—2023</span><b>物理学这几十年</b><br>2012 年希格斯玻色子被发现，2015 年首次直接探测到引力波，2022 年量子纠缠实验获诺贝尔物理学奖；阿秒光脉冲（2023）让观察电子运动成为现实。<br><span class="src">来源：诺贝尔物理学奖</span></p>
 </div>
-<div class="foot"><span>《物理（下）》第 105/128 篇 · 印刷页 173—175 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》物理_2.pdf#page=187">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《物理（下）》第 105/128 篇 · 印刷页 173—175 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》物理_2.pdf#page=187">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="104.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="106.html">下一篇 →</a></div></body></html>

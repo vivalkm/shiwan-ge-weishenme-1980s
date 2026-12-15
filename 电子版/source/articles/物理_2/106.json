@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:106",
+  "volume_id": "物理_2",
+  "legacy_n": 106,
+  "title": "为什么用通信卫星转播电视效果好？",
+  "author": "陈嘉榴",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "无线电波可以在空间传播，但是无线电波在空间传播的规律，是随着电波波长不同而有着不同特点的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "中波（波长200～3000米）的电波主要是沿着地球表面传播的，它可以绕着地球的曲面传过去。不过，距离电台愈远，电波愈弱，太远的地方也就收不到了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "短波（波长10～50米）电波主要是依靠天空中的电离层进行反射传播的。电离层反射下来的电波，可以再从地面反射到电离层，这样反复地反射，就能传播到很远地方。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "电视台发出的电波是超短波（波长在10～0.1米）。这种电波只能直线传播，要么穿过电离层，要么被电离层吸收掉。由于地球是个圆球体，电视台发出的电波，传输距离就有限，一般只能传到几十公里的地方。上海不能直接收到北京电视台的电视广播，其道理就在这里。要使电视广播传播得远一些，必须加高发射塔的高度，同时加大发射功率，这样也只能传播一二百公里。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "为了把电视广播传播得更远，可以采用微波接力传送办法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "微波的波长比超短波更短（波长在100～1毫米）。它更象光波，可以集中向一个方向发射；既不会干扰其他电波，又可以减少发射能量。把电视信号加在微波上，每隔40～50公里建一个微波接力站，一站一站把电视信号传送到很远很远地方，然后再把微波中电视信号取下来，通过当地的电视台转播。这样，就可以把几千公里外电视广播转播给当地观众看了。随着科学技术发展，采用微波接力的方法来转播电视广播，已显得落后了。目前，世界各国已广泛采用人造地球卫星（通信卫星）来转播电视广播。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "通信卫星转播的优点是传播距离更远、质量更高、稳定可靠。把通信卫星发射到赤道的上空，使它自西向东地绕地球飞行一周的时间，正好等于地球自转一周的时间，这样，这个卫星始终在地球的某一个位置上空，人们称它为同步卫星（或“静止”卫星）。这种同步卫星离地面36000公里，从卫星上发向地球的电波可以盖住地球的三分之一面积。如果在太平洋、大西洋、印度洋上空各放置一颗通信卫星，那么这三颗卫星发向地球的电波，就可以盖住地球的绝大部分。只要在地球上不同的地方建造很多个地面站，就可以接收到从卫星上发射电波。如果要播送电视广播，只要电视台把电视信号送到地面站，再由地面站向卫星发出电波，经过卫星转发，就可以把电视传播到地球的任何地方。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 175,
+    "printed_last": 178,
+    "legacy_end_exclusive": 178,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "bd7135ff13cbbad13dcf6b7b5cf6e4d1782b581469b925c9a326a83d11eeda72",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "tech",
+      "astro",
+      "em"
+    ],
+    "core": [
+      "工程技术",
+      "能量转换",
+      "信息"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 229,
+        "t": "为什么要放气象卫星？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 78,
+        "t": "为什么要用人造卫星进行天文研究？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 168,
+        "t": "为什么要研究木星和它的卫星系统？",
+        "c": "技术与工程",
+        "built": true
+      }
+    ],
+    "progress": [
+      "tech",
+      "astro"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "目前，世界各国已广泛采用人造地球卫星（通信卫星）来转播电视广播。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 921,
+    "py": [
+      "wú xiàn diàn bō kě yǐ zài kōng jiān chuán bō dàn shì wú xiàn diàn bō zài kōng jiān chuán bō de guī lǜ shì suí zhe diàn bō bō cháng bù tóng ér yǒu zhe bù tóng tè diǎn de",
+      "zhōng bō bō cháng mǐ de diàn bō zhǔ yào shì yán zhe dì qiú biǎo miàn chuán bō de tā kě yǐ rào zhe dì qiú de qū miàn chuán guò qù bù guò jù lí diàn tái yù yuǎn diàn bō yù ruò tài yuǎn de dì fāng yě jiù shōu bú dào le",
+      "duǎn bō bō cháng mǐ diàn bō zhǔ yào shì yī kào tiān kōng zhōng de diàn lí céng jìn xíng fǎn shè chuán bō de diàn lí céng fǎn shè xià lái de diàn bō kě yǐ zài cóng dì miàn fǎn shè dào diàn lí céng zhè yàng fǎn fù dì fǎn shè jiù néng chuán bō dào hěn yuǎn dì fāng",
+      "diàn shì tái fā chū de diàn bō shì chāo duǎn bō bō cháng zài mǐ zhè zhǒng diàn bō zhǐ néng zhí xiàn chuán bō yào me chuān guò diàn lí céng yào me bèi diàn lí céng xī shōu diào yóu yú dì qiú shì gè yuán qiú tǐ diàn shì tái fā chū de diàn bō chuán shū jù lí jiù yǒu xiàn yì bān zhǐ néng chuán dào jǐ shí gōng lǐ de dì fāng shàng hǎi bù néng zhí jiē shōu dào běi jīng diàn shì tái de diàn shì guǎng bō qí dào lǐ jiù zài zhè lǐ yào shǐ diàn shì guǎng bō chuán bō dé yuǎn yī xiē bì xū jiā gāo fā shè tǎ de gāo dù tóng shí jiā dà fā shè gōng lǜ zhè yàng yě zhǐ néng chuán bō yī èr bǎi gōng lǐ",
+      "wèi le bǎ diàn shì guǎng bō chuán bō dé gèng yuǎn kě yǐ cǎi yòng wēi bō jiē lì chuán sòng bàn fǎ",
+      "wēi bō de bō cháng bǐ chāo duǎn bō gèng duǎn bō cháng zài háo mǐ tā gèng xiàng guāng bō kě yǐ jí zhōng xiàng yí gè fāng xiàng fā shè jì bú huì gān rǎo qí tā diàn bō yòu kě yǐ jiǎn shǎo fā shè néng liàng bǎ diàn shì xìn hào jiā zài wēi bō shàng měi gé gōng lǐ jiàn yí gè wēi bō jiē lì zhàn yī zhàn yī zhàn bǎ diàn shì xìn hào chuán sòng dào hěn yuǎn hěn yuǎn dì fāng rán hòu zài bǎ wēi bō zhōng diàn shì xìn hào qǔ xià lái tōng guò dāng dì de diàn shì tái zhuǎn bō zhè yàng jiù kě yǐ bǎ jǐ qiān gōng lǐ wài diàn shì guǎng bō zhuǎn bō gěi dāng dì guān zhòng kàn le suí zhe kē xué jì shù fā zhǎn cǎi yòng wēi bō jiē lì de fāng fǎ lái zhuǎn bō diàn shì guǎng bō yǐ xiǎn de luò hòu le mù qián shì jiè gè guó yǐ guǎng fàn cǎi yòng rén zào dì qiú wèi xīng tōng xìn wèi xīng lái zhuǎn bō diàn shì guǎng bō",
+      "tōng xìn wèi xīng zhuǎn bō de yōu diǎn shì chuán bō jù lí gèng yuǎn zhì liàng gèng gāo wěn dìng kě kào bǎ tōng xìn wèi xīng fā shè dào chì dào de shàng kōng shǐ tā zì xī xiàng dōng dì rào dì qiú fēi xíng yī zhōu de shí jiān zhèng hǎo děng yú dì qiú zì zhuàn yī zhōu de shí jiān zhè yàng zhè ge wèi xīng shǐ zhōng zài dì qiú de mǒu yí gè wèi zhì shàng kōng rén men chēng tā wèi tóng bù wèi xīng huò jìng zhǐ wèi xīng zhè zhǒng tóng bù wèi xīng lí dì miàn gōng lǐ cóng wèi xīng shàng fā xiàng dì qiú de diàn bō kě yǐ gài zhù dì qiú de sān fēn zhī yí miàn jī rú guǒ zài tài píng yáng dà xī yáng yìn dù yáng shàng kōng gè fàng zhì yī kē tōng xìn wèi xīng nà me zhè sān kē wèi xīng fā xiàng dì qiú de diàn bō jiù kě yǐ gài zhù dì qiú de jué dà bù fèn zhǐ yào zài dì qiú shàng bù tóng de dì fāng jiàn zào hěn duō gè dì miàn zhàn jiù kě yǐ jiē shōu dào cóng wèi xīng shàng fā shè diàn bō rú guǒ yào bō sòng diàn shì guǎng bō zhǐ yào diàn shì tái bǎ diàn shì xìn hào sòng dào dì miàn zhàn zài yóu dì miàn zhàn xiàng wèi xīng fā chū diàn bō jīng guò wèi xīng zhuǎn fā jiù kě yǐ bǎ diàn shì chuán bō dào dì qiú de rèn hé dì fāng"
+    ]
+  }
+}

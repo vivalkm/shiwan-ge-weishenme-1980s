@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:049",
+  "volume_id": "数学_1",
+  "legacy_n": 49,
+  "title": "怎样推算出影片名次？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "小京京很喜欢看电影。有一次某杂志评选优秀影片，已决定A、B、C、D四张影片为前四名，但名次还没有公布。小京京急于想知道它们的名次，她就跑去问杂志主编。主编说：“名次已排定，等一会就要公布，如果你有兴趣，可以猜一下，我可以告诉你有没有猜中。”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "小京京说：“是不是A、B、C、D？”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "主编打趣地说：“你猜错的技巧倒是很高的，既没有一张影片在正确的位置上，又没有一张影片是紧接在它前一张后面。”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "小京京推算了一下，再猜说：“好，那么是不是B、A主编摇头说：“仍然没有一张影片在正确的位置上。”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "小京京又考虑了一番，终于说出了正确的名次。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "为什么小京京能在第三次猜中了名次，她是怎样推算出来呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "原来在他们两人的谈话中，已暗示了这四张影片名次间的关系。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "本来A.B.C、D四张影片，按一、二、三、四的名次排列，有24种排法。小京京在猜名次时，把这24种排法写在一张纸上根据主编第一次回答中的第一句话：“没有一张影片在正确的位置上。”这就是说，“A不在第一位，B不在第二位C不在第三位，D不在第四位。”小京京就把A、B、C、D至少有一个放在这些位置上的排法弃去，于是，剩下9种排再根据主编第一次回答中的第二句话：“没有一张影片是紧接在它前一张的后面。”这就是说：“名次不会有AB、BC、CD这样排在一起的。”于是，上面的9种排法中又要去掉5种，现在只剩下4种了，那就是在第二次回答中，小京京说出了“BADC”，而主编说“仍没有一张影片在正确的位置上。”这就是说：“B不能在第一位，A不能在第二位，D不能在第三位，C不能在第四位。”你们看，照这条件，正确的名次该是哪一种？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "当然只有DCBA了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "小京京就是用这样的分析来猜中的。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 124,
+    "printed_last": 126,
+    "legacy_end_exclusive": 126,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "d25765ddb9edc98750c06653177b1d13c1769e4f6c5ceb3963c3c21c8d0c8e43",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "light",
+      "math"
+    ],
+    "core": [
+      "光的反射",
+      "色彩成因",
+      "视觉"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 233,
+        "t": "恒星的亮度是怎样定出来的？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 158,
+        "t": "红糖是怎样交成白糖的？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 184,
+        "t": "天王星的光环是怎样发现的？",
+        "c": "光与颜色",
+        "built": true
+      }
+    ],
+    "progress": [
+      "light",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "为什么小京京能在第三次猜中了名次，她是怎样推算出来呢。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 699,
+    "py": [
+      "xiǎo jīng jīng hěn xǐ huān kàn diàn yǐng yǒu yī cì mǒu zá zhì píng xuǎn yōu xiù yǐng piàn yǐ jué dìng sì zhāng yǐng piàn wèi qián sì míng dàn míng cì hái méi yǒu gōng bù xiǎo jīng jīng jí yú xiǎng zhī dào tā men de míng cì tā jiù pǎo qù wèn zá zhì zhǔ biān zhǔ biān shuō míng cì yǐ pái dìng děng yī huì jiù yào gōng bù rú guǒ nǐ yǒu xìng qù kě yǐ cāi yī xià wǒ kě yǐ gào sù nǐ yǒu méi yǒu cāi zhōng",
+      "xiǎo jīng jīng shuō shì bú shì",
+      "zhǔ biān dǎ qù dì shuō nǐ cāi cuò de jì qiǎo dǎo shì hěn gāo de jì méi yǒu yī zhāng yǐng piàn zài zhèng què de wèi zhì shàng yòu méi yǒu yī zhāng yǐng piàn shì jǐn jiē zài tā qián yī zhāng hòu miàn",
+      "xiǎo jīng jīng tuī suàn le yī xià zài cāi shuō hǎo nà me shì bú shì zhǔ biān yáo tóu shuō réng rán méi yǒu yī zhāng yǐng piàn zài zhèng què de wèi zhì shàng",
+      "xiǎo jīng jīng yòu kǎo lǜ le yī fān zhōng yú shuō chū le zhèng què de míng cì",
+      "wèi shén me xiǎo jīng jīng néng zài dì sān cì cāi zhōng le míng cì tā shì zěn yàng tuī suàn chū lái ne",
+      "yuán lái zài tā men liǎng rén de tán huà zhōng yǐ àn shì le zhè sì zhāng yǐng piàn míng cì jiān de guān xì",
+      "běn lái sì zhāng yǐng piàn àn yī èr sān sì de míng cì pái liè yǒu zhǒng pái fǎ xiǎo jīng jīng zài cāi míng cì shí bǎ zhè zhǒng pái fǎ xiě zài yī zhāng zhǐ shàng gēn jù zhǔ biān dì yī cì huí dá zhōng de dì yī jù huà méi yǒu yī zhāng yǐng piàn zài zhèng què de wèi zhì shàng zhè jiù shì shuō bù zài dì yī wèi bù zài dì èr wèi bù zài dì sān wèi bù zài dì sì wèi xiǎo jīng jīng jiù bǎ zhì shǎo yǒu yí gè fàng zài zhè xiē wèi zhì shàng de pái fǎ qì qù yú shì shèng xià zhǒng pái zài gēn jù zhǔ biān dì yī cì huí dá zhōng de dì èr jù huà méi yǒu yī zhāng yǐng piàn shì jǐn jiē zài tā qián yī zhāng de hòu miàn zhè jiù shì shuō míng cì bú huì yǒu zhè yàng pái zài yì qǐ de yú shì shàng miàn de zhǒng pái fǎ zhōng yòu yào qù diào zhǒng xiàn zài zhǐ shèng xià zhǒng le nà jiù shì zài dì èr cì huí dá zhōng xiǎo jīng jīng shuō chū le ér zhǔ biān shuō réng méi yǒu yī zhāng yǐng piàn zài zhèng què de wèi zhì shàng zhè jiù shì shuō bù néng zài dì yī wèi bù néng zài dì èr wèi bù néng zài dì sān wèi bù néng zài dì sì wèi nǐ men kàn zhào zhè tiáo jiàn zhèng què de míng cì gāi shì nǎ yī zhǒng",
+      "dāng rán zhǐ yǒu le",
+      "xiǎo jīng jīng jiù shì yòng zhè yàng de fēn xī lái cāi zhōng de"
+    ]
+  }
+}

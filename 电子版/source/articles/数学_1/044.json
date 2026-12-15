@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:044",
+  "volume_id": "数学_1",
+  "legacy_n": 44,
+  "title": "怎样平分8斤油？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "有这样一个问题有一个装满8斤油的油坛，另外还有两个瓶，一个装满刚好是5斤，一个装满是3斤。我们要用这两个瓶作为量器把油坛里的8斤油平分为两个4斤，应该怎样分法？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "在这里，你不妨先自己设计一下怎样分法，然后再看下面的方法跟你所想的是不是一致。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "下面是一种分法的步骤1．先从油坛里倒5斤油装满大瓶；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "2.再把大瓶里的油倒3斤装满小瓶，这时大瓶里还剩2斤。3.把小瓶里的3斤油倒回油坛，这时油坛里共有6斤。4.然后把大瓶里剩下的2斤油倒入小瓶；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "5.再一次从油坛里倒5斤油装满大瓶，油坛里就只剩下1斤了；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "6.这时，小瓶里已有2斤油，再从大瓶里倒入1斤就装满了小瓶，大瓶里就有了4斤油；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "7.最后把小瓶里的3斤油倒回油坛，油坛里也就有4斤油了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "也许，你以为这样的分法是偶然凑巧的事吧！实际上这里包含着数学道理。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "因为任意两个互素的数①，通过许多次的加法和减法以后，会得到一个结果1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "譬如两个互素的数17与10，通过几次加减以后，能不能得到1呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "可以的在上面这个问题的分法的步骤里，第5步得到油坛里剩下1斤油，这是一个关键。这个“1”就是利用两个互素的数3与5通过许多次加法和减法以后得来得到了这个“”，下面的步骤就没有多大的困难根据同样的道理，下面的问题，你可试试看有一个装满10斤油的油坛，另外还有两个瓶一个装满刚刚是3斤，还有一个装满是7斤。现在用这两个瓶作为量器，把油坛里的10斤油平均分成两个5斤，应该怎样分法？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "这些有趣的数学问题可以加深我们对数学的理解，如果我们学到代数时，一定会发现这些问题是和二元一次方程的整数解有密切关联。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 113,
+    "printed_last": 116,
+    "legacy_end_exclusive": 116,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "fc897a9eebaf7e3befdf585f070a8eed8aa390c84e4d7205dca4e712092f3d2a",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "可以的在上面这个问题的分法的步骤里，第5步得到油坛里剩下1斤油，这是一个关键。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 659,
+    "py": [
+      "yǒu zhè yàng yí gè wèn tí yǒu yí gè zhuāng mǎn jīn yóu de yóu tán lìng wài hái yǒu liǎng gè píng yí gè zhuāng mǎn gāng hǎo shì jīn yí gè zhuāng mǎn shì jīn wǒ men yào yòng zhè liǎng gè píng zuò wéi liáng qì bǎ yóu tán lǐ de jīn yóu píng fēn wèi liǎng gè jīn yīng gāi zěn yàng fēn fǎ",
+      "zài zhè lǐ nǐ bù fáng xiān zì jǐ shè jì yī xià zěn yàng fēn fǎ rán hòu zài kàn xià miàn de fāng fǎ gēn nǐ suǒ xiǎng de shì bú shì yí zhì",
+      "xià miàn shì yī zhǒng fēn fǎ de bù zhòu xiān cóng yóu tán lǐ dào jīn yóu zhuāng mǎn dà píng",
+      "zài bǎ dà píng lǐ de yóu dào jīn zhuāng mǎn xiǎo píng zhè shí dà píng lǐ hái shèng jīn bǎ xiǎo píng lǐ de jīn yóu dào huí yóu tán zhè shí yóu tán lǐ gòng yǒu jīn rán hòu bǎ dà píng lǐ shèng xià de jīn yóu dào rù xiǎo píng",
+      "zài yí cì cóng yóu tán lǐ dào jīn yóu zhuāng mǎn dà píng yóu tán lǐ jiù zhǐ shèng xià jīn le",
+      "zhè shí xiǎo píng lǐ yǐ yǒu jīn yóu zài cóng dà píng lǐ dào rù jīn jiù zhuāng mǎn le xiǎo píng dà píng lǐ jiù yǒu le jīn yóu",
+      "zuì hòu bǎ xiǎo píng lǐ de jīn yóu dào huí yóu tán yóu tán lǐ yě jiù yǒu jīn yóu le",
+      "yě xǔ nǐ yǐ wéi zhè yàng de fēn fǎ shì ǒu rán còu qiǎo de shì ba shí jì shàng zhè lǐ bāo hán zhāo shù xué dào lǐ",
+      "yīn wèi rèn yì liǎng gè hù sù de shù tōng guò xǔ duō cì de jiā fǎ hé jiǎn fǎ yǐ hòu huì dé dào yí gè jié guǒ",
+      "pì rú liǎng gè hù sù de shù yǔ tōng guò jǐ cì jiā jiǎn yǐ hòu néng bù néng dé dào ne",
+      "kě yǐ de zài shàng miàn zhè ge wèn tí de fēn fǎ de bù zhòu lǐ dì bù dé dào yóu tán lǐ shèng xià jīn yóu zhè shì yí gè guān jiàn zhè ge jiù shì lì yòng liǎng gè hù sù de shù yǔ tōng guò xǔ duō cì jiā fǎ hé jiǎn fǎ yǐ hòu dé lái de dào le zhè ge xià miàn de bù zhòu jiù méi yǒu duō dà de kùn nán gēn jù tóng yàng de dào lǐ xià miàn de wèn tí nǐ kě shì shì kàn yǒu yí gè zhuāng mǎn jīn yóu de yóu tán lìng wài hái yǒu liǎng gè píng yí gè zhuāng mǎn gāng gāng shì jīn hái yǒu yí gè zhuāng mǎn shì jīn xiàn zài yòng zhè liǎng gè píng zuò wéi liáng qì bǎ yóu tán lǐ de jīn yóu píng jūn fēn chéng liǎng gè jīn yīng gāi zěn yàng fēn fǎ",
+      "zhè xiē yǒu qù de shù xué wèn tí kě yǐ jiā shēn wǒ men duì shù xué de lǐ jiě rú guǒ wǒ men xué dào dài shù shí yí dìng huì fā xiàn zhè xiē wèn tí shì hé èr yuán yī cì fāng chéng de zhěng shù jiě yǒu mì qiè guān lián"
+    ]
+  }
+}

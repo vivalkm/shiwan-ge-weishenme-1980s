@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:026",
+  "volume_id": "数学_1",
+  "legacy_n": 26,
+  "title": "为什么｜会等于2，错在哪里？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "1就是1,2就是2，1和2怎么会相等呢？但是看看下面这个演算，好象又可以是相等的，你看问题到底错在哪设a和b是两个相等的正数那么你仔细检查这道题目每一步的变换过程，是不是都有根据，都是合理的？由于a=a。（这是根据等量公理）2ー8＝a6ー6。（这也是根据等量公理）（a+6）（aー6）=6（a_6）。（根据因式分解法则）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "这一步是约分，是等号的两边各除以a一6。哟！毛病就出在这里了。因为这个问题的假设是a=b，也就是说a-b=0。笭是不能做除数的，怎么能在等式两边都以零除呢？所以就得出了错误的结果。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "0，为什么不能做除数呢？我们可以再来看看，如果0能够做除数，那么，5-0等于什么？这就是说，你能不能找出一个数来，使它跟0相乘正好等于5？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "大家都清楚，任何数跟0相乘，只能得到0，而决不会等于别的什么数。这就是说，除数是0的话，商是不存在的也许有人想，0-0是不是可以有无穷个商呢？正是这样。我们知道，四则运算结果应该保证是唯一的。所以说，0-0是没有意义能，也就是说，除数是不可以为0",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 60,
+    "printed_last": 61,
+    "legacy_end_exclusive": 61,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "5bfc93efd0949ec64968022118c01f53ffdd4ea3d890ae29115041fd33363d10",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "plant"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 167,
+        "t": "为什么袋鼠只分布在少数地区？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "plant"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "所以说，0-0是没有意义能，也就是说，除数是不可以为0。",
+    "rare": [
+      "笭"
+    ],
+    "easy": true,
+    "ratio": 0.003,
+    "chars": 442,
+    "py": [
+      "jiù shì jiù shì hé zěn me huì xiāng děng ne dàn shì kàn kàn xià miàn zhè ge yǎn suàn hǎo xiàng yòu kě yǐ shì xiāng děng de nǐ kàn wèn tí dào dǐ cuò zài nǎ shè hé shì liǎng gè xiāng děng de zhèng shù nà me nǐ zǐ xì jiǎn chá zhè dào tí mù měi yī bù de biàn huàn guò chéng shì bú shì dōu yǒu gēn jù dōu shì hé lǐ de yóu yú zhè shì gēn jù děng liàng gōng lǐ zhè yě shì gēn jù děng liàng gōng lǐ gēn jù yīn shì fēn jiě fǎ zé",
+      "zhè yī bù shì yuē fēn shì děng hào de liǎng biān gè chú yǐ yī yō máo bìng jiù chū zài zhè lǐ le yīn wèi zhè ge wèn tí de jiǎ shè shì yě jiù shì shuō líng shì bù néng zuò chú shù de zěn me néng zài děng shì liǎng biān dōu yǐ líng chú ne suǒ yǐ jiù dé chū le cuò wù de jié guǒ",
+      "wèi shén me bù néng zuò chú shù ne wǒ men kě yǐ zài lái kàn kàn rú guǒ néng gòu zuò chú shù nà me děng yú shén me zhè jiù shì shuō nǐ néng bù néng zhǎo chū yí gè shù lái shǐ tā gēn xiāng chéng zhèng hǎo děng yú",
+      "dà jiā dōu qīng chǔ rèn hé shù gēn xiāng chéng zhǐ néng dé dào ér jué bù huì děng yú bié de shén me shù zhè jiù shì shuō chú shù shì de huà shāng shì bù cún zài de yě xǔ yǒu rén xiǎng shì bú shì kě yǐ yǒu wú qióng gè shāng ne zhèng shì zhè yàng wǒ men zhī dào sì zé yùn suàn jié guǒ yīng gāi bǎo zhèng shì wéi yī de suǒ yǐ shuō shì méi yǒu yì yì néng yě jiù shì shuō chú shù shì bù kě yǐ wéi"
+    ]
+  }
+}

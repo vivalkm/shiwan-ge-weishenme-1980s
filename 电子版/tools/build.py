@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""从 OCR 缓存生成《十万个为什么》电子版数据。
-用法：python3 tools/build.py
-  构建 tools/pipeline.json 中列出、且 OCR 已完成（220dpi）的所有册，并合入 corrections/ 下的修正。
-依赖：.work/ocr（tools/ocr_all.py 生成）、.work/vendor（pypinyin）。
+"""Publish editable article sources (default); no OCR cleanup/corrections reapplied.
+  python tools/build.py             # source -> reader/search data
+  python tools/build.py check       # source/generated consistency
+  python tools/build.py --legacy-ocr # explicit historical OCR reconstruction
+The legacy path writes old generated data only; it must never overwrite sources.
 """
 import argparse, collections, difflib, glob, json, math, os, re, sys
 from pathlib import Path
@@ -16,7 +17,6 @@ OUT = APP / 'data'
 CORR = APP / 'corrections'
 PIPELINE = APP / 'tools' / 'pipeline.json'
 sys.path.insert(0, str(WORK / 'vendor'))
-from pypinyin import pinyin, Style
 
 
 def vol_key(stem):
@@ -285,6 +285,7 @@ def topics_of(title, body, concepts):
 
 
 def syllables(s):
+    from pypinyin import pinyin, Style
     out = []
     for run in CJK_RUN.findall(s):
         out.extend(x[0] for x in pinyin(run, style=Style.TONE, heteronym=False))
@@ -757,7 +758,11 @@ def catalog_of(stems, metas):
 
 
 def main():
+    if '--legacy-ocr' not in sys.argv:
+        import source_build
+        return source_build.main()
     ap = argparse.ArgumentParser()
+    ap.add_argument('--legacy-ocr', action='store_true', help='Explicit historical OCR reconstruction; never updates editable sources')
     ap.parse_args()
     if not CACHE.exists():
         sys.exit('缺少 OCR 缓存，请先运行 tools/ocr_all.py')

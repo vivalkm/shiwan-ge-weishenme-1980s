@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "天文_1:127",
+  "volume_id": "天文_1",
+  "legacy_n": 127,
+  "title": "为什么公历有闰年，农历有闰月？",
+  "author": "周志强",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "你可知道，号称“八十年代第一春”的1980年是闰年吗？闰年二月份有29天。1984年也是闰年。1985年、1986年都是平年二月份只有28天。而农历甲子年（1984年）是十月，也就是说这一年里有两个十月；壬戌年（1982年）是闰四月，也就是说，这一年里有两个四历有年，农历有闰月呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "现今世界上各国通用公历，是根据罗马人的“儒略历”改编而成的。天文学上把地球绕太阳从春分点回到春分点时间，称为一个回归年，其长度是365.2422平太阳日。但是略历却国五月以365二日为一回归年，这样每年差不多要长11分14秒，于是产生了误差。从公元前46年，积累到十六世纪，相差竟达十天之多，结果3月21日的春分日提早到3月11日。于是教皇格列高里十三世就在1582年10月4日命令以第二天（即原来10月5日）为10月15日。并且为了避免以后积累误差起见，将设置闰年的办法也予以规定以公历纪元为标准，凡是能被4整除的年是年；但逢百之年，能被4整除的并不是年，必须要能被400整除才是闰年。例如1980年能被4整除，是闰年。1900年是逢百之年，能被4整除，却不能被400整除，所以不是闰年，而2000年又将是闰年。凡是闰年，在二月份增加一天，全年为366天。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "现在还在使用的农历（又叫夏历），它特点是：既很重视月相盈亏变化，又照顾寒暑时令。它规定大月20日小月29日，因为月相变化一周时间（天文学上叫做一个朔望月）是29.5306日。这样，几个月的平均值就很近似于“朔望月”的长度。因此平年有12个月，全年只有354日或355日，与回归年平均约差10日21时。为了纠正这个误差，所以规定每三年中加一个闰月，五年中加两个月，十九年中共有七个闰月，以求年月的结合；这样农历的闰年共有13个月，全年有384或385日。通过这么巧妙的安排使每月所代表节气相差不致太大，不过，交节气日子不能象公历那样大体上固定，而且它的计算复杂，平年与年日数相差很多天，所以采用公历比农历普遍而便利。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》天文_1.pdf",
+    "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+    "printed_start": 286,
+    "printed_last": 288,
+    "legacy_end_exclusive": 288,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/天文_1.js",
+    "published_article_sha256": "b4b94f26b30e9526ee9c17d1b232e613fe0453dad65237fe899322577ca8b378",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "astro",
+      "math"
+    ],
+    "core": [
+      "天体",
+      "宇宙观测",
+      "空间探索"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 9,
+        "t": "为什么说“日枷风，月枷雨？",
+        "c": "天文与宇宙",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 113,
+        "t": "为什么激光能射到月球上去？",
+        "c": "天文与宇宙",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 146,
+        "t": "在我国西北地区为什么有“四月八，黑霜杀”说法？",
+        "c": "天文与宇宙",
+        "built": true
+      }
+    ],
+    "progress": [
+      "astro",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "壬戌年（1982年）是闰四月，也就是说，这一年里有两个四历有年，农历有闰月呢。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 827,
+    "py": [
+      "nǐ kě zhī dào hào chēng bā shí nián dài dì yī chūn de nián shì rùn nián ma rùn nián èr yuè fèn yǒu tiān nián yě shì rùn nián nián nián dōu shì píng nián èr yuè fèn zhǐ yǒu tiān ér nóng lì jiǎ zi nián nián shì shí yuè yě jiù shì shuō zhè yī nián lǐ yǒu liǎng gè shí yuè rén xū nián nián shì rùn sì yuè yě jiù shì shuō zhè yī nián lǐ yǒu liǎng gè sì lì yǒu nián nóng lì yǒu rùn yuè ne",
+      "xiàn jīn shì jiè shàng gè guó tōng yòng gōng lì shì gēn jù luó mǎ rén de rú lüè lì gǎi biān ér chéng de tiān wén xué shàng bǎ dì qiú rào tài yáng cóng chūn fēn diǎn huí dào chūn fēn diǎn shí jiān chēng wéi yí gè huí guī nián qí cháng dù shì píng tài yáng rì dàn shì lüè lì què guó wǔ yuè yǐ èr rì wèi yī huí guī nián zhè yàng měi nián chà bu duō yào zhǎng fēn miǎo yú shì chǎn shēng le wù chā cóng gōng yuán qián nián jī lěi dào shí liù shì jì xiāng chà jìng dá shí tiān zhī duō jié guǒ yuè rì de chūn fēn rì tí zǎo dào yuè rì yú shì jiào huáng gé liè gāo lǐ shí sān shì jiù zài nián yuè rì mìng lìng yǐ dì èr tiān jí yuán lái yuè rì wèi yuè rì bìng qiě wèi le bì miǎn yǐ hòu jī lěi wù chā qǐ jiàn jiāng shè zhì rùn nián de bàn fǎ yě yǔ yǐ guī dìng yǐ gōng lì jì yuán wèi biāo zhǔn fán shì néng bèi zhěng chú de nián shì nián dàn féng bǎi zhī nián néng bèi zhěng chú de bìng bú shì nián bì xū yào néng bèi zhěng chú cái shì rùn nián lì rú nián néng bèi zhěng chú shì rùn nián nián shì féng bǎi zhī nián néng bèi zhěng chú què bù néng bèi zhěng chú suǒ yǐ bú shì rùn nián ér nián yòu jiāng shì rùn nián fán shì rùn nián zài èr yuè fèn zēng jiā yī tiān quán nián wèi tiān",
+      "xiàn zài hái zài shǐ yòng de nóng lì yòu jiào xià lì tā tè diǎn shì jì hěn zhòng shì yuè xiàng yíng kuī biàn huà yòu zhào gù hán shǔ shí lìng tā guī dìng dà yuè rì xiǎo yuè rì yīn wèi yuè xiàng biàn huà yī zhōu shí jiān tiān wén xué shàng jiào zuò yí gè shuò wàng yuè shì rì zhè yàng jǐ gè yuè de píng jūn zhí jiù hěn jìn sì yú shuò wàng yuè de cháng dù yīn cǐ píng nián yǒu gè yuè quán nián zhǐ yǒu rì huò rì yǔ huí guī nián píng jūn yuē chà rì shí wèi le jiū zhèng zhè ge wù chā suǒ yǐ guī dìng měi sān nián zhōng jiā yí gè rùn yuè wǔ nián zhōng jiā liǎng gè yuè shí jiǔ nián zhōng gòng yǒu qī gè rùn yuè yǐ qiú nián yuè de jié hé zhè yàng nóng lì de rùn nián gòng yǒu gè yuè quán nián yǒu huò rì tōng guò zhè me qiǎo miào de ān pái shǐ měi yuè suǒ dài biǎo jié qì xiāng chà bù zhì tài dà bù guò jiāo jié qì rì zi bù néng xiàng gōng lì nà yàng dà tǐ shàng gù dìng ér qiě tā de jì suàn fù zá píng nián yǔ nián rì shù xiāng chà hěn duō tiān suǒ yǐ cǎi yòng gōng lì bǐ nóng lì pǔ biàn ér biàn lì"
+    ]
+  }
+}

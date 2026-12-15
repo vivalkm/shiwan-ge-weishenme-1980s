@@ -1,5 +1,31 @@
 # 《十万个为什么》1980 年代版 · 电子化项目
 
+OCR 校验与可编辑正文迁移的已确认方案见 [工作计划](docs/ocr-verification-plan.md)；
+分块进度、暂停检查点与下次继续位置见 [状态追踪](docs/ocr-verification-status.md)。
+已完成 1,828 篇正文的无损导入；当前发布流水线读取 `电子版/source/` 中的可编辑正文，
+不再重复 OCR 清理或应用旧校对替换。已完成 40 页的试点校对，修复了物理与化学卷首
+的缺篇和并篇问题。逐篇校对从状态追踪中的批次继续。
+
+## 当前发布工作流
+
+在项目根目录运行：
+
+```powershell
+python 电子版/tools/swhy.py setup
+python 电子版/tools/swhy.py build
+python 电子版/tools/swhy.py export
+python 电子版/tools/swhy.py smoke
+```
+
+直接修改 `电子版/source/articles/<册>/<篇号>.json`，图注在
+`电子版/source/context/illus.json`。构建只生成阅读器数据、拼音、检索与 HTML，
+不会改写正文源。当前发布仅需 Python 与 pypinyin；不需要 macOS OCR 环境。
+详见 [发布说明、验证方法与当前限制](docs/migration/publishing.md)。
+扫描页覆盖、校验记录和待处理问题见 [对照校验工作流](docs/migration/page-mapping-and-review.md)。
+
+下文保留迁移前的 OCR 流水线说明作为历史参考；其中的 `next`、校对任务与依赖要求
+已由上述新流程取代，不应再作为当前正文编辑步骤。
+
 把 14 册扫描 PDF 电子化为「可按篇检索的网页阅读器 + 打印导向的静态站」，并可选合成带书签的合订本 PDF。全书按篇重排，正文带逐字拼音、插图、概念/跨学科关联与注记分层。
 
 在线阅读：https://mazingyu.github.io/shiwan-ge-weishenme-1980s/ （GitHub Pages 发布 `master` 根目录；根 `index.html` 为站点入口，`.nojekyll` 用于跳过 Jekyll 处理，站内相对链接与本地预览一致）。

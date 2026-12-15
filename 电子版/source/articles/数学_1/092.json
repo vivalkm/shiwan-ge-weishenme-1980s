@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:092",
+  "volume_id": "数学_1",
+  "legacy_n": 92,
+  "title": "不用直角尺怎样巧妙地画直角？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "如果有一块长方形木板，它的两条对边是整齐且平行，但另外两条对边参差不齐，需要用锯子锯整齐，而你手边没有直角尺，你能正确地画出一个直角吗？我们拿出一把有刻度的直尺，先在AB边上量出相距30厘米的两个点E和F，然后分别以E点和F点为圆心，以50厘米和40厘米为半径划圆弧，两弧交于G点，连接FG，则LEFG=90°。沿FG锯下，就把BC边锯整齐了。用同样方法，也可以把AD边锯整齐。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "为什么说LEFG是直角呢？因为这时AEFG的三边之比E：FG:EG为3:4：5，恰与勾三股四弦五直角三角形相似。因此，它也是一个直角三角形，长边EG对角LEFG就是直角。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "假若连有刻度的直尺也没有，你要画出直角，又该怎么办呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "我们可以找一根比较直的木杆，用粉笔在木杆上画了两个点M和N。然后把木杆斜放在木板上，使M点靠着木板的边，用粉笔在M和N的位置记下两个点P和Q。再把木杆换一个方向，使N点不动M点靠着木板边，在M点位置记下R点。再把RO延长，在延长线上截取QS=MN连接PS，则LRPS=90°。用这个简捷的方法就可以作出直角，把木板的两条对边锯齐。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "为了证明LRPS是直角我们连结PQ。由于RO=PO=QS，所以AROP与ASQP都是等腰三角形。因此由于LRPS、LPRS、LRSP为ARPS的三个内角它们的和为180°，所以LRPS=90°",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 241,
+    "printed_last": 243,
+    "legacy_end_exclusive": 243,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "8896aa35334152eb073b46066038082500a5c548f6dd3459d1b232856c35e214",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [],
+    "core": [
+      "数学",
+      "观察与实验"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 80,
+        "t": "杜鹃不筑巢、不育雏，它怎样繁殖后代？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 206,
+        "t": "蟹爪水仙是怎样栽培的？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 175,
+        "t": "鱼是怎样睡觉的？",
+        "c": "动物行为",
+        "built": true
+      }
+    ],
+    "progress": [
+      "animal"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因此由于LRPS、LPRS、LRSP为ARPS的三个内角它们的和为180°，所以LRPS=90°。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 562,
+    "py": [
+      "rú guǒ yǒu yī kuài cháng fāng xíng mù bǎn tā de liǎng tiáo duì biān shì zhěng qí qiě píng xíng dàn lìng wài liǎng tiáo duì biān cēn cī bù qí xū yào yòng jù zi jù zhěng qí ér nǐ shǒu biān méi yǒu zhí jiǎo chǐ nǐ néng zhèng què dì huà chū yí gè zhí jiǎo ma wǒ men ná chū yī bǎ yǒu kè dù de zhí chǐ xiān zài biān shàng liàng chū xiāng jù lí mǐ de liǎng gè diǎn hé rán hòu fēn bié yǐ diǎn hé diǎn wèi yuán xīn yǐ lí mǐ hé lí mǐ wèi bàn jìng huà yuán hú liǎng hú jiāo yú diǎn lián jiē zé yán jù xià jiù bǎ biān jù zhěng qí le yòng tóng yàng fāng fǎ yě kě yǐ bǎ biān jù zhěng qí",
+      "wèi shén me shuō shì zhí jiǎo ne yīn wèi zhè shí de sān biān zhī bǐ wèi qià yǔ gōu sān gǔ sì xián wǔ zhí jiǎo sān jiǎo xíng xiāng sì yīn cǐ tā yě shì yí gè zhí jiǎo sān jiǎo xíng zhǎng biān duì jiǎo jiù shì zhí jiǎo",
+      "jiǎ ruò lián yǒu kè dù de zhí chǐ yě méi yǒu nǐ yào huà chū zhí jiǎo yòu gāi zěn me bàn ne",
+      "wǒ men kě yǐ zhǎo yī gēn bǐ jiào zhí de mù gǎn yòng fěn bǐ zài mù gǎn shàng huà le liǎng gè diǎn hé rán hòu bǎ mù gǎn xié fàng zài mù bǎn shàng shǐ diǎn kào zhe mù bǎn de biān yòng fěn bǐ zài hé de wèi zhì jì xià liǎng gè diǎn hé zài bǎ mù gǎn huàn yí gè fāng xiàng shǐ diǎn bù dòng diǎn kào zhe mù bǎn biān zài diǎn wèi zhì jì xià diǎn zài bǎ yán cháng zài yán cháng xiàn shàng jié qǔ lián jiē zé yòng zhè ge jiǎn jié de fāng fǎ jiù kě yǐ zuò chū zhí jiǎo bǎ mù bǎn de liǎng tiáo duì biān jù qí",
+      "wèi le zhèng míng shì zhí jiǎo wǒ men lián jié yóu yú suǒ yǐ yǔ dōu shì děng yāo sān jiǎo xíng yīn cǐ yóu yú wèi de sān gè nèi jiǎo tā men de hé wèi suǒ yǐ"
+    ]
+  }
+}

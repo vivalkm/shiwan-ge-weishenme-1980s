@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:090",
+  "volume_id": "物理_2",
+  "legacy_n": 90,
+  "title": "变压器为什么能够改变电压高低？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "用电地方几乎都少不了变压器。在发电站里，从发电机产生电，首先要通过巨大的变压器，把交流电压升高到几万伏特或几十万伏特高压，然后通过输电线送到城市农村等用电的地方去，这样可以大大地节省输电线上所损耗的电能。到了用电的地方，又要通过变压器把电压降低到几百伏特，供我们开动电动机或点亮电灯。变压器一共有两种，在村头或路旁，我们常常可以看到高高地架在电线杆上的矩形铁，在铁箱周围还装着散热用的铁管，这些铁箱的一边接到高压输电线上，另一边就把低压的交流电供给我们，这些就是降压变压器。还有一种升压变压器，大多是发电厂用来升高电压的。当然、在学校、工厂、家庭里，我们还会用到更小的变压器，如电铃用的变压器，能把照明电网的电压降到3～8伏左右；车床旁边用的行灯变压器把电压降到19～36伏，使我们用电时更加安全。至于收音机、扩音机几乎就没有一个少得了它，晶体管收音机使用变压器才只有墨水瓶盖子大，甚至还要小一些。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "这些形形色色大大小小的变压器，虽然使用的目的和场所不完全相同，但是它们的构造基本都是一样的，原理也都相同，能把高压的交流电转变成为低压的交流电，或者是把低压电转变成高压电。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "为什么变压器能够改变电压呢？这先得看一下它构造。变压器一般有两个独立的线圈，同绕在一个闭合的铁心上，铁心是用硅钢片选成的。接在交流电网前一个线圈叫做初级线圈，另一个叫次级线圈。初级线圈接在电网上以后，就有交流电通过，电流在它的周围空间就产生磁力线，所以铁心里有了限交流电变化相同韵磁力线。这些变化的磁力线，又使得绕在铁心上的线圈产生感应电压，譬如说初级线圈一共有880圈，交流电网前电压是220伏特，那么在初级线圈里的电压也差不多是220伏特，或者说每一圈的电压差不多是四分之一伏特。假定次级线圈有100圈，那么，因为次级线圈也绕在同一个铁心上，所以它感应的电压等于（1/4伏特×100）25伏特。由此可见，变压器所以能够改变电压的高低，主要是因为初级线圈和次级线圈圈数不同。如果初级线圈的圈数比次级线圈多，是降压变压器；初级线圈的圈数比次级线图少，就是升玉变压器。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 150,
+    "printed_last": 152,
+    "legacy_end_exclusive": 152,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "aa76911c78c6cad8057c99d284f194511921efdcd4fc34b778fc4dfc97009c77",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "em",
+      "energy"
+    ],
+    "core": [
+      "电流",
+      "磁场",
+      "静电"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 246,
+        "t": "蓄电池为什么能蓄电？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 212,
+        "t": "为什么电鳐会放电？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 121,
+        "t": "为什么植物里有电？",
+        "c": "电与磁",
+        "built": true
+      }
+    ],
+    "progress": [
+      "em",
+      "energy"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "由此可见，变压器所以能够改变电压的高低，主要是因为初级线圈和次级线圈圈数不同。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 868,
+    "py": [
+      "yòng diàn dì fāng jī hū dōu shào bù liǎo biàn yā qì zài fā diàn zhàn lǐ cóng fā diàn jī chǎn shēng diàn shǒu xiān yào tōng guò jù dà de biàn yā qì bǎ jiāo liú diàn yā shēng gāo dào jǐ wàn fú tè huò jǐ shí wàn fú tè gāo yā rán hòu tōng guò shū diàn xiàn sòng dào chéng shì nóng cūn děng yòng diàn de dì fāng qù zhè yàng kě yǐ dà dà dì jié shěng shū diàn xiàn shàng suǒ sǔn hào de diàn néng dào le yòng diàn de dì fāng yòu yào tōng guò biàn yā qì bǎ diàn yā jiàng dī dào jǐ bǎi fú tè gōng wǒ men kāi dòng diàn dòng jī huò diǎn liàng diàn dēng biàn yā qì yī gòng yǒu liǎng zhǒng zài cūn tóu huò lù páng wǒ men cháng cháng kě yǐ kàn dào gāo gāo dì jià zài diàn xiàn gān shàng de jǔ xíng tiě zài tiě xiāng zhōu wéi hái zhuāng zhe sàn rè yòng de tiě guǎn zhè xiē tiě xiāng de yī biān jiē dào gāo yā shū diàn xiàn shàng lìng yī biān jiù bǎ dī yā de jiāo liú diàn gōng jǐ wǒ men zhè xiē jiù shì jiàng yā biàn yā qì hái yǒu yī zhǒng shēng yā biàn yā qì dà duō shì fā diàn chǎng yòng lái shēng gāo diàn yā de dāng rán zài xué xiào gōng chǎng jiā tíng lǐ wǒ men hái huì yòng dào gèng xiǎo de biàn yā qì rú diàn líng yòng de biàn yā qì néng bǎ zhào míng diàn wǎng de diàn yā jiàng dào fú zuǒ yòu chē chuáng páng biān yòng de xíng dēng biàn yā qì bǎ diàn yā jiàng dào fú shǐ wǒ men yòng diàn shí gèng jiā ān quán zhì yú shōu yīn jī kuò yīn jī jī hū jiù méi yǒu yí gè shǎo dé le tā jīng tǐ guǎn shōu yīn jī shǐ yòng biàn yā qì cái zhǐ yǒu mò shuǐ píng gài zi dà shèn zhì hái yào xiǎo yī xiē",
+      "zhè xiē xíng xíng sè sè dà dà xiǎo xiǎo de biàn yā qì suī rán shǐ yòng de mù dì hé chǎng suǒ bù wán quán xiāng tóng dàn shì tā men de gòu zào jī běn dōu shì yī yàng de yuán lǐ yě dōu xiāng tóng néng bǎ gāo yā de jiāo liú diàn zhuǎn biàn chéng wéi dī yā de jiāo liú diàn huò zhě shì bǎ dī yā diàn zhuǎn biàn chéng gāo yā diàn",
+      "wèi shén me biàn yā qì néng gòu gǎi biàn diàn yā ne zhè xiān dé kàn yī xià tā gòu zào biàn yā qì yì bān yǒu liǎng gè dú lì de xiàn quān tóng rào zài yí gè bì hé de tiě xīn shàng tiě xīn shì yòng guī gāng piàn xuǎn chéng de jiē zài jiāo liú diàn wǎng qián yí gè xiàn quān jiào zuò chū jí xiàn quān lìng yí gè jiào cì jí xiàn quān chū jí xiàn quān jiē zài diàn wǎng shàng yǐ hòu jiù yǒu jiāo liú diàn tōng guò diàn liú zài tā de zhōu wéi kōng jiān jiù chǎn shēng cí lì xiàn suǒ yǐ tiě xīn lǐ yǒu le xiàn jiāo liú diàn biàn huà xiāng tóng yùn cí lì xiàn zhè xiē biàn huà de cí lì xiàn yòu shǐ de rào zài tiě xīn shàng de xiàn quān chǎn shēng gǎn yìng diàn yā pì rú shuō chū jí xiàn quān yī gòng yǒu quān jiāo liú diàn wǎng qián diàn yā shì fú tè nà me zài chū jí xiàn quān lǐ de diàn yā yě chà bu duō shì fú tè huò zhě shuō měi yī quān de diàn yā chà bu duō shì sì fēn zhī yī fú tè jiǎ dìng cì jí xiàn quān yǒu quān nà me yīn wèi cì jí xiàn quān yě rào zài tóng yī gè tiě xīn shàng suǒ yǐ tā gǎn yìng de diàn yā děng yú fú tè fú tè yóu cǐ kě jiàn biàn yā qì suǒ yǐ néng gòu gǎi biàn diàn yā de gāo dī zhǔ yào shì yīn wèi chū jí xiàn quān hé cì jí xiàn quān quān shù bù tóng rú guǒ chū jí xiàn quān de quān shù bǐ cì jí xiàn quān duō shì jiàng yā biàn yā qì chū jí xiàn quān de quān shù bǐ cì jí xiàn tú shǎo jiù shì shēng yù biàn yā qì"
+    ]
+  }
+}

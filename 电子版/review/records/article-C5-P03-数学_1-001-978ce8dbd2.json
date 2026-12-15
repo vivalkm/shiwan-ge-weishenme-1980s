@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C5-P03-数学_1-001-978ce8dbd2",
+  "kind": "article_transcription",
+  "article_id": "数学_1:001",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "978ce8dbd28c986374a76f7a3ce9df6ed7dec5a564e1c82c9a8222da8b3b3147",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T20:20:06.870076+00:00",
+  "method": "Two visual readings of scanned article scope on PDF pages 15-19, with page 20 retained only as boundary context. Restored missing fractions/sentences and both authors; inspected full merchant, thermometer and vertical-addition crops. Unicode fraction glyphs encode the same printed values; the original vertical layout is retained in a hashed scan asset.",
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "十一x：＝这些符号是怎样来的？",
+      "after": "+ − × ÷ ＝这些符号是怎样来的？",
+      "why": "Direct comparison with scanned article; retain original wording and repair transcription/structure."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "谈祥柏",
+      "why": "Direct comparison with scanned article; retain original wording and repair transcription/structure."
+    },
+    {
+      "target": "body",
+      "before": "+、一、×、÷和＝这五个符号，小学生、甚至个别学龄前幼儿就已经懂得它们的意义和用法，在高等数学里也少不了它们。然而，它们的来历确实经过了一段相当曲折的发展道路。\n\n古希腊和印度人不约而同，都是把两个数字写在一起表示加法，例如3+一就写成了3-本。直到今天，从带分数的写法中还可以看到这种方法的遗迹。\n\n如果要表示两数相减，他们就把这两个数字写得离开一些，例如6言的意思就是6-号。\n\n后来，有人用拉丁字母的P（Plus的第一个字母，意思是相加）或P代表相加；用M（Minus的第一个字母，意思是相减）代表相减。例如5P3就表示5+3,7M5就表中世纪后期，欧洲商业逐渐发达。一些商人常在装货的箱子上画一个“+”字，表示重量略为超过一些；画一个“-”字，以表示重量略有不足。文艺复兴时期，意大利的艺术大师芬奇在他的一些作品中采用过“+”和“-”的记号。公元1489年，德国人威德曼在他的著作中才正式用这两个符号来表示加减运算。后来又经过法国数学家韦达的大力宣传与提倡，这两个符号才开始普及，直到1630年，终于获得大家的公认。\n\n在中国，以“李善兰恒等式”闻名于世的数学家李善兰曾经用“⊥”表示“＋”；用“T”表示“-”。由于当时社会上普遍使用筹算和珠算来做加、减、乘、除，因而还没有创立专用的运算符号。\n\n后来逐渐采用了印度数码1、2、3、4、5、6、7、8、9、0（一般叫做阿拉伯数码，其实是印度人发明的），同时也采用了“+”和“一”的记号。在我国清朝末年出版的数学书上，算式还是用直写格式，例如3159+6247=9406那时却一定得写成很明显，这种记法不论是读或写都不方便。辛亥革命后，在启蒙的算术课本上，才逐渐改成现在的记法。\n\n至于×、÷符号的使用，也不过三百多年。据说英国人威廉•奥特来德于1631年在他的著作上用“×”表示乘法，后人就把它沿用至今。\n\n中世纪时，阿拉伯数学相当发达，出了一位大数学家阿尔，花拉子密，他曾用“3/4”或““”来表示3被生除。许多人认为，现在通用的分数记号，来源即出于此。至于“÷”的使用，可以追溯到1630年一位英国人约翰•比尔的著作。人们推测他大概是根据阿拉伯人的除号“_”与比记号“：”合并转化而成的。\n\n在我国，曾把单位乘法叫做“因”，单位除法叫做“归”，被乘数叫“实”，乘数叫“法”，乘的结果叫“积”。在除法中，虽然被除数和除数也叫“实”与“法”，但相除的结果，却叫做现代绝大多数国家的出版物中，都用“+”、“一”来表示加与减，“×”、“一”的使用则远没有“+”、“—”来得普遍。例如，一些国家的课本中用“”代替“×”。在苏联或德国出版物中，很少看到“-”，一般都用比的记号“：”来代替。事实上，比的记号用法可以说与“÷”号基本一样，大可不必再画出中间的一条线。因此，这个“÷”号，现在似乎用得越来越少了。\n\n在这些符号当中，等号是至关重要。巴比伦和埃及曾用过各种记号来表示相等，但最先得到公认的，是古代大数学家刁藩都的记法esti和isas，简写为is和”。在中世纪，用来表示相等的记号有过很大混乱。第一个使用近代“=”号的是雷科德的名著《智慧的磨刀石》。但是“=”号直到十八世纪才普及，当时“=”号前两条线的长度常常被画得很长，雷科德曾说，他所以选择两条等长的平行线作为等号，因为它们再相等不过了。",
+      "after": "+、−、×、÷和＝这五个符号，小学生、甚至个别学龄前幼儿就已经懂得它们的意义和用法，在高等数学里也少不了它们。然而，它们的来历确实经过了一段相当曲折的发展道路。\n\n古希腊和印度人不约而同，都是把两个数字写在一起表示加法，例如3＋¼就写成了3¼。直到今天，从带分数的写法中还可以看到这种方法的遗迹。\n\n如果要表示两数相减，他们就把这两个数字写得离开一些，例如6　⅕的意思就是6－⅕。\n\n后来，有人用拉丁字母的P（Plus的第一个字母，意思是相加）或P̄代表相加；用M（Minus的第一个字母，意思是相减）代表相减。例如5P3就表示5＋3，7M5就表示7－5。\n\n中世纪后期，欧洲商业逐渐发达。一些商人常在装货的箱子上画一个“+”字，表示重量略为超过一些；画一个“−”字，以表示重量略有不足。文艺复兴时期，意大利的艺术大师芬奇在他的一些作品中采用过“+”和“−”的记号。公元1489年，德国人威德曼在他的著作中才正式用这两个符号来表示加减运算。后来又经过法国数学家韦达的大力宣传与提倡，这两个符号才开始普及，直到1630年，终于获得大家的公认。\n\n在中国，以“李善兰恒等式”闻名于世的数学家李善兰，曾经用“⊥”表示“+”；用“T”表示“−”。由于当时社会上普遍使用筹算和珠算来做加、减、乘、除，因而还没有创立专用的运算符号。\n\n后来逐渐采用了印度数码1、2、3、4、5、6、7、8、9、0（一般叫做阿拉伯数码，其实是印度人发明的），同时也采用了“+”和“−”的记号。在我国清朝末年出版的数学书上，算式还是用直写格式，例如3159＋6247＝9406那时却一定得写成\n\n    ＋\n9 │6 3\n4 │2 1\n0 │4 5\n6 │7 9\n\n很明显，这种记法不论是读或写都不方便。辛亥革命后，在启蒙的算术课本上，才逐渐改成现在的记法。\n\n至于×、÷符号的使用，也不过三百多年。据说英国人威廉·奥特来德于1631年在他的著作上用“×”表示乘法，后人就把它沿用至今。\n\n中世纪时，阿拉伯数学相当发达，出了一位大数学家阿尔·花拉子密，他曾用“3/4”或“¾”来表示3被4除。许多人认为，现在通用的分数记号，来源即出于此。至于“÷”的使用，可以追溯到1630年一位英国人约翰·比尔的著作。人们推测他大概是根据阿拉伯人的除号“−”与比的记号“：”合并转化而成的。\n\n在我国，曾把单位乘法叫做“因”，单位除法叫做“归”，被乘数叫“实”，乘数叫“法”，乘的结果叫“积”。在除法中，虽然被除数和除数也叫“实”与“法”，但相除的结果，却叫做“商”。\n\n现代绝大多数国家的出版物中，都用“+”、“−”来表示加与减，“×”、“÷”的使用则远没有“+”、“−”来得普遍。例如，一些国家的课本中用“·”代替“×”。在苏联或德国出版物中，很少看到“÷”，一般都用比的记号“：”来代替。事实上，比的记号的用法可以说与“÷”号基本一样，大可不必再画出中间的一条线。因此，这个“÷”号，现在似乎用得越来越少了。\n\n在这些符号当中，等号是至关重要的。巴比伦和埃及曾用过各种记号来表示相等，但最先得到公认的，是古代大数学家刁藩都的记法esti和isas，简写为is和iˢ。在中世纪，用来表示相等的记号有过很大混乱。第一个使用近代的“＝”号的是雷科德的名著《智慧的磨刀石》。但是“＝”号直到十八世纪才普及，当时“＝”号的两条线的长度常常被画得很长，雷科德曾说，他所以选择两条等长的平行线作为等号，因为它们再相等不过了。",
+      "why": "Direct comparison with scanned article; retain original wording and repair transcription/structure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    }
+  ],
+  "images": []
+}

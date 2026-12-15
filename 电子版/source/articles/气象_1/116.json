@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:116",
+  "volume_id": "气象_1",
+  "legacy_n": 116,
+  "title": "为什么自动记录的雨量筒能记录雨量？",
+  "author": "東家欣",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "雨有大有小，有时雨水很集中，引起江河泛滥，城市积水；有时很小，解决不了旱情。人们为了掌握雨量的多少，常用雨量筒来测定雨量。为了掌握雨量的强度，还需要能自动记录雨量的仪器。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "最常用自动记录雨量仪器是虹吸管雨量计。它内部的主要部分是虹吸管和时钟。虹吸管的一端接在承雨筒接近筒底的筒壁上，虹吸管的另一端在筒外，比筒底还低些。承雨筒中装有一浮筒，会随承雨筒中水面的升降而上下移动。浮筒的顶部装有一弯曲的杠杆，杆端接一支笔尖，随着浮筒的上下可以上下移动。时钟装在钟筒内，随着时钟的走动，钟筒就转动了。在钟筒的表面上附有一张以时间和雨量为坐标的自记纸，笔尖接触自记纸。在降雨时，当承雨筒内水量增加时，浮筒上升，笔尖向上移动，自记纸上划出了线条。随着时钟的走动，雨量的增加，所划的线就成一条曲线。如果在某一瞬息间雨量很大，线条就表示出直线上升，气象台工作人员从自记纸上的曲线变化，就可以读出任何时刻的雨量。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "当承雨筒内雨水满了以后，由于虹吸作用，这些水就会从虹吸管中流走，浮筒随之下降，笔尖也回到起始点，重新记雨量。这样，雨水一次一次地充满承雨筒，虹吸管又一次一次地把水排走，笔尖就一条一条地在自记纸上划出了线条。人们就可以根据这些线条知道任何一段时间的总雨量和雨量强度了。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 219,
+    "printed_last": 221,
+    "legacy_end_exclusive": 221,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "47d2771c7912faf156023fc790664640619e9748a048dcf29ef31be1cd107aa4",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "weather",
+      "energy",
+      "motion"
+    ],
+    "core": [
+      "大气运动",
+      "天气现象",
+      "气候"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 131,
+        "t": "为什么布伞能遮雨？",
+        "c": "天气与气候",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 224,
+        "t": "云母片为什么能撕成薄片？",
+        "c": "天气与气候",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 212,
+        "t": "天空中为什么会出现流星雨？",
+        "c": "天气与气候",
+        "built": true
+      }
+    ],
+    "progress": [
+      "weather",
+      "energy"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "最常用自动记录雨量仪器是虹吸管雨量计。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 528,
+    "py": [
+      "yǔ yǒu dà yǒu xiǎo yǒu shí yǔ shuǐ hěn jí zhōng yǐn qǐ jiāng hé fàn làn chéng shì jī shuǐ yǒu shí hěn xiǎo jiě jué bù liǎo hàn qíng rén men wèi le zhǎng wò yǔ liàng de duō shǎo cháng yòng yǔ liàng tǒng lái cè dìng yǔ liàng wèi le zhǎng wò yǔ liàng de qiáng dù hái xū yào néng zì dòng jì lù yǔ liàng de yí qì",
+      "zuì cháng yòng zì dòng jì lù yǔ liàng yí qì shì hóng xī guǎn yǔ liàng jì tā nèi bù de zhǔ yào bù fèn shì hóng xī guǎn hé shí zhōng hóng xī guǎn de yī duān jiē zài chéng yǔ tǒng jiē jìn tǒng dǐ de tǒng bì shàng hóng xī guǎn de lìng yī duān zài tǒng wài bǐ tǒng dǐ hái dī xiē chéng yǔ tǒng zhōng zhuāng yǒu yī fú tǒng huì suí chéng yǔ tǒng zhōng shuǐ miàn de shēng jiàng ér shàng xià yí dòng fú tǒng de dǐng bù zhuāng yǒu yī wān qū de gàng gǎn gān duān jiē yī zhī bǐ jiān suí zhe fú tǒng de shàng xià kě yǐ shàng xià yí dòng shí zhōng zhuāng zài zhōng tǒng nèi suí zhe shí zhōng de zǒu dòng zhōng tǒng jiù zhuǎn dòng le zài zhōng tǒng de biǎo miàn shàng fù yǒu yī zhāng yǐ shí jiān hé yǔ liàng wèi zuò biāo dì zì jì zhǐ bǐ jiān jiē chù zì jì zhǐ zài jiàng yǔ shí dāng chéng yǔ tǒng nèi shuǐ liàng zēng jiā shí fú tǒng shàng shēng bǐ jiān xiàng shàng yí dòng zì jì zhǐ shàng huà chū le xiàn tiáo suí zhe shí zhōng de zǒu dòng yǔ liàng de zēng jiā suǒ huà de xiàn jiù chéng yī tiáo qū xiàn rú guǒ zài mǒu yī shùn xī jiān yǔ liàng hěn dà xiàn tiáo jiù biǎo shì chū zhí xiàn shàng shēng qì xiàng tái gōng zuò rén yuán cóng zì jì zhǐ shàng de qū xiàn biàn huà jiù kě yǐ dú chū rèn hé shí kè de yǔ liàng",
+      "dāng chéng yǔ tǒng nèi yǔ shuǐ mǎn le yǐ hòu yóu yú hóng xī zuò yòng zhè xiē shuǐ jiù huì cóng hóng xī guǎn zhōng liú zǒu fú tǒng suí zhī xià jiàng bǐ jiān yě huí dào qǐ shǐ diǎn chóng xīn jì yǔ liàng zhè yàng yǔ shuǐ yī cì yī cì dì chōng mǎn chéng yǔ tǒng hóng xī guǎn yòu yī cì yī cì dì bǎ shuǐ pái zǒu bǐ jiān jiù yī tiáo yī tiáo dì zài zì jì zhǐ shàng huà chū le xiàn tiáo rén men jiù kě yǐ gēn jù zhè xiē xiàn tiáo zhī dào rèn hé yī duàn shí jiān de zǒng yǔ liàng hé yǔ liàng qiáng dù le"
+    ]
+  }
+}

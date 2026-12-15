@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:007",
+  "volume_id": "物理_2",
+  "legacy_n": 7,
+  "title": "为什么水落在热油锅里会爆炸？",
+  "author": "贾冰如",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "水一溅入热油锅，马上会产生“劈劈”“拍拍”一阵爆炸声。如果油花溅在皮肤上，还会烫起小泡，疼得很。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "水落在热油锅里，为什么会爆炸呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "这要从水受热后的变化说起：水加热到100°C，就达到了沸点，这时它从原来的液体状态变成气体状态，成了水蒸气。当一滴水落进了热油锅后，由于油的沸点一般都在200°C以上，加热后的油即使没有达到沸点，也早已超过100°C了，所以，水滴的温度立刻升到沸点，变成水蒸气。水变成蒸气以后，它的体积大约要加大1000多倍，这一个体积变化，不但进行得很快，同时又由于水比油重，所以小水点一滴进锅里就沉入锅底，而水蒸气又比油轻，它化成的水蒸气必然要上升跃出油面，因此引起了剧烈的震动，发出了响声和爆炸，溅起了油花。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "你懂得了这个道理，就知道烧菜时不能让热油锅弄进水滴，连炒菜用的铲刀、铁勺上也不能沾着水点。还有含水分多的食物，要放下油锅去煎炸时，必须将食物顺着锅沿，小心低放入锅，以免油花溅到身上。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 8,
+    "printed_last": 10,
+    "legacy_end_exclusive": 10,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "242cb6ac0a4649d70307dd6e28aa085f3402e4d07951a6f1cd03fcb64bcc5fe1",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "heat",
+      "motion",
+      "gas"
+    ],
+    "core": [
+      "热传递",
+      "物态变化",
+      "燃烧"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》植物_2",
+        "p": 41,
+        "t": "为什么水稻抽穗时怕热燥风？",
+        "c": "热与温度",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 50,
+        "t": "为什么水不能燃烧？",
+        "c": "热与温度",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 134,
+        "t": "火太大了，油锅里为什么会跑出股怪味？",
+        "c": "热与温度",
+        "built": true
+      }
+    ],
+    "progress": [
+      "heat",
+      "motion"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这要从水受热后的变化说起：水加热到100°C，就达到了沸点，这时它从原来的液体状态变成气体状态，成了水蒸气。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 404,
+    "py": [
+      "shuǐ yī jiàn rù rè yóu guō mǎ shàng huì chǎn shēng pī pī pāi pāi yī zhèn bào zhà shēng rú guǒ yóu huā jiàn zài pí fū shàng hái huì tàng qǐ xiǎo pào téng dé hěn",
+      "shuǐ luò zài rè yóu guō lǐ wèi shén me huì bào zhà ne",
+      "zhè yào cóng shuǐ shòu rè hòu de biàn huà shuō qǐ shuǐ jiā rè dào jiù dá dào le fèi diǎn zhè shí tā cóng yuán lái de yè tǐ zhuàng tài biàn chéng qì tǐ zhuàng tài chéng le shuǐ zhēng qì dāng yī dī shuǐ luò jìn le rè yóu guō hòu yóu yú yóu de fèi diǎn yì bān dōu zài yǐ shàng jiā rè hòu de yóu jí shǐ méi yǒu dá dào fèi diǎn yě zǎo yǐ chāo guò le suǒ yǐ shuǐ dī de wēn dù lì kè shēng dào fèi diǎn biàn chéng shuǐ zhēng qì shuǐ biàn chéng zhēng qì yǐ hòu tā de tǐ jī dà yuē yào jiā dà duō bèi zhè yí gè tǐ jī biàn huà bù dàn jìn xíng dé hěn kuài tóng shí yòu yóu yú shuǐ bǐ yóu zhòng suǒ yǐ xiǎo shuǐ diǎn yī dī jìn guō lǐ jiù chén rù guō dǐ ér shuǐ zhēng qì yòu bǐ yóu qīng tā huà chéng de shuǐ zhēng qì bì rán yào shàng shēng yuè chū yóu miàn yīn cǐ yǐn qǐ le jù liè de zhèn dòng fā chū le xiǎng shēng hé bào zhà jiàn qǐ le yóu huā",
+      "nǐ dǒng de le zhè ge dào lǐ jiù zhī dào shāo cài shí bù néng ràng rè yóu guō nòng jìn shuǐ dī lián chǎo cài yòng de chǎn dāo tiě sháo shàng yě bù néng zhān zhe shuǐ diǎn hái yǒu hán shuǐ fèn duō de shí wù yào fàng xià yóu guō qù jiān zhá shí bì xū jiāng shí wù shùn zhe guō yán xiǎo xīn dī fàng rù guō yǐ miǎn yóu huā jiàn dào shēn shàng"
+    ]
+  }
+}

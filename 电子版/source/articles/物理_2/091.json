@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:091",
+  "volume_id": "物理_2",
+  "legacy_n": 91,
+  "title": "为什么电车要用直流电，而不用交流电？",
+  "author": "朱鸿鸦",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "从发电厂发出来的电，一般都是交流电，我们日常使用的电动机、电灯的电源也是交流电。可是为什么电车却要把交流电变成直流电后才使用呢？这是因为交流电动机的转速不容易控制，而直流电动机的转速能够随着负载量的大小而自动改变。譬如：当电车上桥、上坡或起动时，负载就很大，这时电动机的转速会自动减慢，通过电动机的电流会自动加强，使电动机的动力适当加大，来拖动电车。当电车下桥、下坡或是在平地上行驶时，负载量转轻，这时，电动机的转速就会自动加快，使电车行驶得快一些。由于直流电动机能随驾驶人的意志加快或减慢，使电车更安全地行驶，所以电车电源要用直流电。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 152,
+    "printed_last": 153,
+    "legacy_end_exclusive": 153,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "2413327bf27e5b9d89422fa5fd1209fa83e0bb73315408d585152f7283349136",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "em"
+    ],
+    "core": [
+      "电流",
+      "磁场",
+      "静电"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 212,
+        "t": "为什么电鳐会放电？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 306,
+        "t": "为什么电子计算机要用二进位制？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 32,
+        "t": "为什么电焊工人要戴面單？",
+        "c": "电与磁",
+        "built": true
+      }
+    ],
+    "progress": [
+      "em"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这是因为交流电动机的转速不容易控制，而直流电动机的转速能够随着负载量的大小而自动改变。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 268,
+    "py": [
+      "cóng fā diàn chǎng fā chū lái de diàn yì bān dōu shì jiāo liú diàn wǒ men rì cháng shǐ yòng de diàn dòng jī diàn dēng de diàn yuán yě shì jiāo liú diàn kě shì wèi shén me diàn chē què yào bǎ jiāo liú diàn biàn chéng zhí liú diàn hòu cái shǐ yòng ne zhè shì yīn wèi jiāo liú diàn dòng jī de zhuàn sù bù róng yì kòng zhì ér zhí liú diàn dòng jī de zhuàn sù néng gòu suí zhe fù zài liàng de dà xiǎo ér zì dòng gǎi biàn pì rú dāng diàn chē shàng qiáo shàng pō huò qǐ dòng shí fù zài jiù hěn dà zhè shí diàn dòng jī de zhuàn sù huì zì dòng jiǎn màn tōng guò diàn dòng jī de diàn liú huì zì dòng jiā qiáng shǐ diàn dòng jī de dòng lì shì dàng jiā dà lái tuō dòng diàn chē dāng diàn chē xià qiáo xià pō huò shì zài píng dì shàng háng shǐ shí fù zài liàng zhuǎn qīng zhè shí diàn dòng jī de zhuàn sù jiù huì zì dòng jiā kuài shǐ diàn chē xíng shǐ dé kuài yī xiē yóu yú zhí liú diàn dòng jī néng suí jià shǐ rén de yì zhì jiā kuài huò jiǎn màn shǐ diàn chē gèng ān quán dì xíng shǐ suǒ yǐ diàn chē diàn yuán yào yòng zhí liú diàn"
+    ]
+  }
+}

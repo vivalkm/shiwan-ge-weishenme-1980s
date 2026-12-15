@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:066",
+  "volume_id": "物理_2",
+  "legacy_n": 66,
+  "title": "为什么光可以用来控制电路？",
+  "author": "徐青山",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "某次展览会上，展出过一个有趣的玩具。那是一只木制的小狗。假如谁用手电筒朝着它的两眼照去的话，这只小狗就会发出“汪”、“汪”的叫声，并摇着尾巴向你慢慢地走过来：要是你转向左面，它也跟着向左转弯，直到你关了电筒，它才安静地停止下来。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "这是怎么一回事呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "话得从头说起。那是19世纪80年代的事了，科学家们在实验中发现，当光照在某些金属板上时，金属板就会呈现带电的现象。后来经过了一系列的研究，人们才知道任何物质都是由原子组成的，而原子又包含着原子核和核外电子两大部分。某些金属的核外电子特别活跃，很容易在外界的作用（如热和光）下，脱离原子核束缚，跳出金属板的表面，使金属呈带电现象。如果用光照射一块金属板，同时用另外一块带正电的金属板，来吸收这些跳出来的电子并且用导线把它们联接起来，那么电子就会源源不绝地循环起来，这样就形成了由光而发生的电流。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "小狗的两只眼睛正是根据这个原理制成的“光电管”，两只前脚上各有一个电动机，当两只眼睛中的光电管同时受到激发的时候，左脚和右脚的电动机同时转动，小狗就向你直奔而来，如果只有左面的眼睛受光，那么就只有右脚的电动机被开动起来，小狗就向左转弯了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "这种由光产生电流的光电装置已被广泛地应用到日常生活和工业生产上来了。现代化车站往往会在旅客走到门前的时候，不必旅客放下手里的行李，门就自动打开了。这就是因旅客走到门口，截断了一条不受人注意的光束，而带动了电门启闭开关的缘故。在工厂里，为了保障操作的安全，万一工人偶而疏忽把手伸进机床危险区域时候，机床就会自动停住，也就是这个道理。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "光电装置还可以用来代替人担任警卫，譬如勘探队员和野外工作人员，只要在帐篷四周布下可见或不可见的光线，并把它们与报警讯号联系起来，就会在野兽闯入营地的时候，因为截断光线而发出警铃声。光电装置也常常用来担负仓库中自动灭火的任务，哪怕只是十分微小的一粒火星，灵的光电装置就会在不到十分之一秒时间内，启动自动救火设备，扑熄火灾，不使人民财产受到损失。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 102,
+    "printed_last": 104,
+    "legacy_end_exclusive": 104,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "58a2ffdeec008b43bc7c6e2875742e3bda0ee7fca57418a56f4087a7fa56a0a8",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "light",
+      "em",
+      "motion"
+    ],
+    "core": [
+      "光的反射",
+      "色彩成因",
+      "视觉"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 16,
+        "t": "为什么用光波可以作化学分析？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 297,
+        "t": "为什么用天文望远镜可以看见肉眼看不到的星星？",
+        "c": "光与颜色",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 232,
+        "t": "为什么在陶瓷器皿上，可以烧出各种美丽颜色？",
+        "c": "光与颜色",
+        "built": true
+      }
+    ],
+    "progress": [
+      "light",
+      "em"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "光电装置还可以用来代替人担任警卫，譬如勘探队员和野外工作人员，只要在帐篷四周布下可见或不可见的光线，并把它们与报警讯号联系起来…。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 824,
+    "py": [
+      "mǒu cì zhǎn lǎn huì shàng zhǎn chū guò yí gè yǒu qù de wán jù nà shì yī zhī mù zhì de xiǎo gǒu jiǎ rú shuí yòng shǒu diàn tǒng cháo zhe tā de liǎng yǎn zhào qù de huà zhè zhǐ xiǎo gǒu jiù huì fā chū wāng wāng de jiào shēng bìng yáo zhe wěi ba xiàng nǐ màn màn dì zǒu guò lái yào shì nǐ zhuǎn xiàng zuǒ miàn tā yě gēn zhe xiàng zuǒ zhuǎn wān zhí dào nǐ guān le diàn tǒng tā cái ān jìng dì tíng zhǐ xià lái",
+      "zhè shì zěn me yī huí shì ne",
+      "huà dé cóng tóu shuō qǐ nà shì shì jì nián dài de shì le kē xué jiā men zài shí yàn zhōng fā xiàn dāng guāng zhào zài mǒu xiē jīn shǔ bǎn shàng shí jīn shǔ bǎn jiù huì chéng xiàn dài diàn de xiàn xiàng hòu lái jīng guò le yī xì liè de yán jiū rén men cái zhī dào rèn hé wù zhì dōu shì yóu yuán zi zǔ chéng de ér yuán zi yòu bāo hán zhe yuán zǐ hé hé hé wài diàn zi liǎng dà bù fèn mǒu xiē jīn shǔ de hé wài diàn zi tè bié huó yuè hěn róng yì zài wài jiè de zuò yòng rú rè huo guāng xià tuō lí yuán zǐ hé shù fù tiào chū jīn shǔ bǎn de biǎo miàn shǐ jīn shǔ chéng dài diàn xiàn xiàng rú guǒ yòng guāng zhào shè yī kuài jīn shǔ bǎn tóng shí yòng lìng wài yī kuài dài zhèng diàn de jīn shǔ bǎn lái xī shōu zhè xiē tiào chū lái de diàn zi bìng qiě yòng dǎo xiàn bǎ tā men lián jiē qǐ lái nà me diàn zi jiù huì yuán yuán bù jué dì xún huán qǐ lái zhè yàng jiù xíng chéng le yóu guāng ér fā shēng de diàn liú",
+      "xiǎo gǒu de liǎng zhǐ yǎn jīng zhèng shì gēn jù zhè ge yuán lǐ zhì chéng de guāng diàn guǎn liǎng zhǐ qián jiǎo shàng gè yǒu yí gè diàn dòng jī dāng liǎng zhǐ yǎn jīng zhōng de guāng diàn guǎn tóng shí shòu dào jī fā de shí hòu zuǒ jiǎo hé yòu jiǎo de diàn dòng jī tóng shí zhuǎn dòng xiǎo gǒu jiù xiàng nǐ zhí bēn ér lái rú guǒ zhǐ yǒu zuǒ miàn de yǎn jīng shòu guāng nà me jiù zhǐ yǒu yòu jiǎo de diàn dòng jī bèi kāi dòng qǐ lái xiǎo gǒu jiù xiàng zuǒ zhuǎn wān le",
+      "zhè zhǒng yóu guāng chǎn shēng diàn liú de guāng diàn zhuāng zhì yǐ bèi guǎng fàn dì yìng yòng dào rì cháng shēng huó hé gōng yè shēng chǎn shàng lái le xiàn dài huà chē zhàn wǎng wǎng huì zài lǚ kè zǒu dào mén qián de shí hòu bù bì lǚ kè fàng xià shǒu lǐ de xíng lǐ mén jiù zì dòng dǎ kāi le zhè jiù shì yīn lǚ kè zǒu dào mén kǒu jié duàn le yī tiáo bù shòu rén zhù yì de guāng shù ér dài dòng le diàn mén qǐ bì kāi guān de yuán gù zài gōng chǎng lǐ wèi le bǎo zhàng cāo zuò de ān quán wàn yī gōng rén ǒu ér shū hū bǎ shǒu shēn jìn jī chuáng wēi xiǎn qū yù shí hòu jī chuáng jiù huì zì dòng tíng zhù yě jiù shì zhè ge dào lǐ",
+      "guāng diàn zhuāng zhì hái kě yǐ yòng lái dài tì rén dān rèn jǐng wèi pì rú kān tàn duì yuán hé yě wài gōng zuò rén yuán zhǐ yào zài zhàng péng sì zhōu bù xià kě jiàn huò bù kě jiàn de guāng xiàn bìng bǎ tā men yǔ bào jǐng xùn hào lián xì qǐ lái jiù huì zài yě shòu chuǎng rù yíng dì de shí hòu yīn wèi jié duàn guāng xiàn ér fā chū jǐng líng shēng guāng diàn zhuāng zhì yě cháng cháng yòng lái dān fù cāng kù zhōng zì dòng miè huǒ de rèn wù nǎ pà zhǐ shì shí fēn wēi xiǎo de yī lì huǒ xīng líng de guāng diàn zhuāng zhì jiù huì zài bú dào shí fēn zhī yī miǎo shí jiān nèi qǐ dòng zì dòng jiù huǒ shè bèi pū xī huǒ zāi bù shǐ rén mín cái chǎn shòu dào sǔn shī"
+    ]
+  }
+}

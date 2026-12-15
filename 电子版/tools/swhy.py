@@ -36,7 +36,7 @@ def mtime(p):
 
 
 def conf():
-    return json.loads((TOOLS / 'pipeline.json').read_text())
+    return json.loads((TOOLS / 'pipeline.json').read_text(encoding='utf-8'))
 
 
 # ---------------- 环境 ----------------
@@ -57,6 +57,12 @@ def missing_deps():
 
 def cmd_setup(_):
     WORK.mkdir(exist_ok=True)
+    import source_build as S
+    if S.enabled(APP):
+        if importlib.util.find_spec('pypinyin') is None and not (WORK / 'vendor' / 'pypinyin').exists():
+            subprocess.run([PY, '-m', 'pip', 'install', '--target', str(WORK / 'vendor'), 'pypinyin==0.55.0'], check=True)
+        print('Editable-source publishing ready; OCR tools are not required.')
+        return 0
     if not (WORK / 'bin' / 'ocr').exists() and shutil.which('swiftc'):
         (WORK / 'bin').mkdir(parents=True, exist_ok=True)
         subprocess.run(['swiftc', '-O', str(TOOLS / 'ocr.swift'), '-o', str(WORK / 'bin' / 'ocr')], check=True)
@@ -140,11 +146,17 @@ def export_fresh():
 
 
 def T_load_manifest():
+    import source_build as S
+    if S.enabled(APP):
+        return S.B.load_js(APP / 'data' / 'manifest.js')
     import tasks as T
     return T.load_js(APP / 'data' / 'manifest.js')
 
 
 def T_load_vol(v):
+    import source_build as S
+    if S.enabled(APP):
+        return S.B.load_js(APP / 'data' / 'vols' / f'{v}.js')
     import tasks as T
     return T.load_js(APP / 'data' / 'vols' / f'{v}.js')
 
@@ -177,6 +189,15 @@ def task_msg(kind, vol, nums):
 
 
 def cmd_next(a):
+    import source_build as S
+    if S.enabled(APP):
+        try:
+            S.run('check')
+        except (ValueError, OSError, KeyError) as exc:
+            return say('RUN', 'python tools/swhy.py build', f'Validation detail: {exc}')
+        if not export_fresh():
+            return say('RUN', 'python tools/swhy.py export')
+        return say('REVIEW', 'Publishing is current. Continue the page-mapping and scan-review chunks in docs/ocr-verification-status.md; build success does not verify OCR.')
     import tasks as T
     miss = missing_deps()
     if miss:
@@ -239,6 +260,19 @@ def cmd_next(a):
 
 # ---------------- status ----------------
 def cmd_status(_):
+    import source_build as S
+    if S.enabled(APP):
+        try:
+            outputs = S.generate(APP)
+            for rel, (_, volume) in outputs.items():
+                if rel.startswith('vols/'):
+                    states = [a['verification']['status'] for a in volume['articles']]
+                    print(f'{Path(rel).stem}: {len(states)} editable articles; scan-verified {states.count("verified")}; unverified {states.count("unverified")}; needs review {states.count("needs_review")}')
+            S.check_outputs(outputs, APP)
+            print(outputs['manifest.js'][1]['verification'])
+        except (ValueError, OSError, KeyError) as exc:
+            print(f'Build stale/invalid: {exc}')
+        return 0
     import tasks as T
     print(f'发布清单：{conf()["volumes"]}')
     print('册        OCR        构建  插图  质检   校对(完成/转人工/总)  标注        补注(已上线)  待审')
@@ -266,6 +300,17 @@ a_all = False
 
 # ---------------- smoke ----------------
 def cmd_smoke(_):
+    import source_build as S
+    if S.enabled(APP):
+        try:
+            outputs = S.run('check')
+            import source_checks
+            source_checks.check_html(APP, outputs)
+        except (ValueError, OSError, KeyError) as exc:
+            print(f'Source publishing check failed: {exc}')
+            return 1
+        print('Reader data, search and exported HTML match editable sources; scan review remains pending.')
+        return 0
     import re
     import tasks as T
     errs = []
@@ -322,6 +367,10 @@ def cmd_smoke(_):
 
 # ---------------- 其他子命令 ----------------
 def cmd_tasks(a):
+    import source_build as S
+    if S.enabled(APP):
+        print('Legacy correction tasks are disabled for editable sources. Edit source/articles directly and retain review evidence.')
+        return 1
     import tasks as T
     if not build_fresh(a.vol):
         print('构建已过期，先运行 python3 tools/swhy.py build'); return 1
@@ -331,6 +380,10 @@ def cmd_tasks(a):
 
 
 def cmd_submit(a):
+    import source_build as S
+    if S.enabled(APP):
+        print('Legacy correction submission is disabled: edit authoritative source files instead.')
+        return 1
     import tasks as T
     code = 0
     for n in [int(x) for x in str(a.n).split(',') if x.strip()]:
@@ -432,6 +485,10 @@ def main():
     p = sp.add_parser('approve'); p.add_argument('kind', choices=['notes'])
     p.add_argument('--vol', required=True); p.add_argument('--n', required=True)
     a = ap.parse_args()
+    import source_build as S
+    if S.enabled(APP) and a.cmd in ('approve', 'reset', 'review', 'sample', 'illus', 'ocr'):
+        print('Historical OCR/correction command disabled in source mode; use explicit legacy scripts only to produce review proposals.')
+        return 1
     if a.cmd == 'status':
         a_all = a.all
     simple = {
@@ -459,4 +516,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

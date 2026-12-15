@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:103",
+  "volume_id": "数学_1",
+  "legacy_n": 103,
+  "title": "什么叫概率？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "现在有式样、大小完全相同的四张硬纸片，上面分别写了1、2、3、4四个不同的数字。如果不看数字，任意抽一张取出来的那一张是什么数字呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "不一定，1、2、3、4都是可能的。因为它们的式样、大小完全相同。我们又是任意抽取的。应该说，1、2、3、4这几个数字被抽出的机会完全均等。所以，每一个数字被抽取的机会都是去。这是理论。实践怎样呢？如果你这样试抽比较多的次数，譬如说一万次，那么，我们会发现，1、2、3、4被抽取的次数，大致都接近于2500次，即都接近于上帕次数。实践和理论是一致的。抽取的次数越多，这个数字可以越接近。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "在数学里，我们把一件事情可能发生的次数，在实践总次数中的那个比值，叫做这件事情发生的概率。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "这里，在每一次抽取中，抽出的数字是1、2、3或4的概率都是去。而它们的总和是1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "让我们把问题再搞复杂一点。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "如果在每次抽取中同时抽出两张，把两张的数字加起来，那么，这两个数字的和等于5的概率是多少呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "这里，总共可以有5种结果，即它们和是3、4、5、6或7。那么，是不是它们的概率都是言不是的，因为它们的机会不是均等的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "这里，一共有6种可能这六种是机会均等的。其中有二种不同情况1+4和2+3结果都是5。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "因此，我们说，和是5的概率应该是多即号。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "大量实践后的统计结果证明，这样的估计也是符合实际理论。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "我们再搞得复杂一点。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "如果连续抽取两次，每次只抽一张，抽后仍旧放还。这样连抽二次都抽到2字的概率是多少呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "我们可以这样分析。如果实践4000次。因为1、2、3、4是机会均等。结果是抽到2字的次数是接近1000次的。在第一次抽不到2的3000次中第二次抽取时，不论再抽到什么，都不符合要求。第一次抽到2的1000次中，第二次又抽到2的应该接近1000前安，即250次。所以连续两次都抽到2的概率应该是16。即卡×元。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "当然，不要忘记，这叫概率，在具体实践中，是接近了。不能要求一点点也没有相差的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "概率计算对我们的日常生活有没有用处呢？有的。譬如在大量生产某种产品时，要抽样检验，估计废品率；譬如在高炮部队炮打敢于侵犯我国领空的敌机时，要计算命中率等等，都要用到概率的计算。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "因为概率的计算有许多重要的用处，所以已经发展成为数学的一门分支，叫做“概率论”。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 264,
+    "printed_last": 267,
+    "legacy_end_exclusive": 267,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "2f7be565b6103c01819c352f1538d82b3a88a96a1b13625df9f33f9cfb4d7360",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "sound"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 167,
+        "t": "为什么袋鼠只分布在少数地区？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "sound"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因为概率的计算有许多重要的用处，所以已经发展成为数学的一门分支，叫做“概率论”。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 923,
+    "py": [
+      "xiàn zài yǒu shì yàng dà xiǎo wán quán xiāng tóng de sì zhāng yìng zhǐ piàn shàng miàn fēn bié xiě le sì gè bù tóng de shù zì rú guǒ bù kàn shù zì rèn yì chōu yī zhāng qǔ chū lái de nà yī zhāng shì shén me shù zì ne",
+      "bù yí dìng dōu shì kě néng de yīn wèi tā men de shì yàng dà xiǎo wán quán xiāng tóng wǒ men yòu shì rèn yì chōu qǔ de yīng gāi shuō zhè jǐ gè shù zì bèi chōu chū de jī huì wán quán jūn děng suǒ yǐ měi yí gè shù zì bèi chōu qǔ de jī huì dōu shì qù zhè shì lǐ lùn shí jiàn zěn yàng ne rú guǒ nǐ zhè yàng shì chōu bǐ jiào duō de cì shù pì rú shuō yī wàn cì nà me wǒ men huì fā xiàn bèi chōu qǔ de cì shù dà zhì dōu jiē jìn yú cì jí dōu jiē jìn yú shàng pà cì shù shí jiàn hé lǐ lùn shì yí zhì de chōu qǔ de cì shù yuè duō zhè ge shù zì kě yǐ yuè jiē jìn",
+      "zài shù xué lǐ wǒ men bǎ yī jiàn shì qíng kě néng fā shēng de cì shù zài shí jiàn zǒng cì shù zhōng de nà ge bǐ zhí jiào zuò zhè jiàn shì qíng fā shēng de gài lǜ",
+      "zhè lǐ zài měi yī cì chōu qǔ zhōng chōu chū de shù zì shì huò de gài lǜ dōu shì qù ér tā men de zǒng hé shì",
+      "ràng wǒ men bǎ wèn tí zài gǎo fù zá yì diǎn",
+      "rú guǒ zài měi cì chōu qǔ zhōng tóng shí chōu chū liǎng zhāng bǎ liǎng zhāng de shù zì jiā qǐ lái nà me zhè liǎng gè shù zì de hé děng yú de gài lǜ shì duō shǎo ne",
+      "zhè lǐ zǒng gòng kě yǐ yǒu zhǒng jié guǒ jí tā men hé shì huò nà me shì bú shì tā men de gài lǜ dōu shì yán bú shì de yīn wèi tā men de jī huì bú shì jūn děng de",
+      "zhè lǐ yī gòng yǒu zhǒng kě néng zhè liù zhǒng shì jī huì jūn děng de qí zhōng yǒu èr zhǒng bù tóng qíng kuàng hé jié guǒ dōu shì",
+      "yīn cǐ wǒ men shuō hé shì de gài lǜ yīng gāi shì duō jí hào",
+      "dà liàng shí jiàn hòu de tǒng jì jié guǒ zhèng míng zhè yàng de gū jì yě shì fú hé shí jì lǐ lùn",
+      "wǒ men zài gǎo dé fù zá yì diǎn",
+      "rú guǒ lián xù chōu qǔ liǎng cì měi cì zhǐ chōu yī zhāng chōu hòu réng jiù fàng huán zhè yàng lián chōu èr cì dōu chōu dào zì de gài lǜ shì duō shǎo ne",
+      "wǒ men kě yǐ zhè yàng fēn xī rú guǒ shí jiàn cì yīn wèi shì jī huì jūn děng jié guǒ shì chōu dào zì de cì shù shì jiē jìn cì de zài dì yī cì chōu bú dào de cì zhōng dì èr cì chōu qǔ shí bù lùn zài chōu dào shén me dōu bù fú hé yāo qiú dì yī cì chōu dào de cì zhōng dì èr cì yòu chōu dào de yīng gāi jiē jìn qián ān jí cì suǒ yǐ lián xù liǎng cì dōu chōu dào de gài lǜ yīng gāi shì jí kǎ yuán",
+      "dāng rán bú yào wàng jì zhè jiào gài lǜ zài jù tǐ shí jiàn zhōng shì jiē jìn le bù néng yāo qiú yì diǎn diǎn yě méi yǒu xiāng chà de",
+      "gài lǜ jì suàn duì wǒ men de rì cháng shēng huó yǒu méi yǒu yòng chǔ ne yǒu de pì rú zài dà liàng shēng chǎn mǒu zhǒng chǎn pǐn shí yào chōu yàng jiǎn yàn gū jì fèi pǐn lǜ pì rú zài gāo pào bù duì pào dǎ gǎn yú qīn fàn wǒ guó lǐng kōng de dí jī shí yào jì suàn mìng zhòng lǜ děng děng dōu yào yòng dào gài lǜ de jì suàn",
+      "yīn wèi gài lǜ de jì suàn yǒu xǔ duō zhòng yào de yòng chǔ suǒ yǐ yǐ jīng fā zhǎn chéng wéi shù xué de yī mén fēn zhī jiào zuò gài lǜ lùn"
+    ]
+  }
+}

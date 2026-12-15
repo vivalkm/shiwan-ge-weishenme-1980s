@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -96,7 +100,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>稻<rt>dào</rt></ruby><wbr><ruby>田<rt>tián</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr><ruby>养<rt>yǎng</rt></ruby><wbr><ruby>殖<rt>zhí</rt></ruby><wbr><ruby>满<rt>mǎn</rt></ruby><wbr><ruby>江<rt>jiāng</rt></ruby><wbr><ruby>红<rt>hóng</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>但<rt>dàn</rt></ruby><wbr><ruby>提<rt>tí</rt></ruby><wbr><ruby>高<rt>gāo</rt></ruby><wbr><ruby>土<rt>tǔ</rt></ruby><wbr><ruby>壤<rt>rǎng</rt></ruby><wbr><ruby>肥<rt>féi</rt></ruby><wbr><ruby>力<rt>lì</rt></ruby><wbr>，<ruby>促<rt>cù</rt></ruby><wbr><ruby>使<rt>shǐ</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>稻<rt>dào</rt></ruby><wbr><ruby>增<rt>zēng</rt></ruby><wbr><ruby>产<rt>chǎn</rt></ruby><wbr>，<ruby>而<rt>ér</rt></ruby><wbr><ruby>且<rt>qiě</rt></ruby><wbr><ruby>还<rt>hái</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>抑<rt>yì</rt></ruby><wbr><ruby>制<rt>zhì</rt></ruby><wbr><ruby>杂<rt>zá</rt></ruby><wbr><ruby>草<rt>cǎo</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>长<rt>zhǎng</rt></ruby><wbr>，<ruby>和<rt>hé</rt></ruby><wbr><ruby>起<rt>qǐ</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>提<rt>tí</rt></ruby><wbr><ruby>高<rt>gāo</rt></ruby><wbr><ruby>抗<rt>kàng</rt></ruby><wbr><ruby>旱<rt>hàn</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>力<rt>lì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>作<rt>zuò</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr>。<ruby>在<rt>zài</rt></ruby><wbr><ruby>浙<rt>zhè</rt></ruby><wbr><ruby>江<rt>jiāng</rt></ruby><wbr><ruby>南<rt>nán</rt></ruby><wbr><ruby>部<rt>bù</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>区<rt>qū</rt></ruby><wbr>，<ruby>已<rt>yǐ</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr><ruby>百<rt>bǎi</rt></ruby><wbr><ruby>年<rt>nián</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>养<rt>yǎng</rt></ruby><wbr><ruby>殖<rt>zhí</rt></ruby><wbr><ruby>历<rt>lì</rt></ruby><wbr><ruby>史<rt>shǐ</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/植物_2/p038_0.jpg" alt="插图"><figcaption>原页第 38 页</figcaption></figure>
+<figure><img src="../../assets/illus/植物_2/p038_0.jpg" alt="利用满江红作肥料还有很多优"><figcaption>利用满江红作肥料还有很多优 · 原页第 38 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">的确，根据研究试验和实践，养萍稻田可以增产10～16%，甚至高达40～50%。</p>
@@ -113,5 +117,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2014 / 2023</span><b>从蓝光 LED 到阿秒光脉冲</b> · 光与颜色<br>1980 年代还没有高效蓝光 LED，白光照明靠白炽灯和荧光灯。1990 年代初发明的高效蓝光 LED 让节能白光成为现实，获 2014 年诺贝尔物理学奖；2023 年物理学奖又授予产生阿秒光脉冲、用来观察电子运动的方法。<br><span class="src">来源：诺贝尔物理学奖 2014、2023</span></p>
 <p><span class="yr">2017—2020</span><b>植物科学这几十年</b><br>基因组测序、基因编辑与活体成像，让光合效率、开花、抗逆等机制可被直接观测和定向改良；2017 年冷冻电镜与 2020 年 CRISPR 分别获得诺贝尔化学奖。<br><span class="src">来源：诺贝尔化学奖</span></p>
 </div>
-<div class="foot"><span>《植物（下）》第 18/144 篇 · 印刷页 37—39 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》植物_2.pdf#page=52">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《植物（下）》第 18/144 篇 · 印刷页 37—39 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》植物_2.pdf#page=52">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="017.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="019.html">下一篇 →</a></div></body></html>

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:010",
+  "volume_id": "气象_1",
+  "legacy_n": 10,
+  "title": "为什么说“早霞不出门，晚霞行千里？",
+  "author": "東家欣蒋德隆",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "太阳的白色光实际是红、橙、黄、绿、蓝、靛、紫等一系列有颜色的光波组成的。这些颜色光的波长很不一样，红色光波最长，橙色光波其次，紫色光波最短。空气分子和空气里飘浮着无数细小的灰尘和水滴，它们都能够把太阳的各色光线分散开来，这叫做散射作用。太阳光中的光波波长越短的，象紫色、蓝色光就很容易被散射开来；波长越长的，象红色、橙色光就不容易散射。早晨或傍晚，太阳光是斜射的，它通过空气层的路程比较长，受到散射就减弱得很厉害。减弱得最多的是紫色光，其次是靛、蓝色光等等。减弱得最少的是红色或橙色光。这些减弱后的彩色阳光，照射在天空中、云层上，就形成鲜艳夺目的彩霞。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "在大气中有微小水滴及尘埃时，散射作用比单纯的只有空气分子时要更厉害些，因此，太阳在地平线时，如阳光所透过的远处低层大气中，有小水滴（云滴）及尘埃存在，霞色比没有小水滴及尘埃时更加红些。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "夏季早上，低空空气稳定，很少尘埃，如果当时有鲜艳的红霞，称为早霞。这表明东方低空含有许多水滴，有云层存在，随着太阳升高，热力对流活动也渐向平地发展，云层也会渐密，坏天气渐向本地逼近，本地天气将愈来愈变坏，这就是“早霞不出门”的原因。而在傍晚，由于太阳的一天加热，温度较高，低空大气中水分一般不会很多，但尘埃因对流变弱而可能大量集中到低层。因此，如果出现鲜艳的晚霞，说明这种霞主要是由尘埃等干粒对阳光散射有关，证明西方天气比较干燥。这就说明，西方大气中不会有风暴。按照气流一般由西向东移动的规律，未来本地的天气不会转坏，所以有“晚霞行千里”的说法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "当然，“早霞不出门，晚霞行千里”这是一般的规律，有时也会有例外的情况。例如，当太阳已没入地平线下，一般地平线上霞光应当消失的时候，由于地平线下有云层存在，地平线下的霞光受云层低部的反射，却能使人看到呈现出一片胭脂红色，空气中杂质愈多时，太阳的颜色愈接近于胭脂红。有这种现象时，表明西方地平线下有云层存在，空气十分潮湿混浊，预兆天气将变坏。按照温带的气流一般自西向东移动的规律，未来本地的天气可能转坏，因此又有“日没胭脂红，无雨也有风”的说法。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 21,
+    "printed_last": 24,
+    "legacy_end_exclusive": 24,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "55365d836c7d31df4e75c9b110ed030f443ff6df53f2966f022fb86b6cff310c",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "gas",
+      "light",
+      "astro"
+    ],
+    "core": [
+      "鳃呼吸",
+      "气体交换",
+      "气泡形成"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 80,
+        "t": "为什么说地球上的氧气是从光合作用中得来的？",
+        "c": "气体与液体",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 98,
+        "t": "冬天鸭子在水里为什么不怕冷？",
+        "c": "气体与液体",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 88,
+        "t": "植物为什么也进行呼吸？",
+        "c": "气体与液体",
+        "built": true
+      }
+    ],
+    "progress": [
+      "gas",
+      "light"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "当然，“早霞不出门，晚霞行千里”这是一般的规律，有时也会有例外的情况。",
+    "rare": [
+      "胭"
+    ],
+    "easy": true,
+    "ratio": 0.0039,
+    "chars": 862,
+    "py": [
+      "tài yáng de bái sè guāng shí jì shì hóng chéng huáng lǜ lán diàn zǐ děng yī xì liè yǒu yán sè de guāng bō zǔ chéng de zhè xiē yán sè guāng de bō cháng hěn bù yí yàng hóng sè guāng bō zuì zhǎng chéng sè guāng bō qí cì zǐ sè guāng bō zuì duǎn kōng qì fèn zǐ hé kōng qì lǐ piāo fú zhe wú shù xì xiǎo de huī chén hé shuǐ dī tā men dōu néng gòu bǎ tài yáng de gè sè guāng xiàn fēn sàn kāi lái zhè jiào zuò sǎn shè zuò yòng tài yáng guāng zhōng de guāng bō bō cháng yuè duǎn de xiàng zǐ sè lán sè guāng jiù hěn róng yì bèi sǎn shè kāi lái bō cháng yuè zhǎng de xiàng hóng sè chéng sè guāng jiù bù róng yì sǎn shè zǎo chén huò bàng wǎn tài yáng guāng shì xié shè de tā tōng guò kōng qì céng de lù chéng bǐ jiào zhǎng shòu dào sǎn shè jiù jiǎn ruò dé hěn lì hài jiǎn ruò dé zuì duō de shì zǐ sè guāng qí cì shì diàn lán sè guāng děng děng jiǎn ruò dé zuì shǎo de shì hóng sè huò chéng sè guāng zhè xiē jiǎn ruò hòu de cǎi sè yáng guāng zhào shè zài tiān kōng zhōng yún céng shàng jiù xíng chéng xiān yàn duó mù de cǎi xiá",
+      "zài dà qì zhōng yǒu wēi xiǎo shuǐ dī jí chén āi shí sǎn shè zuò yòng bǐ dān chún de zhǐ yǒu kōng qì fèn zǐ shí yào gèng lì hài xiē yīn cǐ tài yáng zài dì píng xiàn shí rú yáng guāng suǒ tòu guò de yuǎn chù dī céng dà qì zhōng yǒu xiǎo shuǐ dī yún dī jí chén āi cún zài xiá sè bǐ méi yǒu xiǎo shuǐ dī jí chén āi shí gèng jiā hóng xiē",
+      "xià jì zǎo shàng dī kōng kōng qì wěn dìng hěn shǎo chén āi rú guǒ dāng shí yǒu xiān yàn de hóng xiá chēng wéi zǎo xiá zhè biǎo míng dōng fāng dī kōng hán yǒu xǔ duō shuǐ dī yǒu yún céng cún zài suí zhe tài yáng shēng gāo rè lì duì liú huó dòng yě jiàn xiàng píng dì fā zhǎn yún céng yě huì jiàn mì huài tiān qì jiàn xiàng běn dì bī jìn běn dì tiān qì jiāng yù lái yù biàn huài zhè jiù shì zǎo xiá bù chū mén de yuán yīn ér zài bàng wǎn yóu yú tài yáng de yī tiān jiā rè wēn dù jiào gāo dī kōng dà qì zhōng shuǐ fèn yì bān bú huì hěn duō dàn chén āi yīn duì liú biàn ruò ér kě néng dà liàng jí zhōng dào dī céng yīn cǐ rú guǒ chū xiàn xiān yàn de wǎn xiá shuō míng zhè zhǒng xiá zhǔ yào shì yóu chén āi děng gàn lì duì yáng guāng sǎn shè yǒu guān zhèng míng xī fāng tiān qì bǐ jiào gān zào zhè jiù shuō míng xī fāng dà qì zhōng bú huì yǒu fēng bào àn zhào qì liú yì bān yóu xī xiàng dōng yí dòng de guī lǜ wèi lái běn dì de tiān qì bú huì zhuǎn huài suǒ yǐ yǒu wǎn xiá xíng qiān lǐ de shuō fǎ",
+      "dāng rán zǎo xiá bù chū mén wǎn xiá xíng qiān lǐ zhè shì yì bān de guī lǜ yǒu shí yě huì yǒu lì wài de qíng kuàng lì rú dāng tài yáng yǐ mò rù dì píng xiàn xià yì bān dì píng xiàn shàng xiá guāng yīng dāng xiāo shī de shí hòu yóu yú dì píng xiàn xià yǒu yún céng cún zài dì píng xiàn xià de xiá guāng shòu yún céng dī bù de fǎn shè què néng shǐ rén kàn dào chéng xiàn chū yī piàn yān zhī hóng sè kōng qì zhōng zá zhì yù duō shí tài yáng de yán sè yù jiē jìn yú yān zhī hóng yǒu zhè zhǒng xiàn xiàng shí biǎo míng xī fāng dì píng xiàn xià yǒu yún céng cún zài kōng qì shí fēn cháo shī hùn zhuó yù zhào tiān qì jiāng biàn huài àn zhào wēn dài de qì liú yì bān zì xī xiàng dōng yí dòng de guī lǜ wèi lái běn dì de tiān qì kě néng zhuǎn huài yīn cǐ yòu yǒu rì mò yān zhī hóng wú yǔ yě yǒu fēng de shuō fǎ"
+    ]
+  }
+}

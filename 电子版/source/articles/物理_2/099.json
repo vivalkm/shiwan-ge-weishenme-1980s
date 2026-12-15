@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:099",
+  "volume_id": "物理_2",
+  "legacy_n": 99,
+  "title": "为什么收音机内小型电子管的顶部，都涂有一层银灰色的薄膜？",
+  "author": "曹富津",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "当你打开电子管收音机的外壳，你能看见里面有好几个电子管，而且每个电子管内壁上有着一层银灰色的薄膜。这是为什么呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "电子管又叫真空管。顾名思义，电子管内部是抽掉了空气的。为什么电子管要抽成真空呢？因为最简单的电子管有两个电极——阳极和阴极，当加上电压，灯丝炽热后，阴极内部电子得到了较大的能量，就能克服金属表面的阻碍而跳出来。这时候，如果电子管的阳极上有正电压，这些跳出来的电子就向阳极奔去。假若这时候电子管里还残留着空气，那么跳出来的电子就会同空气里的气体分子相碰撞，把气体分子中的电子撞出来，使气体分子变成带正电离子。当这些离子移向阴极时，以一定的速度去撞击阴极，这样一来，电子管阴极的表面很快就被撞坏了。所以真空度是与电子管的寿命有密切关系的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "可是，电子管里的空气不可能百分之百的抽尽。为了延长电子管的寿命，人们想出了一个好办法，这就是在制造电子管时，在电子管里装上一种消气剂（又叫吸气剂）。消气剂一般是由钡钛合金或钡铝合金制成的。在电子管制造过程中，当加上高频电流后，就会产生一种涡流，使消气剂受热而蒸散，于是将电子管里残余的空气吸收掉，这就大大地提高了电子管内的真空度。而钡钛（或钡铝）金属就凝附在玻壳的顶部，形成了一种半透明的银灰色的薄膜。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "一般老式的中型电子管，其消气剂大都装在管子的下部，所以这种电子管的下部都有一层银灰色的薄膜。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 164,
+    "printed_last": 165,
+    "legacy_end_exclusive": 165,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "c4503a832d5aaed9672191910f987fddb24e1d401ae145124364543deb587d10",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "em",
+      "gas",
+      "motion"
+    ],
+    "core": [
+      "电流",
+      "磁场",
+      "静电"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 73,
+        "t": "为什么夏天电灯光下有一群小虫在飞？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 133,
+        "t": "为什么发生雷击时，附近的人会有一些发麻？",
+        "c": "电与磁",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 191,
+        "t": "为什么电子琴能发出美妙动听的声音？",
+        "c": "电与磁",
+        "built": true
+      }
+    ],
+    "progress": [
+      "em",
+      "gas"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "一般老式的中型电子管，其消气剂大都装在管子的下部，所以这种电子管的下部都有一层银灰色的薄膜。",
+    "rare": [
+      "钛"
+    ],
+    "easy": true,
+    "ratio": 0.0038,
+    "chars": 570,
+    "py": [
+      "dāng nǐ dǎ kāi diàn zi guǎn shōu yīn jī de wài ké nǐ néng kàn jiàn lǐ miàn yǒu hǎo jǐ gè diàn zi guǎn ér qiě měi gè diàn zi guǎn nèi bì shàng yǒu zhe yī céng yín huī sè de báo mó zhè shì wèi shén me ne",
+      "diàn zi guǎn yòu jiào zhēn kōng guǎn gù míng sī yì diàn zi guǎn nèi bù shì chōu diào le kōng qì de wèi shén me diàn zi guǎn yào chōu chéng zhēn kōng ne yīn wèi zuì jiǎn dān de diàn zi guǎn yǒu liǎng gè diàn jí yáng jí hé yīn jí dāng jiā shàng diàn yā dēng sī chì rè hòu yīn jí nèi bù diàn zi dé dào le jiào dà de néng liàng jiù néng kè fú jīn shǔ biǎo miàn de zǔ ài ér tiào chū lái zhè shí hòu rú guǒ diàn zi guǎn de yáng jí shàng yǒu zhèng diàn yā zhè xiē tiào chū lái de diàn zi jiù xiàng yáng jí bēn qù jiǎ ruò zhè shí hòu diàn zi guǎn lǐ hái cán liú zhe kōng qì nà me tiào chū lái de diàn zi jiù huì tóng kōng qì lǐ de qì tǐ fèn zǐ xiāng pèng zhuàng bǎ qì tǐ fèn zǐ zhōng de diàn zi zhuàng chū lái shǐ qì tǐ fèn zǐ biàn chéng dài zhèng diàn lí zi dāng zhè xiē lí zi yí xiàng yīn jí shí yǐ yí dìng de sù dù qù zhuàng jī yīn jí zhè yàng yī lái diàn zi guǎn yīn jí de biǎo miàn hěn kuài jiù bèi zhuàng huài le suǒ yǐ zhēn kōng dù shì yǔ diàn zi guǎn de shòu mìng yǒu mì qiè guān xì de",
+      "kě shì diàn zi guǎn lǐ de kōng qì bù kě néng bǎi fēn zhī bǎi de chōu jǐn wèi le yán cháng diàn zi guǎn de shòu mìng rén men xiǎng chū le yí gè hǎo bàn fǎ zhè jiù shì zài zhì zào diàn zi guǎn shí zài diàn zi guǎn lǐ zhuāng shàng yī zhǒng xiāo qì jì yòu jiào xī qì jì xiāo qì jì yì bān shì yóu bèi tài hé jīn huò bèi lǚ hé jīn zhì chéng de zài diàn zi guǎn zhì zào guò chéng zhōng dāng jiā shàng gāo pín diàn liú hòu jiù huì chǎn shēng yī zhǒng wō liú shǐ xiāo qì jì shòu rè ér zhēng sàn yú shì jiāng diàn zi guǎn lǐ cán yú de kōng qì xī shōu diào zhè jiù dà dà dì tí gāo le diàn zi guǎn nèi de zhēn kōng dù ér bèi tài huò bèi lǚ jīn shǔ jiù níng fù zài bō ké de dǐng bù xíng chéng le yī zhǒng bàn tòu míng de yín huī sè de báo mó",
+      "yì bān lǎo shì de zhōng xíng diàn zi guǎn qí xiāo qì jì dà dū zhuāng zài guǎn zi de xià bù suǒ yǐ zhè zhǒng diàn zi guǎn de xià bù dōu yǒu yī céng yín huī sè de báo mó"
+    ]
+  }
+}

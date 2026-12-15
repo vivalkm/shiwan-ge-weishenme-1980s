@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -95,7 +99,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p>X<ruby>光<rt>guāng</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>穿<rt>chuān</rt></ruby><wbr><ruby>透<rt>tòu</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr>，<ruby>医<rt>yī</rt></ruby><wbr><ruby>学<rt>xué</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr><ruby>经<rt>jīng</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>检<rt>jiǎn</rt></ruby><wbr><ruby>查<rt>chá</rt></ruby><wbr><ruby>肺<rt>fèi</rt></ruby><wbr><ruby>部<rt>bù</rt></ruby><wbr>、<ruby>情<rt>qíng</rt></ruby><wbr><ruby>伤<rt>shāng</rt></ruby><wbr><ruby>称<rt>chēng</rt></ruby><wbr><ruby>肠<rt>cháng</rt></ruby><wbr><ruby>胃<rt>wèi</rt></ruby><wbr><ruby>病<rt>bìng</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>内<rt>nèi</rt></ruby><wbr><ruby>部<rt>bù</rt></ruby><wbr><ruby>情<rt>qíng</rt></ruby><wbr><ruby>况<rt>kuàng</rt></ruby><wbr><ruby>长<rt>cháng</rt></ruby><wbr><ruby>期<rt>qī</rt></ruby><wbr><ruby>接<rt>jiē</rt></ruby><wbr><ruby>触<rt>chù</rt></ruby><wbr>X<ruby>光<rt>guāng</rt></ruby><wbr>，<ruby>对<rt>duì</rt></ruby><wbr><ruby>身<rt>shēn</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>利<rt>lì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>，<ruby>还<rt>hái</rt></ruby><wbr><ruby>可<rt>kě</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>放<rt>fàng</rt></ruby><wbr><ruby>射<rt>shè</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr><ruby>病<rt>bìng</rt></ruby><wbr><ruby>因<rt>yīn</rt></ruby><wbr><ruby>此<rt>cǐ</rt></ruby><wbr><ruby>医<rt>yī</rt></ruby><wbr><ruby>院<rt>yuàn</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr><ruby>管<rt>guǎn</rt></ruby><wbr>X<ruby>光<rt>guāng</rt></ruby><wbr><ruby>透<rt>tòu</rt></ruby><wbr><ruby>视<rt>shì</rt></ruby><wbr><ruby>医<rt>yī</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr>，<ruby>都<rt>dōu</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>含<rt>hán</rt></ruby><wbr><ruby>铅<rt>qiān</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>橡<rt>xiàng</rt></ruby><wbr><ruby>皮<rt>pí</rt></ruby><wbr><ruby>制<rt>zhì</rt></ruby><wbr><ruby>带<rt>dài</rt></ruby><wbr>、<ruby>下<rt>xià</rt></ruby><wbr><ruby>套<rt>tào</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>铅<rt>qiān</rt></ruby><wbr><ruby>玻<rt>bō</rt></ruby><wbr><ruby>璃<rt>lí</rt></ruby><wbr><ruby>眼<rt>yǎn</rt></ruby><wbr><ruby>镜<rt>jìng</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>防<rt>fáng</rt></ruby><wbr><ruby>止<rt>zhǐ</rt></ruby><wbr>X<ruby>光<rt>guāng</rt></ruby><wbr><ruby>射<rt>shè</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>身<rt>shēn</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>部<rt>bù</rt></ruby><wbr><ruby>分<rt>fèn</rt></ruby><wbr>。（<ruby>贾<rt>jiǎ</rt></ruby><wbr><ruby>冰<rt>bīng</rt></ruby><wbr><ruby>如<rt>rú</rt></ruby><wbr>）</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/物理_2/p096_0.jpg" alt="插图"><figcaption>原页第 96 页</figcaption></figure>
+<figure><img src="../../assets/illus/物理_2/p096_0.jpg" alt="呢？"><figcaption>呢？ · 原页第 96 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">对于由较重原子组成的物质象铁和铅，X光就不能透过，几乎全部被它“吸收”了，骨骼对X光的吸收比肌肉大150倍，因此在透视人体时…。</p>
@@ -112,5 +116,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2022 / 2025</span><b>像搭积木一样造分子</b> · 原子与分子<br>2022 年诺贝尔化学奖授予「点击化学」与生物正交化学，让分子能像搭积木一样可靠拼接；2025 年化学奖授予金属有机框架（MOF）——内部布满可设计孔洞的新材料，可用于气体储存与分离。<br><span class="src">来源：诺贝尔化学奖 2022、2025</span></p>
 <p><span class="yr">2012—2023</span><b>物理学这几十年</b><br>2012 年希格斯玻色子被发现，2015 年首次直接探测到引力波，2022 年量子纠缠实验获诺贝尔物理学奖；阿秒光脉冲（2023）让观察电子运动成为现实。<br><span class="src">来源：诺贝尔物理学奖</span></p>
 </div>
-<div class="foot"><span>《物理（下）》第 62/128 篇 · 印刷页 96—98 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》物理_2.pdf#page=110">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《物理（下）》第 62/128 篇 · 印刷页 96—98 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》物理_2.pdf#page=110">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="061.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="063.html">下一篇 →</a></div></body></html>

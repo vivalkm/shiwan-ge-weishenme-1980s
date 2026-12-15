@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:110",
+  "volume_id": "物理_2",
+  "legacy_n": 110,
+  "title": "为什么电视屏幕上有时会出现滚动的黑条？",
+  "author": "除嘉榴",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "当你看电视的时候，有时会看见屏幕上有一条或两条又粗又黑的黑条，不停地上下滚动着，屏幕上的图像也会随着波动。这是什么原因引起的呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "原来，电视台每秒钟传送25个画面，而每个画面前后传送两次，那就是说，每秒钟要传送50个完整的图像。如果碰到电视机使用的电源系统不稳定，在整流出来的直流中就会出现交流成份，干扰画面的亮暗。如果这时市电的频率恰好是标准的50赫，那么，这种干扰引起的后果，就是在屏幕上呈现一条或两条不滚动的横向黑条子。如果市电的频率低于50赫，那么与电视台工作场频产生差频，就会在屏幕上出现一条或两条向下移动的横向黑条子。例如：当市电为49赫时，在屏幕上会有一条或两条黑条子，每秒钟从上到下移动一次。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "但有些电视接收机，特别是电子管式的电视机，出现滚动的黑条是由于电视机本身质量有问题而引起的。例如：整流电路滤波不良或电源变压器离显像管太近，而变压器外壳隔离又不好，这样，变压器中漏出来的交流磁场也会干扰显像管。由于电源频率不是严格的每秒50赫，而电视台发出的同步信号则是严格的50赫，结果两者的差频就形成屏幕上的滚动黑条了。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 183,
+    "printed_last": 184,
+    "legacy_end_exclusive": 184,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "8677f87f4f34b3ef8efa7e9c722af4c51f42edc48d19381f373d870ee409986b",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "tech",
+      "em"
+    ],
+    "core": [
+      "工程技术",
+      "能量转换",
+      "信息"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 306,
+        "t": "为什么电子计算机要用二进位制？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_1",
+        "p": 20,
+        "t": "为什么有的人会晕车晕船？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》数学_1",
+        "p": 314,
+        "t": "十进位制与二进位制是怎样换算的。为什么电子计算机要把数表示为二进制浮点数？",
+        "c": "技术与工程",
+        "built": true
+      }
+    ],
+    "progress": [
+      "tech",
+      "em"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "但有些电视接收机，特别是电子管式的电视机，出现滚动的黑条是由于电视机本身质量有问题而引起的。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 465,
+    "py": [
+      "dāng nǐ kàn diàn shì de shí hòu yǒu shí huì kàn jiàn píng mù shàng yǒu yī tiáo huò liǎng tiáo yòu cū yòu hēi de hēi tiáo bù tíng dì shàng xià gǔn dòng zhe píng mù shàng de tú xiàng yě huì suí zhe bō dòng zhè shì shén me yuán yīn yǐn qǐ de ne",
+      "yuán lái diàn shì tái měi miǎo zhōng chuán sòng gè huà miàn ér měi gè huà miàn qián hòu chuán sòng liǎng cì nà jiù shì shuō měi miǎo zhōng yào chuán sòng gè wán zhěng de tú xiàng rú guǒ pèng dào diàn shì jī shǐ yòng de diàn yuán xì tǒng bù wěn dìng zài zhěng liú chū lái de zhí liú zhōng jiù huì chū xiàn jiāo liú chéng fèn gān rǎo huà miàn de liàng àn rú guǒ zhè shí shì diàn de pín lǜ qià hǎo shì biāo zhǔn de hè nà me zhè zhǒng gān rǎo yǐn qǐ de hòu guǒ jiù shì zài píng mù shàng chéng xiàn yī tiáo huò liǎng tiáo bù gǔn dòng de héng xiàng hēi tiáo zi rú guǒ shì diàn de pín lǜ dī yú hè nà me yǔ diàn shì tái gōng zuò chǎng pín chǎn shēng chà pín jiù huì zài píng mù shàng chū xiàn yī tiáo huò liǎng tiáo xiàng xià yí dòng de héng xiàng hēi tiáo zi lì rú dāng shì diàn wèi hè shí zài píng mù shàng huì yǒu yī tiáo huò liǎng tiáo hēi tiáo zi měi miǎo zhōng cóng shàng dào xià yí dòng yī cì",
+      "dàn yǒu xiē diàn shì jiē shōu jī tè bié shì diàn zi guǎn shì de diàn shì jī chū xiàn gǔn dòng de hēi tiáo shì yóu yú diàn shì jī běn shēn zhì liàng yǒu wèn tí ér yǐn qǐ de lì rú zhěng liú diàn lù lǜ bō bù liáng huò diàn yuán biàn yā qì lí xiǎn xiàng guǎn tài jìn ér biàn yā qì wài ké gé lí yòu bù hǎo zhè yàng biàn yā qì zhōng lòu chū lái de jiāo liú cí chǎng yě huì gān rǎo xiǎn xiàng guǎn yóu yú diàn yuán pín lǜ bú shì yán gé de měi miǎo hè ér diàn shì tái fā chū de tóng bù xìn hào zé shì yán gé de hè jié guǒ liǎng zhě de chà pín jiù xíng chéng píng mù shàng de gǔn dòng hēi tiáo le"
+    ]
+  }
+}

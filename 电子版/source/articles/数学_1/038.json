@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:038",
+  "volume_id": "数学_1",
+  "legacy_n": 38,
+  "title": "为什么猜年龄猜得那么快？",
+  "author": "谈祥柏",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "如果你把自己的年龄乘以67，然后把乘积末二位数字告诉我，我就能马上说出你的年龄你相信吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "例如：一个少先队员的年龄是14岁，就把67x14=938。他只要把这乘积的末两位数字（38）告诉我，我立刻就能知道他是14岁。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "为什么呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "因为任何一个二位数乘以201，所得的积的末两位，仍是原来的这个二位数。现在被猜的人把自己的年龄乘以67，我再把他的乘积的末二位乘以3，也就相当于把他的年龄乘以201而取末二位。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "这是利用了67x3=201的性质。这个少先队员报出38这个数，我只要把38x3=114。那么，14就是他的年龄。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "在14×201的积中，末二位仍是14。事实上，我和报年龄的人，是分工合作地在做乘法。不过我做的乘法比较简便，可以口算（这个方法对于不满百岁的人都适用）。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "下面有五张表。你的年龄在哪几张表里，请你告诉我。我不用看表，也能说出你的年龄来。例如有人说他的年龄在表一、表二、表五里。那么他的年龄一定是19岁。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "这是什么道理呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "先看看这些表的造法。因为表一到表五的第一个数字为：1、2、4、8、16，从这五个数中任意取出两个到五个数相加，一共可得31个不同的数。把所得的和数分别填入以各表第一个数字为加数的表里。例如3=1+2，就把3分别填入表一和表二；11=1+2+8，就把11分别填入表一表二和表四等等。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "现在，你只要记住1在表一；2在表二；4在表三；8在表四；16在表五。如果有人说他的年龄在表二、表三、表四里。那么，你将2、4、8加起来，就得到他的年龄是14岁。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "这五只表适用于不满32岁的人，如果有超过31岁的人来参加这“猜年龄”的游戏，你必须请他从他的岁数中减去30，再说出这个差在哪几只表里，你先照前面的方法做好加法再加30，就得到他的岁数了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "老师是怎样判别谁算得对的？“你们各人都随便设想一个四位数，不要告诉我！”老师吩咐孩子们。“怎么样，想好了吗？”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "“好•…现在把你想好四位数的第一个数码移到这个数的末尾。这不是得到了另一个四位数了吗？”老师继续说，“再把这两个四位数相加。比方，你设想是1234，那么，就把1234和2341相加。现在你们把各人加得结果告诉我。”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "孩子们很高兴，纷纷地把结果读出来小明说，8612；小珍说，4322；小华说，9867；小芹说“哈哈，你们呐——，除了小华算对了以外，小明、小珍和小芹都算错了。”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "于是，小明、小珍和小芹都重新计算了一下，果然，老师说得不错，的确是算错了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "这真奇怪呀！",
+      "pdf_pages": null
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "text": "孩子们惊奇地望着老师，心里想：“老师的本领真不小，我们心里想的什么数，她并不知道，可是她怎么能猜出谁对谁错呢？”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "text": "后来，老师也就把秘密讲给孩子们听了：“原来呀，无论你想的数是什么，把第一个数码移到后面去之后，这两个四位数相加，其和一定能被11整除！”",
+      "pdf_pages": null
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "text": "比方，四位数是1000a+1006+10c+d，那么，第一位移至末尾去之后，新的四位数是10006+100c+10d+a，因此，这两个四位数相加，其和就是这个和数中的每一部分都能被11整除，这也就说明这个和数也能被11整除。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "text": "检查一个数能不能让11整除，是很方便的，所以老师能较快地判别孩子们的计算是不是准确。现在，除了小华说的9867之外，小明、小珍和小芹所报出来的数都不能让11整除，所以说，他们的计算是错的！",
+      "pdf_pages": null
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "text": "为什么乘红、蓝两路电车的次数会相差得很远？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p022",
+      "kind": "paragraph",
+      "text": "有一位小朋友居住在一条街上，行驶着红、蓝两路电车，这两路电车的数目相同，并且都是每隔10分钟就驶过一辆。这位小朋友几乎每天都要坐一次电车，这两条路线对他来说是一样的，都可以到达学校。他上车的时间是没有一定的，只要看见一辆电车来了就乘上去，不管是红的还是蓝的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "text": "照理，他乘每种电车的次数，应各占总次数的一半，因为乘两种电车的机会是相等的。就算是乘两种电车次数不恰恰一致，也应该相差不多。这位小朋友把每次乘车情况记下来，记了几个月之后，竟发觉坐红色电车次数是总数90%，而坐蓝色电车的次数只有10%，电车运行情况是完全正常的，为什么会出现这种现象呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "text": "粗看一下，似乎不可理解，但事后了解到：原来每一辆蓝色电车以后要隔9分钟才有一辆红色电车，而每一辆红色电车之后只隔一分钟就有一辆蓝色电车开过。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "text": "例如蓝色电车照下列时间行驶而红色电车的时间是这样，这位小朋友如果在6.00到6.09之间到达电车站，他乘到的必定是红色电车，只有在6.09到6.10之间到达，他才能乘到蓝色电车，所以它们的机会是1与9之比。问题的关键也就在这里。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "text": "会不会出现从头到尾完全相同的棋局？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p027",
+      "kind": "paragraph",
+      "text": "我们常常下棋。在那千万盘棋局里，会不会出现从头到尾完全相同的棋局呢？我们不妨从数学的角度来看看。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p028",
+      "kind": "paragraph",
+      "text": "譬如下围棋，围棋盘上有361个位置。从理论上来讲第一个子就可以有361种下法（如果先布4子的有357种下法）。当然，第一子不会放在最外面的边线上的，事实上可摆的位置不会这么多。我们算它50个可能吧。实际上第二子可以放的位置，当然不止50个，这里我们不妨假定它也是50个可能吧。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p029",
+      "kind": "paragraph",
+      "text": "这样，黑白各下一子的变化就可以有50x50=2500种。如果黑白各下50子，假定每一子都有50种不同下法那么，总的变化就得50100。这个数约有170位整数。我们用亿、万这些数作单位来谈是谈不清楚的。不要说下棋，就是简单地数数，我们用普通速度从1数到100约需50秒钟。在100以后的数，数起来位数越多，当然时间越长。就拿这个速度来说，数1000要500秒钟，数1亿要50000000秒钟（约14000小时）。一天24小时，不睡不吃，也得要数500天。一个100岁的人，从生出来就数起，数到100岁，不过36525天，还数不到100亿，只有11位整数呢！而170位整数数还要比它大10159倍呢？你看，重复附机会是多少分之我们再来看看下象棋的情况如何。象棋棋局，看起来子是少一点，而且开局的时候，一般变化也不是太多。但是后来厮杀的时候，变化较多，一只车就可以前后左右有十来种走法，所以，下一步棋有10种到20种变化也是完全可能。如果双方各走30步，那么变化也有1080即61位整数的数，比起刚才一生数数也只能数到11位整数的数，倍数还是大得说不清楚。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p030",
+      "kind": "paragraph",
+      "text": "所以一般说来，下棋，从头到尾完全相同的棋局，其可能性是极小的。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 90,
+    "printed_last": 97,
+    "legacy_end_exclusive": 97,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "a21adf92cc42714f0320204612b2db55af8dd47e69a4ccb0533db22b520896c6",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 211,
+        "t": "电子计算机为什么算得非常快？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因为任何一个二位数乘以201，所得的积的末两位，仍是原来的这个二位数。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 2527,
+    "py": [
+      "rú guǒ nǐ bǎ zì jǐ de nián líng chéng yǐ rán hòu bǎ chéng jī mò èr wèi shù zì gào sù wǒ wǒ jiù néng mǎ shàng shuō chū nǐ de nián líng nǐ xiāng xìn ma",
+      "lì rú yí gè shào xiān duì yuán de nián líng shì suì jiù bǎ tā zhǐ yào bǎ zhè chéng jī de mò liǎng wèi shù zì gào sù wǒ wǒ lì kè jiù néng zhī dào tā shì suì",
+      "wèi shén me ne",
+      "yīn wèi rèn hé yí gè èr wèi shù chéng yǐ suǒ de de jī de mò liǎng wèi réng shì yuán lái de zhè ge èr wèi shù xiàn zài bèi cāi de rén bǎ zì jǐ de nián líng chéng yǐ wǒ zài bǎ tā de chéng jī de mò èr wèi chéng yǐ yě jiù xiāng dāng yú bǎ tā de nián líng chéng yǐ ér qǔ mò èr wèi",
+      "zhè shì lì yòng le de xìng zhì zhè ge shào xiān duì yuán bào chū zhè ge shù wǒ zhǐ yào bǎ nà me jiù shì tā de nián líng",
+      "zài de jī zhōng mò èr wèi réng shì shì shí shàng wǒ hé bào nián líng de rén shì fēn gōng hé zuò dì zài zuò chéng fǎ bù guò wǒ zuò de chéng fǎ bǐ jiào jiǎn biàn kě yǐ kǒu suàn zhè ge fāng fǎ duì yú bù mǎn bǎi suì de rén dōu shì yòng",
+      "xià miàn yǒu wǔ zhāng biǎo nǐ de nián líng zài nǎ jǐ zhāng biǎo lǐ qǐng nǐ gào sù wǒ wǒ bù yòng kàn biǎo yě néng shuō chū nǐ de nián líng lái lì rú yǒu rén shuō tā de nián líng zài biǎo yī biǎo èr biǎo wǔ lǐ nà me tā de nián líng yí dìng shì suì",
+      "zhè shì shén me dào lǐ ne",
+      "xiān kàn kàn zhè xiē biǎo de zào fǎ yīn wèi biǎo yī dào biǎo wǔ de dì yí gè shù zì wèi cóng zhè wǔ gè shù zhōng rèn yì qǔ chū liǎng gè dào wǔ gè shù xiāng jiā yī gòng kě dé gè bù tóng de shù bǎ suǒ de de hé shù fēn bié tián rù yǐ gè biǎo dì yí gè shù zì wèi jiā shù de biǎo lǐ lì rú jiù bǎ fēn bié tián rù biǎo yī hé biǎo èr jiù bǎ fēn bié tián rù biǎo yī biǎo èr hé biǎo sì děng děng",
+      "xiàn zài nǐ zhǐ yào jì zhù zài biǎo yī zài biǎo èr zài biǎo sān zài biǎo sì zài biǎo wǔ rú guǒ yǒu rén shuō tā de nián líng zài biǎo èr biǎo sān biǎo sì lǐ nà me nǐ jiāng jiā qǐ lái jiù dé dào tā de nián líng shì suì",
+      "zhè wǔ zhǐ biǎo shì yòng yú bù mǎn suì de rén rú guǒ yǒu chāo guò suì de rén lái cān jiā zhè cāi nián líng de yóu xì nǐ bì xū qǐng tā cóng tā de suì shù zhōng jiǎn qù zài shuō chū zhè ge chà zài nǎ jǐ zhī biǎo lǐ nǐ xiān zhào qián miàn de fāng fǎ zuò hǎo jiā fǎ zài jiā jiù dé dào tā de suì shù le",
+      "lǎo shī shì zěn yàng pàn bié shuí suàn dé duì de nǐ men gè rén dōu suí biàn shè xiǎng yí gè sì wèi shù bú yào gào sù wǒ lǎo shī fēn fù hái zi men zěn me yàng xiǎng hǎo le ma",
+      "hǎo xiàn zài bǎ nǐ xiǎng hǎo sì wèi shù de dì yí gè shù mǎ yí dào zhè ge shù de mò wěi zhè bú shì dé dào le lìng yí gè sì wèi shù le ma lǎo shī jì xù shuō zài bǎ zhè liǎng gè sì wèi shù xiāng jiā bǐ fāng nǐ shè xiǎng shì nà me jiù bǎ hé xiāng jiā xiàn zài nǐ men bǎ gè rén jiā dé jié guǒ gào sù wǒ",
+      "hái zi men hěn gāo xìng fēn fēn dì bǎ jié guǒ dú chū lái xiǎo míng shuō xiǎo zhēn shuō xiǎo huá shuō xiǎo qín shuō hā hā nǐ men nà chú le xiǎo huá suàn duì le yǐ wài xiǎo míng xiǎo zhēn hé xiǎo qín dōu suàn cuò le",
+      "yú shì xiǎo míng xiǎo zhēn hé xiǎo qín dōu chóng xīn jì suàn le yī xià guǒ rán lǎo shī shuō dé bù cuò dí què shì suàn cuò le",
+      "zhè zhēn qí guài ya",
+      "hái zi men jīng qí dì wàng zhe lǎo shī xīn lǐ xiǎng lǎo shī de běn lǐng zhēn bù xiǎo wǒ men xīn lǐ xiǎng de shén me shù tā bìng bù zhī dào kě shì tā zěn me néng cāi chū shuí duì shuí cuò ne",
+      "hòu lái lǎo shī yě jiù bǎ mì mì jiǎng gěi hái zi men tīng le yuán lái ya wú lùn nǐ xiǎng de shù shì shén me bǎ dì yí gè shù mǎ yí dào hòu miàn qù zhī hòu zhè liǎng gè sì wèi shù xiāng jiā qí hé yí dìng néng bèi zhěng chú",
+      "bǐ fāng sì wèi shù shì nà me dì yī wèi yí zhì mò wěi qù zhī hòu xīn de sì wèi shù shì yīn cǐ zhè liǎng gè sì wèi shù xiāng jiā qí hé jiù shì zhè ge hé shù zhōng de měi yī bù fèn dōu néng bèi zhěng chú zhè yě jiù shuō míng zhè ge hé shù yě néng bèi zhěng chú",
+      "jiǎn chá yí gè shù néng bù néng ràng zhěng chú shì hěn fāng biàn de suǒ yǐ lǎo shī néng jiào kuài dì pàn bié hái zi men de jì suàn shì bú shì zhǔn què xiàn zài chú le xiǎo huá shuō de zhī wài xiǎo míng xiǎo zhēn hé xiǎo qín suǒ bào chū lái de shù dōu bù néng ràng zhěng chú suǒ yǐ shuō tā men de jì suàn shì cuò de",
+      "wèi shén me chéng hóng lán liǎng lù diàn chē de cì shù huì xiāng chà dé hěn yuǎn",
+      "yǒu yī wèi xiǎo péng yǒu jū zhù zài yī tiáo jiē shàng xíng shǐ zhe hóng lán liǎng lù diàn chē zhè liǎng lù diàn chē de shù mù xiāng tóng bìng qiě dōu shì měi gé fēn zhōng jiù shǐ guò yī liàng zhè wèi xiǎo péng yǒu jī hū měi tiān dōu yào zuò yī cì diàn chē zhè liǎng tiáo lù xiàn duì tā lái shuō shì yī yàng de dōu kě yǐ dào dá xué xiào tā shàng chē de shí jiān shì méi yǒu yí dìng de zhǐ yào kàn jiàn yī liàng diàn chē lái le jiù chéng shàng qù bù guǎn shì hóng de hái shì lán de",
+      "zhào lǐ tā chéng měi zhǒng diàn chē de cì shù yīng gè zhàn zǒng cì shù de yí bàn yīn wèi chéng liǎng zhǒng diàn chē de jī huì shì xiāng děng de jiù suàn shì chéng liǎng zhǒng diàn chē cì shù bù qià qià yí zhì yě yīng gāi xiāng chà bù duō zhè wèi xiǎo péng yǒu bǎ měi cì chéng chē qíng kuàng jì xià lái jì le jǐ gè yuè zhī hòu jìng fā jué zuò hóng sè diàn chē cì shù shì zǒng shù ér zuò lán sè diàn chē de cì shù zhǐ yǒu diàn chē yùn xíng qíng kuàng shì wán quán zhèng cháng de wèi shén me huì chū xiàn zhè zhǒng xiàn xiàng ne",
+      "cū kàn yī xià sì hū bù kě lǐ jiě dàn shì hòu liǎo jiě dào yuán lái měi yī liàng lán sè diàn chē yǐ hòu yào gé fēn zhōng cái yǒu yī liàng hóng sè diàn chē ér měi yī liàng hóng sè diàn chē zhī hòu zhǐ gé yì fēn zhōng jiù yǒu yī liàng lán sè diàn chē kāi guò",
+      "lì rú lán sè diàn chē zhào xià liè shí jiān xíng shǐ ér hóng sè diàn chē de shí jiān shì zhè yàng zhè wèi xiǎo péng yǒu rú guǒ zài dào zhī jiān dào dá diàn chē zhàn tā chéng dào de bì dìng shì hóng sè diàn chē zhǐ yǒu zài dào zhī jiān dào dá tā cái néng chéng dào lán sè diàn chē suǒ yǐ tā men de jī huì shì yǔ zhī bǐ wèn tí de guān jiàn yě jiù zài zhè lǐ",
+      "huì bú huì chū xiàn cóng tóu dào wěi wán quán xiāng tóng de qí jú",
+      "wǒ men cháng cháng xià qí zài nà qiān wàn pán qí jú lǐ huì bú huì chū xiàn cóng tóu dào wěi wán quán xiāng tóng de qí jú ne wǒ men bù fáng cóng shù xué de jiǎo dù lái kàn kàn",
+      "pì rú xià wéi qí wéi qí pán shàng yǒu gè wèi zhì cóng lǐ lùn shàng lái jiǎng dì yí gè zi jiù kě yǐ yǒu zhòng xià fǎ rú guǒ xiān bù zi de yǒu zhòng xià fǎ dāng rán dì yī zi bú huì fàng zài zuì wài miàn de biān xiàn shàng de shì shí shàng kě bǎi de wèi zhì bú huì zhè me duō wǒ men suàn tā gè kě néng ba shí jì shàng dì èr zi kě yǐ fàng de wèi zhì dāng rán bù zhǐ gè zhè lǐ wǒ men bù fáng jiǎ dìng tā yě shì gè kě néng ba",
+      "zhè yàng hēi bái gè xià yī zi de biàn huà jiù kě yǐ yǒu zhǒng rú guǒ hēi bái gè xià zi jiǎ dìng měi yī zi dōu yǒu zhǒng bù tóng xià fǎ nà me zǒng de biàn huà jiù dé zhè ge shù yuē yǒu wèi zhěng shù wǒ men yòng yì wàn zhè xiē shù zuò dān wèi lái tán shì tán bù qīng chǔ de bú yào shuō xià qí jiù shì jiǎn dān dì shǔ shù wǒ men yòng pǔ tōng sù dù cóng shù dào yuē xū miǎo zhōng zài yǐ hòu de shù shù qǐ lái wèi shù yuè duō dāng rán shí jiān yuè zhǎng jiù ná zhè ge sù dù lái shuō shù yào miǎo zhōng shù yì yào miǎo zhōng yuē xiǎo shí yī tiān xiǎo shí bù shuì bù chī yě dé yào shù tiān yí gè suì de rén cóng shēng chū lái jiù shù qǐ shù dào suì bù guò tiān hái shù bú dào yì zhǐ yǒu wèi zhěng shù ne ér wèi zhěng shù shù hái yào bǐ tā dà bèi ne nǐ kàn chóng fù fù jī huì shì duō shǎo fēn zhī wǒ men zài lái kàn kàn xià xiàng qí de qíng kuàng rú hé xiàng qí qí jú kàn qǐ lái zi shì shǎo yì diǎn ér qiě kāi jú de shí hòu yì bān biàn huà yě bú shì tài duō dàn shì hòu lái sī shā de shí hòu biàn huà jiào duō yī zhī chē jiù kě yǐ qián hòu zuǒ yòu yǒu shí lái zhǒng zǒu fǎ suǒ yǐ xià yī bù qí yǒu zhǒng dào zhǒng biàn huà yě shì wán quán kě néng rú guǒ shuāng fāng gè zǒu bù nà me biàn huà yě yǒu jí wèi zhěng shù de shù bǐ qǐ gāng cái yī shēng shǔ shù yě zhǐ néng shù dào wèi zhěng shù de shù bèi shù hái shì dà dé shuō bù qīng chǔ",
+      "suǒ yǐ yì bān shuō lái xià qí cóng tóu dào wěi wán quán xiāng tóng de qí jú qí kě néng xìng shì jí xiǎo de"
+    ]
+  }
+}

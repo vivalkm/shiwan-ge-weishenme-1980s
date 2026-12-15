@@ -1,0 +1,33 @@
+{
+  "id": "F001",
+  "status": "resolved",
+  "severity": "high",
+  "kind": "missing_article",
+  "volume_id": "物理_1",
+  "pdf_pages": [
+    15,
+    16,
+    17
+  ],
+  "printed_pages": [
+    1,
+    2,
+    3
+  ],
+  "related_article_ids": [
+    "物理_1:001"
+  ],
+  "summary": "The scanned opening article on states of matter precedes the first imported article (which begins at printed page 4). No matching source article exists; searches for its title and distinctive terms found no source match.",
+  "evidence_record_ids": [
+    "mapping-物理_1-initial",
+    "article-C5-P01-物理_1-121"
+  ],
+  "next_action": "C5 pilot: transcribe/restore the missing opening article with a new stable ID; preserve existing article IDs and confirm its boundaries.",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "recorded_at": "2026-12-15T08:09:20.076015+00:00",
+  "resolution": "Restored and scan-verified opening article as stable source ID 物理_1:121, preceding existing IDs; restored six diagrams. Existing article IDs retained.",
+  "resolved_at": "2026-12-15T20:08:07.700899+00:00",
+  "resolved_article_ids": [
+    "物理_1:121"
+  ]
+}

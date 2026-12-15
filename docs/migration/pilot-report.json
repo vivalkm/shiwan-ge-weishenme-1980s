@@ -1,0 +1,1641 @@
+{
+  "schema_version": 1,
+  "id": "C5-pilot-report",
+  "created_at": "2026-12-15T20:37:51.721693+00:00",
+  "method": "Visual comparison and same-reviewer recheck against original scanned PDFs. References are manually corrected published text, not independent double-keyed transcriptions.",
+  "metric_definition": "SequenceMatcher aligned changed spans in whitespace-stripped published text versus reference; not minimum edit distance, OCR engine CER, precision, recall, or residual error rate. Chemistry split recombined for comparison.",
+  "unique_viewed_pdf_pages": 40,
+  "verified_articles": 15,
+  "existing_baseline_groups": 13,
+  "restored_missing_article": {
+    "id": "物理_1:121",
+    "body_characters": 1205,
+    "classification": "Pipeline omission, reported separately from recognition repairs."
+  },
+  "totals": {
+    "title": {
+      "before_characters": 204,
+      "reference_characters": 204,
+      "changed_spans": 6,
+      "removed_characters": 8,
+      "added_characters": 8
+    },
+    "author": {
+      "before_characters": 22,
+      "reference_characters": 42,
+      "changed_spans": 9,
+      "removed_characters": 9,
+      "added_characters": 29
+    },
+    "body": {
+      "before_characters": 12835,
+      "reference_characters": 13024,
+      "changed_spans": 190,
+      "removed_characters": 109,
+      "added_characters": 298
+    }
+  },
+  "groups": [
+    {
+      "baseline_article_id": "动物_1:001",
+      "reference_article_ids": [
+        "动物_1:001"
+      ],
+      "title": {
+        "before_characters": 9,
+        "reference_characters": 9,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 2,
+        "reference_characters": 2,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "body": {
+        "before_characters": 1423,
+        "reference_characters": 1415,
+        "changed_spans": 14,
+        "removed_characters": 21,
+        "added_characters": 13,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "—"
+          },
+          {
+            "operation": "replace",
+            "before": "蠍",
+            "after": "蝎"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "应",
+            "after": "映"
+          },
+          {
+            "operation": "delete",
+            "before": "脊椎动物辣皮动物海绵动物六放海编类",
+            "after": ""
+          },
+          {
+            "operation": "replace",
+            "before": "：",
+            "after": "。"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "应",
+            "after": "映"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "、"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "动物_1:002",
+      "reference_article_ids": [
+        "动物_1:002"
+      ],
+      "title": {
+        "before_characters": 20,
+        "reference_characters": 20,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 2,
+        "reference_characters": 2,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "body": {
+        "before_characters": 975,
+        "reference_characters": 975,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      }
+    },
+    {
+      "baseline_article_id": "动物_1:003",
+      "reference_article_ids": [
+        "动物_1:003"
+      ],
+      "title": {
+        "before_characters": 14,
+        "reference_characters": 14,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 0,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "胡振湘"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 744,
+        "reference_characters": 748,
+        "changed_spans": 4,
+        "removed_characters": 0,
+        "added_characters": 4,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "—"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "化学_1:001",
+      "reference_article_ids": [
+        "化学_1:001",
+        "化学_1:136"
+      ],
+      "title": {
+        "before_characters": 19,
+        "reference_characters": 20,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 1,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "？"
+          }
+        ]
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 6,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "叶永烈"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 1639,
+        "reference_characters": 1655,
+        "changed_spans": 26,
+        "removed_characters": 11,
+        "added_characters": 27,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "磷",
+            "after": "碳"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "、"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "粒”。"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "—"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          },
+          {
+            "operation": "delete",
+            "before": "什么叫基本粒子？",
+            "after": ""
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "“",
+            "after": "”"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "、"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "化学_1:002",
+      "reference_article_ids": [
+        "化学_1:002"
+      ],
+      "title": {
+        "before_characters": 22,
+        "reference_characters": 22,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 0,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "刘有常"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 814,
+        "reference_characters": 836,
+        "changed_spans": 21,
+        "removed_characters": 7,
+        "added_characters": 29,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "、",
+            "after": "丶"
+          },
+          {
+            "operation": "replace",
+            "before": "八",
+            "after": "丿㇏"
+          },
+          {
+            "operation": "replace",
+            "before": "プレコー",
+            "after": "㇆乚㇇㇀……"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "⋯",
+            "after": "的……"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "—"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "化学_1:003",
+      "reference_article_ids": [
+        "化学_1:003"
+      ],
+      "title": {
+        "before_characters": 19,
+        "reference_characters": 19,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 5,
+        "changed_spans": 1,
+        "removed_characters": 3,
+        "added_characters": 5,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "刘有常",
+            "after": "鲁正国湜介"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 1409,
+        "reference_characters": 1478,
+        "changed_spans": 37,
+        "removed_characters": 23,
+        "added_characters": 92,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "—"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "："
+          },
+          {
+            "operation": "replace",
+            "before": "、",
+            "after": "."
+          },
+          {
+            "operation": "replace",
+            "before": "z",
+            "after": "₂"
+          },
+          {
+            "operation": "replace",
+            "before": "z",
+            "after": "₂"
+          },
+          {
+            "operation": "replace",
+            "before": "2",
+            "after": "₂"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "₄"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "："
+          },
+          {
+            "operation": "replace",
+            "before": ".",
+            "after": "₂"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "I，",
+            "after": "l₄"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "①当时锗元素尚未发现，用M表示。"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "上。"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "、"
+          },
+          {
+            "operation": "delete",
+            "before": "当时锗元素尚未发现，用M表示。",
+            "after": ""
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "："
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "17111213.5141619"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "+1+1+3+4+2+5+6+7−4−3−2−1"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "，",
+            "after": "的；"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "数学_1:001",
+      "reference_article_ids": [
+        "数学_1:001"
+      ],
+      "title": {
+        "before_characters": 15,
+        "reference_characters": 15,
+        "changed_spans": 1,
+        "removed_characters": 4,
+        "added_characters": 4,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "十一x：",
+            "after": "+−×÷"
+          }
+        ]
+      },
+      "author": {
+        "before_characters": 0,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "谈祥柏"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 1359,
+        "reference_characters": 1392,
+        "changed_spans": 39,
+        "removed_characters": 32,
+        "added_characters": 65,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "一",
+            "after": "−"
+          },
+          {
+            "operation": "replace",
+            "before": "+一",
+            "after": "＋¼"
+          },
+          {
+            "operation": "replace",
+            "before": "-本",
+            "after": "¼"
+          },
+          {
+            "operation": "replace",
+            "before": "言",
+            "after": "⅕"
+          },
+          {
+            "operation": "replace",
+            "before": "-号",
+            "after": "－⅕"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "̄"
+          },
+          {
+            "operation": "replace",
+            "before": "+",
+            "after": "＋"
+          },
+          {
+            "operation": "replace",
+            "before": ",",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "示7－5。"
+          },
+          {
+            "operation": "replace",
+            "before": "-",
+            "after": "−"
+          },
+          {
+            "operation": "replace",
+            "before": "-",
+            "after": "−"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "＋",
+            "after": "+"
+          },
+          {
+            "operation": "replace",
+            "before": "-",
+            "after": "−"
+          },
+          {
+            "operation": "replace",
+            "before": "一",
+            "after": "−"
+          },
+          {
+            "operation": "replace",
+            "before": "+",
+            "after": "＋"
+          },
+          {
+            "operation": "replace",
+            "before": "=",
+            "after": "＝"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "＋9│634│210│456│79"
+          },
+          {
+            "operation": "replace",
+            "before": "•",
+            "after": "·"
+          },
+          {
+            "operation": "replace",
+            "before": "，",
+            "after": "·"
+          },
+          {
+            "operation": "replace",
+            "before": "“",
+            "after": "¾"
+          },
+          {
+            "operation": "replace",
+            "before": "生",
+            "after": "4"
+          },
+          {
+            "operation": "replace",
+            "before": "•",
+            "after": "·"
+          },
+          {
+            "operation": "replace",
+            "before": "_",
+            "after": "−"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "“商”。"
+          },
+          {
+            "operation": "replace",
+            "before": "一",
+            "after": "−"
+          },
+          {
+            "operation": "replace",
+            "before": "一",
+            "after": "÷"
+          },
+          {
+            "operation": "replace",
+            "before": "—",
+            "after": "−"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "·"
+          },
+          {
+            "operation": "replace",
+            "before": "-",
+            "after": "÷"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "”",
+            "after": "iˢ"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "=",
+            "after": "＝"
+          },
+          {
+            "operation": "replace",
+            "before": "=",
+            "after": "＝"
+          },
+          {
+            "operation": "replace",
+            "before": "=",
+            "after": "＝"
+          },
+          {
+            "operation": "replace",
+            "before": "前",
+            "after": "的"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "数学_1:002",
+      "reference_article_ids": [
+        "数学_1:002"
+      ],
+      "title": {
+        "before_characters": 13,
+        "reference_characters": 12,
+        "changed_spans": 2,
+        "removed_characters": 2,
+        "added_characters": 1,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          },
+          {
+            "operation": "delete",
+            "before": "…",
+            "after": ""
+          }
+        ]
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 3,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "谈祥柏",
+            "after": "吴亚俊"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 585,
+        "reference_characters": 594,
+        "changed_spans": 14,
+        "removed_characters": 11,
+        "added_characters": 20,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "-",
+            "after": "－"
+          },
+          {
+            "operation": "replace",
+            "before": "=",
+            "after": "＝"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          },
+          {
+            "operation": "replace",
+            "before": "•",
+            "after": "0"
+          },
+          {
+            "operation": "replace",
+            "before": "•",
+            "after": "0"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "⁷⁄₉"
+          },
+          {
+            "operation": "replace",
+            "before": "。",
+            "after": "0"
+          },
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          },
+          {
+            "operation": "replace",
+            "before": "号",
+            "after": "⁷⁄₉"
+          },
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          },
+          {
+            "operation": "replace",
+            "before": "号",
+            "after": "⁷⁄₉"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "replace",
+            "before": "O",
+            "after": "0"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "植物_1:001",
+      "reference_article_ids": [
+        "植物_1:001"
+      ],
+      "title": {
+        "before_characters": 15,
+        "reference_characters": 15,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 0,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "顾梅仙"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 1079,
+        "reference_characters": 1082,
+        "changed_spans": 7,
+        "removed_characters": 4,
+        "added_characters": 7,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "replace",
+            "before": "［",
+            "after": "〔"
+          },
+          {
+            "operation": "replace",
+            "before": "e",
+            "after": "ě"
+          },
+          {
+            "operation": "replace",
+            "before": "a",
+            "after": "ā"
+          },
+          {
+            "operation": "replace",
+            "before": "］",
+            "after": "〕"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "植物_1:002",
+      "reference_article_ids": [
+        "植物_1:002"
+      ],
+      "title": {
+        "before_characters": 12,
+        "reference_characters": 12,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 3,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "顾梅仙",
+            "after": "张德颐"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 753,
+        "reference_characters": 757,
+        "changed_spans": 4,
+        "removed_characters": 0,
+        "added_characters": 4,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "物理_1:001",
+      "reference_article_ids": [
+        "物理_1:001"
+      ],
+      "title": {
+        "before_characters": 10,
+        "reference_characters": 10,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 0,
+        "reference_characters": 3,
+        "changed_spans": 1,
+        "removed_characters": 0,
+        "added_characters": 3,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "山边石"
+          }
+        ]
+      },
+      "body": {
+        "before_characters": 609,
+        "reference_characters": 618,
+        "changed_spans": 9,
+        "removed_characters": 0,
+        "added_characters": 9,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "物理_1:002",
+      "reference_article_ids": [
+        "物理_1:002"
+      ],
+      "title": {
+        "before_characters": 22,
+        "reference_characters": 22,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 3,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "body": {
+        "before_characters": 877,
+        "reference_characters": 888,
+        "changed_spans": 11,
+        "removed_characters": 0,
+        "added_characters": 11,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "，"
+          }
+        ]
+      }
+    },
+    {
+      "baseline_article_id": "物理_1:003",
+      "reference_article_ids": [
+        "物理_1:003"
+      ],
+      "title": {
+        "before_characters": 14,
+        "reference_characters": 14,
+        "changed_spans": 2,
+        "removed_characters": 2,
+        "added_characters": 2,
+        "changes": [
+          {
+            "operation": "replace",
+            "before": "|",
+            "after": "1"
+          },
+          {
+            "operation": "replace",
+            "before": "｜",
+            "after": "1"
+          }
+        ]
+      },
+      "author": {
+        "before_characters": 3,
+        "reference_characters": 3,
+        "changed_spans": 0,
+        "removed_characters": 0,
+        "added_characters": 0,
+        "changes": []
+      },
+      "body": {
+        "before_characters": 569,
+        "reference_characters": 586,
+        "changed_spans": 4,
+        "removed_characters": 0,
+        "added_characters": 17,
+        "changes": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "1吨木头和1吨铁，哪一个重？"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "的"
+          }
+        ]
+      }
+    }
+  ],
+  "batch_elapsed": [
+    {
+      "batch_id": "C5-P01",
+      "started_at": "2026-12-15T20:02:30.234749+00:00",
+      "finished_at": "2026-12-15T20:08:07.700899+00:00",
+      "elapsed_minutes": 5.62
+    },
+    {
+      "batch_id": "C5-P02",
+      "started_at": "2026-12-15T20:08:07.700899+00:00",
+      "finished_at": "2026-12-15T20:12:44.562871+00:00",
+      "elapsed_minutes": 4.61
+    },
+    {
+      "batch_id": "C5-P03",
+      "started_at": "2026-12-15T20:12:44.567395+00:00",
+      "finished_at": "2026-12-15T20:20:06.891281+00:00",
+      "elapsed_minutes": 7.37
+    },
+    {
+      "batch_id": "C5-P04",
+      "started_at": "2026-12-15T20:20:06.905686+00:00",
+      "finished_at": "2026-12-15T20:25:02.011435+00:00",
+      "elapsed_minutes": 4.92
+    },
+    {
+      "batch_id": "C5-P05",
+      "started_at": "2026-12-15T20:25:02.018539+00:00",
+      "finished_at": "2026-12-15T20:29:41.633388+00:00",
+      "elapsed_minutes": 4.66
+    },
+    {
+      "batch_id": "C5-P06",
+      "started_at": "2026-12-15T20:29:41.639618+00:00",
+      "finished_at": "2026-12-15T20:33:50.238795+00:00",
+      "elapsed_minutes": 4.14
+    },
+    {
+      "batch_id": "C5-P07",
+      "started_at": "2026-12-15T20:33:50.247314+00:00",
+      "finished_at": "2026-12-15T20:35:03.977596+00:00",
+      "elapsed_minutes": 1.23
+    }
+  ],
+  "time_limitations": "Elapsed wall-clock includes rendering, layout restoration, tooling, interruptions and bookkeeping. It is not timed continuous proofreading or an estimate for the full collection.",
+  "rejected_suspicions": [
+    {
+      "batch_id": "C5-P01",
+      "text": "象在日光灯",
+      "decision": "Retain original 象 spelling; no modernization."
+    },
+    {
+      "batch_id": "C5-P01",
+      "text": "30亿吨 / 9600多台",
+      "decision": "Both values are visibly printed; preserve historical claims without scientific correction."
+    },
+    {
+      "batch_id": "C5-P02",
+      "text": "变子",
+      "decision": "Retain printed 变子 after enlarged scan check; do not substitute modern terminology."
+    },
+    {
+      "batch_id": "C5-P02",
+      "text": "反质子和质子...反中子",
+      "decision": "Preserve the historical printed claim rather than scientifically rewriting it."
+    },
+    {
+      "batch_id": "C5-P03",
+      "text": "掩氏0下17⁷⁄₉度",
+      "decision": "Retain printed Arabic 0 in 0下; do not silently modernize to 零下."
+    },
+    {
+      "batch_id": "C5-P04",
+      "text": "150万种",
+      "decision": "Retain the printed historical species count and classification."
+    },
+    {
+      "batch_id": "C5-P04",
+      "text": "象",
+      "decision": "Retain historical spelling rather than modernizing it."
+    },
+    {
+      "batch_id": "C5-P05",
+      "text": "gravity-free space and kilogram weight terminology",
+      "decision": "Retain the printed historical explanation."
+    },
+    {
+      "batch_id": "C5-P06",
+      "text": "107 elements; Ge(OH)2",
+      "decision": "Retain the printed historical count/formula, including scientific errors."
+    },
+    {
+      "batch_id": "C5-P07",
+      "text": "historical cell explanations, spelling and punctuation",
+      "decision": "Retain printed scientific claims and historical forms."
+    }
+  ],
+  "second_pass_discoveries": [
+    {
+      "batch_id": "C5-P01",
+      "before": "两种射线",
+      "after": "丙种射线",
+      "note": "The first manual pass misread the printed 丙; an enlarged crop corrected the reference before source publication."
+    },
+    {
+      "batch_id": "C5-P04",
+      "target": "trial figure crops",
+      "note": "Removed a footer digit and neighboring prose/figure fragments from trial crops; confirmed final label/outline integrity before sealing."
+    },
+    {
+      "batch_id": "C5-P05",
+      "target": "force figure crop",
+      "note": "Expanded right edge to preserve the final character of the centrifugal-force label."
+    },
+    {
+      "batch_id": "C5-P06",
+      "target": "author and crops",
+      "note": "Zoom corrected tentative author reading to U+6E5C (shi) followed by jie; trimmed neighboring prose and preserved complete bottle/stroke/table edges."
+    },
+    {
+      "batch_id": "C5-P06",
+      "target": "article 002 p009",
+      "note": "Found another missing de before other planets during final passage recheck; corrected and resealed, keeping superseded immutable evidence."
+    },
+    {
+      "batch_id": "C5-P07",
+      "target": "cell diagram",
+      "note": "Expanded bottom edge to preserve the full cell outline."
+    }
+  ],
+  "limitations": [
+    "Pilot is deliberately enriched with opening/boundary/formula defects, not a random quality sample.",
+    "No independent reviewer or independent reference, so remaining errors are not quantified.",
+    "Five viewed pages include adjacent unreviewed article fragments; only 35 pages have complete derived article coverage.",
+    "Original scientific claims and historical spellings were preserved. Exact handwritten/stroke/formula layout is retained in scan assets where Unicode is approximate."
+  ],
+  "preserved_original_files": 1920,
+  "source_articles": 1830,
+  "restored_assets": 32,
+  "next_action": "C6-B001: animals articles 004-008, candidate PDF 23-34. Confirm true boundaries from scans, refresh inventory if changed, and seal only complete reviewed articles.",
+  "validation": {
+    "completed_at": "2026-12-15T20:41:42.677901+00:00",
+    "tests": {
+      "count": 17,
+      "result": "passed"
+    },
+    "node_syntax": "passed",
+    "review_check": {
+      "verified_articles": 15,
+      "mapping_verified_pages": 77,
+      "transcription_verified_pages": 35,
+      "open_findings": 0
+    },
+    "publishing": [
+      "swhy.py build: passed, 14 volumes / 1830 articles",
+      "swhy.py export: passed, 1830 articles / 14 directories / 14 books",
+      "swhy.py smoke: passed, all source text/reference checks"
+    ],
+    "combined_pdf_generated": false
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:037",
+  "volume_id": "数学_1",
+  "legacy_n": 37,
+  "title": "除法可以速算吗？",
+  "author": "谈祥柏",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "除法是四则运算中最麻烦的一种方法，甚至电子计算机做起除法来，也比其他三种基本运算要慢些，但经过研究，下面是一种收效很显著的除法的速算方法：如果除数是比100、1000、10000等等略小的数，可照下列步骤来做：（1）用一虚线把被除数分成左右两部分，如果除数比100略小，这条虚线就划在被除数的十位数的左边；如果除数比1000略小，这条虚线就划在被除数的百位数的左边，依此类推，总之，右边部分位数应与除数位数一致；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "（2）用除数的补数，乘被除数的左边部分，把所得积写在被除数的下面（被除数是第一列，这个积是第二列），这时，两列数的相同数位须上下对齐；再用除数的补数乘第二列数的左边部分（虚线的左边），把所得的积写作第三列，其余的可类推；",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "（3）把各列数相加，在虚线左边的部分的和，就是商数，右边部分的和为余数；如果所得的余数大于除数，就用除数去除这余数（使所得的余数小于除数），把除得的数加入左边部分，作为商数，这样，虚线左边部分所得的数就是商数，右边部分的数是余数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "补数11你会猜数吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "如果你任意写下一个三位数（二位数或一位数也可以），再把这个数乘以91，乘好后，将乘积的末三位告诉我，我只要想一想，就能将你所写的三位数说出来。你知道这是什么道理吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "譬如你写的三位数是235，将235乘以91，得21385。你告诉我末三位是385。我只要想一想，就知道你最初所写三位数是235。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "这是用什么方法猜中的呢？这很简单，只须把你说出的385乘以11就知道了。而乘以11，又只要做一个加法就行了，比如：我们从最后的答数4235中，马上可以看出末三位就是你原来所写的235。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "我们可以再作一个试验，比如你写出47，然后写成47×91=4277，你将277说出来，那么，按照上面所说的办法，做一个加法结果，末三位是047。由于百位上数字是0，当然你写的是一个两位数47。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "为什么这样一来，就能猜中呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "因为91×11的积是1001，将1001乘任意一个三位数，乘积的末三位仍是原来的三位数。事实上是双方合作，你用91来乘，我用11来乘，也就是大家一共乘以1001，当然就能得出原来的数了。又因乘积中第四位以上的数字不影响原来三位数，所以可以略去。同时，也增加了神秘性。但一说明它的道理，就没有什么神秘了。（邱调梅）",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 87,
+    "printed_last": 90,
+    "legacy_end_exclusive": 90,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "10d8138d3f3c50e19ec09519f6d820f104362bba857a97e187289a7e724e8069",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "info"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 12,
+        "t": "时间能放大吗？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 35,
+        "t": "四季的时间都一样长吗？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 206,
+        "t": "河马能长时间潜在水里吗？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "info"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因为91×11的积是1001，将1001乘任意一个三位数，乘积的末三位仍是原来的三位数。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 945,
+    "py": [
+      "chú fǎ shì sì zé yùn suàn zhōng zuì má fán de yī zhǒng fāng fǎ shèn zhì diàn zi jì suàn jī zuò qǐ chú fǎ lái yě bǐ qí tā sān zhǒng jī běn yùn suàn yào màn xiē dàn jīng guò yán jiū xià miàn shì yī zhǒng shōu xiào hěn xiǎn zhù de chú fǎ de sù suàn fāng fǎ rú guǒ chú shù shì bǐ děng děng lüè xiǎo de shù kě zhào xià liè bù zhòu lái zuò yòng yī xū xiàn bǎ bèi chú shù fēn chéng zuǒ yòu liǎng bù fèn rú guǒ chú shù bǐ lüè xiǎo zhè tiáo xū xiàn jiù huà zài bèi chú shù de shí wèi shù de zuǒ biān rú guǒ chú shù bǐ lüè xiǎo zhè tiáo xū xiàn jiù huà zài bèi chú shù de bǎi wèi shù de zuǒ biān yī cǐ lèi tuī zǒng zhī yòu biān bù fèn wèi shù yīng yǔ chú shù wèi shù yí zhì",
+      "yòng chú shù de bǔ shù chéng bèi chú shù de zuǒ biān bù fèn bǎ suǒ de jī xiě zài bèi chú shù de xià miàn bèi chú shù shì dì yī liè zhè ge jī shì dì èr liè zhè shí liǎng liè shù de xiāng tóng shù wèi xū shàng xià duì qí zài yòng chú shù de bǔ shù chéng dì èr liè shù de zuǒ biān bù fèn xū xiàn de zuǒ biān bǎ suǒ de de jī xiě zuò dì sān liè qí yú de kě lèi tuī",
+      "bǎ gè liè shù xiāng jiā zài xū xiàn zuǒ biān de bù fèn de hé jiù shì shāng shù yòu biān bù fèn de hé wèi yú shù rú guǒ suǒ de de yú shù dà yú chú shù jiù yòng chú shù qù chú zhè yú shù shǐ suǒ de de yú shù xiǎo yú chú shù bǎ chú dé de shù jiā rù zuǒ biān bù fèn zuò wéi shāng shù zhè yàng xū xiàn zuǒ biān bù fèn suǒ de de shù jiù shì shāng shù yòu biān bù fèn de shù shì yú shù",
+      "bǔ shù nǐ huì cāi shù ma",
+      "rú guǒ nǐ rèn yì xiě xià yí gè sān wèi shù èr wèi shù huò yī wèi shù yě kě yǐ zài bǎ zhè ge shù chéng yǐ chéng hǎo hòu jiāng chéng jī de mò sān wèi gào sù wǒ wǒ zhǐ yào xiǎng yī xiǎng jiù néng jiāng nǐ suǒ xiě de sān wèi shǔ shuō chū lái nǐ zhī dào zhè shì shén me dào lǐ ma",
+      "pì rú nǐ xiě de sān wèi shù shì jiāng chéng yǐ dé nǐ gào sù wǒ mò sān wèi shì wǒ zhǐ yào xiǎng yī xiǎng jiù zhī dào nǐ zuì chū suǒ xiě sān wèi shù shì",
+      "zhè shì yòng shén me fāng fǎ cāi zhōng de ne zhè hěn jiǎn dān zhǐ xū bǎ nǐ shuō chū de chéng yǐ jiù zhī dào le ér chéng yǐ yòu zhǐ yào zuò yí gè jiā fǎ jiù xíng le bǐ rú wǒ men cóng zuì hòu de dá shù zhōng mǎ shàng kě yǐ kàn chū mò sān wèi jiù shì nǐ yuán lái suǒ xiě de",
+      "wǒ men kě yǐ zài zuò yí gè shì yàn bǐ rú nǐ xiě chū rán hòu xiě chéng nǐ jiāng shuō chū lái nà me àn zhào shàng miàn suǒ shuō de bàn fǎ zuò yí gè jiā fǎ jié guǒ mò sān wèi shì yóu yú bǎi wèi shàng shù zì shì dāng rán nǐ xiě de shì yí gè liǎng wèi shù",
+      "wèi shén me zhè yàng yī lái jiù néng cāi zhōng ne",
+      "yīn wèi de jī shì jiāng chéng rèn yì yí gè sān wèi shù chéng jī de mò sān wèi réng shì yuán lái de sān wèi shù shì shí shàng shì shuāng fāng hé zuò nǐ yòng lái chéng wǒ yòng lái chéng yě jiù shì dà jiā yī gòng chéng yǐ dāng rán jiù néng dé chū yuán lái de shù le yòu yīn chéng jī zhōng dì sì wèi yǐ shàng de shù zì bù yǐng xiǎng yuán lái sān wèi shù suǒ yǐ kě yǐ lüè qù tóng shí yě zēng jiā le shén mì xìng dàn yī shuō míng tā de dào lǐ jiù méi yǒu shén me shén mì le qiū diào méi"
+    ]
+  }
+}

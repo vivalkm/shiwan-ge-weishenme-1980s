@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -101,7 +105,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>预<rt>yù</rt></ruby><wbr><ruby>报<rt>bào</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>震<rt>zhèn</rt></ruby><wbr><ruby>这<rt>zhè</rt></ruby><wbr><ruby>方<rt>fāng</rt></ruby><wbr><ruby>面<rt>miàn</rt></ruby><wbr>，<ruby>已<rt>yǐ</rt></ruby><wbr><ruby>经<rt>jīng</rt></ruby><wbr><ruby>探<rt>tàn</rt></ruby><wbr><ruby>索<rt>suǒ</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>些<rt>xiē</rt></ruby><wbr><ruby>规<rt>guī</rt></ruby><wbr><ruby>律<rt>lǜ</rt></ruby><wbr>，<ruby>随<rt>suí</rt></ruby><wbr><ruby>着<rt>zhe</rt></ruby><wbr><ruby>观<rt>guān</rt></ruby><wbr><ruby>测<rt>cè</rt></ruby><wbr><ruby>仪<rt>yí</rt></ruby><wbr><ruby>器<rt>qì</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>及<rt>jí</rt></ruby><wbr><ruby>卫<rt>wèi</rt></ruby><wbr><ruby>星<rt>xīng</rt></ruby><wbr><ruby>图<rt>tú</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>解<rt>jiě</rt></ruby><wbr><ruby>释<rt>shì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>步<rt>bù</rt></ruby><wbr>、<ruby>经<rt>jīng</rt></ruby><wbr><ruby>验<rt>yàn</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>积<rt>jī</rt></ruby><wbr><ruby>累<rt>lěi</rt></ruby><wbr>，<ruby>地<rt>dì</rt></ruby><wbr><ruby>震<rt>zhèn</rt></ruby><wbr><ruby>预<rt>yù</rt></ruby><wbr><ruby>报<rt>bào</rt></ruby><wbr><ruby>一<rt>yí</rt></ruby><wbr><ruby>定<rt>dìng</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>越<rt>yuè</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>越<rt>yuè</rt></ruby><wbr><ruby>准<rt>zhǔn</rt></ruby><wbr><ruby>确<rt>què</rt></ruby><wbr>，<ruby>越<rt>yuè</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>越<rt>yuè</rt></ruby><wbr><ruby>及<rt>jí</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 5 幅</h2>
-<figure><img src="../../assets/illus/地学_1/p080_0.jpg" alt="插图"><figcaption>原页第 80 页</figcaption></figure>
+<figure><img src="../../assets/illus/地学_1/p080_0.jpg" alt="绝大多数地震发生在地球的地"><figcaption>绝大多数地震发生在地球的地 · 原页第 80 页</figcaption></figure>
 <figure><img src="../../assets/illus/地学_1/p081_0.jpg" alt="插图"><figcaption>原页第 81 页</figcaption></figure>
 <figure><img src="../../assets/illus/地学_1/p082_0.jpg" alt="插图"><figcaption>原页第 82 页</figcaption></figure>
 <figure><img src="../../assets/illus/地学_1/p082_1.jpg" alt="插图"><figcaption>原页第 82 页</figcaption></figure>
@@ -122,5 +126,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2021</span><b>天气预报为什么越来越准</b> · 天气与气候<br>2021 年诺贝尔物理学奖一半授予「地球气候的物理建模、量化变率并可靠预测全球变暖」。如今数值天气预报同化卫星、雷达与地面观测，用超级计算机求解大气方程，还能对单次极端天气做归因分析。<br><span class="src">来源：诺贝尔物理学奖 2021；IPCC AR6</span></p>
 <p><span class="yr">2021</span><b>地球科学这几十年</b><br>卫星测地、地震波层析成像和深海探测，使板块运动、地球内部结构与深海环境成为可实时观测的对象；2021 年诺贝尔物理学奖还表彰了气候系统建模。<br><span class="src">来源：诺贝尔物理学奖 2021</span></p>
 </div>
-<div class="foot"><span>《地学》第 35/119 篇 · 印刷页 80—84 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》地学_1.pdf#page=93">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《地学》第 35/119 篇 · 印刷页 80—84 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》地学_1.pdf#page=93">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="034.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="036.html">下一篇 →</a></div></body></html>

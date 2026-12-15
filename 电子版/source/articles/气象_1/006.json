@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:006",
+  "volume_id": "气象_1",
+  "legacy_n": 6,
+  "title": "在什么云上会出现华？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在秋夜，往往天空飘浮着扁球形的白云，这种云称为高积云。在云后如存在明亮的月盘时，高积云云边上，往往有彩色光圈出现。这些光圈包围在月轮周匝，半径一般仅一到五度左右，较大光圈，半径可达十度以上。这种光圈称为“华”。华的色彩十分鲜艳，大体内部带蓝绿色，外缘带棕红色。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "在白天，当高积云后有太阳存在时，也可以出现华，称为“日华”。日华也象月华一样，包围在日轮四周。但由于白天阳光强烈刺目，所以人们不易观测日华现象。这样，就使人误认为只有月华，没有日华了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "并不是任何云上都能出现华的。凡是过分稠密、厚度很大的云，都不能出现华。这是因为“华”是一种衍射现象。当光线通过与光波波长相近的许多小水滴（云滴）、冰晶或细孔时，就会发生光的强弱相间分布现象，这就是衍射现象，于是就出现了华的彩环。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "衍射现象，是光波在微小质粒或细孔边缘表现的光波动特征所造成的。当你在充满雾气的浴池上，观察白炽灯光，可以看出灯泡周围有彩环出现。如果你用一块玻璃，对着它呵一口气，再拿着它对着电灯一看，就可以看见在灯泡四周有一圈彩色的环。这就是“微小质粒衍射”造成的“灯华”的一个例子。当你眯细了眼睛从上下眼睫毛交错构成的许多小隙中看灯光，可见到“细孔衍射”造成“灯华”。此外，隔着羽毛或隔着有细孔的织物如绒线衫窥望灯光，也能看到“灯华”现象。高积云边缘出现的“日华”或“月华”，其形成道理，与上面一些例子相似。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "为什么“华”常出现在高积云边缘呢？这是因为在那里，云滴较为均匀，云滴直径小到与可见光波长相近有关。在卷状云中如冰晶大小均匀，而且直径与可见光波长相近也可出现华的现象。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "其实不单由水滴组成的高积云或由冰晶组成的卷状云上可以出现华，就是由细微尘埃组成的烟尘中，也可出现华。例如，1883年印度尼西亚喀拉喀托火山、1912年北美洲阿拉斯加半岛上卡特迈火山爆发后，细小的火山灰在空中飘浮，引起光线衍射现象，都曾出现过“华”。这种华称为“尘华”。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 11,
+    "printed_last": 13,
+    "legacy_end_exclusive": 13,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/气象_1.js",
+    "published_article_sha256": "7c6ca58bf4486d80968dee297c553c6da883e705534ba0a569b548f77a1e2f77",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "weather",
+      "light",
+      "astro"
+    ],
+    "core": [
+      "大气运动",
+      "天气现象",
+      "气候"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 212,
+        "t": "天空中为什么会出现流星雨？",
+        "c": "天气与气候",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 253,
+        "t": "为什么下雨后地上会长出很多蘑菇来？",
+        "c": "天气与气候",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 79,
+        "t": "为什么会生风疹块？",
+        "c": "天气与气候",
+        "built": true
+      }
+    ],
+    "progress": [
+      "weather",
+      "light"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "其实不单由水滴组成的高积云或由冰晶组成的卷状云上可以出现华，就是由细微尘埃组成的烟尘中，也可出现华。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 800,
+    "py": [
+      "zài qiū yè wǎng wǎng tiān kōng piāo fú zhe biǎn qiú xíng de bái yún zhè zhǒng yún chēng wéi gāo jī yún zài yún hòu rú cún zài míng liàng de yuè pán shí gāo jī yún yún biān shàng wǎng wǎng yǒu cǎi sè guāng quān chū xiàn zhè xiē guāng quān bāo wéi zài yuè lún zhōu zā bàn jìng yì bān jǐn yī dào wǔ dù zuǒ yòu jiào dà guāng quān bàn jìng kě dá shí dù yǐ shàng zhè zhǒng guāng quān chēng wéi huá huá de sè cǎi shí fēn xiān yàn dà tǐ nèi bù dài lán lǜ sè wài yuán dài zōng hóng sè",
+      "zài bái tiān dāng gāo jī yún hòu yǒu tài yáng cún zài shí yě kě yǐ chū xiàn huá chēng wéi rì huá rì huá yě xiàng yuè huá yī yàng bāo wéi zài rì lún sì zhōu dàn yóu yú bái tiān yáng guāng qiáng liè cì mù suǒ yǐ rén men bù yì guān cè rì huá xiàn xiàng zhè yàng jiù shǐ rén wù rèn wèi zhǐ yǒu yuè huá méi yǒu rì huá le",
+      "bìng bú shì rèn hé yún shàng dōu néng chū xiàn huá de fán shì guò fèn chóu mì hòu dù hěn dà de yún dōu bù néng chū xiàn huá zhè shì yīn wèi huá shì yī zhǒng yǎn shè xiàn xiàng dāng guāng xiàn tōng guò yǔ guāng bō bō cháng xiāng jìn de xǔ duō xiǎo shuǐ dī yún dī bīng jīng huò xì kǒng shí jiù huì fā shēng guāng de qiáng ruò xiāng jiàn fēn bù xiàn xiàng zhè jiù shì yǎn shè xiàn xiàng yú shì jiù chū xiàn le huá de cǎi huán",
+      "yǎn shè xiàn xiàng shì guāng bō zài wēi xiǎo zhì lì huò xì kǒng biān yuán biǎo xiàn de guāng bō dòng tè zhēng suǒ zào chéng de dāng nǐ zài chōng mǎn wù qì de yù chí shàng guān chá bái chì dēng guāng kě yǐ kàn chū dēng pào zhōu wéi yǒu cǎi huán chū xiàn rú guǒ nǐ yòng yī kuài bō lí duì zhe tā hē yì kǒu qì zài ná zhe tā duì zhe diàn dēng yī kàn jiù kě yǐ kàn jiàn zài dēng pào sì zhōu yǒu yī quān cǎi sè de huán zhè jiù shì wēi xiǎo zhì lì yǎn shè zào chéng de dēng huá de yí gè lì zi dāng nǐ mī xì le yǎn jīng cóng shàng xià yǎn jié máo jiāo cuò gòu chéng de xǔ duō xiǎo xì zhōng kàn dēng guāng kě jiàn dào xì kǒng yǎn shè zào chéng dēng huá cǐ wài gé zhe yǔ máo huò gé zhe yǒu xì kǒng de zhī wù rú róng xiàn shān kuī wàng dēng guāng yě néng kàn dào dēng huá xiàn xiàng gāo jī yún biān yuán chū xiàn de rì huá huò yuè huá qí xíng chéng dào lǐ yǔ shàng miàn yī xiē lì zi xiāng sì",
+      "wèi shén me huá cháng chū xiàn zài gāo jī yún biān yuán ne zhè shì yīn wèi zài nà lǐ yún dī jiào wéi jūn yún yún dī zhí jìng xiǎo dào yǔ kě jiàn guāng bō cháng xiāng jìn yǒu guān zài juǎn zhuàng yún zhōng rú bīng jīng dà xiǎo jūn yún ér qiě zhí jìng yǔ kě jiàn guāng bō cháng xiāng jìn yě kě chū xiàn huá de xiàn xiàng",
+      "qí shí bù dān yóu shuǐ dī zǔ chéng de gāo jī yún huò yóu bīng jīng zǔ chéng de juǎn zhuàng yún shàng kě yǐ chū xiàn huá jiù shì yóu xì wēi chén āi zǔ chéng de yān chén zhōng yě kě chū xiàn huá lì rú nián yìn dù ní xī yà kā lā kā tuō huǒ shān nián běi měi zhōu ā lā sī jiā bàn dǎo shàng kǎ tè mài huǒ shān bào fā hòu xì xiǎo de huǒ shān huī zài kōng zhōng piāo fú yǐn qǐ guāng xiàn yǎn shè xiàn xiàng dōu céng chū xiàn guò huá zhè zhǒng huá chēng wéi chén huá"
+    ]
+  }
+}

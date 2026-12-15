@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:110",
+  "volume_id": "数学_1",
+  "legacy_n": 110,
+  "title": "为什么会出现ABキBA？",
+  "author": "张美宙",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "数的加减乘除是大家都熟悉的。可是，有一个问题人们往往不注意，这就是运算的可交换性。举个例来说吧：设有两个数5和3，那么，我们知道5+3=3+5,5•3=3•5，但是，5-3キ3-5，5-3キ3-5。两数的加法和乘法和它们的次序无关的这种特性，叫做可交换性。减法和除法就没有可交换性。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "不可交换的运算多得很，随便规定一个运算往往是不可交换的。比方对任意两个数a和6，我们已经定义了加法a+6，乘法a•6，也可以如下新规定一种运算“*”：a*6=Q•0。这种＊运算显然是不可交换的，因为3*5=32.5=95=45,5*3=523=253=75，所以3*5キ5*3。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "这种*运算是随便规定的，没有什么实际意义可言。但是有一种“变换”的乘法虽然不可交换，却有深刻实际背景。请大家注意，我们这里讲的不是数的乘法，而是“变换”乘法。既然不是数，还可以谈乘法吗？答案是肯定的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "大家知道，数的乘法满足结合律，就是任给三个数AB.C，总能适合（AB）C=A（BC）。例（34）5=3（45），这个式子的两边都等于60。在近代数学里，把满足结合律的运算，统统叫乘法。这种对象多得很，最简单的例子是绕一点的旋转变换全体。我们把绕O点旋转角度6，叫做旋转变换T®。把接连旋转二次Tes和Tes叫做变换Te、和Toa相乘，记为Tox•Tox。这时，显然有To•（Tox•Te.）=（ToaToz）To：。这三次接连旋转虽然结合顺序。不同，但结果都是转Tastozto.。就是说，旋转变换的乘法满足结合律，符合我们的要求。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "现在再看另一种变换。假设我们有一个附以坐标的棋盘，上面有一个子A〔不妨认为它位于（6,1），即在从左往右的第六条线和从下往上数的第一条线的交点上〕。现在如果把A往右移1格，我们记为T4，往左移3格，记为T-si往上移5格记为Us，向下移1格，记为U_1。一般地说T.表示左右移动，向右为正向左为负；U，表示上下移动向上为正向下为负。那么，对棋盘上A的所有平移变换Tx和Ux之间就可以定义乘法了：把接连施行两次变换看作变换的乘积。例如U•T_4，就是将A往左移四格再往上移三格到达（2,4）位置。这种平移变换的乘法确实满足结合律，大家可以自己检验。特别是这种乘法还是可交换的。例如Ua•T_=T_：•U3，因为先上移3再左移4等于先左移4再上移3，与次序无关。这些和我们的常识完全符合，是显而易见的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "下面我们再引进一种变换叫“对称”。棋盘上界河的中心线叫做，任何一个位置中有一个关于𠄌对称的位置书凡将中移到か变换叫对称变换。例如S（A）=A'，A'=（6,8）。现在我们可以看到S和变换U*是不可交换的。拿S和U来说，（S•U1）把A先上移一格然后作对称结果位于（6,7），但先作对称S再作U1结果就会位于（6,9），两个变换的次序不同结果也不相同。这就是我们所要介绍的不可交换的乘法：S.UキU•S。这个简单的例子说明，不可交换的乘法在几何学上会有很重要的应用。不难看出，S和Tx是可以交换的。还可以请你们验证，将A绕O旋转T。再平移Tx和先平移Tx再旋转T。结果不相同（注意，这时变换结果不一定是整数）。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "最后，我们还可以举一个不可交换乘法的例子。在《为什么用矩阵能计算游览路线的数目》一题里，我们曾介绍过矩阵的乘法。这种乘法不满足可交换性条件，说明矩阵乘法也是不可交换的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "非交换乘法的例子告诉我们，现代数学已经从研究数扩展到研究变换、矩阵之类的极为广泛的对象。人们的数学眼光再也不能局限于数字的加减乘除了。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 284,
+    "printed_last": 287,
+    "legacy_end_exclusive": 287,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "aed123020ceb1a15aa1a17311bc917f9205467a5f867bba87ca6fca826fde007",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "sound"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 29,
+        "t": "为什么日出时间的早迟与天气变化有关系？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "sound"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这种＊运算显然是不可交换的，因为3*5=32.5=95=45,5*3=523=253=75，所以3*5キ5*3。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1450,
+    "py": [
+      "shù de jiā jiǎn chéng chú shì dà jiā dōu shú xī de kě shì yǒu yí gè wèn tí rén men wǎng wǎng bù zhù yì zhè jiù shì yùn suàn de kě jiāo huàn xìng jǔ gè lì lái shuō ba shè yǒu liǎng gè shù hé nà me wǒ men zhī dào dàn shì liǎng shù de jiā fǎ hé chéng fǎ hé tā men de cì xù wú guān de zhè zhǒng tè xìng jiào zuò kě jiāo huàn xìng jiǎn fǎ hé chú fǎ jiù méi yǒu kě jiāo huàn xìng",
+      "bù kě jiāo huàn de yùn suàn duō dé hěn suí biàn guī dìng yí gè yùn suàn wǎng wǎng shì bù kě jiāo huàn de bǐ fāng duì rèn yì liǎng gè shù hé wǒ men yǐ jīng dìng yì le jiā fǎ chéng fǎ yě kě yǐ rú xià xīn guī dìng yī zhǒng yùn suàn zhè zhǒng yùn suàn xiǎn rán shì bù kě jiāo huàn de yīn wèi suǒ yǐ",
+      "zhè zhǒng yùn suàn shì suí biàn guī dìng de méi yǒu shén me shí jì yì yì kě yán dàn shì yǒu yī zhǒng biàn huàn de chéng fǎ suī rán bù kě jiāo huàn què yǒu shēn kè shí jì bèi jǐng qǐng dà jiā zhù yì wǒ men zhè lǐ jiǎng de bú shì shù de chéng fǎ ér shì biàn huàn chéng fǎ jì rán bú shì shù hái kě yǐ tán chéng fǎ ma dá àn shì kěn dìng de",
+      "dà jiā zhī dào shù de chéng fǎ mǎn zú jié hé lǜ jiù shì rèn gěi sān gè shù zǒng néng shì hé lì zhè ge shì zi de liǎng biān dōu děng yú zài jìn dài shù xué lǐ bǎ mǎn zú jié hé lǜ de yùn suàn tǒng tǒng jiào chéng fǎ zhè zhǒng duì xiàng duō dé hěn zuì jiǎn dān de lì zi shì rào yì diǎn de xuán zhuǎn biàn huàn quán tǐ wǒ men bǎ rào diǎn xuán zhuǎn jiǎo dù jiào zuò xuán zhuǎn biàn huàn bǎ jiē lián xuán zhuǎn èr cì hé jiào zuò biàn huàn hé xiāng chéng jì wèi zhè shí xiǎn rán yǒu zhè sān cì jiē lián xuán zhuǎn suī rán jié hé shùn xù bù tóng dàn jié guǒ dōu shì zhuǎn jiù shì shuō xuán zhuǎn biàn huàn de chéng fǎ mǎn zú jié hé lǜ fú hé wǒ men de yāo qiú",
+      "xiàn zài zài kàn lìng yī zhǒng biàn huàn jiǎ shè wǒ men yǒu yí gè fù yǐ zuò biāo dì qí pán shàng miàn yǒu yí gè zi bù fáng rèn wéi tā wèi yú jí zài cóng zuǒ wǎng yòu de dì liù tiáo xiàn hé cóng xià wǎng shàng shù de dì yī tiáo xiàn de jiāo diǎn shàng xiàn zài rú guǒ bǎ wǎng yòu yí gé wǒ men jì wèi wǎng zuǒ yí gé jì wèi wǎng shàng yí gé jì wèi xiàng xià yí gé jì wèi yì bān dì shuō biǎo shì zuǒ yòu yí dòng xiàng yòu wèi zhèng xiàng zuǒ wèi fù biǎo shì shàng xià yí dòng xiàng shàng wèi zhèng xiàng xià wèi fù nà me duì qí pán shàng de suǒ yǒu píng yí biàn huàn hé zhī jiān jiù kě yǐ dìng yì chéng fǎ le bǎ jiē lián shī xíng liǎng cì biàn huàn kàn zuò biàn huàn de chéng jī lì rú jiù shì jiāng wǎng zuǒ yí sì gé zài wǎng shàng yí sān gé dào dá wèi zhì zhè zhǒng píng yí biàn huàn de chéng fǎ què shí mǎn zú jié hé lǜ dà jiā kě yǐ zì jǐ jiǎn yàn tè bié shì zhè zhǒng chéng fǎ hái shì kě jiāo huàn de lì rú yīn wèi xiān shàng yí zài zuǒ yí děng yú xiān zuǒ yí zài shàng yí yǔ cì xù wú guān zhè xiē hé wǒ men de cháng shí wán quán fú hé shì xiǎn ér yì jiàn de",
+      "xià miàn wǒ men zài yǐn jìn yī zhǒng biàn huàn jiào duì chèn qí pán shàng jiè hé de zhōng xīn xiàn jiào zuò rèn hé yí gè wèi zhì zhōng yǒu yí gè guān yú duì chèn de wèi zhì shū fán jiāng zhōng yí dào biàn huàn jiào duì chèn biàn huàn lì rú xiàn zài wǒ men kě yǐ kàn dào hé biàn huàn shì bù kě jiāo huàn de ná hé lái shuō bǎ xiān shàng yí yī gé rán hòu zuò duì chèn jié guǒ wèi yú dàn xiān zuò duì chèn zài zuò jié guǒ jiù huì wèi yú liǎng gè biàn huàn de cì xù bù tóng jié guǒ yě bù xiāng tóng zhè jiù shì wǒ men suǒ yào jiè shào de bù kě jiāo huàn de chéng fǎ zhè ge jiǎn dān de lì zi shuō míng bù kě jiāo huàn de chéng fǎ zài jǐ hé xué shàng huì yǒu hěn zhòng yào de yìng yòng bù nán kàn chū hé shì kě yǐ jiāo huàn de hái kě yǐ qǐng nǐ men yàn zhèng jiāng rào xuán zhuǎn zài píng yí hé xiān píng yí zài xuán zhuǎn jié guǒ bù xiāng tóng zhù yì zhè shí biàn huàn jié guǒ bù yí dìng shì zhěng shù",
+      "zuì hòu wǒ men hái kě yǐ jǔ yí gè bù kě jiāo huàn chéng fǎ de lì zi zài wèi shén me yòng jǔ zhèn néng jì suàn yóu lǎn lù xiàn de shù mù yī tí lǐ wǒ men céng jiè shào guò jǔ zhèn de chéng fǎ zhè zhǒng chéng fǎ bù mǎn zú kě jiāo huàn xìng tiáo jiàn shuō míng jǔ zhèn chéng fǎ yě shì bù kě jiāo huàn de",
+      "fēi jiāo huàn chéng fǎ de lì zi gào sù wǒ men xiàn dài shù xué yǐ jīng cóng yán jiū shù kuò zhǎn dào yán jiū biàn huàn jǔ zhèn zhī lèi de jí wéi guǎng fàn de duì xiàng rén men de shù xué yǎn guāng zài yě bù néng jú xiàn yú shù zì de jiā jiǎn chéng chú le"
+    ]
+  }
+}

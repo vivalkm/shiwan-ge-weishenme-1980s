@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -105,7 +109,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>当<rt>dāng</rt></ruby><wbr><ruby>然<rt>rán</rt></ruby><wbr>，<ruby>熬<rt>áo</rt></ruby><wbr><ruby>猪<rt>zhū</rt></ruby><wbr><ruby>油<rt>yóu</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr>，<ruby>加<rt>jiā</rt></ruby><wbr><ruby>入<rt>rù</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>也<rt>yě</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>太<rt>tài</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr>，<ruby>大<rt>dà</rt></ruby><wbr><ruby>概<rt>gài</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>斤<rt>jīn</rt></ruby><wbr><ruby>猪<rt>zhū</rt></ruby><wbr><ruby>油<rt>yóu</rt></ruby><wbr><ruby>放<rt>fàng</rt></ruby><wbr><ruby>小<rt>xiǎo</rt></ruby><wbr><ruby>半<rt>bàn</rt></ruby><wbr><ruby>碗<rt>wǎn</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>足<rt>zú</rt></ruby><wbr><ruby>够<rt>gòu</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr>。<ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr>，<ruby>油<rt>yóu</rt></ruby><wbr><ruby>熬<rt>áo</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>还<rt>hái</rt></ruby><wbr><ruby>没<rt>méi</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>汽<rt>qì</rt></ruby><wbr><ruby>化<rt>huà</rt></ruby><wbr><ruby>完<rt>wán</rt></ruby><wbr>，<ruby>这<rt>zhè</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr>。<ruby>因<rt>yīn</rt></ruby><wbr><ruby>为<rt>wèi</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>加<rt>jiā</rt></ruby><wbr><ruby>快<rt>kuài</rt></ruby><wbr><ruby>猪<rt>zhū</rt></ruby><wbr><ruby>油<rt>yóu</rt></ruby><wbr><ruby>变<rt>biàn</rt></ruby><wbr>“<ruby>哈<rt>hā</rt></ruby><wbr><ruby>喇<rt>lǎ</rt></ruby><wbr>”。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/化学_2/p218_0.jpg" alt="插图"><figcaption>原页第 218 页</figcaption></figure>
+<figure><img src="../../assets/illus/化学_2/p218_0.jpg" alt="际上是住在一间间小小"><figcaption>际上是住在一间间小小 · 原页第 218 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">锅里先放点水，熬出来的猪油就会比较多，颜色也会特别洁白可爱，香味更浓。</p>
@@ -121,5 +125,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2021</span><b>身体里的「温度计」</b> · 热与温度<br>书里用冷热讲物理。今天我们还能讲出分子机制：细胞膜上的 TRPV1、Piezo 等通道把温度与机械刺激变成神经电信号，2021 年诺贝尔生理学或医学奖授予发现温度和触觉感受器的两位科学家。<br><span class="src">来源：诺贝尔生理学或医学奖 2021</span></p>
 <p><span class="yr">2019—2025</span><b>化学这几十年</b><br>从 2019 年锂离子电池、2020 年基因编辑，到 2022 年点击化学、2023 年量子点、2025 年金属有机框架，化学越来越像一门可以「按功能设计分子与材料」的学科。<br><span class="src">来源：诺贝尔化学奖</span></p>
 </div>
-<div class="foot"><span>《化学（下）》第 113/120 篇 · 印刷页 218—220 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》化学_2.pdf#page=231">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《化学（下）》第 113/120 篇 · 印刷页 218—220 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》化学_2.pdf#page=231">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="112.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="114.html">下一篇 →</a></div></body></html>

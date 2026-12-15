@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -97,8 +101,8 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>除<rt>chú</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr><ruby>注<rt>zhù</rt></ruby><wbr><ruby>意<rt>yì</rt></ruby><wbr><ruby>选<rt>xuǎn</rt></ruby><wbr><ruby>种<rt>zhǒng</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>外<rt>wài</rt></ruby><wbr>，<ruby>改<rt>gǎi</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>栽<rt>zāi</rt></ruby><wbr><ruby>培<rt>péi</rt></ruby><wbr><ruby>管<rt>guǎn</rt></ruby><wbr><ruby>理<rt>lǐ</rt></ruby><wbr>，<ruby>合<rt>hé</rt></ruby><wbr><ruby>理<rt>lǐ</rt></ruby><wbr><ruby>施<rt>shī</rt></ruby><wbr><ruby>肥<rt>féi</rt></ruby><wbr>、<ruby>灌<rt>guàn</rt></ruby><wbr><ruby>溉<rt>gài</rt></ruby><wbr>，<ruby>促<rt>cù</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>植<rt>zhí</rt></ruby><wbr><ruby>株<rt>zhū</rt></ruby><wbr><ruby>正<rt>zhèng</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>长<rt>zhǎng</rt></ruby><wbr>，<ruby>对<rt>duì</rt></ruby><wbr><ruby>防<rt>fáng</rt></ruby><wbr><ruby>止<rt>zhǐ</rt></ruby><wbr><ruby>栽<rt>zāi</rt></ruby><wbr><ruby>培<rt>péi</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr><ruby>发<rt>fā</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>苦<rt>kǔ</rt></ruby><wbr><ruby>味<rt>wèi</rt></ruby><wbr><ruby>瓜<rt>guā</rt></ruby><wbr><ruby>出<rt>chū</rt></ruby><wbr><ruby>现<rt>xiàn</rt></ruby><wbr>，<ruby>也<rt>yě</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>必<rt>bì</rt></ruby><wbr><ruby>要<rt>yào</rt></ruby><wbr><ruby>措<rt>cuò</rt></ruby><wbr><ruby>施<rt>shī</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 2 幅</h2>
-<figure><img src="../../assets/illus/植物_2/p203_0.jpg" alt="插图"><figcaption>原页第 203 页</figcaption></figure>
-<figure><img src="../../assets/illus/植物_2/p203_1.jpg" alt="插图"><figcaption>原页第 203 页</figcaption></figure>
+<figure><img src="../../assets/illus/植物_2/p203_0.jpg" alt="瓠瓜（一般叫作夜开花）烧肉是"><figcaption>瓠瓜（一般叫作夜开花）烧肉是 · 原页第 203 页</figcaption></figure>
+<figure><img src="../../assets/illus/植物_2/p203_1.jpg" alt="为现在的酥软质嫩的瓠瓜"><figcaption>为现在的酥软质嫩的瓠瓜 · 原页第 203 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">首先要把有苦味的瓠瓜和黄瓜品种淘汰，这项工作应该在选留种时开始，因为苦味只发生在果实上，它的叶片茎部、卷须、花冠都没有苦味物质…。</p>
@@ -115,5 +119,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2022</span><b>用古 DNA 读出亲缘关系</b> · 进化与分类<br>1980 年代主要靠外形和化石给生物分类。今天可以测序古 DNA 与全基因组来画「生命之树」；2022 年诺贝尔生理学或医学奖授予已灭绝古人类基因组与人类演化的发现，证实古人与现代人曾有过基因交流。<br><span class="src">来源：诺贝尔生理学或医学奖 2022</span></p>
 <p><span class="yr">2017—2020</span><b>植物科学这几十年</b><br>基因组测序、基因编辑与活体成像，让光合效率、开花、抗逆等机制可被直接观测和定向改良；2017 年冷冻电镜与 2020 年 CRISPR 分别获得诺贝尔化学奖。<br><span class="src">来源：诺贝尔化学奖</span></p>
 </div>
-<div class="foot"><span>《植物（下）》第 108/144 篇 · 印刷页 203—205 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》植物_2.pdf#page=218">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《植物（下）》第 108/144 篇 · 印刷页 203—205 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》植物_2.pdf#page=218">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="107.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="109.html">下一篇 →</a></div></body></html>

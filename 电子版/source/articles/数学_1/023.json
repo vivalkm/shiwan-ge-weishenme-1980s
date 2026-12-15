@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:023",
+  "volume_id": "数学_1",
+  "legacy_n": 23,
+  "title": "素数的个数是有限的吗？",
+  "author": "姚人杰",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在自然数中，2、3、5、7…•这些数，它们只能被1和自身整除，这种数叫做素数。4、6、8、9••这些数，它们除1和自身以外，还能被其他的数整除，这种数叫做合数。1既不是素数，又不是合数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "在自然数列中，究竟哪些是素数呢？公元前三百多年希腊学者埃拉多斯染尼（Eratasthenes），提出了一种方法他在一张纸上写上自然数列数字，把它贴在一个柜子上然后把其中的合数一个一个地挖去，得到一个有许多小孔的象筛子一样的东西，所有的合数，都好象被筛子筛去了一样，而把素数留了下来，得到了一张表，这张表叫做“埃拉多斯染尼筛子”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "埃拉多斯染尼是怎样筛法呢？例如，他造一张1到50的素数表，首先写上1到50的这50个自然数，然后先划去1，把2留下。再划去其他所有2的倍数，把3留下。再划去其他所有3的倍数，把5留下。又划去其他所有5的倍数•••，以此类推，可以得到50以内的所有素数。这就是著名“筛法”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "我们也可以按这个方法，在纸上写出1～100的自然数把素数筛出来。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "按照埃拉多斯染尼的筛法，会不会划到最后都是合数呢？也就是素数的个数到底是不是有限的呢？公元前约275年，希腊著名数学家欧几里德（Euclid）用巧妙方法证明了素数的个数是无限的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "欧几里德是运用反证法来证明的。他首先假定素数的个数是有限的，并列出所有的素数2、3、5、7.户，其中最大的是中，然后构成一个数2•3•5•7.••カ十1，显然它大于ゆ，其中2、3、5、7.♪能被任何素数整除，而巾＋1被任何素数除所得的余数为1。因此，2•3•5•7.•中+1被任何素数除所得的余数为1，即它不能被2、3、5、7..中任何一个整除，也就是它要被大于中的素数整除，这就与假定相矛盾。因此，素数的个数是无限的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "这是数论中的一个重要定理。数论是数学的一个重要分支，它主要研究数的性质，其中有着许多奇妙的猜想和有趣的问题，有些至今还未得到最后解决。例如哥德巴赫猜想就是著名的一个。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 53,
+    "printed_last": 55,
+    "legacy_end_exclusive": 55,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "278de89ef4992ba10f31b7a2eac2b5b33b65a1ab6a2ad0b522563eef9a838433",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 35,
+        "t": "四季的时间都一样长吗？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_1",
+        "p": 41,
+        "t": "为什么大多数人右手的力气比左手大？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "公元前约275年，希腊著名数学家欧几里德（Euclid）用巧妙方法证明了素数的个数是无限的。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 807,
+    "py": [
+      "zài zì rán shù zhōng zhè xiē shù tā men zhǐ néng bèi hé zì shēn zhěng chú zhè zhǒng shù jiào zuò sù shù zhè xiē shù tā men chú hé zì shēn yǐ wài hái néng bèi qí tā de shù zhěng chú zhè zhǒng shù jiào zuò hé shù jì bú shì sù shù yòu bú shì hé shù",
+      "zài zì rán shù liè zhōng jiū jìng nǎ xiē shì sù shù ne gōng yuán qián sān bǎi duō nián xī là xué zhě āi lā duō sī rǎn ní tí chū le yī zhǒng fāng fǎ tā zài yī zhāng zhǐ shàng xiě shàng zì rán shù liè shù zì bǎ tā tiē zài yí gè guì zi shàng rán hòu bǎ qí zhōng de hé shù yí gè yí gè dì wā qù dé dào yí gè yǒu xǔ duō xiǎo kǒng de xiàng shāi zi yī yàng de dōng xī suǒ yǒu de hé shù dōu hǎo xiàng bèi shāi zi shāi qù le yī yàng ér bǎ sù shù liú le xià lái dé dào le yī zhāng biǎo zhè zhāng biǎo jiào zuò āi lā duō sī rǎn ní shāi zi",
+      "āi lā duō sī rǎn ní shì zěn yàng shāi fǎ ne lì rú tā zào yī zhāng dào de sù shù biǎo shǒu xiān xiě shàng dào de zhè gè zì rán shù rán hòu xiān huà qù bǎ liú xià zài huà qù qí tā suǒ yǒu de bèi shù bǎ liú xià zài huà qù qí tā suǒ yǒu de bèi shù bǎ liú xià yòu huà qù qí tā suǒ yǒu de bèi shù yǐ cǐ lèi tuī kě yǐ dé dào yǐ nèi de suǒ yǒu sù shù zhè jiù shì zhù míng shāi fǎ",
+      "wǒ men yě kě yǐ àn zhè ge fāng fǎ zài zhǐ shàng xiě chū de zì rán shù bǎ sù shù shāi chū lái",
+      "àn zhào āi lā duō sī rǎn ní de shāi fǎ huì bú huì huà dào zuì hòu dōu shì hé shù ne yě jiù shì sù shù de gè shù dào dǐ shì bú shì yǒu xiàn de ne gōng yuán qián yuē nián xī là zhù míng shù xué jiā ōu jǐ lǐ dé yòng qiǎo miào fāng fǎ zhèng míng liǎo sù shù de gè shù shì wú xiàn de",
+      "ōu jǐ lǐ dé shì yùn yòng fǎn zhèng fǎ lái zhèng míng de tā shǒu xiān jiǎ dìng sù shù de gè shù shì yǒu xiàn de bìng liè chū suǒ yǒu de sù shù hù qí zhōng zuì dà de shì zhōng rán hòu gòu chéng yí gè shù shí xiǎn rán tā dà yú qí zhōng néng bèi rèn hé sù shù zhěng chú ér jīn bèi rèn hé sù shù chú suǒ de de yú shù wèi yīn cǐ zhōng bèi rèn hé sù shù chú suǒ de de yú shù wèi jí tā bù néng bèi zhōng rèn hé yí gè zhěng chú yě jiù shì tā yào bèi dà yú zhōng de sù shù zhěng chú zhè jiù yǔ jiǎ dìng xiāng máo dùn yīn cǐ sù shù de gè shù shì wú xiàn de",
+      "zhè shì shù lùn zhōng de yí gè zhòng yào dìng lǐ shù lùn shì shù xué de yí gè zhòng yào fēn zhī tā zhǔ yào yán jiū shù de xìng zhì qí zhōng yǒu zhe xǔ duō qí miào de cāi xiǎng hé yǒu qù de wèn tí yǒu xiē zhì jīn hái wèi dé dào zuì hòu jiě jué lì rú gē dé bā hè cāi xiǎng jiù shì zhù míng de yí gè"
+    ]
+  }
+}

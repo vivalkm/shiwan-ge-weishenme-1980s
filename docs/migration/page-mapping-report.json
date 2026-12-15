@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "chunk": "C4",
+  "status": "done",
+  "completed_at": "2026-12-15T08:19:07.159262+00:00",
+  "scope": "Complete PDF inventory, durable evidence/review validation, sampled page-number checks and explicit findings; not complete transcription verification.",
+  "totals": {
+    "volumes": 14,
+    "pdf_pages": 3820,
+    "body_pages_in_scope": 3623,
+    "source_extent_candidate_pages": 3619,
+    "body_pages_without_article_candidates": 4,
+    "unknown_inclusion_pages": 197,
+    "excluded_pages": 0,
+    "confirmed_page_number_mappings": 46,
+    "mapping_records": 14,
+    "retained_evidence_images": 16,
+    "scan_verified_articles": 0,
+    "source_files_unchanged": 1847,
+    "open_high_priority_findings": 2
+  },
+  "volumes": [
+    {
+      "volume_id": "动物_1",
+      "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "pdf_page_count": 262,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          138,
+          124
+        ],
+        [
+          262,
+          248
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "动物_2",
+      "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "pdf_page_count": 249,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          131,
+          117
+        ],
+        [
+          249,
+          235
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "化学_1",
+      "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+      "pdf_page_count": 284,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          149,
+          135
+        ],
+        [
+          284,
+          270
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [
+        15
+      ],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "化学_2",
+      "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+      "pdf_page_count": 247,
+      "legacy_offset": 13,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          14,
+          1
+        ],
+        [
+          130,
+          117
+        ],
+        [
+          247,
+          234
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 13
+    },
+    {
+      "volume_id": "医学_1",
+      "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+      "pdf_page_count": 226,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          120,
+          106
+        ],
+        [
+          226,
+          212
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "医学_2",
+      "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+      "pdf_page_count": 223,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          118,
+          104
+        ],
+        [
+          223,
+          209
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "地学_1",
+      "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+      "pdf_page_count": 287,
+      "legacy_offset": 13,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          14,
+          1
+        ],
+        [
+          150,
+          137
+        ],
+        [
+          287,
+          274
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 13
+    },
+    {
+      "volume_id": "天文_1",
+      "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+      "pdf_page_count": 322,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          168,
+          154
+        ],
+        [
+          322,
+          308
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "数学_1",
+      "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+      "pdf_page_count": 344,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          179,
+          165
+        ],
+        [
+          344,
+          330
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "植物_1",
+      "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+      "pdf_page_count": 318,
+      "legacy_offset": 15,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          16,
+          1
+        ],
+        [
+          166,
+          151
+        ],
+        [
+          318,
+          303
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 15
+    },
+    {
+      "volume_id": "植物_2",
+      "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+      "pdf_page_count": 289,
+      "legacy_offset": 15,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          16,
+          1
+        ],
+        [
+          152,
+          137
+        ],
+        [
+          289,
+          274
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 15
+    },
+    {
+      "volume_id": "气象_1",
+      "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+      "pdf_page_count": 281,
+      "legacy_offset": 15,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          16,
+          1
+        ],
+        [
+          148,
+          133
+        ],
+        [
+          281,
+          266
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 15
+    },
+    {
+      "volume_id": "物理_1",
+      "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+      "pdf_page_count": 247,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          130,
+          116
+        ],
+        [
+          247,
+          233
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [
+        15,
+        16,
+        17
+      ],
+      "unknown_inclusion_pages": 14
+    },
+    {
+      "volume_id": "物理_2",
+      "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+      "pdf_page_count": 241,
+      "legacy_offset": 14,
+      "offset_status": "sample_checked",
+      "confirmed_pdf_printed_pairs": [
+        [
+          15,
+          1
+        ],
+        [
+          127,
+          113
+        ],
+        [
+          241,
+          227
+        ]
+      ],
+      "body_pages_without_source_article_candidates": [],
+      "unknown_inclusion_pages": 14
+    }
+  ],
+  "findings": [
+    "F001",
+    "F002"
+  ],
+  "validation": [
+    "11 review evidence/invalidation tests passed",
+    "4 migration safety tests passed",
+    "Updated full-source publishing integration test passed, including downgrade of a source verified claim supported only by mapping evidence",
+    "Inventory rerun preserved every existing review JSON hash",
+    "All 1847 canonical source hashes still match import report",
+    "Original PDF identities checked against source hashes",
+    "Build/export/smoke passed for all 1828 articles and 14 volume HTML editions",
+    "Source status and generated manifest report evidence-derived counts",
+    "Mapping preflight correctly fails because unsampled pages and unknown inclusions remain",
+    "git diff --check passed"
+  ],
+  "next_chunk": "C5: select and split approximately 40 unique pilot pages into resumable sub-batches; prioritize F001/F002 and mathematics formulas.",
+  "remaining": [
+    "197 front-matter pages require explicit classification/inclusion decisions",
+    "3774 PDF pages have no confirmed page-number mapping (includes unclassified front matter)",
+    "All article transcriptions remain unverified",
+    "Resolve physics missing opening article and chemistry opening article boundaries in C5",
+    "Add structured-block rendering when restoring formulas/tables requires it"
+  ]
+}

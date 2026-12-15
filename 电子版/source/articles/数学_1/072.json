@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:072",
+  "volume_id": "数学_1",
+  "legacy_n": 72,
+  "title": "一条永远等于a的工倍的曲线，会变成线段a吗？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "这是一个有趣的问题，假设有一条线段AB的长是a我们把a分成几个等分，譬如说分成四个等分；然后以每一等分的长当作直径，向同侧画一个半圆。把这四个半圆首尾连接起来，就是一条曲线。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "由于圆周长等于直径乘周率艹（即7•4），那么，每个半圆的长是而四个半圆接起来所组成的曲线的总长度是如果把AB分成8个等分，仍旧以每一等分的长度作直径画一半圆，这8个半圆所组成的曲线的总长度就是多奇怪，两个答案竟是一样的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "如果我们再把AB线段分成16等分、32等分、64等分、128等分••每一次以一个等分长度作为直径，画出许多半圆，那么，每一次这些半圆接起来所组成的曲线的总长度都是T8。但是，从图上我们可以看出，这些半圆所组成的曲线，当AB被分成越来越多的等分时，这些曲线越来越靠近AB线段。我们可以想象，如果把AB分成无限多等分时，因为这时半圆的直径是异，当”无限增大，爰就无限缩小，这样，这些半圆的高度越来越缩小，几乎完全靠近AB线段了。然而，根据刚才的计算，这些半圆的总长度却永远是T4，约等于1.570。既然4B线段的长度是a，怎么可以想象，一条永远等于。的1.57倍曲线，会越来越靠近这线段，最后变成一条直线呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "这是什么道理呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "这由于我们只凭想象来判断问题，是不可靠的。当AB被分成越来越多的等分，而作越来越多的半圆时，这条曲线看起来好象越来越靠近AB直线了，但是实际上它“曲折”越来越多。因此，这是一条“曲折”愈来愈多的曲线，它不可能变成一条直线，也不能说几乎变成一条直线。它的长度永远是1.574。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "这个例子告诉我们，凭直观和想象都是很重要的，但是，在直观和想象的基础上得出结论，还必须寻求理论证明，才能真正可靠。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 195,
+    "printed_last": 198,
+    "legacy_end_exclusive": 198,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "fb1048946d15f4fbca4f7deee7a0aa56b63a3b1eefcf391864d5d2c237c887f2",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [],
+    "core": [
+      "数学",
+      "观察与实验"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 53,
+        "t": "虾、蟹烧熟后为什么会变色？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 154,
+        "t": "为什么机场附近的飞鸟，会成为喷气式飞机敌人？",
+        "c": "动物行为",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 120,
+        "t": "萤火虫是腐草变成的吗？",
+        "c": "动物行为",
+        "built": true
+      }
+    ],
+    "progress": [
+      "animal"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "因此，这是一条“曲折”愈来愈多的曲线，它不可能变成一条直线，也不能说几乎变成一条直线。",
+    "rare": [
+      "艹",
+      "爰"
+    ],
+    "easy": true,
+    "ratio": 0.0035,
+    "chars": 701,
+    "py": [
+      "zhè shì yí gè yǒu qù de wèn tí jiǎ shè yǒu yī tiáo xiàn duàn de zhǎng shì wǒ men bǎ fēn chéng jǐ gè děng fēn pì rú shuō fēn chéng sì gè děng fēn rán hòu yǐ měi yī děng fēn de zhǎng dàng zuò zhí jìng xiàng tóng cè huà yí gè bàn yuán bǎ zhè sì gè bàn yuán shǒu wěi lián jiē qǐ lái jiù shì yī tiáo qū xiàn",
+      "yóu yú yuán zhōu cháng děng yú zhí jìng chéng zhōu lǜ cǎo jí nà me měi gè bàn yuán de zhǎng shì ér sì gè bàn yuán jiē qǐ lái suǒ zǔ chéng de qū xiàn de zǒng zhǎng dù shì rú guǒ bǎ fēn chéng gè děng fēn réng jiù yǐ měi yī děng fēn de cháng dù zuò zhí jìng huà yí bàn yuán zhè gè bàn yuán suǒ zǔ chéng de qū xiàn de zǒng zhǎng dù jiù shì duō qí guài liǎng gè dá àn jìng shì yī yàng de",
+      "rú guǒ wǒ men zài bǎ xiàn duàn fēn chéng děng fēn děng fēn děng fēn děng fēn měi yī cì yǐ yí gè děng fēn cháng dù zuò wéi zhí jìng huà chū xǔ duō bàn yuán nà me měi yī cì zhè xiē bàn yuán jiē qǐ lái suǒ zǔ chéng de qū xiàn de zǒng zhǎng dù dōu shì dàn shì cóng tú shàng wǒ men kě yǐ kàn chū zhè xiē bàn yuán suǒ zǔ chéng de qū xiàn dāng bèi fēn chéng yuè lái yuè duō de děng fēn shí zhè xiē qū xiàn yuè lái yuè kào jìn xiàn duàn wǒ men kě yǐ xiǎng xiàng rú guǒ bǎ fēn chéng wú xiàn duō děng fēn shí yīn wèi zhè shí bàn yuán de zhí jìng shì yì dāng wú xiàn zēng dà yuán jiù wú xiàn suō xiǎo zhè yàng zhè xiē bàn yuán de gāo dù yuè lái yuè suō xiǎo jī hū wán quán kào jìn xiàn duàn le rán ér gēn jù gāng cái de jì suàn zhè xiē bàn yuán de zǒng zhǎng dù què yǒng yuǎn shì yuē děng yú jì rán xiàn duàn de cháng dù shì zěn me kě yǐ xiǎng xiàng yī tiáo yǒng yuǎn děng yú de bèi qū xiàn huì yuè lái yuè kào jìn zhè xiàn duàn zuì hòu biàn chéng yī tiáo zhí xiàn ne",
+      "zhè shì shén me dào lǐ ne",
+      "zhè yóu yú wǒ men zhǐ píng xiǎng xiàng lái pàn duàn wèn tí shì bù kě kào de dāng bèi fēn chéng yuè lái yuè duō de děng fēn ér zuò yuè lái yuè duō de bàn yuán shí zhè tiáo qū xiàn kàn qǐ lái hǎo xiàng yuè lái yuè kào jìn zhí xiàn le dàn shì shí jì shàng tā qū zhé yuè lái yuè duō yīn cǐ zhè shì yī tiáo qū zhé yù lái yù duō de qū xiàn tā bù kě néng biàn chéng yī tiáo zhí xiàn yě bù néng shuō jī hū biàn chéng yī tiáo zhí xiàn tā de cháng dù yǒng yuǎn shì",
+      "zhè ge lì zi gào sù wǒ men píng zhí guān hé xiǎng xiàng dōu shì hěn zhòng yào de dàn shì zài zhí guān hé xiǎng xiàng de jī chǔ shàng dé chū jié lùn hái bì xū xún qiú lǐ lùn zhèng míng cái néng zhēn zhèng kě kào"
+    ]
+  }
+}

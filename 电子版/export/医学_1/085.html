@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -96,7 +100,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>所<rt>suǒ</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr>，<ruby>耳<rt>ěr</rt></ruby><wbr><ruby>朵<rt>duǒ</rt></ruby><wbr><ruby>听<rt>tīng</rt></ruby><wbr><ruby>见<rt>jiàn</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr>，<ruby>是<rt>shì</rt></ruby><wbr><ruby>通<rt>tōng</rt></ruby><wbr><ruby>过<rt>guò</rt></ruby><wbr><ruby>耳<rt>ěr</rt></ruby><wbr><ruby>廓<rt>kuò</rt></ruby><wbr><ruby>将<rt>jiāng</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr>，<ruby>经<rt>jīng</rt></ruby><wbr><ruby>中<rt>zhōng</rt></ruby><wbr><ruby>耳<rt>ěr</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>扩<rt>kuò</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>传<rt>chuán</rt></ruby><wbr><ruby>导<rt>dǎo</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>入<rt>rù</rt></ruby><wbr><ruby>内<rt>nèi</rt></ruby><wbr><ruby>耳<rt>ěr</rt></ruby><wbr>，<ruby>由<rt>yóu</rt></ruby><wbr><ruby>内<rt>nèi</rt></ruby><wbr><ruby>耳<rt>ěr</rt></ruby><wbr><ruby>感<rt>gǎn</rt></ruby><wbr><ruby>受<rt>shòu</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>波<rt>bō</rt></ruby><wbr>，<ruby>经<rt>jīng</rt></ruby><wbr><ruby>听<rt>tīng</rt></ruby><wbr><ruby>神<rt>shén</rt></ruby><wbr><ruby>经<rt>jīng</rt></ruby><wbr><ruby>传<rt>zhuàn</rt></ruby><wbr><ruby>至<rt>zhì</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>脑<rt>nǎo</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>感<rt>gǎn</rt></ruby><wbr><ruby>觉<rt>jué</rt></ruby><wbr><ruby>为<rt>wèi</rt></ruby><wbr><ruby>声<rt>shēng</rt></ruby><wbr><ruby>音<rt>yīn</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/医学_1/p138_0.jpg" alt="前庭 · 耳鍋 · 喔笯臂 · 外耳道"><figcaption>前庭 · 耳鍋 · 喔笯臂 · 外耳道 · 原页第 138 页</figcaption></figure>
+<figure><img src="../../assets/illus/医学_1/p138_0.jpg" alt="前庭 · 形有利于将声音收集到耳朵 · 耳鍋 · 很多动物的耳廓可以向各个 · 喔笯臂 · 外耳道"><figcaption>前庭 · 形有利于将声音收集到耳朵 · 耳鍋 · 很多动物的耳廓可以向各个 · 喔笯臂 · 外耳道 · 原页第 138 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">所以，耳朵听见声音，是通过耳廓将声音收进来，经中耳的扩大和传导进入内耳，由内耳感受声波，经听神经传至大脑而感觉为声音。</p>
@@ -113,5 +117,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2014 / 2021</span><b>从「位置细胞」到触觉受体</b> · 感官与神经<br>2014 年诺贝尔生理学或医学奖发现大脑中的位置细胞与网格细胞，解释了「我们怎么知道自己在哪」；2021 年奖发现温度与触觉受体。绿色荧光蛋白（2008 年化学奖）则让神经活动第一次能被直接看见。<br><span class="src">来源：诺贝尔生理学或医学奖 2014、2021；诺贝尔化学奖 2008</span></p>
 <p><span class="yr">2005—2023</span><b>医学这几十年</b><br>幽门螺杆菌（2005）、生物钟（2017）、细胞氧感知（2019）、温度与触觉受体（2021）、mRNA 疫苗（2023）先后获诺贝尔奖；影像、基因检测与靶向治疗已进入日常临床。<br><span class="src">来源：诺贝尔生理学或医学奖</span></p>
 </div>
-<div class="foot"><span>《医学（上）》第 85/132 篇 · 印刷页 138—139 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》医学_1.pdf#page=152">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《医学（上）》第 85/132 篇 · 印刷页 138—139 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》医学_1.pdf#page=152">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="084.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="086.html">下一篇 →</a></div></body></html>

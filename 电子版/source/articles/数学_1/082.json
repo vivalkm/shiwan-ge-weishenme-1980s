@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:082",
+  "volume_id": "数学_1",
+  "legacy_n": 82,
+  "title": "池塘中的芦苇有多高？",
+  "author": "许家骏",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "陈明和张红、方华在昆明湖中划船，岸边有一棵芦苇露出水面。这棵芦苇有多长呢？这里水有多深呢？小明捉摸了一会，拿出尺来量了量芦苇露出水面长度是11厘米芦苇离岸边的距离是3米零1厘米，他又扯着芦苇顶端引到岸边，苇顶正好和水面相齐，陈明高兴地说，我可以算出芦苇的长度和水深。张红和方华感到奇怪：你怎么会算的呢？陈明说：“我叔叔有一本《九章算术》，那是汉的著作离现在快两千年了，前天晚上，叔叔给我讲了其中一个题目，就是计算芦苇长度的。”接着，陈明给他的小伙伴讲了这个题目。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "这个题是《九章算术》勾股章第六题。题目是有一个方池，每边长一丈，池中央长了一棵芦苇，露出水面恰好一尺，把芦苇的顶端引到岸边，苇顶和岸边水面刚好相齐，问水深、苇长各多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "设池宽ED=20=10尺，C是ED的中央，那么，DC=α=5尺，生长在池中央的芦苇是AB，露出水面部分AC=1尺，而4B=BD，设BD=C，水深BC=6,ABDC是一个勾股形。显然AC=AB-BC=c-6=1尺，AC的长等于勾股形中弦和股的差，称为股弦差，于是，问题就变成了已知勾股形的勾长和股弦差长，求股长和弦长。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "由勾股定理得那么所以将了，C-6的数值代入（1）、（2）两式，很容易求出水深6=12尺，苇长C=13尺，《九章算术》用非常精练的语言概括了这个解法半池方自乘，以出水一尺自乘，减之，余，倍出水除之，即得水深。加出水数，得葭（苇）长。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "这段话翻译成数学语言，就是（1）式和（2）式。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 219,
+    "printed_last": 221,
+    "legacy_end_exclusive": 221,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "95ca04deff5e1116d96ba974fb40d2d4df52ecbdf2839eac0e918e07ce103ef8",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "gas",
+      "math"
+    ],
+    "core": [
+      "鳃呼吸",
+      "气体交换",
+      "气泡形成"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 186,
+        "t": "为什么水中会有哺乳动物？",
+        "c": "气体与液体",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_1",
+        "p": 59,
+        "t": "为什么汽水瓶一打开会有很多气泡翻腾？",
+        "c": "气体与液体",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_1",
+        "p": 198,
+        "t": "为什么有些山洞的水里有大量的鱼？",
+        "c": "气体与液体",
+        "built": true
+      }
+    ],
+    "progress": [
+      "gas",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这段话翻译成数学语言，就是（1）式和（2）式。",
+    "rare": [
+      "葭"
+    ],
+    "easy": true,
+    "ratio": 0.0022,
+    "chars": 611,
+    "py": [
+      "chén míng hé zhāng hóng fāng huá zài kūn míng hú zhōng huá chuán àn biān yǒu yī kē lú wěi lù chū shuǐ miàn zhè kē lú wěi yǒu duō zhǎng ne zhè lǐ shuǐ yǒu duō shēn ne xiǎo míng zhuō mō le yī huì ná chū chǐ lái liàng le liàng lú wěi lù chū shuǐ miàn cháng dù shì lí mǐ lú wěi lí àn biān de jù lí shì mǐ líng lí mǐ tā yòu chě zhe lú wěi dǐng duān yǐn dào àn biān wěi dǐng zhèng hǎo hé shuǐ miàn xiàng qí chén míng gāo xìng dì shuō wǒ kě yǐ suàn chū lú wěi de cháng dù hé shuǐ shēn zhāng hóng hé fāng huá gǎn dào qí guài nǐ zěn me huì suàn de ne chén míng shuō wǒ shū shū yǒu yī běn jiǔ zhāng suàn shù nà shì hàn de zhù zuò lí xiàn zài kuài liǎng qiān nián le qián tiān wǎn shàng shū shū gěi wǒ jiǎng le qí zhōng yí gè tí mù jiù shì jì suàn lú wěi cháng dù de jiē zhe chén míng gěi tā de xiǎo huǒ bàn jiǎng le zhè ge tí mù",
+      "zhè ge tí shì jiǔ zhāng suàn shù gōu gǔ zhāng dì liù tí tí mù shì yǒu yí gè fāng chí měi biān zhǎng yī zhàng chí zhōng yāng zhǎng le yī kē lú wěi lù chū shuǐ miàn qià hǎo yī chǐ bǎ lú wěi de dǐng duān yǐn dào àn biān wěi dǐng hé àn biān shuǐ miàn gāng hǎo xiāng qí wèn shuǐ shēn wěi zhǎng gè duō shǎo",
+      "shè chí kuān chǐ shì de zhōng yāng nà me chǐ shēng zhǎng zài chí zhōng yāng de lú wěi shì lù chū shuǐ miàn bù fèn chǐ ér shè shuǐ shēn shì yí gè gōu gǔ xíng xiǎn rán chǐ de zhǎng děng yú gōu gǔ xíng zhōng xián hé gǔ de chà chēng wéi gǔ xián chà yú shì wèn tí jiù biàn chéng le yǐ zhī gōu gǔ xíng de gōu zhǎng hé gǔ xián chà zhǎng qiú gǔ zhǎng hé xián zhǎng",
+      "yóu gōu gǔ dìng lǐ dé nà me suǒ yǐ jiāng le de shù zhí dài rù liǎng shì hěn róng yì qiú chū shuǐ shēn chǐ wěi zhǎng chǐ jiǔ zhāng suàn shù yòng fēi cháng jīng liàn de yǔ yán gài kuò le zhè ge xiè fǎ bàn chí fāng zì chéng yǐ chū shuǐ yī chǐ zì chéng jiǎn zhī yú bèi chū shuǐ chú zhī jí dé shuǐ shēn jiā chū shuǐ shù dé jiā wěi zhǎng",
+      "zhè duàn huà fān yì chéng shù xué yǔ yán jiù shì shì hé shì"
+    ]
+  }
+}

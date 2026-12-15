@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -96,7 +100,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>总<rt>zǒng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>说<rt>shuō</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr>，<ruby>我<rt>wǒ</rt></ruby><wbr><ruby>国<rt>guó</rt></ruby><wbr><ruby>北<rt>běi</rt></ruby><wbr><ruby>方<rt>fāng</rt></ruby><wbr><ruby>春<rt>chūn</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>秋<rt>qiū</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>特<rt>tè</rt></ruby><wbr><ruby>别<rt>bié</rt></ruby><wbr><ruby>短<rt>duǎn</rt></ruby><wbr>，<ruby>主<rt>zhǔ</rt></ruby><wbr><ruby>要<rt>yào</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>由<rt>yóu</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>那<rt>nà</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>纬<rt>wěi</rt></ruby><wbr><ruby>度<rt>dù</rt></ruby><wbr><ruby>较<rt>jiào</rt></ruby><wbr><ruby>高<rt>gāo</rt></ruby><wbr>，<ruby>冬<rt>dōng</rt></ruby><wbr><ruby>季<rt>jì</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>得<rt>de</rt></ruby><wbr><ruby>早<rt>zǎo</rt></ruby><wbr>，<ruby>去<rt>qù</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>迟<rt>chí</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>缘<rt>yuán</rt></ruby><wbr><ruby>故<rt>gù</rt></ruby><wbr>。<ruby>因<rt>yīn</rt></ruby><wbr><ruby>为<rt>wèi</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>北<rt>běi</rt></ruby><wbr><ruby>半<rt>bàn</rt></ruby><wbr><ruby>球<rt>qiú</rt></ruby><wbr><ruby>中<rt>zhōng</rt></ruby><wbr><ruby>纬<rt>wěi</rt></ruby><wbr><ruby>度<rt>dù</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>带<rt>dài</rt></ruby><wbr><ruby>冬<rt>dōng</rt></ruby><wbr><ruby>季<rt>jì</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>比<rt>bǐ</rt></ruby><wbr><ruby>南<rt>nán</rt></ruby><wbr><ruby>半<rt>bàn</rt></ruby><wbr><ruby>球<rt>qiú</rt></ruby><wbr><ruby>长<rt>zhǎng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/气象_1/p059_0.jpg" alt="四月中 · 四月中 · 四月上"><figcaption>四月中 · 四月中 · 四月上 · 原页第 59 页</figcaption></figure>
+<figure><img src="../../assets/illus/气象_1/p059_0.jpg" alt="四月中 · 四月1 · 四月中 · 四月上"><figcaption>四月中 · 四月1 · 四月中 · 四月上 · 原页第 59 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">总的说来，我国北方春天和秋天特别短，主要是由于那里的纬度较高，冬季来得早，去得迟的缘故。</p>
@@ -113,5 +117,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2015—2022</span><b>引力波、黑洞照片与新望远镜</b> · 天文与宇宙<br>2015 年 9 月 LIGO 首次直接探测到双黑洞合并的引力波（2016 年宣布）；2019 年事件视界望远镜公布首张黑洞图像；2022 年 7 月韦布空间望远镜公布首批全彩图像。中国嫦娥五号 2020 年带回 1731 克月壤，祝融号 2021 年着陆火星。<br><span class="src">来源：LIGO/EHT/NASA；国家航天局</span></p>
 <p><span class="yr">2021</span><b>大气科学这几十年</b><br>数值预报、卫星遥感与超级计算机让预报时效大幅延长；IPCC 第六次评估报告（2021）确认人类活动是全球变暖的主要原因。<br><span class="src">来源：IPCC AR6</span></p>
 </div>
-<div class="foot"><span>《气象》第 28/137 篇 · 印刷页 59—61 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》气象_1.pdf#page=74">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《气象》第 28/137 篇 · 印刷页 59—61 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》气象_1.pdf#page=74">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="027.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="029.html">下一篇 →</a></div></body></html>

@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -95,7 +99,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>此<rt>cǐ</rt></ruby><wbr><ruby>外<rt>wài</rt></ruby><wbr>，<ruby>如<rt>rú</rt></ruby><wbr><ruby>果<rt>guǒ</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>点<rt>diǎn</rt></ruby><wbr><ruby>位<rt>wèi</rt></ruby><wbr><ruby>置<rt>zhì</rt></ruby><wbr><ruby>改<rt>gǎi</rt></ruby><wbr><ruby>变<rt>biàn</rt></ruby><wbr>，<ruby>或<rt>huò</rt></ruby><wbr><ruby>者<rt>zhě</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>了<rt>le</rt></ruby><wbr><ruby>感<rt>gǎn</rt></ruby><wbr><ruby>冒<rt>mào</rt></ruby><wbr>，<ruby>因<rt>yīn</rt></ruby><wbr><ruby>鼻<rt>bí</rt></ruby><wbr><ruby>子<rt>zi</rt></ruby><wbr><ruby>肿<rt>zhǒng</rt></ruby><wbr><ruby>胀<rt>zhàng</rt></ruby><wbr><ruby>压<rt>yā</rt></ruby><wbr><ruby>迫<rt>pò</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>道<rt>dào</rt></ruby><wbr>，<ruby>使<rt>shǐ</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>道<rt>dào</rt></ruby><wbr><ruby>发<rt>fā</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>阻<rt>zǔ</rt></ruby><wbr><ruby>塞<rt>sè</rt></ruby><wbr>，<ruby>或<rt>huò</rt></ruby><wbr><ruby>者<rt>zhě</rt></ruby><wbr><ruby>由<rt>yóu</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>道<rt>dào</rt></ruby><wbr><ruby>发<rt>fā</rt></ruby><wbr><ruby>炎<rt>yán</rt></ruby><wbr>，<ruby>这<rt>zhè</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>虽<rt>suī</rt></ruby><wbr><ruby>然<rt>rán</rt></ruby><wbr><ruby>眼<rt>yǎn</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>分<rt>fēn</rt></ruby><wbr><ruby>泌<rt>mì</rt></ruby><wbr><ruby>量<rt>liàng</rt></ruby><wbr><ruby>正<rt>zhèng</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr>，<ruby>但<rt>dàn</rt></ruby><wbr><ruby>由<rt>yóu</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>点<rt>diǎn</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr><ruby>道<rt>dào</rt></ruby><wbr><ruby>失<rt>shī</rt></ruby><wbr><ruby>去<rt>qù</rt></ruby><wbr><ruby>疏<rt>shū</rt></ruby><wbr><ruby>导<rt>dǎo</rt></ruby><wbr><ruby>作<rt>zuò</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr>，<ruby>因<rt>yīn</rt></ruby><wbr><ruby>此<rt>cǐ</rt></ruby><wbr><ruby>也<rt>yě</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>发<rt>fā</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>流<rt>liú</rt></ruby><wbr><ruby>泪<rt>lèi</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/医学_1/p136_0.jpg" alt="插图"><figcaption>原页第 136 页</figcaption></figure>
+<figure><img src="../../assets/illus/医学_1/p136_0.jpg" alt="泪点-"><figcaption>泪点- · 原页第 136 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">如果将上下眼皮轻轻地向上下拉开，我们可以看到在靠近鼻子的眼角那里，上下都有一个小孔，医学上叫做泪点。</p>
@@ -112,5 +116,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2021</span><b>天气预报为什么越来越准</b> · 天气与气候<br>2021 年诺贝尔物理学奖一半授予「地球气候的物理建模、量化变率并可靠预测全球变暖」。如今数值天气预报同化卫星、雷达与地面观测，用超级计算机求解大气方程，还能对单次极端天气做归因分析。<br><span class="src">来源：诺贝尔物理学奖 2021；IPCC AR6</span></p>
 <p><span class="yr">2005—2023</span><b>医学这几十年</b><br>幽门螺杆菌（2005）、生物钟（2017）、细胞氧感知（2019）、温度与触觉受体（2021）、mRNA 疫苗（2023）先后获诺贝尔奖；影像、基因检测与靶向治疗已进入日常临床。<br><span class="src">来源：诺贝尔生理学或医学奖</span></p>
 </div>
-<div class="foot"><span>《医学（上）》第 83/132 篇 · 印刷页 136—137 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》医学_1.pdf#page=150">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《医学（上）》第 83/132 篇 · 印刷页 136—137 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》医学_1.pdf#page=150">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="082.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="084.html">下一篇 →</a></div></body></html>

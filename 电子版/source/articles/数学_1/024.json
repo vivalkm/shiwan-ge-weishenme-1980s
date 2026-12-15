@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:024",
+  "volume_id": "数学_1",
+  "legacy_n": 24,
+  "title": "哥德巴赫的“猜想”是什么？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "在数论研究中，往往根据一些感性认识，小心地提出“猜想”，然后再通过严格的数学推导来论证它。被证明了的猜想，就变成了“定理”，但也有不少的猜想被否定了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "酑德巴蘇早在1742年，德国人哥德巴赫写信给大数学家欧拉提出了两个猜想：（1）任何一个大于2的偶数都是两个素数之和（表为“1+1”）；（2）任何大于5的奇数都是三个素数之和。欧拉表示他相信哥德巴赫的猜想是对的，但他不能加以证明。容易证明（2）是（1）的推论。所以，第（1）个猜想是最基本的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "近七十年来，哥德巴赫猜想吸引了世界上很多著名数学家的兴趣，并在证明上取得了很好的成绩。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "1922年英国数学家哈代与李特伍德提出了一个“圆法”，1937年的时候，苏联数学家依维诺格拉朵夫就应用了圆法，结合他自己创造三角和估计方法，证明了每个充分大的奇数都是三个素数之和，基本上证明了哥德巴赫猜想第（2）题。这样，哥德巴赫猜想就主要就是指第（1）题世界上数学家对这个难题下了不少的功夫。1920年，挪威数学家改进了古老的“筛法”，证明了每个充分大的偶数都是两个素因子个数不超过9的正整数之和，即（9+9）。德国数学家拉代马哈在1924年证明了（7+7）。英国数学家埃斯特曼于1932年证明了（6+6）。苏联数学家布赫夕塔布于1938年和1940年分别证明了（5+5）与（4+4）。这好象运动员那样，不断地刷新着世界纪录。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "1956年，我国数学家王元证明了（3+4），同一年，苏联数学家阿•维诺格拉朵夫又证明了（3+3）。1957年王元又证明了（2+3）。这些结果的缺点，在于两个相加数中还没有一个可以肯定为素数的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "到了1962年，我国数学家潘承洞与苏联数学家巴尔巴恩独立证明了（1+5）。1963年，潘承洞、王元和巴尔巴恩又都证明了（1+4）。1965年，阿•维诺格拉朵夫、布赫夕塔布与意大利数学家朋比尼证明了（1+3）。我国数学家陈景润在对筛法作了新的重要改进之后，于1966年证明了（1+2），取得了迄今世界上关于哥德巴赫猜想（1）这个难题的最好成绩。他证明了：任何一个充分大的偶数，都可以表示成为两个数之和，其中一个是素数，另一个或者是素数，或者是两个素数的乘积。世界上称这个定理为“陈氏定理”。这个定理受到了世界数学界的重视，不少数学家致力于简化这个定理的证明。目前世界上已有五个简化证明，最简单的简化证明是由我国数学家王元、丁夏睡和潘承洞共同作出。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "哥德巴赫猜想的证明还没有结束，还需要作最后的冲刺。经过了这几十年来世界各国数学家的研究进展，我们可以看出，哥德巴赫猜想也象其他经典问题一样，它的一切成就都是在前人成就的基础上，通过迂回的道路而得到的。如果连数论基础知识都没有认识，前人的成果也没有摸过而凭着热情来企图证明（1+1），那只能是浪费时间和导致错误的结果。数学是一门很严格的学问，不能草率马虎，既要有敢于创新的精神，更要有严谨的科学态度，这是许许多多数学家成功的要诀。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 55,
+    "printed_last": 58,
+    "legacy_end_exclusive": 58,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "1b2fb6cbd1cce171a88ca991348348b40c8c021f3b941303bc278e6891017484",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》医学_2",
+        "p": 164,
+        "t": "为什么要在规定的时间服药？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这样，哥德巴赫猜想就主要就是指第（1）题世界上数学家对这个难题下了不少的功夫。",
+    "rare": [
+      "酑",
+      "蘇"
+    ],
+    "easy": true,
+    "ratio": 0.0021,
+    "chars": 1209,
+    "py": [
+      "zài shù lùn yán jiū zhōng wǎng wǎng gēn jù yī xiē gǎn xìng rèn shí xiǎo xīn dì tí chū cāi xiǎng rán hòu zài tōng guò yán gé de shù xué tuī dǎo lái lùn zhèng tā bèi zhèng míng liǎo de cāi xiǎng jiù biàn chéng le dìng lǐ dàn yě yǒu bù shǎo de cāi xiǎng bèi fǒu dìng le",
+      "yú dé bā sū zǎo zài nián dé guó rén gē dé bā hè xiě xìn gěi dà shù xué jiā ōu lā tí chū le liǎng gè cāi xiǎng rèn hé yí gè dà yú de ǒu shù dōu shì liǎng gè sù shù zhī hé biǎo wèi rèn hé dà yú de jī shù dōu shì sān gè sù shù zhī hé ōu lā biǎo shì tā xiāng xìn gē dé bā hè de cāi xiǎng shì duì de dàn tā bù néng jiā yǐ zhèng míng róng yì zhèng míng shì de tuī lùn suǒ yǐ dì gè cāi xiǎng shì zuì jī běn de",
+      "jìn qī shí nián lái gē dé bā hè cāi xiǎng xī yǐn le shì jiè shàng hěn duō zhù míng shù xué jiā de xìng qù bìng zài zhèng míng shàng qǔ dé le hěn hǎo de chéng jì",
+      "nián yīng guó shù xué jiā hā dài yǔ lǐ tè wǔ dé tí chū le yí gè yuán fǎ nián de shí hòu sū lián shù xué jiā yī wéi nuò gé lā duǒ fū jiù yìng yòng le yuán fǎ jié hé tā zì jǐ chuàng zào sān jiǎo hé gū jì fāng fǎ zhèng míng liǎo měi gè chōng fèn dà de jī shù dōu shì sān gè sù shù zhī hé jī běn shàng zhèng míng liǎo gē dé bā hè cāi xiǎng dì tí zhè yàng gē dé bā hè cāi xiǎng jiù zhǔ yào jiù shì zhǐ dì tí shì jiè shàng shù xué jiā duì zhè ge nán tí xià le bù shǎo de gōng fu nián nuó wēi shù xué jiā gǎi jìn le gǔ lǎo de shāi fǎ zhèng míng liǎo měi gè chōng fèn dà de ǒu shù dōu shì liǎng gè sù yīn zi gè shù bù chāo guò de zhèng zhěng shù zhī hé jí dé guó shù xué jiā lā dài mǎ hā zài nián zhèng míng liǎo yīng guó shù xué jiā āi sī tè màn yú nián zhèng míng liǎo sū lián shù xué jiā bù hè xī tǎ bù yú nián hé nián fèn bié zhèng míng liǎo yǔ zhè hǎo xiàng yùn dòng yuán nà yàng bù duàn dì shuā xīn zhe shì jiè jì lù",
+      "nián wǒ guó shù xué jiā wáng yuán zhèng míng liǎo tóng yī nián sū lián shù xué jiā ā wéi nuò gé lā duǒ fū yòu zhèng míng liǎo nián wáng yuán yòu zhèng míng liǎo zhè xiē jié guǒ de quē diǎn zài yú liǎng gè xiāng jiā shù zhōng hái méi yǒu yí gè kě yǐ kěn dìng wèi sù shù de",
+      "dào le nián wǒ guó shù xué jiā pān chéng dòng yǔ sū lián shù xué jiā bā ěr bā ēn dú lì zhèng míng liǎo nián pān chéng dòng wáng yuán hé bā ěr bā ēn yòu dōu zhèng míng liǎo nián ā wéi nuò gé lā duǒ fū bù hè xī tǎ bù yǔ yì dà lì shù xué jiā péng bǐ ní zhèng míng liǎo wǒ guó shù xué jiā chén jǐng rùn zài duì shāi fǎ zuò le xīn de zhòng yào gǎi jìn zhī hòu yú nián zhèng míng liǎo qǔ dé le qì jīn shì jiè shàng guān yú gē dé bā hè cāi xiǎng zhè ge nán tí de zuì hǎo chéng jì tā zhèng míng liǎo rèn hé yí gè chōng fèn dà de ǒu shù dōu kě yǐ biǎo shì chéng wéi liǎng gè shù zhī hé qí zhōng yí gè shì sù shù lìng yí gè huò zhě shì sù shù huò zhě shì liǎng gè sù shù de chéng jī shì jiè shàng chēng zhè ge dìng lǐ wèi chén shì dìng lǐ zhè ge dìng lǐ shòu dào le shì jiè shù xué jiè de zhòng shì bù shǎo shù xué jiā zhì lì yú jiǎn huà zhè ge dìng lǐ de zhèng míng mù qián shì jiè shàng yǐ yǒu wǔ gè jiǎn huà zhèng míng zuì jiǎn dān de jiǎn huà zhèng míng shì yóu wǒ guó shù xué jiā wáng yuán dīng xià shuì hé pān chéng dòng gòng tóng zuò chū",
+      "gē dé bā hè cāi xiǎng de zhèng míng hái méi yǒu jié shù hái xū yào zuò zuì hòu de chōng cì jīng guò le zhè jǐ shí nián lái shì jiè gè guó shù xué jiā de yán jiū jìn zhǎn wǒ men kě yǐ kàn chū gē dé bā hè cāi xiǎng yě xiàng qí tā jīng diǎn wèn tí yī yàng tā de yī qiè chéng jiù dōu shì zài qián rén chéng jiù de jī chǔ shàng tōng guò yū huí de dào lù ér dé dào de rú guǒ lián shù lùn jī chǔ zhī shí dōu méi yǒu rèn shí qián rén de chéng guǒ yě méi yǒu mō guò ér píng zhe rè qíng lái qǐ tú zhèng míng nà zhǐ néng shì làng fèi shí jiān hé dǎo zhì cuò wù de jié guǒ shù xué shì yī mén hěn yán gé de xué wèn bù néng cǎo shuài mǎ hǔ jì yào yǒu gǎn yú chuàng xīn de jīng shén gèng yào yǒu yán jǐn de kē xué tài dù zhè shì xǔ xǔ duō duō shù xué jiā chéng gōng de yào jué"
+    ]
+  }
+}

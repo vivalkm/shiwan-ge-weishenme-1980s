@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:010",
+  "volume_id": "数学_1",
+  "legacy_n": 10,
+  "title": "一＝0吗？",
+  "author": "余元希",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "法也有分配性质。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "同样，我们还可以根据乘法对于加、减法有分配性质来推出除法对于加、减法也有分配性质等等。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "这样，乘法对于加法的分配律叫做基本运算律的道理就更清楚了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "最后，要注意，第三级运算对于第一级运算一般没有分配性质，例如（a+6）2=a2+6是错误。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "谁都知道1不可能等于0，1=0这个算式是不可能成立的。但是，我们却可以用一种方法来“证明”1=0这一个荒谬结论。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "把无限多个1和无限多个-1，一个隔一个地用“+”号列成一个算式这个算式里这些加数是可以无限地延续下去的，通常把它叫做一个无限级数，算式里每一个数1或-1叫做它的一个项。从第一个1开始各项，顺序叫做第1项、第2项、第3项⋯。在这个级数里，当项数是奇数时，这一项是1，项数是偶数时，这一项是-1。这个事实可以用符号（-I）”+1（n是自然数）来表示，叫做这个无限级数的一般项（或通项），无限级数可以表示成现在我们来作一个“证明”。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "（证明］•1+（-1）+1+（-1）+⋯＋（一1）*+1+左边=1+（-1）+1+（-1）+⋯＋（-1）*+1+⋯右边=1+（-1）+1+（-1）+⋯+（-1）#+1+⋯上面这个“证明”，在推演过程中，除掉简单的计算以外，每一步都写出了根据。这样得出的结果，按理来说应该是正确的，但是，为什么会得出1=0这样一个荒谬的结论呢？问题就在于推演过程中我们错误地运用了那个加法运算的结合律。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "我们都知道，加法运算和乘法有以下这五个基本运算定律（1）加法的交换律（2）加法结合律（3）乘法的交换律（4）乘法结合律（5）乘法对加法的分配律（a+b）xc=axc+BxC。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "这些运算定律，不管式中的字母代表什么样的数（自然数分数、有理数⋯⋯），它们都是正确的，并且还可以推广到一般的情况，例如n个数相加，可以把其中的任何两个数互相交换，或者把其中几个数先行结合起来相加，然后再把所得的和相加等等。但是，应该注意，这里所说的n个数相加是指有限个数相加，做加法的次数是有限的。对于有限次数的加法或乘法运算来说，上面所说的五个基本定律确实是正确的。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "我们刚刚搞的那个“证明”，需要把无限多个数1和-1相加起来，加法运算就得无限次数地做下去。对于无限次数的加法运算，加法结合律是不是仍旧适用，还没有验证过。现在，我们冒冒失失地把在有限次数的加法运算中成立的结合律，不加验证地就套用到无限次的加法运算上去这样，就自然得出象1=0这样错误的结果。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 24,
+    "printed_last": 27,
+    "legacy_end_exclusive": 27,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "8b10442874e1d4fa858876083db966cb5807504527d5d6b974937e3d69b31919",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "sound",
+      "math"
+    ],
+    "core": [
+      "声波",
+      "振动",
+      "听觉"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_2",
+        "p": 167,
+        "t": "收音机开得响一些耗电多吗？",
+        "c": "声音与振动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 260,
+        "t": "人工能影响台风吗？",
+        "c": "声音与振动",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》化学_2",
+        "p": 191,
+        "t": "有办法叫水果由生变熟吗？",
+        "c": "声音与振动",
+        "built": true
+      }
+    ],
+    "progress": [
+      "sound",
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "这样得出的结果，按理来说应该是正确的，但是，为什么会得出1=0这样一个荒谬的结论呢。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1002,
+    "py": [
+      "fǎ yě yǒu fēn pèi xìng zhì",
+      "tóng yàng wǒ men hái kě yǐ gēn jù chéng fǎ duì yú jiā jiǎn fǎ yǒu fēn pèi xìng zhì lái tuī chū chú fǎ duì yú jiā jiǎn fǎ yě yǒu fēn pèi xìng zhì děng děng",
+      "zhè yàng chéng fǎ duì yú jiā fǎ de fēn pèi lǜ jiào zuò jī běn yùn suàn lǜ de dào lǐ jiù gèng qīng chǔ le",
+      "zuì hòu yào zhù yì dì sān jí yùn suàn duì yú dì yī jí yùn suàn yì bān méi yǒu fēn pèi xìng zhì lì rú shì cuò wù",
+      "shéi dōu zhī dào bù kě néng děng yú zhè ge suàn shì shì bù kě néng chéng lì de dàn shì wǒ men què kě yǐ yòng yī zhǒng fāng fǎ lái zhèng míng zhè yí gè huāng miù jié lùn",
+      "bǎ wú xiàn duō gè hé wú xiàn duō gè yí gè gé yí gè dì yòng hào liè chéng yí gè suàn shì zhè ge suàn shì lǐ zhè xiē jiā shù shì kě yǐ wú xiàn dì yán xù xià qù de tōng cháng bǎ tā jiào zuò yí gè wú xiàn jí shù suàn shì lǐ měi yí gè shù huò jiào zuò tā de yí gè xiàng cóng dì yí gè kāi shǐ gè xiàng shùn xù jiào zuò dì xiàng dì xiàng dì xiàng zài zhè ge jí shù lǐ dāng xiàng shù shì jī shù shí zhè yī xiàng shì xiàng shù shì ǒu shù shí zhè yī xiàng shì zhè ge shì shí kě yǐ yòng fú hào shì zì rán shù lái biǎo shì jiào zuò zhè ge wú xiàn jí shù de yì bān xiàng huò tōng xiàng wú xiàn jí shù kě yǐ biǎo shì chéng xiàn zài wǒ men lái zuò yí gè zhèng míng",
+      "zhèng míng yī zuǒ biān yòu biān shàng miàn zhè ge zhèng míng zài tuī yǎn guò chéng zhōng chú diào jiǎn dān de jì suàn yǐ wài měi yī bù dōu xiě chū le gēn jù zhè yàng dé chū de jié guǒ àn lǐ lái shuō yīng gāi shì zhèng què de dàn shì wèi shén me huì dé chū zhè yàng yí gè huāng miù de jié lùn ne wèn tí jiù zài yú tuī yǎn guò chéng zhōng wǒ men cuò wù dì yùn yòng le nà ge jiā fǎ yùn suàn de jié hé lǜ",
+      "wǒ men dōu zhī dào jiā fǎ yùn suàn hé chéng fǎ yǒu yǐ xià zhè wǔ gè jī běn yùn suàn dìng lǜ jiā fǎ de jiāo huàn lǜ jiā fǎ jié hé lǜ chéng fǎ de jiāo huàn lǜ chéng fǎ jié hé lǜ chéng fǎ duì jiā fǎ de fēn pèi lǜ",
+      "zhè xiē yùn suàn dìng lǜ bù guǎn shì zhōng de zì mǔ dài biǎo shén me yàng de shù zì rán shù fēn shù yǒu lǐ shù tā men dōu shì zhèng què de bìng qiě hái kě yǐ tuī guǎng dào yì bān de qíng kuàng lì rú gè shù xiāng jiā kě yǐ bǎ qí zhōng de rèn hé liǎng gè shù hù xiāng jiāo huàn huò zhě bǎ qí zhōng jǐ gè shù xiān xíng jié hé qǐ lái xiāng jiā rán hòu zài bǎ suǒ de de hé xiāng jiā děng děng dàn shì yīng gāi zhù yì zhè lǐ suǒ shuō de gè shù xiāng jiā shì zhǐ yǒu xiàn gè shù xiāng jiā zuò jiā fǎ de cì shù shì yǒu xiàn de duì yú yǒu xiàn cì shù de jiā fǎ huò chéng fǎ yùn suàn lái shuō shàng miàn suǒ shuō de wǔ gè jī běn dìng lǜ què shí shì zhèng què de",
+      "wǒ men gāng gāng gǎo de nà ge zhèng míng xū yào bǎ wú xiàn duō gè shù hé xiāng jiā qǐ lái jiā fǎ yùn suàn jiù dé wú xiàn cì shù dì zuò xià qù duì yú wú xiàn cì shù de jiā fǎ yùn suàn jiā fǎ jié hé lǜ shì bú shì réng jiù shì yòng hái méi yǒu yàn zhèng guò xiàn zài wǒ men mào mào shī shī dì bǎ zài yǒu xiàn cì shù de jiā fǎ yùn suàn zhōng chéng lì de jié hé lǜ bù jiā yàn zhèng dì jiù tào yòng dào wú xiàn cì de jiā fǎ yùn suàn shàng qù zhè yàng jiù zì rán dé chū xiàng zhè yàng cuò wù de jié guǒ"
+    ]
+  }
+}

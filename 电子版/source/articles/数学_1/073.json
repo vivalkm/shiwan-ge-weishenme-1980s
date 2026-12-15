@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:073",
+  "volume_id": "数学_1",
+  "legacy_n": 73,
+  "title": "怎样用简单的方法求出棉形的重心？",
+  "author": "",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "如果拿一块厚薄均匀的硬纸板任意剪一个图形，并把它搁在针尖上，一般情况下这块纸板很快就掉下来，但是，如果针尖位置选得恰当，这块纸板可以在针尖上保持平衡，这个位置就是平面图形的重心。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "圆的重心就在圆心上，三角形（薄板）的重心在其中线的交点上，平行四边形的重心是在其对角线的交点上。这些是大家都很熟悉的。但是，能不能用一个简单的办法来求得梯形的重心呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "图里，梯形ABCD，我们把AD中点P，和BC中点Q连结起来，梯形的重心G就应该在PQ的连线上。但是究竟在线段PQ上的哪一点呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "我们知道，既然样形是由两个三角形拼合而成的，那么，就有可能把样形的问题转化为三角形的问题，利用这两个三角形的重心去找出样形的重心。于是，连结梯形的对角线BD，把样形分成两个三角形ABD和BCD，找出这两个三角形的重心Gi和Gz，再连结G,G，则样形的重心G应该在线段G,Gz上，因此，PO和GiGa的交点G就是棉形的重心。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "还有一个求梯形ABCD的重心的更为简便的方法。这就是，先把AD延长到E，使DE=BC，把CB延长到F，使BF=AD，连结EF；再连结AD中点P和BC的中点Q。那么，EF和PQ的交点G就是棉形的重心。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "你不妨做个实验试一试，再想一想，究竟什么道理？",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 198,
+    "printed_last": 199,
+    "legacy_end_exclusive": 199,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "39404cf1de03f920cddf852a06fe7ba1b37ab7d095dde07e48fe270faf048046",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "圆的重心就在圆心上，三角形（薄板）的重心在其中线的交点上，平行四边形的重心是在其对角线的交点上。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 518,
+    "py": [
+      "rú guǒ ná yī kuài hòu bó jūn yún de yìng zhǐ bǎn rèn yì jiǎn yí gè tú xíng bìng bǎ tā gē zài zhēn jiān shàng yì bān qíng kuàng xià zhè kuài zhǐ bǎn hěn kuài jiù diào xià lái dàn shì rú guǒ zhēn jiān wèi zhì xuǎn dé qià dàng zhè kuài zhǐ bǎn kě yǐ zài zhēn jiān shàng bǎo chí píng héng zhè ge wèi zhì jiù shì píng miàn tú xíng de zhòng xīn",
+      "yuán de zhòng xīn jiù zài yuán xīn shàng sān jiǎo xíng báo bǎn de zhòng xīn zài qí zhōng xiàn de jiāo diǎn shàng píng xíng sì biān xíng de zhòng xīn shì zài qí duì jiǎo xiàn de jiāo diǎn shàng zhè xiē shì dà jiā dōu hěn shú xī de dàn shì néng bù néng yòng yí gè jiǎn dān de bàn fǎ lái qiú dé tī xíng de zhòng xīn ne",
+      "tú lǐ tī xíng wǒ men bǎ zhōng diǎn hé zhōng diǎn lián jié qǐ lái tī xíng de zhòng xīn jiù yīng gāi zài de lián xiàn shàng dàn shì jiū jìng zài xiàn duàn shàng de nǎ yì diǎn ne",
+      "wǒ men zhī dào jì rán yàng xíng shì yóu liǎng gè sān jiǎo xíng pīn hé ér chéng de nà me jiù yǒu kě néng bǎ yàng xíng de wèn tí zhuǎn huà wèi sān jiǎo xíng de wèn tí lì yòng zhè liǎng gè sān jiǎo xíng de zhòng xīn qù zhǎo chū yàng xíng de zhòng xīn yú shì lián jié tī xíng de duì jiǎo xiàn bǎ yàng xíng fēn chéng liǎng gè sān jiǎo xíng hé zhǎo chū zhè liǎng gè sān jiǎo xíng de zhòng xīn hé zài lián jié zé yàng xíng de zhòng xīn yīng gāi zài xiàn duàn shàng yīn cǐ hé de jiāo diǎn jiù shì mián xíng de zhòng xīn",
+      "hái yǒu yí gè qiú tī xíng de zhòng xīn de gèng wéi jiǎn biàn de fāng fǎ zhè jiù shì xiān bǎ yán cháng dào shǐ bǎ yán cháng dào shǐ lián jié zài lián jié zhōng diǎn hé de zhōng diǎn nà me hé de jiāo diǎn jiù shì mián xíng de zhòng xīn",
+      "nǐ bù fáng zuò gè shí yàn shì yī shì zài xiǎng yī xiǎng jiū jìng shén me dào lǐ"
+    ]
+  }
+}

@@ -23,7 +23,11 @@ h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-
 .prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
 .prog .src { color: #a09a83; font-size: 11px; }
 .body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
+.body p { margin: 0 0 .8em; text-indent: 2em; white-space: pre-wrap; }
+.body-structured { white-space: pre-wrap; overflow-x: auto; font-family: monospace; text-align: left; }
+.body-structured-asset { text-align: center; text-indent: 0 !important; }
+.body-structured-asset img { max-width: 90%; max-height: 300px; object-fit: contain; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: pre; }
 .author { text-align: right; font-size: .7em; color: #6a7470; }
 ruby { ruby-position: over; -webkit-ruby-position: before; }
 rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
@@ -98,7 +102,7 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>药<rt>yào</rt></ruby><wbr><ruby>要<rt>yāo</rt></ruby><wbr><ruby>求<rt>qiú</rt></ruby><wbr><ruby>身<rt>shēn</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>迅<rt>xùn</rt></ruby><wbr><ruby>速<rt>sù</rt></ruby><wbr><ruby>吸<rt>xī</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr>，<ruby>就<rt>jiù</rt></ruby><wbr><ruby>需<rt>xū</rt></ruby><wbr><ruby>要<rt>yào</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>饭<rt>fàn</rt></ruby><wbr><ruby>前<rt>qián</rt></ruby><wbr><ruby>服<rt>fú</rt></ruby><wbr>，<ruby>因<rt>yīn</rt></ruby><wbr><ruby>为<rt>wèi</rt></ruby><wbr><ruby>空<rt>kōng</rt></ruby><wbr><ruby>肚<rt>dǔ</rt></ruby><wbr><ruby>子<rt>zi</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>药<rt>yào</rt></ruby><wbr><ruby>物<rt>wù</rt></ruby><wbr><ruby>可<rt>kě</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>胃<rt>wèi</rt></ruby><wbr><ruby>壁<rt>bì</rt></ruby><wbr><ruby>直<rt>zhí</rt></ruby><wbr><ruby>接<rt>jiē</rt></ruby><wbr><ruby>接<rt>jiē</rt></ruby><wbr><ruby>触<rt>chù</rt></ruby><wbr>；<ruby>可<rt>kě</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>药<rt>yào</rt></ruby><wbr><ruby>却<rt>què</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>着<rt>zhe</rt></ruby><wbr><ruby>一<rt>yí</rt></ruby><wbr><ruby>定<rt>dìng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>毒<rt>dú</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr>，<ruby>或<rt>huò</rt></ruby><wbr><ruby>者<rt>zhě</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>刺<rt>cì</rt></ruby><wbr><ruby>激<rt>jī</rt></ruby><wbr>，<ruby>必<rt>bì</rt></ruby><wbr><ruby>须<rt>xū</rt></ruby><wbr><ruby>让<rt>ràng</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>慢<rt>màn</rt></ruby><wbr><ruby>慢<rt>màn</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr>、<ruby>较<rt>jiào</rt></ruby><wbr><ruby>长<rt>zhǎng</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>间<rt>jiān</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>吸<rt>xī</rt></ruby><wbr><ruby>收<rt>shōu</rt></ruby><wbr>，<ruby>这<rt>zhè</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>需<rt>xū</rt></ruby><wbr><ruby>要<rt>yào</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>饭<rt>fàn</rt></ruby><wbr><ruby>后<rt>hòu</rt></ruby><wbr><ruby>服<rt>fú</rt></ruby><wbr>，<ruby>使<rt>shǐ</rt></ruby><wbr><ruby>得<rt>de</rt></ruby><wbr><ruby>药<rt>yào</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>食<rt>shí</rt></ruby><wbr><ruby>物<rt>wù</rt></ruby><wbr><ruby>混<rt>hùn</rt></ruby><wbr><ruby>合<rt>hé</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>一<rt>yì</rt></ruby><wbr><ruby>起<rt>qǐ</rt></ruby><wbr>，<ruby>和<rt>hé</rt></ruby><wbr><ruby>胃<rt>wèi</rt></ruby><wbr><ruby>壁<rt>bì</rt></ruby><wbr><ruby>接<rt>jiē</rt></ruby><wbr><ruby>触<rt>chù</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>药<rt>yào</rt></ruby><wbr><ruby>量<rt>liàng</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>可<rt>kě</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>少<rt>shǎo</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>些<rt>xiē</rt></ruby><wbr>。</p>
 </div>
 <div class="figs"><h2>本篇插图 · 1 幅</h2>
-<figure><img src="../../assets/illus/医学_2/p164_0.jpg" alt="正因为病菌这样"><figcaption>正因为病菌这样 · 原页第 164 页</figcaption></figure>
+<figure><img src="../../assets/illus/医学_2/p164_0.jpg" alt="正因为病菌这样 · 一天服几次药或每隔 · 几小时服一次以及每"><figcaption>正因为病菌这样 · 一天服几次药或每隔 · 几小时服一次以及每 · 原页第 164 页</figcaption></figure>
 </div>
 <div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
 <p style="font-size:14px;margin:0 0 10px">有的药要求身体能迅速吸收，就需要在饭前服，因为空肚子时药物可以与胃壁直接接触。</p>
@@ -115,5 +119,5 @@ body.pinyin-on .body { line-height: 2.5; }
 <p><span class="yr">2005 / 2014 / 2017</span><b>三个改写教科书的发现</b> · 人体与健康<br>2005 年诺贝尔生理学或医学奖确认幽门螺杆菌与胃炎、消化性溃疡有关；2014 年奖授予大脑「位置细胞」与「网格细胞」的发现；2017 年奖解释了昼夜节律的分子机制。这些都在本书出版之后才确立。<br><span class="src">来源：诺贝尔生理学或医学奖 2005、2014、2017</span></p>
 <p><span class="yr">2005—2023</span><b>医学这几十年</b><br>幽门螺杆菌（2005）、生物钟（2017）、细胞氧感知（2019）、温度与触觉受体（2021）、mRNA 疫苗（2023）先后获诺贝尔奖；影像、基因检测与靶向治疗已进入日常临床。<br><span class="src">来源：诺贝尔生理学或医学奖</span></p>
 </div>
-<div class="foot"><span>《医学（下）》第 102/120 篇 · 印刷页 164—165 · 版本 550747a0abd4</span><a href="../../../《十万个为什么》医学_2.pdf#page=178">对照扫描原页 ↗</a></div>
+<div class="foot"><span>《医学（下）》第 102/120 篇 · 印刷页 164—165 · 版本 2445ba8bf1d1</span><a href="../../../《十万个为什么》医学_2.pdf#page=178">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="101.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="103.html">下一篇 →</a></div></body></html>

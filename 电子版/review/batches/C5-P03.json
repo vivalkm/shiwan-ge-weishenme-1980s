@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C5-P03",
+  "status": "done",
+  "volume_id": "数学_1",
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "article_ids": [
+    "数学_1:001",
+    "数学_1:002"
+  ],
+  "reserved_new_article_ids": [],
+  "purpose": "Mathematical symbols, fractions and damaged OCR",
+  "input_pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "input_article_sha256": {
+    "数学_1:001": "02969e26172474342107809f6773b32a0939f57a341d40cb0a6015aff6299300",
+    "数学_1:002": "4bcd7002c0f0866cad33ba13561c731a0499f1c279c0ea8f92af50c08614041c"
+  },
+  "created_at": "2026-12-15T20:02:30.234749+00:00",
+  "started_at": "2026-12-15T20:12:44.567395+00:00",
+  "finished_at": "2026-12-15T20:20:06.891281+00:00",
+  "completed": [
+    "Compared all six full pages; reconstructed fractions, missing clauses, vertical addition and original authors",
+    "Repaired a clipped merchant image and restored the missing thermometer illustration",
+    "Both complete articles scan-verified; page 20 is context only, not verified transcription"
+  ],
+  "remaining": [],
+  "findings": [],
+  "rejected_suspicions": [
+    {
+      "text": "掩氏0下17⁷⁄₉度",
+      "decision": "Retain printed Arabic 0 in 0下; do not silently modernize to 零下."
+    }
+  ],
+  "second_pass_findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/数学_1/001.json",
+    "source/articles/数学_1/002.json",
+    "source/context/illus.json",
+    "assets/restored/数学_1/",
+    "review/coverage/数学_1.json"
+  ],
+  "record_ids": [
+    "mapping-C5-P03",
+    "article-C5-P03-数学_1-001-978ce8dbd2",
+    "article-C5-P03-数学_1-002-1bd8c52581"
+  ],
+  "next_action": "Continue C5-P04 animals; validate structured rendering before final pilot report."
+}

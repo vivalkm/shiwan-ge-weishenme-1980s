@@ -204,10 +204,17 @@
     return (m[state.v] || {})[a ? a.n : 0] || [];
   }
   function cleanCaption(s) {
-    // 图注是扫描小字的 OCR，只保留可读的中文词
-    return String(s || '').split(' · ').filter(function (t) {
-      return /^[\u4e00-\u9fff]{2,8}$/.test(t);
-    }).slice(0, 4).join(' · ');
+    // Editable captions are authoritative; rendering must not filter their text.
+    return String(s || '');
+  }
+  function bodyBlockHtml(a, txt, i, py) {
+    var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
+    if (b && b.asset) {
+      return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
+    }
+    if (kind === 'equation' || kind === 'table') return '<pre class="body-structured">' + esc(txt) + '</pre>';
+    var tag = kind === 'heading' ? 'h3' : 'p';
+    return '<' + tag + '>' + rich(txt, py) + '</' + tag + '>';
   }
   function illusHtml(list) {
     if (!list.length) return '';
@@ -226,7 +233,7 @@
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
-      out += '<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>';
+      out += bodyBlockHtml(a, txt, i, pyOn ? a.py[i] : null);
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;
@@ -364,7 +371,7 @@
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
     a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>';
+      html += bodyBlockHtml(a, txt, i, (state.py || state.kids) ? a.py[i] : null);
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);

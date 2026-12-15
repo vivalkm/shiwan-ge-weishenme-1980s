@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "物理_2:072",
+  "volume_id": "物理_2",
+  "legacy_n": 72,
+  "title": "为什么可以把激光当作精密的“尺”来用？",
+  "author": "李海沧",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "尺是大家所熟悉的量具，激光是看得见摸不着的光，怎能当尺来用呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "尺是一种测量长度的标准，有了这个标准，大家量长度就有了根据。古时候，英国人用某个人的脚长当标准，这就是英尺；俄国人用肘长来当尺；现在通用的米，最初是以地球子午线长的四千万分之一作标准的。光是一种波，有恒定的波长，1960年10月在第11届国际计量大会上，规定一米等于氪86在真空中所发射的橙色光波波长的1650763.73倍。所以用单色光波长来做尺更标准。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "当然，并不是什么光都可以当尺来用。就讲太阳光吧，它由人眼看不见的光和从红到紫各种颜色的光组成，可见光的波长从0.4微米到0.77微米（一微米是百万分之一米）长短相差近一倍，以哪一种波长做标准呢？因此不能用太阳光做尺。做“尺”的光，波长必须单一。也就是说颜色要单纯，是单色光。当然，单色也是比较而言的。以橙光为例，波长从0.60微米到0.63微米，虽然它是一种单色光，也不是只有一种波长，科学家用一种光的波长范围与它的中间波长的比值，来表示光的单色程度。这比值越小，说明颜色越纯，单色性越好。在特殊的技术条件下，氪86灯的橙红光在真空中的波长为0.60578021微米，波长范围约0.00000001微米，单色程度达到10-8左右。这是有激光以前最好的单色光，但是很弱，用起来很困难。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "激光的特点之一是单色性好。常用的氦氖激光，波长范围可以比氪86灯小十万倍以上，亮度又高，是理想的“光尺”。这把“尺”的长度就是激光的波长，约0.633微米。量起来和米尺一样，用光波长和被测长度比较，看被测长度有几个光波长，就是几“光尺”，再乘上“光尺”长，就是被测长的尺寸。“光尺”很短，精密度就很高，用它来量很细的头发丝，大约有100“光尺”。量长度稍为大一点的尺寸，就是几十万、几百万“光尺”，甚至无法计数，再加光波长也看不见，一定要靠一种叫“比长仪”的仪器来量长。所以这种“尺”在日常生活中是用不到的，它专门帮助科学技术人员和计量人员做重要而精细的测量工作。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_2.pdf",
+    "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "printed_start": 115,
+    "printed_last": 117,
+    "legacy_end_exclusive": 117,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/物理_2.js",
+    "published_article_sha256": "82132d68b1b2b7567a9e4f0ae03691674bb0e3d4ed7108f466e3148a2f9125bf",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "tech",
+      "light",
+      "astro"
+    ],
+    "core": [
+      "工程技术",
+      "能量转换",
+      "信息"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》气象_1",
+        "p": 226,
+        "t": "为什么激光测云仪是较先进的测云高仪嚣？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 146,
+        "t": "为什么高速飞机的机翼越来越短？",
+        "c": "技术与工程",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》医学_1",
+        "p": 20,
+        "t": "为什么有的人会晕车晕船？",
+        "c": "技术与工程",
+        "built": true
+      }
+    ],
+    "progress": [
+      "tech",
+      "light"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "尺是大家所熟悉的量具，激光是看得见摸不着的光，怎能当尺来用呢。",
+    "rare": [
+      "氪"
+    ],
+    "easy": true,
+    "ratio": 0.0045,
+    "chars": 832,
+    "py": [
+      "chǐ shì dà jiā suǒ shú xī de liáng jù jī guāng shì kàn dé jiàn mō bù zháo de guāng zěn néng dāng chǐ lái yòng ne",
+      "chǐ shì yī zhǒng cè liáng cháng dù de biāo zhǔn yǒu le zhè ge biāo zhǔn dà jiā liàng cháng dù jiù yǒu le gēn jù gǔ shí hòu yīng guó rén yòng mǒu gè rén de jiǎo zhǎng dāng biāo zhǔn zhè jiù shì yīng chǐ é guó rén yòng zhǒu zhǎng lái dāng chǐ xiàn zài tōng yòng de mǐ zuì chū shì yǐ dì qiú zi wǔ xiàn zhǎng de sì qiān wàn fēn zhī yī zuò biāo zhǔn de guāng shì yī zhǒng bō yǒu héng dìng de bō cháng nián yuè zài dì jiè guó jì jì liàng dà huì shàng guī dìng yī mǐ děng yú kè zài zhēn kōng zhōng suǒ fā shè de chéng sè guāng bō bō cháng de bèi suǒ yǐ yòng dān sè guāng bō cháng lái zuò chǐ gèng biāo zhǔn",
+      "dāng rán bìng bú shì shén me guāng dōu kě yǐ dāng chǐ lái yòng jiù jiǎng tài yáng guāng ba tā yóu rén yǎn kàn bú jiàn de guāng hé cóng hóng dào zǐ gè zhǒng yán sè de guāng zǔ chéng kě jiàn guāng de bō cháng cóng wēi mǐ dào wēi mǐ yī wēi mǐ shì bǎi wàn fēn zhī yī mǐ cháng duǎn xiāng chà jìn yí bèi yǐ nǎ yī zhǒng bō cháng zuò biāo zhǔn ne yīn cǐ bù néng yòng tài yáng guāng zuò chǐ zuò chǐ de guāng bō cháng bì xū dān yī yě jiù shì shuō yán sè yào dān chún shì dān sè guāng dāng rán dān sè yě shì bǐ jiào ér yán de yǐ chéng guāng wèi lì bō cháng cóng wēi mǐ dào wēi mǐ suī rán tā shì yī zhǒng dān sè guāng yě bú shì zhǐ yǒu yī zhǒng bō cháng kē xué jiā yòng yī zhǒng guāng de bō cháng fàn wéi yǔ tā de zhōng jiān bō cháng de bǐ zhí lái biǎo shì guāng de dān sè chéng dù zhè bǐ zhí yuè xiǎo shuō míng yán sè yuè chún dān sè xìng yuè hǎo zài tè shū de jì shù tiáo jiàn xià kè dēng de chéng hóng guāng zài zhēn kōng zhōng de bō cháng wèi wēi mǐ bō cháng fàn wéi yuē wēi mǐ dān sè chéng dù dá dào zuǒ yòu zhè shì yǒu jī guāng yǐ qián zuì hǎo de dān sè guāng dàn shì hěn ruò yòng qǐ lái hěn kùn nán",
+      "jī guāng de tè diǎn zhī yī shì dān sè xìng hǎo cháng yòng de hài nǎi jī guāng bō cháng fàn wéi kě yǐ bǐ kè dēng xiǎo shí wàn bèi yǐ shàng liàng dù yòu gāo shì lǐ xiǎng de guāng chǐ zhè bǎ chǐ de cháng dù jiù shì jī guāng de bō cháng yuē wēi mǐ liàng qǐ lái hé mǐ chǐ yī yàng yòng guāng bō cháng hé bèi cè cháng dù bǐ jiào kàn bèi cè cháng dù yǒu jǐ gè guāng bō cháng jiù shì jǐ guāng chǐ zài chéng shàng guāng chǐ zhǎng jiù shì bèi cè zhǎng de chǐ cùn guāng chǐ hěn duǎn jīng mì dù jiù hěn gāo yòng tā lái liàng hěn xì de tóu fà sī dà yuē yǒu guāng chǐ liàng cháng dù shāo wéi dà yī diǎn de chǐ cùn jiù shì jǐ shí wàn jǐ bǎi wàn guāng chǐ shèn zhì wú fǎ jì shù zài jiā guāng bō cháng yě kàn bú jiàn yí dìng yào kào yī zhǒng jiào bǐ zhǎng yí de yí qì lái liàng zhǎng suǒ yǐ zhè zhǒng chǐ zài rì cháng shēng huó zhōng shì yòng bú dào de tā zhuān mén bāng zhù kē xué jì shù rén yuán hé jì liàng rén yuán zuò zhòng yào ér jīng xì de cè liáng gōng zuò"
+    ]
+  }
+}

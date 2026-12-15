@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:022",
+  "volume_id": "数学_1",
+  "legacy_n": 22,
+  "title": "为什么｜不算素数？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "全体自然数可以分成三类：一类是素数（也叫作质数）2、3、5、7、11、13、17.•；另一类是合数，4、6、8、9.10...；“1”既不算素数，也不算合数，而是单独算一类。素数只能被1和它本身整除；而合数还能被其他的数整除，例如合数6，除了能被1和6整除以外，还能被2和3整除，所以，把素数和合数分成两类的理由很充足。“1”也只能被1和它本身整除，为什么不算素数呢？如果把“1”也算作素数，那么，自然数只要分成素数和合数两类，岂不更好吗？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "要回答这个问题，先从为什么要讲素数谈起。比如说，3003能够被哪些数整除？也就是说，3003的因数有哪一些？当然，我们可以把1到3003的各数一个一个地考虑一番但是，这样做多么费事！",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "我们知道：合数都可以由几个素数相乘得到，把一个合数用素因数相乘的形式表示出来，叫作分解素因数。显然每一个合数都能够分解素因数，而且只有一种结果。就拿3003来说，分解素因数的结果是我们平常做分解素因数的题目，如果两个人的结果不一样，那么，至少有一个人是做错了。为什么呢？因为把一个合数分解成素因数的结果只能有一种。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "现在我们再来看看，为什么不把1算作素数？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "如果“”也算作素数，那么，把一个合数分解成素因数的时候，它的答案就不只一个了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "例如：把3003分解成素因数相乘的形式，就会出现下面的结果也就是说，我们在分解式里，可以随便添上几个因数“1”。这样做，一方面对于求3003的因数毫无必要，另一方面分解素因数的结果不止一个，又增添了不必要的麻烦，因此，1不算作素数。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 51,
+    "printed_last": 53,
+    "legacy_end_exclusive": 53,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "5f3e9299fbe1fd3a388d734e480fb8437e63b85ab130e93985cda30cb11a53f5",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》物理_1",
+        "p": 122,
+        "t": "为什么胶合板都是单数层，而不用双数层？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 132,
+        "t": "杂技团里小狗为什么会做算术？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》动物_2",
+        "p": 167,
+        "t": "为什么袋鼠只分布在少数地区？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "“1”也只能被1和它本身整除，为什么不算素数呢。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 643,
+    "py": [
+      "quán tǐ zì rán shù kě yǐ fēn chéng sān lèi yī lèi shì sù shù yě jiào zuò zhì shù lìng yī lèi shì hé shù jì bù suàn sù shù yě bù suàn hé shù ér shì dān dú suàn yī lèi sù shù zhǐ néng bèi hé tā běn shēn zhěng chú ér hé shù hái néng bèi qí tā de shù zhěng chú lì rú hé shù chú le néng bèi hé zhěng chú yǐ wài hái néng bèi hé zhěng chú suǒ yǐ bǎ sù shù hé hé shù fēn chéng liǎng lèi de lǐ yóu hěn chōng zú yě zhǐ néng bèi hé tā běn shēn zhěng chú wèi shén me bù suàn sù shù ne rú guǒ bǎ yě suàn zuò sù shù nà me zì rán shù zhǐ yào fēn chéng sù shù hé hé shù liǎng lèi qǐ bù gèng hǎo ma",
+      "yào huí dá zhè ge wèn tí xiān cóng wèi shén me yào jiǎng sù shù tán qǐ bǐ rú shuō néng gòu bèi nǎ xiē shù zhěng chú yě jiù shì shuō de yīn shù yǒu nǎ yī xiē dāng rán wǒ men kě yǐ bǎ dào de gè shù yí gè yí gè dì kǎo lǜ yī fān dàn shì zhè yàng zuò duō me fèi shì",
+      "wǒ men zhī dào hé shù dōu kě yǐ yóu jǐ gè sù shù xiāng chéng dé dào bǎ yí gè hé shù yòng sù yīn shù xiāng chéng de xíng shì biǎo shì chū lái jiào zuò fēn jiě sù yīn shù xiǎn rán měi yí gè hé shù dōu néng gòu fēn jiě sù yīn shù ér qiě zhǐ yǒu yī zhǒng jié guǒ jiù ná lái shuō fēn jiě sù yīn shù de jié guǒ shì wǒ men píng cháng zuò fēn jiě sù yīn shù de tí mù rú guǒ liǎng gè rén de jié guǒ bù yí yàng nà me zhì shǎo yǒu yí gè rén shì zuò cuò le wèi shén me ne yīn wèi bǎ yí gè hé shù fēn jiě chéng sù yīn shù de jié guǒ zhǐ néng yǒu yī zhǒng",
+      "xiàn zài wǒ men zài lái kàn kàn wèi shén me bù bǎ suàn zuò sù shù",
+      "rú guǒ yě suàn zuò sù shù nà me bǎ yí gè hé shù fēn jiě chéng sù yīn shù de shí hòu tā de dá àn jiù bù zhǐ yí gè le",
+      "lì rú bǎ fēn jiě chéng sù yīn shù xiāng chéng de xíng shì jiù huì chū xiàn xià miàn de jié guǒ yě jiù shì shuō wǒ men zài fēn jiě shì lǐ kě yǐ suí biàn tiān shàng jǐ gè yīn shù zhè yàng zuò yì fāng miàn duì yú qiú de yīn shù háo wú bì yào lìng yì fāng miàn fēn jiě sù yīn shù de jié guǒ bù zhǐ yí gè yòu zēng tiān le bù bì yào de má fán yīn cǐ bù suàn zuò sù shù"
+    ]
+  }
+}

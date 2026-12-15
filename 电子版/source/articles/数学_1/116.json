@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:116",
+  "volume_id": "数学_1",
+  "legacy_n": 116,
+  "title": "十进位制与二进位制是怎样换算的？",
+  "author": "王诗刚",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "平时，人们习惯用的是十进位制的数，而电子计算机运算是用二进位制的数。一个题目经过电子计算机运算后所得到的答案，我们希望仍用十进位制表示出来，因此，这里就存在一个相互转换的问题。那么，十进位制的数怎样换算成二进位制的数？二进位制的数又怎样化成十进位制的数呢？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "（一）我们先看看十进位制的整数，是怎样转换成二进位制的整数？（整数10—>2）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "1.将一个十进位制的整数，转换成二进位制时，只要不断地“用2来除”，每次所得的余数（必为0或1）挨次排列起来，就是自低位到高位的二进位制的整数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "例如：十进位制的23，相当于二进位制多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "23+进=10111二选。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "2.利用2”及其十进位制数的对照，也可以转换，下面是2”及其对应的十进数表假设要化的数为S，我们只要拿S与表中的十进数相比，凡是大于S那些位上的二进位制值必为0；找到小于S又最接近S时，该位上的二进位制值必为1，再将S减去这个十进数，得出的差再按上述规则去算。这样一直比下去，就能求出S二进位制的数了。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "例如：23+进相当于二进位制多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "因为23<32，在2位以上的二进数必为0，而16<23又最接近23，所以2‘位上的二进数为1；再求出23-16=7。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "因为4<7又最接近7，所以22位上二进数也为1；再求出7-4=3。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "因为2<3又最接近3，所以2'位上二进数也是1。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "3-2=1，正好是2，所以2°位上的二进数也是1。拼起来就得到000010111，也就是10111。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "23+进=10111二进。用惯以后，这个方法对于换算庞大的十进数是很方便的，而这一表格又可以随时列出来。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "（二）十进位制的小数怎样化成二进位制的小数呢？（小数10->2）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "1.将一个十进位制小数，要化成二进位制的小数时，只要不断以2去乘，每次所得的整数（必为0或1）挨次排列起来，就是从高位到低位的二进位制的小数。（注意每次以？去乘时，必须只乘小数部分。）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "例如：0.8125+进等于二进数多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "text": "0.8125+进=0.1101二进。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "text": "上面这个例子，是个化得尽的特例。事实上，极大多数十进位制小数，要化成二进位制小数是化不尽-—永远算不完（每次乘2以后所得“积”小数部分不等于“零”），这时候只能取近似值。那么，究竟取多少位呢？这就要根据需要来决定了。但是，不论怎样，都能满足我们所要求的精度。这与十进位制中，除不尽的除法很相似（例如：1-3=0.3333••），这时只能取近似值。取近似值时十进位制是采用4舍5入；在二进位制中则采用0舍1入的办法。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "text": "2.利用2-“及其对应的十进数表（即下表）的对照，也可以转换，具体方法与整数转换第二种方法完全一样。十进数0.50.250.1250.06250.031250.0156250.0078125（三）二进位制的整数，怎样转换成十进位制的数呢？（整数2->10）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "text": "1.上面介绍了十进位制整数换算成二进位制整数的方法（整数10->2），用它的逆运算，就可得到由二进位制整数换算成十进位制整数（整数2—>10）的方法，其步骤如下将要转换的二进位制的数，自高位开始，不断地“乘以2，将它的积加在低一位的数上”，最后所得数，就是这个二进位制数所对应的十进位制的数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "text": "例如：1101二进等于十进数多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "text": "1101二进=13+迷。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p022",
+      "kind": "paragraph",
+      "text": "2.以2”所对应的十进数（见第310页的表）相加，就可得到十进位制的数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "text": "例如：1101=1x28+1×22+0x2'+1x2°（四）二进位制的小数，怎样转换成十进位制的小数呢？（小数2—>10）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "text": "1.前面讲了十进位制小数，换算成二进位制小数的方法（小数10—>2），它的逆运算就是二进位制小数化成十进位制小数方法（小数2-10）",
+      "pdf_pages": null
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "text": "先把要化的二进位制小数，自低位开始，不断地“除以2，将它的商加到高一位数上”，最后再除以2，所得之数就是十进位制的小数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "text": "例如：0.1101二进等于十进数多少？",
+      "pdf_pages": null
+    },
+    {
+      "id": "p027",
+      "kind": "paragraph",
+      "text": "0.1101二进=0.8125+进。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p028",
+      "kind": "paragraph",
+      "text": "2.以2-\"所对应的十进数（见第312页的表）相加，也可得到十进位制小数。",
+      "pdf_pages": null
+    },
+    {
+      "id": "p029",
+      "kind": "paragraph",
+      "text": "例如：0.1101=1x2-1+1×2-+0x2-3+1×2-电子计算机在运算时，要把十进位制转换成二进位制最后又要把二进位制化成十进位制，这岂不麻烦吗？事实上，这个反译工作是由电子计算机自己去完成，因此，使用起来非常方便。",
+      "pdf_pages": null
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 309,
+    "printed_last": 314,
+    "legacy_end_exclusive": 314,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": "电子版/data/vols/数学_1.js",
+    "published_article_sha256": "b169346da137dc63e7c10fd7a2f4398f6d96052018b5d18f4e10d5a38bc19440",
+    "original_keys": [
+      "n",
+      "title",
+      "page",
+      "end",
+      "last",
+      "summary",
+      "cids",
+      "core",
+      "rare",
+      "easy",
+      "ratio",
+      "chars",
+      "paras",
+      "py",
+      "author",
+      "notes",
+      "links",
+      "progress"
+    ]
+  },
+  "verification": {
+    "status": "unverified",
+    "record_ids": []
+  },
+  "publication": {
+    "cids": [
+      "math",
+      "tech",
+      "info"
+    ],
+    "core": [
+      "数与运算",
+      "几何",
+      "逻辑"
+    ],
+    "notes": [],
+    "links": [
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 274,
+        "t": "地球上的日期是怎样计算的？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》植物_1",
+        "p": 138,
+        "t": "植物也有生物钟吗怎样使四季的花朵在同一时间开放？",
+        "c": "数学与逻辑",
+        "built": true
+      },
+      {
+        "v": "《十万个为什么》天文_1",
+        "p": 229,
+        "t": "怎样测量恒星与我们的距离？",
+        "c": "数学与逻辑",
+        "built": true
+      }
+    ],
+    "progress": [
+      "math",
+      "tech"
+    ]
+  },
+  "legacy_generated": {
+    "summary": "一个题目经过电子计算机运算后所得到的答案，我们希望仍用十进位制表示出来，因此，这里就存在一个相互转换的问题。",
+    "rare": [],
+    "easy": true,
+    "ratio": 0.0,
+    "chars": 1738,
+    "py": [
+      "píng shí rén men xí guàn yòng de shì shí jìn wèi zhì de shù ér diàn zi jì suàn jī yùn suàn shì yòng èr jìn wèi zhì de shù yí gè tí mù jīng guò diàn zi jì suàn jī yùn suàn hòu suǒ de dào de dá àn wǒ men xī wàng réng yòng shí jìn wèi zhì biǎo shì chū lái yīn cǐ zhè lǐ jiù cún zài yí gè xiāng hù zhuǎn huàn de wèn tí nà me shí jìn wèi zhì de shù zěn yàng huàn suàn chéng èr jìn wèi zhì de shù èr jìn wèi zhì de shù yòu zěn yàng huà chéng shí jìn wèi zhì de shù ne",
+      "yī wǒ men xiān kàn kàn shí jìn wèi zhì de zhěng shù shì zěn yàng zhuǎn huàn chéng èr jìn wèi zhì de zhěng shù zhěng shù",
+      "jiāng yí gè shí jìn wèi zhì de zhěng shù zhuǎn huàn chéng èr jìn wèi zhì shí zhǐ yào bù duàn dì yòng lái chú měi cì suǒ de de yú shù bì wèi huò āi cì pái liè qǐ lái jiù shì zì dī wèi dào gāo wèi de èr jìn wèi zhì de zhěng shù",
+      "lì rú shí jìn wèi zhì de xiāng dāng yú èr jìn wèi zhì duō shǎo",
+      "jìn èr xuǎn",
+      "lì yòng jí qí shí jìn wèi zhì shù de duì zhào yě kě yǐ zhuǎn huàn xià miàn shì jí qí duì yìng de shí jìn shù biǎo jiǎ shè yào huà de shù wèi wǒ men zhǐ yào ná yǔ biǎo zhōng de shí jìn shù xiāng bǐ fán shì dà yú nà xiē wèi shàng de èr jìn wèi zhì zhí bì wèi zhǎo dào xiǎo yú yòu zuì jiē jìn shí gāi wèi shàng de èr jìn wèi zhì zhí bì wèi zài jiāng jiǎn qù zhè ge shí jìn shù dé chū de chà zài àn shàng shù guī zé qù suàn zhè yàng yì zhí bǐ xià qù jiù néng qiú chū èr jìn wèi zhì de shù le",
+      "lì rú jìn xiāng dāng yú èr jìn wèi zhì duō shǎo",
+      "yīn wèi zài wèi yǐ shàng de èr jìn shù bì wèi ér yòu zuì jiē jìn suǒ yǐ wèi shàng de èr jìn shù wèi zài qiú chū",
+      "yīn wèi yòu zuì jiē jìn suǒ yǐ wèi shàng èr jìn shù yě wèi zài qiú chū",
+      "yīn wèi yòu zuì jiē jìn suǒ yǐ wèi shàng èr jìn shù yě shì",
+      "zhèng hǎo shì suǒ yǐ wèi shàng de èr jìn shù yě shì pīn qǐ lái jiù dé dào yě jiù shì",
+      "jìn èr jìn yòng guàn yǐ hòu zhè ge fāng fǎ duì yú huàn suàn páng dà de shí jìn shù shì hěn fāng biàn de ér zhè yī biǎo gé yòu kě yǐ suí shí liè chū lái",
+      "èr shí jìn wèi zhì de xiǎo shù zěn yàng huà chéng èr jìn wèi zhì de xiǎo shù ne xiǎo shù",
+      "jiāng yí gè shí jìn wèi zhì xiǎo shù yào huà chéng èr jìn wèi zhì de xiǎo shù shí zhǐ yào bù duàn yǐ qù chéng měi cì suǒ de de zhěng shù bì wèi huò āi cì pái liè qǐ lái jiù shì cóng gāo wèi dào dī wèi de èr jìn wèi zhì de xiǎo shù zhù yì měi cì yǐ qù chéng shí bì xū zhǐ chéng xiǎo shù bù fèn",
+      "lì rú jìn děng yú èr jìn shù duō shǎo",
+      "jìn èr jìn",
+      "shàng miàn zhè ge lì zi shì gè huà dé jǐn de tè lì shì shí shàng jí dà duō shù shí jìn wèi zhì xiǎo shù yào huà chéng èr jìn wèi zhì xiǎo shù shì huà bù jìn yǒng yuǎn suàn bù wán měi cì chéng yǐ hòu suǒ de jī xiǎo shù bù fèn bù děng yú líng zhè shí hòu zhǐ néng qǔ jìn sì zhí nà me jiū jìng qǔ duō shǎo wèi ne zhè jiù yào gēn jù xū yào lái jué dìng le dàn shì bù lùn zěn yàng dōu néng mǎn zú wǒ men suǒ yāo qiú de jīng dù zhè yǔ shí jìn wèi zhì zhōng chú bù jìn de chú fǎ hěn xiāng sì lì rú zhè shí zhǐ néng qǔ jìn sì zhí qǔ jìn sì zhí shí shí jìn wèi zhì shì cǎi yòng shě rù zài èr jìn wèi zhì zhōng zé cǎi yòng shě rù de bàn fǎ",
+      "lì yòng jí qí duì yìng de shí jìn shù biǎo jí xià biǎo de duì zhào yě kě yǐ zhuǎn huàn jù tǐ fāng fǎ yǔ zhěng shù zhuǎn huàn dì èr zhǒng fāng fǎ wán quán yī yàng shí jìn shù sān èr jìn wèi zhì de zhěng shù zěn yàng zhuǎn huàn chéng shí jìn wèi zhì de shù ne zhěng shù",
+      "shàng miàn jiè shào le shí jìn wèi zhì zhěng shù huàn suàn chéng èr jìn wèi zhì zhěng shù de fāng fǎ zhěng shù yòng tā de nì yùn suàn jiù kě dé dào yóu èr jìn wèi zhì zhěng shù huàn suàn chéng shí jìn wèi zhì zhěng shù zhěng shù de fāng fǎ qí bù zhòu rú xià jiāng yào zhuǎn huàn de èr jìn wèi zhì de shù zì gāo wèi kāi shǐ bù duàn dì chéng yǐ jiāng tā de jī jiā zài dī yī wèi de shù shàng zuì hòu suǒ de shù jiù shì zhè ge èr jìn wèi zhì shù suǒ duì yìng de shí jìn wèi zhì de shù",
+      "lì rú èr jìn děng yú shí jìn shù duō shǎo",
+      "èr jìn mí",
+      "yǐ suǒ duì yìng de shí jìn shù jiàn dì yè de biǎo xiāng jiā jiù kě dé dào shí jìn wèi zhì de shù",
+      "lì rú sì èr jìn wèi zhì de xiǎo shù zěn yàng zhuǎn huàn chéng shí jìn wèi zhì de xiǎo shù ne xiǎo shù",
+      "qián miàn jiǎng le shí jìn wèi zhì xiǎo shù huàn suàn chéng èr jìn wèi zhì xiǎo shù de fāng fǎ xiǎo shù tā de nì yùn suàn jiù shì èr jìn wèi zhì xiǎo shù huà chéng shí jìn wèi zhì xiǎo shù fāng fǎ xiǎo shù",
+      "xiān bǎ yào huà de èr jìn wèi zhì xiǎo shù zì dī wèi kāi shǐ bù duàn dì chú yǐ jiāng tā de shāng jiā dào gāo yī wèi shù shàng zuì hòu zài chú yǐ suǒ de zhī shù jiù shì shí jìn wèi zhì de xiǎo shù",
+      "lì rú èr jìn děng yú shí jìn shù duō shǎo",
+      "èr jìn jìn",
+      "yǐ suǒ duì yìng de shí jìn shù jiàn dì yè de biǎo xiāng jiā yě kě dé dào shí jìn wèi zhì xiǎo shù",
+      "lì rú diàn zi jì suàn jī zài yùn suàn shí yào bǎ shí jìn wèi zhì zhuǎn huàn chéng èr jìn wèi zhì zuì hòu yòu yào bǎ èr jìn wèi zhì huà chéng shí jìn wèi zhì zhè qǐ bù má fán ma shì shí shàng zhè ge fǎn yì gōng zuò shì yóu diàn zi jì suàn jī zì jǐ qù wán chéng yīn cǐ shǐ yòng qǐ lái fēi cháng fāng biàn"
+    ]
+  }
+}
