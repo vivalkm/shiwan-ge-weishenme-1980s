@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B107",
-  "status": "pending",
+  "status": "blocked",
   "volume_id": "化学_2",
   "article_ids": [
     "化学_2:106",
@@ -34,16 +34,78 @@
     "化学_2:110": "84a027d53fc3dccc0cb8d35877332f25b7fe3062a17b5a4ab4be7184b1f8953d"
   },
   "created_at": "2026-12-16T06:34:30.703768+00:00",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "化学_2:106",
+    "化学_2:109"
+  ],
+  "remaining": [
     "化学_2:107",
     "化学_2:108",
-    "化学_2:109",
     "化学_2:110"
   ],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 化学_2:106 against the original scans starting on PDF 215."
+  "changed_files": [
+    "assets/restored/化学_2/106-p215-ocr-01.svg",
+    "assets/restored/化学_2/106-p216-ocr-02.svg",
+    "assets/restored/化学_2/109-p223-ocr-03.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B107-footers.svg",
+    "review/records/article-C6-B107-化学_2-106-89c70feff4.json",
+    "review/records/article-C6-B107-化学_2-109-2593347c6c.json",
+    "review/records/mapping-C6-B107.json",
+    "review/whole-pages/化学_2-0216.json",
+    "review/whole-pages/化学_2-0217.json",
+    "review/whole-pages/化学_2-0218.json",
+    "review/whole-pages/化学_2-0219.json",
+    "review/whole-pages/化学_2-0220.json",
+    "review/whole-pages/化学_2-0221.json",
+    "review/whole-pages/化学_2-0222.json",
+    "review/whole-pages/化学_2-0223.json",
+    "review/whole-pages/化学_2-0224.json",
+    "review/whole-pages/化学_2-0225.json",
+    "review/whole-pages/化学_2-0226.json",
+    "source/articles/化学_2/106.json",
+    "source/articles/化学_2/109.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B108.",
+  "sealed_articles": {
+    "化学_2:106": "article-C6-B107-化学_2-106-89c70feff4",
+    "化学_2:109": "article-C6-B107-化学_2-109-2593347c6c"
+  },
+  "record_ids": [
+    "mapping-C6-B107",
+    "article-C6-B107-化学_2-106-89c70feff4",
+    "article-C6-B107-化学_2-109-2593347c6c"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:106": "8e3c08ca82de51849904765b648c7c56deaf1e1ae72481060316dcec9765ed42",
+    "化学_2:107": "9c4c6dc60d4811e60c6a69bed31d8731d0b659d5516f886af673bb841d2bdcda",
+    "化学_2:108": "8dc37ba1f5a0614159095cf452348fdfa3e38179b16cc141e36cb13630bcd47c",
+    "化学_2:109": "a3822bd8473cf43d87ab0a9c8d75d2389945ac40895e2a792941cadca5400652",
+    "化学_2:110": "84a027d53fc3dccc0cb8d35877332f25b7fe3062a17b5a4ab4be7184b1f8953d"
+  },
+  "reviewed_pdf_pages": [
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227
+  ],
+  "finished_at": "2026-12-16T06:36:05.002373+00:00",
+  "updated_at": "2026-12-16T06:36:05.002373+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "Obsolete home preservation, chemical generation or therapeutic details are unchanged and unverified.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
 }

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B108-化学_2-114-eabb7f295f",
+  "kind": "article_transcription",
+  "article_id": "化学_2:114",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "eabb7f295f46f848562cd090e732daf46837455cfbfd90d4436e2a73fa7f3709",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:36:05.002373+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "一杯清水，清澈见底。要是你往里撒了一把粉笔灰，顿时成了“混沌世界”，不透明啦。当一束光线透过这杯粉笔水时，一路上尽是遇到“拦路虎”——那无数细小的、在水中时沉时浮的粉笔灰，光线全给反射回来，怪不得变成不透牛奶的情况，与上面讲的有些相似，如果你把牛奶放到显微镜下瞧瞧，呀，里头尽是一些闲逛不息的小颗粒一一极细的奶油滴。正因为有了这么许多奶油滴，牛奶才变得不透明的。",
+      "after": "一杯清水，清澈见底。要是你往里撒了一把粉笔灰，顿时成了“混沌世界”，不透明啦。当一束光线透过这杯粉笔水时，一路上尽是遇到“拦路虎”——那无数细小的、在水中时沉时浮的粉笔灰，光线全给反射回来，怪不得变成不透明。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "牛奶的情况，与上面讲的有些相似，如果你把牛奶放到显微镜下瞧瞧，呀，里头尽是一些闲逛不息的小颗粒——极细的奶油滴。正因为有了这么许多奶油滴，牛奶才变得不透明的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "也许你会问：“油和水是不互溶的。菜汤上的油，总象浮萍似在水面上漂浮，而牛奶中的奶油，为什么能变成小油珠跑到水里头去呢？”",
+      "after": "也许你会问：“油和水是不互溶的。菜汤上的油，总象浮萍似的在水面上漂浮，而牛奶中的奶油，为什么能变成小油珠跑到水里头去呢？”",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/化学_2/114-p234-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed page 220; original scan shows 化学_2:113 then 化学_2:114."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed page 221; original scan shows 化学_2:114 then 化学_2:115."
+    }
+  ],
+  "images": []
+}

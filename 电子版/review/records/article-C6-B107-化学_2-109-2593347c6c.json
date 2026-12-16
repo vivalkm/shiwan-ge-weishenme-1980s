@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B107-化学_2-109-2593347c6c",
+  "kind": "article_transcription",
+  "article_id": "化学_2:109",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "2593347c6c50c943062c6801ffbce3b3c15083787608d47e50bcfe31bda8be56",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:36:05.002373+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    221,
+    222,
+    223
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "211",
+      "after": "210",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_2/109-p223-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Printed page 208; original scan shows 化学_2:108 then 化学_2:109."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed page 209; original scan shows 化学_2:109."
+    },
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed page 210; original scan shows 化学_2:109."
+    }
+  ],
+  "images": []
+}
