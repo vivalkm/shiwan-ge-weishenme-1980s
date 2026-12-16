@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B146-天文_1-065-781c42e24e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:065",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "781c42e24e84d88934f68954bc9bbf565d158cdfd7ffcf0094d50f0041fac406",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    153,
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "卞德培",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/天文_1/065-p154-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "拿金星作个例子吧，先看金星正好处在太阳后面的情况。这时，从地球上看起来，太阳和金星在同一方向上，太阳的光辉把金星掩没了。过了一段时间，譬如说一个月，地球在轨道上前进了一圈的十二分之一，可是金星绕太阳一圈只相当于地球七个半月我们看到的火星的变动路线所以它前进了十五分之二。这时候，太阳和金星互相之间的位置是怎么一个关系呢？在这一个月中，太阳向东移动到了新的位置，金星则向东移动了地球轨道～一段更大的距离，跑到太阳东一英星雨轨道面去了。行星在星空中的向东移动叫顺行。",
+      "after": "拿金星作个例子吧，先看金星正好处在太阳后面的情况。这时，从地球上看起来，太阳和金星在同一方向上，太阳的光辉把金星掩没了。过了一段时间，譬如说一个月，地球在轨道上前进了一圈的十二分之一，可是金星绕太阳一圈只相当于地球的七个半月，所以它前进了十五分之二。这时候，太阳和金星互相之间的位置是怎么一个关系呢？在这一个月中，太阳向东移动到了新的位置，金星则向东移动了一段更大的距离，跑到太阳东面去了。行星在星空中的向东移动叫顺行。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/天文_1/065-p154-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "行星从顺行变为逆行，或者从逆行变为顺行时，都有一段时间好象在星空中停留不动的样子，叫做“留”。（卞德培）",
+      "after": "行星从顺行变为逆行，或者从逆行变为顺行时，都有一段时间好象在星空中停留不动的样子，叫做“留”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed page 139; original scan shows 天文_1:065."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Printed page 140; original scan shows 天文_1:065."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed page 141; original scan shows 天文_1:065 then 天文_1:066."
+    }
+  ],
+  "images": []
+}

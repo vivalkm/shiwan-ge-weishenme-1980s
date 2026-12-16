@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B148-天文_1-071-acead0ebc8",
+  "kind": "article_transcription",
+  "article_id": "天文_1:071",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "acead0ebc8379720746e7cfec6e7aa11ae1b2d9455ebfc894554ab6ffc66352e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    164,
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "文天",
+      "after": "张翼轸",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "水星这个名字，容易引起人误会，以为水星上面都是水。其实“水星”和“水”完全是两回事。我国古代用阴阳五行代表日、月、行星。例如月亮又叫太阴，行星叫作金、木、水、火、土等。金星上并不都是金，水星上并不都是水，只不过是一种习惯的名称罢了。说穿了，所有行星的名字都是人给它们起的。古代希腊人因为看到水星的运行速度快绕太阳公转一周的时间最少，所以把希腊神话中一个跑得最快的信使“墨丘利”的名字作为水星的名字。直到现在为止，在英文里，水星的名字还叫“墨丘利”呢！",
+      "after": "水星这个名字，容易引起人误会，以为水星上面都是水。其实“水星”和“水”完全是两回事。我国古代用阴阳五行代表日、月、行星。例如月亮又叫太阴，行星叫作金、木、水、火、土等。金星上并不都是金，水星上并不都是水，只不过是一种习惯的名称罢了。说穿了，所有行星的名字都是人给它们起的。古代希腊人因为看到水星的运行速度快，绕太阳公转一周的时间最少，所以把希腊神话中一个跑得最快的信使“墨丘利”的名字作为水星的名字。直到现在为止，在英文里，水星的名字还叫“墨丘利”呢！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/天文_1/071-p164-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Printed page 150; original scan shows 天文_1:070 then 天文_1:071."
+    },
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Printed page 151; original scan shows 天文_1:071."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Printed page 152; original scan shows 天文_1:071 then 天文_1:072."
+    }
+  ],
+  "images": []
+}

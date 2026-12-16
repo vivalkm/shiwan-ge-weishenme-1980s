@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B148-天文_1-072-dc3d713ffd",
+  "kind": "article_transcription",
+  "article_id": "天文_1:072",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "dc3d713ffd7c361ca81cce5533dcccc44a8a5c949fdb9fe1da57b344df3f69bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    166,
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "金垒上的迷雾是什么？",
+      "after": "金星上的迷雾是什么？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig012",
+      "before": "",
+      "after": "assets/restored/天文_1/072-p167-ocr-12.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig013",
+      "before": "",
+      "after": "assets/restored/天文_1/072-p167-ocr-13.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "1978年12月，美国科学家把两个专门用来研究金星的航天器送上了金星，航天器里的仪器测出金星大气主要的成分是二氧化碳。还从红外线仪器上发现金星北极四周有一个暗色的云带，它很可能是由水汽或冰晶凝聚成的卷云组成的。目前，这个问题还正在继续进行研究。（张翼轸）",
+      "after": "1978年12月，美国科学家把两个专门用来研究金星的航天器送上了金星，航天器里的仪器测出金星大气主要的成分是二氧化碳。还从红外线仪器上发现金星北极四周有一个暗色的云带，它很可能是由水汽或冰晶凝聚成的卷云组成的。目前，这个问题还正在继续进行研究。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Printed page 152; original scan shows 天文_1:071 then 天文_1:072."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed page 153; original scan shows 天文_1:072."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed page 154; original scan shows 天文_1:072 then 天文_1:073."
+    }
+  ],
+  "images": []
+}

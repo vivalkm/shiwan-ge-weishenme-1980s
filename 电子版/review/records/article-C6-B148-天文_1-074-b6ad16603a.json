@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B148-天文_1-074-b6ad16603a",
+  "kind": "article_transcription",
+  "article_id": "天文_1:074",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "b6ad16603a29b8631cdcb693b892fd1a80f19796b255ec3aca1b9d44628b9c1c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    170,
+    171,
+    172
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么水星和金星都只能在一早-晚才能看见？",
+      "after": "为什么水星和金星都只能在一早一晚才能看见？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "卞德培",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "除了我们居住的地球之外，太阳系的其余八个大行星当中，不用天文望远镜而能够看到的只有水星、金星、火星木星和土星。但并不是说我们随时随地都能见到它们，还得根据它们和太阳之间在天空中的位置关系等条件而定。条件合适的时候，在地球轨道外面的火星、木星、土星等外行星，整晚都可以看到。至于水星和金星，就完全不是这样，不管条件多好，只能在一早一晚看到它们。",
+      "after": "除了我们居住的地球之外，太阳系的其余八个大行星当中，不用天文望远镜而能够看到的只有水星、金星、火星、木星和土星。但并不是说我们随时随地都能见到它们，还得根据它们和太阳之间在天空中的位置关系等条件而定。条件合适的时候，在地球轨道外面的火星、木星、土星等外行星，整晚都可以看到。至于水星和金星，就完全不是这样，不管条件多好，只能在一早一晚看到它们。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/天文_1/074-p170-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig017",
+      "before": "",
+      "after": "assets/restored/天文_1/074-p171-ocr-17.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Printed page 156; original scan shows 天文_1:074."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed page 157; original scan shows 天文_1:074."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Printed page 158; original scan shows 天文_1:074 then 天文_1:075."
+    }
+  ],
+  "images": []
+}

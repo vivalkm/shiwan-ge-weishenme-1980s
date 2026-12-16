@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B147-天文_1-066-a78092b1c3",
+  "kind": "article_transcription",
+  "article_id": "天文_1:066",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "a78092b1c346bc0d7ad2cc3999448369bd0ead2cb267872ec69199f75b428801",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    155,
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "卞德培",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/天文_1/066-p156-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "照这样说起来，行星“偏爱”黄道的真正原因和地球轨道有关系。事情正是这样，九大行星绕太阳旋转的轨道虽然互相交错，但都相差不多。以我们地球轨道作为“标准”的话，那么各行星轨道的倾斜程度是水星7度0分土星2度29分金星3度24分0度46分天王星火星1度51分海王星1度46分木星1度18分17度09分冥王星你们看，除了这颗连中型天文望远镜也看不见的冥王星外，其他行星最多不超过8度，也就是说，它们在天空中的位置都在离黄道8度以内的范围中变化着，不会跑远了。",
+      "after": "照这样说起来，行星“偏爱”黄道的真正原因和地球轨道有关系。事情正是这样，九大行星绕太阳旋转的轨道虽然互相交错，但都相差不多。以我们地球轨道作为“标准”的话，那么各行星轨道的倾斜程度是：",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "table001",
+      "before": "",
+      "after": "水星 7度0分　│　土星 2度29分\n金星 3度24分　│　天王星 0度46分\n火星 1度51分　│　海王星 1度46分\n木星 1度18分　│　冥王星 17度09分",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "你们看，除了这颗连中型天文望远镜也看不见的冥王星外，其他行星最多不超过8度，也就是说，它们在天空中的位置都在离黄道8度以内的范围中变化着，不会跑远了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed page 141; original scan shows 天文_1:065 then 天文_1:066."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 142; original scan shows 天文_1:066."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed page 143; original scan shows 天文_1:066 then 天文_1:067."
+    }
+  ],
+  "images": []
+}

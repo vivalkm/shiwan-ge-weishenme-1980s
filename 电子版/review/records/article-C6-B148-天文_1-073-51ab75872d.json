@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B148-天文_1-073-51ab75872d",
+  "kind": "article_transcription",
+  "article_id": "天文_1:073",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "51ab75872d6bd587510ee779becc4b26bfbc07bc5a5c940dc21caa68d283095c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "156",
+      "after": "155",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "金星被浓厚的云雾遮掩着，长期以来，人们看不见金星的“庐山真面目”，怎能知道金星上山峰的高度呢？原来这是1978年12月美国发射的“先驱者”航天器飞近金星时，由装在航天器上的雷达测量出来的。金星上的高原可大着呢。",
+      "after": "金星被浓厚的云雾遮掩着，长期以来，人们看不见金星的“庐山真面目”，怎能知道金星上山峰的高度呢？原来这是1978年12月美国发射的“先驱者”航天器飞近金星时，由装在航天器上的雷达测量出来的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/天文_1/073-p168-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "其中最大的高原，有地球上半个非洲那么大，它在金星的赤道上绵延有9600公里。最高的一个高原从东到西长达3200公里，从南到北宽达1600公里，它比青藏高原还要大得多。这个大高原位于金星的北半球，它比金星南半球的表面高出了5000米之多。在这个大高原东部的山脉，就是最引人注目的麦克斯韦峰的所在地。",
+      "after": "金星上的高原可大着呢。其中最大的高原，有地球上半个非洲那么大，它在金星的赤道上绵延有9600公里。最高的一个高原从东到西长达3200公里，从南到北宽达1600公里，它比青藏高原还要大得多。这个大高原位于金星的北半球，它比金星南半球的表面高出了5000米之多。在这个大高原东部的山脉，就是最引人注目的麦克斯韦峰的所在地。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/天文_1/073-p169-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed page 154; original scan shows 天文_1:072 then 天文_1:073."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Printed page 155; original scan shows 天文_1:073."
+    }
+  ],
+  "images": []
+}

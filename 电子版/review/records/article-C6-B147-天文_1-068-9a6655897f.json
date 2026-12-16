@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B147-天文_1-068-9a6655897f",
+  "kind": "article_transcription",
+  "article_id": "天文_1:068",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9a6655897ff5b8f0057e264f516300a8e583dcfbc5d503fdd31d204ddd0bde18",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:09:30.119848+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "周志强",
+      "after": "李珩",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "是什么原因在使恒星发光？这是100年来天文学上疑谜，到了最近几十年才得到正确的答案。本世纪初，物理学家爱因斯坦根据他的相对论推出了一个质量和能量关系式，从而帮助天文学家解决了“恒星为什么会发光”这个问题。原来恒星内部，由于温度高达10000000°C以上，使那里的物质产生热核反应，由4个氢原子核聚变成为1个氦原子核，放出巨大的能量。于是，这能量由内传到外，以辐射方式，从恒星表面发射至空间，以维持它不断的光辉使它们长期闪闪发光。",
+      "after": "是什么原因在使恒星发光？这是100年来天文学上疑谜，到了最近几十年才得到正确的答案。本世纪初，物理学家爱因斯坦根据他的相对论推出了一个质量和能量关系式，从而帮助天文学家解决了“恒星为什么会发光”这个问题。原来恒星内部，由于温度高达10000000°C以上，使那里的物质产生热核反应，由4个氢原子核聚变成为1个氦原子核，放出巨大的能量。于是，这能量由内传到外，以辐射方式，从恒星表面发射至空间，以维持它不断的光辉，使它们长期闪闪发光。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Printed page 145; original scan shows 天文_1:067 then 天文_1:068."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed page 146; original scan shows 天文_1:068 then 天文_1:069."
+    }
+  ],
+  "images": []
+}
