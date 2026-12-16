@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B055-动物_2-128-705b96facd",
+  "kind": "article_transcription",
+  "article_id": "动物_2:128",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "705b96facd808ab681d65444204fa1ed6249827600ceafe6fdd8f070c68d33a1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:46:39.716702+00:00",
+  "method": "Read all source pages and checked exact printed titles, author credits, figures, text, and boundaries.",
+  "pdf_pages": [
+    225,
+    226,
+    227
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "article_boundaries",
+      "before": "动物_2:128",
+      "after": "动物_2:128",
+      "why": "Original PDF 227 shows a separate heading and author credit; kept the existing source ID and restored the second entry."
+    },
+    {
+      "target": "p002",
+      "before": "麝香，我国人民利用麝香有着悠久的历史。据记载，远在唐宋时代，就用麝香作为化妆用品。宋代洪刍所著《香谱》一书中，就曾记载过：麝香与各种芳香植物配制成香料，用来熏衣，刷墙，或加在酒内，还可做成含在口中的香料。唐代诗中有“蜀纸煤添笔媚”的诗句，所指的“煤”，是加有麝香的好墨。可见，麝香作为香料的用途十分广泛。",
+      "after": "我国人民利用麝香有着悠久的历史。据记载，远在唐宋时代，就用麝香作为化妆用品。宋代洪刍所著《香谱》一书中，就曾记载过：麝香与各种芳香植物配制成香料，用来熏衣，刷墙，或加在酒内，还可做成含在口中的香料。唐代诗中有“蜀纸麝煤添笔媚”的诗句，所指的“麝煤”，是加有麝香的好墨。可见，麝香作为香料的用途十分广泛。",
+      "why": "Compared against the original scan."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/128-p226-split-01.svg",
+      "why": "Compared against the original scan."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/128-p226-split-02.svg",
+      "why": "Compared against the original scan."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_2/128-p227-split-03.svg",
+      "why": "Compared against the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Printed page 211; scan shows 动物_2:127 then 动物_2:128."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Printed page 212; scan shows 动物_2:128."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Printed page 213; scan shows 动物_2:128 then 动物_2:145."
+    }
+  ],
+  "images": []
+}
