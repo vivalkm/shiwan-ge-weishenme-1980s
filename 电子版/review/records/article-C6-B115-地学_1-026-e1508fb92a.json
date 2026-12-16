@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B115-地学_1-026-e1508fb92a",
+  "kind": "article_transcription",
+  "article_id": "地学_1:026",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e1508fb92a9577a332824a5432cc786077a599de2bd9a0d4d2364fccbbf162ec",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:40:59.964933+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "61",
+      "after": "60",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/地学_1/026-p073-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Printed page 59; original scan shows 地学_1:025 then 地学_1:026."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Printed page 60; original scan shows 地学_1:026."
+    }
+  ],
+  "images": []
+}

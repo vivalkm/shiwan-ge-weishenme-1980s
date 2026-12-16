@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B114-地学_1-024-885c2d79a2",
+  "kind": "article_transcription",
+  "article_id": "地学_1:024",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "885c2d79a2733d9d50a59bcf41ec6a16701286c6577ae931d2eae01f5a37386b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:40:59.964933+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说喜马拉雅山是从古老的大海里升起来？",
+      "after": "为什么说喜马拉雅山是从古老的大海里升起来的？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘兴诗",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "说喜马拉雅山是从古老的大海里升出来的，看起来这真是不可思议的事情，那披着冰雪的盔〔ku〕甲，威严的世界屋脊，怎么能和大海联系起来呢？",
+      "after": "说喜马拉雅山是从古老的大海里升出来的，看起来这真是不可思议的事情，那披着冰雪的盔〔kuī〕甲，威严的世界屋脊，怎么能和大海联系起来呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig023",
+      "before": "",
+      "after": "assets/restored/地学_1/024-p065-ocr-23.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig024",
+      "before": "",
+      "after": "assets/restored/地学_1/024-p065-ocr-24.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig025",
+      "before": "",
+      "after": "assets/restored/地学_1/024-p066-ocr-25.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig026",
+      "before": "",
+      "after": "assets/restored/地学_1/024-p066-ocr-26.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Printed page 52; original scan shows 地学_1:024."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed page 53; original scan shows 地学_1:024."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed page 54; original scan shows 地学_1:024 then 地学_1:025."
+    }
+  ],
+  "images": []
+}

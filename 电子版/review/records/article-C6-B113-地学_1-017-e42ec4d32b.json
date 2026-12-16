@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B113-地学_1-017-e42ec4d32b",
+  "kind": "article_transcription",
+  "article_id": "地学_1:017",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e42ec4d32beadcb9981411d505c8a2436cbbe86b56141c91558faa9b205050cc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:40:59.964933+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    50,
+    51
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "冷兆和",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "39",
+      "after": "38",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/地学_1/017-p050-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "地壳除了缓慢而微弱的上升和下降之外，还会有突然而剧烈的变动。而这种突然而剧烈的变动，也会使得地上的建筑物被搬到海里去。如1692年，美洲中部牙买加岛发生了一次由地壳运动而引起的猛烈的地震，当时，岛上的首府罗叶尔港，四分之三沉入海底。许多年之后，在风平浪静的日子里，当船只驶过这座水底城市的顶部时，人们还能看见淹没在水下的一幢幢房屋哩。",
+      "after": "地壳除了缓慢而微弱的上升和下降之外，还会有突然而剧烈的变动。而这种突然而剧烈的变动，也会使得地上的建筑物被搬到海里去。如1692年，美洲中部牙买加岛发生了一次由地壳运动引起的猛烈的地震，当时，岛上的首府罗叶尔港，四分之三沉入海底。许多年之后，在风平浪静的日子里，当船只驶过这座水底城市的顶部时，人们还能看见淹没在水下的一幢幢房屋哩。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/地学_1/017-p051-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Printed page 37; original scan shows 地学_1:016 then 地学_1:017."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Printed page 38; original scan shows 地学_1:017."
+    }
+  ],
+  "images": []
+}

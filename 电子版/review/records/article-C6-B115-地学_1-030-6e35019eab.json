@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B115-地学_1-030-6e35019eab",
+  "kind": "article_transcription",
+  "article_id": "地学_1:030",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "6e35019eab6ed297a7e74d786a07412650e0000f690a4f0a5cf5e97ea3dcb2aa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:40:59.964933+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    80,
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "冷兆和",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "太平洋真大，它占去地球表面的三分之一。在大洋底部有许多深达8000米以上的凹地，最深的海沟有11034米深。那里的地壳很薄，很多地区还不到10公里。而它周围的大陆地壳平均厚度有35公里左右。这样这样的地壳结构特点，使太平洋成为火山的集中地带。",
+      "after": "太平洋真大，它占去地球表面的三分之一。在大洋底部有许多深达8000米以上的凹地，最深的海沟有11034米深。那里的地壳很薄，很多地区还不到10公里。而它周围的大陆地壳平均厚度有35公里左右。这样的地壳结构特点，使太平洋成为火山的集中地带。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "日本的位置恰好在夏威夷群岛？",
+      "after": "日本的位置恰好在太平洋的边缘。它和阿留申群岛、千岛群岛和菲律宾群岛，以及美洲的西海岸连成一道弧线，组成了著名的太平洋“火山环”。在这一带分布着200多座活火山，是地球上火山活动最多、最强烈的地区。实际上，这些岛屿常常是海底山脉在水面的“露头”，山脚下有很多深深的海沟；这里正是地壳厚薄变化悬殊的地带，同时还存在着巨大的断裂。所以岩浆容易沿着断裂带向上溢流，造成一次又一次的火山喷发。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/地学_1/030-p081-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig017",
+      "before": "",
+      "after": "assets/restored/地学_1/030-p081-ocr-17.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Printed page 67; original scan shows 地学_1:029 then 地学_1:030."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Printed page 68; original scan shows 地学_1:030."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Printed page 69; original scan shows 地学_1:030 then 地学_1:031."
+    }
+  ],
+  "images": []
+}
