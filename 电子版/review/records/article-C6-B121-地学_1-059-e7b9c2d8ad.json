@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B121-地学_1-059-e7b9c2d8ad",
+  "kind": "article_transcription",
+  "article_id": "地学_1:059",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e7b9c2d8adb2f5a9499860fb926bd68f444de3b6021fb79025ac127fa222db1c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:48:24.326133+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "史美汀",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "海水的运动不外乎三种形式，就是波浪、潮汐和海流。大规模地流动主要指的是海流。",
+      "after": "海水的运动不外乎三种形式，就是波浪、潮汐和海流，大规模地流动主要指的是海流。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig034",
+      "before": "",
+      "after": "assets/restored/地学_1/059-p159-ocr-34.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "海流的性质分为水温较低的“寒流”和水温较高的“暖流”，从纬度较低的海洋流向纬度较高的海洋的海流是暖流；由纬度较高的海洋流向纬度较低海洋的海流是寒流。",
+      "after": "海流的性质分为水温较低的“寒流”和水温较高的“暖流”，从纬度较低海洋流向纬度较高的海洋的海流是暖流；由纬度较高海洋流向纬度较低海洋的海流是寒流。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Printed page 146; original scan shows 地学_1:059."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed page 147; original scan shows 地学_1:059 then 地学_1:060."
+    }
+  ],
+  "images": []
+}

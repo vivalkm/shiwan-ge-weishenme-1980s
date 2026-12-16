@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B121-地学_1-058-8ecf9c5dfd",
+  "kind": "article_transcription",
+  "article_id": "地学_1:058",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "8ecf9c5dfdb8e237e044d8c41bfee7244842d4048bad5132064963ca782236cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:48:24.326133+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    156,
+    157,
+    158
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "海水是哪里来，它为什么不会干？",
+      "after": "海水是哪里来的，它为什么不会干？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "卫杰文",
+      "after": "史美汀",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "146",
+      "after": "145",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig031",
+      "before": "",
+      "after": "assets/restored/地学_1/058-p157-ocr-31.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "地球上的水，绝大部分储存在海洋里。因此，要回答海水最初是从哪里来的这个问题，实际上，也是为“地球上水是哪里来？”这个问题在寻找答案。",
+      "after": "地球上的水，绝大部分储存在海洋里。因此，要回答海水最初是从哪里来的这个问题，实际上，也是为“地球上的水是哪里来的？”这个问题在寻找答案。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "有一种看法，认为地球上的水是在地球形成时，从那些宇宙物质中分离出来的；而在地球形成以后，从地球内部不断析出水分聚集在地表。这由今天的火山活动可以得到证实。从地下分离出水的规模现在还很大，一次火山爆发，它喷出水蒸气就可达到几百万公斤。可以想见，在漫长的地球历史发展过程中，这样产生的水是很多的。一般都认为这是地球上水的主要来源。海洋里能有许多水，还与地球的重力比较大有关系，它能够把水吸引住，不让水逃逸到太空中去。",
+      "after": "有一种看法，认为地球上的水是在地球形成时，从那些宇宙物质中分离出来的；而在地球形成以后，从地球内部不断析出水分聚集在地表。这由今天的火山活动可以得到证实。从地下分离出水的规模现在还很大，一次火山爆发，它喷出水蒸气就可达到几百万公斤。可以想见，在漫长的地球历史发展过程中，这样产生的水是很多的。一般都认为这是地球上水的主要来源。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig032",
+      "before": "",
+      "after": "assets/restored/地学_1/058-p158-ocr-32.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig033",
+      "before": "",
+      "after": "assets/restored/地学_1/058-p158-ocr-33.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "海洋里能有许多水，还与地球的重力比较大有关系，它能够把水吸引住，不让水逃逸到太空中去。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 143; original scan shows 地学_1:057 then 地学_1:058."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed page 144; original scan shows 地学_1:058."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Printed page 145; original scan shows 地学_1:058."
+    }
+  ],
+  "images": []
+}

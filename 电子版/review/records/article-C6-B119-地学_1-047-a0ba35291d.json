@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B119-地学_1-047-a0ba35291d",
+  "kind": "article_transcription",
+  "article_id": "地学_1:047",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "a0ba35291da94f0963a4ad13451ac62484c3a636712d2b74e9e65cb572f5d1ab",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:48:24.326133+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    122,
+    123,
+    124
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "尼罗河为什么会定期泛解？",
+      "after": "尼罗河为什么会定期泛滥？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "胡焕庸",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p003",
+      "before": "原来尼罗河有两条源流：一条叫白尼罗河，它上源是卡格拉河，发源于赤道附近的群山之间，这里常年下雨，而且中途又有众多的湖泊调节，因此尼罗河河水是终年不断的；另一条源流叫青尼罗河，发源于埃塞俄比亚高原上的塔纳湖，这里夏秋降雨多，占全年降水量的75%以上，冬春干燥。因此青尼罗河的河水，会使尼罗河下游每年在夏秋季节定期泛滥一次。",
+      "after": "原来尼罗河有两条源流：一条叫白尼罗河，它的上源是卡格拉河，发源于赤道附近的群山之间，这里常年下雨，而且中途又有众多的湖泊调节，因此尼罗河河水是终年不断的；另一条源流叫青尼罗河，发源于埃塞俄比亚高原上的塔纳湖，这里夏秋降雨多，占全年降水量的75%以上，冬春干燥。因此青尼罗河的河水，会使尼罗河下游每年在夏秋季节定期泛滥一次。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/地学_1/047-p123-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Printed page 109; original scan shows 地学_1:046 then 地学_1:047."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed page 110; original scan shows 地学_1:047."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Printed page 111; original scan shows 地学_1:047 then 地学_1:048."
+    }
+  ],
+  "images": []
+}

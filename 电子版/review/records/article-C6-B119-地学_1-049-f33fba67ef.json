@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B119-地学_1-049-f33fba67ef",
+  "kind": "article_transcription",
+  "article_id": "地学_1:049",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "f33fba67ef8ec94934137d56e79e79bcf35faa64850f7aba9a4046e6a98830ed",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:48:24.326133+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "史美汀",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/地学_1/049-p126-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "我们选择建筑大码头的地点的时候，总是选择水愈深的地方愈好，以便将来可以停靠大轮船，所以大码头总是建筑在河流凹岸，因为那里水比较深。如我国长江上重庆和武汉等码头，英国伦敦泰晤士河上码头，美国费城临德拉丰河的码头，都是建筑在河流凹岸的。",
+      "after": "我们选择建筑大码头的地点的时候，总是选择水愈深的地方愈好，以便将来可以停靠大轮船，所以大码头总是建筑在河流的凹岸，因为那里水比较深。如我国长江上的重庆和武汉等码头，英国伦敦泰晤士河上码头，美国费城临德拉韦河的码头，都是建筑在河流的凹岸的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Printed page 113; original scan shows 地学_1:048 then 地学_1:049."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Printed page 114; original scan shows 地学_1:049 then 地学_1:050."
+    }
+  ],
+  "images": []
+}

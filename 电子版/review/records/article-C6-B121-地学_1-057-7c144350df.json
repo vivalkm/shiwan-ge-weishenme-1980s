@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B121-地学_1-057-7c144350df",
+  "kind": "article_transcription",
+  "article_id": "地学_1:057",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "7c144350dfd1896ef31be3df123cb2eba61d81a5f0a7dcd078a53652059a9579",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:48:24.326133+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    154,
+    155,
+    156
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "卫杰文",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig028",
+      "before": "",
+      "after": "assets/restored/地学_1/057-p154-ocr-28.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig029",
+      "before": "",
+      "after": "assets/restored/地学_1/057-p155-ocr-29.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig030",
+      "before": "",
+      "after": "assets/restored/地学_1/057-p155-ocr-30.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "沼泽除了是由湖泊演变而成的，还有以下几种情况：低洼平原上的河流沿岸，在河水浅、流速慢的情况下，可以生长水草而逐渐形成了沼泽。",
+      "after": "沼泽除了是由湖泊演变而成的，还有以下几种情况：",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "低洼平原上的河流沿岸，在河水浅、流速慢的情况下，可以生长水草而逐渐形成了沼泽。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Printed page 141; original scan shows 地学_1:057."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed page 142; original scan shows 地学_1:057."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 143; original scan shows 地学_1:057 then 地学_1:058."
+    }
+  ],
+  "images": []
+}
