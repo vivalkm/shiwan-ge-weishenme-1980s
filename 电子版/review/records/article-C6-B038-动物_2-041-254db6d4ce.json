@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B038-动物_2-041-254db6d4ce",
+  "kind": "article_transcription",
+  "article_id": "动物_2:041",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "254db6d4ced64a751316b333ffd69a55ff7cd58b2967d62766e4d9c63979cb45",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:41:15.447Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "梁传诗",
+      "after": "唐蟾珠",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "当我们在公园或动物园中欣赏鸟的时候，常能见到鹭鸶〔lùsī〕、鹤等鸟类只用一只脚站着。有些人感到很奇怪：为什么这些鸟用一只脚站着？",
+      "after": "当我们在公园或动物园中欣赏鸟的时候，常能见到鹭鸶、鹤等鸟类只用一只脚站着。有些人感到很奇怪：为什么这些鸟用一只脚站着？",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/041-p086-1.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/041-p087-2.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "用一只脚站着休息的，除鹤鹭鸶外，一般的游禽、涉禽、鸥类等，都有这种习性。它们在休息时，不是始终用同一只脚，而是右脚站了一会，就换上左脚，用两只脚交替站着，以免很快地疲劳。同时在休息中，用一脚站着，可以望得更远，以防敌害的突然袭击。",
+      "after": "用一只脚站着休息的，除鹤、鹭鸶外，一般的游禽、涉禽、鸥类等，都有这种习性。它们在休息时，不是始终用同一只脚，而是右脚站了一会，就换上左脚，用两只脚交替站着，以免很快地疲劳。同时在休息中，用一脚站着，可以望得更远，以防敌害的突然袭击。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF86 鹭鸶〔lùsī〕。",
+      "why": "Preserved the printed gloss in the review record, not reader body."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed page 72; full scan shows 动物_2:040 then 动物_2:041 across the closing credit and next heading."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed page 73; full scan shows 动物_2:041 then 动物_2:042 across the closing credit and next heading."
+    }
+  ],
+  "images": []
+}

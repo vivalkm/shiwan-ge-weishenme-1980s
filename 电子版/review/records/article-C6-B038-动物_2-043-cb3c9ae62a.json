@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B038-动物_2-043-cb3c9ae62a",
+  "kind": "article_transcription",
+  "article_id": "动物_2:043",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "cb3c9ae62a13b99c58d244ebd63bd27f81d0a3c76c78d35603be2c69df0f8a08",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:41:15.447Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "玉世维",
+      "after": "王世维",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "76",
+      "after": "75",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_2/043-p089-3.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/043-p089-4.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p006",
+      "before": "另外，大雁排成整齐的人字形或一字形队伍，也是一种集群本能的表现，因为这样有利于防御敌害。雁群总是由有经验的老雁当“队长”，飞在队伍的前面，幼鸟和体弱鸟，大都插在队伍的中间。停歇在水边找食水草时，总有一只有经验的老雁担任“哨兵”。如果孤雁南飞，就有被敌害吃掉的危险。",
+      "after": "另外，大雁排成整齐的人字形或一字形队伍，也是一种集群本能的表现，因为这样有利于防御敌害。雁群总是由有经验的老雁当“队长”，飞在队伍的前面，幼鸟和体弱的鸟，大都插在队伍的中间。停歇在水边找食水草时，总有一只有经验的老雁担任“哨兵”。如果孤雁南飞，就有被敌害吃掉的危险。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Printed page 74; full scan shows 动物_2:042 then 动物_2:043 across the closing credit and next heading."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Printed page 75; full scan shows 动物_2:043."
+    }
+  ],
+  "images": []
+}
