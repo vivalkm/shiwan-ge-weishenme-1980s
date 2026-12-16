@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B142-天文_1-044-d00b27c91c",
+  "kind": "article_transcription",
+  "article_id": "天文_1:044",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "d00b27c91ccb924740105d0c2297b8625291d631989821088fe67ee0e0101efd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    103,
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "全和钧",
+      "after": "徐青山",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "我们看到的月亮，它的形状在一个月里天天发生变化它有时圆得象个盘，有时却缺得象半个烧饼，而有时弯弯象一把镰刀。它时圆时缺，这究竟是什么缘故呢？",
+      "after": "我们看到的月亮，它的形状在一个月里天天发生变化：它有时圆得象个盘，有时却缺得象半个烧饼，而有时弯弯的象一把镰刀。它时圆时缺，这究竟是什么缘故呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig021",
+      "before": "",
+      "after": "assets/restored/天文_1/044-p104-ocr-21.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p008",
+      "before": "满月照耀时间只有一两天。以后，月亮同太阳相对位置又发生了变化，它向着地球的这半球，又有一部分慢慢地照不到太阳光了，于是我们看到月亮又开始慢慢地“瘦”起来。满月以后七、八天，我们在天空中又只能看到半个月亮了，这就是下弦月。",
+      "after": "满月照耀的时间只有一两天。以后，月亮同太阳的相对位置又发生了变化，它向着地球的这半球，又有一部分慢慢地照不到太阳光了，于是我们看到月亮又开始慢慢地“瘦”起来。满月以后七、八天，我们在天空中又只能看到半个月亮了，这就是下弦月。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p009",
+      "before": "下弦月以后，月亮继续“瘦”下去。过了四、五天，月亮又只剩下弯弯的一钩了，这就是残月。之后，月亮慢慢地完全看不见了-—新月时期又开始了。",
+      "after": "下弦月以后，月亮继续“瘦”下去。过了四、五天，月亮又只剩下弯弯的一钩了，这就是残月。之后，月亮慢慢地完全看不见了——新月时期又开始了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed page 89; original scan shows 天文_1:043 then 天文_1:044."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed page 90; original scan shows 天文_1:044."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Printed page 91; original scan shows 天文_1:044 then 天文_1:045."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B141-天文_1-036-ed1fe3d3e7",
+  "kind": "article_transcription",
+  "article_id": "天文_1:036",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ed1fe3d3e781f7c7fe8eb2f4dc50b9b368b570348e24835bccbd88cda4f9980c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    91,
+    92
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "戴天",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "苹果熟透了，如果不去摘它会自己掉到地上，不会飞向他方，这是因为地球对苹果有吸引力的缘故。",
+      "after": "苹果熟透了，如果不去摘，它会自己掉到地上，不会飞向他方，这是因为地球对苹果有吸引力的缘故。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "月亮是地球卫星，它不停地绕着地球旋转，每转一周就是一个月，为什么它不会掉下来呢？",
+      "after": "月亮是地球的卫星，它不停地绕着地球旋转，每转一周就是一个月，为什么它不会掉下来呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/天文_1/036-p091-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "既然有引力，那么月亮为什么不象苹果那样掉下来？这问题的答案，正如转着的石块不会被手拉过来一样。因为月亮在不停地转动着，地球吸引力虽然拚命要把月亮拉到地球上来，可是月亮转动的速度快，克服了地球对它的吸引力，所以月亮才能老是绕着地球转而不飞走，也不掉下来。",
+      "after": "既然有引力，那么月亮为什么不象苹果那样掉下来？这问题的答案，正如转着的石块不会被手拉过来一样。因为月亮在不停地转动着，地球的吸引力虽然拚命要把月亮拉到地球上来，可是月亮转动的速度快，克服了地球对它的吸引力，所以月亮才能老是绕着地球转而不飞走，也不掉下来。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/天文_1/036-p092-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "那么人造卫星为什么会掉下来呢？这是因为在几百公里的高空中，还有气体分子存在，这些气体分子对人造卫星有股阻力，使它逐渐下坠。地球吸引力把它吸引到更接近地面的浓密大气中，这样，阻力更大，最后它就掉下来",
+      "after": "那么人造卫星为什么会掉下来呢？这是因为在几百公里的高空中，还有气体分子存在，这些气体分子对人造卫星有股阻力，使它逐渐下坠。地球的吸引力把它吸引到更接近地面的浓密大气中，这样，阻力更大，最后它就掉下来了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Printed page 77; original scan shows 天文_1:036."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Printed page 78; original scan shows 天文_1:036 then 天文_1:037."
+    }
+  ],
+  "images": []
+}

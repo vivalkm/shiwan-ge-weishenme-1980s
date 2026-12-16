@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B140-天文_1-035-66b2770d2c",
+  "kind": "article_transcription",
+  "article_id": "天文_1:035",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "66b2770d2c9d6e497e423bd2a661e842cbed0bf3b6882bf0eef184b09c5ba724",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "邓未生",
+      "after": "邓禾生",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "77",
+      "after": "76",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "怎样使人造卫星按预定的轨道运行的呢？关键是要掌握好它和火箭脱离并开始进入轨道那一瞬时的速度和方向。一般进入轨道的速度应在每秒8至11公里之间。在这个范围内，速度越小，轨道就越接近圆形，速度越大轨道就越长越扁。速度的大小，主要决定于运载火箭的推力和级数，推力越大，级数越多速度也就越大。卫星进入轨道的方向，就是火箭与卫星脱离时的飞行方向，这方向是可以由地面通过无线电遥控信号来控制的。",
+      "after": "怎样使人造卫星按预定的轨道运行的呢？关键是要掌握好它和火箭脱离并开始进入轨道那一瞬时的速度和方向。一般进入轨道的速度应在每秒8至11公里之间。在这个范围内，速度越小，轨道就越接近圆形，速度越大轨道就越长越扁。速度的大小，主要决定于运载火箭的推力和级数，推力越大，级数越多，速度也就越大。卫星进入轨道的方向，就是火箭与卫星脱离时的飞行方向，这方向是可以由地面通过无线电遥控信号来控制的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig017",
+      "before": "",
+      "after": "assets/restored/天文_1/035-p090-ocr-17.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "要使卫星在预定的轨道上运行，是一个十分复杂的问题。从火箭发射到进入预定轨道，要求都很严格。例如，要使卫星在高度为250公里的轨道中运行，如果要求高度误差不超过10公里，那么卫星进入轨道时的速度误差就要求小于万分之二，角度误差要求约小于2度（一个圆周为360度）。但是，带有发动机的卫星，可按地面指令启闭，就可改变卫星原有轨道，进入新的轨道，这对于科学应用有重要作用。",
+      "after": "要使卫星在预定的轨道上运行，是一个十分复杂的问题。从火箭发射到进入预定轨道，要求都很严格。例如，要使卫星在高度为250公里的轨道中运行，如果要求高度误差不超过10公里，那么卫星进入轨道时的速度误差就要求小于万分之二，角度误差要求约小于2度（一个圆周为360度）。但是，带有发动机的卫星，可按地面指令启闭，就可改变卫星的原有轨道，进入新的轨道，这对于科学应用有重要作用。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Printed page 75; original scan shows 天文_1:034 then 天文_1:035."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Printed page 76; original scan shows 天文_1:035."
+    }
+  ],
+  "images": []
+}

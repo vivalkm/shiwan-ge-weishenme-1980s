@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B141-天文_1-038-f242c9871d",
+  "kind": "article_transcription",
+  "article_id": "天文_1:038",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "f242c9871d4565a281f2083845a625f4e2def3bf17f32c12da206e0e925f972f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么人造卫星能测量地球形状和大小？",
+      "after": "为什么人造卫星能测量地球的形状和大小？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "杨福民",
+      "after": "王国荣",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "人造地球卫星的发射，使得人类有可能综合利用大地重力和天文测量的结果，更精确地测定地球的形状和大小。",
+      "after": "人造地球卫星的发射，使得人类有可能综合利用大地、重力和天文测量的结果，更精确地测定地球的形状和大小。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "又如，可以在人造卫星上安装仪器来进行重力测量确定地球各地的密度分布情况。因为人造卫星不仅飞越大陆，而且跨过海洋，它的运行轨道几乎遍及整个地球，因此能使我们比较全面地掌握重力测量资料，了解各地密度分布，以便用来研究地球的形状。",
+      "after": "又如，可以在人造卫星上安装仪器来进行重力测量，确定地球各地的密度分布情况。因为人造卫星不仅飞越大陆，而且跨过海洋，它的运行轨道几乎遍及整个地球，因此能使我们比较全面地掌握重力测量资料，了解各地密度分布，以便用来研究地球的形状。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "月球是地球的卫星。月球运行轨道的变化也反映了地球形状的变化，我们如果用人造地球卫星代替月球，那么就可以根据人造卫星的不规则运动来研究地球的形状。因为人造卫星的质量较小，绕地球运转周期也短，轨道的变化快而且显著，而且人造卫星离地球又比较近，这些对于观测都很有利，因而求出地球的扁率也较精确。",
+      "after": "月球是地球的卫星。月球运行轨道的变化也反映了地球形状的变化，我们如果用人造地球卫星代替月球，那么就可以根据人造卫星的不规则运动来研究地球的形状。因为人造卫星的质量较小，绕地球运转的周期也短，轨道的变化快而且显著，而且人造卫星离地球又比较近，这些对于观测都很有利，因而求出地球的扁率也较精确。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed page 80; original scan shows 天文_1:037 then 天文_1:038."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed page 81; original scan shows 天文_1:038 then 天文_1:039."
+    }
+  ],
+  "images": []
+}

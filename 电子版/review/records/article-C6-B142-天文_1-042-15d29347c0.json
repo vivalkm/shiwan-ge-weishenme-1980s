@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B142-天文_1-042-15d29347c0",
+  "kind": "article_transcription",
+  "article_id": "天文_1:042",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "15d29347c052a3b3de9fa0ed5171e91f0ee420286522fb0617c68c1e7b061174",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张翼珍",
+      "after": "张翼轸",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "88",
+      "after": "87",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "有时候，我们已经吃过早饭，背着书包上学校去了，这时太阳早已出来，甚至已经爬过树梢，可是月亮仍旧恋恋不舍地悬在天空，好象特意为着送我们上学似。而有时候下午太阳还没有落山，月亮早已经高高悬挂在天空了，好象在迎接我们从学校回来似的。",
+      "after": "有时候，我们已经吃过早饭，背着书包上学校去了，这时太阳早已出来，甚至已经爬过树梢，可是月亮仍旧恋恋不舍地悬在天空，好象特意为着送我们上学似的。而有时候下午太阳还没有落山，月亮早已经高高悬挂在天空了，好象在迎接我们从学校回来似的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig019",
+      "before": "",
+      "after": "assets/restored/天文_1/042-p101-ocr-19.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Printed page 86; original scan shows 天文_1:041 then 天文_1:042."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed page 87; original scan shows 天文_1:042."
+    }
+  ],
+  "images": []
+}

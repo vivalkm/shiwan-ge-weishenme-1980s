@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B141-天文_1-039-c6873b54d0",
+  "kind": "article_transcription",
+  "article_id": "天文_1:039",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "c6873b54d05fd7b921cd684f5164c389737ad393b0270debf09d5ab384ef9391",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王国荣",
+      "after": "邹惠成",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p004",
+      "before": "这是因为月亮一方面在自转，一方面在绕地球公转，而它自转一周的时间，正好和公转一周的时间相同，都是27.3日，所以它永远一面朝着地球，另一面背着地球。如果这样说还不够明白，让我们看看上面这个图吧：如果月亮在1的位置，以甲点正对着地球，过了四分之一个月，月亮走到？的位置。如果月亮没有自转，那么月亮上的甲点就应该在乙的方向上，但因为月亮自转与绕地球公转的周期相同，月亮也正好自转了四分之一周，所以甲点仍旧转到正对着地球的方向上来了。",
+      "after": "这是因为月亮一方面在自转，一方面在绕地球公转，而它自转一周的时间，正好和公转一周的时间相同，都是27.3日，所以它永远一面朝着地球，另一面背着地球。如果这样说还不够明白，让我们看看上面这个图吧：",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/天文_1/039-p096-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "如果月亮在1的位置，以甲点正对着地球，过了四分之一个月，月亮走到2的位置。如果月亮没有自转，那么月亮上的甲点就应该在乙的方向上，但因为月亮自转与绕地球公转的周期相同，月亮也正好自转了四分之一周，所以甲点仍旧转到正对着地球的方向上来了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "当月亮从2走到3，即从1到3的位置，月亮正好绕地球走了半圈。如果月亮没有自转，那么月亮上甲点应该在和地球相反的方向上，但是月亮也正好自转了半圈，仍将甲点正对着地球。从3到4也是如此。这样，月亮绕地球由1到2,2到3，3到4，再回到1，正好绕了一圈，月亮自转也正好完成一圈。所以月亮就永远以一面对着地球。",
+      "after": "当月亮从2走到3，即从1到3的位置，月亮正好绕地球走了半圈。如果月亮没有自转，那么月亮上甲点应该在和地球相反的方向上，但是月亮也正好自转了半圈，仍将甲点正对着地球。从3到4也是如此。这样，月亮绕地球由1到2，2到3，3到4，再回到1，正好绕了一圈，月亮自转也正好完成一圈。所以月亮就永远以一面对着地球。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "至于月球为什么自转周期等于公转周期呢？那倒并不一直是这样的。在几十亿年前，月球自转要比现在快得多，它表面存在着熔岩流体。由于地球强大的吸力，使月球自转逐步减慢，直到今天等于它的公转周期，以致它一面对着地球。",
+      "after": "至于月球为什么自转周期等于公转周期呢？那倒并不一直是这样的。在几十亿年前，月球的自转要比现在快得多，它表面存在着熔岩流体。由于地球强大的吸力，使月球自转逐步减慢，直到今天等于它的公转周期，以致它一面对着地球。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed page 81; original scan shows 天文_1:038 then 天文_1:039."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Printed page 82; original scan shows 天文_1:039."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed page 83; original scan shows 天文_1:039 then 天文_1:040."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B141-天文_1-040-bc7431bd6f",
+  "kind": "article_transcription",
+  "article_id": "天文_1:040",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "bc7431bd6fd631148709714582c3b5092b8f62ba84a0c7e4481cb81f30faf0a3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "85",
+      "after": "84",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "在19世纪，有人曾对月亮背面作过大胆揣测，认为月亮的比重并不是各处一样，背着地球的那半球的重力较朝着地球这半球的重力要大些。因此，他认为月面上的水和空气都集中到月亮的背面去了。他猜想月亮背面可能有真正的海洋，甚至还可能生存着高等生物。",
+      "after": "在19世纪，有人曾对月亮背面作过大胆的揣测，认为月亮的比重并不是各处一样，背着地球的那半球的重力较朝着地球这半球的重力要大些。因此，他认为月面上的水和空气都集中到月亮的背面去了。他猜想月亮背面可能有真正的海洋，甚至还可能生存着高等生物。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/天文_1/040-p098-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "就整个情况来说，月亮背面的结构同朝着地球这一面的结构是有所不同的。月亮的背面山地较多，在那里的“海”",
+      "after": "就整个情况来说，月亮背面的结构同朝着地球这一面的结构是有所不同的。月亮的背面山地较多，在那里的“海”要少得多。此外，它也有好多环形山。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed page 83; original scan shows 天文_1:039 then 天文_1:040."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Printed page 84; original scan shows 天文_1:040."
+    }
+  ],
+  "images": []
+}

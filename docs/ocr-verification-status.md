@@ -9,11 +9,11 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,844 sources, 587 verified articles, 1371 mappings with visual
-evidence, 1035 pages covered by known verified articles and 1008 pages meeting
+totals are 1,844 sources, 602 verified articles, 1398 mappings with visual
+evidence, 1062 pages covered by known verified articles and 1035 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B140. Compare 天文_1:031 against the original scans starting on PDF 80.
+**Exact next action** — resume C6-B143. Compare 天文_1:046 against the original scans starting on PDF 107.
 Generated reader files on disk still need build/export/smoke.
 
 C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
@@ -29,7 +29,7 @@ C6-B043 complete: restored separate entries 143 and 144 in scanned order; all ex
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | Scan comparison advanced through C6-B139; previously deferred entries remain unverified. Astronomy I 16–30 checked and 22 original illustrations restored. PDF 80 remains partial until 31. | Resume C6-B140. |
+| C6 | in_progress | Scan comparison advanced through C6-B142; previously deferred entries remain unverified. Astronomy I 31–45 checked and 22 original illustrations restored. PDF 107 remains partial until 46. | Resume C6-B143. |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -47,14 +47,14 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 地学_1 | 125 | in_progress | Earth Science I articles verified through 120 with exceptions 113, 118 still pending. Earth Science I body mapped through the final folio; deferred entries and front-matter disposition remain separate. |
-| 天文_1 | 136 | in_progress | Astronomy I 16–30 verified. PDF 80 remains partial until 31. |
+| 天文_1 | 136 | in_progress | Astronomy I 31–45 verified. PDF 107 remains partial until 46. |
 | 数学_1 | 119 | in_progress | P03: 001-002 verified. |
 | 植物_1 | 136 | in_progress | P07: 001-002 verified. |
 | 植物_2 | 144 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,844 | in_progress | 587 articles verified. Remaining 1257 pending. |
+| Total | 1,844 | in_progress | 602 articles verified. Remaining 1242 pending. |
 
 ## Checkpoint template
 
@@ -82,6 +82,8 @@ Earth Science I front matter (PDF 1–13) was visually inventoried: cover, plate
 Astronomy I front matter (PDF 1–14) was visually inventoried: cover artwork, two photographic plates, title, editorial note and contents. Inclusion is unchanged.
 
 ## Checkpoint history
+
+- C6-B140–142 (December 15, 2026 Pacific): Verified Astronomy I 31–45 and restored 22 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B143.
 
 - C6-B137–139 (December 15, 2026 Pacific): Verified Astronomy I 16–30 and restored 22 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B140.
 

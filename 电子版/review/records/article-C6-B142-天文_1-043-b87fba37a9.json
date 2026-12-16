@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B142-天文_1-043-b87fba37a9",
+  "kind": "article_transcription",
+  "article_id": "天文_1:043",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "b87fba37a987b6393d298d28a2e1e7d42f3c155c0322965b0d0016fd79d8afff",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "全和钧",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p003",
+      "before": "由于月亮是绕着地球在不停地转动着的，每个朔望月27.32天中转一周。而且它转动的方向和地球自转的方向一样，都是从西向东，平均每天东移13°，因此如果今天晚上七点钟月亮从地平线上升起来，那么在地球自转了一周以后，月亮在它自己的轨道上也向前走了18°，地球必须再转过这个角度后，才能看得见月亮。也就是说月亮升起的时刻，比上一天要迟一些，每天平均约迟50分钟左右。由于月亮的轨道和地平的交角在变化，每天实际迟升起的时间不是一样长的。如北京地区，有时月亮比前一天晚升起来22分钟，有时却要比前一天迟80分钟。所以，月亮的升起是一天比一天晚的。",
+      "after": "由于月亮是绕着地球在不停地转动着的，每个朔望月27.32天中转一周。而且它转动的方向和地球自转的方向一样，都是从西向东，平均每天东移13°，因此如果今天晚上七点钟月亮从地平线上升起来，那么在地球自转了一周以后，月亮在它自己的轨道上也向前走了13°，地球必须再转过这个角度后，才能看得见月亮。也就是说月亮升起的时刻，比上一天要迟一些，每天平均约迟50分钟左右。由于月亮的轨道和地平的交角在变化，每天实际迟升起的时间不是一样长的。如北京地区，有时月亮比前一天晚升起来22分钟，有时却要比前一天迟80分钟。所以，月亮的升起是一天比一天晚的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig020",
+      "before": "",
+      "after": "assets/restored/天文_1/043-p102-ocr-20.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed page 88; original scan shows 天文_1:043."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed page 89; original scan shows 天文_1:043 then 天文_1:044."
+    }
+  ],
+  "images": []
+}

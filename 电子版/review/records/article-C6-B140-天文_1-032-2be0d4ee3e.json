@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B140-天文_1-032-2be0d4ee3e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:032",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2be0d4ee3edc90d80e81c3d9df38116ef5723023750406022f05dce050eed9d1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    82,
+    83,
+    84,
+    85
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "南天",
+      "after": "张翼轸、李叔廷",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/天文_1/032-p083-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/天文_1/032-p084-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Printed page 68; original scan shows 天文_1:031 then 天文_1:032."
+    },
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Printed page 69; original scan shows 天文_1:032."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Printed page 70; original scan shows 天文_1:032."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed page 71; original scan shows 天文_1:032 then 天文_1:033."
+    }
+  ],
+  "images": []
+}

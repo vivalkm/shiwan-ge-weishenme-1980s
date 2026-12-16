@@ -4,44 +4,65 @@
   "volume_id": "天文_1",
   "legacy_n": 42,
   "title": "为什么有时候太阳和月亮会同时在天空出现？",
-  "author": "张翼珍",
+  "author": "张翼轸",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "有时候，我们已经吃过早饭，背着书包上学校去了，这时太阳早已出来，甚至已经爬过树梢，可是月亮仍旧恋恋不舍地悬在天空，好象特意为着送我们上学似。而有时候下午太阳还没有落山，月亮早已经高高悬挂在天空了，好象在迎接我们从学校回来似的。",
-      "pdf_pages": null
+      "text": "有时候，我们已经吃过早饭，背着书包上学校去了，这时太阳早已出来，甚至已经爬过树梢，可是月亮仍旧恋恋不舍地悬在天空，好象特意为着送我们上学似的。而有时候下午太阳还没有落山，月亮早已经高高悬挂在天空了，好象在迎接我们从学校回来似的。",
+      "pdf_pages": [
+        100,
+        101
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "为什么会出现这种现象呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        101
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "月亮是地球的卫星，它不停地在围绕地球旋转。月亮每个月绕地球一周，因此每个月有一次朔和一次望。",
-      "pdf_pages": null
+      "pdf_pages": [
+        101
+      ]
+    },
+    {
+      "id": "fig019",
+      "kind": "illustration",
+      "text": "太阳和月球的视线示意",
+      "pdf_pages": [
+        101
+      ],
+      "asset": "assets/restored/天文_1/042-p101-ocr-19.svg",
+      "asset_sha256": "e59d2680345680f5848580664c4e8ed7d6eb251fbc2a0f7ce19c89fe9a5ad8fc"
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "在从朔到望这半个月里（就是农历的上半月），月亮位于太阳的东边，在日落以前就已出现在天空；也就是说，月亮在农历上半月，是日落以前从地平线上升起来的。从望到朔的半个月里（农历的下半月），月亮位于太阳的西边，在日出以后仍旧逗留于天空；也就是说，农历下半月的月亮是日出以后才落到地平线下面去。所以“日未落，月已出”现象总是发生在农历的上半月；而“日已出，月未落”的现象总是出现在农历下半月。",
-      "pdf_pages": null
+      "pdf_pages": [
+        101
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "根据上面所说的道理，我们可以知道黄昏出现在西方天边的是新月，清晨出现在东方天边的是残月。",
-      "pdf_pages": null
+      "pdf_pages": [
+        101
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》天文_1.pdf",
     "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
     "printed_start": 86,
-    "printed_last": 88,
+    "printed_last": 87,
     "legacy_end_exclusive": 88,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -72,8 +93,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B142-天文_1-042-15d29347c0"
+    ]
   },
   "publication": {
     "cids": [

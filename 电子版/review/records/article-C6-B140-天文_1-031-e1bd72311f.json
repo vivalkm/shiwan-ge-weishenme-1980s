@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B140-天文_1-031-e1bd72311f",
+  "kind": "article_transcription",
+  "article_id": "天文_1:031",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "e1bd72311fb517f5bd4e338baf4a7afc09dc5528deb121c07fdd556723c9e64d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    80,
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "南天",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/天文_1/031-p081-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/天文_1/031-p081-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "当太阳、月亮初升和将落时，四周的天空暗沉沉的，太阳和月亮的圆面显得很明亮，因此我们看起来就觉得头顶的时候，四周的天空已很明亮，因此我们看起来就觉得它们好象比初升时要小一些。",
+      "after": "当太阳、月亮初升和将落时，四周的天空暗沉沉的，太阳和月亮的圆面显得很明亮，因此我们看起来就觉得它们好象大一些；而当太阳、月亮升到头顶的时候，四周的天空已很明亮，因此我们看起来就觉得它们好象比初升时要小一些。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/天文_1/031-p082-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "预备一根普通的尺，在尺的一侧，钉上四五枚大头针。在满月初升时，你把手伸直，拿这根钉着大头针的尺，去量月亮的直径，看看它的直径有多宽：然后在月亮升到头顶的时候，你把手伸直，再去作一次观测。这样，你就会看出来，两次观测的结果，月亮的大小完全是一样的。",
+      "after": "预备一根普通的尺，在尺的一侧，钉上四五枚大头针。在满月初升时，你把手伸直，拿这根钉着大头针的尺，去量月亮的直径，看看它的直径有多宽；然后在月亮升到头顶的时候，你把手伸直，再去作一次观测。这样，你就会看出来，两次观测的结果，月亮的大小完全是一样的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Printed page 66; original scan shows 天文_1:030 then 天文_1:031."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Printed page 67; original scan shows 天文_1:031."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Printed page 68; original scan shows 天文_1:031 then 天文_1:032."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B142-天文_1-041-0bf63a2c66",
+  "kind": "article_transcription",
+  "article_id": "天文_1:041",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "0bf63a2c667d1c496df12698c85d9154c71c8270b349cb3ff2426af89f989b2f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:05:07.311569+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么月亮上有那么多的环形止？",
+      "after": "为什么月亮上有那么多的环形山？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "闵乃世",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "用望远镜观测月球表面，除了看见有大片平原和许多高山以外，还可以看到月球表面上有许许多多大大小小的圆圈。这每一个圆圈就是月亮上的一座环形山。在我们所能观测到半球上，直径在1公里以上的环形山约有30万座以上。有一座叫贝利环形山，直径有295公里，可以把海南岛放在里面。月球背面的环形山更多。",
+      "after": "用望远镜观测月球表面，除了看见有大片平原和许多高山以外，还可以看到月球表面上有许许多多大大小小的圆圈。这每一个圆圈就是月亮上的一座环形山。在我们所能观测到的半球上，直径在1公里以上的环形山约有30万座以上。有一座叫贝利环形山，直径有295公里，可以把海南岛放在里面。月球背面的环形山更多。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "环形山的结构很有趣，当中是一块圆形的平地，外围是一圈山环，山环高达几千米，内坡一般比较陡峭，外坡比较平缓，有些环形山中间还耸立着一个孤单单的山峰。",
+      "after": "环形山的结构很有趣，当中是一块圆形的平地，外围是一圈山环，山环高达几千米，内坡一般比较陡峭，外坡比较平缓，有些环形山的中间还耸立着一个孤单单的山峰。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "对于月亮上环形山的形成原因现在有两种解释：一种认为，环形山是由于陨星撞击月球表面而形成。月亮上没有空气，陨星可以直接撞击月面，撞击爆发出来的物质堆积成为圆形的环形山。一部分飞溅得特别远的，洒落在月面上便形成以环形山为中心向四方伸展达几千公里的“辐射纹”。太阳系中，大气极为稀薄的水星和火星表面也都布满了环形山，看来也是由于它们的大气不足以阻挡陨星的撞击而产另外一种解释认为月亮上发生过猛烈的火山爆发，环形山就是喷射出来的物质凝结而成的。由于月面重力只有地球的六分之一，所以火山喷发规模大，往往形成巨大环形山。",
+      "after": "对于月亮上环形山的形成原因，现在有两种解释：一种认为，环形山是由于陨星撞击月球表面而形成的。月亮上没有空气，陨星可以直接撞击月面，撞击爆发出来的物质堆积成为圆形的环形山。一部分飞溅得特别远的，洒落在月面上便形成以环形山为中心向四方伸展达几千公里的“辐射纹”。太阳系中，大气极为稀薄的水星和火星表面也都布满了环形山，看来也是由于它们的大气不足以阻挡陨星的撞击而产生的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig018",
+      "before": "",
+      "after": "assets/restored/天文_1/041-p099-ocr-18.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "另外一种解释认为月亮上发生过猛烈的火山爆发，环形山就是喷射出来的物质凝结而成的。由于月面重力只有地球的六分之一，所以火山喷发的规模大，往往形成巨大的环形山。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Printed page 85; original scan shows 天文_1:041."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Printed page 86; original scan shows 天文_1:041 then 天文_1:042."
+    }
+  ],
+  "images": []
+}
