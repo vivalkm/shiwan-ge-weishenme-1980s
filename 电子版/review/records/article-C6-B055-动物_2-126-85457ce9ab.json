@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B055-动物_2-126-85457ce9ab",
+  "kind": "article_transcription",
+  "article_id": "动物_2:126",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "85457ce9ab3832fb66ed7b3a617d30d2b468d12169ebb5e9be99c1d1d77c461b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:44:51.911205+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    223
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么梅花鹿夏天身上有花斑，冬天却没有。下？",
+      "after": "为什么梅花鹿夏天身上有花斑，冬天却没有？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "210",
+      "after": "209",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "哺乳动物的毛不是终生不变，大多数在春季和秋季两次换毛，有些则仅有一次换毛。春季末期，我们在动物园游玩，就会见到有些动物身上的毛一片片的，好象给人剪过而还未掉下来，这也说明它在脱换冬毛的过程当中。",
+      "after": "哺乳动物的毛不是终生不变的，大多数在春季和秋季两次换毛，有些则仅有一次换毛。春季末期，我们在动物园游玩，就会见到有些动物身上的毛一片片的，好象给人剪过而还未掉下来，这也说明它在脱换冬毛的过程当中。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "一般的哺乳动物，在自然界长期生活中，毛色产生了与周围环境相适应的现象。夏天，由于自然景色色调较深，所以动物的毛色在夏天时是比较深（栖居于景色单纯沙漠地带的动物则不甚显著）。冬天，自然景色较单调而浅淡，这时候动物，毛色一般较为淡些。更由于冬天寒冷，夏天炎热，因此冬天的毛被比较密厚，夏天毛被则薄而稀。",
+      "after": "一般的哺乳动物，在自然界长期生活中，毛色产生了与周围环境相适应的现象。夏天，由于自然景色色调浓深，所以动物的毛色在夏天时是比较深的（栖居于景色单纯的沙漠地带的动物则不甚显著）。冬天，自然景色较单调而浅淡，这时候动物，毛色一般较为淡些。更由于冬天寒冷，夏天炎热，因此冬天的毛被比较密厚，夏天毛被则薄而稀。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed page 209; original scan shows 动物_2:126."
+    }
+  ],
+  "images": []
+}

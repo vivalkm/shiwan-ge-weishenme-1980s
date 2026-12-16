@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B056-动物_2-133-4e52c578e5",
+  "kind": "article_transcription",
+  "article_id": "动物_2:133",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "4e52c578e5a597d2cacfb125f7e779dc121cb6e4709f7bffb8888c271a1d62b6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:44:51.911205+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "玉家骏",
+      "after": "王家骏",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "224",
+      "after": "223",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "豹的种类很多，有分布极广的金钱豹，有生活在热带亚热带高山丛林、体型较小的云豹，有出产在非洲和亚洲热带沙漠的猎豹等等。但住得最高，只能在海拔3000～6000米高的雪山上找到的，却仅有雪豹一种。",
+      "after": "豹的种类很多，有分布极广的金钱豹，有生活在热带、亚热带高山丛林、体型较小的云豹，有出产在非洲和亚洲热带沙漠的猎豹等等。但住得最高，只能在海拔3000～6000米高的雪山上找到的，却仅有雪豹一种。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig020",
+      "before": "",
+      "after": "assets/restored/动物_2/133-p236-ocr-20.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "其次，高山地区有着丰富的食物，有成群的岩羊、盘羊麅子、麝和旱獭、高原兔等。",
+      "after": "其次，高山地区有着丰富的食物，有成群的岩羊、盘羊、麅子、麝和旱獭、高原兔等。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Printed page 222; original scan shows 动物_2:132 then 动物_2:133."
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "Printed page 223; original scan shows 动物_2:133."
+    }
+  ],
+  "images": []
+}

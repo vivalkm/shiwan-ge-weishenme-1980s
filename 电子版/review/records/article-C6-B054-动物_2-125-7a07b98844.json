@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B054-动物_2-125-7a07b98844",
+  "kind": "article_transcription",
+  "article_id": "动物_2:125",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "7a07b98844bd68daa93225bb18ed409ac861f9e3ce54b5a568ff9f0d29fd01b6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:44:51.911205+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "209",
+      "after": "208",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_2/125-p221-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002",
+      "before": "骆驼外表不算好看，浑身毛蓬蓬的，背上有一个或两个峰，长腿长颈，行动不快不慢，看上去有点笨拙，叫声也不悦耳。它的毛长得很厚实，在冬天沙漠地带非常寒冷的时候，就好象加了一层保温层，对保持体温极为有利。它四肢比较长，还有又阔又扁而且富有弹性的掌蹄，行走时不会被陷进沙里。",
+      "after": "骆驼的外表不算好看，浑身毛蓬蓬的，背上有一个或两个峰，长腿长颈，行动不快不慢，看上去有点笨拙，叫声也不悦耳。它的毛长得很厚实，在冬天沙漠地带非常寒冷的时候，就好象加了一层保温层，对保持体温极为有利。它的四肢比较长，还有又阔又扁而且富有弹性的掌蹄，行走时不会被陷进沙里。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_2/125-p222-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "骆陀的眼睫毛是双重的，当风起扬的时候，双重的眼睫毛象神秘卫士似的，能将沙挡住，不使少子吹进跟清里面去。",
+      "after": "骆驼的眼睫毛是双重的，当风起沙扬的时候，双重的眼睫毛象神秘的卫士似的，能将沙挡住，不使沙子吹进眼睛里面去。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Printed page 207; original scan shows 动物_2:124 then 动物_2:125."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed page 208; original scan shows 动物_2:125."
+    }
+  ],
+  "images": []
+}

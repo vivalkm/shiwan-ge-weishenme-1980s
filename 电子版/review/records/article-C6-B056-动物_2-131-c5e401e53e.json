@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B056-动物_2-131-c5e401e53e",
+  "kind": "article_transcription",
+  "article_id": "动物_2:131",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "c5e401e53e27e45c41d3020b02978a88147b1d198a86166de580878a8e9943f0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:44:51.911205+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    232,
+    233
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王世维",
+      "after": "刘浦山",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig013",
+      "before": "",
+      "after": "assets/restored/动物_2/131-p232-ocr-13.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/动物_2/131-p233-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "斑马身上条纹的宽窄，与种类有关。美丽的条纹，可以看作是同种之间相识的标记，更重要的是，以条纹作为适应环境的保护色。在阳光或月光照射下，由于斑马身上的黑白颜色吸收和反射光线的不同，能破坏和分散身形的轮廓，展眼望去，很难与周围环境区分开来。如果它站着不动，就是距离很近，也很难辨出它来，目标不容易暴露，就可减少被猛兽侵害的机会。这种保护色是长期自然选择的结果，那些条纹不太明显的斑马，逐渐被猛兽吃掉，条纹显著的就被保存下来，一代一代地传下来，就成了今天非常美丽的斑",
+      "after": "斑马身上条纹的宽窄，与种类有关。美丽的条纹，可以看作是同种之间相识的标记，更重要的是，以条纹作为适应环境的保护色。在阳光或月光照射下，由于斑马身上的黑白颜色吸收和反射光线的不同，能破坏和分散身形的轮廓，展眼望去，很难与周围环境区分开来。如果它站着不动，就是距离很近，也很难辨出它来，目标不容易暴露，就可减少被猛兽侵害的机会。这种保护色是长期自然选择的结果，那些条纹不太明显的斑马，逐渐被猛兽吃掉，条纹显著的就被保存下来，一代一代地传下来，就成了今天非常美丽的斑马。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed page 218; original scan shows 动物_2:130 then 动物_2:131."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed page 219; original scan shows 动物_2:131 then 动物_2:132."
+    }
+  ],
+  "images": []
+}

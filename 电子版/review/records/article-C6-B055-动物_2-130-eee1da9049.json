@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B055-动物_2-130-eee1da9049",
+  "kind": "article_transcription",
+  "article_id": "动物_2:130",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "eee1da904945e126f5f6ac752b16321da238e93650316304722f8530770252c1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:44:51.911205+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    230,
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "劳伯勋",
+      "after": "王世维",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "长颈鹿是动物界中名副其实的“高个子”。世界上最高的（一只长颈鹿高5.75米，比最高的大象还要高三分之一。它所以成为高个子，主要是它的脖子特别长。",
+      "after": "长颈鹿是动物界中名副其实的“高个子”。世界上最高的一只长颈鹿高5.75米，比最高的大象还要高三分之一。它所以成为高个子，主要是它的脖子特别长。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/动物_2/130-p231-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "为什么长颈鹿的脖子特别长呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "而有的科学家用“自然选择”的理论，来说明长颈鹿的形成过程。他说：长颈鹿的祖先之间，都存在一些微小的变异，这些差异在一定条件下，会产生不同的后果。譬如说有些长颈鹿的脖子长些，如果遇到饥荒来临时，它们照常能够吃到树上的嫩叶；可是脖子短些的长颈鹿，就吃不到树上的嫩叶，慢慢地被自然条件淘汰掉。脖子较长的长颈鹿能更好地适应环境，照常地生活着，并留传后代生存下来。",
+      "after": "而有的科学家用“自然选择”的理论，来说明长颈鹿的形成过程。他说：长颈鹿的祖先之间，都存在一些微小的变异，这些差异在一定条件下，会产生不同的后果。譬如说：有些长颈鹿的脖子长些，如果遇到饥荒来临时，它们照常能够吃到树上的嫩叶；可是脖子短些的长颈鹿，就吃不到树上的嫩叶，慢慢地被自然条件淘汰掉。脖子较长的长颈鹿能更好地适应环境，照常地生活着，并留传后代生存下来。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "长颈鹿非常耐渴，常常可以连续几个月不喝一点儿水。长颈鹿并不是体内不需要水分，而是因为它的脖子很长和具有钩曲能力的舌头，随时可以吃到含水分较多嫩叶和幼芽。",
+      "after": "长颈鹿非常耐渴，常常可以连续几个月不喝一点儿水。长颈鹿并不是体内不需要水分，而是因为它的脖子很长和具有钩曲能力的舌头，随时可以吃到含水分较多的嫩叶和幼芽。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Printed page 216; original scan shows 动物_2:129 then 动物_2:130."
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed page 217; original scan shows 动物_2:130."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed page 218; original scan shows 动物_2:130 then 动物_2:131."
+    }
+  ],
+  "images": []
+}
