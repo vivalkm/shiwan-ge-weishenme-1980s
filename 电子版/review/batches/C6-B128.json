@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B128",
-  "status": "pending",
+  "status": "done",
   "volume_id": "地学_1",
   "article_ids": [
     "地学_1:091",
@@ -31,16 +31,87 @@
     "地学_1:095": "e07edd37ac14f1d038691135946bb974b9d283517c61ad675a29ffae45a8ca93"
   },
   "created_at": "2026-12-16T06:52:21.557138+00:00",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "地学_1:091",
     "地学_1:092",
     "地学_1:093",
     "地学_1:094",
     "地学_1:095"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 地学_1:091 against the original scans starting on PDF 225."
+  "changed_files": [
+    "assets/restored/地学_1/091-p225-ocr-01.svg",
+    "assets/restored/地学_1/091-p226-ocr-02.svg",
+    "assets/restored/地学_1/092-p226-ocr-03.svg",
+    "assets/restored/地学_1/092-p227-ocr-04.svg",
+    "assets/restored/地学_1/093-p228-ocr-05.svg",
+    "assets/restored/地学_1/093-p229-ocr-06.svg",
+    "assets/restored/地学_1/094-p230-ocr-07.svg",
+    "assets/restored/地学_1/094-p231-ocr-08.svg",
+    "review/coverage/地学_1.json",
+    "review/evidence/pilot/C6-B128-footers.svg",
+    "review/records/article-C6-B128-地学_1-091-dbadc90e18.json",
+    "review/records/article-C6-B128-地学_1-092-f280e30599.json",
+    "review/records/article-C6-B128-地学_1-093-fc46836a47.json",
+    "review/records/article-C6-B128-地学_1-094-c9c026c319.json",
+    "review/records/article-C6-B128-地学_1-095-a5bd9c3ca3.json",
+    "review/records/mapping-C6-B128.json",
+    "review/whole-pages/地学_1-0226.json",
+    "review/whole-pages/地学_1-0227.json",
+    "review/whole-pages/地学_1-0228.json",
+    "review/whole-pages/地学_1-0229.json",
+    "review/whole-pages/地学_1-0230.json",
+    "review/whole-pages/地学_1-0231.json",
+    "review/whole-pages/地学_1-0232.json",
+    "review/whole-pages/地学_1-0233.json",
+    "review/whole-pages/地学_1-0234.json",
+    "source/articles/地学_1/091.json",
+    "source/articles/地学_1/092.json",
+    "source/articles/地学_1/093.json",
+    "source/articles/地学_1/094.json",
+    "source/articles/地学_1/095.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B129.",
+  "sealed_articles": {
+    "地学_1:091": "article-C6-B128-地学_1-091-dbadc90e18",
+    "地学_1:092": "article-C6-B128-地学_1-092-f280e30599",
+    "地学_1:093": "article-C6-B128-地学_1-093-fc46836a47",
+    "地学_1:094": "article-C6-B128-地学_1-094-c9c026c319",
+    "地学_1:095": "article-C6-B128-地学_1-095-a5bd9c3ca3"
+  },
+  "record_ids": [
+    "mapping-C6-B128",
+    "article-C6-B128-地学_1-091-dbadc90e18",
+    "article-C6-B128-地学_1-092-f280e30599",
+    "article-C6-B128-地学_1-093-fc46836a47",
+    "article-C6-B128-地学_1-094-c9c026c319",
+    "article-C6-B128-地学_1-095-a5bd9c3ca3"
+  ],
+  "checkpoint_article_sha256": {
+    "地学_1:091": "8ffc0c1670acd7917943396b8ab75b54dc0dc167e0cc7ecd9b86361e82b386f5",
+    "地学_1:092": "984edc86dfa454f5acbc014e107b64367c8b3fe0aade7f6da31dfd3b809a465a",
+    "地学_1:093": "ba274b5316770b8023be702bbbbcdbfa12d263bda9bdfb84520771e99f52a55c",
+    "地学_1:094": "66b204d33af7c0606c8254da659a5de589b1f22fe7138e42036d4c68e7a01f49",
+    "地学_1:095": "2b1cad9b30ee8759ce682ba92e26848448d90b0bf3968d3fa819d9e356ee1f57"
+  },
+  "reviewed_pdf_pages": [
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234
+  ],
+  "finished_at": "2026-12-16T06:55:52.793507+00:00",
+  "updated_at": "2026-12-16T06:55:52.793507+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory."
+  ]
 }

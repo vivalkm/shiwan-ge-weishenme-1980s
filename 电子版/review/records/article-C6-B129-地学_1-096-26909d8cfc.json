@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B129-地学_1-096-26909d8cfc",
+  "kind": "article_transcription",
+  "article_id": "地学_1:096",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "26909d8cfcbd19e2472c3295d28efe6ce8dd4d7478228c8ff696a1aa9ff65db4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:55:52.793507+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "冷兆和、石工",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/地学_1/096-p234-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "构成冰川的冰和普通的冰不同，它不是简单地由冰冻结而成，而是在雪花越降越多，积雪越压越紧，以及由于间有阳光照射，稍有融解，但随即又冻结起来的这种情况下气温下降冰川扩张气温升高冰川后退先结成了颗粒状的粒雪，再进一步结成了冰层，这种冰比普通的冰略为轻一点，称为冰川冰。",
+      "after": "构成冰川的冰和普通的冰不同，它不是简单地由冰冻结而成，而是在雪花越降越多，积雪越压越紧，以及由于间有阳光照射，稍有融解，但随即又冻结起来的这种情况下，先结成了颗粒状的粒雪，再进一步结成了冰层，这种冰比普通的冰略为轻一点，称为冰川冰。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/地学_1/096-p235-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "存在于高山上的冰川，称为高山冰川；分布在两极地区这种广大面积上的冰川，称为大陆冰川。几乎整个南极大陆和格陵兰岛极大部分被埋葬在厚度超过千米厚的冰层下面。",
+      "after": "存在于高山上的冰川，称为高山冰川；分布在两极地区这种广大面积上的冰川，称为大陆冰川。几乎整个南极大陆和格陵兰岛的极大部分被埋葬在厚度超过千米厚的冰层下面。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/地学_1/096-p235-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed page 221; original scan shows 地学_1:095 then 地学_1:096."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Printed page 222; original scan shows 地学_1:096."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Printed page 223; original scan shows 地学_1:096 then 地学_1:097."
+    }
+  ],
+  "images": []
+}

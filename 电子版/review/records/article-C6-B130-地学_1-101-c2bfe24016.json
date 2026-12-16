@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B130-地学_1-101-c2bfe24016",
+  "kind": "article_transcription",
+  "article_id": "地学_1:101",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "c2bfe2401643c963b81a1119527ea67c3ea7bfd7ad6090fbefddc504f75bbd3a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:55:52.793507+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    245,
+    246
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的沙丘会“唱歌？",
+      "after": "为什么有的沙丘会“唱歌”？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "石工",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "234",
+      "after": "233",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "1961年夏天，新华社记者从乌鲁木齐寄出了一篇通讯，叙述他们在塔克拉玛干的奇异经历，其中说到一天晚间，他们在一个百米上下那样高的沙丘顶上宿营，爬上沙丘以后，突然听到了嗡嗡的声音，好象有人在拨弄琴弦，仔细一听，原来是砂子在向下滑动时产生出来的。于是他们有意掀动许多砂子，让它们滚下坡去，这时就不只是嗡嗡的“琴”声，而是轰轰巨响，象有飞机在天空盘旋似的。",
+      "after": "1961年夏天，新华社记者从乌鲁木齐寄出了一篇通讯，叙述他们在塔克拉玛干的奇异经历，其中说到一天晚间，他们在一个百米上下那样高的沙丘顶上宿营，爬上沙丘以后，突然听到了嗡嗡的声音，好象有人在拨弄琴弦，仔细一听，原来是砂子在向下滑动时产生出来的。于是他们有意掀动许多砂子，让它们滚下坡去，这时就不只是嗡嗡的“琴”声，而是轰轰的巨响，象有飞机在天空盘旋似的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig019",
+      "before": "",
+      "after": "assets/restored/地学_1/101-p246-ocr-19.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "有的科学家提出，只要沙漠表面的砂子细而干燥，含有大量石英，被太阳晒得火热后，再受到风吹或有人马在它的上面走动，砂粒产生摩擦就会发声。近年来还有人作了更深入的解释，认为由于石英晶体对压力非常敏感，受到挤压就会产生电，而在电的作用下它又会伸缩振动，并发出声音。尽管有了各种各样的解释，但沙丘发声的秘密仍然还没有完全揭开。",
+      "after": "有的科学家提出，只要沙漠表面的砂子细而干燥，含有大量石英，被太阳晒得火热后，再受到风吹或有人马在它的上面走动，砂粒产生摩擦就会发声。近年来还有人作了更深入的解释，认为由于石英晶体对压力非常敏感，受到挤压就会产生电，而在电的作用下它又会伸缩振动，并发出声音来。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006a",
+      "before": "",
+      "after": "尽管有了各种各样的解释，但沙丘发声的秘密仍然还没有完全揭开。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "Printed page 232; original scan shows 地学_1:100 then 地学_1:101."
+    },
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Printed page 233; original scan shows 地学_1:101."
+    }
+  ],
+  "images": []
+}

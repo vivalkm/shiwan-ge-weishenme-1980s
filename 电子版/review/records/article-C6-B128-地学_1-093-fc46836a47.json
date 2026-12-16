@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B128-地学_1-093-fc46836a47",
+  "kind": "article_transcription",
+  "article_id": "地学_1:093",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "fc46836a47da05e27b720426e6ed67dab5d1e23065c421d189f85b52d67b8d89",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:55:52.793507+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    228,
+    229
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "冷北和",
+      "after": "冷兆和",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "217",
+      "after": "216",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "你见过钟乳石和石笋吗？在广西桂林七星岩这类溶洞里就有。钟乳石和石笋大不相同，一个象冬天屋檐下的冰柱，从上面垂下来；一个象春天从地面下“冒”出来的竹笋。“出产”钟乳石和石笋的石洞，都是石灰岩构成的。洞顶上有很多裂隙，每一处裂隙里都有水滴渗出来。每当水分蒸发掉了，那里就留下一些石灰质沉淀。一滴、两滴、三滴水滴不断地出现，洞顶上的石灰质愈积愈多，终于生成一个乳头——这是钟乳石的“童年”时代。以后，乳头外面又包上一层层石灰质，以至越垂越长。有的钟乳石的长度能达到几米以上。",
+      "after": "你见过钟乳石和石笋吗？在广西桂林七星岩这类溶洞里就有。钟乳石和石笋大不相同，一个象冬天屋檐下的冰柱，从上面垂下来；一个象春天从地面下“冒”出来的竹笋。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "“出产”钟乳石和石笋的石洞，都是石灰岩构成的。洞顶上有很多裂隙，每一处裂隙里都有水滴渗出来。每当水分蒸发掉了，那里就留下一些石灰质沉淀。一滴、两滴、三滴水滴不断地出现，洞顶上的石灰质愈积愈多，终于生成一个乳头——这是钟乳石的“童年”时代。以后，乳头外面又包上一层层石灰质，以至越垂越长。有的钟乳石的长度能达到几米以上。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/地学_1/093-p228-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/地学_1/093-p229-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Printed page 215; original scan shows 地学_1:093."
+    },
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Printed page 216; original scan shows 地学_1:093."
+    }
+  ],
+  "images": []
+}
