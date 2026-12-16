@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B098-化学_2-065-620439069a",
+  "kind": "article_transcription",
+  "article_id": "化学_2:065",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "620439069ad2d4c10770a9c1ee7c5d3491f1a031cbac3fa271b08caed24d38ff",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:30:17.426081+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    145,
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "鱼腥，是因为鱼含有三甲胺的缘故。特别是腌鲱鱼，腥味令人恶心，人们最初便是从腌鲱鱼盐卤里提取三甲胺。三甲胺，有着一股不愉快的臭气味。在化学上，它是属于脂肪胺类化合物，它的两个哥哥——-甲胺和二甲胺，全是些臭气熏天的家伙。",
+      "after": "鱼腥，是因为鱼含有三甲胺的缘故。特别是腌鲱鱼，腥味令人恶心，人们最初便是从腌鲱鱼的盐卤里提取三甲胺的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "三甲胺，有着一股不愉快的臭气味。在化学上，它是属于脂肪胺类的化合物，它的两个哥哥——甲胺和二甲胺，全是些臭气熏天的家伙。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "许多植物也含有胺类化合物。山楂花挺臭，它的花蕊是大自然中三甲胺制造厂。在人汗里，同样含有少量三甲胺。",
+      "after": "许多植物也含有胺类化合物。山楂花挺臭，它的花蕊是大自然中的三甲胺制造厂。在人的汗里，同样含有少量三甲胺。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/化学_2/065-p145-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_2/065-p145-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Printed page 132; original scan shows 化学_2:065. The candidates of a held source have not been changed."
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Printed page 133; original scan shows 化学_2:065 then 化学_2:066."
+    }
+  ],
+  "images": []
+}

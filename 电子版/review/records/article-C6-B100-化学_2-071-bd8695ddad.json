@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B100-化学_2-071-bd8695ddad",
+  "kind": "article_transcription",
+  "article_id": "化学_2:071",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "bd8695ddad66b7ca43d87bfc7ef371578f89b7d11e2ff942d8fe745af1164ba8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:30:17.426081+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    155,
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王緝民",
+      "after": "王缉民",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "145",
+      "after": "144",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "布店里五颜六色的布匹，十分漂亮。这种种颜色，是用染料染出来的。食品商店里糖果也很美，是用什么东西染出来呢？",
+      "after": "布店里五颜六色的布匹，十分漂亮。这种种颜色，是用染料染出来的。食品商店里的糖果也很美，是用什么东西染出来呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "糖果的颜色是无毒的食用色素。最早使用的食用色素是天然色素。天然色素是直接从动植物体中提取出来的。",
+      "after": "糖果的颜色是无毒的食用色素。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "最早使用的食用色素是天然色素。天然色素是直接从动植物体中提取出来的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/化学_2/071-p156-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p008",
+      "before": "性格脆弱也是天然色素的食用合成染料大弱点。它受不得高热，也怕遇上酸和碱，氧化也吃不消。你把天然色素加进高温的糖浆里，它一下子就变了其他颜色，甚至完全没有颜色。",
+      "after": "性格脆弱也是天然色素的大弱点。它受不得高热，也怕遇上酸和碱，氧化也吃不消。你把天然色素加进高温的糖浆里，它一下子就变了其他颜色，甚至完全没有颜色。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/化学_2/071-p157-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p012",
+      "before": "染棉布用的染料，也是用煤焦油制造出来的。合成食用色素和染料，实际上是一双亲兄弟。当然人工合成的食用色素，必须具备对身体无害、能溶于水和油类、能耐高热不容易氧化等等条件，才算合格。",
+      "after": "染棉布用的染料，也是用煤焦油制造出来的。合成食用色素和染料，实际上是一双亲兄弟。当然人工合成的食用色素，必须具备对身体无害、能溶于水和油类、能耐高热、不容易氧化等等条件，才算合格。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed page 142; original scan shows 化学_2:070 then 化学_2:071."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 143; original scan shows 化学_2:071."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed page 144; original scan shows 化学_2:071."
+    }
+  ],
+  "images": []
+}

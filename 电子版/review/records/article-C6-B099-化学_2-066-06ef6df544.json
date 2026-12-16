@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B099-化学_2-066-06ef6df544",
+  "kind": "article_transcription",
+  "article_id": "化学_2:066",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "06ef6df5445332008d9ab2bb553d4626d8a199358352b59383089923bc196f71",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:30:17.426081+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "134",
+      "after": "133",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "有机化学上整整一大族化合物——芳香族化合物，几乎都有香味。现在人造香料很多，你可曾想到：大部分人造香料，都是从臭味难闻的煤焦油中提炼出来的哩。（叶永烈）",
+      "after": "有机化学上整整一大族化合物——芳香族化合物，几乎都有香味。现在人造香料很多，你可曾想到：大部分人造香料，都是从臭味难闻的煤焦油中提炼出来的哩。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Printed page 133; original scan shows 化学_2:065 then 化学_2:066."
+    }
+  ],
+  "images": []
+}

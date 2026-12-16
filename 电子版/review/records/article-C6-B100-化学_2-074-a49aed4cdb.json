@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B100-化学_2-074-a49aed4cdb",
+  "kind": "article_transcription",
+  "article_id": "化学_2:074",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "a49aed4cdb5512856d9b176cab70b402a7304f5085eb61e482300439b7caad63",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:30:17.426081+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    160,
+    161,
+    162
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "王缉民",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "说来有趣，能洗掉油脂的肥皂，却是用油脂做出来的。据统计，现在全世界每年所生产的油脂，47%用作食油，而一半以上—53%，是作为工业原料。在这些作为工业原料的油脂中又有将近60%是用来制造肥皂。",
+      "after": "说来有趣，能洗掉油脂的肥皂，却是用油脂做出来的。据统计，现在全世界每年所生产的油脂，47%用作食油，而一半以上——53%，是作为工业原料。在这些作为工业原料的油脂中，又有将近60%是用来制造肥皂。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "油脂和碱好象是势不两立似的。当碱液和油脂接触后就发生化学反应，碱液就把原来已变为一个整体的出皂，裁切脂肪酸和甘油拦腰斩断，使它们重新又变成了脂肪酸和甘油两种东西。",
+      "after": "油脂和碱好象是势不两立似的。当碱液和油脂接触后就发生化学反应，碱液就把原来已变为一个整体的脂肪酸和甘油拦腰斩断，使它们重新又变成了脂肪酸和甘油两种东西。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/化学_2/074-p161-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p008",
+      "before": "油脂大体分植物油和动物油两大类。各式各样的油脂都可以制成肥皂。油脂的品种不同，制出来的肥皂的质地也不相同。用一种油脂制出来的肥皂，绝非上乘之品，例如单用乌柏［jiù］油（乌柏树的种子外皮榨出来的油）制造出来的肥皂，硬梆梆的，溶解度差，很不经用。",
+      "after": "油脂大体分植物油和动物油两大类。各式各样的油脂都可以制成肥皂。油脂的品种不同，制出来的肥皂的质地也不相同。用一种油脂制出来的肥皂，绝非上乘之品，例如单用乌柏〔jiù〕油（乌柏树的种子外皮榨出来的油）制造出来的肥皂，硬梆梆的，溶解度差，很不经用。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p009",
+      "before": "一种优质的肥皂，大都采用几种油脂制成，取长补短使它软硬适中，去污力强，色泽漂亮。",
+      "after": "一种优质的肥皂，大都采用几种油脂制成，取长补短，使它软硬适中，去污力强，色泽漂亮。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed page 147; original scan shows 化学_2:073 then 化学_2:074."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Printed page 148; original scan shows 化学_2:074."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Printed page 149; original scan shows 化学_2:074 then 化学_2:075."
+    }
+  ],
+  "images": []
+}
