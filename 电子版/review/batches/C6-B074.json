@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B074",
-  "status": "pending",
+  "status": "blocked",
   "volume_id": "化学_1",
   "article_ids": [
     "化学_1:079",
@@ -31,16 +31,67 @@
     "化学_1:083": "3ca3a8630f2a6056f02c57784a2bbc3de2373e9948ea207ee4c3286ba1eea3af"
   },
   "created_at": "2026-12-16T06:01:50.095437+00:00",
-  "completed": [],
+  "completed": [
+    "化学_1:082"
+  ],
   "remaining": [
     "化学_1:079",
     "化学_1:080",
     "化学_1:081",
-    "化学_1:082",
     "化学_1:083"
   ],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 化学_1:079 against the original scans starting on PDF 173."
+  "changed_files": [
+    "assets/restored/化学_1/082-p178-ocr-01.svg",
+    "assets/restored/化学_1/082-p179-ocr-02.svg",
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B074-footers.svg",
+    "review/records/article-C6-B074-化学_1-082-a1c0ba6d6f.json",
+    "review/records/mapping-C6-B074.json",
+    "review/whole-pages/化学_1-0174.json",
+    "review/whole-pages/化学_1-0176.json",
+    "review/whole-pages/化学_1-0177.json",
+    "review/whole-pages/化学_1-0178.json",
+    "review/whole-pages/化学_1-0179.json",
+    "review/whole-pages/化学_1-0180.json",
+    "review/whole-pages/化学_1-0181.json",
+    "review/whole-pages/化学_1-0182.json",
+    "source/articles/化学_1/082.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B075.",
+  "sealed_articles": {
+    "化学_1:082": "article-C6-B074-化学_1-082-a1c0ba6d6f"
+  },
+  "record_ids": [
+    "mapping-C6-B074",
+    "article-C6-B074-化学_1-082-a1c0ba6d6f"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:079": "9a7010c34aa70c0aac8ef71ddf8c120ae64f3a556d0e67eaf84bdef109253329",
+    "化学_1:080": "5c6b1a225a4b4b505ef45dab2b882be6568d52fb111ecc37513d55eb86b5ddbc",
+    "化学_1:081": "c65c8e985f5fc5057907569c58147effbc4c1231f79913396f1ad4c51b7d1666",
+    "化学_1:082": "a7eba415ef2b01fda213bf30d1dc878f6e6c07057c6ccc6ecbbdc8b476c14dda",
+    "化学_1:083": "3ca3a8630f2a6056f02c57784a2bbc3de2373e9948ea207ee4c3286ba1eea3af"
+  },
+  "reviewed_pdf_pages": [
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182
+  ],
+  "finished_at": "2026-12-16T06:04:46.490481+00:00",
+  "updated_at": "2026-12-16T06:04:46.490481+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "079–081 and 083: hazardous reaction material or weapon-specific historical context remains unchanged and unverified.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
 }

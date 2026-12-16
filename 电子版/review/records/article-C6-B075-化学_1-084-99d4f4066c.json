@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B075-化学_1-084-99d4f4066c",
+  "kind": "article_transcription",
+  "article_id": "化学_1:084",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "99d4f4066c902f7b3767f15578988dce8770c8aeaf3f30d078027f9af0f9c18c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:04:46.490481+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    182,
+    183
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "刘有常",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_1/084-p182-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "通常的水，表面看来挺干净，实际上，它里面已溶解了不少东西，最常见的是钙盐、镁盐，其次是铁盐。不同来源的水所含铁盐有多有少，这些铁盐就是使铝锅变黑的“祸首”。",
+      "after": "通常的水，表面看来挺干净，实际上，它里面已溶解了不少东西，最常见的是钙盐、镁盐，其次是铁盐。不同来源的水所含的铁盐有多有少，这些铁盐就是使铝锅变黑的“祸首”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "由于铝比铁更活泼，铝锅碰上了含有铁盐水，铝就替换出了铁，替换出来的铁附属在铝锅上，铝锅就变黑。不过，这场化学戏法要变得成功必须有三个条件：第一，水中含的铁盐较多，第二，煮水的时间要较长，第三，铝锅必须是新的，因为旧的铝锅表面，有一层薄薄的氧化铝，这层氧化铝使得里面的铝没有机会“抛头露面”，戏法当然变不成了。",
+      "after": "由于铝比铁更活泼，铝锅碰上了含有铁盐的水，铝就替换出了铁，替换出来的铁附属在铝锅上，铝锅就变黑了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "不过，这场化学戏法要变得成功必须有三个条件：第一，水中含的铁盐较多，第二，煮水的时间要较长，第三，铝锅必须是新的，因为旧的铝锅表面，有一层薄薄的氧化铝，这层氧化铝使得里面的铝没有机会“抛头露面”，戏法当然变不成了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/化学_1/084-p183-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "既然黑色的物质是铁，因此用已变黑的铝锅来煮东西并没有关系。用醋可以将这些黑色除去，有时煮几次番茄等酸性食物，也能使铁溶解，使铝锅重新回复光亮。不过这层黑色的物质可以不必除去。因为除掉后再烧开水又会发黑了，而且每除去一次，会使铝锅壁变薄一些。（刘有常）",
+      "after": "既然黑色的物质是铁，因此用已变黑的铝锅来煮东西并没有关系。用醋可以将这些黑色除去，有时煮几次番茄等酸性食物，也能使铁溶解，使铝锅重新回复光亮。不过这层黑色的物质可以不必除去。因为除掉后再烧开水又会发黑了，而且每除去一次，会使铝锅壁变薄一些。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 182,
+      "view": "full_page",
+      "note": "Printed page 168; original scan shows 化学_1:083 then 化学_1:084."
+    },
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed page 169; original scan shows 化学_1:084 then 化学_1:085."
+    }
+  ],
+  "images": []
+}

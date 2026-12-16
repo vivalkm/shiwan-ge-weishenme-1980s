@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B075-化学_1-085-ce88b00144",
+  "kind": "article_transcription",
+  "article_id": "化学_1:085",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ce88b0014452554c0b43db258f4b96901b790eb76d61df33b6aa560a7278ae4b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:04:46.490481+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    183,
+    184
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "171",
+      "after": "170",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "为什么咸东西不能过久地放在钢精锅里呢？因为铝是一种十分活泼的金属，它能和空气中的氧作用，生成氧化铝，通常，钢精锅买来时是亮晃晃的，日子久了，就暗淡下来，好象蒙上一层灰尘，这表示钢精锅表面上生成的氧化铝薄膜在逐渐增长。完整的氧化铝膜是不透气的，它包裹在铝器表面上，可以防止铝和空气进一步接触和氧化。氧化铝比铝硬得多，所以这层薄膜好象装甲一样，非常耐磨。氧化铝薄膜碰到淡水是不起作用的，如果长时间与盐水接触，盐水就能侵蚀它，并使氧化铝分散溶解成胶体溶液。铝合金中所含的杂质也帮助盐水侵蚀与溶解。铝由于损失了保护膜，就容易损坏变质。",
+      "after": "为什么咸的东西不能过久地放在钢精锅里呢？因为铝是一种十分活泼的金属，它能和空气中的氧作用，生成氧化铝。通常，钢精锅买来时是亮晃晃的，日子久了，就暗淡下来，好象蒙上一层灰尘，这表示钢精锅表面上生成的氧化铝薄膜在逐渐增长。完整的氧化铝膜是不透气的，它包裹在铝器表面上，可以防止铝和空气进一步接触和氧化。氧化铝比铝硬得多，所以这层薄膜好象装甲一样，非常耐磨。氧化铝薄膜碰到淡水是不起作用的，如果长时间与盐水接触，盐水就能侵蚀它，并使氧化铝分散溶解成胶体溶液。铝合金中所含的杂质也帮助盐水侵蚀与溶解。铝由于损失了保护膜，就容易损坏变质。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/化学_1/085-p184-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/化学_1/085-p184-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed page 169; original scan shows 化学_1:084 then 化学_1:085."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Printed page 170; original scan shows 化学_1:085."
+    }
+  ],
+  "images": []
+}

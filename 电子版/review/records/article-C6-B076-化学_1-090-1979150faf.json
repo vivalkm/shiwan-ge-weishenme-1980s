@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B076-化学_1-090-1979150faf",
+  "kind": "article_transcription",
+  "article_id": "化学_1:090",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "1979150faf7d11fc768ba9fa9372e617283246a78068b34c9f0b7ecb011b687b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:04:46.490481+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "这是由于起了一场化学变化的结果，蓝黑墨水主要成分是鞣酸亚铁。鞣酸亚铁既不是蓝色的，也不是黑色的而是浅绿色。当然，这样的墨水写起字来很不明显，于是，人们又往蓝黑墨水里加了一种蓝色的有机染料。这样蓝黑墨水就呈蓝色了。",
+      "after": "这是由于起了一场化学变化的结果，蓝黑墨水的主要成分是鞣酸亚铁。鞣酸亚铁既不是蓝色的，也不是黑色的，而是浅绿色的。当然，这样的墨水写起字来很不明显，于是，人们又往蓝黑墨水里加了一种蓝色的有机染料。这样，蓝黑墨水就呈蓝色了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/化学_1/090-p194-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/化学_1/090-p194-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/化学_1/090-p195-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed page 180; original scan shows 化学_1:090. The candidates of a held source have not been changed."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed page 181; original scan shows 化学_1:090 then 化学_1:091."
+    }
+  ],
+  "images": []
+}
