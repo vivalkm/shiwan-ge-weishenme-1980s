@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B136-天文_1-015-3e8a33a6a3",
+  "kind": "article_transcription",
+  "article_id": "天文_1:015",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "3e8a33a6a31f14f8af6a18f1137d6722140ace745c708bcbcf81427cb80f0782",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么星图上方向和地图相反？",
+      "after": "为什么星图上的方向和地图相反？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "我们都见过地",
+      "after": "卞德培",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "图，也使用过地图。地图的方向，我们很熟悉，都是上北、下南、左西、右东外。把地图平摊在桌子上，它同实际生活中的方向完全一致。",
+      "after": "我们都见过地图，也使用过地图。地图的方向，我们很熟悉，都是上北、下南、左西、右东，没有一张地图是例外。把地图平摊在桌子上，它同实际生活中的方向完全一致。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/天文_1/015-p047-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/天文_1/015-p047-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed page 33; original scan shows 天文_1:014 then 天文_1:015."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed page 34; original scan shows 天文_1:015 then 天文_1:016."
+    }
+  ],
+  "images": []
+}

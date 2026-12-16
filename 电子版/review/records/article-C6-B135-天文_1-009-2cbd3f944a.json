@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B135-天文_1-009-2cbd3f944a",
+  "kind": "article_transcription",
+  "article_id": "天文_1:009",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2cbd3f944a4ce424c6fb09711355c3513c4be448fd2885831404337fbab69634",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "25",
+      "after": "24",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "人们发现光的速度最快，一秒钟可以走30万公里（精确数是299792.458公里），如果用“光秒”作单位，就比公里大30万倍，但这还是不方便。那么用“光分”、“光日”（就是以光在一分钟内、一日内所走过的路程作为计算距离的单位）不好吗？可以的，但还嫌太小。所以人们选中了“光年”。光在一年里差不多走10万亿公里，精确些讲是94605亿公里。现在，光年已经成为天文学中的基本单位，常用来计算天体的距离，如离开我们最近的恒星-比邻星是4.22光年；牛郎星离我们是16光年；织女星是26.3光年；银河系以外的星系，如我们肉眼可以看到的仙女座星云，离我们约220万光年；目前已观测到的离我们最远的天体是100亿光年以上。光年也可以用来计算天体的大小和范围，如银河系的直径是10万光年等。这些都是很难用公里来表示的。",
+      "after": "人们发现光的速度最快，一秒钟可以走30万公里（精确数是299792.458公里），如果用“光秒”作单位，就比公里大30万倍，但这还是不方便。那么用“光分”、“光日”（就是以光在一分钟内、一日内所走过的路程作为计算距离的单位）不好吗？可以的，但还嫌太小。所以人们选中了“光年”。光在一年里差不多走10万亿公里，精确些讲是94605亿公里。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "现在，光年已经成为天文学中的基本单位，常用来计算天体的距离，如离开我们最近的恒星——比邻星是4.22光年；牛郎星离我们是16光年；织女星是26.3光年；银河系以外的星系，如我们肉眼可以看到的仙女座星云，离我们约220万光年；目前已观测到的离我们最远的天体是100亿光年以上。光年也可以用来计算天体的大小和范围，如银河系的直径是10万光年等。这些都是很难用公里来表示的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig030",
+      "before": "",
+      "after": "assets/restored/天文_1/009-p038-ocr-30.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed page 23; original scan shows 天文_1:009."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed page 24; original scan shows 天文_1:009."
+    }
+  ],
+  "images": []
+}

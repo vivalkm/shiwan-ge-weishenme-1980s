@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B135-天文_1-008-fd1998c79d",
+  "kind": "article_transcription",
+  "article_id": "天文_1:008",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "fd1998c79d228f94e564157cd58186877c7d5d6574ef26d8e3ec7c4a4a1de57d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    35,
+    36
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么天空中星座位置随时变化？",
+      "after": "为什么天空中星座的位置随时变化？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "23",
+      "after": "22",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "晴朗无月的夜里，如果站在空旷的地方，你就会看见繁星点点，闪烁在深黑天空里。如果你不断地观看天象，就会发现星星从东方出来，慢慢地掠过天空，再落于西方，正和我们每天所看见的太阳的运行一样。这是由于地球围绕自己的轴由西向东旋转的缘故。",
+      "after": "晴朗无月的夜里，如果站在空旷的地方，你就会看见繁星点点，闪烁在深黑的天空里。如果你不断地观看天象，就会发现星星从东方出来，慢慢地掠过天空，再落于西方，正和我们每天所看见的太阳的运行一样。这是由于地球围绕自己的轴由西向东旋转的缘故。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig029",
+      "before": "",
+      "after": "assets/restored/天文_1/008-p035-ocr-29.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002",
+      "before": "天精座全女座我们除了看到星星围绕地球由东向西每天一周的运动之外，每一颗星从地平线下面升起的时间，每天比前一天约提早四分钟，因而一年内每夜同一时刻，比如说同样都是晚上8点钟，所看见的星并不相同，星座的位置在渐渐向西边移过去。例如我们所熟悉的猎户星座，12月初是在黄昏时从东方升起。过了3个月，黄昏时，猎户座已闪烁在南方的天空了。可是到了春季快结束时，它已经随着太阳同时西落了。",
+      "after": "我们除了看到星星围绕地球由东向西每天一周的运动之外，每一颗星从地平线下面升起的时间，每天比前一天约提早四分钟，因而一年内每夜同一时刻，比如说同样都是晚上8点钟，所看见的星并不相同，星座的位置在渐渐向西边移过去。例如我们所熟悉的猎户星座，12月初是在黄昏时从东方升起。过了3个月，黄昏时，猎户座已闪烁在南方的天空了。可是到了春季快结束时，它已经随着太阳同时西落了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Printed page 21; original scan shows 天文_1:007 then 天文_1:008."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Printed page 22; original scan shows 天文_1:008."
+    }
+  ],
+  "images": []
+}

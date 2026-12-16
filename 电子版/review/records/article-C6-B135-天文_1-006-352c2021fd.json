@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B135-天文_1-006-352c2021fd",
+  "kind": "article_transcription",
+  "article_id": "天文_1:006",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "352c2021fdd250ea900471ad89fbb4c601c426ebc537decf47bcfffe576db834",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    30,
+    31,
+    32
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "天上有多少堅屋？",
+      "after": "天上有多少星星？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "张翼铃",
+      "after": "张翼轸",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "其实，天上的星，眼睛能看见的，是可以数得清。",
+      "after": "其实，天上的星，眼睛能看见的，是可以数得清的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig023",
+      "before": "",
+      "after": "assets/restored/天文_1/006-p031-ocr-23.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig024",
+      "before": "",
+      "after": "assets/restored/天文_1/006-p031-ocr-24.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "如果我们用望远镜把自己眼睛武装起来，情况就大不相同了。哪怕只用一架最小的望远镜，也可以看到5万颗以上的星。而现代最大的天文望远镜，可以看到的星至少有10亿颗以上。其实天上星星的数目还远不止此。有些星球离开我们实在太远了，即便在最大的望远镜里也看不见它们踪影。一些遥远星系，在巨大的天文望远镜里，看起来只是一个模糊的光斑，然而其中却包藏了上千亿颗的星球。",
+      "after": "如果我们用望远镜把自己的眼睛武装起来，情况就大不相同了。哪怕只用一架最小的望远镜，也可以看到5万颗以上的星。而现代最大的天文望远镜，可以看到的星至少有10亿颗以上。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006a",
+      "before": "",
+      "after": "其实天上星星的数目还远不止此。有些星球离开我们实在太远了，即便在最大的望远镜里也看不见它们的踪影。一些遥远的星系，在巨大的天文望远镜里，看起来只是一个模糊的光斑，然而其中却包藏了上千亿颗的星球。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "宇宙是无穷无尽的。现代天文学家所能看到的，只不过是宇宙的一小部分。宇宙中究竟有多少个巨大的星系？宇宙中还存在人们尚未发现的天体和天体系统吗？直到今天，还是摆在天文学家面前一个未曾揭开的谜。（张翼轸）",
+      "after": "宇宙是无穷无尽的。现代天文学家所能看到的，只不过是宇宙的一小部分。宇宙中究竟有多少个巨大的星系？宇宙中还存在人们尚未发现的天体和天体系统吗？直到今天，还是摆在天文学家面前一个未曾揭开的谜。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed page 16; original scan shows 天文_1:005 then 天文_1:006."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Printed page 17; original scan shows 天文_1:006."
+    },
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed page 18; original scan shows 天文_1:006 then 天文_1:007."
+    }
+  ],
+  "images": []
+}

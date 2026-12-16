@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B136-天文_1-011-9c4313b013",
+  "kind": "article_transcription",
+  "article_id": "天文_1:011",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9c4313b0137b465ad441611519bd8849cbf19672412e3594fda68d7452daf742",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    40,
+    41
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么字宙中的星球大都是圆形的？",
+      "after": "为什么宇宙中的星球大都是圆形的？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "陈祥",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p007",
+      "before": "行星自己是不会发光发热的，它不是处在气体状态的星体，而是坚硬的固体球。不过它在刚刚形成的时候，也是炽热的熔化物质。由于它有自转，就把它的形状变为球形或扁球形了。这样形成球形，在力学上叫做“旋转球体”或“旋转椭球体”。",
+      "after": "行星自己是不会发光发热的，它不是处在气体状态的星体，而是坚硬的固体球。不过它在刚刚形成的时候，也是炽热的熔化物质。由于它有自转，就把它的形状变为球形或扁球形了。这样形成的球形，在力学上叫做“旋转球体”或“旋转椭球体”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p010",
+      "before": "有人也许要问，恒星既然有自转，它的气体不会给转得散开吗？不会的，因为恒星有强大吸引力，足以把它的气体控制住，结果，还是和恒星一起旋转成为圆形状。",
+      "after": "有人也许要问，恒星既然有自转，它的气体不会给转得散开吗？不会的，因为恒星有强大吸引力，足以把它的气体控制住，结果，还是和恒星一起旋转成为圆的形状。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Printed page 26; original scan shows 天文_1:010 then 天文_1:011."
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed page 27; original scan shows 天文_1:011 then 天文_1:012."
+    }
+  ],
+  "images": []
+}

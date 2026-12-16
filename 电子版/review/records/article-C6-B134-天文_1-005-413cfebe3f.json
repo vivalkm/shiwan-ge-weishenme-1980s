@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B134-天文_1-005-413cfebe3f",
+  "kind": "article_transcription",
+  "article_id": "天文_1:005",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "413cfebe3f7884557bd8ead1900d474f7461ca9966e65765a90efc535ed2c8e0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "宇宙到底有多火？",
+      "after": "宇宙到底有多大？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "张翼轸",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p004",
+      "before": "也许你认为，不会有比银河系更大了吧！其实不然天文学家用巨大的望远镜，已经发现10亿多个和银河系类似的恒星系统，名叫“河外星系”，而且还有更多更遥远的河外星系没有发现哩！所有这些星系，都是在一个更加巨大的集团—“总星系”里面。",
+      "after": "也许你认为，不会有比银河系更大了吧！其实不然，天文学家用巨大的望远镜，已经发现10亿多个和银河系类似的恒星系统，名叫“河外星系”，而且还有更多更遥远的河外星系没有发现哩！所有这些星系，都是在一个更加巨大的集团——“总星系”里面。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig022",
+      "before": "",
+      "after": "assets/restored/天文_1/005-p030-ocr-22.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed page 15; original scan shows 天文_1:005."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed page 16; original scan shows 天文_1:005 then 天文_1:006."
+    }
+  ],
+  "images": []
+}

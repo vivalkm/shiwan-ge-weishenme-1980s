@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B135-天文_1-010-303d074df9",
+  "kind": "article_transcription",
+  "article_id": "天文_1:010",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "303d074df9fde300c7a9d5fe3e975fc09ed9a997d1d6adfdbb249c975683abf4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:00:19.130390+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "為什么星星会貶眼？",
+      "after": "为什么星星会眨眼？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "夏天黄昏，大家都喜欢到院子里或露天乘凉，那时候繁星满天，抬头望望夜空，星星都在眨眼哩。其实，星星根本没有眼睛，它们哪里会眨眼呢？那么大概是我们自己眨了眼，错把星星当成在眨眼了？不是，因为即使你瞪着眼睛瞧，仍然会发现星星的光亮忽闪忽闪地动。这是什么缘故这是大气在变戏法。",
+      "after": "夏天黄昏，大家都喜欢到院子里或露天乘凉，那时候繁星满天，抬头望望夜空，星星都在眨眼哩。其实，星星根本没有眼睛，它们哪里会眨眼呢？那么大概是我们自己眨了眼，错把星星当成在眨眼了？不是，因为即使你瞪着眼睛瞧，仍然会发现星星的光亮忽闪忽闪地动。这是什么缘故呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig031",
+      "before": "",
+      "after": "assets/restored/天文_1/010-p039-ocr-31.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "这是大气在变戏法。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "我们知道，大气不是静止不动的，热空气上升，冷空气降下来，还有风在吹来吹去，如果能够给空气的分子着上一些颜色，保险你能看到它们上下翻腾：五彩缤星光在来到我们的眼睛以前必须经过地球的好几层大气，大气既是动荡不定，各层大气温度密度又各不相同，这样一来，光线折射程度也各不相同。星光来到这里时，就会经过许多次的折射，时而会聚，时而又分散。正是这层动荡不定的大气，挡在我们面前，使得我们在看星星的时候，总觉得星星在晃动，就象眨着眼。",
+      "after": "我们知道，大气不是静止不动的，热空气上升，冷空气降下来，还有风在吹来吹去，如果能够给空气的分子着上一些颜色，保险你能看到它们上下翻腾，五彩缤纷。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "星光在来到我们的眼睛以前，必须经过地球的好几层大气，大气既是动荡不定，各层大气的温度、密度又各不相同，这样一来，光线折射程度也各不相同。星光来到这里时，就会经过许多次的折射，时而会聚，时而又分散。正是这层动荡不定的大气，挡在我们面前，使得我们在看星星的时候，总觉得星星在晃动，就象眨着眼。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig032",
+      "before": "",
+      "after": "assets/restored/天文_1/010-p039-ocr-32.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed page 25; original scan shows 天文_1:010."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Printed page 26; original scan shows 天文_1:010 then 天文_1:011."
+    }
+  ],
+  "images": []
+}
