@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B101-化学_2-080-d920446938",
+  "kind": "article_transcription",
+  "article_id": "化学_2:080",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d920446938b57ed8f95142232208fe0355a6e5b0a6b8427be6ef6bf1af085079",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:33:19.882604+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "和化学纤维等绕额？",
+      "after": "为什么合成洗涤剂比较适宜于洗羊毛、丝绸和化学纤维等织物？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "方晨风",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "肥皂在软水中去污本领很强，但在硬水中（含有钙和镁等硬性盐类的水）却发挥不出作用。因为肥皂与硬水中钙和镁的盐发生了化学作用，会产生一种不容易洗掉的沉淀。水的硬度越高，产生沉淀也越多，这种沉淀不但要浪费肥皂，而且它沉积在织物上，会使织物失去光泽，产生斑点，甚至使羊毛、丝绸等织物的牢度大大降低。",
+      "after": "肥皂在软水中去污本领很强，但在硬水中（含有钙和镁等硬性盐类的水）却发挥不出作用。因为肥皂与硬水中钙和镁的盐发生了化学作用，会产生一种不容易洗掉的沉淀。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "水的硬度越高，产生的沉淀也越多，这种沉淀不但要浪费肥皂，而且它沉积在织物上，会使织物失去光泽，产生斑点，甚至使羊毛、丝绸等织物的牢度大大降低。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Printed page 157; original scan shows 化学_2:079 then 化学_2:080."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed page 158; original scan shows 化学_2:080 then 化学_2:081."
+    }
+  ],
+  "images": []
+}

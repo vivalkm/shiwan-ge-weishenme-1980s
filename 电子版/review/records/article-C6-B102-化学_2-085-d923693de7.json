@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B102-化学_2-085-d923693de7",
+  "kind": "article_transcription",
+  "article_id": "化学_2:085",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d923693de7651976fe2152a863c1a105bb712985a3e10903ccdd986d6ac016b8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:33:19.882604+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶树滋",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/化学_2/085-p181-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Printed page 167; original scan shows 化学_2:084 then 化学_2:085."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Printed page 168; original scan shows 化学_2:085 then 化学_2:086."
+    }
+  ],
+  "images": []
+}

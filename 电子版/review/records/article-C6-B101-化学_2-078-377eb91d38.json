@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B101-化学_2-078-377eb91d38",
+  "kind": "article_transcription",
+  "article_id": "化学_2:078",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "377eb91d38272be601cf66582be84c579f1a803eaf368c5095103a2d34a6bfd4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:33:19.882604+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "方晨风",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "荧光增白剂是一种对纺织品有增白效应的物质。平时我们所见到的白色纺织品，颜色虽然很白，但严格地说，它们反射白光的能力不会达到100%。不论天然的还是人工的白色物体，对太阳光中紫色至青色波段或多或少总要吸收一些，因此看上去就显得有些发黄，而荧光增白剂对可见光线是不吸收的，当它们吸收了太阳光中紫外线后，能在紫色至蓝绿色之间发生荧光；使白色纺织品看上去更白，其他颜色的纺织品看上去也显得更鲜艳了。所以现在肥皂和洗衣粉中都加有一定量的荧光增白剂就是这个道理。",
+      "after": "荧光增白剂是一种对纺织品有增白效应的物质。平时我们所见到的白色纺织品，颜色虽然很白，但严格地说，它们反射白光的能力不会达到100%。不论天然的还是人工的白色物体，对太阳光中紫色至青色波段或多或少总要吸收一些，因此看上去就显得有些发黄，而荧光增白剂对可见光线是不吸收的，当它们吸收了太阳光中紫外线后，能在紫色至蓝绿色之间发生荧光；使白色纺织品看上去更白，其他颜色的纺织品看上去也显得更鲜艳了。所以现在的肥皂和洗衣粉中都加有一定量的荧光增白剂就是这个道理。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_2/078-p168-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002",
+      "before": "荧光增白剂能使衣服增白，漂白粉也能使衣服变白，这两种东西作用是不是一样呢？",
+      "after": "荧光增白剂能使衣服增白，漂白粉也能使衣服变白，这两种东西的作用是不是一样呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed page 154; original scan shows 化学_2:077 then 化学_2:078."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed page 155; original scan shows 化学_2:078 then 化学_2:079."
+    }
+  ],
+  "images": []
+}
