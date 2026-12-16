@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B035-动物_2-027-a7e402d429",
+  "kind": "article_transcription",
+  "article_id": "动物_2:027",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "a7e402d429ba1ecd894ec9187155145f72f8e999ca5e61448a69888b90c959b7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:32:45.636Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/027-boy-and-gecko.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p004",
+      "before": "不过，壁虎从吞食害虫这一点来说，对人确实是有益的，应该保护它不要任意杀害。壁虎尾巴很容易断，捕捉的时候，只要一碰着它，尾巴就会断掉，壁虎也就逃跑了。这种现象叫自割，因为断掉的尾巴里有很多神经，尾巴离开身体后，神经并没有马上失去作用，所以还能摆动，但它没有定向活动的能力，因此是不会钻到人耳朵里去。",
+      "after": "不过，壁虎从吞食害虫这一点来说，对人确实是有益的，应该保护它，不要任意杀害。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p004b",
+      "before": "",
+      "after": "壁虎尾巴很容易断，捕捉的时候，只要一碰着它，尾巴就会断掉，壁虎也就逃跑了。这种现象叫自割。因为断掉的尾巴里有很多神经，尾巴离开身体后，神经并没有马上失去作用，所以还能摆动，但它没有定向活动的能力，因此是不会钻到人耳朵里去的。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "026 ends; 027 starts."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "027 closes; 028 starts with the lizard illustration."
+    }
+  ],
+  "images": []
+}

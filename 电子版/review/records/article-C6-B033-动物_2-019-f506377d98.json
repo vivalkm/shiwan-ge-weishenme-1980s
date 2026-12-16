@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B033-动物_2-019-f506377d98",
+  "kind": "article_transcription",
+  "article_id": "动物_2:019",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "f506377d986632f5af5d02dcc8a9964597997b636a59e007f7236611f78b0f9e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:32:45.636Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    49,
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么打蛇要打“七寸？",
+      "after": "为什么打蛇要打“七寸”？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "伍律",
+      "after": "劳伯勋",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "37",
+      "after": "36",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "p001",
+      "before": "打蛇要命中要害。俗语说“打蛇打七寸”，然而也有人说“打蛇打三寸”哟。尽管说法不同，但这里却有一个共同点—-打蛇的致命部位。",
+      "after": "打蛇要命中要害。俗语说“打蛇打七寸”，然而也有人说“打蛇打三寸”的。尽管说法不同，但这里却有一个共同点——打蛇的致命部位。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "当动物的脊椎骨受重伤时，为脊椎骨所保护的脊髓也就会遭受严重的伤害，神经中枢和身体的其他部分通道就被阻断。伤害越近头部影响也就越大。要是你打在它尾巴上，对它生命就无影响。",
+      "after": "当动物的脊椎骨受重伤时，为脊椎骨所保护的脊髓也就会遭受严重的伤害，神经中枢和身体的其他部分的通道就被阻断。伤害越近头部，影响也就越大。要是你打在它的尾巴上，对它的生命就无影响。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/动物_2/019-boy-and-snake.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "或许有人会问：“那就干脆说“打脊椎骨’得啦！”",
+      "after": "或许有人会问：“那就干脆说‘打脊椎骨’得啦！”为什么要有“三寸”、“七寸”的说法？原来“三寸”处的脊椎骨被打伤或打断，它就无法抬起头来咬你了；而“七寸”却是它心脏所在，一受到致命重伤，自然即死无疑。当然，这“三寸”、“七寸”也并不是每条蛇都一样的，因蛇的种类、大小不同而有所差异。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/动物_2/019-snake-anatomy.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p006",
+      "before": "蛇类中确实有不少毒蛇，著名有五步蛇蝮蛇、眼镜蛇、银环蛇等等，被咬后，足以使人致命。可是有些蛇类，如火赤链、乌风蛇、黑眉锦蛇等，它们不仅无害，还能帮人捕鼠，为我们除害呢！",
+      "after": "蛇类中确实有不少毒蛇，著名的有五步蛇、蝮蛇、眼镜蛇、银环蛇等等，被咬后，足以使人致命。可是有些蛇类，如火赤链、乌风蛇、黑眉锦蛇等，它们不仅无害，还能帮人捕鼠，为我们除害呢！",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "为什么要有“三寸”、“七寸”的说法？原来“三寸”处的脊椎骨被打伤或打断，它就无法抬起头来咬你了；而“七寸”却是它心脏所在，一受到致命重伤，自然即死无疑。当然，这“三寸”、“七寸”也并不是每条蛇都一样的，因蛇的种类、大小不同而有所差异。",
+      "after": "",
+      "why": "Merged printed paragraph continuation without removing its prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "018 ends and 019 begins under its own heading."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Only 019 through the author's printed credit."
+    }
+  ],
+  "images": []
+}
