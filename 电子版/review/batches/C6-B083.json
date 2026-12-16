@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B083",
-  "status": "pending",
+  "status": "blocked",
   "volume_id": "化学_1",
   "article_ids": [
     "化学_1:124",
@@ -42,6 +42,52 @@
   ],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 化学_1:124 against the original scans starting on PDF 260."
+  "changed_files": [
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B083-footers.svg",
+    "review/records/mapping-C6-B083.json",
+    "review/whole-pages/化学_1-0261.json",
+    "review/whole-pages/化学_1-0262.json",
+    "review/whole-pages/化学_1-0263.json",
+    "review/whole-pages/化学_1-0264.json",
+    "review/whole-pages/化学_1-0265.json",
+    "review/whole-pages/化学_1-0266.json",
+    "review/whole-pages/化学_1-0267.json",
+    "review/whole-pages/化学_1-0268.json",
+    "review/whole-pages/化学_1-0269.json",
+    "review/whole-pages/化学_1-0270.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B084.",
+  "sealed_articles": {},
+  "record_ids": [
+    "mapping-C6-B083"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:124": "a1810f466b7e5c442ecbb817d1f9b3ad4b62bdd9b0baf2b71b757b82bd429129",
+    "化学_1:125": "e75275fd01427192b37ad39321229a1c014e827261fef0ec992b46fee5737c47",
+    "化学_1:126": "251ff1c86206350010956d6c78ed518530209a66ecf7e23bd6d4115a09be9f23",
+    "化学_1:127": "c548bfd3e55fdb41dc15c112b937dfe7efc8a5387cf2d9d040b133ce9980e469",
+    "化学_1:128": "08c77bc51238d61a375538b380334704c67897d10e99a651f3f48d195f4e74da"
+  },
+  "reviewed_pdf_pages": [
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270
+  ],
+  "finished_at": "2026-12-16T06:13:59.786589+00:00",
+  "updated_at": "2026-12-16T06:13:59.786589+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "124–128: archived hazardous accumulator, reactive element, ignition or pyrotechnic processes left unchanged when not safely rechecked. No figures or instructions were reconstructed.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
 }

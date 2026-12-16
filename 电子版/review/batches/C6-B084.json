@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B084",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:129",
+    "化学_1:130",
+    "化学_1:131",
+    "化学_1:132",
+    "化学_1:133"
+  ],
+  "pdf_pages": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:129": "7a6627329b30480f3e23e95d2096fac9759722c9663ea991528d85d7de5c9fac",
+    "化学_1:130": "d590e72fc7bd87ee1152b22470d1e7c8dda4cba60c96b0ae919a475e17fa1e22",
+    "化学_1:131": "73e54df47c377f33478dd93f082936609a1bc6f08f33a0c1dfbb1efe93e0a1fe",
+    "化学_1:132": "7e2e8f195f8856c55b3b2b67faeac9f411a2d77c06e8ffc2d0531bde20dc7d0d",
+    "化学_1:133": "ebcac7f6344c8b90eb411695ea8931ed8f5a9aefdc9cf93eda371deaa65ccf81"
+  },
+  "created_at": "2026-12-16T06:13:59.786589+00:00",
+  "completed": [],
+  "remaining": [
+    "化学_1:129",
+    "化学_1:130",
+    "化学_1:131",
+    "化学_1:132",
+    "化学_1:133"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B084-footers.svg",
+    "review/records/mapping-C6-B084.json",
+    "review/whole-pages/化学_1-0270.json",
+    "review/whole-pages/化学_1-0271.json",
+    "review/whole-pages/化学_1-0272.json",
+    "review/whole-pages/化学_1-0273.json",
+    "review/whole-pages/化学_1-0274.json",
+    "review/whole-pages/化学_1-0275.json",
+    "review/whole-pages/化学_1-0276.json",
+    "review/whole-pages/化学_1-0277.json",
+    "review/whole-pages/化学_1-0278.json",
+    "review/whole-pages/化学_1-0280.json",
+    "review/whole-pages/化学_1-0281.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B085.",
+  "sealed_articles": {},
+  "record_ids": [
+    "mapping-C6-B084"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:129": "7a6627329b30480f3e23e95d2096fac9759722c9663ea991528d85d7de5c9fac",
+    "化学_1:130": "d590e72fc7bd87ee1152b22470d1e7c8dda4cba60c96b0ae919a475e17fa1e22",
+    "化学_1:131": "73e54df47c377f33478dd93f082936609a1bc6f08f33a0c1dfbb1efe93e0a1fe",
+    "化学_1:132": "7e2e8f195f8856c55b3b2b67faeac9f411a2d77c06e8ffc2d0531bde20dc7d0d",
+    "化学_1:133": "ebcac7f6344c8b90eb411695ea8931ed8f5a9aefdc9cf93eda371deaa65ccf81"
+  },
+  "reviewed_pdf_pages": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281
+  ],
+  "finished_at": "2026-12-16T06:13:59.786589+00:00",
+  "updated_at": "2026-12-16T06:13:59.786589+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "129–133: pyrotechnic, obsolete medical or self-exposure passages left unchanged and unverified. PDF 279 starts 133 only despite the held legacy 132 range.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}
