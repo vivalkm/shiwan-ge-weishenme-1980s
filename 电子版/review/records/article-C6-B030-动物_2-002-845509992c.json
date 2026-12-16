@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B030-动物_2-002-845509992c",
+  "kind": "article_transcription",
+  "article_id": "动物_2:002",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "845509992c2e1d4bcea8dfc3e10fa2bfb59b837eebbbfbaf3a28a261731d8b2e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:25:54.905Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "黄正一",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "提起青蛙、癞蛤蟆，人们都知道它们是两栖动物。其实，属于这一类的动物还有很多，全世界大约有3000种，我国有210种左右。它们不仅广布于田野、森林和荒漠，有的还能生活在几千米高山顶上，有些甚至能利用趾端吸盘吸附在瀑布急流的岩石上或树上。",
+      "after": "提起青蛙、癞蛤蟆，人们都知道它们是两栖动物。其实，属于这一类的动物还有很多，全世界大约有3000种，我国有210种左右。它们不仅广布于田野、森林和荒漠，有的还能生活在几千米的高山顶上，有些甚至能利用趾端吸盘吸附在瀑布急流的岩石上或树上。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "尽管两栖动物的种类如此繁多，分布那么宽广，然而在海洋里却很难找到它们。",
+      "after": "尽管两栖动物的种类如此繁多，分布那么宽广，然而，在海洋里却很难找到它们。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/002-osmosis-diagram.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p007",
+      "before": "而现代两栖动物的身体，被覆着裸露的皮肤，体内的液体和血液里的盐分，比起海水里所含盐的浓度要低得多，如果两栖动物一旦进入高浓度的海水里，体内就会失去大量的水分，造成死亡。科学家们经过不断研究，才知道两栖动物不管成体或幼体，一般在含有10%盐分的水域里，就无法长期生存；在含盐浓度超过10%的水体中，两栖动物很快就会死去。现在海水的含盐浓度一般都达到20%以上，高的达42%0。因此，绝大多数的两栖动物是不能远涉海洋，甚至狭窄的海湾也难以跨越，更是无法栖居海洋。",
+      "after": "而现代两栖动物的身体，被覆着裸露的皮肤，体内的液体和血液里的盐分，比起海水里所含盐的浓度要低得多，如果两栖动物一旦进入高浓度的海水里，体内就会失去大量的水分，造成死亡。科学家们经过不断的研究，才知道两栖动物不管成体或幼体，一般在含有10‰盐分的水域里，就无法长期生存；在含盐浓度超过10‰的水体中，两栖动物很快就会死去。现在海水的含盐浓度一般都达到20‰以上，高的达42‰。因此，绝大多数的两栖动物是不能远涉海洋，甚至狭窄的海湾也难以跨越，更是无法栖居海洋。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Only 002, including the labeled membrane diagram."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "002 ends, and 003 begins. The scan prints all listed salinities with per-mille symbols."
+    }
+  ],
+  "images": []
+}

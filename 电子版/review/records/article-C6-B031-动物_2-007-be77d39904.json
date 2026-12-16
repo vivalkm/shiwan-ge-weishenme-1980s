@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B031-动物_2-007-be77d39904",
+  "kind": "article_transcription",
+  "article_id": "动物_2:007",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "be77d399044e11850668130df28b3b5e4f6a6f4565fd6c84de8908824e9915c2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:25:54.905Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    26,
+    27
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "青蛙是怎样捕捉害虫？",
+      "after": "青蛙是怎样捕捉害虫的？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "黄祝坚",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_2/007-tongue-stages.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p004",
+      "before": "另一种取食方式是翻舌取食。青蛙舌头和人类的舌头不同，人类的舌头后端固定，前端可以自由活动，而青蛙的舌头前端固定不动，后端能够自由翻转。所以当昆虫飞临青蛙头部前方的时候，它能迅速地把舌头翻出，靠舌头上分泌出来的粘液，把虫子粘住，舌头返回口腔，把食物送入口中。用这两种方法相互配合，随机应变，就这样，每天捕食蝼蛄、金花虫、螟虫等农业害虫。青蛙不愧为灭虫能手！",
+      "after": "另一种取食方式是翻舌取食。青蛙的舌头和人类的舌头不同，人类的舌头后端固定，前端可以自由活动，而青蛙的舌头前端固定不动，后端能够自由翻转。所以当昆虫飞临青蛙头部前方的时候，它能迅速地把舌头翻出，靠舌头上分泌出来的粘液，把虫子粘住，舌头返回口腔，把食物送入口中。用这两种方法相互配合，随机应变，就这样，每天捕食蝼蛄、金花虫、螟虫等农业害虫。青蛙不愧为灭虫能手！",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/007-frog-jump.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "006 closes; 007 opens below with a tongue movement sequence."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "007 closes; 008 begins and is continued on the next page."
+    }
+  ],
+  "images": []
+}

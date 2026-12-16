@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B031-动物_2-006-dbd01f4958",
+  "kind": "article_transcription",
+  "article_id": "动物_2:006",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "dbd01f495828fd4f03a67b276a096662b2668cc47fe899375844bbd572661943",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:25:54.905Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    24,
+    25,
+    26
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么要保护肯？",
+      "after": "为什么要保护青蛙？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "童致校",
+      "after": "叶永烈",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p003",
+      "before": "为什么说这“小逗点”是有益的动物呢？原来，那胶粒是青蛙的卵块，这“小逗点”便是青蛙幼子蝌蚪。蝌蚪逐渐长大，尾巴萎缩，长出四条腿，便变成青蛙。青蛙是捕捉害虫的能手，蝌蚪也有保护庄稼的本领。",
+      "after": "为什么说这“小逗点”是有益的动物呢？原来，那胶粒是青蛙的卵块，这“小逗点”便是青蛙的幼子——蝌蚪。蝌蚪逐渐长大，尾巴萎缩，长出四条腿，便变成青蛙。青蛙是捕捉害虫的能手，蝌蚪也有保护庄稼的本领。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/006-tadpoles.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p005",
+      "before": "“小逗点”长大变成青蛙，捕虫的本领就更大了。我国科学工作者曾剖开一些青蛙的胃，发现胃里有水稻螟虫、蝗虫、蚊子、苍蝇、蜗牛等。这些家伙，都是人类和庄稼死对头，却成了青蛙的“家常便饭”。",
+      "after": "“小逗点”长大变成青蛙，捕虫的本领就更大了。我国科学工作者曾剖开一些青蛙的胃，发现胃里有水稻螟虫、蝗虫、蚊子、苍蝇、蜗牛等。这些家伙，都是人类和庄稼的死对头，却成了青蛙的“家常便饭”。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/006-frogs-and-prey.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "005 closes; 006 starts below."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "006 continues with tadpole, frog, and prey illustrations."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "006 closes; 007 opens below with a tongue movement sequence."
+    }
+  ],
+  "images": []
+}

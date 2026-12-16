@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B031-动物_2-010-665d1ac952",
+  "kind": "article_transcription",
+  "article_id": "动物_2:010",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "665d1ac95248189125660d075fecbf55c926059466aaf3f5af47710daa5c4dec",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:25:54.905Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    30,
+    31
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "18",
+      "after": "17",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "p003",
+      "before": "峨眉树蛙生活在海拔900～2000米左右山区，4～5月间是它们的生殖季节。这时候，它们常在雨后傍晚爬上水坑旁边灌木、屋顶或树上，选择一根垂向水边的枝条进行交配产卵。雌蛙产卵时，先排出液体，再用后肢相互搅拌成泡沫状，雄蛙排精液，反复多次，达？～3小时。雌蛙产卵完毕雄蛙即离开雌蛙，雌蛙后肢伸向两侧，把附近叶片卷起，一片或几片翠绿树叶，包裹着一团奶油状乳白色卵泡。等到蛙卵发育变成蝌蚪的时候，由于雨水冲刷，或者卵膜本身的液化，使蝌蚪掉落到水中，这就是峨眉树蛙传种接代的主要方式。",
+      "after": "峨眉树蛙生活在海拔900～2000米左右山区，4～5月间是它们的生殖季节。这时候，它们常在雨后的傍晚，爬上水坑旁边的灌木、屋顶或树上，选择一根垂向水边的枝条进行交配产卵。雌蛙产卵时，先排出液体，再用后肢相互搅拌成泡沫状，雄蛙排精液，反复多次，达2～3小时。雌蛙产卵完毕，雄蛙即离开雌蛙，雌蛙后肢伸向两侧，把附近叶片卷起，一片或几片翠绿的树叶，包裹着一团奶油状的乳白色卵泡。等到蛙卵发育变成蝌蚪的时候，由于雨水的冲刷，或者卵膜本身的液化，使蝌蚪掉落到水中，这就是峨眉树蛙传种接代的主要方式。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_2/010-tree-frog.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "009 ends; 010 starts below."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Only 010, with a tree-frog figure and closing credit."
+    }
+  ],
+  "images": []
+}
