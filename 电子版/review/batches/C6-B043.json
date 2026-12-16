@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C6-B043",
+  "status": "blocked",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:066",
+    "动物_2:067",
+    "动物_2:068",
+    "动物_2:069",
+    "动物_2:070"
+  ],
+  "pdf_pages": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:066": "a231f0b79288e47e24852163af04da8ff273b7b705ca8c13b642f6912dc0dbe8",
+    "动物_2:067": "022c8d745f6db416ff7049726dadda2bb3705e91de604f2e1bf41c47e6507ca2",
+    "动物_2:068": "afa839287b951823e9cca2939e5cda3df388ed9e6ed021cf243911c294aafb20",
+    "动物_2:069": "30b8e53e6c61da78dfc1ad2482e284e495265b1fb18bf6f11d77085b43f50aba",
+    "动物_2:070": "aab435d4184def496b9aee2692d8eea17184dba938853a009f31a5b99b28bfe4"
+  },
+  "created_at": "2026-12-16T04:46:54.561Z",
+  "completed": [],
+  "remaining": [
+    "动物_2:066",
+    "动物_2:067",
+    "动物_2:068",
+    "动物_2:069",
+    "动物_2:070"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [],
+  "next_action": "Await user decision on two independent scanned articles folded into neighboring entries. Read neighboring batch decisions; continue unaffected batches.",
+  "observations": [
+    "Original scans show a separate heading on PDF 125 (printed 111) for 鸡蛋的两头为什么一头大一头小？ and a separate heading on PDF 132 (printed 118) for 如何辨认小鸡雌雄？. No new IDs or source changes were made in this batch.",
+    "Two legacy suggestions, 医学_2:057 and 物理_2:074, currently address printed page 113 and name the old combined heading. Editorial review of their intended destination is pending any split."
+  ]
+}

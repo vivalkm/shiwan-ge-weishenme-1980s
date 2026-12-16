@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B042-动物_2-063-7995c6f7f2",
+  "kind": "article_transcription",
+  "article_id": "动物_2:063",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "7995c6f7f2e8e21fbdd04d78bf3c53038957de4f4497bf91e3babaaa64e2315a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:50:40.743Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘浦山",
+      "after": "劳伯勋",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "source.printed_start",
+      "before": "105",
+      "after": "106",
+      "why": "Checked exact heading on PDF 120; no existing links target old or new start."
+    },
+    {
+      "target": "p001",
+      "before": "对于鸡来说，稻谷和麦粒等，真可算是“山珍海味”了。然而，你尽管用这些食物去喂养，它们仍然会东啄西挖，寻找小石子、砂粒或煤球灰吃。",
+      "after": "对于鸡来说，稻谷和麦粒等，真可算是“山珍海味”的了。然而，你尽管用这些食物去喂养，它们仍然会东啄西挖，寻找小石子、砂粒或煤球灰吃。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_2/063-p120-3.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "大家知道，我们人或猫狗等动物，食物被胃消化之前总是要用牙齿先把它嚼碎。可是，鸡和别的鸟类一样，是没有牙齿的。这就得靠其他东西帮助磨碎一下，小石子就起着这样的作用。",
+      "after": "大家知道，我们人或猫狗等动物，食物被胃消化之前，总是要用牙齿先把它嚼碎。可是，鸡和别的鸟类一样，是没有牙齿的。这就得靠其他东西帮助磨碎一下，小石子就起着这样的作用。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/063-p120-4.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p005",
+      "before": "当食物进入鸡肫之后，它们就和小石子混和在一起。鸡肫是只用厚厚肌肉组成的袋子。在鸡肫极力蠕动下，挤啊，磨呀，砂石的棱角摩擦着食物，过一会儿，食物很快被磨成碎糊了1何况，食物在进入鸡肫之前，已经在嗉囊（食道膨大部分）和腺胃（鸡肫前面的一个胃）储存过一段时间，受到种种消化液的作用，初步“加工”成比较碎软而成浆糊状食物了。",
+      "after": "当食物进入鸡肫之后，它们就和小石子混和在一起。鸡肫是只用厚厚的肌肉组成的袋子。在鸡肫的极力蠕动下，挤啊，磨呀，砂石的棱角摩擦着食物，过一会儿，食物很快被磨成碎糊了！",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p0056",
+      "before": "",
+      "after": "何况，食物在进入鸡肫之前，已经在嗉囊（食道的膨大部分）和腺胃（鸡肫前面的一个胃）储存过一段时间，受到种种消化液的作用，初步“加工”成比较碎软而成浆糊状的食物了。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "动物中，不仅鸡有吃小石子习性，鸽子和其他鸟类也有这种怪“脾气”。",
+      "after": "动物中，不仅鸡有吃小石子的习性，鸽子和其他鸟类也有这种怪“脾气”。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed page 106; original scan shows 动物_2:063."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed page 107; original scan shows 动物_2:063 then 动物_2:064."
+    }
+  ],
+  "images": []
+}

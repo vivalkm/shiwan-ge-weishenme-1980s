@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B042-动物_2-065-57ffc44fff",
+  "kind": "article_transcription",
+  "article_id": "动物_2:065",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "57ffc44fff11cc1988c4c673db2576003b0a07e9a61b02aefd5c4151985cc423",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:50:40.743Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    122,
+    123
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么红“脸”母鸿会生盛？",
+      "after": "为什么红“脸”母鸡会生蛋？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "清五光",
+      "after": "谢善勤",
+      "why": "Checked printed heading or closing credit."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Printed page 108; original scan shows 动物_2:064 then 动物_2:065."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed page 109; original scan shows 动物_2:065 then 动物_2:066."
+    }
+  ],
+  "images": []
+}

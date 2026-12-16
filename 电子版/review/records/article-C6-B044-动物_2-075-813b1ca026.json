@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B044-动物_2-075-813b1ca026",
+  "kind": "article_transcription",
+  "article_id": "动物_2:075",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "813b1ca0263505c3bc06bdea719793ed617b0d54e416054cec4baef1273da497",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:50:40.743Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    139,
+    140
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "猫胡子有什么用？",
+      "after": "猫的胡子有什么用？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "刘浦山",
+      "after": "劳伯勋",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "晚上，人们已经入睡了，可是猫却忙碌起来了。它爬上，跳下，追东，奔西…看它那股紧张而又灵活的捕鼠姿态，准会使你相信它能捕到不少老鼠。",
+      "after": "晚上，人们已经入睡了，可是猫却忙碌起来了。它爬上，跳下，追东，奔西……看它那股紧张而又灵活的捕鼠姿态，准会使你相信它能捕到不少老鼠。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "原来这些又细又软的眉毛，却是一支支小杠杆。当苍蝇一落到上面时，就把那些杠杆掀动了起来，这一来，杠杆基部“驻防”的“侦察兵”-—触觉感受器就将这“紧急情报”，以闪电般的速度，通过层层复杂神经网，上报“司令部”—神经中枢，于是手就会去赶掉苍蝇，这是由于司令部发布了命令的缘故。",
+      "after": "原来这些又细又软的眉毛，却是一支支小杠杆。当苍蝇一落到上面时，就把那些杠杆掀动了起来，这一来，杠杆基部“驻防”的“侦察兵”——触觉感受器，就将这“紧急情报”，以闪电般的速度，通过层层复杂的神经网，上报“司令部”——神经中枢，于是，手就会去赶掉苍蝇，这是由于司令部发布了命令的缘故。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/075-p140-4.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p005",
+      "before": "猫胡子的作用和人的眉毛有点相似。在黑暗的夜里，当它要跑过壁洞之前，如果胡子触到了洞口的边缘，这就是告诉它——洞小了些，洞内无法快跑或是极难通过；要是胡子没有触到洞口的边缘，它就知道这是一个宽畅的大洞。原来猫胡子两边顶端之间的距离和猫身体的阔狭相等，这可成了它一柄活“卡尺”呢！（劳伯勋）",
+      "after": "猫胡子的作用和人的眉毛有点相似。在黑暗的夜里，当它要跑过壁洞之前，如果胡子触到了洞口的边缘，这就是告诉它——洞小了些，洞内无法快跑或是极难通过；要是胡子没有触到洞口的边缘，它就知道这是一个宽畅的大洞。原来猫胡子两边顶端之间的距离，和猫身体的阔狭相等，这可成了它的一柄活“卡尺”呢！",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/动物_2/075-p140-5.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Printed page 125; original scan shows 动物_2:074 then 动物_2:075."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Printed page 126; original scan shows 动物_2:075 then 动物_2:076."
+    }
+  ],
+  "images": []
+}
