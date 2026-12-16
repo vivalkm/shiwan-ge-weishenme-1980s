@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B029-动物_1-140-6d8879592e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:140",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "6d8879592e38f6d9b230ebf56613dda9150a82bf26d92d59782cda3c5a5cf4ae",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:19:06.162Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    260,
+    261
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "河豚身体为什么会膨胀？",
+      "after": "河豚的身体为什么会膨胀？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "张玉玲",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/140-pufferfish-panels.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p002",
+      "before": "为什么河豚腹部能膨胀呢？这与它的身体构造特别是分不开。河豚肠子的前下方，有个向后扩大成袋状气囊。当河豚遇到敌害的时候，它就很快冲到水面，张开嘴吞入空气，使气囊装满气体。由于气囊的位置是在肠子的前下方，又由于河豚腹面的皮肤比背面的皮肤松弛得多，所以头部和腹侧鼓胀起来，并且腹面远比背面胀得大。因为腹部充满气体其比重较背面为小，所以在水面上它是前腹部向上，背部向下斜躺着韵。气囊也可以吸水，但以吸入空气的时候为多。当敌害离开时，它就咝咝地放出空气，把身体翻正，腹部朝下，用鳍来游动。",
+      "after": "为什么河豚腹部能膨胀呢？这与它的身体构造特别是分不开的。河豚肠子的前下方，有个向后扩大成袋状气囊。当河豚遇到敌害的时候，它就很快冲到水面，张开嘴吞入空气，使气囊装满气体。由于气囊的位置是在肠子的前下方，又由于河豚腹面的皮肤比背面的皮肤松弛得多，所以头部和腹侧鼓胀起来，并且腹面远比背面胀得大。因为腹部充满气体，其比重较背面为小，所以在水面上它是前腹部向上，背部向下斜躺着的。气囊也可以吸水，但以吸入空气的时候为多。当敌害离开时，它就咝咝地放出空气，把身体翻正，腹部朝下，用鳍来游动。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/140-pufferfish-defense.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "这种腹部膨胀现象，是河豚一种保护措施，可以防止敌害的吞食或咬伤。当然，在我们看来，这种保护方法是很可笑韵，但对河豚来说，多少也可以起愚弄敌害的作用。当气囊充满气体时，它漂浮在水面上，随波逐流，使敌害一时不解，而它自己就可以乘隙逃走了。",
+      "after": "这种腹部膨胀现象，是河豚的一种保护措施，可以防止敌害的吞食或咬伤。当然，在我们看来，这种保护方法是很可笑的，但对河豚来说，多少也可以起愚弄敌害的作用。当气囊充满气体时，它漂浮在水面上，随波逐流，使敌害一时不解，而它自己就可以乘隙逃走了。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "139 ends above 140 and its pufferfish illustrations."
+    },
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "140 closes; 141 opens with its own pufferfish figure."
+    }
+  ],
+  "images": []
+}

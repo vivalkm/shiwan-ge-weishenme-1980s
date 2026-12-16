@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "C6-B029",
+  "status": "done",
+  "volume_id": "动物_1",
+  "article_ids": [
+    "动物_1:140",
+    "动物_1:141"
+  ],
+  "pdf_pages": [
+    260,
+    261,
+    262
+  ],
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:140": "fbaed75700ff42f08538953bbd7680ac1f108ac566367583c0ad9ddd112fcc35",
+    "动物_1:141": "01b71d1f95a77daf5ebd6923e0e34c4ea615d79bd476c5f5c37a12838410df00"
+  },
+  "created_at": "2026-12-16T04:14:48.718Z",
+  "completed": [
+    "动物_1:140",
+    "动物_1:141"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/动物_1/140-pufferfish-defense.svg",
+    "assets/restored/动物_1/140-pufferfish-panels.svg",
+    "assets/restored/动物_1/141-pufferfish-anatomy.svg",
+    "assets/restored/动物_1/141-pufferfish-profile.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B029-footers.svg",
+    "review/records/article-C6-B029-动物_1-140-6d8879592e.json",
+    "review/records/article-C6-B029-动物_1-141-fc6f1f2969.json",
+    "review/records/mapping-C6-B029.json",
+    "review/whole-pages/动物_1-0260.json",
+    "review/whole-pages/动物_1-0261.json",
+    "review/whole-pages/动物_1-0262.json",
+    "source/articles/动物_1/140.json",
+    "source/articles/动物_1/141.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B030 at Animals II article 001 on PDF page 15.",
+  "sealed_articles": {
+    "动物_1:140": "article-C6-B029-动物_1-140-6d8879592e",
+    "动物_1:141": "article-C6-B029-动物_1-141-fc6f1f2969"
+  },
+  "record_ids": [
+    "mapping-C6-B029",
+    "article-C6-B029-动物_1-140-6d8879592e",
+    "article-C6-B029-动物_1-141-fc6f1f2969"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:140": "647131c392eec37de6130e03146cc640d108cf6d5ccea5eff6cdeabb9d5a97a0",
+    "动物_1:141": "c3f1f59d74301e420b07495f6261d64219ad80617f6792fb20e1cb7eda4a7770"
+  },
+  "reviewed_pdf_pages": [
+    260,
+    261,
+    262
+  ],
+  "updated_at": "2026-12-16T04:19:58.068Z",
+  "finished_at": "2026-12-16T04:19:58.068Z",
+  "observations": [
+    "Compared 动物_1:140–动物_1:141 with the original scans on PDF 260–262. Confirmed printed credits and neighboring articles.",
+    "Review validation and in-memory reader generation passed; generated HTML on disk is unchanged."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "C6-B028",
+  "status": "done",
+  "volume_id": "动物_1",
+  "article_ids": [
+    "动物_1:137",
+    "动物_1:138",
+    "动物_1:139"
+  ],
+  "pdf_pages": [
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260
+  ],
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:137": "f487a8c8814a4e28f8186fde495fb601e8880441f729274ed7f002431858d1cf",
+    "动物_1:138": "65791c4e1a73976cdc289f21d06bb17f271a5b3728e521e0bbd8dbe488ccf46f",
+    "动物_1:139": "954d7727665328bcc52d8af4e7274b220ec59cceecaba57719a07a6fb3403374"
+  },
+  "created_at": "2026-12-16T04:14:48.718Z",
+  "completed": [
+    "动物_1:137",
+    "动物_1:138",
+    "动物_1:139"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/动物_1/137-flounder-eyes.svg",
+    "assets/restored/动物_1/137-flounder-pair.svg",
+    "assets/restored/动物_1/137-sole-pair.svg",
+    "assets/restored/动物_1/138-remora-and-disc.svg",
+    "assets/restored/动物_1/138-remora-and-shark.svg",
+    "assets/restored/动物_1/138-suction-cup.svg",
+    "assets/restored/动物_1/139-seahorse.svg",
+    "assets/restored/动物_1/139-seahorses-in-habitat.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B028-footers.svg",
+    "review/records/article-C6-B028-动物_1-137-d65d4fa5ad.json",
+    "review/records/article-C6-B028-动物_1-138-b78b77250d.json",
+    "review/records/article-C6-B028-动物_1-139-edcf02aee3.json",
+    "review/records/mapping-C6-B028.json",
+    "review/whole-pages/动物_1-0254.json",
+    "review/whole-pages/动物_1-0255.json",
+    "review/whole-pages/动物_1-0256.json",
+    "review/whole-pages/动物_1-0257.json",
+    "review/whole-pages/动物_1-0258.json",
+    "review/whole-pages/动物_1-0259.json",
+    "review/whole-pages/动物_1-0260.json",
+    "source/articles/动物_1/137.json",
+    "source/articles/动物_1/138.json",
+    "source/articles/动物_1/139.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B030 at Animals II article 001 on PDF page 15.",
+  "sealed_articles": {
+    "动物_1:137": "article-C6-B028-动物_1-137-d65d4fa5ad",
+    "动物_1:138": "article-C6-B028-动物_1-138-b78b77250d",
+    "动物_1:139": "article-C6-B028-动物_1-139-edcf02aee3"
+  },
+  "record_ids": [
+    "mapping-C6-B028",
+    "article-C6-B028-动物_1-137-d65d4fa5ad",
+    "article-C6-B028-动物_1-138-b78b77250d",
+    "article-C6-B028-动物_1-139-edcf02aee3"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:137": "606b04f4f8628ca9cbb6327bc7986940430a01f476e21fb6052b97b0c01c48fb",
+    "动物_1:138": "d6d1e003f60ee6aba1d04ff3499ae1743a915535ed39b012fdbbcce3307e0047",
+    "动物_1:139": "c4fab8b033120e7f44e1e090ce8e29d61afc59e4096f9e6770bb15f722bf2952"
+  },
+  "reviewed_pdf_pages": [
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260
+  ],
+  "updated_at": "2026-12-16T04:19:58.068Z",
+  "finished_at": "2026-12-16T04:19:58.068Z",
+  "observations": [
+    "Compared 动物_1:137–动物_1:139 with the original scans on PDF 254–260. Confirmed printed credits and neighboring articles.",
+    "Review validation and in-memory reader generation passed; generated HTML on disk is unchanged."
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B027",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_1",
   "article_ids": [
     "动物_1:134",
@@ -23,14 +23,68 @@
     "动物_1:136": "b807c06808ada4271bc7f8a8906a9ecab8a6654b33422b3d23130e7268a32cf0"
   },
   "created_at": "2026-12-16T04:13:44.615Z",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_1:134",
     "动物_1:135",
     "动物_1:136"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 动物_1:134 against the original scans starting on PDF 249."
+  "changed_files": [
+    "assets/restored/动物_1/134-climbing-perch.svg",
+    "assets/restored/动物_1/134-eel-and-loach.svg",
+    "assets/restored/动物_1/134-lungfish.svg",
+    "assets/restored/动物_1/134-snakehead.svg",
+    "assets/restored/动物_1/135-deepwater-fish-bottom.svg",
+    "assets/restored/动物_1/135-deepwater-fish-right.svg",
+    "assets/restored/动物_1/136-otolith-and-fish.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B027-footers.svg",
+    "review/records/article-C6-B027-动物_1-134-63952bff67.json",
+    "review/records/article-C6-B027-动物_1-135-6a083fdd00.json",
+    "review/records/article-C6-B027-动物_1-136-4ce7a37a25.json",
+    "review/records/mapping-C6-B027.json",
+    "review/whole-pages/动物_1-0249.json",
+    "review/whole-pages/动物_1-0250.json",
+    "review/whole-pages/动物_1-0251.json",
+    "review/whole-pages/动物_1-0252.json",
+    "review/whole-pages/动物_1-0253.json",
+    "review/whole-pages/动物_1-0254.json",
+    "source/articles/动物_1/134.json",
+    "source/articles/动物_1/135.json",
+    "source/articles/动物_1/136.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B030 at Animals II article 001 on PDF page 15.",
+  "sealed_articles": {
+    "动物_1:134": "article-C6-B027-动物_1-134-63952bff67",
+    "动物_1:135": "article-C6-B027-动物_1-135-6a083fdd00",
+    "动物_1:136": "article-C6-B027-动物_1-136-4ce7a37a25"
+  },
+  "record_ids": [
+    "mapping-C6-B027",
+    "article-C6-B027-动物_1-134-63952bff67",
+    "article-C6-B027-动物_1-135-6a083fdd00",
+    "article-C6-B027-动物_1-136-4ce7a37a25"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:134": "5db49864075583d07c27ab55052961e94c4a8509d634cb663f7c14b3370b0a82",
+    "动物_1:135": "a46d27b28980f9802adfd9f1bf4cc08b3e5d575a287a676ee92e24cf54f15013",
+    "动物_1:136": "42b860c554d8004233333b426b3c57e5227892296e795fc8e85be77b75e82156"
+  },
+  "reviewed_pdf_pages": [
+    249,
+    250,
+    251,
+    252,
+    253,
+    254
+  ],
+  "updated_at": "2026-12-16T04:19:58.068Z",
+  "finished_at": "2026-12-16T04:19:58.068Z",
+  "observations": [
+    "Compared 动物_1:134–动物_1:136 with the original scans on PDF 249–254. Confirmed printed credits and neighboring articles.",
+    "Review validation and in-memory reader generation passed; generated HTML on disk is unchanged."
+  ]
 }

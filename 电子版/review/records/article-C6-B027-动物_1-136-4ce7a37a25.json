@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B027-动物_1-136-4ce7a37a25",
+  "kind": "article_transcription",
+  "article_id": "动物_1:136",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "4ce7a37a25313e040301d9a24b472b34a1a7ebd081fe090e83e1d4c657b639b7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:19:06.162Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    253,
+    254
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "曹玉茹陈素芝",
+      "after": "许维枢",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "在鱼的耳腔里，长着一种石灰质耳石。它形状和大小，在各种鱼中很不一致。在大多数硬骨鱼中，耳石成小块状，特别是黄鱼的耳石特别大，通常有小指甲那样大，很显著，所以又有“石首鱼”的名称。",
+      "after": "在鱼的耳腔里，长着一种石灰质的耳石。它的形状和大小，在各种鱼中很不一致。在大多数硬骨鱼中，耳石成小块状，特别是黄鱼的耳石特别大，通常有小指甲那样大，很显著，所以又有“石首鱼”的名称。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_1/136-otolith-and-fish.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "耳石除了管听觉以外，还有维持鱼体平衡的作用。内耳有高度感觉细胞，其中含有淋巴液。如果身体不平衡时淋巴液和耳石立即压迫感觉细胞，接着就报告到大脑，采取平衡措施。",
+      "after": "耳石除了管听觉以外，还有维持鱼体平衡的作用。内耳有高度感觉细胞，其中含有淋巴液。如果身体不平衡时，淋巴液和耳石立即压迫感觉细胞，接着就报告到大脑，采取平衡措施。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "135 ends above the 136 heading and ear-stone illustration."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "136 closes; the heading and first text of 137 follow."
+    }
+  ],
+  "images": []
+}
