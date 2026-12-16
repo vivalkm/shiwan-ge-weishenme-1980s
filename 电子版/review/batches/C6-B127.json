@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "C6-B127",
+  "status": "blocked",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:086",
+    "地学_1:087",
+    "地学_1:088",
+    "地学_1:089",
+    "地学_1:090"
+  ],
+  "pdf_pages": [
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:086": "dffbb1206501cc6b4b2875aae6c64ea842bd3a119d18589eb02ec3ab705a9475",
+    "地学_1:087": "a2712e02904b1812c6f5566aa28f982ab7f68dd16bdae59abf12cf8292f6f418",
+    "地学_1:088": "6adcb158b7981bd83708e9ac501ae28cb6681329140e1984da06abbbd9b06a5a",
+    "地学_1:089": "32932b3c59595138dec7506486ce60210f6795193dedd0ff8c3819c573f709e2",
+    "地学_1:090": "4bb9d1236b68cddba8571b561d174945377af618bff9a43adbfcaa1915583d4e"
+  },
+  "created_at": "2026-12-16T06:52:21.557138+00:00",
+  "completed": [
+    "地学_1:086",
+    "地学_1:087",
+    "地学_1:089",
+    "地学_1:090"
+  ],
+  "remaining": [
+    "地学_1:088"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/地学_1/086-p215-ocr-01.svg",
+    "assets/restored/地学_1/086-p216-ocr-02.svg",
+    "assets/restored/地学_1/087-p217-ocr-03.svg",
+    "assets/restored/地学_1/087-p218-ocr-04.svg",
+    "assets/restored/地学_1/089-p221-ocr-05.svg",
+    "assets/restored/地学_1/090-p223-ocr-06.svg",
+    "assets/restored/地学_1/090-p224-ocr-07.svg",
+    "review/coverage/地学_1.json",
+    "review/evidence/pilot/C6-B127-footers.svg",
+    "review/records/article-C6-B127-地学_1-086-84199d9a58.json",
+    "review/records/article-C6-B127-地学_1-087-1a70127343.json",
+    "review/records/article-C6-B127-地学_1-089-e47062650c.json",
+    "review/records/article-C6-B127-地学_1-090-e584650e09.json",
+    "review/records/mapping-C6-B127.json",
+    "review/whole-pages/地学_1-0215.json",
+    "review/whole-pages/地学_1-0216.json",
+    "review/whole-pages/地学_1-0217.json",
+    "review/whole-pages/地学_1-0218.json",
+    "review/whole-pages/地学_1-0219.json",
+    "review/whole-pages/地学_1-0220.json",
+    "review/whole-pages/地学_1-0221.json",
+    "review/whole-pages/地学_1-0222.json",
+    "review/whole-pages/地学_1-0223.json",
+    "review/whole-pages/地学_1-0224.json",
+    "review/whole-pages/地学_1-0225.json",
+    "source/articles/地学_1/086.json",
+    "source/articles/地学_1/087.json",
+    "source/articles/地学_1/089.json",
+    "source/articles/地学_1/090.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B128.",
+  "sealed_articles": {
+    "地学_1:086": "article-C6-B127-地学_1-086-84199d9a58",
+    "地学_1:087": "article-C6-B127-地学_1-087-1a70127343",
+    "地学_1:089": "article-C6-B127-地学_1-089-e47062650c",
+    "地学_1:090": "article-C6-B127-地学_1-090-e584650e09"
+  },
+  "record_ids": [
+    "mapping-C6-B127",
+    "article-C6-B127-地学_1-086-84199d9a58",
+    "article-C6-B127-地学_1-087-1a70127343",
+    "article-C6-B127-地学_1-089-e47062650c",
+    "article-C6-B127-地学_1-090-e584650e09"
+  ],
+  "checkpoint_article_sha256": {
+    "地学_1:086": "73b6fce4e268b8b97b5788185f36effc732c02a2f183b440d3ad7b4e6e28f83a",
+    "地学_1:087": "390ba7802655e2e62e9667d13160c0a1361dd8f003364597b32215e92955585c",
+    "地学_1:088": "6adcb158b7981bd83708e9ac501ae28cb6681329140e1984da06abbbd9b06a5a",
+    "地学_1:089": "e8a3083756398088cad379da9c314da099baf662c3be34e1f508ed76faaa4d31",
+    "地学_1:090": "36a8ba7d929e5083d569d790aba378354747bbc1e36df1bfd845656fe7b601eb"
+  },
+  "reviewed_pdf_pages": [
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225
+  ],
+  "finished_at": "2026-12-16T06:52:21.557138+00:00",
+  "updated_at": "2026-12-16T06:52:21.557138+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "Article 088’s obsolete treatment material remains unchanged and unverified.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

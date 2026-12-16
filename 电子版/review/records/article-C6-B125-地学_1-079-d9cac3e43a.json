@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B125-地学_1-079-d9cac3e43a",
+  "kind": "article_transcription",
+  "article_id": "地学_1:079",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "d9cac3e43af1101ee09ba8730654779372b24a2335f0fe154de948efb1689e20",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:52:21.557138+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    199,
+    200,
+    201
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘兴诗",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "同样的事例还有许多。人们发现，许多大河都在海底有一段被淹的“尾巴”，地质学家称为“溺谷”，有的地方还有森林的遗迹。经过测量，得知这些海底的深度，几乎都在200米以内，从岸边十分平缓地倾入更深的大洋盆地。原来，这是大陆的水下延续部分，它的地质构造和地形特点都和大陆很相近，只不过披了一件碧蓝的海水罩衣，从外面不容易看清楚而已。科学家把它称作大陆架，世界上大陆架的面积约2800万平方公里，占海洋总面积的7.5%，在过去的地质历史时期中随着海面下降，其中有的地方曾经多次露出在海上成为陆地。",
+      "after": "同样的事例还有许多。人们发现，许多大河都在海底有一段被淹的“尾巴”，地质学家称为“溺谷”，有的地方还有森林的遗迹。经过测量，得知这些海底的深度，几乎都在200米以内，从岸边十分平缓地倾入更深的大洋盆地。原来，这是大陆的水下延续部分，它的地质构造和地形特点都和大陆很相近，只不过披了一件碧蓝的海水罩衣，从外面不容易看清楚而已。科学家把它称作大陆架，世界上大陆架的面积约2800万平方公里，占海洋总面积的7.5%，在过去的地质历史时期中随着海面下降，其中有的地方曾经多次出露在海上成为陆地。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig022",
+      "before": "",
+      "after": "assets/restored/地学_1/079-p200-ocr-22.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Printed page 186; original scan shows 地学_1:078 then 地学_1:079."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Printed page 187; original scan shows 地学_1:079."
+    },
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Printed page 188; original scan shows 地学_1:079 then 地学_1:080."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B127-地学_1-090-e584650e09",
+  "kind": "article_transcription",
+  "article_id": "地学_1:090",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e584650e0982a18d5434f2f1e6fb25ed250e0bd45141f31113aac6e619056a35",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:52:21.557138+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    223,
+    224
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "212",
+      "after": "211",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/地学_1/090-p223-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/地学_1/090-p224-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "除了我国云南的路南石林以外，在外国许多气候湿热，有发达的垂直裂隙分布的石灰岩地区，也同样有这种特殊“岩石园林”出现。例如，在印度尼西亚和越南的一些地方，常常就能迎面遇见象是林木般一根根密密排列的石柱。",
+      "after": "除了我国云南的路南石林以外，在外国许多气候湿热，有发达的垂直裂隙分布的石灰岩地区，也同样有这种特殊的“岩石园林”出现。例如，在印度尼西亚和越南的一些地方，常常就能迎面遇见象是林木般一根根密密排列的石柱。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed page 210; original scan shows 地学_1:089 then 地学_1:090."
+    },
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Printed page 211; original scan shows 地学_1:090."
+    }
+  ],
+  "images": []
+}
