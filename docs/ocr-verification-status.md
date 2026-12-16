@@ -9,13 +9,13 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,833 sources, 118 verified articles, 245 mappings with visual
-evidence, 204 pages covered by known verified articles and 169 pages meeting
+totals are 1,833 sources, 133 verified articles, 274 mappings with visual
+evidence, 233 pages covered by known verified articles and 198 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B021 and start Animals article 104 below
-潘星光 on PDF 192. The first batch covers 104–108. Page 192 remains partial
-until 104 is verified. Generated reader data and HTML still need build/export/smoke.
+**Exact next action** — resume C6-B024 at Animals article 119, below the
+close of 118 on PDF 221. The batch covers 119–123. PDF 221 stays partial
+until 119 is verified. Generated reader files still need build/export/smoke.
 
 ## Chunk tracker
 
@@ -28,7 +28,7 @@ until 104 is verified. Generated reader data and HTML still need build/export/sm
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | C6-B001 through C6-B020 done. Animals 004–103 and 142–144 verified. PDF 23–191 complete; PDF 192 is partial. | Resume C6-B021 at 104 on PDF 192. |
+| C6 | in_progress | C6-B001 through C6-B023 done. Animals 004–118 and 142–144 verified. PDF 23–220 complete; PDF 221 is partial. | Resume C6-B024 at 119 on PDF 221. |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -39,7 +39,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 
 | Volume | Articles in current output | Status | Batch checkpoint |
 | --- | ---: | --- | --- |
-| 动物_1 | 144 | in_progress | Articles 001–103 and 142–144 verified. Resume C6-B021 at 104 on PDF 192. |
+| 动物_1 | 144 | in_progress | Articles 001–118 and 142–144 verified. Resume C6-B024 at 119 on PDF 221. |
 | 动物_2 | 141 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 化学_1 | 136 | in_progress | P02/P06: 001, 136, 002, 003 verified; F002 resolved. |
 | 化学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
@@ -53,7 +53,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,833 | in_progress | 118 articles verified. Remaining 1715 pending. |
+| Total | 1,833 | in_progress | 133 articles verified. Remaining 1700 pending. |
 
 ## Checkpoint template
 
@@ -73,6 +73,13 @@ Exact next action:
 ```
 
 ## Checkpoint history
+
+- 2026-12-15, completed C6-B021 through C6-B023 in parallel. Verified Animals
+  104–118 on PDF 192–221. Corrected early ends for 108, 110, 112 and 113,
+  restored scan illustrations, and updated page mappings and evidence.
+  Review validation passed with zero open findings; in-memory reader generation
+  passed. Prepared C6-B024 at article 119 on PDF 221. Generated reader files
+  were not rebuilt on disk.
 
 - 2026-12-15, completed C6-B018 through C6-B020 in parallel. Verified Animals
   089–103 on PDF 167–192. Reconciled shared pages 173 and 183 centrally. Saved

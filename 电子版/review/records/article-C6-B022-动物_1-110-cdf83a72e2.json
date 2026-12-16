@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B022-动物_1-110-cdf83a72e2",
+  "kind": "article_transcription",
+  "article_id": "动物_1:110",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "cdf83a72e2bb1bb728f224a08a49f4086ccd0a4ac2608ae62cd9ea41a531da7e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    202,
+    203,
+    204
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "裘永根邵沅",
+      "after": "裘永根 邵沅",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "191",
+      "after": "190",
+      "why": "Confirmed article closing credit before the next heading."
+    },
+    {
+      "target": "p002",
+      "before": "茫花无际的大海，在波涛汹涌的海面下，有无数的暗礁和险滩，给船只航行带来很大麻烦。但是鱼从来不会象船那样触礁，那就是靠侧线的作用。当海洋的波涛拍击着礁石险滩引起水流和振动频率的改变，鱼侧线就能及时地觉察这些变化，准确地改变自己游动的方向，安全地绕过暗礁和险滩。鱼身上的侧线，还能感受内耳不能感受的低频振动，这对寻找饵料也具有重要作用。鱼生活在水中，依靠浮游生物、小鱼、小虾为饵料。小鱼、小虾在水中轻微的游动，或者风吹动引起浮游生物波动，鱼类都能通过侧线感觉到，并且准确无误地找到这些饵料。科学家曾经做过这样试验：把狗鱼的眼睛弄瞎后，它照常能捕捉食物；如果把它的侧线切断，就再也不能捕捉食物了。",
+      "after": "茫茫无际的大海，在波涛汹涌的海面下，有无数的暗礁和险滩，给船只航行带来很大麻烦。但是鱼从来不会象船那样触礁，那就是靠侧线的作用。当海洋的波涛拍击着礁石险滩，引起水流和振动频率的改变，鱼的侧线就能及时地觉察这些变化，准确地改变自己游动的方向，安全地绕过暗礁和险滩。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/110-lateral-line-panels.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "鱼身上的侧线，还能感受内耳不能感受的低频振动，这对寻找饵料也具有重要作用。鱼生活在水中，依靠浮游生物、小鱼、小虾为饵料。小鱼、小虾在水中轻微的游动，或者风吹动引起浮游生物波动，鱼类都能通过侧线感觉到，并且准确无误地找到这些饵料。科学家曾经做过这样的试验：把狗鱼的眼睛弄瞎后，它照常能捕捉食物；如果把它的侧线切断，就再也不能捕捉食物了。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_1/110-sensing-prey.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p003",
+      "before": "鱼在成群洄游时，还能通过侧线及时了解同伴的动向起到保持通讯联络的作用。渔民在围网捕捞鲐、够等鱼类时，如果网的一角没有围好，或网有一处被冲破，那么成群结队的鱼类就会从缺口中逃去。",
+      "after": "鱼在成群洄游时，还能通过侧线及时了解同伴的动向，起到保持通讯联络的作用。渔民在围网捕捞鲐、鲹等鱼类时，如果网的一角没有围好，或网有一处被冲破，那么成群结队的鱼类就会从缺口中逃去。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_1/110-water-ripples.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p004",
+      "before": "侧线还可以弥补鱼的视线不足。鱼和其他脊椎动物一样，一般都长有眼睛。但是，光线强弱对鱼的眼睛结构有很大的影响。有的长期生活在大海深处鱼，因光线暗淡，眼睛失去作用；另外有些生活在洞穴里、井里和地下水里鱼，因终年不见阳光，眼睛变得非常小，甚至完全没有，如美国盲鲜鱼、古巴盲鱼。而这些鱼类的侧线就特别发达，它在警戒敌害侵袭和摄取料时，发挥了很大作用。",
+      "after": "侧线还可以弥补鱼的视线不足。鱼和其他脊椎动物一样，一般都长有眼睛。但是，光线强弱对鱼的眼睛结构有很大的影响。有的长期生活在大海深处的鱼，因光线暗淡，眼睛失去作用；另外有些生活在洞穴里、井里和地下水里的鱼，因终年不见阳光，眼睛变得非常小，甚至完全没有，如美国的盲鳉鱼、古巴盲鱼。而这些鱼类的侧线就特别发达，它在警戒敌害侵袭和摄取饵料时，发挥了很大作用。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p005",
+      "before": "侧线所以有这样的功能，是与侧线有一完整的神经组织有关。这组织的构造是这样的：在鱼体外表的侧线是些小孔，这些小孔接通皮下侧线管，管壁上分布有许多感觉结节，靠感觉细胞上的神经末梢，通过侧线神经而直达脑部形成了一个统一的神经网，所以鱼脑能及时地感觉到水波动，并作出迅速反应。",
+      "after": "侧线所以有这样的功能，是与侧线有一完整的神经组织有关。这组织的构造是这样的：在鱼体外表的侧线是些小孔，这些小孔接通皮下侧线管，管壁上分布有许多感觉结节，靠感觉细胞上的神经末梢，通过侧线神经而直达脑部，形成了一个统一的神经网，所以鱼脑能及时地感觉到水的波动，并作出迅速反应。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "109 ends at 陈素芝 and 110 opens."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "110 continues with lateral-line and prey illustrations."
+    },
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "110 closes after the lateral-line nerve diagraph."
+    }
+  ],
+  "images": []
+}

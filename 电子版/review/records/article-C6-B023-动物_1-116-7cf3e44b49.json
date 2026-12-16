@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B023-动物_1-116-7cf3e44b49",
+  "kind": "article_transcription",
+  "article_id": "动物_1:116",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "7cf3e44b492d3eb482493d818acee1ee274b4e87d174d99841347c7604957fdf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王承周",
+      "after": "朱国凯",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_1/116-fish.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p003",
+      "before": "鱼就是主要依靠在鳔内充气多少的程度，来控制、调整它在水中的位置的。但是，它尾部强有力的运动，以及从嘴里吞进水后由两侧鳃盖的隙缝喷射出去时所产生的反作用力，也是它在水内能够迅速浮沉的一股重要力量。鱼在不同深度的水里，还能通过鳔内气体容量变化，来使身体的比重近似于周围水域内的密度，以便保持住它在水中稳定不动姿态。不过它身上鳍，在这方面也起了重要的作用：鱼身体背部的背鳍和腹部后面的臀鳍，对于防止向两面侧倒和摇晃是必不可少。有人做过试验，当把除去背鳍和臀鳍的鱼重新投入水内，鱼就再也不能维持安详泰然的稳定姿势了。至于腹部前方那一对胸鳍，为了抵销作呼吸运动时不断喷出的水流带来的反作用力，也常要划动一阵，使其能保持住在水中稳定的状态。",
+      "after": "鱼就是主要依靠在鳔内充气多少的程度，来控制、调整它在水中的位置的。但是，它尾部强有力的运动，以及从嘴里吞进水后由两侧鳃盖的隙缝喷射出去时所产生的反作用力，也是它在水内能够迅速浮沉的一股重要力量。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_1/116-fish-buoyancy.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "鱼在不同深度的水里，还能通过鳔内气体容量变化，来使身体的比重近似于周围水域内的密度，以便保持住它在水中稳定不动的姿态。不过它身上的鳍，在这方面也起了重要的作用：鱼身体背部的背鳍和腹部后面的臀鳍，对于防止向两面侧倒和摇晃是必不可少的。有人做过试验，当把除去背鳍和臀鳍的鱼重新投入水内，鱼就再也不能维持安详泰然的稳定姿势了。至于腹部前方那一对胸鳍，为了抵销作呼吸运动时不断喷出的水流带来的反作用力，也常要划动一阵，使其能保持住在水中稳定的状态。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "115 ends and 116 opens with the fish figure."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "116 concludes; 117 starts."
+    }
+  ],
+  "images": []
+}

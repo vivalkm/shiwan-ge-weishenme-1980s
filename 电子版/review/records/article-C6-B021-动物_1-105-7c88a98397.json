@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B021-动物_1-105-7c88a98397",
+  "kind": "article_transcription",
+  "article_id": "动物_1:105",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "7c88a983977bbceb1c84c6b289b387a0e122492a140563050b6dee067372e67b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的鱼有鲜，有的鱼没有鲜？",
+      "after": "为什么有的鱼有鳞，有的鱼没有鳞？",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "author",
+      "before": "玉承周",
+      "after": "潘星光",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "p001",
+      "before": "鱼类身体表面都包着一层皮肤，皮肤是鱼类保护身体很重要的结构。不同鱼的皮肤，各有不同结构。有的有鳞，如鳞鲤、草鱼、鲢鱼等，有的只在身体某一部分皮肤的表层上有鳞，如镜鲤、鲟鱼等；有的鳞非常细，被粘液裹住，一般不易发现它，如黄鳝，有人误认为它没有鳞；有的鱼的确鳞已退化，如革鲤、鲶鱼等。",
+      "after": "鱼类身体表面都包着一层皮肤，皮肤是鱼类保护身体很重要的结构。不同鱼的皮肤，各有不同的结构。有的有鳞，如鳞鲤、草鱼、鲢鱼等；有的只在身体某一部分皮肤的表层上有鳞，如镜鲤、鲟鱼等；有的鳞非常细，被粘液裹住，一般不易发现它，如黄鳝，有人误认为它没有鳞；有的鱼的确鳞已退化，如革鲤、鲶鱼等。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p002",
+      "before": "鳞是鱼类皮肤的衍生物，也具有保护鱼类身体功能。那末为什么有鱼没有鳞呢？是否没有鳞的鱼的皮肤，对身体保护的能力不如有鳞的鱼类皮肤呢？",
+      "after": "鳞是鱼类皮肤的衍生物，也具有保护鱼类身体的功能。那末为什么有的鱼没有鳞呢？是否没有鳞的鱼的皮肤，对身体保护的能力不如有鳞的鱼类皮肤呢？",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p003",
+      "before": "有鳞或没有鳞，这是鱼类在长期适应自然环境后逐渐形成的，其中没鳞的鱼，它们的皮肤上有其他结构来代替了鳞所起作用。如粘液腺极为丰富的鱼所分泌出的粘被或紧密而厚皮肤，已足够保护鱼本身长期生存下来，所以就不再有鳞了；或是鳞已呈遗留下数量少、极细微或板状结构，对保护鱼体只是次要的结构了。",
+      "after": "有鳞或没有鳞，这是鱼类在长期适应自然环境后逐渐形成的，其中没鳞的鱼，它们的皮肤上有其他结构来代替了鳞所起的作用。如粘液腺极为丰富的鱼所分泌出的粘液，或紧密而厚的皮肤，已足够保护鱼本身长期生存下来，所以就不再有鳞了；或是鳞已呈遗留下数量少、极细微或板状结构，对保护鱼体只是次要的结构了。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/105-scale-types.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p004",
+      "before": "有的是人工饲养选择的结果，如革鲤就是人工选择下培育出一种鲤鱼品种。这样无鳞鱼，其实它们的祖先是有鳞的。所以革鲤有时也见到有很少鳞片。",
+      "after": "有的是人工饲养选择的结果，如革鲤就是人工选择下培育出的一种鲤鱼品种。这样的无鳞鱼，其实它们的祖先是有鳞的。所以革鲤有时也见到有很少鳞片。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p005",
+      "before": "由以上所谈的内容中，我们可以看到，生物适应自然界它们的结构是在长期的适应过程中形成的。而人工有意识地选择有利于人类的某些特有的结构，在长期培育下也能形成。这里告诉我们，人不仅能认识自然，而且还能改造自然。",
+      "after": "由以上所谈的内容中，我们可以看到，生物适应自然界，它们的结构是在长期的适应过程中形成的。而人工有意识地选择有利于人类的某些特有的结构，在长期培育下也能形成。这里告诉我们，人不仅能认识自然，而且还能改造自然。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "104 closes, then 105 begins."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "105 closes after the scale illustrations; 106 opens below."
+    }
+  ],
+  "images": []
+}

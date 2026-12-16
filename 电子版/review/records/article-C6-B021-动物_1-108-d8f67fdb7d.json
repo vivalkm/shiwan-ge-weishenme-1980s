@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B021-动物_1-108-d8f67fdb7d",
+  "kind": "article_transcription",
+  "article_id": "动物_1:108",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "d8f67fdb7d0590a6c7bd4767140cd4d14cf776d916f709882578ce89594ff1a0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "沈卉君",
+      "after": "沈弁君",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "187",
+      "after": "186",
+      "why": "Confirmed article closing credit before the next heading."
+    },
+    {
+      "target": "p001",
+      "before": "有些海产鱼类，特别是生活在光线较弱的深海中种类，常常会发出灿烂的光芒。譬如有一种鲛鳙〔ankang］鱼，它的头部有一根“钓竿”，“的竿”前端不时发出星星的闪光，引诱着小鱼。",
+      "after": "有些海产鱼类，特别是生活在光线较弱的深海中的种类，常常会发出灿烂的光芒。譬如有一种鮟鱇鱼，它的头部有一根“钓竿”，“钓竿”前端不时发出星星的闪光，引诱着小鱼。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_1/108-anglerfish.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p002",
+      "before": "科学家经过无数次的试验和研究，初步揭露了鱼类发光的奥秘。他们发现，在这些鱼类的体内，分布着发光器。简单的发光器，只是一个管状腺，开口在皮肤的表面。有些发光器，则在腺细胞外包围着反光细胞和色素细胞层。还有构造较复杂的，在发光器的上面具有盖膜。大多数鱼类的发光器，分布在身体的两侧，埋在皮肤里。可是有些种类却分布在头部或其他地方。如鲛鳙“的竿”上有发光器。日本松球鱼的发光器，在下颔前端下方。蟾鱼有840个发光器，成行排列在皮肤里，构成一定的图案。前肛天竺鲷［diao］的发光器，开口在肛门附近。",
+      "after": "科学家经过无数次的试验和研究，初步揭露了鱼类发光的奥秘。他们发现，在这些鱼类的体内，分布着发光器。简单的发光器，只是一个管状腺，开口在皮肤的表面。有些发光器，则在腺细胞外包围着反光细胞和色素细胞层。还有构造较复杂的，在发光器的上面具有盖膜。大多数鱼类的发光器，分布在身体的两侧，埋在皮肤里。可是有些种类却分布在头部或其他地方。如鮟鱇的“钓竿”上有发光器。日本松球鱼的发光器，在下颔前端下方。蟾鱼有840个发光器，成行排列在皮肤里，构成一定的图案。前肛天竺鲷的发光器，开口在肛门附近。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_1/108-luminous-fish.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p004",
+      "before": "发光器的原细胞，能分泌一种含磷质的粘液，在氧化酶的作用下，磷氧化而放光。另外还有许多鱼类，在发光器里生活着发光细菌，由于细菌的作用而发光。当鱼类受到机械的或化学的刺激时，发光器基部肌肉，在神经的支配下，开始收缩，把分泌物或发光细菌挤出来，因氧化作用而发出一道道光芒。这种光有时是比较稳定的，能持续一段较长的时间，有时则不过几秒钟，犹如夜空的流星一闪即逝。还有些种类所发的冷光，时明时暗，忽隐忽现，闪烁不定。这就是那些色素细胞和盖膜在起作用。色素细胞里色素，时而扩散，时而集中，透过这些细胞时光就有明暗变化。发光器又能转动，如果盖膜暂时遮住了光源，光就隐没了，以后又显现，形成闪闪烁烁，分外美丽。",
+      "after": "发光器的腺细胞，能分泌一种含磷质的粘液，在氧化酶的作用下，磷氧化而放光。另外还有许多鱼类，在发光器里生活着发光细菌，由于细菌的作用而发光。当鱼类受到机械的或化学的刺激时，发光器基部的肌肉，在神经的支配下，开始收缩，把分泌物或发光细菌挤出来，因氧化作用而发出一道道光芒。这种光有时是比较稳定的，能持续一段较长的时间，有时则不过几秒钟，犹如夜空的流星一闪即逝。还有些种类所发的冷光，时明时暗，忽隐忽现，闪烁不定。这就是那些色素细胞和盖膜在起作用。色素细胞里的色素，时而扩散，时而集中，透过这些细胞时光就有明暗变化。发光器又能转动，如果盖膜暂时遮住了光源，光就隐没了，以后又显现，形成闪闪烁烁，分外美丽。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p005",
+      "before": "深海鱼类为什么要发光呢？原来，在黑暗的环境里，发光使鱼类易于辨认同类，又有利于诱捕食饵动物和防御敌害。这样，在鱼类长期的生存斗争中，这种变异逐渐积累并在后代中得到巩固和发展，就成为与环境相适应的本能",
+      "after": "深海鱼类为什么要发光呢？原来，在黑暗的环境里，发光使鱼类易于辨认同类，又有利于诱捕食饵动物和防御敌害。这样，在鱼类长期的生存斗争中，这种变异逐渐积累并在后代中得到巩固和发展，就成为与环境相适应的本能了。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF 199 labels 鮟鱇〔ān kāng〕 and PDF 200 鲷〔diāo〕.",
+      "why": "Retained the original gloss in the review record, not reader prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "107 ends and 108 begins beside deep-sea fish illustrations."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "108 concludes at the original credit."
+    }
+  ],
+  "images": []
+}

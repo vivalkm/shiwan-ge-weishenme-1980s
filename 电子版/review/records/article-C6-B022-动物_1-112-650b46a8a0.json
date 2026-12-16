@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B022-动物_1-112-650b46a8a0",
+  "kind": "article_transcription",
+  "article_id": "动物_1:112",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "650b46a8a08036c2270fbd86b898d34739b91e959310d5594b7ec3d7cf2f8e3d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "玉承周",
+      "after": "王承周",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "195",
+      "after": "194",
+      "why": "Confirmed article closing credit before the next heading."
+    },
+    {
+      "target": "p004",
+      "before": "冬天，温度降低，气候变冷，水面结了很厚的冰层。结冰初期，水中各层的溶氧量很充足，鱼都集中在水温较暖的湖底，活动量很小，新陈代谢变缓。过一段时期，由于冰层不断加厚，水中溶氧量难以得到补充，再加上鱼和水生生物的呼吸，以及有机物质的分解作用等，消耗去不少氧气，水中溶氧量不断下降，二氧化碳气体却逐渐增加，待超过一定限度，鱼就很难生存下去了。水中缺氧现象先从水底发生并且逐渐向上层扩大，鱼在水底生活不下去了，从而迫使它们向上层活动。水中溶氧继续降低，连呼吸也感到困难了。",
+      "after": "冬天，温度降低，气候变冷，水面结了很厚的冰层。结冰初期，水中各层的溶氧量很充足，鱼都集中在水温较暖的湖底，活动量很小，新陈代谢变缓。过一段时期，由于冰层不断加厚，水中溶氧量难以得到补充，再加上鱼和水生生物的呼吸，以及有机物质的分解作用等，消耗去不少氧气，水中溶氧量不断下降，二氧化碳气体却逐渐增加，待超过一定限度，鱼就很难生存下去了。水中缺氧现象先从水底发生，并且逐渐向上层扩大，鱼在水底生活不下去了，从而迫使它们向上层活动。水中溶氧继续降低，连呼吸也感到困难了。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p005",
+      "before": "鱼儿聚集在冰孔周围，有时甚至跃出水面，哀是为了能够吸取氧气。",
+      "after": "鱼儿聚集在冰孔周围，有时甚至跃出水面，就是为了能够吸取氧气。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/动物_1/112-winter-fishing.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p008",
+      "before": "在北方，寒冷的冬天，还可以利用冰孔，进行冰下捕鱼。一般是用拉网作业，先选择好水底较平坦的位置，在冰面上凿出两条相隔一定距离的平行长方冰孔，叫做下网孔和出网孔；在两孔之间，再凿出两条由许多冰眼排成的弧形线。网从下网孔放入，网绳拴在两根竹竿上，由冰眼中引向出网孔，人在冰面上操作，捕获效果较好，有时一网可达数千斤甚全上万斤。黑龙江省是我国最东和最北省份，冬季严寒而漫长，靠近江河的一些国营渔场和人民公社，每年11月下旬便开始冰下捕鱼的活动，平均每天捕鱼达几十万斤，历年来，冰下捕鱼量占全年总捕鱼量的40%左右，在该省渔业生产中占着重要的地位。",
+      "after": "在北方，寒冷的冬天，还可以利用冰孔，进行冰下捕鱼。一般是用拉网作业，先选择好水底较平坦的位置，在冰面上凿出两条相隔一定距离的平行长方冰孔，叫做下网孔和出网孔；在两孔之间，再凿出两条由许多冰眼排成的弧形线。网从下网孔放入，网绳拴在两根竹竿上，由冰眼中引向出网孔，人在冰面上操作，捕获效果较好，有时一网可达数千斤甚至上万斤。黑龙江省是我国最东和最北的省份，冬季严寒而漫长，靠近江河的一些国营渔场和人民公社，每年11月下旬便开始冰下捕鱼的活动，平均每天捕鱼达几十万斤，历年来，冰下捕鱼量占全年总捕鱼量的40%左右，在该省渔业生产中占着重要的地位。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "111 closes and 112 starts."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "112 ends at 王承周; the oxygen figure is preserved."
+    }
+  ],
+  "images": []
+}

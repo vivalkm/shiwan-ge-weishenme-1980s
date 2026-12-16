@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B022-动物_1-113-fa83294730",
+  "kind": "article_transcription",
+  "article_id": "动物_1:113",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "fa832947302d4e7f0ff29c9cc62ee6c0fe9f8aa57fb75a112686b5f972e94854",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "邵沅",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "197",
+      "after": "196",
+      "why": "Confirmed article closing credit before the next heading."
+    },
+    {
+      "target": "p001",
+      "before": "别以为夜间的海洋，只是黑糊糊一片，不能打鱼生产。实际上，在千百年前，渔民就懂得鱼是喜欢亮光的，渔民在船舷外侧装一铁丝网斗，点燃松柴火，来诱集鱼群。鱼见火光就聚集在火光下游跃，这时围捕，就可获得丰收。现在随着机轮捕鱼的发展，已利用电灯光来诱集鱼群。由于光度强，使用方便，所以取得更显著的效果。",
+      "after": "别以为夜间的海洋，只是黑糊糊一片，不能打鱼生产。实际上，在千百年前，渔民就懂得鱼是喜欢亮光的，渔民在船舷外侧装一铁丝网斗，点燃松柴火，来诱集鱼群。鱼见火光就聚集在火光下游跃，这时围捕，就可获得丰收。现在，随着机轮捕鱼的发展，已利用电灯光来诱集鱼群。由于光度强，使用方便，所以取得更显著的效果。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p003",
+      "before": "有些鱼，因生理上具有一种趋光的习性，就象我们非常熟悉的飞蛾扑灯现象一样。趋光鱼类大多是一些小型的鱼如银鱼、沙丁鱼、鲲〔ti〕鱼等。但也别以为这些鱼什么光都喜欢，真正喜爱的只是一些弱光，所以，在强烈的太阳光下它们常沉在水底，在明亮的月夜，它们才浮到水面迎向月亮游动。",
+      "after": "有些鱼，因生理上具有一种趋光的习性，就象我们非常熟悉的飞蛾扑灯现象一样。趋光鱼类大多是一些小型的鱼，如银鱼、沙丁鱼、鳀鱼等。但也别以为这些鱼什么光都喜欢，真正喜爱的只是一些弱光，所以，在强烈的太阳光下它们常沉在水底，在明亮的月夜，它们才浮到水面迎向月亮游动。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/动物_1/113-fishing-ground.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p007",
+      "before": "那么是不是所有的鱼都是趋光的呢？趋光的只是鱼类中的一部分，有些鱼是不趋光的，有些鱼甚至避开光线，如鳗鲡一发现灯光就逃避，它在生殖期也往往避免在明亮的月夜入海。所以灯光诱鱼只能捕获有趋光性的鱼。（邵沅）",
+      "after": "那么是不是所有的鱼都是趋光的呢？趋光的只是鱼类中的一部分，有些鱼是不趋光的，有些鱼甚至避开光线，如鳗鲡一发现灯光就逃避，它在生殖期也往往避免在明亮的月夜入海。所以灯光诱鱼只能捕获有趋光性的鱼。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF 209 prints 鳀〔tí〕.",
+      "why": "Retained the original gloss in the review record, not reader prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "113 opens on this page."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "113 ends at 邵沅; diagram with the net and fishing lights inspected."
+    }
+  ],
+  "images": []
+}

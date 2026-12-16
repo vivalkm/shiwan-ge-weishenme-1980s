@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B022-动物_1-109-361d3302f5",
+  "kind": "article_transcription",
+  "article_id": "动物_1:109",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "361d3302f5580386c2aa0e6834332c273e9d7fdb3d7a405aec2fef4c86fa06f4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:01:05.100Z",
+  "method": "title_author: Compared original printed heading and closing credit.\nbody: Compared the prose against each full original scan, including page continuations.\nformulas_tables: Preserved printed numeric values and labels where present.\nfigures_captions: Inspected source figures and retained crops; removed obsolete duplicate references.\nomissions_duplicates: Checked around figures and transitions for missed or repeated material.\narticle_boundaries: Confirmed the first heading and closing credit without absorbing neighboring text.",
+  "pdf_pages": [
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "陈素芝",
+      "why": "Confirmed from the original heading or printed credit."
+    },
+    {
+      "target": "p002",
+      "before": "鱼类还能适应不同的环境而有着不同的颜色，使自己体色与周围环境相似。特别是热带海洋中的鱼，它们颜色更是多种多样，光彩夺目。如生活在海藻丛中的花尾胡椒鲷，身上有着蓝色条纹和花绿斑点。在红色珊瑚礁附近的某些鱼，全身深红色。活动在澄清水域中玻璃鱼，身体几乎完全透明，甚至体内的骨头、内脏也可以看见。匍匐在海底泥沙上的比目鱼，身体是赤褐色的。生长在我国南海的西沙、南沙和东沙群岛热带鱼类，体色各式各样，花花绿绿，应有尽有，即使最有经验鉴赏家，也很难评定谁最美丽。还有些鱼，到了生殖期，雄性比雌性更加显得华丽、活泼，全身闪烁着宝石似的光彩。更有趣的是，有些鱼不但在不同的环境中有着不同的颜色，这些颜色并且在短期内能不断改变。如体色美丽的鮨〔yi））鱼能在短期内由黑变白，由黄变红，再由红变为浓绿或暗褐色，同时身上的斑点和条纹也能随之变色。",
+      "after": "鱼类还能适应不同的环境而有着不同的颜色，使自己的体色与周围环境相似。特别是热带海洋中的鱼，它们的颜色更是多种多样，光彩夺目。如生活在海藻丛中的花尾胡椒鲷，身上有着蓝色条纹和花绿斑点。在红色珊瑚礁附近的某些鱼，全身深红色。活动在澄清水域中的玻璃鱼，身体几乎完全透明，甚至体内的骨头、内脏也可以看见。匍匐在海底泥沙上的比目鱼，身体是赤褐色的。生长在我国南海的西沙、南沙和东沙群岛的热带鱼类，体色各式各样，花花绿绿，应有尽有，即使最有经验的鉴赏家，也很难评定谁最美丽。还有些鱼，到了生殖期，雄性比雌性更加显得华丽、活泼，全身闪烁着宝石似的光彩。更有趣的是，有些鱼不但在不同的环境中有着不同的颜色，这些颜色并且在短期内能不断改变。如体色美丽的鮨鱼，能在短期内由黑变白，由黄变红，再由红变为浓绿或暗褐色，同时身上的斑点和条纹也能随之变色。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/109-fish-colors.svg",
+      "why": "Retained the original scan crop with printed labels intact where present."
+    },
+    {
+      "target": "p003",
+      "before": "为什么有些鱼的颜色特别鲜艳，有些鱼颜色会发生变化呢？这是因为鱼的真皮内和鳞片里，具有色素细胞，其中有红、橙、黄、黑等色素。这些色素能够混合组成许多别颜色，使体色鲜艳，具有大小不同斑点或条纹等。在鱼类色素细胞内，还有一种叫鸟粪素的“银光”细胞，它和色素细胞混合后产生的色素，能使鱼的皮肤闪闪发光，放射出夺目的光芒。同时由于色素细胞的膨大和缩小，鱼的颜色就跟着发生变化。",
+      "after": "为什么有些鱼的颜色特别鲜艳，有些鱼的颜色会发生变化呢？这是因为鱼的真皮内和鳞片里，具有色素细胞，其中有红、橙、黄、黑等色素。这些色素能够混合组成许多别的颜色，使体色鲜艳，具有大小不同斑点或条纹等。在鱼类色素细胞内，还有一种叫鸟粪素的“银光”细胞，它和色素细胞混合后产生的色素，能使鱼的皮肤闪闪发光，放射出夺目的光芒。同时由于色素细胞的膨大和缩小，鱼的颜色就跟着发生变化。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "p004",
+      "before": "有些鱼色泽艳丽，妙态多姿，惹人喜爱，因此被送进水族馆或公园里，成为观赏性鱼类。",
+      "after": "有些鱼的色泽艳丽，妙态多姿，惹人喜爱，因此被送进水族馆或公园里，成为观赏性鱼类。",
+      "why": "Corrected OCR or rejoined/split blocks after reviewing the original printed pages."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF 202 prints 鮨〔yì〕.",
+      "why": "Retained the original gloss in the review record, not reader prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "109 opens at top; fish coloring illustration below."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "109 ends at 陈素芝 and 110 opens."
+    }
+  ],
+  "images": []
+}

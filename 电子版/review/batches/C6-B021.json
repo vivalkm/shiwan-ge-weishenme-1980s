@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B021",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_1",
   "article_ids": [
     "动物_1:104",
@@ -19,8 +19,7 @@
     197,
     198,
     199,
-    200,
-    201
+    200
   ],
   "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
   "input_article_sha256": {
@@ -31,16 +30,86 @@
     "动物_1:108": "3c8790cf7e7f10a563940a1ca22d6bb5a712a826727136303519a41f13bfd93a"
   },
   "created_at": "2026-12-16T03:53:53.258Z",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_1:104",
     "动物_1:105",
     "动物_1:106",
     "动物_1:107",
     "动物_1:108"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 动物_1:104 against its original scans. Start below 潘星光 on PDF 192."
+  "changed_files": [
+    "assets/restored/动物_1/104-scale-rings.svg",
+    "assets/restored/动物_1/105-scale-types.svg",
+    "assets/restored/动物_1/106-fish-bones.svg",
+    "assets/restored/动物_1/106-fish-skeleton.svg",
+    "assets/restored/动物_1/107-water-and-fish.svg",
+    "assets/restored/动物_1/108-anglerfish.svg",
+    "assets/restored/动物_1/108-luminous-fish.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B021-footers.svg",
+    "review/records/article-C6-B021-动物_1-104-2fbe298ad8.json",
+    "review/records/article-C6-B021-动物_1-105-7c88a98397.json",
+    "review/records/article-C6-B021-动物_1-106-f749cfe164.json",
+    "review/records/article-C6-B021-动物_1-107-1c75e7605c.json",
+    "review/records/article-C6-B021-动物_1-108-d8f67fdb7d.json",
+    "review/records/mapping-C6-B021.json",
+    "review/whole-pages/动物_1-0192.json",
+    "review/whole-pages/动物_1-0193.json",
+    "review/whole-pages/动物_1-0194.json",
+    "review/whole-pages/动物_1-0195.json",
+    "review/whole-pages/动物_1-0196.json",
+    "review/whole-pages/动物_1-0197.json",
+    "review/whole-pages/动物_1-0198.json",
+    "review/whole-pages/动物_1-0199.json",
+    "review/whole-pages/动物_1-0200.json",
+    "source/articles/动物_1/104.json",
+    "source/articles/动物_1/105.json",
+    "source/articles/动物_1/106.json",
+    "source/articles/动物_1/107.json",
+    "source/articles/动物_1/108.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "The parallel wave is complete. Resume C6-B024 at Animals 119 on PDF 221.",
+  "sealed_articles": {
+    "动物_1:104": "article-C6-B021-动物_1-104-2fbe298ad8",
+    "动物_1:105": "article-C6-B021-动物_1-105-7c88a98397",
+    "动物_1:106": "article-C6-B021-动物_1-106-f749cfe164",
+    "动物_1:107": "article-C6-B021-动物_1-107-1c75e7605c",
+    "动物_1:108": "article-C6-B021-动物_1-108-d8f67fdb7d"
+  },
+  "record_ids": [
+    "mapping-C6-B021",
+    "article-C6-B021-动物_1-104-2fbe298ad8",
+    "article-C6-B021-动物_1-105-7c88a98397",
+    "article-C6-B021-动物_1-106-f749cfe164",
+    "article-C6-B021-动物_1-107-1c75e7605c",
+    "article-C6-B021-动物_1-108-d8f67fdb7d"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:104": "fd95639fe7efaa9a58c2be8b1525026313137975503e35bc5cfc5162a613e095",
+    "动物_1:105": "5f005809147974f3c0b18dcb207940206f0279cafe3daa23bca9c982f3bc9aba",
+    "动物_1:106": "dff45986b99e590d1331956fb0cbf7d9446eacd8a092aac22f26db22d0d68e92",
+    "动物_1:107": "5a8415b71f91ec439c49182ae009bd16f269c961ebe8330f9aa089edcbb5c182",
+    "动物_1:108": "9b032f48411ab2ff37ae56836052246f35b21da05b403f6c6f2d51a9a162be5a"
+  },
+  "reviewed_pdf_pages": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+  ],
+  "updated_at": "2026-12-16T04:01:51.727Z",
+  "finished_at": "2026-12-16T04:01:51.727Z",
+  "observations": [
+    "Compared 动物_1:104 through 动物_1:108 with PDF 192–200. The originally assigned edge scans were viewed to confirm where the next article starts.",
+    "Review validation passed with no open findings. In-memory reader generation succeeded; published artifacts were not modified."
+  ]
 }
