@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B092-化学_2-032-1e490bd6d2",
+  "kind": "article_transcription",
+  "article_id": "化学_2:032",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "1e490bd6d29f4be5b2e1b62999c998d8af7476521798c4d4a03b2a5098f366c3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:24:32.681298+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    83,
+    84
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永熱",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p004",
+      "before": "最普通的媒染剂，要算是明矾了。人们在染色时，先把被染物放在明矾水溶液里浸一下，然后，拿去用热蒸汽吹。明矾的化学成分是硫酸铝钾，很容易水解。热蒸汽一吹，它就分解而生成氢氧化铝。氢氧化铝是白色胶状的沉淀，粘糊糊，挺象浆糊。当这浑身上下沾满“浆糊”的被染物，被浸到染料溶液里头去时，很快地染上了颜色，而且用水都洗不掉。",
+      "after": "最普通的媒染剂，要算是明矾了。人们在染色时，先把被染物放在明矾的水溶液里浸一下，然后，拿去用热蒸汽吹。明矾的化学成分是硫酸铝钾，很容易水解。热蒸汽一吹，它就分解而生成氢氧化铝。氢氧化铝是白色胶状的沉淀，粘糊糊，挺象浆糊。当这浑身上下沾满“浆糊”的被染物，被浸到染料溶液里头去时，很快地染上了颜色，而且用水都洗不掉。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "在我们中国，很早就会应用这种媒染方法了。我国历代的许多天然染料，都是用明矾做媒染剂的。氢氧化铝是两性的，它能与酸性物质作用，通常用来吸附一些酸性的染料。",
+      "after": "在我们中国，很早就会应用这种媒染的方法了。我国历代的许多天然染料，都是用明矾做媒染剂的。氢氧化铝是两性的，它能与酸性物质作用，通常用来吸附一些酸性的染料。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Printed page 70; original scan shows 化学_2:031 then 化学_2:032."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Printed page 71; original scan shows 化学_2:032 then 化学_2:033."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B093-化学_2-040-42e9d8706a",
+  "kind": "article_transcription",
+  "article_id": "化学_2:040",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "42e9d8706a85b0f391e77f6bf4a366dd13474f132fcf4dae16319260d0a55d26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:24:32.681298+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    98,
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "祝沛然",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "能不能省去溶剂，而又能使油漆保持原有的特性呢？人们试制成功了无溶剂油漆。无溶剂油漆不仅具有有溶剂漆的性能，而且还有许多独特的性能，这是油漆史上的一大革命。无溶剂油漆可以根据不同的需要，分别制成固体粉末状和低粘度的液体状。固体粉末状的无溶剂漆与加工机件装在一个密封的容器里，在一定的温度下，充入压缩空气使粉末状油漆飘撒和粘附在机件上，完成了涂刷工艺。低粘度液体状的无溶剂油漆，只需在合成过程中，控制它的分子量，就可以得到较稀的漆液，直接涂刷在机件上。",
+      "after": "能不能省去溶剂，而又能使油漆保持原有的特性呢？人们试制成功了无溶剂油漆。无溶剂油漆不仅具有有溶剂漆的性能，而且还有许多独特的性能，这是油漆史上的一大革新。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "无溶剂油漆可以根据不同的需要，分别制成固体粉末状和低粘度的液体状。固体粉末状的无溶剂漆与加工机件装在一个密封的容器里，在一定的温度下，充入压缩空气使粉末状油漆飘撒和粘附在机件上，完成了涂刷工艺。低粘度液体状的无溶剂油漆，只需在合成过程中，控制它的分子量，就可以得到较稀的漆液，直接涂刷在机件上。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "无溶剂油漆，是油漆向着水性化、固体粉末化、无溶剂化方向迈出的第一步，目前的生产还处于萌芽状态。由于受到合成材料品种、产量等因素的限制，所以现在的品种还不多，使用也不普遍。",
+      "after": "无溶剂油漆，是油漆向着水性化、固体粉末化、无溶剂化方向迈出的第一步，目前的生产还处于萌芽状态。由于受到合成材料的品种、产量等因素的限制，所以现在的品种还不多，使用也不普遍。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Printed page 85; original scan shows 化学_2:039 then 化学_2:040."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Printed page 86; original scan shows 化学_2:040 then 化学_2:041."
+    }
+  ],
+  "images": []
+}

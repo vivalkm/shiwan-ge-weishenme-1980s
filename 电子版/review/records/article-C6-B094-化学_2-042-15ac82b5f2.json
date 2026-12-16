@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B094-化学_2-042-15ac82b5f2",
+  "kind": "article_transcription",
+  "article_id": "化学_2:042",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "15ac82b5f2cea93437b3a0106346e6e565d837ae39a39fa5087727b2dce4914e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:24:32.681298+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    101,
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "鲍荣耀",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "我国晋代有一个“囊萤读书”的故事：一位著名的学者车胤［yin］，他十分好学，每当夜深人静，总是手不离书，学习不倦。可是他家里很穷，连灯油也买不起。这一点，没有难倒勤奋的车胤，他想法捉了许多萤火虫，放在纸袋里当作灯笼，就在这“灯笼”旁边攻读。",
+      "after": "我国晋代有一个“囊萤读书”的故事：一位著名的学者车胤，他十分好学，每当夜深人静，总是手不离书，学习不倦。可是他家里很穷，连灯油也买不起。这一点，没有难倒勤奋的车胤，他想法捉了许多萤火虫，放在纸袋里当作灯笼，就在这“灯笼”旁边攻读。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "另外还有一个故事：英国生理学家哈维，在古巴采集甲虫时，遇上一件奇事，有只青蛙的肚皮竟会发光。他把青蛙剖开以后，秘密揭开了-—原来这只贪吃青蛙，刚刚饱餐了一顿萤火虫。",
+      "after": "另外还有一个故事：英国生理学家哈维，在古巴采集甲虫时，遇上一件奇事，有只青蛙的肚皮竟会发光。他把青蛙剖开以后，秘密揭开了——原来这只贪吃的青蛙，刚刚饱餐了一顿萤火虫。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_2/042-p102-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/化学_2/042-p102-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p009",
+      "before": "那时候，在你房间里，再也看不见灯了。灯装到哪儿去啦？哈，它就在房子四壁和天花板上，原来人们把荧光化学物质涂在墙壁和天花板上了，一到天黑就发出明亮的冷",
+      "after": "那时候，在你房间里，再也看不见灯了。灯装到哪儿去啦？哈，它就在房子的四壁和天花板上，原来人们把荧光化学物质涂在墙壁和天花板上了，一到天黑就发出明亮的冷光。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF101：胤〔yìn〕。",
+      "why": "Preserved the original pronunciation gloss separately from the body."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed page 88; original scan shows 化学_2:041 then 化学_2:042."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed page 89; original scan shows 化学_2:042."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed page 90; original scan shows 化学_2:042 then 化学_2:043."
+    }
+  ],
+  "images": []
+}
