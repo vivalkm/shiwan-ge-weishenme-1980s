@@ -45,6 +45,7 @@
     "assets/restored/化学_1/045-p113-ocr-07.svg",
     "assets/restored/化学_1/045-p113-ocr-08.svg",
     "assets/restored/化学_1/046-p114-ocr-09.svg",
+    "assets/restored/化学_1/046-p114-radish-detail.svg",
     "assets/restored/化学_1/046-p115-ocr-10.svg",
     "assets/restored/化学_1/047-p116-ocr-11.svg",
     "assets/restored/化学_1/048-p117-ocr-12.svg",
@@ -52,6 +53,8 @@
     "review/evidence/pilot/C6-B067-footers.svg",
     "review/records/article-C6-B067-化学_1-045-d44d62f8bd.json",
     "review/records/article-C6-B067-化学_1-046-984c823763.json",
+    "review/records/article-C6-B067-化学_1-046-c6b750b653.json",
+    "review/records/article-C6-B067-化学_1-047-893a82310c.json",
     "review/records/article-C6-B067-化学_1-047-e3bf112306.json",
     "review/records/article-C6-B067-化学_1-048-0791c716be.json",
     "review/records/mapping-C6-B067.json",
@@ -73,8 +76,8 @@
   "next_action": "Resume C6-B068.",
   "sealed_articles": {
     "化学_1:045": "article-C6-B067-化学_1-045-d44d62f8bd",
-    "化学_1:046": "article-C6-B067-化学_1-046-984c823763",
-    "化学_1:047": "article-C6-B067-化学_1-047-e3bf112306",
+    "化学_1:046": "article-C6-B067-化学_1-046-c6b750b653",
+    "化学_1:047": "article-C6-B067-化学_1-047-893a82310c",
     "化学_1:048": "article-C6-B067-化学_1-048-0791c716be"
   },
   "record_ids": [
@@ -82,13 +85,15 @@
     "article-C6-B067-化学_1-045-d44d62f8bd",
     "article-C6-B067-化学_1-046-984c823763",
     "article-C6-B067-化学_1-047-e3bf112306",
-    "article-C6-B067-化学_1-048-0791c716be"
+    "article-C6-B067-化学_1-048-0791c716be",
+    "article-C6-B067-化学_1-046-c6b750b653",
+    "article-C6-B067-化学_1-047-893a82310c"
   ],
   "checkpoint_article_sha256": {
     "化学_1:044": "129553fc41a42fd239cb16f49382e9f0b4dcd1eb10d8a0a180aa2c67fab4883c",
     "化学_1:045": "f69b37d2798ea426453ef543788b3e2cc8d26dc778eb2ea9cebd49511d6cf8d1",
-    "化学_1:046": "be1a80ca720a0b58083ad2e060b56e0ffa99cc3c72f95267adad42386c29131a",
-    "化学_1:047": "9840e94286e5da4862a36f01f98eeca88ef4a3ff4e979232c9ebe080a4764a7f",
+    "化学_1:046": "cd1d0aa8f3c6eabc97d4e971e96832afacd56b83b073dea8d8310e97906aa6f0",
+    "化学_1:047": "f53170cdfa0567913e136e9b873dbf3ae99de310a272163cf48052a66e19f397",
     "化学_1:048": "d5c6bd86977f97a81df21d72b0a3a70cf7d95237f5e4ab3190b1a6dfe4525856"
   },
   "reviewed_pdf_pages": [
@@ -103,10 +108,11 @@
     118
   ],
   "finished_at": "2026-12-16T05:55:51.467465+00:00",
-  "updated_at": "2026-12-16T05:55:51.467465+00:00",
+  "updated_at": "2026-12-16T05:56:58.678965+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "044: historical strong-corrosive handling remains unchanged; no whole-article verification.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Corrected the zoom-confirmed 047 glyph 浓 and trimmed surrounding body text from 046 figure evidence. Older review records and crop retained as history."
   ]
 }

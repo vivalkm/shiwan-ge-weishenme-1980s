@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B067-化学_1-046-c6b750b653",
+  "kind": "article_transcription",
+  "article_id": "化学_1:046",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "c6b750b653fb478c5e3d8e17581f4a08eb76d0e2c0a78250d796ca0e82c6f1f4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:56:58.678965+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries. Reviewed a focused source close-up.",
+  "pdf_pages": [
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么过早加盐，豆会煮不炫？",
+      "after": "为什么过早加盐，豆会煮不烂？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "刘有常",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "也许妈妈曾经对你说过，煮豆时，盐别放得太早，要不豆就会煮不酥。这句话很有些化学道理。",
+      "after": "也许妈妈曾经对你说过，煮豆时，盐别放得太早，要不豆就会煮不酥。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "这句话很有些化学道理。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "你可以做个这样的实验：拿半截萝卜，把它的中心挖掉一部分，再倒进一点浓盐水，过几小时，你再看看萝卜里盐水多出来了，这是因为萝卜里水渗透出来了。",
+      "after": "你可以做个这样的实验：拿半截萝卜，把它的中心挖掉一部分，再倒进一点浓盐水，过几小时，你再看看萝卜里的盐水多出来了，这是因为萝卜里的水渗透出来了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/化学_1/046-p114-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "因为干黄豆中，水分是很少的，我们可以把它看做是浓溶液，而黄豆外面的那层皮，相当于一个半透膜，当黄豆浸到清水中去煮时候，就会发生渗透现象，结果是清水中的水分子，穿过黄豆皮进到了黄豆里面，使黄豆变胖了。黄豆只有充分浸胖以后，再经过一段时间煮，黄豆细胞才会被胀破使豆子煮酥。",
+      "after": "因为干黄豆中，水分是很少的，我们可以把它看做是浓溶液，而黄豆外面的那层皮，相当于一个半透膜，当黄豆浸到清水中去煮的时候，就会发生渗透现象，结果是清水中的水分子，穿过黄豆皮进到了黄豆里面，使黄豆变胖了。黄豆只有充分浸胖以后，再经过一段时间煮，黄豆细胞才会被胀破，使豆子煮酥。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/化学_1/046-p115-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig009",
+      "before": "assets/restored/化学_1/046-p114-ocr-09.svg",
+      "after": "assets/restored/化学_1/046-p114-radish-detail.svg",
+      "why": "Re-cropped the source illustration to exclude neighboring body text while preserving the artwork."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Printed page 100; original scan shows 化学_1:045 then 化学_1:046."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Printed page 101; original scan shows 化学_1:046 then 化学_1:047."
+    }
+  ],
+  "images": []
+}
