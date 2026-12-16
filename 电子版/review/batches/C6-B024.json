@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B024",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_1",
   "article_ids": [
     "动物_1:119",
@@ -30,16 +30,87 @@
     "动物_1:123": "486de7849607a019dde87cd070b6844d6821d21c87fb27081a1f664e0bda3ac7"
   },
   "created_at": "2026-12-16T04:01:51.727Z",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_1:119",
     "动物_1:120",
     "动物_1:121",
     "动物_1:122",
     "动物_1:123"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 动物_1:119 against its original scans, beginning at the heading below 118 on PDF 221."
+  "changed_files": [
+    "assets/restored/动物_1/119-salmon-and-wakasagi.svg",
+    "assets/restored/动物_1/119-waterfall.svg",
+    "assets/restored/动物_1/120-shark.svg",
+    "assets/restored/动物_1/121-stingray.svg",
+    "assets/restored/动物_1/122-electric-fish.svg",
+    "assets/restored/动物_1/122-electric-organ.svg",
+    "assets/restored/动物_1/122-electric-ray.svg",
+    "assets/restored/动物_1/123-shad-and-ilee.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B024-footers.svg",
+    "review/records/article-C6-B024-动物_1-119-f14ee7dd9c.json",
+    "review/records/article-C6-B024-动物_1-120-2cc0bcc0b9.json",
+    "review/records/article-C6-B024-动物_1-121-9c21c17700.json",
+    "review/records/article-C6-B024-动物_1-122-0227208312.json",
+    "review/records/article-C6-B024-动物_1-123-a25b54cf48.json",
+    "review/records/mapping-C6-B024.json",
+    "review/whole-pages/动物_1-0221.json",
+    "review/whole-pages/动物_1-0222.json",
+    "review/whole-pages/动物_1-0223.json",
+    "review/whole-pages/动物_1-0224.json",
+    "review/whole-pages/动物_1-0225.json",
+    "review/whole-pages/动物_1-0226.json",
+    "review/whole-pages/动物_1-0227.json",
+    "review/whole-pages/动物_1-0228.json",
+    "review/whole-pages/动物_1-0229.json",
+    "source/articles/动物_1/119.json",
+    "source/articles/动物_1/120.json",
+    "source/articles/动物_1/121.json",
+    "source/articles/动物_1/122.json",
+    "source/articles/动物_1/123.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B027 at article 134 on PDF 249.",
+  "sealed_articles": {
+    "动物_1:119": "article-C6-B024-动物_1-119-f14ee7dd9c",
+    "动物_1:120": "article-C6-B024-动物_1-120-2cc0bcc0b9",
+    "动物_1:121": "article-C6-B024-动物_1-121-9c21c17700",
+    "动物_1:122": "article-C6-B024-动物_1-122-0227208312",
+    "动物_1:123": "article-C6-B024-动物_1-123-a25b54cf48"
+  },
+  "record_ids": [
+    "mapping-C6-B024",
+    "article-C6-B024-动物_1-119-f14ee7dd9c",
+    "article-C6-B024-动物_1-120-2cc0bcc0b9",
+    "article-C6-B024-动物_1-121-9c21c17700",
+    "article-C6-B024-动物_1-122-0227208312",
+    "article-C6-B024-动物_1-123-a25b54cf48"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:119": "1bbc9909045b079a54d910746ddea0a496a7e0c0f5f4724d686435aa9e0729e4",
+    "动物_1:120": "ecc5ff0d874e40834f9b73a4af5838b77b3ca6e862b8eb7e63630f77c0174b46",
+    "动物_1:121": "239ca55c3d31caa3c0d68cd41257ba34356975aace6957890738733c5a2adc39",
+    "动物_1:122": "a305cc97ce93a3fad220e1555ec62afb90b618c1546fc7c5b551994710c390b6",
+    "动物_1:123": "3a9764d53d2697af05ccd86bc5b3da8a31b4e6a51ab4a20f31225aaa33099a31"
+  },
+  "reviewed_pdf_pages": [
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229
+  ],
+  "updated_at": "2026-12-16T04:13:44.615Z",
+  "finished_at": "2026-12-16T04:13:44.615Z",
+  "observations": [
+    "Compared 动物_1:119–动物_1:123 with the original scans and checked actual article ends. Shared pages were reconciled before marking them complete.",
+    "Review check and in-memory reader generation passed; generated HTML on disk remains unchanged."
+  ]
 }

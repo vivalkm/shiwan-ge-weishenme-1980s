@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B024-动物_1-119-f14ee7dd9c",
+  "kind": "article_transcription",
+  "article_id": "动物_1:119",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f14ee7dd9c69e8157bdd778b11c85392c33f90a472ada677e5d2b014d24e47c5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:12:57.426Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "209",
+      "after": "208",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/119-salmon-and-wakasagi.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p002",
+      "before": "如盛产于我国东北黑龙江名贵冷水鱼大马哈鱼就是这样。这种鱼平时生长在日本东北部的海洋中，4岁后，为了产卵竟千里迢迢，以33天内游泳1400公里的极快速度横渡鄂霍次克海，穿过千岛群岛，绕过库页岛到达黑龙江河口。到了黑龙江后，它就不再吃东西，并仍以每天35公里的速度溯河而上，而且是不畏险阻，即使遇到1米高的瀑布也能奋跃而过。这样又花了1个月时间约在9～11月间才到达水冷流急的河道产卵场。经过长途逆流游泳后，鱼体内能量已经大量消耗，据资料记载经这场洄游活动，大马哈鱼体内的脂肪耗去了97%以上，蛋白质耗去57%以上。",
+      "after": "如盛产于我国东北黑龙江的名贵冷水鱼大马哈鱼就是这样。这种鱼平时生长在日本东北部的海洋中，4岁后，为了产卵竟千里迢迢，以33天内游泳1400公里的极快速度，横渡鄂霍次克海，穿过千岛群岛，绕过库页岛，到达黑龙江河口。到了黑龙江后，它就不再吃东西，并仍以每天35公里的速度溯河而上，而且是不畏险阻，即使遇到1米高的瀑布也能奋跃而过。这样又花了1个月时间，约在9～11月间才到达水冷流急的河道产卵场。经过长途逆流游泳后，鱼体内能量已经大量消耗。据资料记载，经这场洄游活动，大马哈鱼体内的脂肪耗去了97%以上，蛋白质耗去57%以上。在这样情况下，雌鱼还要花6～7天时间，用身体和尾巴在河底的石砾中挖掘一个长2米、宽1.5米的产卵窝。它再经过产卵的大量消耗后就会死去。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/119-waterfall.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p005",
+      "before": "江河中的鳗鲡也是产卵后死去的一种。但它与上述两种鱼的产卵洄游方向正好相反。它在淡水中生活了8年以后开始性成熟，这时在需要产卵的刺激下，不管原来生活在山涧溪峪，还是池沟沼泽，都纷纷长途游向海洋深处产卵，即使原来生活的水域与海洋并无水道相通，它也会穿过陆地游向目的地，产卵后也相继死亡。",
+      "after": "江河中的鳗鲡也是产卵后死去的一种。但它与上述两种鱼的产卵洄游的方向正好相反。它在淡水中生活了8年以后开始性成熟，这时在需要产卵的刺激下，不管原来生活在山涧溪峪，还是池沟沼泽，都纷纷长途游向海洋深处产卵，即使原来生活的水域与海洋并无水道相通，它也会穿过陆地游向目的地，产卵后也相继死亡。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "在这样情况下，雌鱼还要花6～7天时间，用身体和尾巴在河底的石砾中挖掘一个长2米、宽1.5米产卵窝。它再经过产卵的大量消耗后就会死去。",
+      "after": "",
+      "why": "Merged printed paragraph continuation without removing its prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "118 closes; 119 starts with the labeled fish at the lower part of the page."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "119 ends after the waterfall illustration and closing author credit."
+    }
+  ],
+  "images": []
+}

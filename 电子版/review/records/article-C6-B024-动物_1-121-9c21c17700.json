@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B024-动物_1-121-9c21c17700",
+  "kind": "article_transcription",
+  "article_id": "动物_1:121",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "9c21c177007d119ced8b0e1b7c134675981ed0d1205411c4532f50c7b3c390b9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:12:57.426Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    224,
+    225,
+    226
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王幼槐",
+      "after": "黄正一",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p002",
+      "before": "魟，也叫鲔〔pu］鱼是一类鱼的总称。这类鱼身体扁平，略呈圆形也有人叫它“锅盖鱼”。魟有一条细长如鞭的尾巴，有些种类尾背上长有一枚粗壮的刺。就是这枚尾刺，人被螫后很快会引起红肿疼痛，甚至昏晕。",
+      "after": "魟，也叫鯆鱼，是一类鱼的总称。这类鱼身体扁平，略呈圆形，也有人叫它“锅盖鱼”。魟有一条细长如鞭的尾巴，有些种类尾背上长有一枚粗壮的刺。就是这枚尾刺，人被螫后很快会引起红肿疼痛，甚至昏晕。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_1/121-stingray.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p006",
+      "before": "原来这类鱼尾刺是一种毒器，它由毒腺、毒刺和沟管三部分组成。毒腺在尾刺腹面两侧有？条管，沟内有灰色柔软腺体细胞和粘液细胞，这些细胞会分泌白色的毒汁沿刺两侧的沟流到毒刺的尖端，当刺螫入其他动物体时，毒汁就会使被害者中毒。因此，渔业工人捕获了这种鱼，往往立即把它的尾刺斩去，以免被它螫伤。",
+      "after": "原来这类鱼的尾刺是一种毒器，它由毒腺、毒刺和沟管三部分组成。毒腺在尾刺腹面两侧有2条管，沟内有灰色柔软腺体细胞和粘液细胞，这些细胞会分泌白色的毒汁，沿刺两侧的沟流到毒刺的尖端，当刺螫入其他动物体时，毒汁就会使被害者中毒。因此，渔业工人捕获了这种鱼，往往立即把它的尾刺斩去，以免被它螫伤。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "在鱼类中，具有这一类毒刺的鱼，在我国就有100余种，多栖于海洋，它们一般生活在浅海地带，营底栖生活常将身体埋在泥沙中，整个身体往往和周围环境十分相似不易被发现。同时，它们还具有这种有毒武器抵御敌害侵袭。",
+      "after": "在鱼类中，具有这一类毒刺的鱼，在我国就有100余种，多栖于海洋，它们一般生活在浅海地带，营底栖生活，常将身体埋在泥沙中，整个身体往往和周围环境十分相似，不易被发现。同时，它们还具有这种有毒武器抵御敌害的侵袭。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF 225 prints 鯆〔pū〕; the pinyin gloss remains here.",
+      "why": "Preserved the printed gloss in the review record, not reader body."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "120 ends above the opening of 121."
+    },
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "121 continues beside the stingray drawing."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "121 ends; 122 opens with two figures, one labeled 发电器官."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B026-动物_1-130-60375fbc74",
+  "kind": "article_transcription",
+  "article_id": "动物_1:130",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "60375fbc7420470e62dc5a315b4df3d6fa2dc9a2be3a143eb3731b518fb3d725",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:12:57.426Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    241,
+    242
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "泥鳅为什么会生泡？",
+      "after": "泥鳅为什么会吐泡？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "229",
+      "after": "228",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "p002",
+      "before": "大家知道，泥鳅是一种体形扁而长的鱼，它平常和其他鱼类一样，也是用鳃进行呼吸的。可是，当水中氧气缺乏时如果仍然用鳃呼吸，就满足不了生活的需要，这时，它可以冲出水面用口直接吸入空气，并暂时把肠子作为呼吸器官用它来代替鳃进行呼吸。",
+      "after": "大家知道，泥鳅是一种体形扁而长的鱼，它平常和其他鱼类一样，也是用鳃进行呼吸的。可是，当水中氧气缺乏时，如果仍然用鳃呼吸，就满足不了生活的需要，这时，它可以冲出水面用口直接吸入空气，并暂时把肠子作为呼吸器官，用它来代替鳃进行呼吸。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/130-loach-breathing.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "说来有些奇怪，鱼怎么能用肠子呼吸呢？原来，泥鳅的肠子，并不象普通鱼的肠子那样在肚子里绕来绕去，缠上十圈八圈；它的肠子把食道和肛门通连在一起，形成一条直管，而且薄得象肠衣那样透明，上面布满了毛细血管。这条又直又短的肠子，既有消化食物功能，又起代替鳃进行呼吸的作用。",
+      "after": "说来有些奇怪，鱼怎么能用肠子呼吸呢？原来，泥鳅的肠子，并不象普通鱼的肠子那样在肚子里绕来绕去，缠上十圈八圈；它的肠子把食道和肛门通连在一起，形成一条直管，而且薄得象肠衣那样透明，上面布满了毛细血管。这条又直又短的肠子，既有消化食物的功能，又起代替鳃进行呼吸的作用。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "当泥鳅感到水里含氧不足时候，就不时地把嘴冒出水面，狠狠地吞下一口空气，然后立刻钻到水底。空气被吞到肠子里以后，肠壁上的血管就吸取了其中的氧气，剩下气体和从血液中放出二氧化碳气，象“放屁”一样由肛门排到水里。这时，水面上就冒出很多的气泡。水中氧气越少，泥鳅吞取空气的次数越多，否则就活不下去，据统计，在无氧的水中，它们每小时要到水面上吞取空气70次，以维持生活。",
+      "after": "当泥鳅感到水里含氧不足的时候，就不时地把嘴冒出水面，狠狠地吞下一口空气，然后立刻钻到水底。空气被吞到肠子里以后，肠壁上的血管就吸取了其中的氧气，剩下的气体和从血液中放出的二氧化碳气，象“放屁”一样由肛门排到水里。这时，水面上就冒出很多的气泡。水中氧气越少，泥鳅吞取空气的次数越多，否则就活不下去，据统计，在无氧的水中，它们每小时要到水面上吞取空气70次，以维持生活。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "129 closes and 130 opens."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "130 continues beside the oxygen diagram and closes."
+    }
+  ],
+  "images": []
+}
