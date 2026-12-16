@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B020-动物_1-099-200bffb291",
+  "kind": "article_transcription",
+  "article_id": "动物_1:099",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "200bffb2917d0b3621de08ccdeea5985af22de4ccd92451695ee7e239b23dd60",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    183,
+    184
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么蚂蚁会打饺？",
+      "after": "为什么蚂蚁会打仗？",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "171",
+      "after": "170",
+      "why": "The printed closing credit is on the earlier page; the following page begins the next article."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/099-ant-trails-upright.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_1/099-ant-trails-bottom.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p002",
+      "before": "为什么蚂蚁会打仗呢？英国著名生物进化论者达尔文，在其“生存斗争”学说中说：“自然界一切生物，为了获得食物、水分、阳光、生活场所，以及进行繁殖过程中，必须跟不利的环境条件、跟敌害跟竞争者发生斗争。斗争结果，必然有大批个体死亡。”他还把生存斗争分为三种：生物体与无机自然条件的斗争、种间斗争和种内斗争。",
+      "after": "为什么蚂蚁会打仗呢？英国著名生物进化论者达尔文，在其“生存斗争”学说中说：“自然界一切生物，为了获得食物、水分、阳光、生活场所，以及进行繁殖过程中，必须跟不利的环境条件、跟敌害、跟竞争者发生斗争。斗争结果，必然有大批个体死亡。”他还把生存斗争分为三种：生物体与无机自然条件的斗争、种间斗争和种内斗争。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_1/099-ant-nest.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p004",
+      "before": "为了证明这个现象，他们做了以下实验：把不同窝所蚂蚁放在一起，它们的触角一碰，就立刻杀起来；相反，把同窝蚂蚁放在一起，它们相遇以后，不但不打不咬，还能互相食。",
+      "after": "为了证明这个现象，他们做了以下实验：把不同窝的蚂蚁放在一起，它们的触角一碰，就立刻咬杀起来；相反，把同窝蚂蚁放在一起，它们相遇以后，不但不打不咬，还能互相喂食。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "p005",
+      "before": "昆虫学家对以上事实这样解释：不同窝的妈蚁，身上都有一种特殊的“窝味”。这种“窝味”又与窝的建筑材料、储藏的食物和本身分泌物的不同而不同。每一只蚂蚁都有辨别“窝味”的本领。一旦发现另外妈蚁不是自己家里的成员，就哎杀斗争起来，慢慢地形成“大战”。有趣的是，把正在杀斗争蚂蚁，用水洗掉身上的“窝味”，再把它们放在一起，它们相遇后，就安然无事地各自走开。如果在一只蚂蚁身上酒些香料，它就不能回窝，同窝蚂蚁将误认它是敌害而被驱赶出来。",
+      "after": "昆虫学家对以上事实这样解释：不同窝的蚂蚁，身上都有一种特殊的“窝味”。这种“窝味”又与窝的建筑材料、储藏的食物和本身分泌物的不同而不同。每一只蚂蚁都有辨别“窝味”的本领。一旦发现另外的蚂蚁不是自己家里的成员，就咬杀斗争起来，慢慢地形成“大战”。有趣的是，把正在咬杀斗争的蚂蚁，用水洗掉身上的“窝味”，再把它们放在一起，它们相遇后，就安然无事地各自走开。如果在一只蚂蚁身上洒些香料，它就不能回窝，同窝的蚂蚁将误认它是敌害而被驱赶出来。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "p006",
+      "before": "也有人认为，蚂蚁成群打仗咬杀，与群体大小有直接关系。特别是不同群蚁相遇一起，立刻会引起战斗。单只的蚂蚁相遇，咳杀斗争机会就少了。",
+      "after": "也有人认为，蚂蚁成群打仗咬杀，与群体大小有直接关系。特别是不同群蚁相遇一起，立刻会引起战斗。单只的蚂蚁相遇，咬杀斗争机会就少了。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "098 closes at 陈宁生; 099 begins below alongside the ant trails."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Only 099, through 王世维."
+    }
+  ],
+  "images": []
+}

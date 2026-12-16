@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B018-动物_1-092-66d015b837",
+  "kind": "article_transcription",
+  "article_id": "动物_1:092",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "66d015b8375775c6aa2bdc97eca107799ab2cb614d48e2689c1d52d2d0a6e190",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    171,
+    172
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨集昆",
+      "after": "李继庸",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "蜜蜂会螫人，这是大家都知道的，所以很多人怕蜜蜂。其实，蜜蜂不到万不得已时是不会螫人。因为蜜蜂螫人以后，自己也要死去。",
+      "after": "蜜蜂会螫人，这是大家都知道的，所以很多人怕蜜蜂。其实，蜜蜂不到万不得已时是不会螫人的，因为蜜蜂螫人以后，自己也要死去。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "p002",
+      "before": "蜂在什么情况下要螫人呢？蜜蜂不喜欢黑色的东西和酒、葱、蒜等特殊气味所以当养蜂人管理蜂群时如果穿着黑色衣服，身上带有酒、葱、蒜等特殊气味接近蜂群时，就有挨螫的危险。蜜蜂和其他很多生物一样有自卫的本能，如果我们去扑打它，也有挨螫的可能。蜂是用腹部末端的刺针螫人的，刺针是由一根背刺针和两根腹刺针组成，后面接着大、小毒腺和内脏器官，腹刺针尖端有好几个小倒钩；当蜜蜂刺针螫入人体皮肤以后，再拔出刺针时，由于小倒钩牢固地钩住了皮肤，所以刺针连同一部分内脏也一起脱落下来，这样，蜜蜂当然会遭到死亡。所以，蜜蜂不到万不得已时是不会螫人的。",
+      "after": "蜜蜂在什么情况下要螫人呢？蜜蜂不喜欢黑色的东西和酒、葱、蒜等特殊气味，所以当养蜂人管理蜂群时如果穿着黑色衣服，身上带有酒、葱、蒜等特殊气味接近蜂群时，就有挨螫的危险。蜜蜂和其他很多生物一样有自卫的本能，如果我们去扑打它，也有挨螫的可能。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/动物_1/092-stinging.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "蜜蜂螫人后自己为什么会死去呢？蜜蜂是用腹部末端的刺针螫人的，刺针是由一根背刺针和两根腹刺针组成，后面接着大、小毒腺和内脏器官，腹刺针尖端有好几个小倒钩；当蜜蜂刺针螫入人体的皮肤以后，再拔出刺针时，由于小倒钩牢固地钩住了皮肤，所以刺针连同一部分内脏也一起脱落下来，这样，蜜蜂当然会遭到死亡。所以，蜜蜂不到万不得已时是不会螫人的。但当蜜蜂螫到那种身上覆盖着硬质表皮的昆虫时，它可以从形成的破口中拔回刺针，而自己免于死去。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/动物_1/092-stinger.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p003",
+      "before": "但当蜜蜂螫到那种身上覆盖着硬质表皮的昆虫时，它可以从形成的破口中拔回刺针，而自己免于死去。",
+      "after": "",
+      "why": "Merged the unindented continuation into the preceding paragraph, retaining its text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "091 closes, followed by 092 and its illustration."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "092 closes beside the stinger; 093 begins below with bee castes."
+    }
+  ],
+  "images": []
+}

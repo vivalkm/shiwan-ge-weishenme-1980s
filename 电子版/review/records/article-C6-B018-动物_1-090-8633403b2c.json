@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B018-动物_1-090-8633403b2c",
+  "kind": "article_transcription",
+  "article_id": "动物_1:090",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "8633403b2ca412095862191f39bece3660354f5d0611670425186e280ebd69a6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "马素芳",
+      "after": "孙仲康",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "雷雨前蚊虫特别多，其原因是昆虫趋化性问题（即昆虫对于某些特殊气味的化学物质，具有一定的趋向或忌避的反应）。天气炎热或者空气中湿度大，人的皮肤上会分泌出许多含有氨基酸、乳酸和胺类等化合物而这些废物因闷热不能迅速挥发掉，但对蚊虫却有诱集作用，因而引起它们追随叮人。最近有昆虫学家研究发现，蚊虫那对触须对“二氧化碳”也非常敏感，能“顺风”闻及而来。这就说明了，为什么雷雨前的闷热天，在人附近蚊虫特别多的原因。不过，某些挥发性物质，对昆虫反而有驱避作用。我国劳动人民早知道焚烧蚊虫香或燃点艾叶等药草，就能驱避蚊虫。因此，掌握昆虫特有的某些趋化性，可用来驱避害虫；或在杀虫剂中加些它喜欢引诱物，使灭虫效果更为显著。",
+      "after": "雷雨前蚊虫特别多，其原因是昆虫趋化性问题（即昆虫对于某些特殊气味的化学物质，具有一定的趋向或忌避的反应）。天气炎热或者空气中湿度大，人的皮肤上会分泌出许多含有氨基酸、乳酸和胺类等化合物，而这些废物因闷热不能迅速挥发掉，但对蚊虫却有诱集作用，因而引起它们追随叮人。最近有昆虫学家研究发现，蚊虫的那对触须对“二氧化碳”也非常敏感，能“顺风”闻及而来。这就说明了，为什么雷雨前的闷热天，在人附近蚊虫特别多的原因。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_1/090-mosquito.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "不过，某些挥发性物质，对昆虫反而有驱避作用。我国劳动人民早知道焚烧蚊虫香或燃点艾叶等药草，就能驱避蚊虫。因此，掌握昆虫特有的某些趋化性，可用来驱避害虫；或在杀虫剂中加些它喜欢的引诱物，使灭虫效果更为显著。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_1/090-outdoors.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "089 ends, followed by the opening of 090."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "090 ends and 091 starts below."
+    }
+  ],
+  "images": []
+}

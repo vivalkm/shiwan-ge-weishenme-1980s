@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B018-动物_1-093-447cb7340d",
+  "kind": "article_transcription",
+  "article_id": "动物_1:093",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "447cb7340d529311b154599f38515e313aee8a139e21539fb4ef69c7f100edd7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么蜜峰能知道什么地方可以采蜜？",
+      "after": "为什么蜜蜂能知道什么地方可以采蜜？",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "李继庸",
+      "after": "于瑞荣",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/动物_1/093-bee-castes.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p003",
+      "before": "当春暖花开天气温暖的季节，一些作侦察工作的蜜蜂就飞出外去寻找蜜源。当侦察兵在外面找到了蜜源，它就吸上一点花蜜和花粉，很快地飞回来。回到蜂群后，它就不停地跳起舞来。你不要以为这仅仅是一种欢乐表现；其实这舞蹈是蜜蜂用来表示蜜源的远近和方向的。蜜蜂舞蹈一般有圆形舞和8字舞两种。如果找到的蜜源离开自己不太远，就在巢脾上（蜜蜂用来装蜜、孵育小蜜蜂和住宿地方）表演圆形舞；如果蜜源离得比较远，就表演8字舞。在跳舞时如果头向着上面，那么蜜源就是在对着太阳的方向，要是头向着下面，蜜源就是在背着太阳的方向。",
+      "after": "当春暖花开天气温暖的季节，一些作侦察工作的蜜蜂就飞出箱外去寻找蜜源。当侦察兵在外面找到了蜜源，它就吸上一点花蜜和花粉，很快地飞回来。回到蜂群后，它就不停地跳起舞来。你不要以为这仅仅是一种欢乐的表现；其实这舞蹈是蜜蜂用来表示蜜源的远近和方向的。蜜蜂舞蹈一般有圆形舞和8字舞两种。如果找到的蜜源离开自己不太远，就在巢脾上（蜜蜂用来装蜜、孵育小蜜蜂和住宿的地方）表演圆形舞；如果蜜源离得比较远，就表演8字舞。在跳舞时如果头向着上面，那么蜜源就是在对着太阳的方向，要是头向着下面，蜜源就是在背着太阳的方向。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/动物_1/093-bee-dances.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "092 closes beside the stinger; 093 begins below with bee castes."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "093 closes after the bee dances, and 094 begins below."
+    }
+  ],
+  "images": []
+}

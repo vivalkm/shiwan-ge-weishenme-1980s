@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B020-动物_1-103-25304a4249",
+  "kind": "article_transcription",
+  "article_id": "动物_1:103",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "25304a4249283f4505dea1f40700df0e7b53b81da4937d19322b5b518db18d5b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    191,
+    192
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王幼槐",
+      "after": "潘星光",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "当你提鱼时或在菜场上买鱼时，总会发觉鱼体表面沾满了一层滑溜溜的粘液，拿它时感到不方便。粘液对鱼本身来说，却有着很重要的保护作用。",
+      "after": "当你捉鱼时或在菜场上买鱼时，总会发觉鱼体表面沾满了一层滑溜溜的粘液，拿它时感到不方便。粘液对鱼本身来说，却有着很重要的保护作用。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/动物_1/103-handling-fish.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p002",
+      "before": "当鱼活着的时候，它的皮肤上有一种能分泌粘液的杯状细胞，不断地在分泌着粘液。这些布满鱼体全身的粘液，能减少鱼体在水中的摩擦，使鱼游得更方便，同时又能保护它不受寄生物、霉菌、纖菌和其他微小的生物所侵蚀，又能使皮肤具有一种正常渗透能力，防止体外物质随便进入身体里面，影响鱼体正常生活的能力。此外，粘液还有凝结和沉淀水中浮泥的力量，使它生活环境的水清澈，对于栖息在经常混浊的水中的鱼，多少有延长生命的用处。对栖息在清水中的鱼类，当洪水或暴雨后引起水混浊的时候，粘液也起着同样的作用，能直接使身体表面和鳃中的泥沉淀，保证鱼体表面光滑，鳃清洁，顺利地进行呼吸，维持生命。",
+      "after": "当鱼活着的时候，它的皮肤上有一种能分泌粘液的杯状细胞，不断地在分泌着粘液。这些布满鱼体全身的粘液，能减少鱼体在水中的摩擦，使鱼游得更方便，同时又能保护它不受寄生物、霉菌、细菌和其他微小的生物所侵蚀，又能使皮肤具有一种正常的渗透能力，防止体外物质随便进入身体里面，影响鱼体正常生活的能力。此外，粘液还有凝结和沉淀水中浮泥的力量，使它生活环境的水清澈，对于栖息在经常混浊的水中的鱼，多少有延长生命的用处。对栖息在清水中的鱼类，当洪水或暴雨后引起水混浊的时候，粘液也起着同样的作用，能直接使身体表面和鳃中的泥沉淀，保证鱼体表面光滑，鳃清洁，顺利地进行呼吸，维持生命。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig012",
+      "before": "",
+      "after": "assets/restored/动物_1/103-mucus-fish.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p003",
+      "before": "刺鱼在生殖季节，雄鱼能以体表的粘液和植物枝条茎等物造成鱼巢，便于雌鱼产卵。有种斗鱼，雄鱼能吹出气泡并放出稠密的粘液于水中，造成浮性的泡沫状块，卵就附着在泡沫块的下面。",
+      "after": "刺鱼在生殖季节，雄鱼能以体表的粘液和植物的枝条、茎等物造成鱼巢，便于雌鱼产卵。有种斗鱼，雄鱼能吹出气泡并放出稠密的粘液于水中，造成浮性的泡沫状块，卵就附着在泡沫块的下面。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "102 closes; 103 opens below and continues beside the fish illustrations."
+    },
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "103 closes at 潘星光; 104 begins below and has not been article-verified."
+    }
+  ],
+  "images": []
+}

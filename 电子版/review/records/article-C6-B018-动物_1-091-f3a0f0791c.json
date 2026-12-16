@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B018-动物_1-091-f3a0f0791c",
+  "kind": "article_transcription",
+  "article_id": "动物_1:091",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f3a0f0791c3406f4648c3d4952a2ed23273d80c4d1efcca8636061b40c0685c8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:53:05.430Z",
+  "method": "title_author: Compared original printed heading and closing author credit.\nbody: Compared readable prose and checked page continuations.\nformulas_tables: Checked numerical statements where present; no equations or tables were observed in these article spans.\nfigures_captions: Checked original illustrations and labels; retained the restored crop references.\nomissions_duplicates: Checked around illustrations, paragraph breaks and page boundaries for missed or repeated text.\narticle_boundaries: Checked from the opening heading to the closing credit and excluded neighboring material.",
+  "pdf_pages": [
+    169,
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "孙仲康",
+      "after": "杨集昆",
+      "why": "Compared against the original title or closing credit."
+    },
+    {
+      "target": "p002",
+      "before": "问题说穿了，一点也不奇怪，因为马蜂也好，蜜蜂也好无论什么蜂，它所以会螫人，是因为它肚子里有一个刺针，针的基部连着毒腺，一旦螫进去就有毒水注射出来，所以人被螫了感到非常疼痛。",
+      "after": "问题说穿了，一点也不奇怪，因为马蜂也好，蜜蜂也好，无论什么蜂，它所以会螫人，是因为它肚子里有一个刺针，针的基部连着毒腺，一旦螫进去就有毒水注射出来，所以人被螫了感到非常疼痛。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/动物_1/091-wasp-on-leaf.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    },
+    {
+      "target": "p004",
+      "before": "那么，为什么我们遇到的蜂，一般都会螫人呢？那是因为雌蜂多雄蜂少的缘故。在花间采蜜的蜜蜂都是工蜂（不会繁殖后代雌蜂），而不螫人的雄蜂平常根本不飞出巢来。马蜂呢？在春夏之际都是些雌的，很少有雄的，所以都能螫人。秋天到来时候，天气渐冷了，雌蜂要准备藏起来过冬，这时繁殖出来大批的雄蜂与雌蜂交配以保持后代。所以说秋天马蜂不螫人，只不过是指那些雄马蜂而已。至于怎么来区别马蜂的雌雄，这很简单，可以看它们头部的颜色：脸焦黄的是雌蜂，都能螫人而苍白的是雄蜂，它是没有刺针。只要你看得清、认得准，那么用手去抓它也不会螫你的。当然，如果你不识马蜂的雌雄，偶然抓到一只雌蜂，即使是在秋天，也会被它螫一下的。",
+      "after": "那么，为什么我们遇到的蜂，一般都会螫人呢？那是因为雌蜂多雄蜂少的缘故。象在花间采蜜的蜜蜂都是工蜂（不会繁殖后代的雌蜂），而不螫人的雄蜂平常根本不飞出巢来。马蜂呢？在春夏之际都是些雌的，很少有雄的，所以都能螫人。秋天到来的时候，天气渐冷了，雌蜂要准备藏起来过冬，这时繁殖出来大批的雄蜂，与雌蜂交配以保持后代。所以说秋天的马蜂不螫人，只不过是指那些雄马蜂而已。至于怎么来区别马蜂的雌雄，这很简单，可以看它们头部的颜色：脸焦黄的是雌蜂，都能螫人，而苍白的是雄蜂，它是没有刺针的。只要你看得清、认得准，那么用手去抓它也不会螫你的。当然，如果你不识马蜂的雌雄，偶然抓到一只雌蜂，即使是在秋天，也会被它螫一下的。",
+      "why": "Restored printed wording or paragraph structure after visual comparison."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_1/091-wasp-nest.svg",
+      "why": "Retained the corresponding original scan illustration (or its explicitly labeled fragment)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "090 ends and 091 starts below."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Only 091, continuing around the wasp illustrations."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "091 closes, followed by 092 and its illustration."
+    }
+  ],
+  "images": []
+}

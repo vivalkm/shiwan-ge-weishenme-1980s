@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B018",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_1",
   "article_ids": [
     "动物_1:089",
@@ -28,16 +28,85 @@
     "动物_1:093": "4a3bcbcd35e4e66f17275a09aa3dda4495b6b50ef6d4b843e3bd94c67d647bbd"
   },
   "created_at": "2026-12-16T03:44:49.718Z",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_1:089",
     "动物_1:090",
     "动物_1:091",
     "动物_1:092",
     "动物_1:093"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 动物_1:089 against its original scans. Start below the closing credit for article 088 on PDF 167."
+  "changed_files": [
+    "assets/restored/动物_1/089-mosquito-flight.svg",
+    "assets/restored/动物_1/089-swarm.svg",
+    "assets/restored/动物_1/090-mosquito.svg",
+    "assets/restored/动物_1/090-outdoors.svg",
+    "assets/restored/动物_1/091-wasp-nest.svg",
+    "assets/restored/动物_1/091-wasp-on-leaf.svg",
+    "assets/restored/动物_1/092-stinger.svg",
+    "assets/restored/动物_1/092-stinging.svg",
+    "assets/restored/动物_1/093-bee-castes.svg",
+    "assets/restored/动物_1/093-bee-dances.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B018-footers.svg",
+    "review/records/article-C6-B018-动物_1-089-4bdbf117be.json",
+    "review/records/article-C6-B018-动物_1-090-8633403b2c.json",
+    "review/records/article-C6-B018-动物_1-091-f3a0f0791c.json",
+    "review/records/article-C6-B018-动物_1-092-66d015b837.json",
+    "review/records/article-C6-B018-动物_1-093-447cb7340d.json",
+    "review/records/mapping-C6-B018.json",
+    "review/whole-pages/动物_1-0167.json",
+    "review/whole-pages/动物_1-0168.json",
+    "review/whole-pages/动物_1-0169.json",
+    "review/whole-pages/动物_1-0170.json",
+    "review/whole-pages/动物_1-0171.json",
+    "review/whole-pages/动物_1-0172.json",
+    "review/whole-pages/动物_1-0173.json",
+    "source/articles/动物_1/089.json",
+    "source/articles/动物_1/090.json",
+    "source/articles/动物_1/091.json",
+    "source/articles/动物_1/092.json",
+    "source/articles/动物_1/093.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "C6-B019 was completed in the same parallel wave; the next pending batch is C6-B021.",
+  "sealed_articles": {
+    "动物_1:089": "article-C6-B018-动物_1-089-4bdbf117be",
+    "动物_1:090": "article-C6-B018-动物_1-090-8633403b2c",
+    "动物_1:091": "article-C6-B018-动物_1-091-f3a0f0791c",
+    "动物_1:092": "article-C6-B018-动物_1-092-66d015b837",
+    "动物_1:093": "article-C6-B018-动物_1-093-447cb7340d"
+  },
+  "record_ids": [
+    "mapping-C6-B018",
+    "article-C6-B018-动物_1-089-4bdbf117be",
+    "article-C6-B018-动物_1-090-8633403b2c",
+    "article-C6-B018-动物_1-091-f3a0f0791c",
+    "article-C6-B018-动物_1-092-66d015b837",
+    "article-C6-B018-动物_1-093-447cb7340d"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_1:089": "ac54d076e2f283f27843763dff41ee6ad8900a4a5e4ced83eea8da4b95c0704d",
+    "动物_1:090": "d934c27f00d0be5d6a692ca21cde6cd569e2b32a0e2082a06b5b9147d29f5f23",
+    "动物_1:091": "cc8d1cc24bda7e970f2262d779a0036a55e1cf02b509bb5da37b76ff9b6603b0",
+    "动物_1:092": "086a405bd0fa4097a484c6dd128696587e416a8df1baf8a5091f8a4618f09757",
+    "动物_1:093": "de461650dfb4623765301fa26ecf7dc16947c0258d332d185a6bbfdcdd115016"
+  },
+  "reviewed_pdf_pages": [
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173
+  ],
+  "updated_at": "2026-12-16T03:53:53.258Z",
+  "finished_at": "2026-12-16T03:53:53.258Z",
+  "observations": [
+    "Compared 动物_1:089 through 动物_1:093 against PDF 167–173 using independent read-only scan review, then reconciled shared boundaries centrally.",
+    "Review validation and in-memory source generation passed; on-disk reader regeneration is pending."
+  ]
 }
