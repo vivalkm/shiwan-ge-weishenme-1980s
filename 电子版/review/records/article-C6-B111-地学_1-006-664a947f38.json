@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B111-地学_1-006-664a947f38",
+  "kind": "article_transcription",
+  "article_id": "地学_1:006",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "664a947f386932a9ec41d4ab7109163cce13824aad6336e278640725e12afb3d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:39:37.098566+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    26,
+    27
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "朱永和、罗定江",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "15",
+      "after": "14",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "看来，地极移动是极不规则了。经过人们仔细分析也还是摸出了一些规律，主要是由两个运动合成的。远在十九世纪末，就有人根据50多年间全球各天文台3万多个纬度观测资料，找出了地极移动是以14个月为周期，半径约为9米的圆上的运动。以后，又发现并肯定了周期约一年，在一个半长轴约2米的椭圆上的运动。此外对长期变化和数量微小的短周期变化还不能作出定论。",
+      "after": "看来，地极移动是极不规则了。经过人们仔细分析也还是摸出了一些规律，主要是由两个运动合成的。远在十九世纪末，就有人根据50多年间全球各天文台3万多个纬度观测资料，找出了地极移动是以14个月为周期，半径约为9米的圆上的运动。以后，又发现并肯定了周期约一年，在一个半长轴约2米的椭圆上的运动。此外，对长期变化和数量微小的短周期变化还不能作出定论。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/地学_1/006-p027-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Printed page 13; original scan shows 地学_1:006."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Printed page 14; original scan shows 地学_1:006."
+    }
+  ],
+  "images": []
+}

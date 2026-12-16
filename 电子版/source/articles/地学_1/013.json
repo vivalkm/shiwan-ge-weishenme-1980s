@@ -4,44 +4,90 @@
   "volume_id": "地学_1",
   "legacy_n": 13,
   "title": "指南针为什么能指示方向？",
-  "author": "北地张庆麟",
+  "author": "",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "指南针是辨别方向的能手，不论你把它放在什么地方，它总是一端指南，另一端指北。水手们要用指南针，登山队队员要用指南针，地质勘探队员也离不了指南针。有了指南针，人们就不会迷失方向。",
-      "pdf_pages": null
+      "pdf_pages": [
+        41
+      ]
+    },
+    {
+      "id": "fig019",
+      "kind": "illustration",
+      "text": "司南插图",
+      "pdf_pages": [
+        41
+      ],
+      "asset": "assets/restored/地学_1/013-p041-ocr-19.svg",
+      "asset_sha256": "d07b5754f6c7bb5aa702eae828ec3108e0608641ac63eaec67e2ae68deb395fd"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "指南针是我们祖先发明的。在2000多年前的战国时代，我们的祖先就知道磁石能够吸铁，并且用磁石制成了世界上最早的指南针—-司南。司南的形状象一个汤匙，把它放在大铜盘上，它的柄就会指着南方。到了汉朝，我国人民又用人造磁铁制成了“指南鱼”来指示方向。后来又创造了一种比“指南鱼”更好的指南针，直到发展成为我们今天使用的指南针。",
-      "pdf_pages": null
+      "text": "指南针是我们祖先发明的。在2000多年前的战国时代，我们的祖先就知道磁石能够吸铁，并且用磁石制成了世界上最早的指南针——司南。司南的形状象一个汤匙，把它放在大铜盘上，它的柄就会指着南方。到了汉朝，我国人民又用人造磁铁制成了“指南鱼”来指示方向。后来又创造了一种比“指南鱼”更好的指南针，直到发展成为我们今天使用的指南针。",
+      "pdf_pages": [
+        42
+      ]
+    },
+    {
+      "id": "fig020",
+      "kind": "illustration",
+      "text": "指南针与地磁示意",
+      "pdf_pages": [
+        42
+      ],
+      "asset": "assets/restored/地学_1/013-p042-ocr-20.svg",
+      "asset_sha256": "a64dbbbd11c4a30f93514b7132d86d6dff853ff1a0da346087ab0a004ef7f9df"
+    },
+    {
+      "id": "p002a",
+      "kind": "paragraph",
+      "text": "指南针为什么能指示方向呢？",
+      "pdf_pages": [
+        42
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "我们居住的地球，象块大磁铁，磁铁的两端是性质相反的两个磁极。地球也有磁极，1975年，北磁极在加拿大北部巴瑟斯特岛附近，南磁极在南极洲位于东经139°24，南在性质相反的磁极之间有相互吸引的力量；性质相同时，则相互排斥。所以把一块磁铁移近指南针，会使指南针发生偏转。指南针两端分别受到地磁极吸引，所以指向南北极的方向。",
-      "pdf_pages": null
+      "text": "我们居住的地球，象块大磁铁，磁铁的两端是性质相反的两个磁极。地球也有磁极，1975年，北磁极在加拿大北部巴瑟斯特岛附近，南磁极在南极洲位于东经139°24′，南纬65°48′。",
+      "pdf_pages": [
+        42
+      ]
+    },
+    {
+      "id": "p003a",
+      "kind": "paragraph",
+      "text": "在性质相反的磁极之间有相互吸引的力量；性质相同时，则相互排斥。所以把一块磁铁移近指南针，会使指南针发生偏转。指南针的两端分别受到地磁极的吸引，所以指向南北极的方向。",
+      "pdf_pages": [
+        42
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "要是你打破沙锅问到底，为什么地球会具有磁性呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        42
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "这个问题，至今还是科学上的一个悬案，需要我们付出巨大的劳动去探索、研究。",
-      "pdf_pages": null
+      "pdf_pages": [
+        42
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》地学_1.pdf",
     "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
     "printed_start": 28,
-    "printed_last": 30,
+    "printed_last": 29,
     "legacy_end_exclusive": 30,
     "pdf_offset": 13,
     "mapping_status": "unverified"
@@ -72,8 +118,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B112-地学_1-013-e4c0fa867c"
+    ]
   },
   "publication": {
     "cids": [

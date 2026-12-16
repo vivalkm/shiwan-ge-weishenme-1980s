@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B112-地学_1-013-e4c0fa867c",
+  "kind": "article_transcription",
+  "article_id": "地学_1:013",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e4c0fa867c76d457764fa473e738e3d8ac49e05465bef3ce721d6469654de8e1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:39:37.098566+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "北地张庆麟",
+      "after": "",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "30",
+      "after": "29",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig019",
+      "before": "",
+      "after": "assets/restored/地学_1/013-p041-ocr-19.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002",
+      "before": "指南针是我们祖先发明的。在2000多年前的战国时代，我们的祖先就知道磁石能够吸铁，并且用磁石制成了世界上最早的指南针—-司南。司南的形状象一个汤匙，把它放在大铜盘上，它的柄就会指着南方。到了汉朝，我国人民又用人造磁铁制成了“指南鱼”来指示方向。后来又创造了一种比“指南鱼”更好的指南针，直到发展成为我们今天使用的指南针。",
+      "after": "指南针是我们祖先发明的。在2000多年前的战国时代，我们的祖先就知道磁石能够吸铁，并且用磁石制成了世界上最早的指南针——司南。司南的形状象一个汤匙，把它放在大铜盘上，它的柄就会指着南方。到了汉朝，我国人民又用人造磁铁制成了“指南鱼”来指示方向。后来又创造了一种比“指南鱼”更好的指南针，直到发展成为我们今天使用的指南针。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig020",
+      "before": "",
+      "after": "assets/restored/地学_1/013-p042-ocr-20.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "指南针为什么能指示方向呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "我们居住的地球，象块大磁铁，磁铁的两端是性质相反的两个磁极。地球也有磁极，1975年，北磁极在加拿大北部巴瑟斯特岛附近，南磁极在南极洲位于东经139°24，南在性质相反的磁极之间有相互吸引的力量；性质相同时，则相互排斥。所以把一块磁铁移近指南针，会使指南针发生偏转。指南针两端分别受到地磁极吸引，所以指向南北极的方向。",
+      "after": "我们居住的地球，象块大磁铁，磁铁的两端是性质相反的两个磁极。地球也有磁极，1975年，北磁极在加拿大北部巴瑟斯特岛附近，南磁极在南极洲位于东经139°24′，南纬65°48′。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "在性质相反的磁极之间有相互吸引的力量；性质相同时，则相互排斥。所以把一块磁铁移近指南针，会使指南针发生偏转。指南针的两端分别受到地磁极的吸引，所以指向南北极的方向。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed page 28; original scan shows 地学_1:012 then 地学_1:013."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed page 29; original scan shows 地学_1:013."
+    }
+  ],
+  "images": []
+}

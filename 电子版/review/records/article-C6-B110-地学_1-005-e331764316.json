@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B110-地学_1-005-e331764316",
+  "kind": "article_transcription",
+  "article_id": "地学_1:005",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e331764316edefcd553da4f9569a2a6ba6d450ae7a3405b2f28ce59bff9b0ef9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:39:37.098566+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    23,
+    24,
+    25
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "地球上的东南西北是怎样确定明？",
+      "after": "地球上的东南西北是怎样确定的？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "13",
+      "after": "12",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/地学_1/005-p024-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p009",
+      "before": "南方和北方是有尽头的。如果我们从地球上北极以外的任何地点向北走，最后都会到达北极。在北极，那里既没有东，也没有西，更没有北，所以前后左右四面八方都是南。南极的情形正好与北极相反。所以南北方向是有限方向也称为会合方向。",
+      "after": "南方和北方是有尽头的。如果我们从地球上北极以外的任何地点向北走，最后都会到达北极。在北极，那里既没有东，也没有西，更没有北，所以前后左右四面八方都是南。南极的情形正好与北极相反。所以南北方向是有限方向，也称为会合方向。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p010",
+      "before": "如果我们循着东、西、南、北以外的任何方向前进，所走路线是一条螺旋形的曲线，只能接近北极或南极，但不能到达南极或北极。所以东、西、南、北以外方向，我们循着它们走，既不象东西方向那样可以回到原地，又不象南北方向那样最后在南极或北极会合，而是一种螺旋形方向。",
+      "after": "如果我们循着东、西、南、北以外的任何方向前进，所走路线是一条螺旋形的曲线，只能接近北极或南极，但不能到达南极或北极。所以东、西、南、北以外的方向，我们循着它们走，既不象东西方向那样可以回到原地，又不象南北方向那样最后在南极或北极会合，而是一种螺旋形方向。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/地学_1/005-p025-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Printed page 10; original scan shows 地学_1:004 then 地学_1:005."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Printed page 11; original scan shows 地学_1:005."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Printed page 12; original scan shows 地学_1:005."
+    }
+  ],
+  "images": []
+}

@@ -9,11 +9,11 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,838 sources, 436 verified articles, 1035 mappings with visual
-evidence, 708 pages covered by known verified articles and 681 pages meeting
+totals are 1,838 sources, 451 verified articles, 1068 mappings with visual
+evidence, 741 pages covered by known verified articles and 714 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B110. Compare 地学_1:001 against the original scans starting on PDF 14.
+**Exact next action** — resume C6-B113. Compare 地学_1:016 against the original scans starting on PDF 47.
 Generated reader files on disk still need build/export/smoke.
 
 C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
@@ -29,7 +29,7 @@ C6-B043 complete: restored separate entries 143 and 144 in scanned order; all ex
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | 8 additional articles verified in wave 107–109. 107, 108, 110, 112, 115, 117, 118 remain pending; legacy text unchanged. Chemistry II scanned and 9 original illustrations restored. All 234 Chemistry II body pages visually mapped; deferred articles and front matter remain pending. | Resume C6-B110. |
+| C6 | in_progress | Scan comparison advanced through C6-B112; previously deferred entries remain unverified. Earth Science I 1–15 checked and 23 original illustrations restored. PDF 47 remains partial until 16. | Resume C6-B113. |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -46,7 +46,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 化学_2 | 121 | in_progress | Chemistry II articles verified through 120 with exceptions 107, 108, 110, 112, 115, 117, 118 still pending. All 234 Chemistry II body pages visually mapped; deferred articles and front matter remain pending. |
 | 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| 地学_1 | 119 | pending | 3 mapping anchors checked; no transcription batches yet. |
+| 地学_1 | 119 | in_progress | Earth Science I 1–15 verified. PDF 47 remains partial until 16. |
 | 天文_1 | 136 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 数学_1 | 119 | in_progress | P03: 001-002 verified. |
 | 植物_1 | 136 | in_progress | P07: 001-002 verified. |
@@ -54,7 +54,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,838 | in_progress | 436 articles verified. Remaining 1402 pending. |
+| Total | 1,838 | in_progress | 451 articles verified. Remaining 1387 pending. |
 
 ## Checkpoint template
 
@@ -73,7 +73,15 @@ Unresolved findings / blockers:
 Exact next action:
 ```
 
+### Deferred-entry follow-up
+
+Recheck uncertain readings against enlarged originals and adjacent context, with independent comparison or a clearer edition where available. Keep the exact unresolved locus and do not guess. For unsafe historical procedures, retain the archived text without reconstructing it; verify safe metadata separately and flag the entry for editorial review before public release. Unrelated batches can proceed.
+
+Earth Science I front matter (PDF 1–13) was visually inventoried: cover, plates, title and colophon, editorial note, and contents. Inclusion is unchanged.
+
 ## Checkpoint history
+
+- C6-B110–112 (December 15, 2026 Pacific): Verified Earth Science I 1–15 and restored 23 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B113.
 
 - C6-B107–109 (December 15, 2026 Pacific): Verified 8 Chemistry II articles, left 7 flagged articles unchanged, and restored 9 original illustrations. Review and in-memory publishing checks passed. All 234 regular body pages mapped. Front matter remains pending. Generated reader files on disk remain unchanged. Resume C6-B110 in Earth Science I.
 

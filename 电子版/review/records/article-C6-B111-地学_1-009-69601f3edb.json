@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B111-地学_1-009-69601f3edb",
+  "kind": "article_transcription",
+  "article_id": "地学_1:009",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "69601f3edb11120c30d580e2c2278660aa5e67a2b550274515a65cc431b85a34",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:39:37.098566+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/地学_1/009-p032-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "除了测量山高用海平面作标准以外，测量所有陆地的高度和海洋的深度，也是用海平面作标准的。平时我们所说的海拔多少米，就是指高于海平面多少米，就是绝对高度。海深多少米，就是指海中某地低于海平面多少米。（史美汀）",
+      "after": "除了测量山高用海平面作标准以外，测量所有陆地的高度和海洋的深度，也是用海平面作标准的。平时我们所说的海拔多少米，就是指高于海平面多少米，就是绝对高度。海深多少米，就是指海中某地低于海平面多少米。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed page 19; original scan shows 地学_1:008 then 地学_1:009."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Printed page 20; original scan shows 地学_1:009 then 地学_1:010."
+    }
+  ],
+  "images": []
+}
