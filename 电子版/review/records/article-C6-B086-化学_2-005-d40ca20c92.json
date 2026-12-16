@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B086-化学_2-005-d40ca20c92",
+  "kind": "article_transcription",
+  "article_id": "化学_2:005",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d40ca20c92dca27b01292d76dbe96a6673c42ef0747059b719dfcd5bb1181cdd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:19:30.529392+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    24,
+    25,
+    26
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么化学纤维有的叫人造纤维，有的叫合成纤准？",
+      "after": "为什么化学纤维有的叫人造纤维，有的叫合成纤维？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "俞敏",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "棉花、羊毛、蚕丝和麻等纤维，都是自然界中天然纤维材料，它们通称为天然纤维。化学纤维是用化学方法加工制得的纤维。那么，为什么化学纤维有的叫人造纤维，有的叫合成纤维呢？这是由于它们所用的原料、化学加工方法和纤维性能不同的缘故。",
+      "after": "棉花、羊毛、蚕丝和麻等纤维，都是自然界中天然的纤维材料，它们通称为天然纤维。化学纤维是用化学方法加工制得的纤维。那么，为什么化学纤维有的叫人造纤维，有的叫合成纤维呢？这是由于它们所用的原料、化学加工的方法和纤维性能不同的缘故。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/化学_2/005-p025-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Printed page 11; original scan shows 化学_2:004 then 化学_2:005."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Printed page 12; original scan shows 化学_2:005."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Printed page 13; original scan shows 化学_2:005 then 化学_2:006."
+    }
+  ],
+  "images": []
+}

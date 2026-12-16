@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B088-化学_2-014-12d931e3ce",
+  "kind": "article_transcription",
+  "article_id": "化学_2:014",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "12d931e3ceafe04de6d5d480fb638e07c57a215fc5091e35260503e61a84f0f1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:19:30.529392+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    41,
+    42,
+    43
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么塑料有硬、有的软、有的象海绵一样有小孔？",
+      "after": "为什么塑料有的硬、有的软、有的象海绵一样有小孔？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "31",
+      "after": "30",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在塑料这个大家庭里，各个成员脾气都不同。有的塑料象钢铁一样硬，有的塑料象橡皮一样软，还有的塑料象海绵一样生了许多小孔。甚至同是一种聚氯乙烯塑料，、也有软、硬、多孔的分别。",
+      "after": "在塑料这个大家庭里，各个成员脾气都不同。有的塑料象钢铁一样硬，有的塑料象橡皮一样软，还有的塑料象海绵一样生了许多小孔。甚至同是一种聚氯乙烯塑料，也有软、硬、多孔的分别。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig012",
+      "before": "",
+      "after": "assets/restored/化学_2/014-p041-ocr-12.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "一类叫热固性塑料，这类塑料在初受热时，开始软化，具有一定的可塑性，但是随着加热的进行，塑料的分子由线状结构逐渐结合成很紧密的网状立体结构，因此变成牢固硬性物质。塑料中“元老”——酚醛塑料（电木）和五彩缤纷的氨基塑料（电玉）都是属于这一类。",
+      "after": "一类叫热固性塑料，这类塑料在初受热时，开始软化，具有一定的可塑性，但是随着加热的进行，塑料的分子由线状结构逐渐结合成很紧密的网状立体结构，因此变成牢固的硬性物质。塑料中“元老”——酚醛塑料（电木）和五彩缤纷的氨基塑料（电玉）都是属于这一类。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig013",
+      "before": "",
+      "after": "assets/restored/化学_2/014-p042-ocr-13.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/化学_2/014-p042-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "聚氯乙烯的分子，是连接成链状的，它们彼此拉得很牢，使得分子不能自由活动，因此比聚乙烯硬。如果把一些高沸点的溶剂——增塑剂掺到聚氯乙烯中去，坚硬的聚氯乙烯就变得柔软听话了，可以用它做成能折叠的塑料雨衣，有弹性的塑料鞋等。",
+      "after": "聚氯乙烯的分子，是连接成链状的，它们彼此拉得很牢，使得分子不能自由活动，因此比聚乙烯硬而脆。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006a",
+      "before": "",
+      "after": "如果把一些高沸点的溶剂——增塑剂掺到聚氯乙烯中去，坚硬的聚氯乙烯就变得柔软听话了，可以用它做成能折叠的塑料雨衣，有弹性的塑料鞋等。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/化学_2/014-p043-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed page 28; original scan shows 化学_2:013 then 化学_2:014."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed page 29; original scan shows 化学_2:014."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Printed page 30; original scan shows 化学_2:014."
+    }
+  ],
+  "images": []
+}

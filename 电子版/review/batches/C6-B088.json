@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "C6-B088",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:011",
+    "化学_2:012",
+    "化学_2:013",
+    "化学_2:014",
+    "化学_2:015"
+  ],
+  "pdf_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:011": "3c6f448d7c81e9f734a22d2558bddf47187fd214bdb1c7e8ca9b748d53abf2c9",
+    "化学_2:012": "19a26d9b9e08200c563ba5ef97ca69302a318f2d7a80c816b9bf0557cfe07061",
+    "化学_2:013": "fda36936a21ae5bcb9644dd9d0913148391a4dd61c0c94dc36e361611a8ecff2",
+    "化学_2:014": "dcb101623ddec114ea86eb8e68ae756094ff779accfd698c268017a9b221a79e",
+    "化学_2:015": "146c6bcb0e06e2f009a35e6320aa88f1c5549b6d78e219aee76f4da054534845"
+  },
+  "created_at": "2026-12-16T06:19:30.529392+00:00",
+  "completed": [
+    "化学_2:011",
+    "化学_2:013",
+    "化学_2:014",
+    "化学_2:015"
+  ],
+  "remaining": [
+    "化学_2:012"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_2/011-p036-ocr-10.svg",
+    "assets/restored/化学_2/013-p040-ocr-11.svg",
+    "assets/restored/化学_2/014-p041-ocr-12.svg",
+    "assets/restored/化学_2/014-p042-ocr-13.svg",
+    "assets/restored/化学_2/014-p042-ocr-14.svg",
+    "assets/restored/化学_2/014-p043-ocr-15.svg",
+    "assets/restored/化学_2/015-p044-ocr-16.svg",
+    "assets/restored/化学_2/015-p045-ocr-17.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B088-footers.svg",
+    "review/records/article-C6-B088-化学_2-011-005940335b.json",
+    "review/records/article-C6-B088-化学_2-013-bd3629aca2.json",
+    "review/records/article-C6-B088-化学_2-014-12d931e3ce.json",
+    "review/records/article-C6-B088-化学_2-015-f57629574e.json",
+    "review/records/mapping-C6-B088.json",
+    "review/whole-pages/化学_2-0037.json",
+    "review/whole-pages/化学_2-0038.json",
+    "review/whole-pages/化学_2-0039.json",
+    "review/whole-pages/化学_2-0040.json",
+    "review/whole-pages/化学_2-0041.json",
+    "review/whole-pages/化学_2-0042.json",
+    "review/whole-pages/化学_2-0043.json",
+    "review/whole-pages/化学_2-0044.json",
+    "review/whole-pages/化学_2-0045.json",
+    "review/whole-pages/化学_2-0046.json",
+    "source/articles/化学_2/011.json",
+    "source/articles/化学_2/013.json",
+    "source/articles/化学_2/014.json",
+    "source/articles/化学_2/015.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B089.",
+  "sealed_articles": {
+    "化学_2:011": "article-C6-B088-化学_2-011-005940335b",
+    "化学_2:013": "article-C6-B088-化学_2-013-bd3629aca2",
+    "化学_2:014": "article-C6-B088-化学_2-014-12d931e3ce",
+    "化学_2:015": "article-C6-B088-化学_2-015-f57629574e"
+  },
+  "record_ids": [
+    "mapping-C6-B088",
+    "article-C6-B088-化学_2-011-005940335b",
+    "article-C6-B088-化学_2-013-bd3629aca2",
+    "article-C6-B088-化学_2-014-12d931e3ce",
+    "article-C6-B088-化学_2-015-f57629574e"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:011": "6328a39dcbf3d23396a64243e2bd529d3ee6c3b719aff9ead709d9954d80eb5b",
+    "化学_2:012": "19a26d9b9e08200c563ba5ef97ca69302a318f2d7a80c816b9bf0557cfe07061",
+    "化学_2:013": "c9e85cf9ca2342995775ce152c695cc83538ba5f2c40818118855f3474327353",
+    "化学_2:014": "ecb0bd23cd3470d5caf893c3a705e53df47f53425bb53d6a6764cfb7a9fa4314",
+    "化学_2:015": "0b4261100ea4d187c75ef686e69ee35af4d7fce03e1f9471e2a7715c75858f4d"
+  },
+  "reviewed_pdf_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "finished_at": "2026-12-16T06:19:30.529392+00:00",
+  "updated_at": "2026-12-16T06:19:30.529392+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "012: PDF 38 includes a quantified flammable-gas process. Source and figure references retained unchanged, with no transcription seal for 012.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

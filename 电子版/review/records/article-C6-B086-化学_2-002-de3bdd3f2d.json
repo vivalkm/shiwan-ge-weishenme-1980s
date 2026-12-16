@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B086-化学_2-002-de3bdd3f2d",
+  "kind": "article_transcription",
+  "article_id": "化学_2:002",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "de3bdd3f2dd0af64bd1fc8429817ca7c5d53cf86274af68a2e77672410f249db",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:19:30.529392+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么石油化工厂有许多高“塔？",
+      "after": "为什么石油化工厂有许多高“塔”？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "余益年",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "在石油化工厂里，到处都可以见到高大的象烟囱一样的设备。在它们的头顶上和脚底下都有管子通到别处去半腰里常常还有平台。化工厂的人们把它们叫做“塔”。",
+      "after": "在石油化工厂里，到处都可以见到高大的象烟囱一样的设备。在它们的头顶上和脚底下都有管子通到别处去，半腰里常常还有平台。化工厂的人们把它们叫做“塔”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "原来人们把石油做成形形色色的化学品，并不是一帆风顺的。碳氢化合物—烃类中间有一种性质比较活泼的“烯烃”。它很容易和别的物质化合，成为各种有用的产品因此大多数化工厂都需要它做原料。而石油里的碳氢化合物，却偏偏大部分是不活泼的“烷烃”。这岂不别扭吗？人们把石油原料通过高温的“裂解炉”，把一大半烷烃转变成烯烃，解决了这个难题。",
+      "after": "原来人们把石油做成形形色色的化学品，并不是一帆风顺的。碳氢化合物——烃类中间有一种性质比较活泼的“烯烃”。它很容易和别的物质化合，成为各种有用的产品，因此大多数化工厂都需要它做原料。而石油里的碳氢化合物，却偏偏大部分是不活泼的“烷烃”。这岂不别扭吗？人们把石油原料通过高温的“裂解炉”，把一大半烷烃转变成烯烃，解决了这个难题。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_2/002-p018-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Printed page 5; original scan shows 化学_2:002."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Printed page 6; original scan shows 化学_2:002."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed page 7; original scan shows 化学_2:002 then 化学_2:003."
+    }
+  ],
+  "images": []
+}
