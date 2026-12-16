@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B041-动物_2-058-276b29f2f4",
+  "kind": "article_transcription",
+  "article_id": "动物_2:058",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "276b29f2f4e3c00b2db23f62e731440cbc8f0139f7c0ea1d72f9b887aab16bd6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:45:43.334Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "100",
+      "after": "99",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "p001",
+      "before": "鸭子终年大半时间是在水里过的。由于鸭子长期生活在水中，它身体结构就有很多适应在水中生活特点，如在体内许多地方及内脏周围有很多脂肪，尾部有一对很发达尾脂腺，身体外表又披着一层厚厚的不容易透水羽毛。当鸭子从水里爬上岸后，我们常常会看到它用嘴往尾巴背面的尾脂腺上啄，又往周身的羽毛上擦，梳理湿了的羽毛，除掉水，还上了一层油，使羽毛保持不透水的特点。",
+      "after": "鸭子终年大半时间是在水里过的。由于鸭子长期生活在水中，它身体的结构就有很多适应在水中生活的特点，如在体内许多地方及内脏周围有很多脂肪，尾部有一对很发达的尾脂腺，身体的外表又披着一层厚厚的不容易透水的羽毛。当鸭子从水里爬上岸后，我们常常会看到它用嘴往尾巴背面的尾脂腺上啄，又往周身的羽毛上擦，梳理湿了的羽毛，除掉水，还上了一层油，使羽毛保持不透水的特点。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/动物_2/058-p113-3.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p002",
+      "before": "冬天室外空气中的温度，一般比湖里的温度低一些，所以鸭子在水里并不比在陆地上呆着来得冷。况且，鸭子在水中经常地游动，身体内温度就会增加，更能防寒了。同时，鸭子身体所发出的热量，有一层厚厚的羽毛包住全身，能防止热量的散失，鸭子就更不怕冷了。",
+      "after": "冬天室外空气中的温度，一般比湖里的温度低一些，所以鸭子在水里并不比在陆地上呆着来得冷。况且，鸭子在水中经常地游动，身体内的温度就会增加，更能防寒了。同时，鸭子身体所发出的热量，有一层厚厚的羽毛包住全身，能防止热量的散失，鸭子就更不怕冷了。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/058-p113-4.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/动物_2/058-p113-5.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Printed page 98; original scan shows 动物_2:057 then 动物_2:058."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Printed page 99; original scan shows 动物_2:058."
+    }
+  ],
+  "images": []
+}

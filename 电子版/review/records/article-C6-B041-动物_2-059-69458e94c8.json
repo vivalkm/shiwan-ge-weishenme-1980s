@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B041-动物_2-059-69458e94c8",
+  "kind": "article_transcription",
+  "article_id": "动物_2:059",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "69458e94c86dcc3d8ecfd9cc8e4059fe215afaff5d3f287833bc90da6823ea62",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:45:43.334Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    114
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "101",
+      "after": "100",
+      "why": "Confirmed actual article end at the closing scan credit or text."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_2/059-p114-6.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "鸭子主要在水中生活，鸭脚的三个前趾之间有皮膜相连，称为蹼；它的胸、腹宽广而平。这些特征是与鸭子在水中生活相适应。",
+      "after": "鸭子主要在水中生活，鸭脚的三个前趾之间有皮膜相连，称为蹼；它的胸、腹宽广而平。这些特征是与鸭子在水中生活相适应的。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "鸭子在水里怎样才能游泳得快，除了蹼脚增大与水接触的面积，以加大前进的推力外，脚前位置也稍向后移了。这样一来，鸭子登陆以后，托着长长的身体的双脚，不在身体中央，而是掌后。鸭子如果把身体平着，就会有向前倾跌的可能，因为重心不在双脚的中心。因此，鸭子就必须把身体后仰，使身体的重心向后移到双脚中间，以维持身体的平衡。而且鸭子的脚比较短，向前移动时连身体也在摆动，所以，鸭子走起路来一般总是昂起头，挺起胸，一摇一摆地蹒珊而行了。",
+      "after": "鸭子在水里怎样才能游泳得快，除了蹼脚增大与水接触的面积，以加大前进的推力外，脚的位置也稍向后移了。这样一来，鸭子登陆以后，托着长长的身体的双脚，不在身体中央，而是靠后。鸭子如果把身体平着，就会有向前倾跌的可能，因为重心不在双脚的中心。因此，鸭子就必须把身体后仰，使身体的重心向后移到双脚中间，以维持身体的平衡。而且鸭子的脚比较短，向前移动时连身体也在摆动，所以，鸭子走起路来一般总是昂起头，挺起胸，一摇一摆地蹒跚而行了。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Printed page 100; original scan shows 动物_2:059."
+    }
+  ],
+  "images": []
+}
