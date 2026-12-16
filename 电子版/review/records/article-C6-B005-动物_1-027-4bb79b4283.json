@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B005-动物_1-027-4bb79b4283",
+  "kind": "article_transcription",
+  "article_id": "动物_1:027",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "4bb79b4283eb775848a05879f7d9b156f058a3c0037ff7e6a2ffe64b5252a071",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:50:06.403631+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 王世维.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 65 to the author credit on PDF 67.",
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陈亚瞿",
+      "after": "王世维",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "寄居蟹形态",
+      "after": "寄居蟹的形态",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "据为己有。里呢？这是出于",
+      "after": "据为己有。寄居蟹为什么会居住在螺壳里呢？这是由于",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p008",
+      "before": "称为“共",
+      "after": "称为“共生”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "One merged paragraph",
+      "after": "New paragraph p009",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p004/p005",
+      "before": "Separated at the scan page break",
+      "after": "One continuous printed paragraph",
+      "why": "PDF 67 opens without a paragraph indent."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Hermit crab heading, first paragraph and opening line of the second paragraph."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Prose beside four uncaptioned hermit crab drawings. Restored the printed question introducing the explanation."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Continues anatomy paragraph, then behavior and symbiosis. Restored the ending and checked the 王世维 credit."
+    }
+  ],
+  "images": []
+}

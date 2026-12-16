@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B006-动物_1-032-3ae90579d0",
+  "kind": "article_transcription",
+  "article_id": "动物_1:032",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "3ae90579d0ed300a6d17a407227ebcb35b4f9f1ec9a7e56c306b8d5b42d5c886",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:53:37.069636+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 劳伯勋.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 74 to the author credit on PDF 75.",
+  "pdf_pages": [
+    74,
+    75
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "蜘蛛丝成份",
+      "after": "蜘蛛丝的成份",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "发粘“胶水”",
+      "after": "发粘的“胶水”",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "62",
+      "after": "61",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Starts below the sea cucumber credit. The first four paragraphs fit on this page."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "The remaining four paragraphs and three web-building vignettes end at 劳伯勋, with blank space below."
+    }
+  ],
+  "images": []
+}

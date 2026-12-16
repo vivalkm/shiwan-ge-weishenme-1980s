@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B006-动物_1-030-c1e8eb8c9e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:030",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "c1e8eb8c9e4d71c576e7eeb25bff937a3794eb1ba03e61482ffd1ae4bf17f664",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:53:33.930941+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 梁传诗.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 71 to the author credit on PDF 72.",
+  "pdf_pages": [
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "沿海出产海参",
+      "after": "沿海出产的海参",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "地下岩洞",
+      "after": "地下、岩洞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "绿色部分黄鼠",
+      "after": "绿色部分的黄鼠",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "来生活刺猬",
+      "after": "来生活的刺猬",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "部分植物狗熊",
+      "after": "部分植物的狗熊",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "海底生物多时候",
+      "after": "海底生物多的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "海水冷热变化",
+      "after": "海水的冷热变化",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "海面水暖它们",
+      "after": "海面水暖，它们",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "夏眠了1这是",
+      "after": "夏眠了！这是",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "59",
+      "after": "58",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "p007",
+      "before": "One merged paragraph",
+      "after": "New paragraph p008",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Opens below the centipede credit. The winter dormancy paragraph crosses the page."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "A vertical uncaptioned drawing spans surface and seafloor. The last two paragraphs are distinct. Ends at 梁传诗."
+    }
+  ],
+  "images": []
+}

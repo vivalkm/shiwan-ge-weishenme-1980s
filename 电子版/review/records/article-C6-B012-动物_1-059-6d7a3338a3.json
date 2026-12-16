@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B012-动物_1-059-6d7a3338a3",
+  "kind": "article_transcription",
+  "article_id": "动物_1:059",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "6d7a3338a3e57cf9d638a6e7dcf7a23806674e422c76e392f09d75cbbbdd17e8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:14:28.458665+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 张广学.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 119 to the author credit on PDF 120.",
+  "pdf_pages": [
+    119,
+    120
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "张广学",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "多蚜虫地方",
+      "after": "多蚜虫的地方",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "现象：多蚜虫的地方必多蚂蚁。在棉苗",
+      "after": "现象：多蚜虫的地方必多蚂蚁。为什么多蚜虫的地方必多蚂蚁呢？在棉苗",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蚂蚁“乳棉苗",
+      "after": "蚂蚁的“乳牛”！棉苗",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "瓢虫、草蛉成虫",
+      "after": "瓢虫、草蛉的成虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蚜群中活动常",
+      "after": "蚜群中活动，常",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "甚至终住",
+      "after": "甚至咬住",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "蚁冢（zhong）",
+      "after": "蚁冢〔zhǒng〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "高高蚁冢",
+      "after": "高高的蚁冢",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "One merged paragraph",
+      "after": "New paragraph p004",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p004",
+      "before": "One merged paragraph",
+      "after": "New paragraph p005",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p002",
+      "before": "冢〔zhǒng〕",
+      "after": "冢",
+      "why": "Original pronunciation gloss on PDF 120. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Heading and illustration at the top. Restored the question, the 乳牛 phrase and the three printed opening paragraphs."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Finishes the defense paragraph. Printed p002 gloss for 冢 is 〔zhǒng〕. Closing credit 张广学 before the winged aphid article."
+    }
+  ],
+  "images": []
+}

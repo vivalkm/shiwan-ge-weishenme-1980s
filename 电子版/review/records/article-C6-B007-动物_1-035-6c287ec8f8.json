@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B007-动物_1-035-6c287ec8f8",
+  "kind": "article_transcription",
+  "article_id": "动物_1:035",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "6c287ec8f87c68afd7ec87941bad095b891a78d1c47972ea5b12418fb90b216c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:57:31.706674+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邓国藩.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 79 to the author credit on PDF 80.",
+  "pdf_pages": [
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "邓国藩",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "所看到苍蝇",
+      "after": "所看到的苍蝇",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "这就是身体",
+      "after": "这就是：身体",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "如跳蚤虱子",
+      "after": "如跳蚤、虱子",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "蚴蛛",
+      "after": "蜘蛛",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "以昆虫标准",
+      "after": "以昆虫的标准",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "。（邓国藩）",
+      "after": "。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "One merged paragraph",
+      "after": "New paragraph p005",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Heading and three paragraphs. The spider and insect diagram has body region labels."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "The last two paragraphs end at 邓国藩 and the insect diversity heading follows."
+    }
+  ],
+  "images": []
+}

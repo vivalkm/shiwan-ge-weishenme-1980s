@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B008-动物_1-040-60dd3356f4",
+  "kind": "article_transcription",
+  "article_id": "动物_1:040",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "60dd3356f4bef156cef0b41df053bd3acb2f9e6e1bdd6512b010d472c40e5a95",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:00:56.573420+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 管致和.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: The article contains no illustrations or captions.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 89 to the author credit on PDF 90.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张广学",
+      "after": "管致和",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Heading below 张广学 and first four paragraphs, including the question on a line by itself."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Two concluding paragraphs and 管致和 credit. The soil-insect article begins below."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B011-动物_1-055-29a2bd139e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:055",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "29a2bd139e0e184fa359c0ed108400016126c1746399b74d33c1e656670f6928",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:12:23.685303+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 陈宁生.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 111 to the author credit on PDF 113.",
+  "pdf_pages": [
+    111,
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "蟋蟀为什么会斗，两且会“叫？",
+      "after": "蟋蟀为什么会斗，而且会“叫”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "能斗只是",
+      "after": "能斗的只是",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "雄蟋蟀，有一句",
+      "after": "雄蟋蟀。有一句",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "尾须，所谓",
+      "after": "尾须。所谓",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "指是雌虫",
+      "after": "指的是雌虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "独身时候",
+      "after": "独身的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "食性很杂昆虫",
+      "after": "食性很杂的昆虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "无论作物根",
+      "after": "无论作物的根",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "花生玉米",
+      "after": "花生、玉米",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "埋伏习性",
+      "after": "埋伏的习性",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "100",
+      "after": "99",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Heading and two opening lines follow 方惠泰."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Opening and solitary habits paragraphs. Two uncaptioned drawings, with the sound paragraph continuing onto PDF 113."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Sound paragraph finishes beside drawings of crickets and labeled reproductive and sound structures. Closing credit 陈宁生."
+    }
+  ],
+  "images": []
+}

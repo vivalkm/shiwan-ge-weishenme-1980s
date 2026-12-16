@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B017-动物_1-085-98bc0ecd3f",
+  "kind": "article_transcription",
+  "article_id": "动物_1:085",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "98bc0ecd3f7a01dc71a4300ac585a704e7630801913b62234331a8af275b660b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:43:26.233Z",
+  "method": "title_author: Read the title and original closing author credit.\nbody: Compared all paragraphs to the original scan and recorded printed-page transitions.\nformulas_tables: No formulas or tables; cross-checked numerical statements where present.\nfigures_captions: Checked each original illustration and retained crops; kept printed figure labels where present.\nomissions_duplicates: Checked paragraphs beside figures, missing questions, and shared pages.\narticle_boundaries: Checked heading through author credit without including the neighboring article.",
+  "pdf_pages": [
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "150",
+      "after": "149",
+      "why": "The printed closing credit is on the earlier page; the following scan begins the next article."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/085-flies.svg",
+      "why": "Restored the original illustration crop(s); no printed caption omitted."
+    },
+    {
+      "target": "p002",
+      "before": "在各种腐败脏东西里面，生有大量的、各色各样的细菌。苍蝇呆在这些脏地方，吃这些脏东西，身体上必然会感染很多细菌，为什么自己不会生病呢？",
+      "after": "在各种腐败的脏东西里面，生有大量的、各色各样的细菌。苍蝇呆在这些脏地方，吃这些脏东西，身体上必然会感染很多细菌，为什么自己不会生病呢？",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "苍蝇身体感染的许多细菌，主要躲藏在消化道里。这些细菌大部分对人是有害的，如伤寒杆菌、痢疾杆菌和其他病原体等。但这些细菌对苍蝇本身没有害处。因为有些致病的微生物，虽然在媒介昆虫体内可以生存下去，或能进行繁殖；但是对昆虫本身还是无害的。这是由于致病微生物与媒介昆虫之间，在长期历史进化过程中形成的一种适应。根据试验证明，很多对人有害细菌，在苍蝇的消化道内仅生活五、六天，一部分就死亡，一部分随着粪便排出体外。苍蝇虽然专门呆在脏地方，身体也携带很多细菌，但这些细菌不会使它生病。",
+      "after": "苍蝇身体感染的许多细菌，主要躲藏在消化道里。这些细菌大部分对人是有害的，如伤寒杆菌、痢疾杆菌和其他病原体等。但这些细菌对苍蝇本身没有害处。因为有些致病的微生物，虽然在媒介昆虫体内可以生存下去，或能进行繁殖；但是对昆虫本身还是无害的。这是由于致病微生物与媒介昆虫之间，在长期历史进化过程中形成的一种适应。根据试验证明，很多对人有害的细菌，在苍蝇的消化道内仅生活五、六天，一部分就死亡，一部分随着粪便排出体外。苍蝇虽然专门呆在脏地方，身体也携带很多细菌，但这些细菌不会使它生病。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Only 085, with the flies illustration and its closing credit."
+    }
+  ],
+  "images": []
+}

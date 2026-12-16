@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B017-动物_1-084-2c50854be2",
+  "kind": "article_transcription",
+  "article_id": "动物_1:084",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "2c50854be29994601bc3da0abc284525d87ac7efecb2372b4d2fd229d26157d1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:43:26.233Z",
+  "method": "title_author: Read the title and original closing author credit.\nbody: Compared all paragraphs to the original scan and recorded printed-page transitions.\nformulas_tables: No formulas or tables; cross-checked numerical statements where present.\nfigures_captions: Checked each original illustration and retained crops; kept printed figure labels where present.\nomissions_duplicates: Checked paragraphs beside figures, missing questions, and shared pages.\narticle_boundaries: Checked heading through author credit without including the neighboring article.",
+  "pdf_pages": [
+    161,
+    162
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "149",
+      "after": "148",
+      "why": "The printed closing credit is on the earlier page; the following scan begins the next article."
+    },
+    {
+      "target": "p002",
+      "before": "苍蝇喜欢吃东西很多，从甜食品、牛乳、鱼、虾一直到腐烂的水果，以及动物尸体、伤口上的脓血、地面上的痰，尤其嗜好人、畜粪便。当它吃食时，常常呕吐出一种分泌液，把干的食物溶解，然后取食。当它吃得很饱的时候，食物往往会反流到口吻而吐出来。由于它有这种恶习，而且又非常贪吃，当它吸取了带有病菌的食物之后，又来吃人们吃的食物时，常常把病菌随着唾液吐到食物上。",
+      "after": "苍蝇喜欢吃的东西很多，从甜食品、牛乳、鱼、虾一直到腐烂的水果，以及动物尸体、伤口上的脓血、地面上的痰，尤其嗜好人、畜的粪便。当它吃食时，常常呕吐出一种分泌液，把干的食物溶解，然后取食。当它吃得很饱的时候，食物往往会反流到口吻而吐出来。由于它有这种恶习，而且又非常贪吃，当它吸取了带有病菌的食物之后，又来吃人们吃的食物时，常常把病菌随着唾液吐到食物上。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/084-fly-and-hairs.svg",
+      "why": "Restored the original illustration crop(s); no printed caption omitted."
+    },
+    {
+      "target": "p003",
+      "before": "另外，苍蝇还有个更可恨习性，就是它落在人们的食物上时，不仅吃，而且还排粪，把它肠子里的一些活着的病菌、虫卵等等都排到我们的食物上。",
+      "after": "另外，苍蝇还有个更可恨的习性，就是它落在人们的食物上时，不仅吃，而且还排粪，把它肠子里的一些活着的病菌、虫卵等等都排到我们的食物上。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "如果我们把苍蝇放在显微镜下察看，会发现它的身上腿上有很多毛，象个小刷子似的。当它停留在脏东西上时很容易沾上很多病菌。在环境卫生不好地方，一只苍蝇身体上的细菌有时达600多万个。这是多么惊人的数目！这样脏的身体，落在我们的食物上，就会把病菌通过食物传播给人。",
+      "after": "如果我们把苍蝇放在显微镜下察看，会发现它的身上、腿上有很多毛，象个小刷子似的。当它停留在脏东西上时，很容易沾上很多病菌。在环境卫生不好的地方，一只苍蝇身体上的细菌有时达600多万个。这是多么惊人的数目！这样脏的身体，落在我们的食物上，就会把病菌通过食物传播给人。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Article 083 ends above the 084 heading; the opening of 084 runs to the footer."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "The 084 continuation contains the fly and bristles illustrations and ends at the 邓国藩 credit."
+    }
+  ],
+  "images": []
+}

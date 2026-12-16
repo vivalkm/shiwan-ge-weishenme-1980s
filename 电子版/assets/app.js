@@ -349,13 +349,14 @@
       renderToc(d, q);
       list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条（含未上线册的篇名）</div>');
       list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
-        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] + '">' +
+        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] +
+          '" data-n="' + (+h.r[4] || '') + '">' +
           esc(h.r[2]) + '<span class="meta">《' + esc(volName(h.r[0])) + '》· 第 ' + h.r[1] + ' 页' +
           (M.builtIds.indexOf(h.r[0]) < 0 ? ' · 跳转扫描原页' : '') + '</span>' +
           (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</div>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
       Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
-        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p); };
+        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p, +el.dataset.n || undefined); };
       });
     }).catch(function () {
       var h = list.querySelector('.global-head:last-child'); if (h) h.textContent = '检索数据加载失败';

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B004-动物_1-021-b885ae5128",
+  "kind": "article_transcription",
+  "article_id": "动物_1:021",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "b885ae51283b44c9db5353d1922ef750e76415fb30febdb50f874c7809c2962b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:40:19.953588+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邵沅.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 54 to the author credit on PDF 56.",
+  "pdf_pages": [
+    54,
+    55,
+    56
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卢衍豪",
+      "after": "邵沅",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "光线氧气",
+      "after": "光线、氧气",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "通常搞对虾人工繁殖",
+      "after": "通常搞对虾的人工繁殖",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "葯物",
+      "after": "药物",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "经过过滤海水",
+      "after": "经过过滤的海水",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "孵化箱里让",
+      "after": "孵化箱里，让",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "均勻",
+      "after": "均匀",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "口腔很小得先",
+      "after": "口腔很小，得先",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "。（邵沅）",
+      "after": "。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "One merged paragraph",
+      "after": "New paragraph p003",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Opening below the trilobite article. The first paragraph breaks within 寒暑."
+    },
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "The first paragraph finishes above the development paragraph. The uncaptioned illustration follows three arrows from adult to early stages."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "The last paragraph continues to the closing 邵沅 credit, above the crab-foam heading."
+    }
+  ],
+  "images": []
+}

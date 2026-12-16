@@ -14,6 +14,10 @@ proposed changes for review, never overwrite reviewed sources.
 This file and `ocr-verification-status.md` are the persistent project memory.
 Read both on resume; conversation history is not required.
 
+The [knowledge library roadmap](knowledge-library-plan.md) records the schema
+review and future webapp plan. During C6, follow its link checks when an
+article splits, merges or changes its printed start.
+
 ## Known baseline
 
 - 14 original scanned PDFs are present at the repository root.
@@ -60,6 +64,12 @@ editable baseline from regenerated output after proofreading begins.
   Preserve existing illustrations, links and notes through migration.
 - Keep historical spelling and scientific claims. Corrections restore the scan;
   modern scientific commentary stays separate.
+- Omit standalone pronunciation glosses from reader body text. Record each
+  scan-confirmed original gloss with its word, block and PDF page in the review
+  evidence. The reader's pinyin option supplies reading assistance. Preserve
+  romanization that belongs to prose, names, formulas or figure labels.
+  During C7, reconcile inline pronunciation glosses retained by earlier batches
+  and refresh the affected verification records before the final rebuild.
 - Support titles, paragraphs, captions, equations, tables and missing blocks,
   rather than relying exclusively on short `from`/`to` replacements.
 - Preserve legacy correction files as historical inputs. The imported published
@@ -106,3 +116,7 @@ Before stopping, save all durable artifacts and update the status tracker. On
 resume, inspect the working tree and referenced artifacts, validate the recorded
 input hashes, then continue from the first incomplete item. Do not repeat
 completed work unless its inputs changed or new evidence warrants review.
+
+Continue routine verification batches without waiting for another user prompt.
+Save an exact checkpoint after each batch and ask only for decisions that
+require the user's input.

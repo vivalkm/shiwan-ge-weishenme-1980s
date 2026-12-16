@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B015-动物_1-077-da0d49002f",
+  "kind": "article_transcription",
+  "article_id": "动物_1:077",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "da0d49002f465d2966d0560082842acc89bb8157d08d5e2a79efc249f2a6722e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:29:31.645632+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 叶永烈.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 150 to the author credit on PDF 151.",
+  "pdf_pages": [
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "蚕吃下绿色桑叶，为什么会生出自色丝？",
+      "after": "蚕吃下绿色的桑叶，为什么会吐出白色的丝？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "牛吃下去是草",
+      "after": "牛吃下去的是草",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "造丝原料",
+      "after": "造丝的原料",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "吐丝结茧要",
+      "after": "吐丝结茧，要",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "吐出来丝",
+      "after": "吐出来的丝",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "蛋白质糖类",
+      "after": "蛋白质、糖类",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "头发鸡毛",
+      "after": "头发、鸡毛",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "桑叶中蛋白质",
+      "after": "桑叶中的蛋白质",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p008",
+      "before": "光泽柔软",
+      "after": "光洁柔软",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "One merged paragraph",
+      "after": "New paragraph p009",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Heading at top. Two drawings, including one labeled 丝腺. Checked quantities and fiber structure."
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Burning, digestion and synthesis descriptions continue. The digestion sentence begins its own paragraph. Ends at 叶永烈."
+    }
+  ],
+  "images": []
+}

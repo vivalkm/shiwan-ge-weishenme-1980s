@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B007-动物_1-037-23e7dc1983",
+  "kind": "article_transcription",
+  "article_id": "动物_1:037",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "23e7dc1983fae1134c5798f8ef7eef9d13992ac295c4c4e73c3f5f4464a44de7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:57:33.769411+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 陈宁生.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 82 to the author credit on PDF 85.",
+  "pdf_pages": [
+    82,
+    83,
+    84,
+    85
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "昆虫有没有“鼻子”和“耳朵？",
+      "after": "昆虫有没有“鼻子”和“耳朵”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "孙仲康",
+      "after": "陈宁生",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "触角和口须表面",
+      "after": "触角和口须的表面",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "另一窝蚂蚁",
+      "after": "另一窝的蚂蚁",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "被死",
+      "after": "被咬死",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "蝗虫“耳朵”",
+      "after": "蝗虫的“耳朵”",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "裂口很容易",
+      "after": "裂口，很容易",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "胸部有的",
+      "after": "胸部，有的",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "听不出断线",
+      "after": "听不出断续",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Starts below 孙仲康. Labeled mouthparts and antennae beside the first discussion of smell."
+    },
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Three labeled antennae drawings accompany the rest of the smell section."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Hearing discussion with an insect pair, bat and moth drawings. Final paragraph crosses the page."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Finishes ultrasound discussion at 陈宁生 above the insect sound article."
+    }
+  ],
+  "images": []
+}

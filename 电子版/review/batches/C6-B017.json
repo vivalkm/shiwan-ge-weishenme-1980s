@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B017",
+  "status": "done",
+  "volume_id": "动物_1",
+  "article_ids": [
+    "动物_1:084",
+    "动物_1:085",
+    "动物_1:086",
+    "动物_1:087",
+    "动物_1:088"
+  ],
+  "pdf_pages": [
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:084": "ec48422db75c8f68527f7925fc9936a30462acc5ebe796f171ff4b6239d67f02",
+    "动物_1:085": "38ef43c7e06fd6e3fa6404ebba5f37efb4e28173214ee93b29db61e9b0a50032",
+    "动物_1:086": "f53db9117caa8ed2c57a4a8a6fc27588aeb6897070b496da9bb1e3bffd8979d2",
+    "动物_1:087": "8aadd8e6d89cda6c58b2164847c13caba141145064668a758003f53bc07e7f08",
+    "动物_1:088": "530613a2aa58957e325a74c34b82c7099041a6a8ed94b6960f894ae0d16bec23"
+  },
+  "created_at": "2026-12-16T02:35:01.604928+00:00",
+  "completed": [
+    "动物_1:084",
+    "动物_1:085",
+    "动物_1:086",
+    "动物_1:087",
+    "动物_1:088"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/动物_1/084-fly-and-hairs.svg",
+    "assets/restored/动物_1/085-flies.svg",
+    "assets/restored/动物_1/086-flesh-fly.svg",
+    "assets/restored/动物_1/087-clothing.svg",
+    "assets/restored/动物_1/088-mouthparts.svg",
+    "assets/restored/动物_1/088-on-plant.svg",
+    "review/coverage/动物_1.json",
+    "review/evidence/pilot/C6-B017-footers.svg",
+    "review/history/coverage/动物_1-b0b4447ca5f2fd933a194173d9c927ed2a894496612b37996e0928bfe503a5db.json",
+    "review/records/article-C6-B017-动物_1-084-2c50854be2.json",
+    "review/records/article-C6-B017-动物_1-085-98bc0ecd3f.json",
+    "review/records/article-C6-B017-动物_1-086-e719e99c49.json",
+    "review/records/article-C6-B017-动物_1-087-939e01b0b6.json",
+    "review/records/article-C6-B017-动物_1-088-d2a16b09be.json",
+    "review/records/mapping-C6-B017.json",
+    "review/whole-pages/动物_1-0162.json",
+    "review/whole-pages/动物_1-0163.json",
+    "review/whole-pages/动物_1-0164.json",
+    "review/whole-pages/动物_1-0165.json",
+    "review/whole-pages/动物_1-0166.json",
+    "review/whole-pages/动物_1-0167.json",
+    "source/articles/动物_1/084.json",
+    "source/articles/动物_1/085.json",
+    "source/articles/动物_1/086.json",
+    "source/articles/动物_1/087.json",
+    "source/articles/动物_1/088.json"
+  ],
+  "next_action": "Resume C6-B018 at article 089 on PDF 167. The local reader output still needs build/export/smoke.",
+  "updated_at": "2026-12-16T03:44:49.718Z",
+  "checkpoint_article_sha256": {
+    "动物_1:084": "43e3f45dbdfa9927e571142422dd0f50b94f987ca0576f939d47fa2d984e59b8",
+    "动物_1:085": "8444a84f1e5ae101c47208979ac3ad56c0161c098b9ff635cdc6b928b940eade",
+    "动物_1:086": "6cf8ef2214bc8686620821782547817377e6451c627125b3748fa95c6874f00d",
+    "动物_1:087": "3f875e0ba126cd960b9df222e8fdf83597239dbaa64ff98530f572d1e2c6de1a",
+    "动物_1:088": "81a47c2124b64eee7a0ff3753313c33841beac3b352bbf182316845aa8ca2563"
+  },
+  "reviewed_pdf_pages": [
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "observations": [
+    "Compared 084–088 against original PDF 161–167. Corrected OCR text, author credits, and the article 084 and 085 end pages; restored illustrations in six original-scan crop assets.",
+    "PDF 161 contains 083 and 084; PDF 162 only 084; PDF 163 only 085; PDF 164 only 086; PDF 165 contains 086 and 087; PDF 166 contains 087 and 088; PDF 167 contains 088 followed by 089.",
+    "Repository review check passed: 103 verified articles, 220 visual mappings, 179 covered pages, 144 complete whole pages, zero open findings. Generated reader data and HTML have not been regenerated."
+  ],
+  "sealed_articles": {
+    "动物_1:084": "article-C6-B017-动物_1-084-2c50854be2",
+    "动物_1:085": "article-C6-B017-动物_1-085-98bc0ecd3f",
+    "动物_1:086": "article-C6-B017-动物_1-086-e719e99c49",
+    "动物_1:087": "article-C6-B017-动物_1-087-939e01b0b6",
+    "动物_1:088": "article-C6-B017-动物_1-088-d2a16b09be"
+  },
+  "record_ids": [
+    "mapping-C6-B017",
+    "article-C6-B017-动物_1-084-2c50854be2",
+    "article-C6-B017-动物_1-085-98bc0ecd3f",
+    "article-C6-B017-动物_1-086-e719e99c49",
+    "article-C6-B017-动物_1-087-939e01b0b6",
+    "article-C6-B017-动物_1-088-d2a16b09be"
+  ],
+  "finished_at": "2026-12-16T03:44:49.718Z"
+}

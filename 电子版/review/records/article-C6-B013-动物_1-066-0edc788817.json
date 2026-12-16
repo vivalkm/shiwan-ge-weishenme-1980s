@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B013-动物_1-066-0edc788817",
+  "kind": "article_transcription",
+  "article_id": "动物_1:066",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "0edc788817167a301d4b709eeb820731419d1c7b82e2578b0a3a5d2db714f13a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:21:16.663077+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 131 to the author credit on PDF 132.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "法国昆虫学家",
+      "after": "法国的昆虫学家",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "障碍；把",
+      "after": "障碍，把",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "两个小权",
+      "after": "两个小杈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "繁殖后代一种",
+      "after": "繁殖后代的一种",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "119",
+      "after": "118",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Opens below the click beetle credit and has a small beetle drawing."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Experiment narrative beside beetles and a mouse. Closes at 杨集昆 with no further heading."
+    }
+  ],
+  "images": []
+}

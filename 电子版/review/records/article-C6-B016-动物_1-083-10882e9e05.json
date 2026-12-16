@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B016-动物_1-083-10882e9e05",
+  "kind": "article_transcription",
+  "article_id": "动物_1:083",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "10882e9e05f9b5361ec9a9cbe8422c394af8800da6fd1db9f83d0cabcdd5ee90",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:34:59.613939+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邓国藩.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: The article contains no illustrations or captions.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 160 to the author credit on PDF 161.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "劳伯勋",
+      "after": "邓国藩",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "过冬情况",
+      "after": "过冬的情况",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "过冬时候",
+      "after": "过冬的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "屋榜",
+      "after": "屋檐",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "是幼虫变的",
+      "after": "蛹是幼虫变的",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "蛹不在外面",
+      "after": "蛹不露在外面",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "厕所等地方土表",
+      "after": "厕所等地方的土表",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "不活动生长",
+      "after": "不活动，生长",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "背风、暖和地方",
+      "after": "背风、暖和的地方",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "结冰前水底",
+      "after": "结冰的水底",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "除四害一种",
+      "after": "除四害的一种",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Begins after 劳伯勋. Restored missing 蛹 at start of the last paragraph on the page."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Pupae and overwintering larvae and mosquitoes. Ends at 邓国藩 before the fly disease transmission heading."
+    }
+  ],
+  "images": []
+}

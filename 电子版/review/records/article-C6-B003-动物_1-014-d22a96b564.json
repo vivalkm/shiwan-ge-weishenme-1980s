@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B003-动物_1-014-d22a96b564",
+  "kind": "article_transcription",
+  "article_id": "动物_1:014",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "d22a96b564d1979dc2e66302d51de558f6063c45b66b60f3aa502583378e0d6e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:15:27.894316+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 胡振渊.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 42 to the author credit on PDF 44.",
+  "pdf_pages": [
+    42,
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘月英",
+      "after": "胡振渊",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "〔xian］",
+      "after": "〔xiǎn〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "离开水两爿",
+      "after": "离开水，两爿",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "在清洁水盆",
+      "after": "在清洁的水盆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "细长两个小管子",
+      "after": "细长的两个小管子",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "外套膜后端边缘",
+      "after": "外套膜后端的边缘",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "碎屑等）经过",
+      "after": "碎屑等），经过",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "河蚌一条给养和除渣运输",
+      "after": "河蚌的一条给养和除渣的运输",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Heading and opening below article 013. Checked the 黄蚬 pronunciation gloss."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Aquarium and labeled water-opening diagrams, with paragraphs p002 through the first part of p005."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Ends with signed credit 胡振渊 before article 015. Checked 40 升."
+    }
+  ],
+  "images": []
+}

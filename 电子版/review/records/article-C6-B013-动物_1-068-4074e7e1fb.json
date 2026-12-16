@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B013-动物_1-068-4074e7e1fb",
+  "kind": "article_transcription",
+  "article_id": "动物_1:068",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "4074e7e1fb1dcb214f7a8ecf85eb1bb58722a7572ee4aee0fec838a0b1497bd6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:21:18.662832+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 王敬东.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 134 to the author credit on PDF 136.",
+  "pdf_pages": [
+    134,
+    135,
+    136
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "钦俊德",
+      "after": "王敬东",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "夏天夜晚",
+      "after": "夏天的夜晚",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "阴暗潮湿腐草",
+      "after": "阴暗潮湿的腐草",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "幼虫身体",
+      "after": "幼虫的身体",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "发达足",
+      "after": "发达的足",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "躲入地下直到",
+      "after": "躲入地下，直到",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "美丽荧光",
+      "after": "美丽的荧光",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Begins below 钦俊德 and has a firefly drawing beside the first two paragraphs."
+    },
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Development then feeding, with a snail drawing."
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Two concluding paragraphs through 王敬东. The ladybug heading follows."
+    }
+  ],
+  "images": []
+}

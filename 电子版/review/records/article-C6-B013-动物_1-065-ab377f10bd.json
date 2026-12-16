@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B013-动物_1-065-ab377f10bd",
+  "kind": "article_transcription",
+  "article_id": "动物_1:065",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "ab377f10bd7b9d12890787b7ad9a55bbad97bd547942d0d28a7cab298ffd01c9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:21:14.471278+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 130 to the author credit on PDF 131.",
+  "pdf_pages": [
+    130,
+    131
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "昨头虫为什么要“叩头？",
+      "after": "叩头虫为什么要“叩头”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨集昆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "盔甲叩头虫",
+      "after": "盔甲的叩头虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "向后仰前胸",
+      "after": "向后仰，前胸",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "逃走一个",
+      "after": "逃走的一个",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "手里时候",
+      "after": "手里的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "你指甲盖",
+      "after": "你的指甲盖",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "在地下食",
+      "after": "在地下咬食",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "种子、根茎",
+      "after": "种子、根、茎",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "拌种灌水",
+      "after": "拌种、灌水",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Heading and flip sequence. Root larvae and adult drawing beside the mechanism paragraph."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Continues reversal paragraph and ends at 杨集昆 before the burying beetle heading."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B004-动物_1-020-491c9b0334",
+  "kind": "article_transcription",
+  "article_id": "动物_1:020",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "491c9b0334d4ddcf05735108904f8ddead6c0b24dff60ae511500964143ffd95",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:40:18.950037+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 卢衍豪.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 52 to the author credit on PDF 54.",
+  "pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "表永根",
+      "after": "卢衍豪",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "较高级无脊椎动物",
+      "after": "较高级的无脊椎动物",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "One merged paragraph",
+      "after": "New paragraph p004",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Starts below the cuttlefish credit. The plate has five drawings, each with taxon and age labels."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Uncaptioned habitat illustration followed by the opening paragraph continuation. The second paragraph carries onto PDF 54."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Finishes the geographic paragraph, then continental drift and a separate concluding paragraph. Ends at 卢衍豪 above the shrimp heading."
+    }
+  ],
+  "images": []
+}

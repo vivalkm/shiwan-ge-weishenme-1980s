@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B009-动物_1-046-329c5e75af",
+  "kind": "article_transcription",
+  "article_id": "动物_1:046",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "329c5e75af2f7b7fed5a8e1df53edb657a522ab4e1fd5056b3438dbe03bdb2d0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:04:38.586925+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 98 to the author credit on PDF 99.",
+  "pdf_pages": [
+    98,
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "管致和",
+      "after": "杨集昆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "它的翅时它",
+      "after": "它的翅时，它",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "蜻蜓雄虫",
+      "after": "蜻蜓的雄虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "第二三节",
+      "after": "第二、三节",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "雄蜓的这个",
+      "after": "雄蜻蜓的这个",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "雄蜻蜓腹基部",
+      "after": "雄蜻蜓的腹基部",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Heading below 管致和. The paired dragonfly drawing accompanies the account of reproduction."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Continuation beside a separate dragonfly drawing. Closing credit 杨集昆 above the dipping heading."
+    }
+  ],
+  "images": []
+}

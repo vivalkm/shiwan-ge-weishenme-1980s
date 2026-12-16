@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B012-动物_1-061-4d6db1ef02",
+  "kind": "article_transcription",
+  "article_id": "动物_1:061",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "4d6db1ef022b76ee10ccf899d370defa5d1bb53e3127ce53bcaba8bd6fdfc691",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:17:23.910036+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 张广学.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 122 to the author credit on PDF 124.",
+  "pdf_pages": [
+    122,
+    123,
+    124
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么玉倍子蚜虫是一种益出？",
+      "after": "为什么五倍子蚜虫是一种益虫？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "张广学",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "article boundary",
+      "before": "蝽象（俗称“放屁虫”或“臭大姐”）是一类比较常见半翅目昆虫。\n在昆虫世界里，蝽象的名声并不好。因为许多种蝽象会放臭屁，而且除少数种类外，绝大多数又是为害各种农作物、蔬菜果树和森林的主要害虫。",
+      "after": "Moved to article 062",
+      "why": "A separate printed heading and closing credit establish the article boundary."
+    },
+    {
+      "target": "p001",
+      "before": "介壳虫象鼻虫",
+      "after": "介壳虫、象鼻虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "出瘿成熟",
+      "after": "虫瘿成熟",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "遗疡不敛",
+      "after": "溃疡不敛",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "踪缝",
+      "after": "隙缝",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "每个虫瘿里可繁殖出成千头甚至上万头蚜虫，秋季",
+      "after": "每个虫瘿里可繁殖出成千头甚至上万头蚜虫。秋季",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "从虫瘿裂口",
+      "after": "从虫瘿的裂口",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "雌蚜和雄蚜继续",
+      "after": "雌蚜和雄蚜，继续",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "没有五倍子蚜虫地区",
+      "after": "没有五倍子蚜虫的地区",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Heading and two uncaptioned aphid drawings. Gall formation and uses."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Labeled life-cycle figure and continuation, including the last paragraph opening."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Concludes at 张广学. The stink bug heading and its opening paragraphs belong to 062."
+    }
+  ],
+  "images": []
+}

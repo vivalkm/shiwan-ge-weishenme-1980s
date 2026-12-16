@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B002-动物_1-012-7a0abd78aa",
+  "kind": "article_transcription",
+  "article_id": "动物_1:012",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "7a0abd78aa841b8a48fed42a405d15ae5a3b0aebffe636e6965333d50e31ea95",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:13:35.781625+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 刘浦山.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 39 to the author credit on PDF 40.",
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "胡振洲",
+      "after": "刘浦山",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "〔kuoy门］",
+      "after": "〔kuòyú〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "只是蛞蝓分泌粘液",
+      "after": "只是蛞蝓分泌的粘液",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "所留下的诞线",
+      "after": "所留下的涎线",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "所留下诞线",
+      "after": "所留下的涎线",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "貭地",
+      "after": "质地",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Title, opening prose and small uncaptioned snail drawing."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Uncaptioned illustration of two children, the 蛞蝓 gloss, and closing 刘浦山 credit before article 013."
+    }
+  ],
+  "images": []
+}

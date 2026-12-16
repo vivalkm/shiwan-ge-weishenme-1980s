@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B001-动物_1-004-8751a5980f",
+  "kind": "article_transcription",
+  "article_id": "动物_1:004",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "8751a5980fe9a27dace8936f97b1cc8ff83cbe03e66c3e1b5a2bd58273cd2880",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T20:59:11.862031+00:00",
+  "method": "Compared the article from its heading on PDF 23 to its author credit on PDF 27.\ntitle_author: Read the title on PDF 23 and confirmed 邓雪怀 in an enlarged PDF 27 crop.\nbody: Compared p001–p010 in order and restored punctuation and omitted 的.\nformulas_tables: No formulas or tables. Checked 1 cm, 10 cm, 1 cm and 22.5 L against the text.\nfigures_captions: Checked five complete crops, transcribed four printed captions and preserved labels in the anatomy image.\nomissions_duplicates: Checked text before, after and beside figures. A zoom crop confirmed the printed duplicated 胞, which is retained.\narticle_boundaries: PDF 23 follows the wastewater article. PDF 27 ends at 邓雪怀 and starts article 005.",
+  "pdf_pages": [
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说海绵动物是原始多细胞动多？",
+      "after": "为什么说海绵动物是原始的多细胞动物？",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "author",
+      "before": "胡振进",
+      "after": "邓雪怀",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p001",
+      "before": "质地疏松柔软",
+      "after": "质地疏松、柔软",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p003",
+      "before": "也有海绵但",
+      "after": "也有海绵，但",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p004",
+      "before": "一百几十年前人们",
+      "after": "一百几十年前，人们",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p006",
+      "before": "着的细胞在",
+      "after": "着的细胞，在",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p006",
+      "before": "分散的骨针或者",
+      "after": "分散的骨针，或者",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "p006",
+      "before": "身体出口和",
+      "after": "身体的出口和",
+      "why": "Direct comparison with the original scan on PDF 23–27."
+    },
+    {
+      "target": "figures",
+      "before": "Four legacy crops with incomplete or mistranscribed captions",
+      "after": "Five complete crops and the four captions from printed pages 10–12",
+      "why": "Compared illustrations and caption placement directly with the scans."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Starts below the wastewater article author credit. One uncaptioned sponge drawing."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Two captioned sponge drawings, p002–p005, and the start of p006."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Skeleton illustration and caption, continuation of p006, p007 and beginning of p008."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Labeled anatomy figure and continuation of p008. Checked 22.5 and the repeated 胞."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Ends p008 at 细胞内消化, then p009–p010 and 邓雪怀. Article 005 begins below."
+    }
+  ],
+  "images": []
+}

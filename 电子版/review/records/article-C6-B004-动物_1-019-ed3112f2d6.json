@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B004-动物_1-019-ed3112f2d6",
+  "kind": "article_transcription",
+  "article_id": "动物_1:019",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "ed3112f2d6dbaeb7b555a7102e290885452386e8844efb3ce31103e4b2d564dd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:17:38.232263+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 裘永根.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 51 to the author credit on PDF 52.",
+  "pdf_pages": [
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "裘永根",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "乌贼肚子里墨汁",
+      "after": "乌贼肚子里的墨汁",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "乌贼永浮",
+      "after": "乌贼氽浮",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "相当长时间",
+      "after": "相当长的时间",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "以混其身渔人",
+      "after": "以混其身，渔人",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "喷墨汁习性",
+      "after": "喷墨汁的习性",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "春末时候",
+      "after": "春末的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "等大群乌贼",
+      "after": "等大群的乌贼",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Opens at the top and contains the uncaptioned ink-cloud illustration. The quotation continues to PDF 52."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Finishes the quotation and remaining paragraphs through 裘永根, then begins 020 with a separate trilobite plate."
+    }
+  ],
+  "images": []
+}

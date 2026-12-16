@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B009-动物_1-048-14e55aa359",
+  "kind": "article_transcription",
+  "article_id": "动物_1:048",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "14e55aa359578efc1b7179153db8e339ae842b56da528963866010e712f637b2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:04:41.202045+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 100 to the author credit on PDF 102.",
+  "pdf_pages": [
+    100,
+    101,
+    102
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张作人",
+      "after": "杨集昆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "傍晚早晨",
+      "after": "傍晚，早晨",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "不谋而合吗？",
+      "after": "不谋而合吗！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "实际上这种",
+      "after": "实际上，这种",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "长毛似尾巴，",
+      "after": "长毛似的尾巴；",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "快就死了一个原因",
+      "after": "快就死了的一个原因",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Starts below 张作人 and includes a single mayfly drawing. The opening paragraph crosses at 实际上."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "The life cycle and adult lifespan paragraphs appear alongside a habitat drawing."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Concludes at 杨集昆 before the cockroach heading."
+    }
+  ],
+  "images": []
+}

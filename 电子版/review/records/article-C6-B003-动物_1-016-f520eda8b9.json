@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B003-动物_1-016-f520eda8b9",
+  "kind": "article_transcription",
+  "article_id": "动物_1:016",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f520eda8b994840afeea47edad83eeab5d459ac74cd0f2b0d1ccd392eaa3045d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:15:33.093646+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 张学东.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 46 to the author credit on PDF 47.",
+  "pdf_pages": [
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "张学东",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "海滨蛤",
+      "after": "海滨的蛤",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "珍珠质构成。",
+      "after": "珍珠质构成的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "蛤、蚌坚硬贝壳",
+      "after": "蛤、蚌坚硬的贝壳",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "蛤蚌的外套膜",
+      "after": "蛤、蚌的外套膜",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "排出去受了",
+      "after": "排出去，受了",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "One merged paragraph",
+      "after": "New paragraph p009",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Starts at the top with two drawings, and the sand-grain paragraph continues to the next page."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Ends at 张学东 before the title of article 017."
+    }
+  ],
+  "images": []
+}

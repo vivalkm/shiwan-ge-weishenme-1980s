@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B003-动物_1-017-5e3b767632",
+  "kind": "article_transcription",
+  "article_id": "动物_1:017",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "5e3b7676328177561583c424a83d470f899635bd46dbcd7dcc565144e2246c2e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:15:36.756662+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邵沅.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 47 to the author credit on PDF 48.",
+  "pdf_pages": [
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "有些贝类为什么能生长在石头里貢？",
+      "after": "有些贝类为什么能生长在石头里面？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "生活在海中软体动物",
+      "after": "生活在海中的软体动物",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "有凿石能力如",
+      "after": "有凿石能力，如",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "牡蛎〔1）］",
+      "after": "牡蛎〔lì〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "能钻较硬岩石",
+      "after": "能钻较硬的岩石",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "和蛏子本家",
+      "after": "和蛏子的本家",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "它足萎缩",
+      "after": "它的足萎缩",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "35",
+      "after": "34",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Begins after the pearl article and has a drawing alongside the opening prose. The bracketed letters are a pronunciation gloss."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Only article 017, ending with 邵沅. The next article starts on PDF 49."
+    }
+  ],
+  "images": []
+}

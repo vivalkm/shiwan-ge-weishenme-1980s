@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B012-动物_1-142-8b7c7feb62",
+  "kind": "article_transcription",
+  "article_id": "动物_1:142",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "8b7c7feb62462b4812217ceef690928cbc3b2387bbf079c8e40d0176fa453c8a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:17:27.186090+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邓国藩.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 125 to the author credit on PDF 126.",
+  "pdf_pages": [
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "还谁吃",
+      "after": "还能吃",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "这么长冬天",
+      "after": "这么长的冬天",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "体内储存养分",
+      "after": "体内储存的养分",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "origin",
+      "before": "Heading joined to 063 and body appended to 062",
+      "after": "Independent bedbug article",
+      "why": "Both the heading and credit are visible on PDF 125–126."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Restored the bedbug heading and positioned its opening below the stink bug credit. The bedbug illustration is beside this paragraph."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Completes the first paragraph, then two more paragraphs and 邓国藩 credit above the flea heading."
+    }
+  ],
+  "images": []
+}

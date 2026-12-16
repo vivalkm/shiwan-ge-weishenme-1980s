@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B001-动物_1-006-d9c9146ee3",
+  "kind": "article_transcription",
+  "article_id": "动物_1:006",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "d9c9146ee3ecb711c13a1454a6314ad599c350fd74731ac0d8f40cf7e9bee113",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:05:01.115047+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 王世维.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked the 95% figure and the printed pronunciation glosses.\nfigures_captions: Restored the full uncaptioned jellyfish drawing.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 29 to the author credit on PDF 31.",
+  "pdf_pages": [
+    29,
+    30,
+    31
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陈赛英",
+      "after": "王世维",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "海蜇〔zhe］",
+      "after": "海蜇〔zhé〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "随波逐流到处",
+      "after": "随波逐流，到处",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蛇〔zha］",
+      "after": "蛇〔zhà〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "海蜇（䖳）",
+      "after": "海蜇（蛇）",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "我们吃“海蜇皮”",
+      "after": "我们吃的“海蜇皮”",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "海蜇身体",
+      "after": "海蜇的身体",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "它身体它",
+      "after": "它的身体，它",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "［zhe］",
+      "after": "〔zhē〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "毒液就象",
+      "after": "毒液，就象",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Title follows the 陈赛英 credit, with a pronunciation gloss and opening prose."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Only article 006, with an uncaptioned jellyfish drawing, the dialect proverb, and the 95% figure."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Last two paragraphs and 王世维 credit above the coral heading and opening illustration."
+    }
+  ],
+  "images": []
+}

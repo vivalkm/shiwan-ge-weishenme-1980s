@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B007-动物_1-036-3a42cebd9e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:036",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "3a42cebd9e7e2ee8e49631118657218091ba17b0942722086c4101ff33ef4681",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:57:32.721679+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 孙仲康.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: The article contains no illustrations or captions.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 80 to the author credit on PDF 82.",
+  "pdf_pages": [
+    80,
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "孙仲康",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "昆虫种类",
+      "after": "昆虫的种类",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "一个不死可以",
+      "after": "一个不死，可以",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "由于适应差",
+      "after": "由于适应性差",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "地下及水中还是",
+      "after": "地下及水中，还是",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "彼得•法布",
+      "after": "彼得·法布",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "“鳞片”蝴蝶",
+      "after": "“鳞片”的蝴蝶",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "One merged paragraph",
+      "after": "New paragraph p007",
+      "why": "The original has a visible paragraph break."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Starts below the spider classification credit. Four short paragraphs through the question about diversity."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "The advantages paragraph contains counts and ends above a new paragraph on adaptability."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Adaptability paragraph continues and the beetle comparison ends at 孙仲康 above the next article."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B003-动物_1-018-6026a1f7ee",
+  "kind": "article_transcription",
+  "article_id": "动物_1:018",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "6026a1f7eea1a7a0224b45d37ec5c10a71e22966bfc562c91025d40583ba0a8e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:15:40.387072+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邵沅.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 49 to the author credit on PDF 50.",
+  "pdf_pages": [
+    49,
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "〔qo］",
+      "after": "〔qū〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "很强的繁殖力成熟",
+      "after": "很强的繁殖力，成熟",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "它钻木生活",
+      "after": "它的钻木生活",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "船蛆贝壳",
+      "after": "船蛆的贝壳",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "适应淡水特点",
+      "after": "适应淡水的特点",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "37",
+      "after": "36",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "p002",
+      "before": "One merged paragraph",
+      "after": "New paragraph p006",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p005",
+      "before": "One merged paragraph",
+      "after": "New paragraph p007",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Title, a boat drawing and the figure captioned 船蛆. Checked the qū gloss and printed quantities."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Remaining paragraphs, the figure captioned 蛀木水虱, and 邵沅 credit. The next article starts on PDF 51."
+    }
+  ],
+  "images": []
+}

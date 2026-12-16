@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B007-动物_1-038-9efabf4787",
+  "kind": "article_transcription",
+  "article_id": "动物_1:038",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "9efabf478767df05f51a7e1ac6a4239bcd02cacdc73418397a13681c4a0b1379",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:57:34.800414+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 孙仲康.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 85 to the author credit on PDF 87.",
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陈宁生",
+      "after": "孙仲康",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "人类发声",
+      "after": "人类的发声",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "昆虫发声",
+      "after": "昆虫的发声",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "发音器发声。",
+      "after": "发音器发声的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "“知了、知了”鸣声",
+      "after": "“知了、知了”的鸣声",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "大而圆音盖",
+      "after": "大而圆的音盖",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "鼓膜和镜膜",
+      "after": "褶膜和镜膜",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "知了、知了…•",
+      "after": "知了、知了……",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "螽蟖〔zhongsi］",
+      "after": "螽蟖〔zhōngsī〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "观察螽斯",
+      "after": "观察螽蟖",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "曬躣作声",
+      "after": "㘗㘗作声",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "内側",
+      "after": "内侧",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "One merged paragraph",
+      "after": "New paragraph p008",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p004",
+      "before": "螽蟖〔zhōngsī〕",
+      "after": "螽蟖",
+      "why": "Original pronunciation gloss on PDF 86 retained in the review record. Reader pinyin is optional."
+    },
+    {
+      "target": "p006/p007",
+      "before": "Line broken into a separate paragraph",
+      "after": "One continuous printed paragraph",
+      "why": "PDF 87 continues the same sentence."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Begins below 陈宁生. Cicada discussion crosses the page."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Orthopteran and flight sound discussion with a drawing labeled 发声器. The cricket comparison starts a separate paragraph. Original pronunciation gloss after 螽蟖 in p004 is 〔zhōngsī〕. It is recorded here and omitted from reader body text."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "The last paragraph ends at 孙仲康 above the light-attracted insects heading."
+    }
+  ],
+  "images": []
+}

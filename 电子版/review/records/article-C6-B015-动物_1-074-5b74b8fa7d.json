@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B015-动物_1-074-5b74b8fa7d",
+  "kind": "article_transcription",
+  "article_id": "动物_1:074",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "5b74b8fa7dd962066af822ef6d28a02cea6521d9773f5bdd0935cc6364fd85f8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:27:27.940356+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 傅敦厚.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 145 to the author credit on PDF 146.",
+  "pdf_pages": [
+    145,
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "更多时候",
+      "after": "更多的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "133",
+      "after": "132",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Heading and opening lines below the preceding credit."
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Continuation and two uncaptioned drawings. Closes at 傅敦厚 without a following heading."
+    }
+  ],
+  "images": []
+}

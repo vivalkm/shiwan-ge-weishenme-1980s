@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B001",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_1",
   "pdf_pages": [
     23,
@@ -33,13 +33,111 @@
     "动物_1:008": "e719b383c8f4dee2ce8108dcbe61c549909b84a4b731f15ac2aebc4a3f2d0f46"
   },
   "created_at": "2026-12-15T20:38:55.169032+00:00",
-  "completed": [],
-  "remaining": [
-    "Confirm boundaries/mappings from full scans",
-    "Review five complete articles, figures, captions and authors",
-    "Recheck changed passages and crops, resolve findings, seal only complete articles",
-    "Update checkpoint and publish/validate"
+  "completed": [
+    "动物_1:004",
+    "动物_1:005",
+    "动物_1:006",
+    "动物_1:007",
+    "动物_1:008"
   ],
+  "remaining": [],
   "unresolved": [],
-  "next_action": "Render candidate PDF pages 23-34 at 200-300 DPI and compare article 004 from its actual beginning. Do not mark adjacent article fragments verified."
+  "next_action": "Resume C6-B002 and start Animals article 009 at its heading on PDF 34.",
+  "checkpoint_article_sha256": {
+    "动物_1:004": "b2d2b5c8baf8d9047e4e66615ccca3caa2f59c05a7fa7fb0f11269121192189e",
+    "动物_1:005": "6beb9e4e13ffa2fa1ba6878fdf6347dcea8e06d713a6c32b9375545b2617ac30",
+    "动物_1:006": "040f221c916eb176b32a24626da354442099401d673e271fe873a8e3161d994f",
+    "动物_1:007": "a8d84ae232fb78b6387518f5faf983ac1565f6df80751dafd52d6544f628644f",
+    "动物_1:008": "d7ff8046d44910f6d8e1d771ee0668eb73c48b53b65cf25af0f6e3511eedf5cb"
+  },
+  "sealed_articles": {
+    "动物_1:004": "article-C6-B001-动物_1-004-8751a5980f",
+    "动物_1:005": "article-C6-B001-动物_1-005-b775bf500a",
+    "动物_1:006": "article-C6-B001-动物_1-006-d9c9146ee3",
+    "动物_1:007": "article-C6-B001-动物_1-007-be5573ae26",
+    "动物_1:008": "article-C6-B001-动物_1-008-0e6bd2f43c"
+  },
+  "updated_at": "2026-12-15T21:05:05.643483+00:00",
+  "changed_files": [
+    "assets/restored/动物_1/004-colony.png",
+    "assets/restored/动物_1/004-single.png",
+    "assets/restored/动物_1/004-skeletons.png",
+    "assets/restored/动物_1/004-sponge.png",
+    "assets/restored/动物_1/004-structure.png",
+    "assets/restored/动物_1/006-jellyfish.png",
+    "assets/restored/动物_1/007-coral.png",
+    "assets/restored/动物_1/007-sculpture.png",
+    "assets/restored/动物_1/008-worm.png",
+    "review/coverage/动物_1.json",
+    "source/articles/动物_1/004.json",
+    "source/articles/动物_1/005.json",
+    "source/articles/动物_1/006.json",
+    "source/articles/动物_1/007.json",
+    "source/articles/动物_1/008.json",
+    "source/context/illus.json",
+    "review/whole-pages/动物_1-0023.json",
+    "review/whole-pages/动物_1-0024.json",
+    "review/whole-pages/动物_1-0025.json",
+    "review/whole-pages/动物_1-0026.json",
+    "review/whole-pages/动物_1-0027.json",
+    "review/whole-pages/动物_1-0028.json",
+    "review/whole-pages/动物_1-0029.json",
+    "review/whole-pages/动物_1-0030.json",
+    "review/whole-pages/动物_1-0031.json",
+    "review/whole-pages/动物_1-0032.json",
+    "review/whole-pages/动物_1-0033.json",
+    "review/whole-pages/动物_1-0034.json"
+  ],
+  "record_ids": [
+    "mapping-C6-B001",
+    "article-C6-B001-动物_1-004-8751a5980f",
+    "mapping-C6-B001-005",
+    "article-C6-B001-动物_1-005-b775bf500a",
+    "mapping-C6-B001-006",
+    "article-C6-B001-动物_1-006-d9c9146ee3",
+    "mapping-C6-B001-007",
+    "article-C6-B001-动物_1-007-be5573ae26",
+    "mapping-C6-B001-008",
+    "article-C6-B001-动物_1-008-0e6bd2f43c"
+  ],
+  "reviewed_pdf_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "findings": [],
+  "observations": [
+    "004 complete. The repeated 胞 on PDF 26 is printed and was retained.",
+    "005 heading and opening are present at the bottom of PDF 27. Its transcription review is pending.",
+    "005 verified against PDF 27–29.",
+    "006 verified against PDF 29–31.",
+    "007 verified against PDF 31–32.",
+    "008 verified against PDF 32–34."
+  ],
+  "finished_at": "2026-12-15T21:05:53.658312+00:00",
+  "whole_page_complete": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "shared_pending_pdf_pages": [
+    34
+  ]
 }

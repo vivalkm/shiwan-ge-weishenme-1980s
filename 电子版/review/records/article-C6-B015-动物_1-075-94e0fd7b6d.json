@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B015-动物_1-075-94e0fd7b6d",
+  "kind": "article_transcription",
+  "article_id": "动物_1:075",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "94e0fd7b6dcf78ef92bcbaa4e62003c5315c31f97d3b1739f7ac3f52b31857ce",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:29:27.960692+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 李传隆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 147 to the author credit on PDF 148.",
+  "pdf_pages": [
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "李传隆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "砍掉了脑袋的菜粉蝶为什么不立即死亡呢？",
+      "why": "Standalone question visible before the concluding explanation on PDF 148."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Starts at the top with an uncaptioned illustration. The observation paragraph continues onto PDF 148."
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Checked 474.75 hours, the duration in days, hours and minutes, and both temperatures. Restored the standalone question before the explanation. Credit 李传隆 above the mulberry heading."
+    }
+  ],
+  "images": []
+}

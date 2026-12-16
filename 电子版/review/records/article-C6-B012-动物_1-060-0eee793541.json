@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B012-动物_1-060-0eee793541",
+  "kind": "article_transcription",
+  "article_id": "动物_1:060",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "0eee793541269d45cea3f79a647df5d7fcb13cdb2294c6e583f31da5ae97ca08",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:17:22.893659+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 管致和.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 120 to the author credit on PDF 121.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "不生翅膀只",
+      "after": "不生翅膀，只",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "菜上蚜虫",
+      "after": "菜上的蚜虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "包心期时候",
+      "after": "包心期的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "瓜上蚜虫",
+      "after": "瓜上的蚜虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "上面讲是",
+      "after": "上面讲的是",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "相比蚜虫",
+      "after": "相比，蚜虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "蚜虫多了植物",
+      "after": "蚜虫多了，植物",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "一定的依",
+      "after": "一定的依据。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "108",
+      "after": "107",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Winged aphid heading below 张广学. Two figures labeled 雌成虫 and 雄虫."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Completes the body at 管致和, without another article below. Restored the last character and period."
+    }
+  ],
+  "images": []
+}

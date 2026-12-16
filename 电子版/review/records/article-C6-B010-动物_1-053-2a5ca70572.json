@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B010-动物_1-053-2a5ca70572",
+  "kind": "article_transcription",
+  "article_id": "动物_1:053",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "2a5ca70572f4cdd3a676c2283bdf79b694367598fdf6b3812fc8df7f8bcd933a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:08:40.057323+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 陈永林.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 108 to the author credit on PDF 110.",
+  "pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "蝗虫为什么能在较坚硬土壤中产卵？",
+      "after": "蝗虫为什么能在较坚硬的土壤中产卵？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "傅敦厚",
+      "after": "陈永林",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "杂草稀疏地表",
+      "after": "杂草稀疏的地表",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "第二组同样",
+      "after": "第二组的同样",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "在较坚实土壤内",
+      "after": "在较坚实的土壤内",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "总块数83",
+      "after": "总块数的83",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "在松土内产卵",
+      "after": "在松土内的产卵",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "在较坚硬土壤中",
+      "after": "在较坚硬的土壤中",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "土壤水分有关在",
+      "after": "土壤水分有关，在",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "有卵10块：",
+      "after": "有卵10块；",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Heading includes 的. First three lines continue onto PDF 109."
+    },
+    {
+      "pdf_page": 109,
+      "view": "full_page",
+      "note": "Two uncaptioned drawings beside the trial counts. Percentages continue to PDF 110."
+    },
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "All percentages and counts checked. Ending credit 陈永林 above the next article."
+    }
+  ],
+  "images": []
+}

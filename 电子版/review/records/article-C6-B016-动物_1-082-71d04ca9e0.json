@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B016-动物_1-082-71d04ca9e0",
+  "kind": "article_transcription",
+  "article_id": "动物_1:082",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "71d04ca9e0c7c15cb390959bac9d9f58956ad61cbd79c0c303c967578bed2afc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:34:57.369490+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邓国藩.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 158 to the author credit on PDF 158.",
+  "pdf_pages": [
+    158
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "被毛虫螫过的皮肤上为什么叉痛叉痒～？",
+      "after": "被毛虫螫过的皮肤上为什么又痛又痒？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "article boundary",
+      "before": "为什么苍蝇、蚊子飞起来嗡嗡叫，而蝴蝶却没有声音？\n每当苍蝇、蚊子飞过的时候，我们总可以听到一阵嗡嗡的声音，而蝴蝶飞舞时，却没有什么音响。有人说，这是因为一个会叫，一个不会叫。其实苍蝇和蚊子也是不会叫的。\n为了说明这个问题，我们可以作个试验：拿一个削薄的竹片上下挥动，当你挥得较慢时，我们听不到声音；可是挥_”晌声了得快时，就有“呜唿——呜唿—原来，我们听到的声音，是耳朵觉察到的空气的振动。可是，我们的耳朵，并不能听到空气一切振动。实验证明：我们的耳朵只有对每秒钟振动20～20000次左右才能听到声音；高于或低于这个范围的，都无法听到。竹片振得慢时听不到声音，就是这个缘故。昆虫飞行时发出的声音，也是同样道理。据人们研究：家蝇飞行时每秒钟振翅147～220次，一般蚊子飞行时每秒钟振翅594次，有些摇蚊科蚊虫甚至高达1000次，蜜蜂每秒钟振翅260次；可是白粉蝶飞行时每秒钟只振翅6次，蛱蝶振翅5次。正是因为这个道理，苍蝇、蚊子飞行时总是有嗡嗡的声音，而蝴蝶却没有声音。",
+      "after": "Independent article 144",
+      "why": "The following heading and closing credit are separate in the scan."
+    },
+    {
+      "target": "p002",
+      "before": "如刺蛾幼虫",
+      "after": "如刺蛾的幼虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "有毒毛象",
+      "after": "有的毒毛象",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "一样是空心。",
+      "after": "一样是空心的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "146",
+      "after": "144",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "被毛虫螫过的皮肤上为什么又痛又痒呢？",
+      "why": "Standalone question visible between the first and second imported paragraphs."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Caterpillar heading, first-person illustration and wound illustration. Restored the standalone question; this article ends at 邓国藩."
+    }
+  ],
+  "images": []
+}

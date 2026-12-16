@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B002-动物_1-009-596f30f1a6",
+  "kind": "article_transcription",
+  "article_id": "动物_1:009",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "596f30f1a637e4bc64dfabc299f7fd5e239957d9057bec5cb3b7f0930a516a26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:13:32.085322+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨大耀.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 34 to the author credit on PDF 36.",
+  "pdf_pages": [
+    34,
+    35,
+    36
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张作人",
+      "after": "杨大耀",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "一层层隔膜",
+      "after": "一层层的隔膜",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "它断面上肌肉组织",
+      "after": "它断面上的肌肉组织",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "自己溶解形成",
+      "after": "自己溶解，形成",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "形成结节状凸起",
+      "after": "形成结节状的凸起",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "血管等组织细胞",
+      "after": "血管等组织的细胞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "细胞不断增生",
+      "after": "细胞的不断增生",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "和生活垃圾，此外",
+      "after": "和生活垃圾。此外",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Title, opening paragraph and burrow drawing below 008."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Two labeled anatomy diagrams and continuation of the article. The 15～20 range is printed in the prose."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Closing credit 杨大耀 above the beginning of article 010."
+    }
+  ],
+  "images": []
+}

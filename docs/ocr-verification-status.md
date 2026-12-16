@@ -8,22 +8,15 @@ The user approved the editable-source direction and requested durable planning
 and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,820
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
-(40 unique viewed pages; 15 complete articles verified). F001 and F002 are
-resolved. Current validated totals: 1,830 sources, 77 page mappings with
-visual evidence, 35 pages with complete derived transcription coverage. Viewed
-context pages are not automatically transcription-verified.
+(40 unique viewed pages). F001, F002 and F003 are resolved. Current review
+totals are 1,833 sources, 103 verified articles, 220 mappings with visual
+evidence, 179 pages covered by known verified articles and 144 pages meeting
+the whole-page completeness rule.
 
-**Exact next action** — confirm F003 at higher zoom on animals PDF 18 and
-resolve it, then run `review_batch.py resume C6-B001` and start the complete
-comparison of article 004. The shared PDF page 23 now has an explicit content
-inventory covering articles 003 and 004. At C5 close, all 17 tests, JavaScript
-syntax checks and full build/export/smoke passed;
-pilot measurements are saved in
-`migration/pilot-report.json` and explained in `migration/pilot-report.md`.
-`C6-B001` is prepared and pending (animals 004-008, candidate PDF 23-34). Batch manifests
-under `电子版/review/batches/` and references under `电子版/review/pilot/` record
-individual progress. No OCR rerun or combined-PDF generation was performed.
-Use `review.py inventory --refresh` after source boundary changes.
+**Exact next action** — run `review_batch.py resume C6-B018` and start
+Animals article 089 below the closing credit for 088 on PDF 167. The batch
+covers 089–093 and PDF 167–173. PDF 167 is partial until 089 is verified.
+Generated reader data and HTML still need build/export/smoke after C6-B017.
 
 ## Chunk tracker
 
@@ -35,9 +28,9 @@ Use `review.py inventory --refresh` after source boundary changes.
 | C3 | done | Default build reads sources; reader/search/HTML rebuilt. Four migration tests, isolated edit/publish integration test, and full 1,828-article/14-book smoke checks pass. Evidence: `migration/publishing-report.json`. | None. |
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
-| C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 open. 14 verified articles, 31 pages covered by known articles, zero complete pages under the new rule. | Resolve F003 and resume C6-B001. |
-| C6 | pending | C6-B001 prepared with input hashes: animals 004-008, PDF 23-34. No C6 text reviewed yet. | Confirm scan boundaries, then review complete articles in small subchunks. |
-| C7 | pending | No final validation performed. | Rebuild and validate after review. |
+| C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
+| C6 | in_progress | C6-B001 through C6-B017 done. Animals 004–088 and 142–144 verified. PDF 23–166 complete; PDF 167 is partial. | Resume C6-B018 at 089 on PDF 167. |
+| C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
 
@@ -47,7 +40,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 
 | Volume | Articles in current output | Status | Batch checkpoint |
 | --- | ---: | --- | --- |
-| 动物_1 | 141 | in_progress | P04: 001-003 verified. C6-B001 (004-008) pending. |
+| 动物_1 | 144 | in_progress | Articles 001–088 and 142–144 verified. Resume C6-B018 at 089 on PDF 167. |
 | 动物_2 | 141 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 化学_1 | 136 | in_progress | P02/P06: 001, 136, 002, 003 verified; F002 resolved. |
 | 化学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
@@ -61,7 +54,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,830 | in_progress | 15 articles verified in pilot; remaining 1,815 pending. |
+| Total | 1,833 | in_progress | 103 articles verified. Remaining 1,730 pending. |
 
 ## Checkpoint template
 
@@ -81,6 +74,193 @@ Exact next action:
 ```
 
 ## Checkpoint history
+
+- 2026-12-15, completed C6-B017. Verified Animals 084–088 against PDF
+  161–167. Corrected OCR text, credits and two article endings; restored
+  illustrations in six scan crops. Refreshed page associations and recorded
+  mapping evidence and whole-page decisions. Review validation passed with
+  zero open findings. In-memory reader generation passed for all 1,833
+  articles. Confirmed C6-B018 resumes at 089 on PDF 167. Generated reader
+  data and HTML on disk still need build/export/smoke.
+
+- 2026-12-15, completed C6-B016. Verified 080–083 and recovered independent
+  articles 143 (corn borer, PDF 154–155, formerly in 080) and 144 (flight
+  sound, PDF 159–160, formerly in 082). Retained existing IDs and printed
+  starts, restored nine illustration crops, corrected the ends of 080–082,
+  and refreshed inventory. Logged whole-page decisions for PDF 154–161.
+  Page-based routes keep the earlier article when both start on the same
+  page. Search results carry the display article number. Review validation
+  passed with zero open findings. Prepared C6-B017 at 084 on PDF 161.
+  Publishing validation is running.
+
+- 2026-12-15, started C6-B016. Verified Animals 079 against PDF 152–153,
+  restored the labeled diagram and corrected the final page to PDF 153.
+  Refreshed inventory and recorded a whole-page decision for PDF 153.
+  Review validation passed. Publishing outputs need rebuilding after 079.
+
+- 2026-12-15, completed C6-B015. Verified Animals 075–078 against PDF
+  147–152, restored five illustration crops and the omitted question in
+  075, and confirmed the measured duration and temperatures. Corrected
+  076's final page and refreshed inventory. Added whole-page decisions for
+  PDF 147–152. Review validation passed with zero open findings. Prepared
+  C6-B016 at 079 on PDF 152. Build, export and smoke passed for C6-B015.
+
+- 2026-12-15, started C6-B015. Verified Animals 074 against PDF 145–146,
+  restored two illustrations and corrected its final page to PDF 146.
+  Refreshed inventory and recorded the whole-page decision for PDF 146.
+  Review validation passed with zero open findings. Publishing outputs
+  need rebuilding after 074.
+
+- 2026-12-15, completed C6-B014. Verified Animals 070–073 against PDF
+  137–145, restored eight illustration crops and checked temperature
+  ranges and wing-scale measurements. Corrected 072's final page and
+  refreshed inventory. Added whole-page decisions for PDF 138–145. Review
+  validation passed with zero open findings. Prepared C6-B015 at 074 on
+  PDF 145. Build, export and smoke passed for C6-B014.
+
+- 2026-12-15, started C6-B014. Verified Animals 069 against PDF 136–137
+  and restored two ladybug illustrations. Saved a whole-page decision
+  for PDF 137. Review validation passed with zero open findings.
+  Publishing outputs need rebuilding after 069.
+
+- 2026-12-15, completed C6-B013. Verified Animals 064–068 against PDF
+  128–136, restored eight illustration crops and corrected the endings
+  of 064 and 066 in the inventory. Recorded original glosses for 炤 and
+  熠熠 in the review evidence. Added whole-page decisions for PDF 128–136.
+  Review validation passed with zero open findings. Prepared C6-B014 at
+  069 on PDF 136. Build, export and smoke passed for C6-B013.
+
+- 2026-12-15, completed C6-B012. Verified Animals 060–063 and restored
+  independent bedbug article 142 (printed 111–112, PDF 125–126), formerly
+  spread across 062's body and 063's title. Moved stink bug opening material
+  from 061 to 062, restored its missing question and seven illustration
+  crops, and corrected the ends of 060, 062 and 063. Existing article IDs
+  and printed starts were retained. Checked affected legacy links and
+  recorded the result in `knowledge-library-plan.md`. Refreshed inventory
+  and added whole-page decisions for PDF 121–127. Review validation passed
+  with zero open findings. Build, export and smoke passed for 1,831 articles
+  and 14 volume books. C6-B013 is ready at 064 on PDF 128.
+
+- 2026-12-15, started C6-B012. Verified Animals 059 against PDF 119–120,
+  restored the opening question, paragraph breaks and ants-and-aphids
+  illustration, and recorded the gloss for 冢. Saved whole-page decisions
+  for PDF 119–120. Review validation passed with zero open findings.
+  Publishing outputs need rebuilding after 059.
+
+- 2026-12-15, completed C6-B011. Verified Animals 055–058 against PDF
+  111–118 and restored eight illustration crops, including the cricket
+  anatomy labels. Recorded original glosses for 黠 and 蜣 in the review
+  evidence. Corrected final pages for 055 and 058 and refreshed inventory.
+  Whole-page decisions saved for PDF 112–118. Review validation passed with
+  zero open findings. Build, export and smoke passed for C6-B011.
+
+- 2026-12-15, started C6-B011. Verified Animals 054 against PDF 110–111,
+  restored the title and closing credit and saved two illustration crops.
+  Recorded the whole-page decision for PDF 111. Review validation passed
+  with zero open findings. Publishing outputs need rebuilding after 054.
+
+- 2026-12-15, completed C6-B010. Verified Animals 050–053 against PDF
+  103–110, restored eight illustration crops and the broken 共生
+  transcription, and checked the locust trial counts and percentages.
+  Corrected 051's last page and refreshed inventory. Added whole-page
+  decisions for PDF 104–110. Review validation passed with zero open
+  findings. Build, export and smoke passed for the C6-B010 checkpoint.
+
+- 2026-12-15, started C6-B010. Verified Animals 049 against PDF 102–103,
+  restored its illustration and recorded the original pronunciation gloss
+  for 蜚蠊. Recorded a whole-page decision for PDF 103. Review validation
+  passed with zero open findings. Publishing outputs need rebuilding after
+  049. Resume at 050 on PDF 103.
+
+- 2026-12-15, completed C6-B009. Verified Animals 045–048 against PDF
+  96–102, restored seven illustration crops, and corrected titles and
+  closing credits. The printed pronunciation glosses for 萘, 蜉蝣 and 水虿
+  are retained in the review records. Added whole-page decisions for PDF
+  97–102. Review validation passed with zero open findings. Prepared C6-B010
+  at 049 on PDF 102. Build, export and smoke passed for the C6-B009 checkpoint.
+
+- 2026-12-15, started C6-B009. Verified Animals 044 against PDF 94–96,
+  corrected the author credit and restored three illustration crops.
+  Recorded whole-page decisions for PDF 95–96. Review validation passed
+  with zero open findings. Publishing outputs need rebuilding after 044.
+
+- 2026-12-15, completed C6-B008. Verified Animals 039–043 against PDF 87–94,
+  restored four illustration crops and the truncated ending and two credits
+  of 043. Added whole-page decisions for PDF 88–94. Review validation
+  passed with zero open findings. Prepared C6-B009 at 044 on PDF 94.
+  Build, export and smoke passed for the C6-B008 checkpoint.
+
+- 2026-12-15, completed C6-B007. Verified Animals 034–038 and restored nine
+  illustration crops. Corrected 034's ending to PDF 78 and refreshed the
+  inventory. Logged whole-page decisions for PDF 78–87. Recorded the printed
+  pronunciation gloss for 螽蟖 in the review evidence and omitted it from the
+  article body, following the updated plan. Earlier inline glosses are queued
+  for reconciliation in C7. Review validation passed with zero open findings.
+  Build, export and smoke passed. Confirmed that the pinyin generator returns
+  zhōng sī for 螽蟖.
+
+- 2026-12-15, completed C6-B006. Verified Animals 030–033 against PDF 71–77
+  and restored four illustration crops. Moved the candidate last page of
+  030 and 032 back one page and refreshed the inventory. Their printed
+  starts remain the same. Whole-page decisions recorded for PDF 72–77.
+  Review validation passed with zero open findings. Build, export and smoke
+  passed for 1,830 articles and 14 volume books.
+
+- 2026-12-15, C6-B006 started. Verified Animals 029 against PDF 69–71,
+  restored the centipede drawing, and corrected the printed author credit
+  and transcription errors. Whole-page decisions saved for PDF 70–71.
+  Review validation passed. Publishing outputs need rebuilding after 029.
+
+- 2026-12-15, completed C6-B005. Verified Animals 026–028 against PDF 63–69,
+  restored the missing hermit crab question and ending, corrected the
+  closing credits and saved six figure crops. Added whole-page decisions
+  for PDF 64–69. Review validation passed with zero open findings. Prepared
+  C6-B006 at 029 on PDF 69. Build, export and smoke passed for the C6-B005
+  checkpoint, covering 1,830 articles and 14 volume books.
+
+- 2026-12-15, C6-B005 in progress. Verified Animals 024–025, corrected
+  credits and pronunciation glosses, and restored three figures. Recorded
+  whole-page decisions for PDF 60–63. Review validation passed with zero open
+  findings. Current publishing outputs need rebuilding after these edits.
+  Resume at 026 on PDF 63.
+
+- 2026-12-15, completed C6-B004. Compared Animals 020–023 with PDF 52–59,
+  corrected closing credits and paragraph breaks, and restored five figure
+  crops including the labeled trilobite plate. Logged whole-page decisions
+  for PDF 53–59. Review validation passed with zero open findings. Prepared
+  C6-B005 at 024 on PDF 59 and validated both batch checkpoints. Build,
+  export and smoke passed for 1,830 articles and 14 volume books.
+
+- 2026-12-15, [article schema review and library roadmap](knowledge-library-plan.md).
+  Retain v1. Checked 1,830 articles and 5,484 legacy links. Seven incoming
+  links to the split Chemistry opening need later editorial review. Record
+  incoming links when starts or identities change during C6. Batch resume
+  validation passed. No source, evidence or verification changes. Resume
+  C6-B004 at Animals 020 on PDF 52.
+
+- 2026-12-15, completed C6-B002 and C6-B003 and verified article 019 in
+  C6-B004. Compared 11 articles to the scans, restored 20 figure crops,
+  corrected author credits and paragraph breaks, and recovered pronunciation
+  glosses. Corrected the final page for 015, 017 and 018 and refreshed the
+  inventory while preserving mapping observations. Saved whole-page decisions
+  through PDF 52. Review validation passed with zero open findings. Build,
+  export and smoke passed for 1,830 articles and 14 volume books. Resume at
+  article 020 on PDF 52.
+
+- 2026-12-15, C6-B001 scan review done. Verified animals 005–008 against
+  PDF 27–34, corrected shifted author credits, restored wording and pronunciation
+  notes, and saved four figure crops with corrected article associations. Saved
+  whole-page decisions for PDF 28–34. Review validation, build, export and
+  smoke passed for 1,830 articles and 14 volume books. PDF 34 remains partial
+  until 009 is verified. C6-B002 is pending at 009 on PDF 34.
+
+- 2026-12-15, C6-B001 first checkpoint. Confirmed F003 at 360 DPI and
+  restored 反应 in animals 001. Retained the crop and linked the new review
+  record. Compared article 004 against PDF 23–27, restored the title and
+  author 邓雪怀, corrected prose and captions, and saved five verified image
+  crops. Retained the printed duplicate 胞 after zooming in. Review validation
+  passed with 16 verified articles and zero open findings. Build, export and
+  smoke passed for 1,830 articles and 14 volume books. Resume at 005.
 
 - 2026-12-15, C5.5 done. Added batch creation, resume, checkpoint and scan/text
   comparison commands. Whole-page decisions now require scan observations

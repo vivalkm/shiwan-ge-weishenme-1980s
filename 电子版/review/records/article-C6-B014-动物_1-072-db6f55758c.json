@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B014-动物_1-072-db6f55758c",
+  "kind": "article_transcription",
+  "article_id": "动物_1:072",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "db6f55758cc45ca5983562314a95262967b3618c771d7a28a37e3f29eb9ed59a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:25:11.523812+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 李传隆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 142 to the author credit on PDF 143.",
+  "pdf_pages": [
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "出来之后雄",
+      "after": "出来之后，雄",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "植物产卵繁衍",
+      "after": "植物产卵，繁衍",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "摄取营养维持",
+      "after": "摄取营养，维持",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "它们一生",
+      "after": "它们的一生",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "绝大多数白蝴蝶",
+      "after": "绝大多数的蝴蝶",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "特定植物花蜜",
+      "after": "特定植物的花蜜",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "标、杨",
+      "after": "栎、杨",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "出来酸浆",
+      "after": "出来的酸浆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "华南双尾蛱与",
+      "after": "华南双尾蛱蝶与",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "巨石上白色",
+      "after": "巨石上的白色",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "扑蝶时竟",
+      "after": "扑蝶时，竟",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "善臂",
+      "after": "兽骨",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "臭肉汁液，这",
+      "after": "臭肉的汁液。这",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "130",
+      "after": "129",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Starts beneath 刘浦山 credit. Two drawings labeled 灰蝶 and 弄蝶."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Ends at 李传隆. Figure labeled 蛱蝶 and first-person field observation. Blank space below the credit."
+    }
+  ],
+  "images": []
+}

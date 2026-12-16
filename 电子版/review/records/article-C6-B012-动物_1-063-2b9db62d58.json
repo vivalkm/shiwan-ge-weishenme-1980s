@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B012-动物_1-063-2b9db62d58",
+  "kind": "article_transcription",
+  "article_id": "动物_1:063",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "2b9db62d582d9db0d22336049d0c9e6f946d8638148db543c633f770347effae",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:17:29.466535+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 孙仲康.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 126 to the author credit on PDF 127.",
+  "pdf_pages": [
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么臭虫能耐饥寒跳蚤为什么能跳得高高的？",
+      "after": "跳蚤为什么能跳得高高的？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "孙付康",
+      "after": "孙仲康",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "不能再宸",
+      "after": "不能再扁",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "22厘米跳远",
+      "after": "22厘米，跳远",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "发达足",
+      "after": "发达，足",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "发达胫节",
+      "after": "发达的胫节",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "向外伸展力量",
+      "after": "向外伸展，力量",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "它中足",
+      "after": "它的中足",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "114",
+      "after": "113",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Opens after 邓国藩. Heading refers only to the flea article."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Jumping-flea figure and continuation through 孙仲康. The next article begins on PDF 128."
+    }
+  ],
+  "images": []
+}

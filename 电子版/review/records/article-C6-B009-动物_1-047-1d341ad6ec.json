@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B009-动物_1-047-1d341ad6ec",
+  "kind": "article_transcription",
+  "article_id": "动物_1:047",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "1d341ad6ecb5de9f9258528e259fee2675b5c380dad8890b700007c10f783676",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:04:39.869678+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 张作人.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 99 to the author credit on PDF 100.",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "蜻蜒为什么要“点水？",
+      "after": "蜻蜓为什么要“点水”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "杨集昆",
+      "after": "张作人",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "我国古人诗句",
+      "after": "我国古人的诗句",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在休息时候",
+      "after": "在休息的时候",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜉蝣〔fGyou］",
+      "after": "蜉蝣〔fúyóu〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "水虿〔chaij",
+      "after": "水虿〔chài〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "成长水虿",
+      "after": "成长的水虿",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜉蝣〔fúyóu〕",
+      "after": "蜉蝣",
+      "why": "Original pronunciation gloss on PDF 100. Reader pinyin is optional."
+    },
+    {
+      "target": "p001",
+      "before": "水虿〔chài〕",
+      "after": "水虿",
+      "why": "Original pronunciation gloss on PDF 100. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Heading and beginning of the continuous paragraph. Emergence and aquatic nymph share an uncaptioned drawing."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Continues the paragraph and ends at 张作人. The original glosses for 蜉蝣 and 水虿 are 〔fúyóu〕 and 〔chài〕. Retained in evidence and omitted from the body."
+    }
+  ],
+  "images": []
+}

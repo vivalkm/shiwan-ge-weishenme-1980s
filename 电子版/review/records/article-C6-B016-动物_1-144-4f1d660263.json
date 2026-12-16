@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B016-动物_1-144-4f1d660263",
+  "kind": "article_transcription",
+  "article_id": "动物_1:144",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "4f1d660263f19f5ae70296f7d85b79d4f680a216d8f053c2c715ba9d15e6bacf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:34:58.489561+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 劳伯勋.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 159 to the author credit on PDF 160.",
+  "pdf_pages": [
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "挥_”晌声了得快时，就有“呜唿——呜唿—原来",
+      "after": "挥得快时，就有“呜唿——呜唿——”的响声了。原来",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "空气一切振动",
+      "after": "空气的一切振动",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "One merged paragraph",
+      "after": "New paragraph p003",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "p003",
+      "before": "One merged paragraph",
+      "after": "New paragraph p004",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "origin",
+      "before": "Heading and text appended to 082",
+      "after": "为什么苍蝇、蚊子飞起来嗡嗡叫，而蝴蝶却没有声音？",
+      "why": "Independent title and closing credit are visible in the scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Restored independent heading at top. Body includes separate paragraphs on the bamboo experiment, hearing range and flight. Three uncaptioned vignettes."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Verified continuation and vibration counts through 劳伯勋 above the overwintering heading."
+    }
+  ],
+  "images": []
+}

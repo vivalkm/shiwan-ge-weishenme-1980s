@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B010-动物_1-049-46d5f260fb",
+  "kind": "article_transcription",
+  "article_id": "动物_1:049",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "46d5f260fb3e94d604fd46818cd6b92a7f2c070eb46d91bab47495b25804f58a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:06:39.214993+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 邓国藩.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 102 to the author credit on PDF 103.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨集昆",
+      "after": "邓国藩",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜚蠊〔feilian］",
+      "after": "蜚蠊〔fěilián〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蟑螂数量",
+      "after": "蟑螂的数量",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "一经污染就",
+      "after": "一经污染，就",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "活动地方",
+      "after": "活动的地方",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜚蠊〔fěilián〕",
+      "after": "蜚蠊",
+      "why": "Original pronunciation gloss on PDF 102. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "The heading and uncaptioned cockroach drawing follow 杨集昆. The odor paragraph crosses to PDF 103. Printed p001 gloss for 蜚蠊 is 〔fěilián〕."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Confirms the remainder, including the last paragraph and closing 邓国藩 credit before the termite heading."
+    }
+  ],
+  "images": []
+}

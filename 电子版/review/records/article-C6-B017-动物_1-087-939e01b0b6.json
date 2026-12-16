@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B017-动物_1-087-939e01b0b6",
+  "kind": "article_transcription",
+  "article_id": "动物_1:087",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "939e01b0b6f95a982fecea0cba44cf298b7e022524a700abc2c6a6a88f70cc4d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T03:43:26.233Z",
+  "method": "title_author: Read the title and original closing author credit.\nbody: Compared all paragraphs to the original scan and recorded printed-page transitions.\nformulas_tables: No formulas or tables; cross-checked numerical statements where present.\nfigures_captions: Checked each original illustration and retained crops; kept printed figure labels where present.\nomissions_duplicates: Checked paragraphs beside figures, missing questions, and shared pages.\narticle_boundaries: Checked heading through author credit without including the neighboring article.",
+  "pdf_pages": [
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "管致和",
+      "after": "马素芳",
+      "why": "Direct comparison with the printed title or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "蚊虫头部有一对大眼睛，几乎占去头部四分之三地方；这对大眼睛，是由许许多多小眼组成的，叫做复眼。这种眼睛，不但能够辨别物体，同时可以区别不同颜色以及光线的不同强度。",
+      "after": "蚊虫头部有一对大眼睛，几乎占去头部四分之三的地方；这对大眼睛，是由许许多多小眼组成的，叫做复眼。这种眼睛，不但能够辨别物体，同时可以区别不同颜色以及光线的不同强度。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_1/087-clothing.svg",
+      "why": "Restored the original illustration crop(s); no printed caption omitted."
+    },
+    {
+      "target": "p003",
+      "before": "当我们穿上黑色衣服时，光线较唷，适宜蚊虫生活习性；相反，白色衣服，反射的光较强，对蚊虫就有驱避作用。由于这个原因，我们穿黑色衣服要比穿白色衣服被蚊虫叮的机会多。",
+      "after": "当我们穿上黑色衣服时，光线较暗，适宜蚊虫的生活习性；相反，白色衣服，反射的光较强，对蚊虫就有驱避作用。由于这个原因，我们穿黑色衣服要比穿白色衣服被蚊虫叮的机会多。",
+      "why": "Recovered printed wording or paragraph structure from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "086 ends at 管致和; 087 starts below and includes two clothing illustrations."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "087 closes at 马素芳. 088 starts below, including the illustrated mouthpart comparison."
+    }
+  ],
+  "images": []
+}

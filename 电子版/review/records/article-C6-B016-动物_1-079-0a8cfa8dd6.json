@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B016-动物_1-079-0a8cfa8dd6",
+  "kind": "article_transcription",
+  "article_id": "动物_1:079",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "0a8cfa8dd6cdedc4a767503b37906868e4811bfa76324176feb201eb19bfbf55",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:31:42.312996+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 郭郛.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 152 to the author credit on PDF 153.",
+  "pdf_pages": [
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "郭邪",
+      "after": "郭郛",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "化蛹时雌",
+      "after": "化蛹时，雌",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "从丝吐出来",
+      "after": "从丝腺吐出来",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "雌蚕能产出",
+      "after": "雌蚕蛾能产出",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "基本上同雄蚕",
+      "after": "基本上同雌蚕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "占茧总重量",
+      "after": "占茧的总重量",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "又比雌蚕多",
+      "after": "又比雌蚕的多",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "140",
+      "after": "139",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Heading and first paragraph below the cocoon credit."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Remaining paragraphs with the diagram labeled 雌 and 雄. Ends at 郭郛, with blank space below."
+    }
+  ],
+  "images": []
+}

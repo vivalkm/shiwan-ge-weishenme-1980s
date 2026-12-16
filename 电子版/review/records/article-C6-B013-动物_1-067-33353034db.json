@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B013-动物_1-067-33353034db",
+  "kind": "article_transcription",
+  "article_id": "动物_1:067",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "33353034db4b3154166ec2eeffa0e90c06d2640ffe55444029fcd3ec62417bbb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:21:17.652880+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 钦俊德.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 133 to the author credit on PDF 134.",
+  "pdf_pages": [
+    133,
+    134
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "钦俊德",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "熠［zhoo］",
+      "after": "炤〔zhāo〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "熠熠〔yi",
+      "after": "熠熠〔yì〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "灯笼走虫",
+      "after": "灯笼走的虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "萤火虫光",
+      "after": "萤火虫的光",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "最后两节这",
+      "after": "最后两节，这",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "能发光细胞",
+      "after": "能发光的细胞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "反射光细胞",
+      "after": "反射光的细胞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "很多线粒体说明",
+      "after": "很多线粒体，说明",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "氧气供应缘故",
+      "after": "的氧气供应的缘故",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "同类聚集作用",
+      "after": "同类聚集的作用",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "耐人寻味一个",
+      "after": "耐人寻味的一个",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "炤〔zhāo〕",
+      "after": "炤",
+      "why": "Original pronunciation gloss on PDF 133. Reader pinyin is optional."
+    },
+    {
+      "target": "p001",
+      "before": "熠熠〔yì〕",
+      "after": "熠熠",
+      "why": "Original pronunciation gloss on PDF 133. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Opens at the top. The original p001 glosses for 炤 and 熠熠 are 〔zhāo〕 and 〔yì〕. Sequential firefly drawing in the right margin."
+    },
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Continues the light production paragraph and ends at 钦俊德 before the decaying-grass heading."
+    }
+  ],
+  "images": []
+}

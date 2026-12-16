@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B011-动物_1-056-5443dd6b91",
+  "kind": "article_transcription",
+  "article_id": "动物_1:056",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "5443dd6b9145e8f651fe0aeb7e18497ecee1c2859a305ece0766f8d619ef4de8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:12:24.705111+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 孙仲康.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 114 to the author credit on PDF 115.",
+  "pdf_pages": [
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "孙仲康",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "身体颜色",
+      "after": "身体的颜色",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "转动头还有",
+      "after": "转动的头，还有",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "食肉性益虫。它前足",
+      "after": "食肉性的益虫。它的前足",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "锯齿能",
+      "after": "锯齿，能",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "活泼害虫",
+      "after": "活泼的害虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "捕食害虫本能不仅",
+      "after": "捕食害虫的本能，不仅",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "卵壳出来幼虫",
+      "after": "卵壳出来的幼虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "點〔xid］",
+      "after": "黠〔xiá〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "花瓣似，",
+      "after": "花瓣似的，",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "沙漠地区螳螂",
+      "after": "沙漠地区的螳螂",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "那样大外面",
+      "after": "那样大，外面",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "黠〔xiá〕",
+      "after": "黠",
+      "why": "Original pronunciation gloss on PDF 115. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Starts at the top beside two separate drawings. The paragraph on feeding crosses the page."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Checked 黠 and its original gloss 〔xiá〕, retained in evidence. Ends at 孙仲康 above the cicada heading."
+    }
+  ],
+  "images": []
+}

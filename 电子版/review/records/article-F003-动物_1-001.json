@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-F003-动物_1-001",
+  "kind": "article_transcription",
+  "article_id": "动物_1:001",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "5569464a41aaaa7efda1c84f2245b41e91c17e6cd345f75ed04e5d8718edad9c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T20:58:13.860119+00:00",
+  "method": "Retained the complete C5 comparison and rechecked the disputed wording against a 360 DPI crop of PDF 18. The single confirmed character change leaves the earlier review scope intact.",
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "同时也反映了它们之间的亲缘关系。",
+      "after": "同时也反应了它们之间的亲缘关系。",
+      "why": "PDF 18 prints 应."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/F003-zoom.png",
+      "sha256": "57ab7fbf93c6ed4b58fa38f2e1fe82ae7fff81cfdffac1265cf458fbf39ec4af",
+      "pdf_pages": [
+        18
+      ]
+    }
+  ]
+}

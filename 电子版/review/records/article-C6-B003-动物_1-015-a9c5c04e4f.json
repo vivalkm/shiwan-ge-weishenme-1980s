@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B003-动物_1-015-a9c5c04e4f",
+  "kind": "article_transcription",
+  "article_id": "动物_1:015",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "a9c5c04e4f921235fe908082903dc7fdf326f9b567551e653e407fc48325201e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:15:31.504556+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 胡振渊.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 44 to the author credit on PDF 45.",
+  "pdf_pages": [
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "爬上水面来呢",
+      "after": "爬上水面来的呢",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "它们贝壳",
+      "after": "它们的贝壳",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "2～3厘米路程",
+      "after": "2～3厘米的路程",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "32",
+      "after": "31",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Heading and opening after article 014."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Three figures and the remaining prose through the credit. The printed figure labels and the 2～3 cm figure were checked."
+    }
+  ],
+  "images": []
+}

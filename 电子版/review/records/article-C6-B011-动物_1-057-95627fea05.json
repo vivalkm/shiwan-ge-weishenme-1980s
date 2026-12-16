@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B011-动物_1-057-95627fea05",
+  "kind": "article_transcription",
+  "article_id": "动物_1:057",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "95627fea059250ecfc7e329c64f14f660427d7db88b6217b8e6ffab38002aab1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:12:25.776604+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 115 to the author credit on PDF 117.",
+  "pdf_pages": [
+    115,
+    116,
+    117
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "孙仲康",
+      "after": "杨集昆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜣［qiang］",
+      "after": "蜣〔qiāng〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "高歌蝉呢：",
+      "after": "高歌的蝉呢！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "才变成前。",
+      "after": "才变成的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "大树附近地面",
+      "after": "大树附近的地面",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜕下皮",
+      "after": "蜕下的皮",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "漫长地下生活",
+      "after": "漫长的地下生活",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "知道最长是",
+      "after": "知道最长的是",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "它幼虫",
+      "after": "它的幼虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "蝉幼虫一生",
+      "after": "蝉的幼虫一生",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "浅土处活动吸食",
+      "after": "浅土处活动，吸食",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "少受敌害攻击",
+      "after": "少受敌害的攻击",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "蝉卵虽产",
+      "after": "蝉的卵虽产",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "蜣〔qiāng〕",
+      "after": "蜣",
+      "why": "Original pronunciation gloss on PDF 115. Reader pinyin is optional."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Heading and opening below the mantis credit. Checked original p001 gloss 〔qiāng〕 on 蜣 in the quotation."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Opening and egg-laying paragraphs beside adult and life-cycle drawings."
+    },
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "Closes at 杨集昆 above the aphid heading."
+    }
+  ],
+  "images": []
+}

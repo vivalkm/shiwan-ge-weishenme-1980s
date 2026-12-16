@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B008-动物_1-039-519aadb510",
+  "kind": "article_transcription",
+  "article_id": "动物_1:039",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "519aadb51032c6be8eea3fe69764a11188ec80d3ebd750df023639d4e89cd3fd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:00:55.536068+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 张广学.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 87 to the author credit on PDF 89.",
+  "pdf_pages": [
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "孙仲康",
+      "after": "张广学",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "因此在电灯光",
+      "after": "因此，在电灯光",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "不同强度光",
+      "after": "不同强度的光",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "成百斤昆虫",
+      "after": "成百斤的昆虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "One merged paragraph",
+      "after": "New paragraph p005",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Opens below the insect sound article. Illustrated lamp and first two paragraphs, with the second continuing to PDF 88."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Uncaptioned trap drawing. The final indented paragraph starts with 灯光既然."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Finishes at 张广学 above the molting article."
+    }
+  ],
+  "images": []
+}

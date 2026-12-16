@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B007-动物_1-034-3f3e13e25e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:034",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "3f3e13e25ef1fcdcf631aaee10982709d017593bb6fcae6baf7210b698af469e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:57:30.728065+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 管致和.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 77 to the author credit on PDF 78.",
+  "pdf_pages": [
+    77,
+    78
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "只会可在",
+      "after": "只会叮在",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "吸植物汁液",
+      "after": "吸植物的汁液",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "清除杂草，要想",
+      "after": "清除杂草。要想",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "葯剂",
+      "after": "药剂",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "65",
+      "after": "64",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "p002",
+      "before": "One merged paragraph",
+      "after": "New paragraph p004",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Heading and first line immediately below the previous credit."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Opening continues under a plant migration sequence and beside the mite drawing. A paragraph begins at 原来. Ends at 管致和."
+    }
+  ],
+  "images": []
+}

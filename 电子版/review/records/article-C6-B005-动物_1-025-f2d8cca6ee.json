@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B005-动物_1-025-f2d8cca6ee",
+  "kind": "article_transcription",
+  "article_id": "动物_1:025",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f2d8cca6eeb52370d4cf00a38d4ff381f9d1bd6ee454bd4597e37ae1e9dbcf48",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:48:46.423301+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 孙仲康.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 60 to the author credit on PDF 63.",
+  "pdf_pages": [
+    60,
+    61,
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王承周",
+      "after": "孙仲康",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "它们足迹",
+      "after": "它们的足迹",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "它数量",
+      "after": "它的数量",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "洄游生殖梨洄游",
+      "after": "洄游生殖和洄游",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "〔gong〕",
+      "after": "〔gōng〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "长江安庆",
+      "after": "长江的安庆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "公认事",
+      "after": "公认的事",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "蟹脚来",
+      "after": "蟹脚痒",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "汇河",
+      "after": "江河",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "［duan］",
+      "after": "〔duàn〕",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "下海成熟大蟹",
+      "after": "下海的成熟大蟹",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Opening heading and distribution paragraph below the previous article. The next paragraph crosses at 水田."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Habitat and migration paragraphs flank a diagram labeled 河 and 海. The migration observation crosses at 河蟹."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Migration, mating, spawning and larval development continue. The fishing paragraph crosses to PDF 63."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "The conclusion and 孙仲康 credit precede the seed-crab heading."
+    }
+  ],
+  "images": []
+}

@@ -1,6 +1,6 @@
 {
   "id": "F003",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "wording_mismatch",
   "volume_id": "动物_1",
@@ -15,9 +15,15 @@
   ],
   "summary": "The scan-first excerpt reads 反应 where the pilot source has 反映. Retain the printed historical wording after zoom confirmation.",
   "evidence_record_ids": [
-    "article-C5-P04-动物_1-001-4d78030971"
+    "article-C5-P04-动物_1-001-4d78030971",
+    "article-F003-动物_1-001"
   ],
-  "next_action": "Zoom the disputed glyph on PDF 18, correct the source if confirmed, resolve this finding with evidence, and reseal the article using the complete C5 review and the scan-first recheck.",
+  "next_action": "Resolved. Continue C6-B001.",
   "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
-  "recorded_at": "2026-12-15T20:52:35.812557+00:00"
+  "recorded_at": "2026-12-15T20:52:35.812557+00:00",
+  "resolution": "Confirmed 反应 on the zoomed scan and restored the printed wording in p006.",
+  "resolved_at": "2026-12-15T20:58:13.860119+00:00",
+  "resolved_article_ids": [
+    "动物_1:001"
+  ]
 }

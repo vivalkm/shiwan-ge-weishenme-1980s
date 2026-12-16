@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B010-动物_1-052-773b8a4e32",
+  "kind": "article_transcription",
+  "article_id": "动物_1:052",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "773b8a4e329d21ce25074c3142736e154b5b111af1d904199a3755cffac03878",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:08:39.000145+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 傅敦厚.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 107 to the author credit on PDF 108.",
+  "pdf_pages": [
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "傅敦厚",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "象这样蝗虫",
+      "after": "象这样的蝗虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "比较严格选择",
+      "after": "比较严格的选择",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "生理机能的活动",
+      "after": "生理机能的活跃",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "One merged paragraph",
+      "after": "New paragraph p005",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Starts at the top, with three paragraphs and a swarm landscape. The laying-habit paragraph continues on the next page."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Finishes the laying paragraph and discussion of warmth and flight. The credit 傅敦厚 precedes the next heading."
+    }
+  ],
+  "images": []
+}

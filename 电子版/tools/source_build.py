@@ -165,11 +165,15 @@ def generate(app=APP):
         v['articles'] = articles
         v['toc'] = [[a['n'], a['title'], a['page']] for a in articles]
         # Source ranges are authoritative: a restored article may occupy pages
-        # that had no legacy page-map entry. Later starts win on shared pages.
+        # that had no legacy page-map entry. Prefer the latest start, keeping
+        # the first article when more than one starts on the requested page.
         v['maxPage'] = max(v['maxPage'], max(a['last'] for a in articles))
         v['pageMap'] = [-1] * (v['maxPage'] + 1)
         for article in articles:
             for printed in range(article['page'], article['last'] + 1):
+                existing = v['pageMap'][printed]
+                if printed == article['page'] and existing >= 0 and articles[existing]['page'] == printed:
+                    continue
                 v['pageMap'][printed] = article['n'] - 1
         catalog[stem]['entries'] = [[a['title'], a['page']] for a in articles]
         catalog[stem]['offset'] = v['offset']
@@ -181,7 +185,10 @@ def generate(app=APP):
     actual_volumes = {p.stem for p in (source / 'volumes').glob('*.json')}
     if actual_volumes != set(conf['volumes']):
         raise ValueError('Source volumes differ from publication configuration')
-    titles = {(stem, p): title for stem, c in catalog.items() for title, p in c['entries']}
+    titles = {}
+    for stem, c in catalog.items():
+        for title, page in c['entries']:
+            titles.setdefault((stem, page), title)
     for v in volumes.values():
         for a in v['articles']:
             for link in a['links']:
@@ -223,7 +230,7 @@ def generate(app=APP):
                'catalog.js': ('SWHY_CATALOG', catalog),
                'concepts.js': ('SWHY_CONCEPTS', contexts['concepts']),
                'illus.js': ('SWHY_ILLUS', illustrations),
-               'search.js': ('SWHY_SEARCH', [[v['meta']['id'], a['page'], a['title'], ''.join(a['paras'])]
+               'search.js': ('SWHY_SEARCH', [[v['meta']['id'], a['page'], a['title'], ''.join(a['paras']), a['n']]
                             for v in volumes.values() for a in v['articles']])}
     outputs.update({f'vols/{vid}.js': ('SWHY_VOL[' + json.dumps(v['meta']['id'], ensure_ascii=False) + ']', v)
                     for vid, v in volumes.items()})

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B016-动物_1-081-26a656677e",
+  "kind": "article_transcription",
+  "article_id": "动物_1:081",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "26a656677ef8f8ca66f28dc16c4ab3f212f88fae9cc119c869bf6e7f146496c1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:34:54.880027+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 杨集昆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 156 to the author credit on PDF 157.",
+  "pdf_pages": [
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "皮虫是怎样做窝的4つ？",
+      "after": "皮虫是怎样做窝的？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "虽然粗糙里边",
+      "after": "虽然粗糙，里边",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "洁白光滑，住",
+      "after": "洁白光滑。住",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "蓑蛾幼年时代",
+      "after": "蓑蛾的幼年时代",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "这个图作",
+      "after": "这个圈作",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "举起来好象",
+      "after": "举起来，好象",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "脚来爬这",
+      "after": "脚来爬，这",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "“蓑衣”毛虫",
+      "after": "“蓑衣”的毛虫",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "蛹壳里好象",
+      "after": "蛹壳里，好象",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "boundary",
+      "before": "144",
+      "after": "143",
+      "why": "Confirmed the printed last page and following article boundary."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Begins at top with hanging case and larva drawings. The paragraph on case construction continues."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Completes construction and life-history paragraphs through 杨集昆, with no next article on the page."
+    }
+  ],
+  "images": []
+}

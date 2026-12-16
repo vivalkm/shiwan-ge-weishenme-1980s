@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B004-动物_1-022-f225a0c952",
+  "kind": "article_transcription",
+  "article_id": "动物_1:022",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f225a0c9527d6e25d71b1f9f3d1566017e77223d8410d980bdf7c7307ae29c1c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:40:20.932908+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 刘浦山.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 56 to the author credit on PDF 57.",
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘浦山",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "在水里一样也能",
+      "after": "在水里一样，也能",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "鳃里含有水分",
+      "after": "鳃里含有的水分",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "在嘴前面",
+      "after": "在嘴的前面",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Begins below the shrimp credit. The second paragraph breaks between 鳃 and 呼吸."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Body wraps around the uncaptioned above-and-below-water drawing. Ends at 刘浦山 above the sideways-crawling article."
+    }
+  ],
+  "images": []
+}

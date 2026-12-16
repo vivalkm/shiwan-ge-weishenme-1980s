@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B001-动物_1-005-b775bf500a",
+  "kind": "article_transcription",
+  "article_id": "动物_1:005",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "b775bf500a170b390a0c36c48bed6b306e0f05b1487f2aca1ecb93b57c59afe6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-15T21:04:59.514414+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 陈赛英.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: The article contains no formulas or tables. Checked historical taxonomy and period names in the prose.\nfigures_captions: The pages contain no figure for 005.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 27 to the author credit on PDF 29.",
+  "pdf_pages": [
+    27,
+    28,
+    29
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "多细胞动物是怎样来？",
+      "after": "多细胞动物是怎样来的？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "邓雪怀",
+      "after": "陈赛英",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "从属于身体一部分",
+      "after": "从属于身体的一部分",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "各种器官系统发展",
+      "after": "各种器官系统的发展",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "随着动物界历史发展",
+      "after": "随着动物界的历史发展",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "越是低等多细胞动物",
+      "after": "越是低等的多细胞动物",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "证据说明。",
+      "after": "证据说明，",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "体细胞区分",
+      "after": "体细胞的区分",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "现代动物形态比较",
+      "after": "现代动物的形态比较",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Title and opening paragraph follow article 004."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Only article 005, including the transition into fossil evidence. No figures."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Continues from fossils to morphology and embryology. Ends with 陈赛英 before the jellyfish article."
+    }
+  ],
+  "images": []
+}

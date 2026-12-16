@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B005-动物_1-028-11da3a30dc",
+  "kind": "article_transcription",
+  "article_id": "动物_1:028",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "11da3a30dcada2f699a78a2a6553bfaa4b983705c65b9e421662709d3ba8594c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:50:07.386434+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 王承周.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 67 to the author credit on PDF 69.",
+  "pdf_pages": [
+    67,
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王世维",
+      "after": "王承周",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "不一样的即使",
+      "after": "不一样的，即使",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "近似颜色",
+      "after": "近似的颜色",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "是：长期",
+      "after": "是长期",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "海洋里具有",
+      "after": "海洋里，具有",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "不同色素细胞",
+      "after": "不同的色素细胞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "不同波长光",
+      "after": "不同波长的光",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "相同波长光线",
+      "after": "相同波长的光线",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "收缩时细胞内色素",
+      "after": "收缩时，细胞内的色素",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "极小极小斑点",
+      "after": "极小极小的斑点",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "经过蒸煮虾蟹，它们身体",
+      "after": "经过蒸煮的虾蟹，它们的身体",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "分解唯独",
+      "after": "分解，唯独",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "虾红素多地方",
+      "after": "虾红素多的地方",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "就是得红些",
+      "after": "就显得红些",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Heading and opening paragraph appear after the hermit crab credit."
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Crab and shrimp drawings flank the text about color and pigment cells."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Continues pigment cells and compares raw and cooked crabs in two vignettes. Ends at 王承周 above the centipede heading."
+    }
+  ],
+  "images": []
+}

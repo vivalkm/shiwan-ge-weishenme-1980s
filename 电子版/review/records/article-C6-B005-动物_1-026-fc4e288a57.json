@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B005-动物_1-026-fc4e288a57",
+  "kind": "article_transcription",
+  "article_id": "动物_1:026",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "fc4e288a57a3ebe993cebb88b8bfa070d8e345a58521f2d821a11e5f65546bfa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:50:05.373764+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 陈亚瞿.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 63 to the author credit on PDF 65.",
+  "pdf_pages": [
+    63,
+    64,
+    65
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "孙仲康",
+      "after": "陈亚瞿",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "——蟹这种",
+      "after": "——蟹苗。这种",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "河口区时水闸",
+      "after": "河口区时，水闸",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "One merged paragraph",
+      "after": "New paragraph p007",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Starts below river-crab credit. The first two printed paragraphs are followed by crab-seed description and the water-gate drawing."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Crab-seed description continues next to the uncaptioned growth stages. The last paragraph on this page continues onto PDF 65."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Final paragraphs and 陈亚瞿 credit before the hermit crab heading."
+    }
+  ],
+  "images": []
+}

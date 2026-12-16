@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B010-动物_1-050-b7397330b2",
+  "kind": "article_transcription",
+  "article_id": "动物_1:050",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "b7397330b21f8d21ff3cb39346af8ae1dc03c424cc0dd144288e7598f791c185",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:08:35.453636+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 刘浦山.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 103 to the author credit on PDF 105.",
+  "pdf_pages": [
+    103,
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "邓国藩",
+      "after": "刘浦山",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "多糖炎",
+      "after": "多糖类",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "“共白與寄生原虫生”、",
+      "after": "“共生”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001/p002",
+      "before": "Imported paragraph break at page edge",
+      "after": "One printed paragraph",
+      "why": "Opening line of the next scan follows the same margin as surrounding prose."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Heading and first part of the opening paragraph below 邓国藩."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Continues without indent, then asks about wood and paper. Damaged wood and labeled caste and protozoan drawings surround the text."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Restored 共生 across the page break and checked 刘浦山 credit above the swarming article."
+    }
+  ],
+  "images": []
+}

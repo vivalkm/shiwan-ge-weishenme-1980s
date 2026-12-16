@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B006-动物_1-031-f49c047a82",
+  "kind": "article_transcription",
+  "article_id": "动物_1:031",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "f49c047a82ce60256f0af7e4c3fcc6903a5025a0f13dec8c85f1333b75eb643b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T01:53:34.878085+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 王世维.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: Checked figure boundaries and preserved printed diagram labels in the retained scan crops.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 73 to the author credit on PDF 74.",
+  "pdf_pages": [
+    73,
+    74
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "王世维",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "内脏外装",
+      "after": "内脏外，装",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "较远地方",
+      "after": "较远的地方",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "50.天",
+      "after": "50天",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "构造相同细胞",
+      "after": "构造相同的细胞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "过渡到造形态能力",
+      "after": "过渡到造形态的能力",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "One merged paragraph",
+      "after": "New paragraph p005",
+      "why": "The original has a visible paragraph break."
+    },
+    {
+      "target": "figures",
+      "before": "Imported figure inventory",
+      "after": "Original figures cropped and assigned to this article",
+      "why": "Visual comparison of drawings and article placement."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Heading and escape illustration. The question about survival is a new paragraph. Connective tissue discussion continues to the next page."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Concludes at 王世维 above the spider web heading."
+    }
+  ],
+  "images": []
+}

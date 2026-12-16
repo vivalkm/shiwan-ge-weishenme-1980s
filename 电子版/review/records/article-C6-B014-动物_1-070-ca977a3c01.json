@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B014-动物_1-070-ca977a3c01",
+  "kind": "article_transcription",
+  "article_id": "动物_1:070",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "ca977a3c0181fec25d2e37f44ff89e8e4a51e8e64798b09695b8edaf2ac899b7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T02:25:08.126167+00:00",
+  "method": "Compared the full article against each original PDF page and reread corrections in place.\ntitle_author: Checked the scan heading and the printed closing credit 李传隆.\nbody: Compared each paragraph in order, including the page transitions and printed wording.\nformulas_tables: No formulas or tables. Checked any numerical values, taxonomic terms and phonetic glosses against the printed page.\nfigures_captions: The article contains no illustrations or captions.\nomissions_duplicates: Checked text beside drawings and at shared page boundaries. Confirmed printed paragraph sequence.\narticle_boundaries: Read from the title on PDF 137 to the author credit on PDF 139.",
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "早晨，为什么蝴蝶飞得很笨出？",
+      "after": "早晨，为什么蝴蝶飞得很笨拙？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "｛王敬东",
+      "after": "李传隆",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "有机体生命",
+      "after": "有机体的生命",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "营养物貭",
+      "after": "营养物质",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "两大类变温",
+      "after": "两大类：变温",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "体内产生热",
+      "after": "体内产生的热",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "如虎豹",
+      "after": "如虎、豹",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "深秋清晨",
+      "after": "深秋的清晨",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "需要活动始点",
+      "after": "需要的活动始点",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "各式各样蝴蝶",
+      "after": "各式各样的蝴蝶",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "One merged paragraph",
+      "after": "New paragraph p007",
+      "why": "The original has a visible paragraph break."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Heading and first line immediately below 王敬东."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Heat sources and two distinct animal groups. Verified both temperature ranges."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Continues the temperature paragraph and observes high-altitude behavior. Ends at 李传隆 before the wing-color heading."
+    }
+  ],
+  "images": []
+}
