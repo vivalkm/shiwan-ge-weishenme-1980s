@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B082-化学_1-122-df8ae7931b",
+  "kind": "article_transcription",
+  "article_id": "化学_1:122",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "df8ae7931b5711abd24aeb1ba8ba169f2a5f973511e787372a6e1f0bf1328bfd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:10:58.340066+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    256,
+    257,
+    258
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "砌墙的石灰奖，为什么几天后就变硬了？",
+      "after": "砌墙的石灰浆，为什么几天后就变硬了？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "湜介",
+      "after": "王缉民",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig013",
+      "before": "",
+      "after": "assets/restored/化学_1/122-p256-ocr-13.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "已经熟化的石灰，除去上层的水，就是石灰膏。石灰膏拌入适量黄砂和水，拌勻后就是砌墙用的石灰浆。",
+      "after": "已经熟化的石灰，除去上层的水，就是石灰膏。石灰膏拌入适量的黄砂和水，拌匀后就是砌墙用的石灰浆。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "一种是碳化作用。氢氧化钙与空气中的二氧化碳在有水的情况下，会变成碳酸钙结晶，碳酸钙也是一种坚硬的东西。这两种作用是同时进行的。石灰浆与空气接触的表层，两种作用可以同时发生。但日子长了，表层的石灰浆都会逐渐发生碳化作用，变成坚硬的碳酸钙。在石灰浆的深处，因和空气接触困难，所以很难发生碳化作用，它硬化主要是靠结晶作用。",
+      "after": "一种是碳化作用。氢氧化钙与空气中的二氧化碳在有水的情况下，会变成碳酸钙结晶，碳酸钙也是一种坚硬的东西。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007a",
+      "before": "",
+      "after": "这两种作用是同时进行的。石灰浆与空气接触的表层，两种作用可以同时发生。但日子长了，表层的石灰浆都会逐渐发生碳化作用，变成坚硬的碳酸钙。在石灰浆的深处，因和空气接触困难，所以很难发生碳化作用，它硬化主要是靠结晶作用。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p011",
+      "before": "石灰硬化过程中，蒸发了大量水分，石灰体积就会显著收缩，发生变形。石灰浆中拌入黄砂和纸筋，它的妙用就是可以减少收缩变形的不良影响，又节省了石灰。（王缉民）",
+      "after": "石灰硬化过程中，蒸发了大量水分，石灰体积就会显著收缩，发生变形。石灰浆中拌入黄砂和纸筋，它的妙用就是可以减少收缩变形的不良影响，又节省了石灰。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Printed page 242; original scan shows 化学_1:121 then 化学_1:122."
+    },
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Printed page 243; original scan shows 化学_1:122."
+    },
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Printed page 244; original scan shows 化学_1:122 then 化学_1:123."
+    }
+  ],
+  "images": []
+}
