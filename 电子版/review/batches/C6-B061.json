@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "C6-B061",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:014",
+    "化学_1:015",
+    "化学_1:016",
+    "化学_1:017",
+    "化学_1:018"
+  ],
+  "pdf_pages": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:014": "693e178edc2e2ce8d441b71110b06c330ab7625087d020aeb483f385872179f1",
+    "化学_1:015": "de81ca87644789888ce45c0013ab6bf59f5081a0a0165d3f25ca0c9639c24a7d",
+    "化学_1:016": "500fe10eefc5f3c0d2abc749d60cbfaeb70fb9efa33891fd046a388234d66503",
+    "化学_1:017": "e3d5dfc656f941b98a996624964f8743ca5c05bc16a56c80b5af9b9f2b7ad408",
+    "化学_1:018": "27f0a1a3e99bf9d12eef7f8f6fe2cca16b87c32b2c677997a89dc0cdbe3d5163"
+  },
+  "created_at": "2026-12-16T05:52:47.792012+00:00",
+  "completed": [
+    "化学_1:018"
+  ],
+  "remaining": [
+    "化学_1:014",
+    "化学_1:015",
+    "化学_1:016",
+    "化学_1:017"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_1/018-p060-ocr-14.svg",
+    "assets/restored/化学_1/018-p060-ocr-15.svg",
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B061-footers.svg",
+    "review/records/article-C6-B061-化学_1-018-83951fc73e.json",
+    "review/records/mapping-C6-B061.json",
+    "review/whole-pages/化学_1-0049.json",
+    "review/whole-pages/化学_1-0050.json",
+    "review/whole-pages/化学_1-0051.json",
+    "review/whole-pages/化学_1-0052.json",
+    "review/whole-pages/化学_1-0053.json",
+    "review/whole-pages/化学_1-0054.json",
+    "review/whole-pages/化学_1-0056.json",
+    "review/whole-pages/化学_1-0057.json",
+    "review/whole-pages/化学_1-0058.json",
+    "review/whole-pages/化学_1-0059.json",
+    "review/whole-pages/化学_1-0061.json",
+    "review/whole-pages/化学_1-0062.json",
+    "source/articles/化学_1/018.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B062.",
+  "sealed_articles": {
+    "化学_1:018": "article-C6-B061-化学_1-018-83951fc73e"
+  },
+  "record_ids": [
+    "mapping-C6-B061",
+    "article-C6-B061-化学_1-018-83951fc73e"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:014": "693e178edc2e2ce8d441b71110b06c330ab7625087d020aeb483f385872179f1",
+    "化学_1:015": "de81ca87644789888ce45c0013ab6bf59f5081a0a0165d3f25ca0c9639c24a7d",
+    "化学_1:016": "500fe10eefc5f3c0d2abc749d60cbfaeb70fb9efa33891fd046a388234d66503",
+    "化学_1:017": "e3d5dfc656f941b98a996624964f8743ca5c05bc16a56c80b5af9b9f2b7ad408",
+    "化学_1:018": "38e923c4197a25174fe68c1a033dd8fb96468be10c6b89e6aef4b6964022f65f"
+  },
+  "reviewed_pdf_pages": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "finished_at": "2026-12-16T05:52:47.792012+00:00",
+  "updated_at": "2026-12-16T05:52:47.792012+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "014–017: whole-article comparison remains pending for the experimental and nuclear-process passages. Legacy sources and figures unchanged. PDF 55 and 60 source extents overstate held neighboring article ranges.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

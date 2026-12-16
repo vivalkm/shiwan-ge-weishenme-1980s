@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B060-化学_1-009-d9341166ce",
+  "kind": "article_transcription",
+  "article_id": "化学_1:009",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "d9341166ce7ac92c8b0087bf2a7aa40ebfe24ab758cd4c344238fa80ebdf8712",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:52:47.792012+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "26",
+      "after": "25",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "长此以往，氧气岂不会被用光，世界岂不会成了二氧化碳的世界？在1898年，英国物理学家凯尔文十分忧虑地说：“随着工业的发达与人口的增多，500年以后，地球上所有的氧气将被用光，人类将趋于灭亡！这真是杞人忧天！因为凯尔文只是看到问题的一个方面——消耗氧气、生成二氧化碳的一面，却没有看到问题的另一个方面——生成氧气、消耗二氧化碳的方面。",
+      "after": "长此以往，氧气岂不会被用光，世界岂不会成了二氧化碳的世界？在1898年，英国物理学家凯尔文十分忧虑地说：“随着工业的发达与人口的增多，500年以后，地球上所有的氧气将被用光，人类将趋于灭亡！”",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "这真是杞人忧天！因为凯尔文只是看到问题的一个方面——消耗氧气、生成二氧化碳的一面，却没有看到问题的另一个方面——生成氧气、消耗二氧化碳的方面。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/化学_1/009-p038-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "原来，地球上那浩瀚的林海、草原、庄稼，隐藏着这样一个秘密：在阳光底下，植物的绿叶会吸收空气中的二氧化碳，与从根部运来的水分、养料化合变成淀粉、葡萄糖等，同时放出氧气，这叫做“光合作用”。据计算，三棵大校树每天所吸收二氧化碳，约等于一个人每天所吐出的二氧化碳。",
+      "after": "原来，地球上那浩瀚的林海、草原、庄稼，隐藏着这样一个秘密：在阳光底下，植物的绿叶会吸收空气中的二氧化碳，与从根部运来的水分、养料化合变成淀粉、葡萄糖等，同时放出氧气，这叫做“光合作用”。据计算，三棵大桉树每天所吸收的二氧化碳，约等于一个人每天所吐出的二氧化碳。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/化学_1/009-p039-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p007",
+      "before": "还有一只看不见的手，在从空气中攫取二氧化碳理一这就是石头！",
+      "after": "还有一只看不见的手，在从空气中攫取二氧化碳哩——这就是石头！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed page 23; original scan shows 化学_1:008 then 化学_1:009."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed page 24; original scan shows 化学_1:009."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed page 25; original scan shows 化学_1:009."
+    }
+  ],
+  "images": []
+}

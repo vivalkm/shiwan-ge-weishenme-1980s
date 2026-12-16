@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B059",
-  "status": "pending",
+  "status": "blocked",
   "volume_id": "化学_1",
   "article_ids": [
     "化学_1:004",
@@ -35,16 +35,82 @@
     "化学_1:008": "4b75434ece9f5a02c68a6409467104a13268d648710d63191785709e3c24d62c"
   },
   "created_at": "2026-12-16T05:48:02.555065+00:00",
-  "completed": [],
+  "completed": [
+    "化学_1:005",
+    "化学_1:006"
+  ],
   "remaining": [
     "化学_1:004",
-    "化学_1:005",
-    "化学_1:006",
     "化学_1:007",
     "化学_1:008"
   ],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 化学_1:004 against the original scans starting on PDF 24."
+  "changed_files": [
+    "assets/restored/化学_1/005-p028-ocr-01.svg",
+    "assets/restored/化学_1/005-p028-ocr-02.svg",
+    "assets/restored/化学_1/006-p031-ocr-03.svg",
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B059-footers.svg",
+    "review/records/article-C6-B059-化学_1-005-7d3c48da22.json",
+    "review/records/article-C6-B059-化学_1-006-aa86870291.json",
+    "review/records/mapping-C6-B059.json",
+    "review/whole-pages/化学_1-0024.json",
+    "review/whole-pages/化学_1-0025.json",
+    "review/whole-pages/化学_1-0026.json",
+    "review/whole-pages/化学_1-0027.json",
+    "review/whole-pages/化学_1-0028.json",
+    "review/whole-pages/化学_1-0029.json",
+    "review/whole-pages/化学_1-0030.json",
+    "review/whole-pages/化学_1-0031.json",
+    "review/whole-pages/化学_1-0032.json",
+    "review/whole-pages/化学_1-0033.json",
+    "review/whole-pages/化学_1-0034.json",
+    "review/whole-pages/化学_1-0035.json",
+    "review/whole-pages/化学_1-0036.json",
+    "review/whole-pages/化学_1-0037.json",
+    "source/articles/化学_1/005.json",
+    "source/articles/化学_1/006.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B060.",
+  "sealed_articles": {
+    "化学_1:005": "article-C6-B059-化学_1-005-7d3c48da22",
+    "化学_1:006": "article-C6-B059-化学_1-006-aa86870291"
+  },
+  "record_ids": [
+    "mapping-C6-B059",
+    "article-C6-B059-化学_1-005-7d3c48da22",
+    "article-C6-B059-化学_1-006-aa86870291"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:004": "ee8c24a3dbacb684d1c1176255501dda96b5b815ce29c26ea1de95b7d7818aeb",
+    "化学_1:005": "e09cf24591ce8c5106aa91bd20e0caf9fc4219b4cf5d7f0b9d6b236f735bc506",
+    "化学_1:006": "6d165bef444b8680687a97e868e7de8b3661f53726081d878be7dd4e2951c1a9",
+    "化学_1:007": "4b1fbf10306f58674d0ae639f8124b89eb65dcfdc4befb75341f2573429d6fcf",
+    "化学_1:008": "4b75434ece9f5a02c68a6409467104a13268d648710d63191785709e3c24d62c"
+  },
+  "reviewed_pdf_pages": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "finished_at": "2026-12-16T05:52:47.792012+00:00",
+  "updated_at": "2026-12-16T05:52:47.792012+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "004: exact historical alternate element glyphs on PDF 26 are unclear. 007 and 008: procedural passages on PDFs 33 and 35 were not retranscribed.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
 }
