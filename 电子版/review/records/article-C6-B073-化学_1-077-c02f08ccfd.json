@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B073-化学_1-077-c02f08ccfd",
+  "kind": "article_transcription",
+  "article_id": "化学_1:077",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "c02f08ccfdb4d411fe4cca65eea14bb304d69c068e21f9ce98537f7b7a09d795",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:01:50.095437+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    169,
+    170
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶树滋",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "你小心地拿一个电灯泡来瞧瞧，在它的肚子里盘着一圈很细的钨丝。当你打开电灯开关，电流通过细细的钨丝时，会受到很大电阻，因而发出了高热，把钨丝炽热得发白，就射出了耀眼光芒。",
+      "after": "你小心地拿一个电灯泡来瞧瞧，在它的肚子里盘着一圈很细的钨丝。当你打开电灯开关，电流通过细细的钨丝时，会受到很大的电阻，因而发出了高热，把钨丝炽热得发白，就射出了耀眼的光芒。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "钨是金属中的“硬汉”，也是最难熔化的金属，它熔点高达3380°C。但是，在使钨丝达到白炽程度的高温下，钨丝的表面有一小部分开始变成蒸气挥发出去，遇到了比较冷的灯泡玻璃后，就凝结在玻璃上，日子一久，电灯泡的“脸”就“抹”上黑了。灯泡一发黑，就表示它已经到了“风烛残年”。因为钨丝愈挥发愈细，愈细电阻愈大，电阻愈大就使得通过电流时产生的温度愈高，也愈促进它的挥发，等到钨丝细得维持不住时，电灯泡也就一命呜呼了。",
+      "after": "钨是金属中的“硬汉”，也是最难熔化的金属，它的熔点高达3380°C。但是，在使钨丝达到白炽程度的高温下，钨丝的表面有一小部分开始变成蒸气挥发出去，遇到了比较冷的灯泡玻璃后，就凝结在玻璃上，日子一久，电灯泡的“脸”就“抹”上黑了。灯泡一发黑，就表示它已经到了“风烛残年”。因为钨丝愈挥发愈细，愈细电阻愈大，电阻愈大就使得通过电流时产生的温度愈高，也愈促进它的挥发，等到钨丝细得维持不住时，电灯泡也就一命呜呼了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/化学_1/077-p170-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Printed page 155; original scan shows 化学_1:076 then 化学_1:077."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Printed page 156; original scan shows 化学_1:077 then 化学_1:078."
+    }
+  ],
+  "images": []
+}

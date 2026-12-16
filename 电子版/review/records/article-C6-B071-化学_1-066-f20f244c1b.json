@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B071-化学_1-066-f20f244c1b",
+  "kind": "article_transcription",
+  "article_id": "化学_1:066",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "f20f244c1b0aa43f0670bae24e52aef02fbd34c27e77b0c0a2c6970e6bdb5f53",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:01:50.095437+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    148,
+    149,
+    150
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "叶树滋",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "不知你有没有注意到，彩色的东西在白炽灯光下看往往会变色：淡黄色的东西在灯光下看起来仿佛是白色；深蓝色东西好象是黑色。显然，物体的颜色和照射到它上面的光是有密切关系的。当太阳光照射到色素上面的时候，它反射出什么色光，就显出什么颜色来。树叶呈绿色，是因为树叶里的叶绿素吸收了红色区域的色光，反射出来的大部分是绿光的缘故。一种物体如果可以把所有的可见光都反射出来，它就呈白色。相反，如果物体能把所有的可见光都吸收掉，它就是黑色的。",
+      "after": "不知你有没有注意到，彩色的东西在白炽灯光下看往往会变色：淡黄色的东西在灯光下看起来仿佛是白色；深蓝色的东西好象是黑色。显然，物体的颜色和照射到它上面的光是有密切关系的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/化学_1/066-p149-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "当太阳光照射到色素上面的时候，它反射出什么色光，就显出什么颜色来。树叶呈绿色，是因为树叶里的叶绿素吸收了红色区域的色光，反射出来的大部分是绿光的缘故。一种物体如果可以把所有的可见光都反射出来，它就呈白色。相反，如果物体能把所有的可见光都吸收掉，它就是黑色的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "照相实际上是一场光化学反应。照相胶片上涂有了一层对光线异常敏感的溴化银。当照相机的快门一按，光线马上就透过镜头，使溴化银分解：光线强的地方分解得多，光线弱的地方分解得少。这样的胶片，经过显影和定影处理后，用它在硬感光纸上一晒印就成了黑白分明的照片。",
+      "after": "照相实际上是一场光化学反应。照相胶片上涂有了一层对光线异常敏感的溴化银。当照相机的快门一按，光线马上就透过镜头，使溴化银分解：光线强的地方分解得多，光线弱的地方分解得少。这样的胶片，经过显影和定影处理后，用它在硬的感光纸上一晒印就成了黑白分明的照片。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/化学_1/066-p149-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Printed page 134; original scan shows 化学_1:065 then 化学_1:066."
+    },
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed page 135; original scan shows 化学_1:066."
+    },
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Printed page 136; original scan shows 化学_1:066 then 化学_1:067."
+    }
+  ],
+  "images": []
+}

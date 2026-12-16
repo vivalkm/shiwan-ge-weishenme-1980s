@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B072-化学_1-071-9716974ef3",
+  "kind": "article_transcription",
+  "article_id": "化学_1:071",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "9716974ef391b01117ced21e502615743ab28c028776ef238a8e79e37cc09f14",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:01:50.095437+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    156,
+    157,
+    158
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "铜锅有着一副紫色、庄严脸膛，因为它是用紫铜做的。不过，新的紫铜锅只消熬过一次粥，脸上立即蒙上一层暗晦的面纱。铜壶、铜锁、铜徽章等，日子长了，也都披上一件黑罩衣。为什么它们的表面都要发暗呢？",
+      "after": "铜锅有着一副紫色的、庄严的脸膛，因为它是用紫铜做的。不过，新的紫铜锅只消熬过一次粥，脸上立即蒙上一层暗晦的面纱。铜壶、铜锁、铜徽章等，日子长了，也都披上一件黑罩衣。为什么它们的表面都要发暗呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/化学_1/071-p157-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "铜的这层锈——氧化铜，比铁锈强多啦，因为它能象一层漆一样，紧贴在铜表面，保护着里头铜。",
+      "after": "铜的这层锈——氧化铜，比铁锈强多啦，因为它能象一层漆一样，紧贴在铜的表面，保护着里头的铜。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006",
+      "before": "这也是一场化学反应。一闻这种擦铜水就明白了，它很臭，是氨水（俗称阿摩尼亚水）。氨水能够溶解氧化铜，变成深蓝色的铜氨络合物，怪不得只要稍稍花点力气，就可以把铜器擦得很亮。同时，铜氨终合物却使蘸镲铜水用的棉花变成蓝色了。",
+      "after": "这也是一场化学反应。一闻这种擦铜水就明白了，它很臭，是氨水（俗称阿摩尼亚水）。氨水能够溶解氧化铜，变成深蓝色的铜氨络合物，怪不得只要稍稍花点力气，就可以把铜器擦得很亮。同时，铜氨络合物却使蘸擦铜水用的棉花变成蓝色了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/化学_1/071-p158-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p007",
+      "before": "铜还能与二氧化磷、水蒸汽作用，生成铜绿—绿色碱式碳酸铜。铜绿是有毒的，所以铜锅常常要镀一层锡，因为锡不易受食物中的酸、盐等作用而被腐蚀，可以防止铜与锅里食物直接接触。",
+      "after": "铜还能与二氧化碳、水蒸汽作用，生成铜绿——绿色的碱式碳酸铜。铜绿是有毒的，所以铜锅常常要镀一层锡，因为锡不易受食物中的酸、盐等作用而被腐蚀，可以防止铜与锅里的食物直接接触。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 142; original scan shows 化学_1:070 then 化学_1:071."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed page 143; original scan shows 化学_1:071."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Printed page 144; original scan shows 化学_1:071 then 化学_1:072."
+    }
+  ],
+  "images": []
+}

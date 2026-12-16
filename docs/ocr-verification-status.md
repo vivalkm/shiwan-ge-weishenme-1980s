@@ -9,11 +9,11 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,837 sources, 332 verified articles, 665 mappings with visual
-evidence, 557 pages covered by known verified articles and 530 pages meeting
+totals are 1,837 sources, 341 verified articles, 694 mappings with visual
+evidence, 572 pages covered by known verified articles and 545 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B071. Compare 化学_1:064 against the original scans starting on PDF 143.
+**Exact next action** — resume C6-B074. Compare 化学_1:079 against the original scans starting on PDF 173.
 Generated reader files on disk still need build/export/smoke.
 
 C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
@@ -29,7 +29,7 @@ C6-B043 complete: restored separate entries 143 and 144 in scanned order; all ex
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | 9 additional articles verified in wave 68–70. 051, 060, 061, 062, 063, 057 remain pending; legacy text unchanged. Chemistry I scanned and 12 original illustrations restored. PDF 143 remains partial until 64. | Resume C6-B071. |
+| C6 | in_progress | 9 additional articles verified in wave 71–73. 064, 065, 069, 073, 074, 075 remain pending; legacy text unchanged. Chemistry I scanned and 15 original illustrations restored. PDF 173 remains partial until 79. | Resume C6-B074. |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -42,7 +42,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | --- | ---: | --- | --- |
 | 动物_1 | 144 | in_progress | Body scan review complete: articles 001–144 and PDF 15–262 verified. PDF 1–14 front-matter disposition remains pending. |
 | 动物_2 | 145 | in_progress | Main-body scan review complete: 145 articles, PDF 15–249. PDF 1–14 visually inventoried, with inclusion status unchanged. |
-| 化学_1 | 136 | in_progress | Chemistry I articles verified through 063 with exceptions 051, 060, 061, 062, 063, 057 still pending. PDF 143 remains partial until 64. |
+| 化学_1 | 136 | in_progress | Chemistry I articles verified through 078 with exceptions 064, 065, 069, 073, 074, 075 still pending. PDF 173 remains partial until 79. |
 | 化学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
@@ -54,7 +54,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,837 | in_progress | 332 articles verified. Remaining 1505 pending. |
+| Total | 1,837 | in_progress | 341 articles verified. Remaining 1496 pending. |
 
 ## Checkpoint template
 
@@ -74,6 +74,8 @@ Exact next action:
 ```
 
 ## Checkpoint history
+
+- C6-B071–073 (December 15, 2026 Pacific): Verified 9 Chemistry I articles, left 6 flagged articles unchanged, and restored 15 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B074.
 
 - C6-B068–070 (December 15, 2026 Pacific): Verified 9 Chemistry I articles, left 6 flagged articles unchanged, and restored 12 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B071.
 
