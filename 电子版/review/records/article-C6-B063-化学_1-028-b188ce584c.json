@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B063-化学_1-028-b188ce584c",
+  "kind": "article_transcription",
+  "article_id": "化学_1:028",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "b188ce584cb116bad4464a2e961186dc60d668ee3324188ed05fa06a0f126c71",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:54:15.014459+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "火车、汽车和轮船，每天都把成千吨、上万吨的煤，源源不绝地运到炼钢厂、发电厂以至于每一户人家去。一天天、一月月、一年年，城市和工厂早该被煤掩埋起来了，可是事实上，城市和工厂不仅没有被煤埋起来，却是胃口越来越大。十万吨，不够；一百万吨，还是不够；一千万吨…",
+      "after": "火车、汽车和轮船，每天都把成千吨、上万吨的煤，源源不绝地运到炼钢厂、发电厂以至于每一户人家去。一天天、一月月、一年年，城市和工厂早该被煤掩埋起来了，可是事实上，城市和工厂不仅没有被煤埋起来，却是胃口越来越大。十万吨，不够；一百万吨，还是不够；一千万吨……",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "这许多煤到哪儿去了呢？烧掉啦。如果是好煤，燃烧以后灰烬也很少。难道煤一燃烧，就化为乌有了吗？不是的，原来它化为一个“隐身人”溜掉了。因为煤的主要成分是碳。它燃烧时，与空气中的氧气化合，放出热能，变成了无色气体一—二氧化碳，从烟囱里跑到空气中去了。",
+      "after": "这许多煤到哪儿去了呢？烧掉啦。如果是好煤，燃烧以后灰烬也很少。难道煤一燃烧，就化为乌有了吗？不是的，原来它化为一个“隐身人”溜掉了。因为煤的主要成分是碳。它燃烧时，与空气中的氧化合，放出热能，变成了无色的气体——二氧化碳，从烟囱里跑到空气中去了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/化学_1/028-p079-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "金刚石、石墨化学成分也是碳。如果把它们加热，与煤一样，都会不翼而飞——燃烧变成了二氧化碳。",
+      "after": "金刚石、石墨的化学成分也是碳。如果把它们加热，与煤一样，都会不翼而飞——燃烧变成了二氧化碳。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Printed page 65; original scan shows 化学_1:027 then 化学_1:028."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Printed page 66; original scan shows 化学_1:028 then 化学_1:029."
+    }
+  ],
+  "images": []
+}

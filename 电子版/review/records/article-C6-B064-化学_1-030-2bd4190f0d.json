@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B064-化学_1-030-2bd4190f0d",
+  "kind": "article_transcription",
+  "article_id": "化学_1:030",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "2bd4190f0d8a5d17afc25830ee544d9b123f6241b2d3d9b0fc78a2ec41b19f3d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:54:15.014459+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    82,
+    83
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "70",
+      "after": "69",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "回答这个问题，还是从你最熟悉事情谈起吧。",
+      "after": "回答这个问题，还是从你最熟悉的事情谈起吧。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006",
+      "before": "如果满满一壶水烧开了，往往会有一点水溢出来。照道理，壶下面炉火该灭了吧？可是，真奇怪，水滴落下的地方，火焰反而变得老高老高的。",
+      "after": "如果满满一壶水烧开了，往往会有一点水溢出来。照道理，壶下面的炉火该灭了吧？可是，真奇怪，水滴落下的地方，火焰反而变得老高老高的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/化学_1/030-p083-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p011",
+      "before": "在工业上，利用湿煤好烧这个道理，把水蒸汽通过赤热的煤层，能得到一氧化碳和氢气的混合气体，叫做“水煤水煤气不仅是很重要的工业用气体燃料，也是一种化工原料，象木精—-甲醇就是用它做的。",
+      "after": "在工业上，利用湿煤好烧这个道理，把水蒸汽通过赤热的煤层，能得到一氧化碳和氢气的混合气体，叫做“水煤气”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p011a",
+      "before": "",
+      "after": "水煤气不仅是很重要的工业用气体燃料，也是一种化工原料，象木精——甲醇就是用它做的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Printed page 68; original scan shows 化学_1:029 then 化学_1:030."
+    },
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Printed page 69; original scan shows 化学_1:030."
+    }
+  ],
+  "images": []
+}
