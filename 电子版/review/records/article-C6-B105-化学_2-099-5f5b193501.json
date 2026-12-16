@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B105-化学_2-099-5f5b193501",
+  "kind": "article_transcription",
+  "article_id": "化学_2:099",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "5f5b193501e8e7fad5728ce126d7b67a2db873847a4eef1db26000e09ba06f13",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:34:30.703768+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    206,
+    207
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "香蕉一受床或者碰伤了，为什么皮上会发黑？",
+      "after": "香蕉一受冻或者碰伤了，为什么皮上会发黑？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "在热带，香蕉树到处可见蕉叶婆娑，碧绿一片。",
+      "after": "在热带，香蕉树到处可见，蕉叶婆娑，碧绿一片。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "趁树上的香蕉还绿、还硬，人们就把它摘下来啦－—要是等到它变黄、变软，那运输起来就麻烦了。摘下以后，过了些时候，香蕉自然会由绿变黄的。",
+      "after": "趁树上的香蕉还绿、还硬，人们就把它摘下来啦——要是等到它变黄、变软，那运输起来就麻烦了。摘下以后，过了些时候，香蕉自然会由绿变黄的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig013",
+      "before": "",
+      "after": "assets/restored/化学_2/099-p206-ocr-13.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "香蕉挨了冻，或者皮被撞伤、碰伤时，常常会出现黑色的斑点，看去象块金钱豹的皮。",
+      "after": "香蕉挨了冻，或者皮被撞伤、碰破时，常常会出现黑色的斑点，看去象块金钱豹的皮。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/化学_2/099-p207-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p008",
+      "before": "梨子、橄榄之类碰伤发黑，也是这个道理。（叶永烈）”",
+      "after": "梨子、橄榄之类碰伤发黑，也是这个道理。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 206,
+      "view": "full_page",
+      "note": "Printed page 193; original scan shows 化学_2:099. The candidates of a held source have not been changed."
+    },
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed page 194; original scan shows 化学_2:099 then 化学_2:100."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B105-化学_2-097-2eaaa7f32f",
+  "kind": "article_transcription",
+  "article_id": "化学_2:097",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "2eaaa7f32ff2dfe0f228d75aa27108032e52aa4ab45588c1f9191364c78dd9be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:34:30.703768+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    201,
+    202,
+    203
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么未成熟的水果又酸又硬又涩，成熟昀水果又甜又软叉香？",
+      "after": "为什么未成熟的水果又酸又硬又涩，成熟的水果又甜又软又香？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "191",
+      "after": "190",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/化学_2/097-p202-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/化学_2/097-p202-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "生果子挺硬，是因为它含有许多果胶，这些果胶大部分是不溶于水的，象石头似的整天绷着脸，怪不得生果实的组织硬而且脆。但是，在成熟的过程中，这些果胶都逐渐转变成能溶于水的。于是，果子也随之变软了。象柿子、杏子、香蕉、桃子，都有这样的一个变化过程——由硬到软。",
+      "after": "生果子挺硬，是因为它含有许多果胶，这些果胶大部分是不溶于水的，象石头似的整天绷着脸，怪不得生果实的组织硬而且脆。但是，在成熟的过程中，这些果胶都逐渐转变成能溶于水。于是，果子也随之变软了。象柿子、杏子、香蕉、桃子，都有这样的一个变化过程——由硬到软。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig012",
+      "before": "",
+      "after": "assets/restored/化学_2/097-p203-ocr-12.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Printed page 188; original scan shows 化学_2:096 then 化学_2:097."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Printed page 189; original scan shows 化学_2:097."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Printed page 190; original scan shows 化学_2:097."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B105-化学_2-100-8d867d090e",
+  "kind": "article_transcription",
+  "article_id": "化学_2:100",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "8d867d090e9a2c6e6b4e843e1ad29f4f126555a66e32f3816faf3bd26f524edf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:34:30.703768+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶树滋",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "同是一只番茄，生吃和熟吃，味道是不同的。煮熟以后味道总是变酸了，这是什么道理呢？这是因为生番茄里含有果胶元，果胶元是一种胶状物质，对水的溶解度不大，因此果胶元中的有机酸溶到果汁中的数量不多，酸味不显著。如果将番茄煮熟以后，果胶元就变成了溶解于水的果胶，有机酸也跟着跑到水里，吃起来就显得酸些。特别是由于果胶元在盐水中的溶解度更大，所以煮番茄时，如果先放盐，味道就更番茄中还含有一种对酸性起缓冲作用的蛋白质，蛋白质受热会凝固，盐却能使蛋白质发生沉淀，这样就使它失去缓冲作用，而增加了番茄的酸性。",
+      "after": "同是一只番茄，生吃和熟吃，味道是不同的。煮熟以后味道总是变酸了，这是什么道理呢？这是因为生番茄里含有果胶元，果胶元是一种胶状物质，对水的溶解度不大，因此果胶元中的有机酸溶到果汁中的数量不多，酸味不显著。如果将番茄煮熟以后，果胶元就变成了溶解于水的果胶，有机酸也跟着跑到水里，吃起来就显得酸些。特别是由于果胶元在盐水中的溶解度更大，所以煮番茄时，如果先放盐，味道就更酸。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/化学_2/100-p208-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "番茄中还含有一种对酸性起缓冲作用的蛋白质，蛋白质受热会凝固，盐却能使蛋白质发生沉淀，这样就使它失去缓冲作用，而增加了番茄的酸性。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/化学_2/100-p208-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed page 194; original scan shows 化学_2:099 then 化学_2:100."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed page 195; original scan shows 化学_2:100 then 化学_2:101."
+    }
+  ],
+  "images": []
+}

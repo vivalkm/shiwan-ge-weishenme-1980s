@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B106",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:101",
+    "化学_2:102",
+    "化学_2:103",
+    "化学_2:104",
+    "化学_2:105"
+  ],
+  "pdf_pages": [
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:101": "1b7998799b62e09d933c42ae12a5045e74134d645cb0fdd9e801c581f4a9592d",
+    "化学_2:102": "5fd497452cbd1fe1baa808d802846a934afe8b9ce46c0f39927d9e60eccda17d",
+    "化学_2:103": "47490c5e422eccf955858e28055eaa3df49056c4b6d56c4db634e17c7454017f",
+    "化学_2:104": "db94ba801a6e1bca5350c6a84fc12e59e6b48a1ae73d06a4635b3983d63408dc",
+    "化学_2:105": "546fce60d0a69496cc7535351dba7d35c3c50f65e3a68f77d8515e7d7336c6f3"
+  },
+  "created_at": "2026-12-16T06:34:30.703768+00:00",
+  "completed": [
+    "化学_2:102",
+    "化学_2:103"
+  ],
+  "remaining": [
+    "化学_2:101",
+    "化学_2:104",
+    "化学_2:105"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_2/102-p210-ocr-17.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B106-footers.svg",
+    "review/records/article-C6-B106-化学_2-102-747e71c586.json",
+    "review/records/article-C6-B106-化学_2-103-f3ade55c51.json",
+    "review/records/mapping-C6-B106.json",
+    "review/whole-pages/化学_2-0208.json",
+    "review/whole-pages/化学_2-0209.json",
+    "review/whole-pages/化学_2-0210.json",
+    "review/whole-pages/化学_2-0211.json",
+    "review/whole-pages/化学_2-0212.json",
+    "review/whole-pages/化学_2-0213.json",
+    "review/whole-pages/化学_2-0214.json",
+    "review/whole-pages/化学_2-0215.json",
+    "source/articles/化学_2/102.json",
+    "source/articles/化学_2/103.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B107.",
+  "sealed_articles": {
+    "化学_2:102": "article-C6-B106-化学_2-102-747e71c586",
+    "化学_2:103": "article-C6-B106-化学_2-103-f3ade55c51"
+  },
+  "record_ids": [
+    "mapping-C6-B106",
+    "article-C6-B106-化学_2-102-747e71c586",
+    "article-C6-B106-化学_2-103-f3ade55c51"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:101": "1b7998799b62e09d933c42ae12a5045e74134d645cb0fdd9e801c581f4a9592d",
+    "化学_2:102": "b03d499705156fa465cbb717ffd32c3bcbfd2fed8f227455b8b663e3f3ea3a07",
+    "化学_2:103": "8394f5d97db92a938cea3ac08517347a17703e71f792e2df4d7b662d51e56046",
+    "化学_2:104": "db94ba801a6e1bca5350c6a84fc12e59e6b48a1ae73d06a4635b3983d63408dc",
+    "化学_2:105": "546fce60d0a69496cc7535351dba7d35c3c50f65e3a68f77d8515e7d7336c6f3"
+  },
+  "reviewed_pdf_pages": [
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+  ],
+  "finished_at": "2026-12-16T06:34:30.703768+00:00",
+  "updated_at": "2026-12-16T06:34:30.703768+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "Historical food preservation practices in articles 101, 104 and 105 are left unchanged and unverified.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "C6-B105",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:096",
+    "化学_2:097",
+    "化学_2:098",
+    "化学_2:099",
+    "化学_2:100"
+  ],
+  "pdf_pages": [
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:096": "4922c4381063aa07640c6b06b2cc903203bd8f0d50d6c29ad1ca8d12e2f0fca4",
+    "化学_2:097": "e1c5338d5a9dd07a58366f5dd97420b1c552d148a7c8a9665f1a912a59877b0c",
+    "化学_2:098": "505ff11334243fbbabe52d41f15b08c7d08d3e1a20bc9f2633bea9f71ef6c183",
+    "化学_2:099": "84ff2f8e2d69682789571e00c03d82c427d77ba5028f9e13becf355f59a67539",
+    "化学_2:100": "3961000877880bc3e2a84c9d824194c579e842e597fa90b66a57740768bb977f"
+  },
+  "created_at": "2026-12-16T06:34:30.703768+00:00",
+  "completed": [
+    "化学_2:096",
+    "化学_2:097",
+    "化学_2:099",
+    "化学_2:100"
+  ],
+  "remaining": [
+    "化学_2:098"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_2/096-p200-ocr-09.svg",
+    "assets/restored/化学_2/097-p202-ocr-10.svg",
+    "assets/restored/化学_2/097-p202-ocr-11.svg",
+    "assets/restored/化学_2/097-p203-ocr-12.svg",
+    "assets/restored/化学_2/099-p206-ocr-13.svg",
+    "assets/restored/化学_2/099-p207-ocr-14.svg",
+    "assets/restored/化学_2/100-p208-ocr-15.svg",
+    "assets/restored/化学_2/100-p208-ocr-16.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B105-footers.svg",
+    "review/records/article-C6-B105-化学_2-096-2f8bd1804d.json",
+    "review/records/article-C6-B105-化学_2-097-2eaaa7f32f.json",
+    "review/records/article-C6-B105-化学_2-099-5f5b193501.json",
+    "review/records/article-C6-B105-化学_2-100-8d867d090e.json",
+    "review/records/mapping-C6-B105.json",
+    "review/whole-pages/化学_2-0199.json",
+    "review/whole-pages/化学_2-0200.json",
+    "review/whole-pages/化学_2-0201.json",
+    "review/whole-pages/化学_2-0202.json",
+    "review/whole-pages/化学_2-0203.json",
+    "review/whole-pages/化学_2-0204.json",
+    "review/whole-pages/化学_2-0205.json",
+    "review/whole-pages/化学_2-0207.json",
+    "review/whole-pages/化学_2-0208.json",
+    "source/articles/化学_2/096.json",
+    "source/articles/化学_2/097.json",
+    "source/articles/化学_2/099.json",
+    "source/articles/化学_2/100.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B106.",
+  "sealed_articles": {
+    "化学_2:096": "article-C6-B105-化学_2-096-2f8bd1804d",
+    "化学_2:097": "article-C6-B105-化学_2-097-2eaaa7f32f",
+    "化学_2:099": "article-C6-B105-化学_2-099-5f5b193501",
+    "化学_2:100": "article-C6-B105-化学_2-100-8d867d090e"
+  },
+  "record_ids": [
+    "mapping-C6-B105",
+    "article-C6-B105-化学_2-096-2f8bd1804d",
+    "article-C6-B105-化学_2-097-2eaaa7f32f",
+    "article-C6-B105-化学_2-099-5f5b193501",
+    "article-C6-B105-化学_2-100-8d867d090e"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:096": "e4f4616a5a0b3e59d055d4284e284c48a199651e543a77c5f92d65873879738d",
+    "化学_2:097": "7ebf394afed4ff6ab2bbef707222b63ee034ef080c92e5d3b8c5a69591596835",
+    "化学_2:098": "505ff11334243fbbabe52d41f15b08c7d08d3e1a20bc9f2633bea9f71ef6c183",
+    "化学_2:099": "ceddc2282812ab72181fd1f39bb18fef807cea2ec04f3461a23bbf5ed6081cdd",
+    "化学_2:100": "aa9c3ec745f237a4e5060f5eddbad684c7d88ea7f2e2f652469a799c55c4d4a0"
+  },
+  "reviewed_pdf_pages": [
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "finished_at": "2026-12-16T06:34:30.703768+00:00",
+  "updated_at": "2026-12-16T06:34:30.703768+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "Article 098 remains unverified due to the historical procedure; legacy text unchanged.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

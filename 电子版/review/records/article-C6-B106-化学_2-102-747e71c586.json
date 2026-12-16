@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B106-化学_2-102-747e71c586",
+  "kind": "article_transcription",
+  "article_id": "化学_2:102",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "747e71c586f81093577f08d896cb107d00aaa716a75675d3c65bceda9a827a2e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:34:30.703768+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    210,
+    211
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "冬天，寒暑表里的水银柱，萧瑟地缩到O°C以下。河水结冰了；鱼汤、肉汤也结成鱼冻、肉冻。",
+      "after": "冬天，寒暑表里的水银柱，萧瑟地缩到0°C以下。河水结冰了；鱼汤、肉汤也结成鱼冻、肉冻。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "结缔组织主要由韧带质与生胶质组成，它们都是蛋白质。当你用小火慢慢地燉鱼汤、肉汤时，韧带质没什么变化而生胶质却与水发生了化学作用——水解变成了动物胶。",
+      "after": "结缔组织主要由韧带质与生胶质组成，它们都是蛋白质。当你用小火慢慢地燉鱼汤、肉汤时，韧带质没什么变化，而生胶质却与水发生了化学作用——水解变成了动物胶。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig017",
+      "before": "",
+      "after": "assets/restored/化学_2/102-p210-ocr-17.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Printed page 197; original scan shows 化学_2:101 then 化学_2:102."
+    },
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "Printed page 198; original scan shows 化学_2:102 then 化学_2:103."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B104-化学_2-093-c7d8a6de05",
+  "kind": "article_transcription",
+  "article_id": "化学_2:093",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "c7d8a6de05121a1fb002b23aaef0cd82d561a484383ce16a955d0770447299a4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:34:30.703768+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "183",
+      "after": "182",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/化学_2/093-p194-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/化学_2/093-p195-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "报纸出世以后，空气中的氧气就会和纸里的纤维素慢慢化合，雪白的纤维素和氧“要好”以后，报纸脸色也就发黄哩！",
+      "after": "报纸出世以后，空气中的氧气就会和纸里的纤维素慢慢化合，雪白的纤维素和氧“要好”以后，报纸的脸色也就发黄哩！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006",
+      "before": "报纸还有一个捉摸不定的“敌人”，那就是光线。它能和纸的纤维起光化学作用，日子一久，报纸也会发黄变脆失去青春。",
+      "after": "报纸还有一个捉摸不定的“敌人”，那就是光线。它能和纸的纤维起光化学作用，日子一久，报纸也会发黄变脆，失去青春。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "所以，在图书馆里，往往装饰上一些彩色玻璃，使组成光线红、橙、黄•等各种色光被同色玻璃“吃”掉，或者故意使光线走进图书馆时要转弯抹角，不能长驱直入，这样也可以减轻光线对书籍纸张的“杀伤力”，延长书报寿",
+      "after": "所以，在图书馆里，往往装饰上一些彩色玻璃，使组成光线红、橙、黄……等各种色光被同色玻璃“吃”掉，或者故意使光线走进图书馆时要转弯抹角，不能长驱直入，这样也可以减轻光线对书籍纸张的“杀伤力”，延长书报的寿命。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed page 181; original scan shows 化学_2:092 then 化学_2:093."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed page 182; original scan shows 化学_2:093."
+    }
+  ],
+  "images": []
+}
