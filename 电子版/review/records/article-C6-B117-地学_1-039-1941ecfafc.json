@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B117-地学_1-039-1941ecfafc",
+  "kind": "article_transcription",
+  "article_id": "地学_1:039",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "1941ecfafc709c71404f1abf43e58ad2406885ed98888982f0ce416570fba055",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:43:58.904518+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "张庆麟",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/地学_1/039-p104-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed page 91; original scan shows 地学_1:039."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Printed page 92; original scan shows 地学_1:039 then 地学_1:040."
+    }
+  ],
+  "images": []
+}

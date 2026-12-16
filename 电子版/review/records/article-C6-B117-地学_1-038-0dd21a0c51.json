@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B117-地学_1-038-0dd21a0c51",
+  "kind": "article_transcription",
+  "article_id": "地学_1:038",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "0dd21a0c5114f46cc59b626623e7df981280a4ed26977761eda296915b9483dc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:43:58.904518+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "91",
+      "after": "90",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在四川省会理地区，金沙江畔有些绿树丛生的山坡上树木东倒西歪地生长着，就象是一群喝醉了酒的人，站立不住，歪歪斜斜，有的甚至是半躺在山坡上的。在陕西省宝鸡县附近的卧龙寺东，大约2公里的山坡上，也有这种现象的林子。这就是“醉汉林”。",
+      "after": "在四川省会理地区，金沙江畔有些绿树丛生的山坡上，树木东倒西歪地生长着，就象是一群喝醉了酒的人，站立不住，歪歪斜斜，有的甚至是半躺在山坡上的。在陕西省宝鸡县附近的卧龙寺东，大约2公里的山坡上，也有这种现象的林子。这就是“醉汉林”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "这就好象我们把一块泥饼放在一个倾斜面上，它本来会牢牢地粘在上面，可是，当我们不断地往上面洒水，它吸足水分以后，便滑了下去是一样的道理。",
+      "after": "这就好象我们把一块泥饼放在一个倾斜面上，它本来会牢牢地粘在上面，可是，当我们不断地往上面浇水，它吸足水分以后，便滑了下去是一样的道理。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/地学_1/038-p103-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed page 89; original scan shows 地学_1:037 then 地学_1:038."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed page 90; original scan shows 地学_1:038."
+    }
+  ],
+  "images": []
+}

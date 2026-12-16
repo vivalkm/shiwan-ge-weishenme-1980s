@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B116-地学_1-032-f125d390da",
+  "kind": "article_transcription",
+  "article_id": "地学_1:032",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "f125d390da3df5a27d8e1f25d113a717616a8bcb28b65336daa20d681678cf04",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:43:58.904518+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么会发生地麗？",
+      "after": "为什么会发生地震？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/地学_1/032-p085-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/地学_1/032-p086-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed page 72; original scan shows 地学_1:032."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed page 73; original scan shows 地学_1:032."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed page 74; original scan shows 地学_1:032 then 地学_1:033."
+    }
+  ],
+  "images": []
+}

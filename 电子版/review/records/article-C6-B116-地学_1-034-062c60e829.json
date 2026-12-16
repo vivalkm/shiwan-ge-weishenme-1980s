@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B116-地学_1-034-062c60e829",
+  "kind": "article_transcription",
+  "article_id": "地学_1:034",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "062c60e829a90341152f89eda394e07bfb3da07e5ebcaa64e958de3b8638ff77",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:43:58.904518+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    91,
+    92
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "80",
+      "after": "79",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "有的。在海洋地区里发生地震时，会出现狂涛巨浪，火山爆发，岛屿涌现或沉沦。这虽然是另一番壮烈的景象，却同样是令人惊心动魄的。",
+      "after": "海洋里也有地震吗？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "有的。在海洋地区里发生地震时，会出现狂涛巨浪，火山爆发，岛屿涌现或沉沦。这虽然是另一番壮烈的景象，却同样是令人惊心动魄的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "自从本世纪六十年代中期，世界上广泛地建立起标准地震台站网，观测地球每一个角落发生的强弱地震以来，现在已经可以明确地说，海洋底的地震发生在下列三个地方：一处在大洋底有世界规模的大洋中脊横亘各个大洋，洋脊脊峰处有中央裂谷。新的大洋地壳就在中央裂谷产生。上地幔高温熔岩从中央裂谷涌出，形成新地壳，在这个过程中产生地震。由于这里地壳很薄，一般只有5公里左右，所以地震是浅源（震源深度在70公里以内）",
+      "after": "自从本世纪六十年代中期，世界上广泛地建立起标准地震台站网，观测地球每一个角落发生的强弱地震以来，现在已经可以明确地说，海洋底的地震发生在下列三个地方：",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "一处在大洋底有世界规模的大洋中脊横亘各个大洋，洋脊脊峰处有中央裂谷。新的大洋地壳就在中央裂谷产生。上地幔高温熔岩从中央裂谷涌出，形成新地壳，在这个过程中产生地震。由于这里地壳很薄，一般只有5公里左右，所以地震是浅源（震源深度在70公里以内）的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig020",
+      "before": "",
+      "after": "assets/restored/地学_1/034-p092-ocr-20.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "另一处在大洋中脊受到海底横向大断裂切制。被切割洋脊段之间的横向大断裂，称为转换断层。这里由于两侧地壳的相互错动而产生地震。转换断层上的地震同样也是浅源的，因为这里的地壳厚度和洋脊一样是很薄。",
+      "after": "另一处在大洋中脊受到海底横向大断裂的切割。被切割的洋脊段之间的横向大断裂，称为转换断层。这里由于两侧地壳的相互错动而产生地震。转换断层上的地震同样也是浅源的，因为这里的地壳厚度和洋脊一样是很薄。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Printed page 78; original scan shows 地学_1:033 then 地学_1:034."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Printed page 79; original scan shows 地学_1:034."
+    }
+  ],
+  "images": []
+}
