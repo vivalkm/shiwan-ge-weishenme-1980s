@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B057-动物_2-136-ebc6b6287a",
+  "kind": "article_transcription",
+  "article_id": "动物_2:136",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "ebc6b6287a86493aa844a589e1140dc91af0acfccf3657f4699d7ca4a8ca5683",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:48:02.555065+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    241,
+    242
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "玉承周",
+      "after": "方惠泰",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "在洗清了的身子上，再涂上一层泥沙或泥浆，看来似乎可笑，但对象和犀牛等动物来说，却非要这样做不可。因为，象和犀牛的皮肤，虽然很厚很厚，可是在它皮肤皱褶之间，却有很多薄嫩的地方。而热带地方的吸血昆虫（如蚊、螫蝇和虻类等）的口，很是厉害；有些地区的昆虫数量特别多，以致有些动物不能进入这些地区生活。",
+      "after": "在洗清了的身子上，再涂上一层泥沙或泥浆，看来似乎可笑，但对象和犀牛等动物来说，却非要这样做不可。因为，象和犀牛的皮肤，虽然很厚很厚，可是在它皮肤皱褶之间，却有很多薄嫩的地方。而热带地方的吸血昆虫（如蚊、螫蝇和虻类等）的口器，很是厉害；有些地区的昆虫数量特别多，以致有些动物不能进入这些地区生活。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/136-p241-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/136-p242-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Printed page 227; original scan shows 动物_2:135 then 动物_2:136."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Printed page 228; original scan shows 动物_2:136 then 动物_2:137."
+    }
+  ],
+  "images": []
+}

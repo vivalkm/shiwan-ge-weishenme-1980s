@@ -9,11 +9,11 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,837 sources, 295 verified articles, 539 mappings with visual
-evidence, 501 pages covered by known verified articles and 474 pages meeting
+totals are 1,837 sources, 301 verified articles, 546 mappings with visual
+evidence, 510 pages covered by known verified articles and 483 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B057. Compare 动物_2:136 against the original scans starting on PDF 241.
+**Exact next action** — resume C6-B059. Compare 化学_1:004 against the original scans starting on PDF 24.
 Generated reader files on disk still need build/export/smoke.
 
 C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
@@ -29,7 +29,7 @@ C6-B043 complete: restored separate entries 143 and 144 in scanned order; all ex
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | C6-B001 through C6-B056 done. Restored the separate 四不象 entry under ID 145. | Resume C6-B057. |
+| C6 | in_progress | C6-B001 through C6-B058 done. Animals II main body checked through final PDF 249. | Resume C6-B059 (Chemistry I). |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -41,7 +41,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | Volume | Articles in current output | Status | Batch checkpoint |
 | --- | ---: | --- | --- |
 | 动物_1 | 144 | in_progress | Body scan review complete: articles 001–144 and PDF 15–262 verified. PDF 1–14 front-matter disposition remains pending. |
-| 动物_2 | 145 | in_progress | Animals II 001–135 and restored IDs 142–145 verified. Finish body from 136 on PDF 241. |
+| 动物_2 | 145 | in_progress | Main-body scan review complete: 145 articles, PDF 15–249. PDF 1–14 visually inventoried, with inclusion status unchanged. |
 | 化学_1 | 136 | in_progress | P02/P06: 001, 136, 002, 003 verified; F002 resolved. |
 | 化学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
@@ -54,7 +54,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
 | 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,837 | in_progress | 295 articles verified. Remaining 1542 pending. |
+| Total | 1,837 | in_progress | 301 articles verified. Remaining 1536 pending. |
 
 ## Checkpoint template
 
@@ -74,6 +74,8 @@ Exact next action:
 ```
 
 ## Checkpoint history
+
+- C6-B057–058: Verified Animals II 136–141, completing body scan review through PDF 249. Front matter was visually inventoried without a change of inclusion status; corrected the verified 037 byline to 虞快 from geometric crops of the original signatures. Local validation and in-memory reader generation passed. Resume Chemistry I at 004.
 
 - C6-B055 restoration: At the user’s direction, restored 《“四不象”是一种什么动物？》 (动物_2:145, PDF 227–229), kept all previous IDs, and logged the approval to handle future scan-confirmed splits. Review and in-memory reader generation passed.
 
