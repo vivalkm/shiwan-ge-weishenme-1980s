@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B065-化学_1-038-8b0c70c20a",
+  "kind": "article_transcription",
+  "article_id": "化学_1:038",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8b0c70c20a8f7a1e828810a196b186e8c6b86c1e1efed5012b9912398a59bba4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:55:51.467465+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "87",
+      "after": "86",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "把一块水果糖含在嘴里，舌头很快就感到甜丝丝；如果把一块小石子含在嘴里，半天也尝不出是个啥味道。",
+      "after": "把一块水果糖含在嘴里，舌头很快就感到甜丝丝的；如果把一块小石子含在嘴里，半天也尝不出是个啥味道。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "严格地说，世界上一切物质在水中，只有溶解多少之别，而没有不溶于水的东西。就拿银子来说，用银碗盛水就有十亿分之几的银子溶解到水里。这么少银子连化学家都难以分析出来，但足以叫水藻之类低等生物丧命！",
+      "after": "严格地说，世界上的一切物质在水中，只有溶解多少之别，而没有不溶于水的东西。就拿银子来说，用银碗盛水，就有十亿分之几的银子溶解到水里。这么少的银子连化学家都难以分析出来，但足以叫水藻之类低等生物丧命！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "世界上的一切物质在水中溶解时，各有各规律，各自不同。对于大部分东西来说温度越高，溶解得越多、越快。糖是如此，硝酸钾也是如此：在0°C时，100克的水中，只能溶解13.3克硝酸钾、如果把水煮沸—加热到100°C，就能溶解247克硝酸钾，约增18.6可是食盐，就与众不同一温度升高了，食盐的溶解度也没多大的变化。加热，对于食盐来说，几乎是“无动于衷”：在20°C时，100克水能溶解36克食盐：在100°C时，也只不过溶解39.1克，仅增加3.1懂得了这个道理，你就明白了工厂里为什么不用热水溶解食盐。",
+      "after": "世界上的一切物质在水中溶解时，各有各的规律，各自不同。对于大部分东西来说，温度越高，溶解得越多、越快。糖是如此，硝酸钾也是如此：在0°C时，100克的水中，只能溶解13.3克硝酸钾、如果把水煮沸—加热到100°C，就能溶解247克硝酸钾，约增18.6",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/化学_1/038-p100-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "可是食盐，就与众不同——温度升高了，食盐的溶解度也没多大的变化。加热，对于食盐来说，几乎是“无动于衷”：在20°C时，100克水能溶解36克食盐；在100°C时，也只不过溶解39.1克，仅增加3.1克。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004aa",
+      "before": "",
+      "after": "懂得了这个道理，你就明白了工厂里为什么不用热水溶解食盐。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Printed page 85; original scan shows 化学_1:037 then 化学_1:038."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Printed page 86; original scan shows 化学_1:038."
+    }
+  ],
+  "images": []
+}

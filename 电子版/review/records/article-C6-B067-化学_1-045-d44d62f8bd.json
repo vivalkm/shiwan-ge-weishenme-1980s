@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B067-化学_1-045-d44d62f8bd",
+  "kind": "article_transcription",
+  "article_id": "化学_1:045",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "d44d62f8bd7c1ab02252494ccbc318a2068560150ecccebaf8d425635b673a86",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:55:51.467465+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    112,
+    113,
+    114
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "其实，烧碱是氢氧化钠（NaOH），而纯碱却是碳酸钠（NazCOa），它俩并不是一回事儿。",
+      "after": "其实，烧碱是氢氧化钠（NaOH），而纯碱却是碳酸钠（Na₂CO₃），它俩并不是一回事儿。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "烧碱是非常重要工业原料。人们用它制造肥皂、人造棉，精炼石油，制造各种化工产品。人们用电流电解食盐，生产大量的烧碱。",
+      "after": "烧碱是非常重要的工业原料：人们用它制造肥皂、人造棉，精炼石油，制造各种化工产品。人们用电流电解食盐，生产大量的烧碱。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/化学_1/045-p113-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "纯碱是盐类，也具有碱性，只是碱性没有烧碱那么厉害。纯碱同样是极为重要的工业原料，它的世界年产量比烧碱还多。纯碱大量地被用来制造玻璃、肥皂、纸张、纺织品和化工产品。在工厂里，人们用食盐、煤、石灰石、空气等来制造纯碱。",
+      "after": "纯碱是盐类，也具有碱性，只是碱性没有烧碱那么厉害。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "纯碱同样是极为重要的工业原料，它的世界年产量比烧碱还多。纯碱大量地被用来制造玻璃、肥皂、纸张、纺织品和化工产品。在工厂里，人们用食盐、煤、石灰石、空气等来制造纯碱。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/化学_1/045-p113-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p007",
+      "before": "在日常生活中，用到烧碱机会不多，但常常用到纯碱：加了纯碱的馒头不会酸，加了纯碱的粥会更糊一些，用纯碱洗衣服可以洗去油脂……不过要提醒你一句：纯碱切不可多用！纯碱用多了，会破坏食物中的维生素，会中和胃酸引起消化不良，会使衣服褪色——特别是毛织品，因为羊毛大多是用酸性染料染的，纯碱是碱性的，很易使染料溶于水，结果使衣服褪色。",
+      "after": "在日常生活中，用到烧碱的机会不多，但常常用到纯碱：加了纯碱的馒头不会酸，加了纯碱的粥会更糊一些，用纯碱洗衣服可以洗去油脂……",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p007a",
+      "before": "",
+      "after": "不过要提醒你一句：纯碱切不可多用！纯碱用多了，会破坏食物中的维生素，会中和胃酸引起消化不良，会使衣服褪色——特别是毛织品，因为羊毛大多是用酸性染料染的，纯碱是碱性的，很易使染料溶于水，结果使衣服褪色。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Printed page 98; original scan shows 化学_1:044 then 化学_1:045."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Printed page 99; original scan shows 化学_1:045."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Printed page 100; original scan shows 化学_1:045 then 化学_1:046."
+    }
+  ],
+  "images": []
+}

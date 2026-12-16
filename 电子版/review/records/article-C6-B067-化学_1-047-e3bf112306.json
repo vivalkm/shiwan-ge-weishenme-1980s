@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B067-化学_1-047-e3bf112306",
+  "kind": "article_transcription",
+  "article_id": "化学_1:047",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "e3bf112306ba0ba7a5ed12fcabede57a6255a9f56c3e4f0277d6614c1180df41",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:55:51.467465+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    115,
+    116
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "食盐，本来是不会吸收水分，精盐就是很纯食盐把它放几年，也不会变潮。可是粗盐放上几天，就变潮了？这是什么道理？",
+      "after": "食盐，本来是不会吸收水分的，精盐就是很纯的食盐，把它放几年，也不会变潮。可是粗盐放上几天，就变潮了，这是什么道理？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "原来，食盐的主要成分是氯化钠，除了氯化钠以外还含有少量别的氯化物，粗盐会变潮，是因为其中含有氯化镁。",
+      "after": "原来，食盐的主要成分是氯化钠，除了氯化钠以外，还含有少量别的氯化物，粗盐会变潮，是因为其中含有氯化镁。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "氯化镁的味儿是苦。山上有些水，带有苦味，有些就是因为含有氯化镁缘故。海水里也有不少的氯化镁，特别是在盐卤里，氯化镁几乎占一半以上。每年，人们从盐卤中提取大量的氯化镁，用它来制造金属镁、氧化镁水泥和耐火材料等。",
+      "after": "氯化镁的味儿是苦的。山上有些水，带有苦味，有些就是因为含有氯化镁的缘故。海水里也有不少的氯化镁，特别是在盐卤里，氯化镁几乎占一半以上。每年，人们从盐卤中提取大量的氯化镁，用它来制造金属镁、氧化镁水泥和耐火材料等。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "绍兴酒坛上的坛头泥里，总掺有一些盐卤，这就是利用盐卤里氯化镁来吸收水分，使坛头泥不致于干裂，酒坛里的酒也就不会变酸或者挥发掉了。",
+      "after": "绍兴酒坛上的坛头泥里，总掺有一些盐卤，这就是利用盐卤里的氯化镁来吸收水分，使坛头泥不致于干裂，酒坛里的酒也就不会变酸或者挥发掉了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig011",
+      "before": "",
+      "after": "assets/restored/化学_1/047-p116-ocr-11.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "在化学上，有许多东西具有与氯化镁同样的脾气——吸水。人们在装天平的玻璃橱里放些极容易吸水的过氯酸镁或硅胶等使橱内保持干燥；无水氯化钙和浓甘油也具有吸水本领。有些香烟糕点里，也加有甘油，使它们能保持适当的湿度。",
+      "after": "在化学上，有许多东西具有与氯化镁同样的脾气——吸水。人们在装天平的玻璃橱里放些极容易吸水的过氯酸镁或硅胶等使橱内保持干燥；无水氯化钙和液甘油也具有吸水本领。有些香烟、糕点里，也加有甘油，使它们能保持适当的湿度。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Printed page 101; original scan shows 化学_1:046 then 化学_1:047."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Printed page 102; original scan shows 化学_1:047 then 化学_1:048."
+    }
+  ],
+  "images": []
+}

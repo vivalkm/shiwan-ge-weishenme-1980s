@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "C6-B066",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:039",
+    "化学_1:040",
+    "化学_1:041",
+    "化学_1:042",
+    "化学_1:043"
+  ],
+  "pdf_pages": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:039": "a46df0785c082d40e6f2da7d98adf05fc4b9bc0bd473a06cfe0afc0a4270a601",
+    "化学_1:040": "140200681873a417db1076eef4bfab7d08879293ffb971d5d691fd1048fe8641",
+    "化学_1:041": "506d0690306fb203fa3389e127ec7fc73807cf7be5dc89a30700d1c9ff558fe1",
+    "化学_1:042": "ff1a4fe8ff52c4cf18b69b297bee2794a4a04c574171153f17b7badbe02119cf",
+    "化学_1:043": "3a5f0c4c17a26584931ea5a588a9a457c40dd67a84343c8ad45afd13f2a1a24b"
+  },
+  "created_at": "2026-12-16T05:55:51.467465+00:00",
+  "completed": [
+    "化学_1:039"
+  ],
+  "remaining": [
+    "化学_1:040",
+    "化学_1:041",
+    "化学_1:042",
+    "化学_1:043"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_1/039-p101-ocr-05.svg",
+    "assets/restored/化学_1/039-p102-ocr-06.svg",
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B066-footers.svg",
+    "review/records/article-C6-B066-化学_1-039-88cd69cfb0.json",
+    "review/records/mapping-C6-B066.json",
+    "review/whole-pages/化学_1-0101.json",
+    "review/whole-pages/化学_1-0102.json",
+    "review/whole-pages/化学_1-0103.json",
+    "review/whole-pages/化学_1-0104.json",
+    "review/whole-pages/化学_1-0105.json",
+    "review/whole-pages/化学_1-0106.json",
+    "review/whole-pages/化学_1-0107.json",
+    "review/whole-pages/化学_1-0108.json",
+    "review/whole-pages/化学_1-0109.json",
+    "review/whole-pages/化学_1-0110.json",
+    "source/articles/化学_1/039.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B067.",
+  "sealed_articles": {
+    "化学_1:039": "article-C6-B066-化学_1-039-88cd69cfb0"
+  },
+  "record_ids": [
+    "mapping-C6-B066",
+    "article-C6-B066-化学_1-039-88cd69cfb0"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:039": "38ce838fad73ee648964b04c0d4a3647226c894ebea8beb40c8c758f8ac45152",
+    "化学_1:040": "140200681873a417db1076eef4bfab7d08879293ffb971d5d691fd1048fe8641",
+    "化学_1:041": "506d0690306fb203fa3389e127ec7fc73807cf7be5dc89a30700d1c9ff558fe1",
+    "化学_1:042": "ff1a4fe8ff52c4cf18b69b297bee2794a4a04c574171153f17b7badbe02119cf",
+    "化学_1:043": "3a5f0c4c17a26584931ea5a588a9a457c40dd67a84343c8ad45afd13f2a1a24b"
+  },
+  "reviewed_pdf_pages": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "finished_at": "2026-12-16T05:55:51.467465+00:00",
+  "updated_at": "2026-12-16T05:55:51.467465+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "040–043: reactive/toxic gas and strong acid procedural passages not retranscribed. Sources unchanged.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}
