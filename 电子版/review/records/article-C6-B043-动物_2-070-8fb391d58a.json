@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B043-动物_2-070-8fb391d58a",
+  "kind": "article_transcription",
+  "article_id": "动物_2:070",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "8fb391d58abe30b27706f1486cd6f290d0eb727b529dc92e46d9e04f23881b18",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:25:32.184084+00:00",
+  "method": "Compared original scans for headings, credits, text, values, illustrations, omissions, and adjacent article boundaries. Source-faithful archival transcription.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "劳伯勋",
+      "after": "谢善勤",
+      "why": "Checked printed heading or closing author credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "120",
+      "after": "118",
+      "why": "Matched the article ending to the scanned page."
+    },
+    {
+      "target": "article_boundaries",
+      "before": "动物_2:070",
+      "after": "动物_2:070, 动物_2:144",
+      "why": "Separate heading in the original scan; retain old ID and move only the identified second article."
+    },
+    {
+      "target": "p003",
+      "before": "其实，小鸡是可以喝水的，问题是怎样给它喝。喝水死去的小鸡，大多是口渴狂饮，结果喝水过多，造成腹泻而死的。因为小鸡是用38°C温度（电孵鸡）进行孵化，孵化时温度很高，在孵化室里经过相当长的时间又不给水喝，看见了水就拚命地喝；一般给小鸡喝水，又不注意小鸡身体，结果弄得羽毛很湿，小鸡觉得冷了又挤在一起，出壳不久的小生命受到忽冷忽热的刺激，引起了肠胃炎和肺炎，难怪要死亡了。",
+      "after": "其实，小鸡是可以喝水的，问题是怎样给它喝。喝水死去的小鸡，大多是口渴狂饮，结果喝水过多，造成腹泻而死的。因为小鸡是用38°C的温度（电孵鸡）进行孵化，孵化时温度很高，在孵化室里经过相当长的时间又不给水喝，看见了水就拚命地喝；一般给小鸡喝水，又不注意小鸡的身体，结果弄得羽毛很湿，小鸡觉得冷了又挤在一起，出壳不久的小生命受到忽冷忽热的刺激，引起了肠胃炎和肺炎，难怪要死亡了。",
+      "why": "Compared the original text and paragraph boundary against the scan."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/动物_2/070-p131-b043-09.svg",
+      "why": "Restored original figure and integral labels from the source scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Printed page 117; original scan shows 动物_2:070."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Printed page 118; original scan shows 动物_2:070 then 动物_2:144."
+    }
+  ],
+  "images": []
+}

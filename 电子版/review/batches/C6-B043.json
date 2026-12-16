@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
   "id": "C6-B043",
-  "status": "blocked",
+  "status": "done",
   "volume_id": "动物_2",
   "article_ids": [
     "动物_2:066",
     "动物_2:067",
+    "动物_2:143",
     "动物_2:068",
     "动物_2:069",
-    "动物_2:070"
+    "动物_2:070",
+    "动物_2:144"
   ],
   "pdf_pages": [
     123,
@@ -30,23 +32,113 @@
     "动物_2:067": "022c8d745f6db416ff7049726dadda2bb3705e91de604f2e1bf41c47e6507ca2",
     "动物_2:068": "afa839287b951823e9cca2939e5cda3df388ed9e6ed021cf243911c294aafb20",
     "动物_2:069": "30b8e53e6c61da78dfc1ad2482e284e495265b1fb18bf6f11d77085b43f50aba",
-    "动物_2:070": "aab435d4184def496b9aee2692d8eea17184dba938853a009f31a5b99b28bfe4"
+    "动物_2:070": "aab435d4184def496b9aee2692d8eea17184dba938853a009f31a5b99b28bfe4",
+    "动物_2:143": "6ddc4a5856873be9bf4c14c1b23e9b6b06555f046de65814fc6a42ec126adee5",
+    "动物_2:144": "5503fb1d10836286261a87a0332814ddf84a0c77b773668dc4a72263dffb47b6"
   },
   "created_at": "2026-12-16T04:46:54.561Z",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_2:066",
     "动物_2:067",
+    "动物_2:143",
     "动物_2:068",
     "动物_2:069",
-    "动物_2:070"
+    "动物_2:070",
+    "动物_2:144"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Await user decision on two independent scanned articles folded into neighboring entries. Read neighboring batch decisions; continue unaffected batches.",
+  "changed_files": [
+    "assets/restored/动物_2/067-p125-b043-01.svg",
+    "assets/restored/动物_2/068-p127-b043-04.svg",
+    "assets/restored/动物_2/068-p128-b043-05.svg",
+    "assets/restored/动物_2/068-p129-b043-06.svg",
+    "assets/restored/动物_2/069-p130-b043-07.svg",
+    "assets/restored/动物_2/069-p130-b043-08.svg",
+    "assets/restored/动物_2/070-p131-b043-09.svg",
+    "assets/restored/动物_2/143-p126-b043-02.svg",
+    "assets/restored/动物_2/143-p126-b043-03.svg",
+    "assets/restored/动物_2/144-p132-b043-10.svg",
+    "assets/restored/动物_2/144-p133-b043-11.svg",
+    "review/coverage/动物_2.json",
+    "review/evidence/pilot/C6-B043-footers.svg",
+    "review/records/article-C6-B043-动物_2-066-c7eb2cc9b2.json",
+    "review/records/article-C6-B043-动物_2-067-4ce900ae74.json",
+    "review/records/article-C6-B043-动物_2-068-5b05d9a8ee.json",
+    "review/records/article-C6-B043-动物_2-069-c7e49f9de4.json",
+    "review/records/article-C6-B043-动物_2-070-8fb391d58a.json",
+    "review/records/article-C6-B043-动物_2-143-bbb1985beb.json",
+    "review/records/article-C6-B043-动物_2-144-1b40cc3a02.json",
+    "review/records/mapping-C6-B043.json",
+    "review/whole-pages/动物_2-0124.json",
+    "review/whole-pages/动物_2-0125.json",
+    "review/whole-pages/动物_2-0126.json",
+    "review/whole-pages/动物_2-0127.json",
+    "review/whole-pages/动物_2-0128.json",
+    "review/whole-pages/动物_2-0129.json",
+    "review/whole-pages/动物_2-0130.json",
+    "review/whole-pages/动物_2-0131.json",
+    "review/whole-pages/动物_2-0132.json",
+    "review/whole-pages/动物_2-0133.json",
+    "review/whole-pages/动物_2-0134.json",
+    "source/articles/动物_2/066.json",
+    "source/articles/动物_2/067.json",
+    "source/articles/动物_2/068.json",
+    "source/articles/动物_2/069.json",
+    "source/articles/动物_2/070.json",
+    "source/articles/动物_2/143.json",
+    "source/articles/动物_2/144.json",
+    "source/context/illus.json",
+    "source/volumes/动物_2.json"
+  ],
+  "next_action": "Resume C6-B048, Animals II article 091 at PDF 161.",
   "observations": [
-    "Original scans show a separate heading on PDF 125 (printed 111) for 鸡蛋的两头为什么一头大一头小？ and a separate heading on PDF 132 (printed 118) for 如何辨认小鸡雌雄？. No new IDs or source changes were made in this batch.",
-    "Two legacy suggestions, 医学_2:057 and 物理_2:074, currently address printed page 113 and name the old combined heading. Editorial review of their intended destination is pending any split."
-  ]
+    "User approved both source-boundary splits; restored IDs 143 and 144 in printed order without renumbering. Original scan pages 123–134 reviewed; 134 contains only 071.",
+    "Existing cross-volume page-113 suggestions from 医学_2:057 and 物理_2:074 are retained; their intended destination after the split remains a separate link-review question."
+  ],
+  "sealed_articles": {
+    "动物_2:066": "article-C6-B043-动物_2-066-c7eb2cc9b2",
+    "动物_2:067": "article-C6-B043-动物_2-067-4ce900ae74",
+    "动物_2:143": "article-C6-B043-动物_2-143-bbb1985beb",
+    "动物_2:068": "article-C6-B043-动物_2-068-5b05d9a8ee",
+    "动物_2:069": "article-C6-B043-动物_2-069-c7e49f9de4",
+    "动物_2:070": "article-C6-B043-动物_2-070-8fb391d58a",
+    "动物_2:144": "article-C6-B043-动物_2-144-1b40cc3a02"
+  },
+  "record_ids": [
+    "mapping-C6-B043",
+    "article-C6-B043-动物_2-066-c7eb2cc9b2",
+    "article-C6-B043-动物_2-067-4ce900ae74",
+    "article-C6-B043-动物_2-143-bbb1985beb",
+    "article-C6-B043-动物_2-068-5b05d9a8ee",
+    "article-C6-B043-动物_2-069-c7e49f9de4",
+    "article-C6-B043-动物_2-070-8fb391d58a",
+    "article-C6-B043-动物_2-144-1b40cc3a02"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_2:066": "fb6daed1f883c3baf9fbf7eb1cf27533fa1e4ed7b0c5ba5fa4d1d20831b25f6f",
+    "动物_2:067": "729822246bd57a9c7852f617523e01a64ce0a4b7b52598e04da53317905352f3",
+    "动物_2:143": "6ddc4a5856873be9bf4c14c1b23e9b6b06555f046de65814fc6a42ec126adee5",
+    "动物_2:068": "f53804aeb685e2c298a20746bf9365a85367a493fc5182db6c10020f1c5c432c",
+    "动物_2:069": "5bd2e6fc14f548bc4e6f55d318b0f03b669ccced1e8d934bc48c33e57cf912fd",
+    "动物_2:070": "b0095b4391d46c6e961d14b18ceee339ae8a2b1efe6f86674c4a822b8a6da298",
+    "动物_2:144": "5503fb1d10836286261a87a0332814ddf84a0c77b773668dc4a72263dffb47b6"
+  },
+  "reviewed_pdf_pages": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "finished_at": "2026-12-16T05:25:32.184084+00:00",
+  "updated_at": "2026-12-16T05:25:32.184084+00:00"
 }

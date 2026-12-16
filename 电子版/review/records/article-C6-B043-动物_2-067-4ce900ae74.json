@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B043-动物_2-067-4ce900ae74",
+  "kind": "article_transcription",
+  "article_id": "动物_2:067",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "4ce900ae74c5fdaf6fca846d6b9b86d3a85c9bddc92eae65e95c19b92002ddaf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:25:32.184084+00:00",
+  "method": "Compared original scans for headings, credits, text, values, illustrations, omissions, and adjacent article boundaries. Source-faithful archival transcription.",
+  "pdf_pages": [
+    124,
+    125
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "母鸡生蛋后，为什么会咯咯地吗？",
+      "after": "母鸡生蛋后，为什么会咯咯地叫？",
+      "why": "Checked printed heading or closing author credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "113",
+      "after": "111",
+      "why": "Matched the article ending to the scanned page."
+    },
+    {
+      "target": "article_boundaries",
+      "before": "动物_2:067",
+      "after": "动物_2:067, 动物_2:143",
+      "why": "Separate heading in the original scan; retain old ID and move only the identified second article."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/067-p125-b043-01.svg",
+      "why": "Restored original figure and integral labels from the source scan."
+    },
+    {
+      "target": "p004",
+      "before": "由于母鸡生一个蛋要消耗不少体力，所以等到生好蛋经过一定时间的休息，它才离开窝。这时候，它的精神呈兴奋状态，因此就咯咯地叫个不停。",
+      "after": "由于母鸡生一个蛋要消耗不少体力，所以等到生好蛋，经过一定时间的休息，它才离开窝。这时候，它的精神呈兴奋状态，因此就咯咯地叫个不停。",
+      "why": "Compared the original text and paragraph boundary against the scan."
+    },
+    {
+      "target": "p005",
+      "before": "母鸡的叫声还有个作用是引诱异性。如果你到过养鸡场，常常可以发现公鸡等在蛋窝的旁边，当母鸡离开蛋窝引颈高唱的时候，它就会上去配种。根据多次研究，这个时候配种，厲日生的鸡蛋最容易受精，也就是说容易孵出小鸡来。",
+      "after": "母鸡的叫声还有个作用是引诱异性。如果你到过养鸡场，常常可以发现公鸡等在蛋窝的旁边，当母鸡离开蛋窝引颈高唱的时候，它就会上去配种。根据多次研究，这个时候配种，隔日生的鸡蛋最容易受精，也就是说容易孵出小鸡来。",
+      "why": "Compared the original text and paragraph boundary against the scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Printed page 110; original scan shows 动物_2:066 then 动物_2:067."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Printed page 111; original scan shows 动物_2:067 then 动物_2:143."
+    }
+  ],
+  "images": []
+}

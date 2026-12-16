@@ -9,14 +9,14 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,834 sources, 242 verified articles, 450 mappings with visual
-evidence, 409 pages covered by known verified articles and 382 pages meeting
+totals are 1,836 sources, 249 verified articles, 459 mappings with visual
+evidence, 421 pages covered by known verified articles and 394 pages meeting
 the whole-page completeness rule.
 
 **Exact next action** — resume C6-B048. Compare 动物_2:091 against the original scans starting on PDF 161.
 Generated reader files on disk still need build/export/smoke.
 
-**Held: C6-B043.** Two scanned headings may be restored as distinct article IDs, pending the requested decision. The existing IDs and manifest are unchanged. PDF 134 whole-page completeness stays pending.
+C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
 
 ## Chunk tracker
 
@@ -29,7 +29,7 @@ Generated reader files on disk still need build/export/smoke.
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | C6-B001 through C6-B042 and C6-B044 through C6-B047 done; C6-B043 held. Animals II 076–090 verified and 17 original illustrations restored. PDF 135–160 complete; PDF 161 remains partial until 091. | Resume C6-B048. |
+| C6 | in_progress | C6-B001 through C6-B047 done. Animals II 076–090 verified and 17 original illustrations restored. PDF 135–160 complete; PDF 161 remains partial until 091. | Resume C6-B048. |
 | C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
 
 ## Volume queue
@@ -41,7 +41,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | Volume | Articles in current output | Status | Batch checkpoint |
 | --- | ---: | --- | --- |
 | 动物_1 | 144 | in_progress | Body scan review complete: articles 001–144 and PDF 15–262 verified. PDF 1–14 front-matter disposition remains pending. |
-| 动物_2 | 142 | in_progress | Animals II 076–090 verified and 17 original illustrations restored. PDF 135–160 complete; PDF 161 remains partial until 091. |
+| 动物_2 | 144 | in_progress | Animals II 076–090 verified and 17 original illustrations restored. PDF 135–160 complete; PDF 161 remains partial until 091. |
 | 化学_1 | 136 | in_progress | P02/P06: 001, 136, 002, 003 verified; F002 resolved. |
 | 化学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
 | 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
@@ -74,6 +74,8 @@ Exact next action:
 ```
 
 ## Checkpoint history
+
+- C6-B043, December 15, 2026 (Pacific): Restored 动物_2:143 (鸡蛋的两头为什么一头大一头小？, PDF 125–127) and 动物_2:144 (如何辨认小鸡雌雄？, PDF 132–133); existing IDs were preserved. Finished related scan checks, restored diagrams, and recorded coverage through the PDF 134 boundary. Review validation and in-memory reader generation passed; generated reader files are unchanged. Resume C6-B048.
 
 - 2026-12-15, completed C6-B045 through C6-B047 in parallel.
   Animals II 076–090 verified and 17 original illustrations restored. PDF 135–160 complete; PDF 161 remains partial until 091. Review validation and in-memory reader generation
