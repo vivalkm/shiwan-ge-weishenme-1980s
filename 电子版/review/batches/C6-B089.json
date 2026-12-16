@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B089",
-  "status": "pending",
+  "status": "blocked",
   "volume_id": "化学_2",
   "article_ids": [
     "化学_2:016",
@@ -33,9 +33,10 @@
     "化学_2:020": "ce54ee2a411791992ef6e9b14f8f619ae0a62e114b2e767c0f2fd3dd13bb0a64"
   },
   "created_at": "2026-12-16T06:19:30.529392+00:00",
-  "completed": [],
+  "completed": [
+    "化学_2:016"
+  ],
   "remaining": [
-    "化学_2:016",
     "化学_2:017",
     "化学_2:018",
     "化学_2:019",
@@ -43,6 +44,59 @@
   ],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 化学_2:016 against the original scans starting on PDF 46."
+  "changed_files": [
+    "assets/restored/化学_2/016-p047-ocr-01.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B089-footers.svg",
+    "review/records/article-C6-B089-化学_2-016-80ad3368c0.json",
+    "review/records/mapping-C6-B089.json",
+    "review/whole-pages/化学_2-0047.json",
+    "review/whole-pages/化学_2-0048.json",
+    "review/whole-pages/化学_2-0049.json",
+    "review/whole-pages/化学_2-0050.json",
+    "review/whole-pages/化学_2-0051.json",
+    "review/whole-pages/化学_2-0052.json",
+    "review/whole-pages/化学_2-0053.json",
+    "review/whole-pages/化学_2-0054.json",
+    "review/whole-pages/化学_2-0055.json",
+    "review/whole-pages/化学_2-0056.json",
+    "source/articles/化学_2/016.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B090.",
+  "sealed_articles": {
+    "化学_2:016": "article-C6-B089-化学_2-016-80ad3368c0"
+  },
+  "record_ids": [
+    "mapping-C6-B089",
+    "article-C6-B089-化学_2-016-80ad3368c0"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:016": "da2d906f3a11a1d9f80da8972a47f2b201adb1a91e22ae1a82b174abe6673fb0",
+    "化学_2:017": "172580a3a1270febc2c3c7a9a714a5c35cd572708ccc15c060471854bef5b8ce",
+    "化学_2:018": "747915eb6eb51a161d1901db5999eaa72d9458b1fd06f8e817d86285bdcf7582",
+    "化学_2:019": "322f9604a4fbf6cea8510cc712dd46bb46600ec154d0a36ec816b8007304dcde",
+    "化学_2:020": "ce54ee2a411791992ef6e9b14f8f619ae0a62e114b2e767c0f2fd3dd13bb0a64"
+  },
+  "reviewed_pdf_pages": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "finished_at": "2026-12-16T06:23:31.559189+00:00",
+  "updated_at": "2026-12-16T06:23:31.559189+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "017–020: legacy high-risk processes or quantified settings remain unchanged and unverified. PDF57 starts 021 exclusively; the held legacy 020 still has the old additional candidate association.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
 }

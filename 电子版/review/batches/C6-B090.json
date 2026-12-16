@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "C6-B090",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:021",
+    "化学_2:022",
+    "化学_2:023",
+    "化学_2:024",
+    "化学_2:025"
+  ],
+  "pdf_pages": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:021": "dc8cdaff83c203955eb0345a6fa413ef067a5507a51f7f60d4f2abf26daa0f62",
+    "化学_2:022": "36e90c42d32d11d1352a7b4a9beb449e7f118a10893d8f482de2a19215f7f36c",
+    "化学_2:023": "b5e97ef5739ab51b7a0b2d871138d969f15fb17d85f6741e8f2057f33458ddea",
+    "化学_2:024": "aeba82c3ccd1ca41eb9b2627dc108e0a0cd1d30b7e7a91eedb315ff6ecde40b6",
+    "化学_2:025": "90bba64e6c3f13db68cc1a01c5f8990f5e5d7c257f2c0015f00fc28f9b39e5ff"
+  },
+  "created_at": "2026-12-16T06:23:31.559189+00:00",
+  "completed": [
+    "化学_2:023",
+    "化学_2:025"
+  ],
+  "remaining": [
+    "化学_2:021",
+    "化学_2:022",
+    "化学_2:024"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_2/025-p066-ocr-02.svg",
+    "review/coverage/化学_2.json",
+    "review/evidence/pilot/C6-B090-footers.svg",
+    "review/records/article-C6-B090-化学_2-023-07efa109a8.json",
+    "review/records/article-C6-B090-化学_2-025-22fffa1b0c.json",
+    "review/records/mapping-C6-B090.json",
+    "review/whole-pages/化学_2-0058.json",
+    "review/whole-pages/化学_2-0059.json",
+    "review/whole-pages/化学_2-0060.json",
+    "review/whole-pages/化学_2-0061.json",
+    "review/whole-pages/化学_2-0062.json",
+    "review/whole-pages/化学_2-0063.json",
+    "review/whole-pages/化学_2-0064.json",
+    "review/whole-pages/化学_2-0065.json",
+    "review/whole-pages/化学_2-0067.json",
+    "source/articles/化学_2/023.json",
+    "source/articles/化学_2/025.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B091.",
+  "sealed_articles": {
+    "化学_2:023": "article-C6-B090-化学_2-023-07efa109a8",
+    "化学_2:025": "article-C6-B090-化学_2-025-22fffa1b0c"
+  },
+  "record_ids": [
+    "mapping-C6-B090",
+    "article-C6-B090-化学_2-023-07efa109a8",
+    "article-C6-B090-化学_2-025-22fffa1b0c"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_2:021": "dc8cdaff83c203955eb0345a6fa413ef067a5507a51f7f60d4f2abf26daa0f62",
+    "化学_2:022": "36e90c42d32d11d1352a7b4a9beb449e7f118a10893d8f482de2a19215f7f36c",
+    "化学_2:023": "5a3d11ce719f5e7ca142ae5e441a106a0fd638a9e3ee4666407b542b78f77581",
+    "化学_2:024": "aeba82c3ccd1ca41eb9b2627dc108e0a0cd1d30b7e7a91eedb315ff6ecde40b6",
+    "化学_2:025": "24adacea2b20dd4298af66d38e1dbdfe3d78b1c496472b34ac7dcbda2e2c0850"
+  },
+  "reviewed_pdf_pages": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "finished_at": "2026-12-16T06:23:31.559189+00:00",
+  "updated_at": "2026-12-16T06:23:31.559189+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "021,022,024: held hazardous process or historical solvent handling. PDF66 starts 025 exclusively, but held 024 keeps its legacy candidate association.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}
