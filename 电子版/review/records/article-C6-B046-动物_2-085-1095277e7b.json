@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B046-动物_2-085-1095277e7b",
+  "kind": "article_transcription",
+  "article_id": "动物_2:085",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "1095277e7bc464f0037d5873524b57cae301d914a67fa92cecb7dadb8acc6d81",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "曹咏清",
+      "after": "盛和林",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p002",
+      "before": "原来牛和羊胃与众不同，一般动物只有一个胃室，而它们却有四个室，就是瘤胃（第一室）、蜂巢胃（第二室）、重瓣胃（第三室）和皱胃（第四室）。",
+      "after": "原来牛和羊的胃与众不同，一般动物只有一个胃室，而它们却有四个室，就是瘤胃（第一室）、蜂巢胃（第二室）、重瓣胃（第三室）和皱胃（第四室）。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/动物_2/085-p152-5.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "瘤胃是四个中最大的一个，其他三个加起来也不到它的一半。瘤胃前面与食管相连，前下方又与第二室相通，因为第二室的内面全是六角形的小方格子，很象蜂窝的形状，动物学家称它为蜂巢胃。蜂巢胃与椭圆形的重瓣胃相通。重瓣胃内有很多大大小小的皱褶，它一端又与梨形的皱胃相连。皱胃上有分泌消化液腺体。",
+      "after": "瘤胃是四个中最大的一个，其他三个加起来也不到它的一半。瘤胃前面与食管相连，前下方又与第二室相通，因为第二室的内面全是六角形的小方格子，很象蜂窝的形状，动物学家称它为蜂巢胃。蜂巢胃与椭圆形的重瓣胃相通。重瓣胃内有很多大大小小的皱褶，它的一端又与梨形的皱胃相连。皱胃上有分泌消化液的腺体。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/动物_2/085-p152-6.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Printed page 137; original scan shows 动物_2:084 then 动物_2:085."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Printed page 138; original scan shows 动物_2:085."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed page 139; original scan shows 动物_2:085 then 动物_2:086."
+    }
+  ],
+  "images": []
+}

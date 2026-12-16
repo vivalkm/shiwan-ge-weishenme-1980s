@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B045-动物_2-079-e684a79608",
+  "kind": "article_transcription",
+  "article_id": "动物_2:079",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "e684a79608b15ecef579a2f8f08ce76fd12572757c0a43ca4a8cacad0a4f270e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "狗的嗅觉为什么特别灵嫩？",
+      "after": "狗的嗅觉为什么特别灵敏？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "曹味清",
+      "after": "刘浦山",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/动物_2/079-p144-4.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Printed page 130; original scan shows 动物_2:078 then 动物_2:079."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Printed page 131; original scan shows 动物_2:079 then 动物_2:080."
+    }
+  ],
+  "images": []
+}

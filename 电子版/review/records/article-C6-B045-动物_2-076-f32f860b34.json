@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B045-动物_2-076-f32f860b34",
+  "kind": "article_transcription",
+  "article_id": "动物_2:076",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "f32f860b34fb23fb6cc4cbc3bdd0d3fb9c460f924640b0e92053b8fdbeab74f4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "猫的眼睛为什么会一日三交？",
+      "after": "猫的眼睛为什么会一日三变？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "方惠泰",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p002",
+      "before": "我国民间有一个关于猫眼一日三变的谚语：“寅卯申酉如枣核，辰巳午未如一线，子丑戌亥如满月。”这句话，非常形象地描述了猫眼的变化。不过，因不同地区日照长短不一，同时四季气候是在变化的，所以，眼睛变化时间是有差别。",
+      "after": "我国民间有一个关于猫眼一日三变的谚语：“寅卯申酉如枣核，辰巳午未如一线，子丑戌亥如满月。”这句话，非常形象地描述了猫眼的变化。不过，因不同地区日照长短不一，同时四季气候是在变化的，所以，眼睛变化的时间是有差别的。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/动物_2/076-p141-1.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p003",
+      "before": "仔细研究它眼球的构造，道理就知道啦。",
+      "after": "猫的眼睛，为什么会一日三变？我们只要仔细研究它眼球的构造，道理就知道啦。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Printed page 126; original scan shows 动物_2:075 then 动物_2:076."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Printed page 127; original scan shows 动物_2:076 then 动物_2:077."
+    }
+  ],
+  "images": []
+}

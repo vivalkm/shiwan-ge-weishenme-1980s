@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B045-动物_2-080-38c9fd6f0c",
+  "kind": "article_transcription",
+  "article_id": "动物_2:080",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "38c9fd6f0c898d494853e850038f39f3671e7e1649b3cd7966035c619fb503e0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    145,
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "夏天狗的舌头为什么常常要伸出来⋯？",
+      "after": "夏天狗的舌头为什么常常要伸出来？",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "author",
+      "before": "刘浦山",
+      "after": "汪松",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/动物_2/080-p146-5.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Printed page 131; original scan shows 动物_2:079 then 动物_2:080."
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Printed page 132; original scan shows 动物_2:080 then 动物_2:081."
+    }
+  ],
+  "images": []
+}

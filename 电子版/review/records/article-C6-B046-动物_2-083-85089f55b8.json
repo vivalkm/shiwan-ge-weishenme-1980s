@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B046-动物_2-083-85089f55b8",
+  "kind": "article_transcription",
+  "article_id": "动物_2:083",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "85089f55b84242a7d6dfbafa3b20ec41dc74aeb09713773b8d394df5048db3be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    149,
+    150
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶茂蜀",
+      "after": "唐宗堃",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "我们人如果饮食不正常或乱吃乱饮，常常会得胃病。牛和羊如果一下子吃了很多容易发酵的饲料，如将要开花红花苜蓿、幼嫩豆类茎叶、酒糟和堆放不当的青草等，也同样会得胃病。气胀病（也叫膨胀病）就是牛和羊得的一种胃病。",
+      "after": "我们人如果饮食不正常或乱吃乱饮，常常会得胃病。牛和羊如果一下子吃了很多容易发酵的饲料，如将要开花的红花苜蓿、幼嫩豆类茎叶、酒糟和堆放不当的青草等，也同样会得胃病。气胀病（也叫臌胀病）就是牛和羊得的一种胃病。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/083-p150-2.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    },
+    {
+      "target": "p004",
+      "before": "为了防止牛、羊发生气胀病，在快要到春天时，饲料应该逐步减少干草，而增加些青草，使牛、羊的胃慢慢地适应起来。春天放牧时，也应适当地控制牛、羊的食量，不要一次吃下过多青草。早上露水未干以前，最好不要放牧，这样就不容易得气胀病了。",
+      "after": "为了防止牛、羊发生气胀病，在快要到春天时，饲料应该逐步减少干草，而增加些青草，使牛、羊的胃慢慢地适应起来。春天放牧时，也应适当地控制牛、羊的食量，不要一次吃下过多的青草。早上露水未干以前，最好不要放牧，这样就不容易得气胀病了。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed page 135; original scan shows 动物_2:082 then 动物_2:083."
+    },
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Printed page 136; original scan shows 动物_2:083 then 动物_2:084."
+    }
+  ],
+  "images": []
+}

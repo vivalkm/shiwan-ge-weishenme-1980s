@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B047-动物_2-087-b2141764ad",
+  "kind": "article_transcription",
+  "article_id": "动物_2:087",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "b2141764ad5a0311554a851b0944714c511097c4ec19ca8ad03cc180384539c3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T04:54:54.978Z",
+  "method": "title_author: Original heading and credit checked.\nbody: Paragraphs and continuation compared against all original scan pages.\nformulas_tables: Quantities and printed symbols checked where present.\nfigures_captions: Original figures/labels inspected; replacement crops link to exact scan space.\nomissions_duplicates: Checked wraparound prose and adjoining page turns.\narticle_boundaries: Confirmed boundaries against neighboring headings and end credits.",
+  "pdf_pages": [
+    155,
+    156
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陈孟",
+      "after": "唐宗堃",
+      "why": "Checked printed heading or closing credit."
+    },
+    {
+      "target": "p001",
+      "before": "从水牛名字听来，就可以知道它是喜欢水。夏天它常常喜欢把身体浸在水里。这是为什么呢？",
+      "after": "从水牛的名字听来，就可以知道它是喜欢水的。夏天它常常喜欢把身体浸在水里。这是为什么呢？",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "原来，水牛的祖先是生活在亚热带和热带的，这些地带的气温很高，夏天的温度可以到39°C左右。而水牛皮又很厚，汗腺不发达，不大会出汗，所以不能利用出汗来维持正常的体温。把身体浸在水里，就可以散发热量，以维持正常的体温。水牛祖先这种特性和水牛的生理组织，形成了水牛喜欢水习惯，所以每当夏秋气温超过30°C时，特别是经这一段时间耕田以后，它的体温上升，感到闷热难当，就喜欢把身体浸到水里去。",
+      "after": "原来，水牛的祖先是生活在亚热带和热带的，这些地带的气温很高，夏天的温度可以到39°C左右。而水牛的皮又很厚，汗腺不发达，不大会出汗，所以不能利用出汗来维持正常的体温。把身体浸在水里，就可以散发热量，以维持正常的体温。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "p0023",
+      "before": "",
+      "after": "水牛祖先的这种特性和水牛的生理组织，形成了水牛喜欢水的习惯，所以每当夏秋气温超过30°C时，特别是经过一段时间耕田以后，它的体温上升，感到闷热难当，就喜欢把身体浸到水里去。",
+      "why": "Compared original scan and corrected OCR or restored paragraph boundaries."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/动物_2/087-p156-2.svg",
+      "why": "Restored original scan illustration, retaining printed labels within the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed page 141; original scan shows 动物_2:086 then 动物_2:087."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed page 142; original scan shows 动物_2:087 then 动物_2:088."
+    }
+  ],
+  "images": []
+}
