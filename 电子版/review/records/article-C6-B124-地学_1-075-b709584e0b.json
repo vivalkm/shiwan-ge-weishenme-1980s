@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B124-地学_1-075-b709584e0b",
+  "kind": "article_transcription",
+  "article_id": "地学_1:075",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "b709584e0b4c44615e08735372dbcecf23b3d2da3aef3cf5222838c85b0e0cd7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:49:34.701651+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    191,
+    192,
+    193
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘兴诗",
+      "after": "刘光鼎",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "181",
+      "after": "180",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "但是，岛弧和海沟究竟是怎样形成的呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig021",
+      "before": "",
+      "after": "assets/restored/地学_1/075-p193-ocr-21.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "半个世纪以前，奥地利学者魏格纳在研究地壳运动时就已经注意到太平洋西部的岛弧，并将它称为东亚花彩列岛。魏格纳认识到规模宏大的岛弧是与整个太平洋构造密切相关的。但是，直到二十世纪七十年代初期，地球科学才对岛弧和海沟的形成作出合理的解释。这是由于海洋地质和地球物理工作的开展，提供出大量资料，使地质科学能作出进一步总结并继承和发展了前人的科学的成果。",
+      "after": "半个世纪以前，奥地利学者魏格纳在研究地壳运动时就已经注意到太平洋西部的岛弧，并将它称为东亚花彩岛。魏格纳认识到规模宏大的岛弧是与整个太平洋构造密切相关的。但是，直到二十世纪七十年代初期，地球科学才对岛弧和海沟的形成作出合理的解释。这是由于海洋地质和地球物理工作的开展，提供出大量资料，使地质科学能作出进一步总结并继承和发展了前人的科学的成果。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Printed page 178; original scan shows 地学_1:074 then 地学_1:075."
+    },
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed page 179; original scan shows 地学_1:075."
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed page 180; original scan shows 地学_1:075."
+    }
+  ],
+  "images": []
+}

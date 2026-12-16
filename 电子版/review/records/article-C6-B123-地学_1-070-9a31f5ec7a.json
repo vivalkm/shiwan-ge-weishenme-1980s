@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B123-地学_1-070-9a31f5ec7a",
+  "kind": "article_transcription",
+  "article_id": "地学_1:070",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "9a31f5ec7ac8b017d5701c7245f84d468ec31a189681d68b6044d36b8bbdce3f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:49:34.701651+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    180,
+    181,
+    182,
+    183
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卫杰文",
+      "after": "石工",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p005",
+      "before": "冰川消融，整个海洋水量增加，海面升高，大陆边缘的低凹部分被淹没，这时剩下的那些高地、山峰也就成了岛屿。现在人们还发现，大陆由于受到张力的作用，可以产生一些很深很大的裂缝，来自地下深处的物质挤了进来，将裂缝逐渐撑开，形成新的海底，那些分裂出去的大陆的碎块，便成了远离大陆的岛屿。据研究，世界第一大岛格陵兰，就是这样从欧洲大陆分裂出去的。",
+      "after": "冰川消融，整个海洋水量增加，海面升高，大陆边缘的低凹部分被淹没，这时剩下的那些高地、山峰也就成了岛屿。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "现在人们还发现，大陆由于受到张力的作用，可以产生一些很深很大的裂缝，来自地下深处的物质挤了进来，将裂缝逐渐撑开，形成新的海底，那些分裂出去的大陆的碎块，便成了远离大陆的岛屿。据研究，世界第一大岛格陵兰，就是这样从欧洲大陆分裂出去的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig014",
+      "before": "",
+      "after": "assets/restored/地学_1/070-p182-ocr-14.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Printed page 167; original scan shows 地学_1:069 then 地学_1:070."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Printed page 168; original scan shows 地学_1:070."
+    },
+    {
+      "pdf_page": 182,
+      "view": "full_page",
+      "note": "Printed page 169; original scan shows 地学_1:070."
+    },
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed page 170; original scan shows 地学_1:070 then 地学_1:071."
+    }
+  ],
+  "images": []
+}

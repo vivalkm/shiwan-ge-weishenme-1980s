@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B122-地学_1-062-88d8dc9d54",
+  "kind": "article_transcription",
+  "article_id": "地学_1:062",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "88d8dc9d54293aa984ed1ffebff352f36c0524bdedf2c51d6bbee0a52a21ff7c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:49:34.701651+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    164,
+    165
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "浅海的底为什么总是比较平坦？",
+      "after": "浅海的底为什么总是比较平坦的？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "肖建亨",
+      "after": "石工",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "153",
+      "after": "152",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "浅海的底为什么总是比较平坦的呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/地学_1/062-p165-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Printed page 151; original scan shows 地学_1:061 then 地学_1:062."
+    },
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Printed page 152; original scan shows 地学_1:062."
+    }
+  ],
+  "images": []
+}
