@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B068-化学_1-050-3643039624",
+  "kind": "article_transcription",
+  "article_id": "化学_1:050",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "36430396245d31e873621af23fecdf72387cc35c46d13aecca62cb5a43336973",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:58:54.477523+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "杨谋",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "用铁矿石炼铁，主要是把铁的化合物还原成生铁。但是，铁矿石中还含有许多硫、硅等杂质，如果不除去，就会影响钢铁质量。怎样除去呢？最简单办法是把铁矿石烧熔成铁水的时候，找一种物品能够和这些杂质结合起来。人们找的就是石灰石。",
+      "after": "用铁矿石炼铁，主要是把铁的化合物还原成生铁。但是，铁矿石中还含有许多硫、硅等杂质，如果不除去，就会影响钢铁的质量。怎样除去呢？最简单办法是把铁矿石烧熔成铁水的时候，找一种物品能够和这些杂质结合起来。人们找的就是石灰石。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/化学_1/050-p120-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002",
+      "before": "石灰石在高温的时候，分解成石灰和二氧化碳，石灰和矿石中的硫和硅等杂质结合成硫化钙和硅酸钙等。当高炉中金花飞溅、铁水奔流时候，这些烧结的杂质浮在铁水上面，因此很容易分离开来，使铁水变得纯净，人们给这些烧结物取了一个名字，叫做“炉渣”。",
+      "after": "石灰石在高温的时候，分解成石灰和二氧化碳，石灰和矿石中的硫和硅等杂质结合成硫化钙和硅酸钙等。当高炉中金花飞溅、铁水奔流的时候，这些烧结的杂质浮在铁水上面，因此很容易分离开来，使铁水变得纯净，人们给这些烧结物取了一个名字，叫做“炉渣”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig004",
+      "before": "",
+      "after": "assets/restored/化学_1/050-p120-ocr-04.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p004",
+      "before": "但是，在生铁中，还是含有较多量的磷、硫、硅的化合物，因此在炼钢的过程中，还得照样请石灰石再来帮一次忙。这些杂质有的直接氧化挥发，有的和石灰结合成了炉渣。不论是钢是铁，都少不了石灰石的帮助，才能使质量纯",
+      "after": "但是，在生铁中，还是含有较多量的磷、硫、硅的化合物，因此在炼钢的过程中，还得照样请石灰石再来帮一次忙。这些杂质有的直接氧化挥发，有的和石灰结合成了炉渣。不论是钢是铁，都少不了石灰石的帮助，才能使质量纯净。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed page 106; original scan shows 化学_1:049 then 化学_1:050."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed page 107; original scan shows 化学_1:050 then 化学_1:051."
+    }
+  ],
+  "images": []
+}

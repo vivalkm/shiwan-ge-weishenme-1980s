@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B069",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:054",
+    "化学_1:055",
+    "化学_1:056",
+    "化学_1:057",
+    "化学_1:058"
+  ],
+  "pdf_pages": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:054": "f91a1f0c9488f5cbcfc004bb060f3164b6c73a3a02be79b4cbfce4342283f0e1",
+    "化学_1:055": "ff413dffa6343f123f6409d0b61ebb5e87cb314b7ee2412c4efe8b76bb2738d7",
+    "化学_1:056": "bb55eb452b689ad23746532696f8475bb4ee0252806fb647450b367f64a32e60",
+    "化学_1:057": "4cba9133b78e17a390656f574933452047e062a9647adf54281736632f8512c2",
+    "化学_1:058": "83c995fdfb55d1c8f370c0467a3ab4dbb3b3029eedebed9f501132fe321f0290"
+  },
+  "created_at": "2026-12-16T05:58:54.477523+00:00",
+  "completed": [
+    "化学_1:054",
+    "化学_1:055",
+    "化学_1:056",
+    "化学_1:058"
+  ],
+  "remaining": [
+    "化学_1:057"
+  ],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/化学_1/054-p127-ocr-06.svg",
+    "assets/restored/化学_1/054-p128-ocr-07.svg",
+    "assets/restored/化学_1/055-p129-ocr-08.svg",
+    "assets/restored/化学_1/055-p130-ocr-09.svg",
+    "assets/restored/化学_1/058-p133-ocr-10.svg",
+    "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B069-footers.svg",
+    "review/records/article-C6-B069-化学_1-054-8942ada259.json",
+    "review/records/article-C6-B069-化学_1-055-b53f3a8862.json",
+    "review/records/article-C6-B069-化学_1-056-67f262365a.json",
+    "review/records/article-C6-B069-化学_1-058-0a27c17b40.json",
+    "review/records/mapping-C6-B069.json",
+    "review/whole-pages/化学_1-0127.json",
+    "review/whole-pages/化学_1-0128.json",
+    "review/whole-pages/化学_1-0129.json",
+    "review/whole-pages/化学_1-0130.json",
+    "review/whole-pages/化学_1-0131.json",
+    "review/whole-pages/化学_1-0132.json",
+    "review/whole-pages/化学_1-0133.json",
+    "review/whole-pages/化学_1-0134.json",
+    "source/articles/化学_1/054.json",
+    "source/articles/化学_1/055.json",
+    "source/articles/化学_1/056.json",
+    "source/articles/化学_1/058.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B070.",
+  "sealed_articles": {
+    "化学_1:054": "article-C6-B069-化学_1-054-8942ada259",
+    "化学_1:055": "article-C6-B069-化学_1-055-b53f3a8862",
+    "化学_1:056": "article-C6-B069-化学_1-056-67f262365a",
+    "化学_1:058": "article-C6-B069-化学_1-058-0a27c17b40"
+  },
+  "record_ids": [
+    "mapping-C6-B069",
+    "article-C6-B069-化学_1-054-8942ada259",
+    "article-C6-B069-化学_1-055-b53f3a8862",
+    "article-C6-B069-化学_1-056-67f262365a",
+    "article-C6-B069-化学_1-058-0a27c17b40"
+  ],
+  "checkpoint_article_sha256": {
+    "化学_1:054": "5a0104b3ab27edf3fd8dc06119c0163d5109c207ffe7a3762bc11e0a862b6e90",
+    "化学_1:055": "c7178490081842474adce25af5e9dffa1d69a299d483eaa34192690d35719de0",
+    "化学_1:056": "2bf4c18aa74ed1dad4bc703fb8e72a6817a80649f98d774191d81d53f2b3ca50",
+    "化学_1:057": "4cba9133b78e17a390656f574933452047e062a9647adf54281736632f8512c2",
+    "化学_1:058": "bb8c75d5a9d82a010a5a39a2b2fcc806b01bfa460daec7a1c0f3c662cc8093bb"
+  },
+  "reviewed_pdf_pages": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "finished_at": "2026-12-16T05:58:54.477523+00:00",
+  "updated_at": "2026-12-16T05:58:54.477523+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
+    "057: an operational historical lab trial remains unchanged and unsealed.",
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+  ]
+}

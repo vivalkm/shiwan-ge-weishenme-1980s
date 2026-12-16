@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B069-化学_1-055-b53f3a8862",
+  "kind": "article_transcription",
+  "article_id": "化学_1:055",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "b53f3a88624eedac13ed69c8845906bbb748767ccd2fa1c7aae0733e408bbd57",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:58:54.477523+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    129,
+    130
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "那么韧？而刀那么锋利？",
+      "after": "锅、勺、刀都是铁做的，为什么锅那么脆？勺那么韧？而刀那么锋利？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p003",
+      "before": "炒菜勺是用“熟铁”做的。它脾气与生铁大不相同——韧而不舱。人们常用大锤子来锻打，把它做成各种各样的东西，怪不得又叫做“锻铁”。",
+      "after": "炒菜勺是用“熟铁”做的。它的脾气与生铁大不相同——韧而不脆。人们常用大锤子来锻打，把它做成各种各样的东西，怪不得又叫做“锻铁”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "切菜的刀却不是用铁做的，而是用钢做成的。钢具有很好的韧性与延展性，可以锻锤、轧压、切削，变成各式各样机器、用具。",
+      "after": "切菜的刀却不是用铁做的，而是用钢做成的。钢具有很好的韧性与延展性，可以锻锤、轧压、切削，变成各式各样的机器、用具。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/化学_1/055-p129-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "含碳香菜1.7%以上0.2%以下生铁、熟铁、钢，看上去都差不多，为什么脾气差得那么远呢？",
+      "after": "生铁、熟铁、钢，看上去都差不多，为什么脾气差得那么远呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/化学_1/055-p130-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p007",
+      "before": "从高炉（又名鼓风炉、炼铁炉）里出来铁，是生铁；从反射炉里出来铁，是熟铁；从炼钢炉（平炉、转炉、电炉）里出来才是钢。",
+      "after": "从高炉（又名鼓风炉、炼铁炉）里出来的铁，是生铁；从反射炉里出来的铁，是熟铁；从炼钢炉（平炉、转炉、电炉）里出来的才是钢。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Printed page 115; original scan shows 化学_1:054 then 化学_1:055."
+    },
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Printed page 116; original scan shows 化学_1:055 then 化学_1:056."
+    }
+  ],
+  "images": []
+}
