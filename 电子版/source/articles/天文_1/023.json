@@ -4,31 +4,50 @@
   "volume_id": "天文_1",
   "legacy_n": 23,
   "title": "为什么地球是一个扁球？",
-  "author": "",
+  "author": "路明",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "你以为地球是一个滴溜滚圆的圆球吗？不是的。如果你站在人造卫星上看，就能发现地球是一个南北向较短的扁球，赤道的半径比两极间的半径大21.385公里。",
-      "pdf_pages": null
+      "pdf_pages": [
+        65
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "那么地球为什么是一个扁球呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        65
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "由于地球在绕着假设的地轴自转，地球上每一部分都在作圆周运动。不过有的地方（如两极附近）绕的圈子小，有的地方（如赤道附近）绕的圈子大。这和汽车在转弯时，乘客也都在沿圆周运动一样。经验告诉我们，汽车转弯时，乘客都具有向远离圆心方向倾倒的趋势，这种趋势是由于乘客受到惯性离心力所引起的。地球在自转的时候，地球上每一部分都受到惯性离心力的作用，因而也都具有一种离开地轴向外跑的趋势。",
-      "pdf_pages": null
+      "pdf_pages": [
+        65,
+        66
+      ]
+    },
+    {
+      "id": "fig006",
+      "kind": "illustration",
+      "text": "地轴、自转方向与赤道隆起的示意",
+      "pdf_pages": [
+        66
+      ],
+      "asset": "assets/restored/天文_1/023-p066-ocr-06.svg",
+      "asset_sha256": "fcd5c4f6a8d1e1c42e4ff86d892034f498c74b8db745c7bfd4f2cde5c9046ea4"
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "经验和理论都证明，地球上各部分所受惯性离心力的大小，与它离开地轴的距离成正比，也就是说，距离地轴愈远的地方，所受的惯性离心力愈大。赤道部分比两极部分距离地轴远得多，所以赤道部分所受到的惯性离心力也远远大于两极，这样，在地球形成的过程中，由于惯性离心力的差别，就使得它的两极扁而肚子大了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        66
+      ]
     }
   ],
   "source": {
@@ -66,8 +85,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B138-天文_1-023-2c911a5d54"
+    ]
   },
   "publication": {
     "cids": [

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B138-天文_1-023-2c911a5d54",
+  "kind": "article_transcription",
+  "article_id": "天文_1:023",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2c911a5d546b399d44ccf415b6378abf45d2c61b951b10d13b8507a694bd4036",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    65,
+    66
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "路明",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/天文_1/023-p066-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Printed page 51; original scan shows 天文_1:022 then 天文_1:023."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed page 52; original scan shows 天文_1:023 then 天文_1:024."
+    }
+  ],
+  "images": []
+}

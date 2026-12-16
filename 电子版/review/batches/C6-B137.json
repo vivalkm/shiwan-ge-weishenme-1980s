@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B137",
-  "status": "pending",
+  "status": "done",
   "volume_id": "天文_1",
   "article_ids": [
     "天文_1:016",
@@ -34,16 +34,92 @@
     "天文_1:020": "8be666bf8c1c2d269ec43f43848864498d1696edec5ff03050be202a05a34b64"
   },
   "created_at": "2026-12-16T07:00:19.130390+00:00",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "天文_1:016",
     "天文_1:017",
     "天文_1:018",
     "天文_1:019",
     "天文_1:020"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 天文_1:016 against the original scans starting on PDF 48."
+  "changed_files": [
+    "assets/restored/天文_1/016-p049-ocr-07.svg",
+    "assets/restored/天文_1/016-p049-ocr-08.svg",
+    "assets/restored/天文_1/018-p053-ocr-09.svg",
+    "assets/restored/天文_1/018-p054-ocr-10.svg",
+    "assets/restored/天文_1/019-p055-ocr-11.svg",
+    "assets/restored/天文_1/020-p057-ocr-12.svg",
+    "assets/restored/天文_1/020-p057-ocr-13.svg",
+    "review/coverage/天文_1.json",
+    "review/evidence/pilot/C6-B137-footers.svg",
+    "review/records/article-C6-B137-天文_1-016-2c71c44701.json",
+    "review/records/article-C6-B137-天文_1-017-030d290a76.json",
+    "review/records/article-C6-B137-天文_1-018-534214da1b.json",
+    "review/records/article-C6-B137-天文_1-019-ba9ce59365.json",
+    "review/records/article-C6-B137-天文_1-020-7e102a3559.json",
+    "review/records/mapping-C6-B137.json",
+    "review/whole-pages/天文_1-0049.json",
+    "review/whole-pages/天文_1-0050.json",
+    "review/whole-pages/天文_1-0051.json",
+    "review/whole-pages/天文_1-0052.json",
+    "review/whole-pages/天文_1-0053.json",
+    "review/whole-pages/天文_1-0054.json",
+    "review/whole-pages/天文_1-0055.json",
+    "review/whole-pages/天文_1-0056.json",
+    "review/whole-pages/天文_1-0057.json",
+    "review/whole-pages/天文_1-0058.json",
+    "review/whole-pages/天文_1-0059.json",
+    "review/whole-pages/天文_1-0060.json",
+    "source/articles/天文_1/016.json",
+    "source/articles/天文_1/017.json",
+    "source/articles/天文_1/018.json",
+    "source/articles/天文_1/019.json",
+    "source/articles/天文_1/020.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B138.",
+  "sealed_articles": {
+    "天文_1:016": "article-C6-B137-天文_1-016-2c71c44701",
+    "天文_1:017": "article-C6-B137-天文_1-017-030d290a76",
+    "天文_1:018": "article-C6-B137-天文_1-018-534214da1b",
+    "天文_1:019": "article-C6-B137-天文_1-019-ba9ce59365",
+    "天文_1:020": "article-C6-B137-天文_1-020-7e102a3559"
+  },
+  "record_ids": [
+    "mapping-C6-B137",
+    "article-C6-B137-天文_1-016-2c71c44701",
+    "article-C6-B137-天文_1-017-030d290a76",
+    "article-C6-B137-天文_1-018-534214da1b",
+    "article-C6-B137-天文_1-019-ba9ce59365",
+    "article-C6-B137-天文_1-020-7e102a3559"
+  ],
+  "checkpoint_article_sha256": {
+    "天文_1:016": "3720074996bd68022315da0b05a9393aa1bfbe539a67c7d393aac7c5c48082ff",
+    "天文_1:017": "20f82aacd366bf24aed3ab7a0892b691cbff8e1d249007d198d6170fbb1f8a5c",
+    "天文_1:018": "7e046be4b89db6b9f2db8c125cbd787019334e8fa4f9100ef916feec4a7fbaa7",
+    "天文_1:019": "931829a8b2b0366b56606a809a6cd031ef3cb558e2baf03bfb1befc3a7e3f6e5",
+    "天文_1:020": "34a1e4c1eda0eb1b9b18dfbf34b773fafc25a2cc3959e4c3f7e155dc1975a957"
+  },
+  "reviewed_pdf_pages": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "finished_at": "2026-12-16T07:03:34.186458+00:00",
+  "updated_at": "2026-12-16T07:03:34.186458+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory."
+  ]
 }

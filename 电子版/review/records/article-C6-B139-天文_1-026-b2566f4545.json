@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B139-天文_1-026-b2566f4545",
+  "kind": "article_transcription",
+  "article_id": "天文_1:026",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "b2566f4545f5a91846d6f1bedc4fcd01efaecd2e754bba53e78a9cba9d2166e3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    69,
+    70,
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "戴文赛湜介",
+      "after": "戴文赛、湜介",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "59",
+      "after": "58",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/天文_1/026-p070-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "地球这艘宇宙间“大船”，在运行的轨道旁，如果也有象江河两岸那样的山壁，我们就很容易觉察出地球的转动了。可惜近处没有，只有远处的星星，可以帮我们看出一点转动的行踪。但星星离我们实在太远了，在短时间里，比如说几分钟，几秒钟里，由于我们失却了可以对照的外界事物，所以很难感觉出来。至于地球的自转虽然也很快，由于我们周围一切事物，同我们自己一起被地球带着转的，所以感觉不到地球在转动。但不要忘记，我们每天看到太阳、月亮、星星的东升西落，就是地球自转的结果。",
+      "after": "地球这艘宇宙间“大船”，在运行的轨道旁，如果也有象江河两岸那样的山壁，我们就很容易觉察出地球的转动了。可惜近处没有，只有远处的星星，可以帮我们看出一点转动的行踪。但星星离我们实在太远了，在短时间里，比如说几分钟，几秒钟里，由于我们失却了可以对照的外界事物，所以很难感觉出来。至于地球的自转虽然也很快，由于我们周围的一切事物，同我们自己一起被地球带着转的，所以感觉不到地球在转动。但不要忘记，我们每天看到太阳、月亮、星星的东升西落，就是地球自转的结果。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig017",
+      "before": "",
+      "after": "assets/restored/天文_1/026-p071-ocr-17.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "还有一些现象可以证明地球的自转：例如从很高的塔上丢下一件东西，这样东西的下落方向总是要偏东一些（因为物体在高塔上时，已经具有一个随地球旋转而向东移动的速度，由于高塔上比地面距离地球转轴远，这个速度比地而随地球旋转面向东移动的速度大）；另外，地球上有东北信风和东南信风的存在等。所有这些现象都证明地球上运动的物体受着地球自西向东自转的影响。",
+      "after": "还有一些现象可以证明地球的自转：例如从很高的塔上丢下一件东西，这样东西的下落方向总是要偏东一些（因为物体在高塔上时，已经具有一个随地球旋转而向东移动的速度，由于高塔上比地面距离地球转轴远，这个速度比地面随地球旋转而向东移动的速度大）；另外，地球上有东北信风和东南信风的存在等。所有这些现象都证明地球上运动的物体受着地球自西向东自转的影响。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Printed page 55; original scan shows 天文_1:025 then 天文_1:026."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Printed page 56; original scan shows 天文_1:026."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Printed page 57; original scan shows 天文_1:026."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Printed page 58; original scan shows 天文_1:026."
+    }
+  ],
+  "images": []
+}

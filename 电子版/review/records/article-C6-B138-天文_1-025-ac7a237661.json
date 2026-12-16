@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B138-天文_1-025-ac7a237661",
+  "kind": "article_transcription",
+  "article_id": "天文_1:025",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ac7a237661d25b899a7c83482964a2e3b262054c98de18384dfe93f110a105e6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "南天",
+      "after": "叶永烈",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "在我们周围碰到的每一个东西，都是被别的什么东西托着的。即使是凌空而过的小鸟、飞机，它们也都被空气托地球在空中，是被什么东西托着的呢？",
+      "after": "在我们周围碰到的每一个东西，都是被别的什么东西托着的。即使是凌空而过的小鸟、飞机，它们也都被空气托着。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "地球在空中，是被什么东西托着的呢？",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/天文_1/025-p068-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p011",
+      "before": "地球是绕着太阳作圆周运动的，而且地球的圆周运动速度非常大，每秒达30公里。因为一切作圆周运动的物体，都有一股惯性离心力。由于地球的运动而产生的惯性离心力，与太阳对地球的引力平衡，所以地球不会掉向太",
+      "after": "地球是绕着太阳作圆周运动的，而且地球的圆周运动速度非常大，每秒达30公里。因为一切作圆周运动的物体，都有一股惯性离心力。由于地球的运动而产生的惯性离心力，与太阳对地球的引力平衡，所以地球不会掉向太阳。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Printed page 54; original scan shows 天文_1:024 then 天文_1:025."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Printed page 55; original scan shows 天文_1:025 then 天文_1:026."
+    }
+  ],
+  "images": []
+}

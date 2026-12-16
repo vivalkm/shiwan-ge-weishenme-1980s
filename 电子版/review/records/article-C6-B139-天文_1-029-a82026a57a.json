@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B139-天文_1-029-a82026a57a",
+  "kind": "article_transcription",
+  "article_id": "天文_1:029",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "a82026a57a48ff565e87417a0bca67572405ec503d7f4a7a09ab94831da1f26c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    77,
+    78
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "65",
+      "after": "64",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "每年春分，太阳直射地球的赤道。然后地球渐渐移动，到了夏天，日光直射到北半球来。以后经过秋分，太阳再直射赤道。到了冬季，太阳又直射南半球去了。在夏季这段时间，北极地区整天在日光照耀之下，不管地球怎样自转，北极都不会进入地球的黑影里，一连几个月看见太阳悬挂在天空。直到秋分以后，阳光直射到南半球去，北极进入了地球的黑影里，漫漫长夜方才降临。在整个冬季，日光一直不能照到北极。半年以后，等到春分，太阳才重新露面。所以北极半年是白昼（从春分到秋分），另半年是黑夜（从秋分到春分）。同样的道理，南极也是半年白昼，半年黑夜。只不过时间和北极正好相反。北极白昼的时候，南极是黑夜。北极黑夜的时候，南极又是白昼。",
+      "after": "每年春分，太阳直射地球的赤道。然后地球渐渐移动，到了夏天，日光直射到北半球来。以后经过秋分，太阳再直射赤道。到了冬季，太阳又直射南半球去了。在夏季这段时间，北极地区整天在日光照耀之下，不管地球怎样自转，北极都不会进入地球的黑影里，一连几个月看见太阳悬挂在天空。直到秋分以后，阳光直射到南半球去，北极进入了地球的黑影里，漫漫长夜方才降临。在整个冬季，日光一直不能照到北极。半年以后，等到春分，太阳才重新露面。所以北极半年是白昼（从春分到秋分），另半年是黑夜（从秋分到春分）。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig019",
+      "before": "",
+      "after": "assets/restored/天文_1/029-p078-ocr-19.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "同样的道理，南极也是半年白昼，半年黑夜。只不过时间和北极正好相反。北极白昼的时候，南极是黑夜。北极黑夜的时候，南极又是白昼。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig020",
+      "before": "",
+      "after": "assets/restored/天文_1/029-p078-ocr-20.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Printed page 63; original scan shows 天文_1:028 then 天文_1:029."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Printed page 64; original scan shows 天文_1:029."
+    }
+  ],
+  "images": []
+}

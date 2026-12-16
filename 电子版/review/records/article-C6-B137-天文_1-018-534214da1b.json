@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B137-天文_1-018-534214da1b",
+  "kind": "article_transcription",
+  "article_id": "天文_1:018",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "534214da1b1f38780ca00f4afb1ff33bda3d59cbe569cfb71b0f1cc9209f42e4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "41",
+      "after": "40",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "如果真照你所想象的那样，那么就没有比太阳和月亮更大的星星了。不是吗，星星都比不上太阳和月亮那么亮啊！实际上不是这样，决定星星亮度的一个原因是它的发光能力。我们知道，一只60瓦的电灯要比20瓦的发光能力强。星星也是这样，它们发光能力的大小可差25个星等即是100亿倍之多。另一个原因是星星与我们距离的远近，一般说来，星星离我们越近就越亮。",
+      "after": "如果真照你所想象的那样，那么就没有比太阳和月亮更大的星星了。不是吗，星星都比不上太阳和月亮那么亮啊！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "实际上不是这样，决定星星亮度的一个原因是它的发光能力。我们知道，一只60瓦的电灯要比20瓦的发光能力强。星星也是这样，它们发光能力的大小可差25个星等，即是100亿倍之多。另一个原因是星星与我们距离的远近，一般说来，星星离我们越近就越亮。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "星星的大小又是一种情况，大星不一定发光最强，有些看上去是暗淡的星，却往往是巨大的星。如在夏天的傍晚，正南方有一颗红色的恒星，叫“心宿二”，离我们约410光年，虽然看上去是一个光点，但是它体积要比太阳大两亿两千万倍呢！也就是说，要有两亿两千万个太阳堆积起来才有这颗心宿二那么大。太阳满可以带着水星、金星、地球和火星保持现在的距离到心宿二内部去遨游哩。",
+      "after": "星星的大小又是一种情况，大星不一定发光最强，有些看上去是暗淡的星，却往往是巨大的星。如在夏天的傍晚，正南方有一颗红色的恒星，叫“心宿二”，离我们约410光年，虽然看上去是一个光点，但是它的体积要比太阳大两亿两千万倍呢！也就是说，要有两亿两千万个太阳堆积起来才有这颗心宿二那么大。太阳满可以带着水星、金星、地球和火星保持现在的距离到心宿二内部去遨游哩。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/天文_1/018-p053-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/天文_1/018-p054-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed page 39; original scan shows 天文_1:018."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Printed page 40; original scan shows 天文_1:018."
+    }
+  ],
+  "images": []
+}

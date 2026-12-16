@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B139-天文_1-027-9b404ae226",
+  "kind": "article_transcription",
+  "article_id": "天文_1:027",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9b404ae2265c753a27e92e8f804c78aee0d60214070c200eda25de86e5dd2b93",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    73,
+    74
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p005",
+      "before": "古时候，科学不发达，人们对自然现象只能作表面解释，比方认为地是平而方的，有海角，也有天涯；还说地如棋盘，天如圆盖，谁要是敢怀疑这一点，不是被人当作疯子，就会被认为是有意捣蛋。15世纪波兰天文学家哥白尼发现了地球是绕太阳在运转的，提出了他的新见解，因为这是对宗教宇宙观的一个致命打击，因此当时一直被当成异端邪〔xie］说，并遭到了反动的罗马教会的报复和压制。但是真理总归是真理，后来，人们终于相信了哥白尼日心地动学说。",
+      "after": "古时候，科学不发达，人们对自然现象只能作表面解释，比方认为地是平而方的，有海角，也有天涯；还说地如棋盘，天如圆盖。谁要是敢怀疑这一点，不是被人当作疯子，就会被认为是有意捣蛋。15世纪波兰天文学家哥白尼发现了地球是绕太阳在运转的，提出了他的新见解，因为这是对宗教宇宙观的一个致命打击，因此当时一直被当成异端邪〔xié〕说，并遭到了反动的罗马教会的报复和压制。但是真理总归是真理，后来，人们终于相信了哥白尼日心地动学说。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig018",
+      "before": "",
+      "after": "assets/restored/天文_1/027-p073-ocr-18.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "因此，要正确说明早晨地球与太阳的关系时，应该说“地球向东方转去，迎向太阳。”",
+      "after": "因此，要正确说明早晨地球与太阳的关系时，应该说：“地球向东方转去，迎向太阳。”",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p008",
+      "before": "其实，不光是“地球向东方转去，迎向太阳”。我们平常所看到的许多天体，都不是它们在东升西落，而是“地球向东方转去，迎向天体”。这样，就不难举一反三了。（湜介）",
+      "after": "其实，不光是“地球向东方转去，迎向太阳”。我们平常所看到的许多天体，都不是它们在东升西落，而是“地球向东方转去，迎向天体”。这样，就不难举一反三了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Printed page 59; original scan shows 天文_1:027."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Printed page 60; original scan shows 天文_1:027 then 天文_1:028."
+    }
+  ],
+  "images": []
+}

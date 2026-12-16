@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B137-天文_1-017-030d290a76",
+  "kind": "article_transcription",
+  "article_id": "天文_1:017",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "030d290a76cbe08d9848d6ad55171a7f654f3456c68d563bc2a00019f329ad4d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:03:34.186458+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "39",
+      "after": "38",
+      "why": "Matched the ending to the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Printed page 37; original scan shows 天文_1:016 then 天文_1:017."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Printed page 38; original scan shows 天文_1:017."
+    }
+  ],
+  "images": []
+}
