@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B050-动物_2-103-6684458594",
+  "kind": "article_transcription",
+  "article_id": "动物_2:103",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "6684458594b53e5fab5c0cdbd004f2c13de21f55ff9ce71c2400545a4dfce291",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:39:36.915416+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    181,
+    182,
+    183
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "170",
+      "after": "169",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "在澳大利亚，不但有袋鼠，而且还有和犬相似的袋狼，和鼬鼠相似的袋鼬，和跳鼠相似的袋鼩〔qú〕，和鼹鼠相似的袋鼹等等。鼠、狼、鼹是不同“目”的哺乳动物，而袋鼠、袋狼、袋鼹等等都分类在一个“目”里，名叫有袋目。",
+      "after": "在澳大利亚，不但有袋鼠，而且还有和犬相似的袋狼，和鼬鼠相似的袋鼬，和跳鼠相似的袋鼩，和鼹鼠相似的袋鼹等等。鼠、狼、鼹是不同“目”的哺乳动物，而袋鼠、袋狼、袋鼹等等都分类在一个“目”里，名叫有袋目。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig019",
+      "before": "",
+      "after": "assets/restored/动物_2/103-p182-ocr-19.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p010",
+      "before": "不过，自从人类进入澳大利亚以后，带去了不少当地没有的高等哺乳动物，砍掉了很多森林，因此，现在这些地区有袋类动物也越来越少了，如不采取措施加以保护，就会有渐渐消亡的可能",
+      "after": "不过，自从人类进入澳大利亚以后，带去了不少当地没有的高等哺乳动物，砍掉了很多森林，因此，现在这些地区有袋动物也越来越少了，如不采取措施加以保护，就会有渐渐消亡的可能。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "pronunciation_evidence",
+      "before": "",
+      "after": "PDF182 袋鼩〔qú〕",
+      "why": "Preserved the original pronunciation gloss separately from the body."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Printed page 167; original scan shows 动物_2:102 then 动物_2:103."
+    },
+    {
+      "pdf_page": 182,
+      "view": "full_page",
+      "note": "Printed page 168; original scan shows 动物_2:103."
+    },
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed page 169; original scan shows 动物_2:103."
+    }
+  ],
+  "images": []
+}
