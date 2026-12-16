@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B079-化学_1-105-8bd140804e",
+  "kind": "article_transcription",
+  "article_id": "化学_1:105",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8bd140804e69b0104d715216f7256de2187bda3e55272b5b387a8626f90be750",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:07:48.768198+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    223,
+    224
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王緝民",
+      "after": "王缉民",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "211",
+      "after": "210",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "玻璃和金属，本来是两种截然不同材料，而现在它们却结成了姻缘，成为“一家亲”了。金属玻璃是一种崭新的玻璃态金属，外貌酷似玻璃，但实质却是金属，因此人们称它为金属玻璃。",
+      "after": "玻璃和金属，本来是两种截然不同的材料，而现在它们却结成了姻缘，成为“一家亲”了。金属玻璃是一种崭新的玻璃态金属，外貌酷似玻璃，但实质却是金属，因此人们称它为金属玻璃。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "金属玻璃是怎样制造出来的呢？最早的时候是把烧熔的金属用特殊的方法喷成雾，然后以很快的速度把它喷到一块低温铜板上，在铜板上得到一层只有几个微米薄金属玻璃箔。后来又发明了好几种方法，这里我们介绍两种：一种叫离心急冷法，将烧熔了的金属喷到一个高速旋转的圆筒内壁上，因为筒壁的温度很低，它一接触到圆筒内壁就很快冷却下来，在离心力作用下，就得到了扁扁的金属玻璃条；另一种叫压延急冷法，将烧熔了的金属喷向高速转动的铜或不锈钢的圆辊，通过圆辊的挤压，每分钟可得到一千多米很薄的金属玻璃带。用这些方法来制造金属玻璃丝和带子，与通常的冶金方法相比，由于省去了浇注、热轧、拉制、冷轧等许多道工序，所以生产过程要简单得多，而且生产速度快，消耗的能量也少，因此成本很便宜。",
+      "after": "金属玻璃是怎样制造出来的呢？最早的时候是把烧熔的金属用特殊的方法喷成雾，然后以很快的速度把它喷到一块低温铜板上，在铜板上得到一层只有几个微米薄的金属玻璃箔。后来又发明了好几种方法，这里我们介绍两种：一种叫离心急冷法，将烧熔了的金属喷到一个高速旋转的圆筒内壁上，因为筒壁的温度很低，它一接触到圆筒内壁就很快冷却下来，在离心力作用下，就得到了扁扁的金属玻璃条；另一种叫压延急冷法，将烧熔了的金属喷向高速转动的铜或不锈钢的圆辊，通过圆辊的挤压，每分钟可得到一千多米很薄的金属玻璃带。用这些方法来制造金属玻璃丝和带子，与通常的冶金方法相比，由于省去了浇注、热轧、拉制、冷轧等许多道工序，所以生产过程要简单得多，而且生产速度快，消耗的能量也少，因此成本很便宜。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/化学_1/105-p224-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed page 209; original scan shows 化学_1:105. The candidates of a held source have not been changed."
+    },
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Printed page 210; original scan shows 化学_1:105."
+    }
+  ],
+  "images": []
+}

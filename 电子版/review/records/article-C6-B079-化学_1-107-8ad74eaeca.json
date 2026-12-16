@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B079-化学_1-107-8ad74eaeca",
+  "kind": "article_transcription",
+  "article_id": "化学_1:107",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8ad74eaeca29ed49ba424c69397f63d834ed0fd29b5b55663b423d1a8b015894",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:07:48.768198+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    227,
+    228
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "215",
+      "after": "214",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "你也许不曾想到，黑黝黝的石墨和亮闪闪的金刚石是同胞兄弟，都是存在于自然界中纯碳。只是它们的相貌和性格大不相同。",
+      "after": "你也许不曾想到，黑黝黝的石墨和亮闪闪的金刚石是同胞兄弟，都是存在于自然界中的纯碳，只是它们的相貌和性格大不相同。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "石墨的质地非常软，只要在纸上轻轻一划，就留下灰黑色的痕迹。铅笔芯子就是用石墨制造的。金刚石是著名的硬骨头，在所有矿物中，它是硬度“冠军”。玻璃商店营业员用镶着金刚石的刀来切割玻璃，无不“迎刃而解”。钻探机的钻头上镶上金刚石，也就能大大加快它向地下进军的速度。金刚石刀具还可以来加工最硬的金属。",
+      "after": "石墨的质地非常软，只要在纸上轻轻一划，就留下灰黑色的痕迹。铅笔芯子就是用石墨制造的。金刚石是著名的硬骨头，在所有矿物中，它是硬度“冠军”。玻璃商店营业员用镶着金刚石的刀来切割玻璃，无不“迎刃而解”。钻探机的钻头上镶上金刚石，也就能大大加快它向地下进军的速度。金刚石刀具还可以用来加工最硬的金属。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig015",
+      "before": "",
+      "after": "assets/restored/化学_1/107-p227-ocr-15.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "石墨和金刚石都是碳的一家，为什么它们的硬度相差得如此悬殊呢？据研究，这是由于它们的分子结构不同。在石墨分子中，它的碳原子是成层状排列的，每层原子之间的结合力很小，就象一副叠起来的扑克牌一样，很容易滑动散开。而金刚石的碳原子却是交错整齐地排列成立体结构，每个碳原子都紧密地与其他四个碳原子直接连接，结成一个牢固的结晶体，因而显得特别坚硬。",
+      "after": "石墨和金刚石都是碳的一家，为什么它们的硬度相差得如此悬殊呢？据研究，这是由于它们的分子结构不同。在石墨分子中，它的碳原子是成层状排列的，每层原子之间的结合力很小，就象一副叠起来的扑克牌一样，很容易滑动、散开。而金刚石的碳原子却是交错整齐地排列成立体结构，每个碳原子都紧密地与其他四个碳原子直接连接，结成一个牢固的结晶体，因而显得特别坚硬。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Printed page 213; original scan shows 化学_1:106 then 化学_1:107."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Printed page 214; original scan shows 化学_1:107."
+    }
+  ],
+  "images": []
+}

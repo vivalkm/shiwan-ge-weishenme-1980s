@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B077-化学_1-094-e040c7c047",
+  "kind": "article_transcription",
+  "article_id": "化学_1:094",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "e040c7c0472b6a599b3cb9fff79671c4c8f0e3d6918c44529452c694c730ce43",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:07:48.768198+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    200,
+    201
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "绿豆，放在铁锅里煮了以后会变黑；苹果、梨子用铁刀切了以后，表面也会变黑。这是因为绿豆、苹果、梨子与许多水果的细胞里，都含有鞣酸。鞣酸能够与铁化合，生成黑色的鞣酸铁。绿豆放在铁锅里煮，会生成一些黑色的鞣酸铁。",
+      "after": "绿豆，放在铁锅里煮了以后会变黑；苹果、梨子用铁刀切了以后，表面也会变黑。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/化学_1/094-p200-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "这是因为绿豆、苹果、梨子与许多水果的细胞里，都含有鞣酸。鞣酸能够与铁化合，生成黑色的鞣酸铁。绿豆放在铁锅里煮，会生成一些黑色的鞣酸铁。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p002",
+      "before": "鞣酸的另一个别名，叫单宁酸。鞣酸足迹遍布大自然，很多树皮里都有鞣酸。我国四川、云南一带，有一种五倍子树（也称盐肤木）上，长着一些瘤子——五倍子，五倍子里含有大量的鞣酸。",
+      "after": "鞣酸的另一个别名，叫单宁酸。鞣酸的足迹遍布大自然，很多树皮里都有鞣酸。我国四川、云南一带，有一种五倍子树（也称盐肤木）上，长着一些瘤子——五倍子，五倍子里含有大量的鞣酸。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "纯的鞣酸是淡黄色粉末，很易溶解在水里。市场上卖柿子，通常都是预先在石灰水里泡过或者在皮上抹了层石灰，因为石灰能使鞣酸凝固，变得不溶于水，这样，鞣酸再也不会找舌头的麻烦了，柿子也就不涩了。加热同样也能使鞣酸凝固，所以有些人喜欢用热水泡柿子，一则去涩一则除菌。",
+      "after": "纯的鞣酸是淡黄色的粉末，很易溶解在水里。市场上卖的柿子，通常都是预先在石灰水里泡过或者在皮上抹了层石灰，因为石灰能使鞣酸凝固，变得不溶于水，这样，鞣酸再也不会找舌头的麻烦了，柿子也就不涩了。加热同样也能使鞣酸凝固，所以有些人喜欢用热水泡柿子，一则去涩，一则除菌。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Printed page 186; original scan shows 化学_1:093 then 化学_1:094."
+    },
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Printed page 187; original scan shows 化学_1:094 then 化学_1:095."
+    }
+  ],
+  "images": []
+}
