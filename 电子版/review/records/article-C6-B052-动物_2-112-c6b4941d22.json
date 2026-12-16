@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B052-动物_2-112-c6b4941d22",
+  "kind": "article_transcription",
+  "article_id": "动物_2:112",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "c6b4941d2272a9d7108a1a9440960eec09094da6209c0c1b211395285ee31372",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T05:42:23.878841+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王承周",
+      "after": "张曼丽",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig016",
+      "before": "",
+      "after": "assets/restored/动物_2/112-p197-ocr-16.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p006",
+      "before": "大熊猫现已列入我国第一类保护动物，而且也是全世界稀有动物中的重点保护对象。我国政府还设立了专门保护大熊猫的自然保护区，采取一系列积极措施来加以保护，使这种稀有珍贵动物能在我国土地上保存下来，繁衍后代。",
+      "after": "大熊猫现已列入我国第一类保护动物，而且也是全世界稀有动物中的重点保护对象。我国政府还设立了专门保护大熊猫的自然保护区，采取一系列积极措施来加以保护，使这种稀有珍贵动物能在我国土地上保存下来繁衍后代。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Printed page 183; original scan shows 动物_2:111 then 动物_2:112."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Printed page 184; original scan shows 动物_2:112."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Printed page 185; original scan shows 动物_2:112 then 动物_2:113."
+    }
+  ],
+  "images": []
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B051",
-  "status": "pending",
+  "status": "done",
   "volume_id": "动物_2",
   "article_ids": [
     "动物_2:106",
@@ -31,16 +31,92 @@
     "动物_2:110": "27eff82c110043eabb237fb0b579974b8fff60da92b45a283bbf5410b6cee1e2"
   },
   "created_at": "2026-12-16T05:39:36.915416+00:00",
-  "completed": [],
-  "remaining": [
+  "completed": [
     "动物_2:106",
     "动物_2:107",
     "动物_2:108",
     "动物_2:109",
     "动物_2:110"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
-  "changed_files": [],
-  "next_action": "Compare 动物_2:106 against the original scans starting on PDF 186."
+  "changed_files": [
+    "assets/restored/动物_2/106-p187-ocr-01.svg",
+    "assets/restored/动物_2/106-p187-ocr-02.svg",
+    "assets/restored/动物_2/106-p188-ocr-03.svg",
+    "assets/restored/动物_2/106-p188-ocr-04.svg",
+    "assets/restored/动物_2/107-p189-ocr-05.svg",
+    "assets/restored/动物_2/107-p190-ocr-06.svg",
+    "assets/restored/动物_2/107-p190-ocr-07.svg",
+    "assets/restored/动物_2/108-p191-ocr-08.svg",
+    "assets/restored/动物_2/108-p192-ocr-09.svg",
+    "assets/restored/动物_2/108-p192-ocr-10.svg",
+    "assets/restored/动物_2/109-p193-ocr-11.svg",
+    "assets/restored/动物_2/109-p194-ocr-12.svg",
+    "assets/restored/动物_2/110-p195-ocr-13.svg",
+    "review/coverage/动物_2.json",
+    "review/evidence/pilot/C6-B051-footers.svg",
+    "review/records/article-C6-B051-动物_2-106-2aabb1ac3e.json",
+    "review/records/article-C6-B051-动物_2-107-84219db24e.json",
+    "review/records/article-C6-B051-动物_2-108-6647114e40.json",
+    "review/records/article-C6-B051-动物_2-109-1a94362a97.json",
+    "review/records/article-C6-B051-动物_2-110-7fb204ccc5.json",
+    "review/records/mapping-C6-B051.json",
+    "review/whole-pages/动物_2-0187.json",
+    "review/whole-pages/动物_2-0188.json",
+    "review/whole-pages/动物_2-0189.json",
+    "review/whole-pages/动物_2-0190.json",
+    "review/whole-pages/动物_2-0191.json",
+    "review/whole-pages/动物_2-0192.json",
+    "review/whole-pages/动物_2-0193.json",
+    "review/whole-pages/动物_2-0194.json",
+    "review/whole-pages/动物_2-0195.json",
+    "source/articles/动物_2/106.json",
+    "source/articles/动物_2/107.json",
+    "source/articles/动物_2/108.json",
+    "source/articles/动物_2/109.json",
+    "source/articles/动物_2/110.json",
+    "source/context/illus.json"
+  ],
+  "next_action": "Resume C6-B052.",
+  "sealed_articles": {
+    "动物_2:106": "article-C6-B051-动物_2-106-2aabb1ac3e",
+    "动物_2:107": "article-C6-B051-动物_2-107-84219db24e",
+    "动物_2:108": "article-C6-B051-动物_2-108-6647114e40",
+    "动物_2:109": "article-C6-B051-动物_2-109-1a94362a97",
+    "动物_2:110": "article-C6-B051-动物_2-110-7fb204ccc5"
+  },
+  "record_ids": [
+    "mapping-C6-B051",
+    "article-C6-B051-动物_2-106-2aabb1ac3e",
+    "article-C6-B051-动物_2-107-84219db24e",
+    "article-C6-B051-动物_2-108-6647114e40",
+    "article-C6-B051-动物_2-109-1a94362a97",
+    "article-C6-B051-动物_2-110-7fb204ccc5"
+  ],
+  "checkpoint_article_sha256": {
+    "动物_2:106": "b580f6541fa2b507c6b4bee7e43d65dcb797cb91bea2a5baec357113282e38fc",
+    "动物_2:107": "f7d894408aaa853b538f33c9750271a953d6545b871aadd4945b9d5c81edc0ae",
+    "动物_2:108": "c52f30d9ee7fe0ec6ea7454385498490f8140652655c5ced7f31c0a2e82c20e6",
+    "动物_2:109": "57ef3b5051578ce63b1bd20a40f6d636cc92dcd7557ffcdecf3cd239c97a928c",
+    "动物_2:110": "f48f72545d637c66e0b421d5c418817ac984f3131805c94888761644fa063d49"
+  },
+  "reviewed_pdf_pages": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195
+  ],
+  "finished_at": "2026-12-16T05:42:23.878841+00:00",
+  "updated_at": "2026-12-16T05:42:23.878841+00:00",
+  "observations": [
+    "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory."
+  ]
 }
