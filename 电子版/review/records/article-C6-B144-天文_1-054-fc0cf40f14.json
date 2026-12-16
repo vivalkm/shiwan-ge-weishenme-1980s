@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B144-天文_1-054-fc0cf40f14",
+  "kind": "article_transcription",
+  "article_id": "天文_1:054",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "fc0cf40f14c5eb6c5810b437e454eee721179562b81c1b3695718b044cd3f3e0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:07:20.822367+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    123,
+    124,
+    125
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "112",
+      "after": "111",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "很久以前，俄国天文学家采拉斯基教授做了一个有趣的实验。他将一个直径1米的凹面镜对着太阳，这样，在凹面镜的焦点得到了一个跟小硬币一样大小的太阳像。当他把一片金属放在镜子的焦点上时，金属片很快就弯曲、熔化了。他发现焦点上的温度差不多有3500°C！采拉斯基认为太阳上的温度无论如何不会低于3500°C。",
+      "after": "很久以前，俄国天文学家采拉斯基教授做了一个有趣的实验。他将一个直径1米的凹面镜对着太阳，这样，在凹面镜的焦点得到了一个跟小硬币一样大小的太阳像。当他把一片金属放在镜子的焦点上时，金属片很快就弯曲、熔化了。他发现焦点上的温度差不多有3500°C！采拉斯基认为太阳上的温度无论如何不会低于3500°C的。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig003",
+      "before": "",
+      "after": "assets/restored/天文_1/054-p124-ocr-03.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "太阳不断地向它周围的空间发射着它那巨量的光和热，但是直到19世纪开始，人们还不清楚太阳所辐射的热量究竟有多少。19世纪30年代，人们进行了第一次测量。测量表明：在地球大气的边缘，每平方厘米面积上，每分钟从太阳接收了大约1.95卡的热量。这个量我们称为“太阳常数”。",
+      "after": "太阳不断地向它周围的空间发射着它那巨量的光和热。但是直到19世纪开始，人们还不清楚太阳所辐射的热量究竟有多少。19世纪30年代，人们进行了第一次测量。测量表明：在地球大气的边缘，每平方厘米的面积上，每分钟从太阳接收了大约1.95卡的热量。这个量我们称为“太阳常数”。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed page 109; original scan shows 天文_1:053 then 天文_1:054."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Printed page 110; original scan shows 天文_1:054."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Printed page 111; original scan shows 天文_1:054."
+    }
+  ],
+  "images": []
+}

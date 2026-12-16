@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B143-天文_1-046-f026214e66",
+  "kind": "article_transcription",
+  "article_id": "天文_1:046",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "f026214e6683b5daa8388d5ff0a175572a5fbe25806c1f1ddd2dafa23cf1f116",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:07:20.822367+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "部惠成",
+      "after": "邹惠成",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "95",
+      "after": "94",
+      "why": "Matched the ending to the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "我们的地球有一颗美丽的天然卫星一一月亮。如果有人问，地球还有什么其他的卫星没有？也许你会立刻回答地球哪来第二个卫星，要不就是还有人造的卫星。",
+      "after": "我们的地球有一颗美丽的天然卫星——月亮。如果有人问，地球还有什么其他的卫星没有？也许你会立刻回答：地球哪来第二个卫星，要不就是还有人造的卫星。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "这两个气体云都在月亮轨道上，其中一个位于月亮前60度处，另一个在月亮后60度处，相距月亮都大约是40万公里。它们正好和月亮、地球形成两个等边三角形。最早お城云是在1956年10月观测到的，1960年3月6日和4月6日还拍摄到了它们的照片。但到1961年3、4月和9月间才正式证实它们的存在，经过确定每个云状物都是由一些大小不等的物质微粒组成，各占角直径达几度范围。",
+      "after": "这两个气体云都在月亮轨道上，其中一个位于月亮前60度处，另一个在月亮后60度处，相距月亮都大约是40万公里。它们正好和月亮、地球形成两个等边三角形。最早是在1956年10月观测到的，1960年3月6日和4月6日还拍摄到了它们的照片。但到1961年3、4月和9月间才正式证实它们的存在，经过确定每个云状物都是由一些大小不等的物质微粒组成，各占角直径达几度范围。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/天文_1/046-p108-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Printed page 93; original scan shows 天文_1:045 then 天文_1:046."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Printed page 94; original scan shows 天文_1:046."
+    }
+  ],
+  "images": []
+}

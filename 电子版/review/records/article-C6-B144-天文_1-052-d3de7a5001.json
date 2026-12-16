@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B144-天文_1-052-d3de7a5001",
+  "kind": "article_transcription",
+  "article_id": "天文_1:052",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "d3de7a5001ad682f8f0e7cfbec0e2fb2b932dd6a0f2862b0680849605066f779",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:07:20.822367+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    119,
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "高树",
+      "after": "石凡",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "我们在地球上，每天看到太阳东升西落，太阳照亮了大地，带给我们光和热。太阳是太阳系的中心天体。也是距离我们地球最近的一颗恒星，它和地球的平均距离是14960万公里，它的直径为189万公里，是地球的109倍，体积是地球的130万倍，质量是地球的33万倍，平均密度每立方厘米是1.4克。",
+      "after": "我们在地球上，每天看到太阳东升西落，太阳照亮了大地，带给我们光和热。太阳是太阳系的中心天体。也是距离我们地球最近的一颗恒星，它和地球的平均距离是14960万公里，它的直径为139万公里，是地球的109倍，体积是地球的130万倍，质量是地球的33万倍，平均密度每立方厘米是1.4克。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/天文_1/052-p120-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed page 105; original scan shows 天文_1:051 then 天文_1:052."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed page 106; original scan shows 天文_1:052."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed page 107; original scan shows 天文_1:052 then 天文_1:053."
+    }
+  ],
+  "images": []
+}
