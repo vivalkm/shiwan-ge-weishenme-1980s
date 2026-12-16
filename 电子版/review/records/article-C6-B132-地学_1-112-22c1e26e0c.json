@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B132-地学_1-112-22c1e26e0c",
+  "kind": "article_transcription",
+  "article_id": "地学_1:112",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "22c1e26e0cb0d1feca4241582711a7555f20c72a5c0751c345346431e58e2117",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T06:56:56.087085+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.",
+  "pdf_pages": [
+    267,
+    268,
+    269
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张锦桂张庆麟",
+      "after": "刘兴诗",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "fig005",
+      "before": "",
+      "after": "assets/restored/地学_1/112-p268-ocr-05.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "在世界上，还有许多储藏大量磁铁矿的地方，例如：瑞典、巴西、美国和印度的东北部以及我国的一些铁矿区都有磁针偏转现象。现在，人们已经学会利用磁铁矿床的这种奇怪性质来进行找矿了。他们不再用简单的罗盘而发明了非常灵敏的探测磁力仪器。把这些仪器装在飞机上能高效率地侦察出地下各处磁力的变化，帮助我们去找到铁矿。",
+      "after": "在世界上，还有许多储藏大量磁铁矿的地方，例如：瑞典、巴西、美国和印度的东北部以及我国的一些铁矿区都有磁针偏转现象。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "现在，人们已经学会利用磁铁矿床的这种奇怪性质来进行找矿了。他们不再用简单的罗盘而发明了非常灵敏的探测磁力仪器。把这些仪器装在飞机上，能高效率地侦察出地下各处磁力的变化，帮助我们去找到铁矿。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig006",
+      "before": "",
+      "after": "assets/restored/地学_1/112-p268-ocr-06.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig007",
+      "before": "",
+      "after": "assets/restored/地学_1/112-p269-ocr-07.svg",
+      "why": "Restored original scan figure and integral labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 267,
+      "view": "full_page",
+      "note": "Printed page 254; original scan shows 地学_1:111 then 地学_1:112."
+    },
+    {
+      "pdf_page": 268,
+      "view": "full_page",
+      "note": "Printed page 255; original scan shows 地学_1:112."
+    },
+    {
+      "pdf_page": 269,
+      "view": "full_page",
+      "note": "Printed page 256; original scan shows 地学_1:112 then 地学_1:113."
+    }
+  ],
+  "images": []
+}
