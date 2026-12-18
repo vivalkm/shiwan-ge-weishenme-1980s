@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-091-e5219aa90d",
+  "kind": "article_transcription",
+  "article_id": "植物_1:091",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e5219aa90d24e06111f87a3f7b427dc1e3aaa3bc26ca4c1d0416bc81418c0c57",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:26:46.216364+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 顾梅仙.\nbody: Complete original bonsai descriptive text checked against the printed folios and byline.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the four full original images without prose fragments and followed the original description order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    219,
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bonsai-pine",
+      "before": "assets/restored/植物_1/091-bonsai-pine.png",
+      "after": "assets/restored/植物_1/091-bonsai-pine-full.png",
+      "why": "Original complete figure PDF 219, normalized box (0.095, 0.224, 0.451, 0.45)."
+    },
+    {
+      "target": "fig-bonsai-trained-tree",
+      "before": "assets/restored/植物_1/091-bonsai-trained-tree.png",
+      "after": "assets/restored/植物_1/091-bonsai-trained-tree-full.png",
+      "why": "Original complete figure PDF 219, normalized box (0.496, 0.66, 0.819, 0.873)."
+    },
+    {
+      "target": "fig-bonsai-split-plum",
+      "before": "assets/restored/植物_1/091-bonsai-split-plum.png",
+      "after": "assets/restored/植物_1/091-bonsai-split-plum-full.png",
+      "why": "Original complete figure PDF 220, normalized box (0.162, 0.574, 0.398, 0.872)."
+    },
+    {
+      "target": "fig-bonsai-stem-cross-section",
+      "before": "assets/restored/植物_1/091-bonsai-stem-cross-section.png",
+      "after": "assets/restored/植物_1/091-bonsai-stem-cross-section-full.png",
+      "why": "Original complete figure PDF 220, normalized box (0.418, 0.638, 0.915, 0.861)."
+    },
+    {
+      "target": "fig-bonsai-trained-tree",
+      "before": "position 2",
+      "after": "after p002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-bonsai-split-plum",
+      "before": "position 4",
+      "after": "after p005",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-bonsai-stem-cross-section",
+      "before": "position 4",
+      "after": "after fig-bonsai-split-plum",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Original PDF 219 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Original PDF 220 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Original PDF 221 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

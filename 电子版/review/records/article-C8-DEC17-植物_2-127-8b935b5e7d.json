@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-127-8b935b5e7d",
+  "kind": "article_transcription",
+  "article_id": "植物_2:127",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "8b935b5e7dc2ae5e1e98f1977941beb6ba7a1cf29445cb41b7b98e4500235ebb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:26:49.330119+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 胡亚琴.\nbody: Complete original plant-ecology prose and visible headings compared; no text changes.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete botanical illustrations without neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    253,
+    254,
+    255
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-weeds-and-windborne-seeds",
+      "before": "assets/restored/植物_2/127-weeds-and-windborne-seeds.png",
+      "after": "assets/restored/植物_2/127-weeds-and-windborne-seeds-full.png",
+      "why": "Original complete figure PDF 253, normalized box ((0.040692, 0.531579, 0.677518, 0.834868), (0.040692, 0.531579, 0.436419, 0.634868), (0.040692, 0.634868, 0.677518, 0.834868))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Original PDF 253 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Original PDF 254 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Original PDF 255 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

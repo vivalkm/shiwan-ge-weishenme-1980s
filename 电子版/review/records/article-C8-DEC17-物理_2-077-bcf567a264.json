@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-077-bcf567a264",
+  "kind": "article_transcription",
+  "article_id": "物理_2:077",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "bcf567a264423fd9c95c708e5f2762efa7b57fcb23106214b05fdf51c285bb64",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:26:52.568269+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 俞乐.\nbody: Complete semiconductor exposition and original boundaries compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored conveyor edge without surrounding body letters.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    141,
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-photoelectric-tube-sorts-glass-containers",
+      "before": "assets/restored/物理_2/077-photoelectric-tube-sorts-glass-containers.png",
+      "after": "assets/restored/物理_2/077-photoelectric-tube-sorts-glass-containers-full.png",
+      "why": "Original complete figure PDF 142, normalized box (0.016, 0.181, 0.35, 0.333)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Original PDF 141 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Original PDF 142 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Original PDF 143 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r23`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r24`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -267,6 +267,12 @@ original end folio (metadata only, still F018). Physics II 071 remains
 archival-only under F181. Continue separate safe batches in Meteorology,
 Earth Science, Plant I and II, and Physics II and integrate the scan-proven
 corrections into the same checked source rather than a separate report.
+
+Continued exact scan comparison without changing the reader’s content model:
+Meteorology I 010 now has all three intact original figures in source sequence;
+Plant I 091 and Plant II 127 received complete clean art; Physics II 077's
+conveyor illustration follows the full scan. Continue the next safe independent
+ranges, with known archival holds unchanged.
 
 ## Offline release preflight
 
