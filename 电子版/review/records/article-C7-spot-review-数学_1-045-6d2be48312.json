@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-spot-review-数学_1-045-6d2be48312",
+  "kind": "article_transcription",
+  "article_id": "数学_1:045",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "6d2be48312fae837bac77ec13c2ba071fa2632adf28999b74da24bd34e6a963d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:40:06.024660+00:00",
+  "method": "Independent C7 sample recheck against the original scan and corrected crop.\ntitle_author: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.\nbody: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.\nformulas_tables: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.\nfigures_captions: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.\nomissions_duplicates: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.\narticle_boundaries: Inherited completed independent scan comparison; corrected issue rechecked against original during C7.",
+  "pdf_pages": [
+    130,
+    131
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "在81个零件中要找出一个废品，至少称几次？",
+      "after": "在81个零件中要找出1个废品，至少称几次？",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "姚人杰",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p002",
+      "before": "按照一般的想法，在天平两边的盘子里各放一个零件如果平衡，那么，没有废品；如果不平衡，那么，比较轻的一个就是废品，因此，称一次一定能决定在2个零件里有没有废品。但是，我们只要称一次也可以决定3个零件里有没有废品，因为如果在3个零件里有一个是废品只要任取其中的两个放在天平的两端，如果不平衡，废品当然找到了；如果平衡，那么，另外一个零件就是废品。",
+      "after": "按照一般的想法，在天平两边的盘子里各放一个零件，如果平衡，那么，没有废品；如果不平衡，那么，比较轻的一个就是废品，因此，称一次一定能决定在2个零件里有没有废品。但是，我们只要称一次也可以决定3个零件里有没有废品，因为，如果在3个零件里有一个是废品，只要任取其中的两个放在天平的两端，如果不平衡，废品当然找到了；如果平衡，那么，另外一个零件就是废品。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p004",
+      "before": "根据同样的道理，这个工人把81个零件，先等分成三堆，每堆27个，取其中的两堆称一次，就可以确定废品在哪一堆里。再把这一堆又等分成三堆，每堆9个，取其中两堆再称一次。这样下去，总共只要称4次，就可以在81个零件中找出废品来了。",
+      "after": "根据同样的道理，这个工人把81个零件，先等分成三堆，每堆27个，取其中的两堆称一次，就可以确定废品在哪一堆里。再把这一堆又等分成三堆，每堆9个，取其中的两堆再称一次。这样下去，总共只要称4次，就可以在81个零件中找出废品来了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p005",
+      "before": "肯动脑筋的人一定会想到：原来81等于“4”个“3”连乘积，这里的“4”就是答数。你不妨想想，如果在243个零件中有1个废品，在729个零件中有1个废品，⋯那么，至少称几次才能把它找出来？如果零件的个数比243多，比729少，又怎样？",
+      "after": "肯动脑筋的人一定会想到：原来81等于“4”个“3”的连乘积，这里的“4”就是答数。你不妨想想，如果在243个零件中有1个废品，在729个零件中有1个废品，……那么，至少称几次才能把它找出来？如果零件的个数比243多，比729少，又怎样？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p116_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-balance",
+      "before": "",
+      "after": "assets/restored/数学_1/045-balance.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-balance",
+      "before": "a493d551728733ad0950ae5d9ad26587936b7135a143347854ca883dab4215a3",
+      "after": "fe725282a02901cc7de47c706b5e18bed729c55a7d7bc9203f081944e62fc63a",
+      "why": "Independent original-scan recheck found a clipped or overbroad crop. Retained the full artwork and removed surrounding prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Full PDF page 130, printed 116, including the part of article 045 and its figures."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Full PDF page 131, printed 117, including the part of article 045 and its figures."
+    }
+  ],
+  "images": []
+}
