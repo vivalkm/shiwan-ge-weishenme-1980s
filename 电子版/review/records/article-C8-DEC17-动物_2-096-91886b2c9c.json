@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-096-91886b2c9c",
+  "kind": "article_transcription",
+  "article_id": "动物_2:096",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "91886b2c9c5740e35a8f7842017f6092d190960df17350f2af2b60d06bafa0a6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:40:56.345622+00:00",
+  "method": "Independent full benign native scan-to-text and original-art comparison.\ntitle_author: Title and signed author checked against original.\nbody: Complete benign wording, punctuation and printed readings compared.\nformulas_tables: Original scanned table/formula content checked where present.\nfigures_captions: Original figure placement, labels and captions checked.\nomissions_duplicates: Source sequence checked for gaps and repetitions.\narticle_boundaries: Both original article boundaries checked.",
+  "pdf_pages": [
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig011",
+      "before": "assets/restored/动物_2/096-p172-ocr-11.svg",
+      "after": "assets/restored/动物_2/096-p172-ocr-11-full.png",
+      "why": "Original scan page 172: source-confirmed complete figure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Native original PDF 172: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Native original PDF 173: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}

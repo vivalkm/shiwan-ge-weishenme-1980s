@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-097-3e5c51b4fe",
+  "kind": "article_transcription",
+  "article_id": "动物_2:097",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "3e5c51b4fe6fcab12b90578ce35a189a98b129efd06b21d1207d801fc3844641",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:40:59.427591+00:00",
+  "method": "Independent full benign native scan-to-text and original-art comparison.\ntitle_author: Title and signed author checked against original.\nbody: Complete benign wording, punctuation and printed readings compared.\nformulas_tables: Original scanned table/formula content checked where present.\nfigures_captions: Original figure placement, labels and captions checked.\nomissions_duplicates: Source sequence checked for gaps and repetitions.\narticle_boundaries: Both original article boundaries checked.",
+  "pdf_pages": [
+    173,
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig012",
+      "before": "assets/restored/动物_2/097-p173-ocr-12.svg",
+      "after": "assets/restored/动物_2/097-p173-ocr-12-full.png",
+      "why": "Original scan page 173: source-confirmed complete figure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Native original PDF 173: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Native original PDF 174: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Native original PDF 175: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}
