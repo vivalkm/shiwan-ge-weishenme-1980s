@@ -1,6 +1,6 @@
 # OCR verification status
 
-Last checkpoint: 2026-12-17 (America/Los_Angeles).
+Last checkpoint: 2026-12-18 (America/Los_Angeles).
 
 ## Resume here
 
@@ -22,6 +22,36 @@ four removals are the open F175 (Plant II 065), F176 (Physics II 012), F177
 (Physics II 038), and F178 (Plant I 059) editorial holds. Their archived text
 remains unchanged. No previously verified entry was lost for a numbering-only
 reason, and no replacement entries account for the change.
+
+## Content continuation (2026-12-18)
+
+- Reconciled the current verified-reader gate: 1,611 verified, 117 older
+  exceptions, and 174 excluded via active findings (173 editorial holds plus
+  one omitted historical passage). The sets are disjoint. Metadata and
+  independent review found no older exception that can be promoted through
+  OCR repair or rescanning alone: Chemistry I/II 60/49, Earth Science I 4,
+  Astronomy I 4. Chemistry II 041 has an unread closing byline (PDF 101)
+  but also an independent editorial hold; better credit evidence alone
+  cannot verify the article. No held bodies were reopened or changed.
+- Added two separate primary-source modern notes: the International Space
+  Station as a real example of heat transfer in the thermos article
+  (物理_2:003), and why perihelion/aphelion dates vary in the seasons article
+  (气象_1:025). The registry now has 11 notes; original text is unchanged.
+- Added four claim-backed, cross-volume candidate links in the existing
+  optional editorial sidecar: 物理_2:003 → 气象_1:049 (heat transfer, p004–006
+  and p003–005), 数学_1:084 → 气象_1:025 (shadow angle and seasonal warmth,
+  p004/p008 and p004), 气象_1:045 → 天文_1:029 (equinoxes and polar daylight,
+  p001 and p001–003), and 天文_1:029 → 气象_1:023 (polar points versus
+  latitudes, p002/p002a and p003). There are seven trial links total; no
+  legacy link was retargeted. Both sidecars passed validation against the
+  immutable verified article titles and content fingerprints.
+- Next: continue evidence-backed notes and related-article links, not
+  editorial holds. For the next set, start with the existing astronomy
+  notes on Gaia (天文_1:103) and exoplanets (天文_1:108), and identify a
+  scan-verified optics or observation article that explains each mechanism
+  before adding a link. Keep the pilot size limits explicit before adding
+  more than 12 notes. Feature testing, UI/navigation redesign, and any release
+  remain deferred. No generated data or offline copies were replaced.
 
 ## Product handoff: verified content feeds the existing webapp
 

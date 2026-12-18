@@ -46,6 +46,18 @@
       "type": "topic",
       "label": "日照与影长",
       "aliases": []
+    },
+    {
+      "id": "heat-transfer",
+      "type": "topic",
+      "label": "传热与散热",
+      "aliases": []
+    },
+    {
+      "id": "polar-day-night",
+      "type": "topic",
+      "label": "极昼与极夜",
+      "aliases": []
     }
   ],
   "articleTags": [
@@ -111,6 +123,42 @@
       "contentSha256": "fc58acca6d403057d0a75f1398ceabed4c1ef01bf1534a5a025ec34b90088ae4",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "物理_2:003",
+      "conceptId": "heat-transfer",
+      "title": "为什么热水瓶能保温？",
+      "printedPage": 3,
+      "contentSha256": "1eaf8c27698738cf4d1a31dd74869fb6ef7c7d361f1eccf5f301be18180e9392",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:049",
+      "conceptId": "heat-transfer",
+      "title": "为什么一天中最高温度出现在下午，而最低温度出现在日出前？",
+      "printedPage": 103,
+      "contentSha256": "2df98e05794505c2b1d0b668352131ab304f5f996591af7025a97ec562b667e7",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:029",
+      "conceptId": "polar-day-night",
+      "title": "在南极和北极为什么半年是白天，半年是夜晚？",
+      "printedPage": 63,
+      "contentSha256": "a82026a57a48ff565e87417a0bca67572405ec503d7f4a7a09ab94831da1f26c",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:023",
+      "conceptId": "polar-day-night",
+      "title": "南、北极的气候是怎样的？",
+      "printedPage": 47,
+      "contentSha256": "f5e93599362ee09f9f36af7ffca8f19907a34708385d330aa4747b3d4b417504",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -133,6 +181,34 @@
       "targetId": "气象_1:025",
       "type": "background_for",
       "rationaleZh": "先看春夏秋冬怎样划分，再看北半球冬夏冷暖与地球离太阳远近的问题。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_2:003",
+      "targetId": "气象_1:049",
+      "type": "background_for",
+      "rationaleZh": "先从热水瓶分清传导、对流和辐射，再看地面如何吸收阳光、把热量传给空气，以及气温为什么不在正午达到最高。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "数学_1:084",
+      "targetId": "气象_1:025",
+      "type": "background_for",
+      "rationaleZh": "先看光线照得越斜，影子为什么越长；再看阳光的照射角度和白昼长短怎样影响冬夏冷暖。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "气象_1:045",
+      "targetId": "天文_1:029",
+      "type": "background_for",
+      "rationaleZh": "春分和秋分时太阳直射赤道。把这两个节气放到两极来看，就能理解为什么极点的漫长白昼大致从一个分日持续到下一个分日。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "天文_1:029",
+      "targetId": "气象_1:023",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "天文篇解释为什么两个极点的极昼和极夜相反；气象篇从极圈往极点看，比较不同纬度的极昼和极夜有多长。",
       "decision": "candidate"
     }
   ]
