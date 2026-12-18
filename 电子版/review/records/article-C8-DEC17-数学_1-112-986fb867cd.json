@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-112-986fb867cd",
+  "kind": "article_transcription",
+  "article_id": "数学_1:112",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "986fb867cdd659f73428c843cf0a5961dc6ecc113afbee840dbe21009bf9d368",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:14:34.562060+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 费鹤良.\nbody: Full original prose, formulas and figure relations independently checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored all six original figures and their source sequence.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    306,
+    307,
+    308,
+    309
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "配料和适当调味品",
+      "after": "配料和适当的调味品",
+      "why": "PDF 306 prints the omitted 的."
+    },
+    {
+      "target": "fig-folding-experiment-scale",
+      "before": "assets/restored/数学_1/112-folding-experiment-scale.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-scale-full.png",
+      "why": "Original complete figure PDF 307, normalized box (0.255, 0.588, 0.825, 0.664)."
+    },
+    {
+      "target": "fig-folding-experiment-1618",
+      "before": "assets/restored/数学_1/112-folding-experiment-1618.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-1618-full.png",
+      "why": "Original complete figure PDF 307, normalized box (0.255, 0.776, 0.818, 0.852)."
+    },
+    {
+      "target": "fig-folding-experiment-first-fold",
+      "before": "assets/restored/数学_1/112-folding-experiment-first-fold.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-first-fold-full.png",
+      "why": "Original complete figure PDF 308, normalized box (0.18, 0.155, 0.745, 0.25)."
+    },
+    {
+      "target": "fig-folding-experiment-1382",
+      "before": "assets/restored/数学_1/112-folding-experiment-1382.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-1382-full.png",
+      "why": "Original complete figure PDF 308, normalized box (0.282, 0.602, 0.64, 0.679)."
+    },
+    {
+      "target": "fig-folding-experiment-1236",
+      "before": "assets/restored/数学_1/112-folding-experiment-1236.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-1236-full.png",
+      "why": "Original complete figure PDF 308, normalized box (0.285, 0.815, 0.641, 0.904)."
+    },
+    {
+      "target": "fig-folding-experiment-1472",
+      "before": "assets/restored/数学_1/112-folding-experiment-1472.png",
+      "after": "assets/restored/数学_1/112-folding-experiment-1472-full.png",
+      "why": "Original complete figure PDF 309, normalized box (0.627, 0.211, 0.874, 0.302)."
+    },
+    {
+      "target": "fig-folding-experiment-1618",
+      "before": "position 4",
+      "after": "after eq001",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-folding-experiment-first-fold",
+      "before": "position 4",
+      "after": "before p004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-folding-experiment-1382",
+      "before": "position 10",
+      "after": "after p007",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-folding-experiment-1236",
+      "before": "position 10",
+      "after": "after eq004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-folding-experiment-1472",
+      "before": "position 10",
+      "after": "after p008",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 306,
+      "view": "full_page",
+      "note": "Original PDF 306 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 307,
+      "view": "full_page",
+      "note": "Original PDF 307 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 308,
+      "view": "full_page",
+      "note": "Original PDF 308 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 309,
+      "view": "full_page",
+      "note": "Original PDF 309 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-116-140cbcdcda",
+  "kind": "article_transcription",
+  "article_id": "数学_1:116",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "140cbcdcdab3f33bfb448cd05286e6db5237a6f739b9aa2acf70a96c77c80299",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:14:44.912007+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王诗刚.\nbody: Complete original binary-conversion prose and numerical values compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Added four source calculation layouts as companion illustrations; typed equations retained.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    323,
+    324,
+    325,
+    326,
+    327,
+    328
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p024",
+      "before": "（小数2→10）",
+      "after": "（小数2—10）",
+      "why": "PDF 327 prints a dash, not an arrowhead, in this parenthesis."
+    },
+    {
+      "target": "fig-23-division-layout",
+      "before": "",
+      "after": "assets/restored/数学_1/116-eq-23-division-layout-full.png",
+      "why": "Original visual calculation layout alongside the unchanged typed equation."
+    },
+    {
+      "target": "fig-08125-multiplication-layout",
+      "before": "",
+      "after": "assets/restored/数学_1/116-eq-08125-multiplication-layout-full.png",
+      "why": "Original visual calculation layout alongside the unchanged typed equation."
+    },
+    {
+      "target": "fig-1101-multiply-and-add",
+      "before": "",
+      "after": "assets/restored/数学_1/116-eq-1101-multiply-and-add-full.png",
+      "why": "Original visual calculation layout alongside the unchanged typed equation."
+    },
+    {
+      "target": "fig-fraction-add-and-divide",
+      "before": "",
+      "after": "assets/restored/数学_1/116-eq-fraction-add-and-divide-full.png",
+      "why": "Original visual calculation layout alongside the unchanged typed equation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 323,
+      "view": "full_page",
+      "note": "Original PDF 323 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 324,
+      "view": "full_page",
+      "note": "Original PDF 324 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 325,
+      "view": "full_page",
+      "note": "Original PDF 325 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 326,
+      "view": "full_page",
+      "note": "Original PDF 326 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 327,
+      "view": "full_page",
+      "note": "Original PDF 327 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 328,
+      "view": "full_page",
+      "note": "Original PDF 328 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

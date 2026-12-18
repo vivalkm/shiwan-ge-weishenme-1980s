@@ -17,6 +17,15 @@ pages meeting the stricter whole-page completeness rule.
 Read the [C7 validation report](migration/c7-validation-report.md) and [C7 exception snapshot](migration/c7-unresolved-articles.csv).
 Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. The Mathematics I and Physics II unreadable-folio findings were resolved separately below.
 
+## Product handoff: verified content feeds the existing webapp
+
+The end product is the existing article-reading webapp, not the local verification
+preview or a separate landing page. Follow the [knowledge-library plan](knowledge-library-plan.md):
+keep schema v1, verified source and stable article IDs, then validate the existing
+reader against the split Chemistry pair, restored Physics opening, and an illustrated
+Animals article. Use the current source revision for coverage, not the planning
+snapshot. Hold review and broader search/enrichment remain separate from scan accuracy.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
@@ -29,7 +38,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r17`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r18`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -197,9 +206,16 @@ Physics II 051 needed no alteration; 052–055 figures now use complete
 original crops. In 053 both printed captions are retained and the reverse
 photo now precedes the projection photo as in the original scan.
 
-Continue consecutive non-overlapping review batches: Math I 112–116 in
-integration, Earth Science I 074–078, Plant I 073–077, Plant II 050–054
-and Physics II 056–060 subject to existing holds.
+The next Math I pass corrected 112 and 114 prose, restored full artwork and
+proper article order in 112–114, and restored four original visual calculations
+in 116 alongside the typed equations. 115 matched the original. Earth I 074
+and Plant I 077 each received a scan-confirmed punctuation correction.
+Plant II 055–064 needed no additional changes after skipping existing holds
+and previously corrected entries.
+
+Continue consecutive non-overlapping batches: Math I 117–121, Earth I 079–083,
+Plant I 078 onward, Plant II 065 onward (preserve F175), and Physics II 056 onward.
+Older entries on hold remain outside the verified reading copy.
 Use the fallback only if the active review session is interrupted.
 
 

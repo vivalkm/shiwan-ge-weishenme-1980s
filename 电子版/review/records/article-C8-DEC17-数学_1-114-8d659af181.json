@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-114-8d659af181",
+  "kind": "article_transcription",
+  "article_id": "数学_1:114",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "8d659af1811c30350dd9404ab36a2fb8a6fdbc0b9d05928913104dde1be4a9c0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:14:41.535724+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王安琛.\nbody: Full original text, displayed equations and tables checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered full artwork and aligned source solution with the table it illustrates.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    315,
+    316,
+    317,
+    318
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "或是使一定人力、物力",
+      "after": "或是使一定的人力、物力",
+      "why": "PDF 315 prints the omitted 的."
+    },
+    {
+      "target": "fig-transport-input-original",
+      "before": "assets/restored/数学_1/114-transport-input-original.png",
+      "after": "assets/restored/数学_1/114-transport-input-original-full.png",
+      "why": "Original complete figure PDF 315, normalized box (0.194, 0.602, 0.904, 0.851)."
+    },
+    {
+      "target": "fig-transport-reduction-original",
+      "before": "assets/restored/数学_1/114-transport-reduction-original.png",
+      "after": "assets/restored/数学_1/114-transport-reduction-original-full.png",
+      "why": "Original complete figure PDF 316, normalized box (0.177, 0.793, 0.744, 0.899)."
+    },
+    {
+      "target": "fig-transport-decomposition-original",
+      "before": "assets/restored/数学_1/114-transport-decomposition-original.png",
+      "after": "assets/restored/数学_1/114-transport-decomposition-original-full.png",
+      "why": "Original complete figure PDF 317, normalized box (0.196, 0.179, 0.844, 0.445)."
+    },
+    {
+      "target": "fig-transport-solution-original",
+      "before": "assets/restored/数学_1/114-transport-solution-original.png",
+      "after": "assets/restored/数学_1/114-transport-solution-original-full.png",
+      "why": "Original complete figure PDF 317, normalized box (0.474, 0.641, 0.872, 0.886)."
+    },
+    {
+      "target": "fig-transport-decomposition-original",
+      "before": "position 14",
+      "after": "after p009",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-transport-solution-original",
+      "before": "position 17",
+      "after": "after table002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Original PDF 315 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "Original PDF 316 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 317,
+      "view": "full_page",
+      "note": "Original PDF 317 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 318,
+      "view": "full_page",
+      "note": "Original PDF 318 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

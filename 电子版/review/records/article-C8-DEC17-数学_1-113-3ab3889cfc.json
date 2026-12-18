@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-113-3ab3889cfc",
+  "kind": "article_transcription",
+  "article_id": "数学_1:113",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3ab3889cfcbb69b04e0418a5e9d38666e2e15e25a89e8d1969e7e0617234f3be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:14:37.914528+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 顾忠德.\nbody: Full original math-puzzle text, chart notation and boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered complete original figures and aligned them with their referencing paragraphs.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    312,
+    313,
+    314,
+    315
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-boat-river-party",
+      "before": "assets/restored/数学_1/113-boat-river-party.png",
+      "after": "assets/restored/数学_1/113-boat-river-party-full.png",
+      "why": "Original complete figure PDF 312, normalized box (0.1, 0.635, 0.589, 0.803)."
+    },
+    {
+      "target": "fig-boat-four-crossings",
+      "before": "assets/restored/数学_1/113-boat-four-crossings.png",
+      "after": "assets/restored/数学_1/113-boat-four-crossings-full.png",
+      "why": "Original complete figure PDF 313, normalized box (0.519, 0.127, 0.871, 0.481)."
+    },
+    {
+      "target": "fig-boat-flowchart",
+      "before": "assets/restored/数学_1/113-boat-flowchart.png",
+      "after": "assets/restored/数学_1/113-boat-flowchart-full.png",
+      "why": "Original complete figure PDF 313, normalized box (0.186, 0.605, 0.456, 0.882)."
+    },
+    {
+      "target": "fig-concrete-flowchart",
+      "before": "assets/restored/数学_1/113-concrete-flowchart.png",
+      "after": "assets/restored/数学_1/113-concrete-flowchart-full.png",
+      "why": "Original complete figure PDF 314, normalized box (0.128, 0.148, 0.507, 0.56)."
+    },
+    {
+      "target": "fig-number-sequence-flowchart",
+      "before": "assets/restored/数学_1/113-number-sequence-flowchart.png",
+      "after": "assets/restored/数学_1/113-number-sequence-flowchart-full.png",
+      "why": "Original complete figure PDF 314, normalized box (0.589, 0.658, 0.848, 0.875)."
+    },
+    {
+      "target": "fig-boat-four-crossings",
+      "before": "position 9",
+      "after": "after p009",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-boat-flowchart",
+      "before": "position 11",
+      "after": "after p011",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-concrete-flowchart",
+      "before": "position 12",
+      "after": "after p012",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-number-sequence-flowchart",
+      "before": "position 12",
+      "after": "after p014",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 312,
+      "view": "full_page",
+      "note": "Original PDF 312 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 313,
+      "view": "full_page",
+      "note": "Original PDF 313 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 314,
+      "view": "full_page",
+      "note": "Original PDF 314 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Original PDF 315 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

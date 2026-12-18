@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-074-6661d99bb2",
+  "kind": "article_transcription",
+  "article_id": "地学_1:074",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "6661d99bb2a6890feb4aa323d585b0677d13bf1cc587deb308b3eef893a540a1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:14:48.483924+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘兴诗.\nbody: Complete original descriptive marine geology reviewed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete branching outline without body text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "在加勒比海、红海，波斯湾和印度洋里的许多地方",
+      "after": "在加勒比海、红海、波斯湾和印度洋里的许多地方",
+      "why": "PDF 191 clearly uses an enumeration comma after 红海."
+    },
+    {
+      "target": "fig020",
+      "before": "assets/restored/地学_1/074-p190-ocr-20.svg",
+      "after": "assets/restored/地学_1/074-p190-ocr-20-full.png",
+      "why": "Original complete figure PDF 190, normalized box (0.66, 0.548, 0.875, 0.889)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF 189 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Original PDF 190 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Original PDF 191 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
