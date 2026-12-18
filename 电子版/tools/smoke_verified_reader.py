@@ -48,7 +48,10 @@ need(not (set(blocked)&set(all_active)) and not any(m['scanAllowed'] for m in hi
      'withheld identity/body/public scan leak')
 search_rows=read_js('data/search.js')
 verification=manifest['verification']
-need(verification['verifiedArticles']==len(all_active)
+statuses={aid:a['verification']['status'] for aid,a in all_active.items()}
+need(set(statuses.values()) <= {'verified','editorial_excerpt'},'Unexpected reader verification state')
+need(verification['verifiedArticles']==sum(s=='verified' for s in statuses.values())
+     and verification.get('renderedArticles',len(all_active))==len(all_active)
      and verification['totalArticles']==len(historic)
      and verification['identityOnly']==len(blocked)
      and verification['scanFilesIncluded'] is False,
@@ -335,8 +338,8 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
         ()=>original(pluto)&&evidence('2006','www.iau.org')&&!modernSection.textContent.includes('克拉维乌斯'));
       await run('black-hole imaging note has the research collaboration citation',()=>select(black),
         ()=>original(black)&&evidence('2019','eventhorizontelescope.org'));
-      await run('an unannotated verified article never inherits an annotation',()=>select(E['天文_1:137']),
-        ()=>original(E['天文_1:137'])&&!showModern()&&!modernSection.querySelector('a'));
+      await run('an unannotated verified article never inherits an annotation',()=>select(c1),
+        ()=>original(c1)&&!showModern()&&!modernSection.querySelector('a'));
       await run('a withheld fallback does not show modern editorial content',()=>{location.hash=make(withheld.v,'n='+withheld.n);},
         ()=>blocked()&&!showModern());
       await run('returning to an annotated article restores its note',()=>select(moon),()=>original(moon)&&evidence('2020','www.nasa.gov'));
