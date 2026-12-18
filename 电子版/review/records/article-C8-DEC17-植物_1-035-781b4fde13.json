@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-035-781b4fde13",
+  "kind": "article_transcription",
+  "article_id": "植物_1:035",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "781b4fde1345e25e1ec98c30611189eb93f84c49e90e82c9a1c7ae16a2bb7946",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:52:50.855450+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Complete original body and byline match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full original citrus roots.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-citrus-polyembryony",
+      "before": "assets/restored/植物_1/035-citrus-polyembryony.png",
+      "after": "assets/restored/植物_1/035-citrus-polyembryony-full.png",
+      "why": "Original complete figure PDF 89, normalized box (0.11, 0.214, 0.284, 0.555)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Original PDF 90 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

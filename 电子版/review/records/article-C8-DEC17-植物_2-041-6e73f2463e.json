@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-041-6e73f2463e",
+  "kind": "article_transcription",
+  "article_id": "植物_2:041",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "6e73f2463e15331a12cf1fad09b3acb73bae6edc3ee5b8706bd33063e9a4a4c5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:53:15.929525+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 孙鸿乔.\nbody: Exact safe original body and folio seam compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored roots and complete three source labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sorghum-wax-and-roots",
+      "before": "assets/restored/植物_2/041-sorghum-wax-and-roots.png",
+      "after": "assets/restored/植物_2/041-sorghum-wax-and-roots-full.png",
+      "why": "Original complete figure PDF 94, normalized box (0.625636, 0.342763, 0.93998, 0.828289)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Original PDF 94 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF 95 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

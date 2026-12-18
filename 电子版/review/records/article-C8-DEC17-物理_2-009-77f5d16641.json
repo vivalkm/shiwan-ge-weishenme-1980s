@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-009-77f5d16641",
+  "kind": "article_transcription",
+  "article_id": "物理_2:009",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "77f5d16641ea3629ba4d5089849fd3a602c985a162e120d4b8b5643a34505591",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:52:47.739833+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨谋.\nbody: Civilian historical thermal expansion explanation and all quantities compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored foreground of the rail-gap figure and removed stray text specks from original two-panel drawing.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rail-gaps-under-different-temperatures",
+      "before": "assets/restored/物理_2/009-rail-gaps-under-different-temperatures.png",
+      "after": "assets/restored/物理_2/009-rail-gaps-under-different-temperatures-full.png",
+      "why": "Original complete figure PDF 26, normalized box (0.163, 0.428, 0.815, 0.664)."
+    },
+    {
+      "target": "fig-rail-fastener-and-anti-creep-fastener",
+      "before": "assets/restored/物理_2/009-rail-fastener-and-anti-creep-fastener.png",
+      "after": "assets/restored/物理_2/009-rail-fastener-and-anti-creep-fastener-full.png",
+      "why": "Original complete figure PDF 28, normalized box (0.121, 0.235, 0.777, 0.476)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Original PDF 26 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Original PDF 27 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Original PDF 28 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Original PDF 29 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

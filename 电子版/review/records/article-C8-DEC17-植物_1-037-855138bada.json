@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-037-855138bada",
+  "kind": "article_transcription",
+  "article_id": "植物_1:037",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "855138badaabf4fa063c8f57b418157db97a337a90e61e17e896f638df678156",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:52:57.579683+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 殷宏章.\nbody: Complete text, byline and order match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Replaced four clipped crops with full leaves, trees and climbing foliage.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sun-and-flat-leaves",
+      "before": "assets/restored/植物_1/037-sun-and-flat-leaves.png",
+      "after": "assets/restored/植物_1/037-sun-and-flat-leaves-full.png",
+      "why": "Original complete figure PDF 93, normalized box (0.138, 0.647, 0.44, 0.855)."
+    },
+    {
+      "target": "fig-sun-and-upright-leaves",
+      "before": "assets/restored/植物_1/037-sun-and-upright-leaves.png",
+      "after": "assets/restored/植物_1/037-sun-and-upright-leaves-full.png",
+      "why": "Original complete figure PDF 94, normalized box (0.59, 0.127, 0.87, 0.316)."
+    },
+    {
+      "target": "fig-sun-and-forest-conifers",
+      "before": "assets/restored/植物_1/037-sun-and-forest-conifers.png",
+      "after": "assets/restored/植物_1/037-sun-and-forest-conifers-full.png",
+      "why": "Original complete figure PDF 94, normalized box (0.161, 0.626, 0.422, 0.85)."
+    },
+    {
+      "target": "fig-sun-and-climbing-foliage",
+      "before": "assets/restored/植物_1/037-sun-and-climbing-foliage.png",
+      "after": "assets/restored/植物_1/037-sun-and-climbing-foliage-full.png",
+      "why": "Original complete figure PDF 95, normalized box (0.1, 0.098, 0.332, 0.337)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF 93 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Original PDF 94 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF 95 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

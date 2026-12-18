@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-040-3af70c2c29",
+  "kind": "article_transcription",
+  "article_id": "植物_2:040",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3af70c2c29794bbc9349707d8e1af8e4df6e4c1ed10e54b1ef30e63f83dbeeb2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:53:12.564156+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Complete original maize prose and signed byline match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored lower artwork without unrelated prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-corn-with-tassel-ear",
+      "before": "assets/restored/植物_2/040-corn-with-tassel-ear.png",
+      "after": "assets/restored/植物_2/040-corn-with-tassel-ear-full.png",
+      "why": "Original complete figure PDF 93, normalized box (0.054934, 0.123026, 0.307223, 0.476316)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Original PDF 92 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF 93 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Original PDF 94 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

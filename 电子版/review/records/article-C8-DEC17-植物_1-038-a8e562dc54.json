@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-038-a8e562dc54",
+  "kind": "article_transcription",
+  "article_id": "植物_1:038",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "a8e562dc5493a86c6fb21740569a087d06012bbe838baed0e5d2906c34ddab71",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:53:00.929623+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 殷宏章.\nbody: Complete article compared while preserving its historical wording.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete gas-exchange labels and the original primeval landscape. Previous article figure not attached.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-leaf-photosynthesis-gas-exchange",
+      "before": "assets/restored/植物_1/038-leaf-photosynthesis-gas-exchange.png",
+      "after": "assets/restored/植物_1/038-leaf-photosynthesis-gas-exchange-full.png",
+      "why": "Original complete figure PDF 95, normalized box (0.506, 0.609, 0.817, 0.862)."
+    },
+    {
+      "target": "fig-early-land-plants-landscape",
+      "before": "assets/restored/植物_1/038-early-land-plants-landscape.png",
+      "after": "assets/restored/植物_1/038-early-land-plants-landscape-full.png",
+      "why": "Original complete figure PDF 96, normalized box (0.197, 0.565, 0.845, 0.84)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF 95 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Original PDF 96 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Original PDF 97 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

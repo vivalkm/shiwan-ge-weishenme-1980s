@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r8`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r9`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -117,6 +117,21 @@ after screening. Earth Science I 037–040, Plant I 035–038, Plant II 044–04
 and Physics II 006–010 are independently queued or being compared.
 Continue the safe work consecutively; the scheduled recovery is only for
 interruption. Do not wait for user approval between batches.
+
+### Further consecutive checkpoint
+
+Corrected ten more scan-checked articles: Earth Science I 038, Plant I
+035–038, Plant II 040/041/043/044, and Physics II 009. Restored 16 original
+illustration crops and the printed pronunciation bracket convention in
+Plant I 036. Safe neighboring text matched where checked. Earth Science I
+037 received targeted editorial metadata screening only, not a fresh full
+verification. Plant II 042/047 and Physics II 006/015 remain untouched holds.
+
+Next active checks: Math I 071–074 and Plant II 035–039 after screening;
+Physics II 011–015 safe text/figures only, with the 012 source caution to
+resolve separately. Continue at Earth Science I 041–044 and Plant I 039–043
+after screening. No confirmation is needed for ordinary corrections; the
+recovery check does not gate consecutive batches.
 
 ## Offline release preflight
 
