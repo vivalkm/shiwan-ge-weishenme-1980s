@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_1-120-c95a760c70",
+  "kind": "article_transcription",
+  "article_id": "动物_1:120",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "c95a760c709d6b8c6a23215cffd52da6fb57c94be3cb864d2b727590e2439ba4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:20:02.218179+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王幼槐.\nbody: Complete original benign fish biology article and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing complete illustration preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    223,
+    224
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "和鳐鱼等",
+      "after": "和鳐〔yáo〕鱼等",
+      "why": "PDF223 displays the first pronunciation gloss."
+    },
+    {
+      "target": "p003",
+      "before": "鲨鱼、魟以及",
+      "after": "鲨鱼、魟〔gōng〕以及",
+      "why": "The source gloss precedes the page seam."
+    },
+    {
+      "target": "p003",
+      "before": "胚体所需营养",
+      "after": "胚体所需的营养",
+      "why": "PDF224 includes 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Original PDF 223 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Original PDF 224 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

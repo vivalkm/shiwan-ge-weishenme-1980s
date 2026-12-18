@@ -29,7 +29,7 @@
   },
   "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
   "created_at": "2026-12-18T01:00:10.546240+00:00",
-  "updated_at": "2026-12-18T01:00:10.546250+00:00",
+  "updated_at": "2026-12-18T04:19:23.947534+00:00",
   "finished_at": "2026-12-18T01:00:10.546253+00:00",
   "completed": [
     "物理_1:112",
@@ -41,17 +41,21 @@
   "findings": [],
   "unresolved": [],
   "sealed_articles": {
-    "物理_1:112": "article-C6-B325-物理_1-112-29c524ab48",
-    "物理_1:113": "article-C6-B325-物理_1-113-98533a3066",
-    "物理_1:114": "article-C6-B325-物理_1-114-0ffb265474",
-    "物理_1:115": "article-C6-B325-物理_1-115-01c8888e93"
+    "物理_1:112": "article-C8-DEC17-物理_1-112-940ff8d06c",
+    "物理_1:113": "article-C8-DEC17-物理_1-113-157883f76f",
+    "物理_1:114": "article-C8-DEC17-物理_1-114-6aae2d07d8",
+    "物理_1:115": "article-C8-DEC17-物理_1-115-6c77bbdb12"
   },
   "record_ids": [
     "mapping-C6-B325",
     "article-C6-B325-物理_1-112-29c524ab48",
     "article-C6-B325-物理_1-113-98533a3066",
     "article-C6-B325-物理_1-114-0ffb265474",
-    "article-C6-B325-物理_1-115-01c8888e93"
+    "article-C6-B325-物理_1-115-01c8888e93",
+    "article-C8-DEC17-物理_1-112-940ff8d06c",
+    "article-C8-DEC17-物理_1-113-157883f76f",
+    "article-C8-DEC17-物理_1-114-6aae2d07d8",
+    "article-C8-DEC17-物理_1-115-6c77bbdb12"
   ],
   "reviewed_pdf_pages": [
     224,
@@ -66,10 +70,10 @@
     233
   ],
   "checkpoint_article_sha256": {
-    "物理_1:112": "7235bb65f5ab40f5410c0320f3c6a3efb0bcff2aeccb77ea44da53afd668439e",
-    "物理_1:113": "9f61cbca9bf8eb07860db5272c6ae82ae44ed91932de35df891de9c1148509dc",
-    "物理_1:114": "0acfc54048bca6edfbfebe0ab591dba5e92f51ed7f7fbb19b071e82a34655ab1",
-    "物理_1:115": "30dab7f59dc7f854057fe4c77ece8249a194d7ecbd950c0b4c28d42d66eea75d"
+    "物理_1:112": "6a49dc260a5dfa083a6be9ad4f9641298f6896831de145fba31d98bd7b77957d",
+    "物理_1:113": "0b97d56df041eec440317b08d666a379c61a2df85ea4cfe75d702bca1f75e40a",
+    "物理_1:114": "8d198d16c6ace388ed0b61f54198f4db66b08e3e73ac6a5eacbf09ca61316666",
+    "物理_1:115": "7a3286e3f8bb918b5751c9879813635149081a6164f634548aa5246258760cdf"
   },
   "next_action": "Continue C6-B326 at Physics I 116 on PDF 233.",
   "changed_files": [
@@ -103,6 +107,24 @@
     "source/articles/物理_1/114.json",
     "source/articles/物理_1/115.json",
     "source/context/illus.json",
-    "source/volumes/物理_1.json"
+    "source/volumes/物理_1.json",
+    "review/records/article-C8-DEC17-物理_1-112-940ff8d06c.json",
+    "assets/restored/物理_1/112-alley-echo-full.png",
+    "review/records/article-C8-DEC17-物理_1-113-157883f76f.json",
+    "assets/restored/物理_1/113-temple-wall-plan-full.png",
+    "assets/restored/物理_1/113-three-echo-path-full.png",
+    "assets/restored/物理_1/113-circular-wall-reflection-full.png",
+    "review/records/article-C8-DEC17-物理_1-114-6aae2d07d8.json",
+    "assets/restored/物理_1/114-film-sound-recording-full.png",
+    "assets/restored/物理_1/114-theater-speakers-full.png",
+    "assets/restored/物理_1/114-stereo-playback-full.png",
+    "review/records/article-C8-DEC17-物理_1-115-6c77bbdb12.json",
+    "assets/restored/物理_1/115-matter-division-schematic-full.png"
+  ],
+  "observations": [
+    "Follow-up: 物理_1:112: 1 scan-confirmed correction(s). Complete verification renewed.",
+    "Follow-up: 物理_1:113: 3 scan-confirmed correction(s). Complete verification renewed.",
+    "Follow-up: 物理_1:114: 3 scan-confirmed correction(s). Complete verification renewed.",
+    "Follow-up: 物理_1:115: 1 scan-confirmed correction(s). Complete verification renewed."
   ]
 }

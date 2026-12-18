@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r46`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r47`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -464,6 +464,8 @@ source-proofed batches and keep the application handoff anchored to verified
 article IDs rather than display order.
 
 Physics I 094–098 were checked against the scan again. Two printed sound-and-music readings and seven complete original figures were restored, preserving five existing article IDs and original reading order.
+
+Physics I 111–115/118/120 now use eleven complete original figures, and two exact original readings in 111 were restored. Five scan-confirmed corrections in Animals I 118 and 120 restore printed grammatical particles and pronunciation marks. The original fish illustrations and all nine stable article IDs are unchanged.
 
 ## Offline release preflight
 
