@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B344",
-  "status": "done",
+  "status": "blocked",
   "volume_id": "物理_2",
   "article_ids": [
     "物理_2:069",
@@ -28,29 +28,32 @@
   },
   "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "created_at": "2026-12-18T01:09:06.789352+00:00",
-  "updated_at": "2026-12-18T01:09:06.789366+00:00",
+  "updated_at": "2026-12-18T03:24:52.978679+00:00",
   "finished_at": "2026-12-18T01:09:06.789369+00:00",
   "completed": [
     "物理_2:069",
     "物理_2:070",
-    "物理_2:071",
     "物理_2:072"
   ],
-  "remaining": [],
-  "findings": [],
+  "remaining": [
+    "物理_2:071"
+  ],
+  "findings": [
+    "F181"
+  ],
   "unresolved": [],
   "sealed_articles": {
     "物理_2:069": "article-C6-B344-物理_2-069-e042939374",
     "物理_2:070": "article-C6-B344-物理_2-070-e89557d700",
-    "物理_2:071": "article-C6-B344-物理_2-071-5cf3f041f7",
-    "物理_2:072": "article-C6-B344-物理_2-072-42a3aeea89"
+    "物理_2:072": "article-C8-DEC17-物理_2-072-24b8c21688"
   },
   "record_ids": [
     "mapping-C6-B344",
     "article-C6-B344-物理_2-069-e042939374",
     "article-C6-B344-物理_2-070-e89557d700",
     "article-C6-B344-物理_2-071-5cf3f041f7",
-    "article-C6-B344-物理_2-072-42a3aeea89"
+    "article-C6-B344-物理_2-072-42a3aeea89",
+    "article-C8-DEC17-物理_2-072-24b8c21688"
   ],
   "reviewed_pdf_pages": [
     122,
@@ -67,7 +70,7 @@
     "物理_2:069": "7f9e61059ab03fbbd005f78027f8bc7d95faa818681855b4e78ee73606e775f0",
     "物理_2:070": "bf33e879e49e4ab031bd650fbfa09fe4560e9d585c91468f3b350ca8734e0029",
     "物理_2:071": "df5aac6c726e6bc27eaf52d5decfb3b097bd8a0ddbf9ce3ad39adad8fc4ac7ea",
-    "物理_2:072": "336608b9aa432b3c8fe65dad308f1ff928a4ca2e81cf843aeb85fce73125c63a"
+    "物理_2:072": "4cfc9bea59eafae276a8c26288ac963d42626ca78d140efb3821f2ba936293d4"
   },
   "next_action": "Continue C6-B345 at Physics II 073 on PDF 131.",
   "changed_files": [
@@ -100,6 +103,13 @@
     "source/articles/物理_2/071.json",
     "source/articles/物理_2/072.json",
     "source/context/illus.json",
-    "source/volumes/物理_2.json"
+    "source/volumes/物理_2.json",
+    "review/records/article-C8-DEC17-物理_2-072-24b8c21688.json",
+    "assets/restored/物理_2/072-wavelength-comparator-and-hair-illustration-full.png",
+    "review/findings/F181.json"
+  ],
+  "observations": [
+    "Follow-up: 物理_2:072: 1 scan-confirmed correction(s). Complete verification renewed.",
+    "Physics II 071 remains archival only under F181."
   ]
 }

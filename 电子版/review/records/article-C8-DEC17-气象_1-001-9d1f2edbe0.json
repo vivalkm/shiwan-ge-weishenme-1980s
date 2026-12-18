@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-001-9d1f2edbe0",
+  "kind": "article_transcription",
+  "article_id": "气象_1:001",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "9d1f2edbe0cb11d7190d25965ac8e0aad8ec2e5b773dbf74dc780bd2a2515e9d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:24:55.787995+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王鹏飞.\nbody: Complete original wording and folios checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original globe artwork and its lower boundary.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "是在人类以前",
+      "after": "是在有人类以前",
+      "why": "Original PDF 16 clearly prints the omitted 有."
+    },
+    {
+      "target": "fig-ancient-earth-atmosphere",
+      "before": "assets/restored/气象_1/001-ancient-earth-atmosphere.png",
+      "after": "assets/restored/气象_1/001-ancient-earth-atmosphere-full.png",
+      "why": "Original complete figure PDF 17, normalized box (0.116, 0.609, 0.495, 0.872)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original PDF 16 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF 17 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original PDF 18 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Original PDF 19 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

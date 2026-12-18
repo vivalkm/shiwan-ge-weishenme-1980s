@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-094-1a920191e5",
+  "kind": "article_transcription",
+  "article_id": "地学_1:094",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "1a920191e526853800c6b17ba92ebacb4096f630ba59d94be89af0b354ac66c2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:25:05.930338+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 冷兆和.\nbody: Complete original environmental explanation and labels compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full hillside figure without the neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    230,
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig008",
+      "before": "assets/restored/地学_1/094-p231-ocr-08.svg",
+      "after": "assets/restored/地学_1/094-p231-ocr-08-full.png",
+      "why": "Original complete figure PDF 231, normalized box ((0.085, 0.137, 0.552, 0.677), (0.085, 0.137, 0.227, 0.442), (0.085, 0.442, 0.282, 0.504), (0.085, 0.504, 0.552, 0.677))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Original PDF 230 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Original PDF 231 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Original PDF 232 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

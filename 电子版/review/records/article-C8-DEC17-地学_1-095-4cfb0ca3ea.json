@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-095-4cfb0ca3ea",
+  "kind": "article_transcription",
+  "article_id": "地学_1:095",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "4cfb0ca3eaeeeee830253ddc472fc5fd77f3799ab1ba327ba7f761e3f345ab9a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:25:09.030325+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王仰之.\nbody: Complete original descriptive text and folio seams checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: The original article has no illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "世界上一些缺乏淡水水源而感到苦恼的国家",
+      "after": "世界上一些因缺乏淡水水源而感到苦恼的国家",
+      "why": "Visible printed 因 on PDF 233 restores an omitted OCR character."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Original PDF 232 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Original PDF 233 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

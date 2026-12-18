@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,614 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,880 pages covered by known verified articles and 2,835
+totals are 1,902 sources, 1,613 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,879 pages covered by known verified articles and 2,833
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r22`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r23`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -260,6 +260,13 @@ Earth I 091 lost stray adjacent text from its figure. Plant II 116–118 has
 five restored figures and the printed term 凤尾 in 117. Plant II 124 is only
 an archival entry pending editorial hold F180. Continue unaffected
 work across the next separate ranges without waiting for approval.
+
+Next corrections: Meteorology I 001/002/004 source text and four artwork
+crops, Earth I 094's clean hillside diagram and 095's missing 因, Physics II 072/074 pictures, and Plant I 090's
+original end folio (metadata only, still F018). Physics II 071 remains
+archival-only under F181. Continue separate safe batches in Meteorology,
+Earth Science, Plant I and II, and Physics II and integrate the scan-proven
+corrections into the same checked source rather than a separate report.
 
 ## Offline release preflight
 

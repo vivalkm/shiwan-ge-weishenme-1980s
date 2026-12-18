@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-004-460080d5ab",
+  "kind": "article_transcription",
+  "article_id": "气象_1:004",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "460080d5abe35bebfa57529aa36ccca76b3f3948afdded357be9f944e0bdb465",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:25:02.488733+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 许以平.\nbody: Complete original weather and visible-light scattering explanation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the full original pictures and retained original order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-viewing-light-through-cloudy-water",
+      "before": "assets/restored/气象_1/004-viewing-light-through-cloudy-water.png",
+      "after": "assets/restored/气象_1/004-viewing-light-through-cloudy-water-full.png",
+      "why": "Original complete figure PDF 22, normalized box (0.503, 0.751, 0.86, 0.881)."
+    },
+    {
+      "target": "fig-skylight-scattering-paths",
+      "before": "assets/restored/气象_1/004-skylight-scattering-paths.png",
+      "after": "assets/restored/气象_1/004-skylight-scattering-paths-full.png",
+      "why": "Original complete figure PDF 23, normalized box (0.103, 0.118, 0.549, 0.513)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Original PDF 22 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF 23 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
