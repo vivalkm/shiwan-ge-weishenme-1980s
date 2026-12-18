@@ -141,6 +141,18 @@ author field blank and verify the complete text and art; never infer a credit.
   restored. No additional trimmed versions created. Keep earlier dated
   checkpoints and offline copies intact.
 - New local reader entry point: `电子版/.work/verified-reader-byline/index.html`.
+  Build and scan evidence checks passed: 1,614 fully verified, 1,616 readable
+  including the two earlier excerpts, and 286 still outside the reader. The
+  byline batch restores full prose and artwork, not edited excerpts.
+- Interim private `review-index.html` is beside that reader. It freezes the
+  original 289-entry cohort, links the three completed full articles to
+  exact normal reader IDs, and lists 286 pending metadata-only rows.
+  Rebuild with `电子版/tools/build_exclusion_review_index.py --reader-dir <pack>`.
+  The five read-only work slices confirmed that the next astronomy holds
+  have distinct viewing passages or illustration concerns; no full-text
+  clearance was asserted. First non-astronomy titles for metadata triage:
+  Chemistry I 036/110 and Chemistry II 049; benign titles alone do not
+  show the entire article is safe or scan-verified.
 
 ## Product handoff: verified content feeds the existing webapp
 
