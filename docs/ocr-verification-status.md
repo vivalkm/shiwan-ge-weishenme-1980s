@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r40`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r41`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -413,6 +413,15 @@ without changing text. Independently safe Animals I 070 and 072 matched;
 the earlier 067 pronunciation evidence remains partial, with handling
 passages untouched. Continue the remaining independent safe ranges and
 keep the existing app rendering baseline as the handoff.
+
+Physics I 037 now includes both printed 的 characters; 037/038 preserve
+complete original illustrations. 034/035 were not reopened, and 036’s
+historical operating passages remain outside this review. The source-linked
+Chemistry I 001/136 split and existing figures were independently checked
+again; no duplicate or new ID, and the browser regression remains valid.
+Animals I 077’s comma is verified in the safe opening but remains an
+unintegrated partial correction; its historical procedures were not reviewed.
+Continue the independently screened safe ranges.
 
 ## Offline release preflight
 
