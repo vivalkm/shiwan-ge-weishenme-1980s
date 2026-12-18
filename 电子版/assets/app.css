@@ -226,3 +226,10 @@ a.link-row:focus-visible, a.global-item:focus-visible { outline:2px solid var(--
 .modern-notes-provenance, .modern-note-date, .modern-notes-status { font-size:.9em }
 .modern-note+.modern-note { border-top:1px solid var(--line); padding-top:8px }
 .modern-note-text { white-space:pre-line }
+
+.modern-notes .modern-note-safety {
+  background:#fff4d6;color:#352100;border:1px solid #9a5200;
+  border-inline-start:.4rem solid #9a5200;border-radius:.4rem;padding:1rem 1.15rem;
+}
+.modern-notes .modern-note-safety h3 { color:inherit;margin:0; }
+.modern-notes .modern-note-safety p { color:inherit;margin:.55rem 0 0; }

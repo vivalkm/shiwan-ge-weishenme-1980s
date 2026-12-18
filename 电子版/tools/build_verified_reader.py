@@ -128,7 +128,8 @@ def common_characters():
 
 def historical_maps(d,vid,volume_rows,full_set):
     byord=[None]+[r['id'] for r in full_set]
-    require(len(volume_rows)==sum(r['eligible'] for r in full_set),'Incomplete dense reviewed rows')
+    require({r['id'] for r in volume_rows} <= {r['id'] for r in full_set} and
+            {r['id'] for r in full_set if r['eligible']} <= {r['id'] for r in volume_rows},'Incomplete readable rows')
     dense={r['id']:i for i,r in enumerate(volume_rows,1)}
     approved={r['id']:r for r in volume_rows}
     byid={}
@@ -145,7 +146,7 @@ def historical_maps(d,vid,volume_rows,full_set):
         withheld[p].add(aid)
     return dense,byid,byord,withheld
 
-def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=None,editorial_excerpt=False):
+def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=None,editorial_excerpt=None):
     root=resolve_repo(root)
     out=under_work(root,output)
     require(out.parent.is_dir(),'Create the dedicated ignored output parent first')
@@ -187,15 +188,13 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if modern_notes is True or (modern_notes is None and PREFIX+'knowledge/modern-notes.json' in g.objects):
             from verified_modern_notes import read_modern_notes
             notes,notes_report=read_modern_notes(g,d)
-        excerpt_report=None
-        if editorial_excerpt:
-            from verified_editorial_excerpt import link_excerpt, read_excerpt
-            excerpt_pages,excerpt_report=read_excerpt(g,d)
-            shell_files['index.html']=link_excerpt(shell_files['index.html'])
+        excerpts={}; excerpt_report=None
+        if editorial_excerpt is True or (editorial_excerpt is None and PREFIX+'knowledge/editorial-excerpts.json' in g.objects):
+            from verified_editorial_excerpt import read_excerpt
+            excerpts,excerpt_report=read_excerpt(g,d)
+        require(set(excerpts) <= excluded, 'Edited entries cannot replace a verified original')
+        visible=allowed | set(excerpts)
         work.mkdir()
-        if excerpt_report is not None:
-            for path,raw in excerpt_pages.items():
-                (work/path).write_bytes(raw)
         vdata={}; catalog={}; locations={}; ordered=[]; by_id={}
         volumes_meta=[]
         for vol in volumes:
@@ -204,11 +203,25 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             require([r['id'] for r in full_set]==vol['article_ids'],'Full historical manifest order lost: '+vid)
             volume_rows=d.execute('''SELECT a.*,i.ordinal FROM article a JOIN identity i ON i.id=a.id WHERE i.volume_id=?
                                      ORDER BY i.ordinal''',(vid,)).fetchall()
+            edited_starts={}
+            for r in full_set:
+                aid=r['id']
+                if aid not in excerpts:
+                    continue
+                e=excerpts[aid]
+                start,last=e['printedPages'][0],e['printedPages'][-1]
+                require(start not in edited_starts,'Edited article start conflict')
+                edited_starts[start]=aid
+                volume_rows.append(dict(id=aid,ordinal=r['ordinal'],start_page=start,last_page=last,
+                    legacy_end_exclusive=last+1,title=e['title'],author=e['author']))
+            volume_rows.sort(key=lambda r:r['ordinal'])
             dense, h_id, h_ord, withheld=historical_maps(d,vid,volume_rows,full_set)
             maximum=max(srcvol['maxPage'],max(v['last_page'] for v in volume_rows),max(withheld,default=0))
             page_map=[-1]; h_page=[None]; h_mode=[None]
             for page in range(1,maximum+1):
                 state,aid=resolve(d,volume=vid,p=page)
+                if page in edited_starts and state!='page':
+                    state,aid='page',edited_starts[page]
                 mode='verified' if state=='page' else ('scan_only' if state=='scan_only' else 'missing')
                 n=(dense[aid]-1) if mode=='verified' else -1
                 # Catalogue identity is exposed only when a single withheld candidate exists.
@@ -224,7 +237,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             volumes_meta.append(vmeta)
             for row in volume_rows:
                 aid=row['id']
-                require(aid in allowed,'Attempted read of excluded article')
+                require(aid in visible,'Attempted read of excluded article')
                 locations[aid]=(vid,stem,dense[aid],row['ordinal'],row['start_page'])
                 ordered.append((aid,row))
         rare_set=common_characters()
@@ -249,6 +262,28 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                                       'candidateIds':alts,'sourceId':None,'built':False}
         for aid,row in ordered:
             vid,stem,n,historical,p=locations[aid]
+            if aid in excerpts:
+                e=excerpts[aid]
+                blocks=[dict(id='excerpt-'+str(i),kind='paragraph',format='plain',
+                           text=('【原文节选，略去部分内容】' if b['kind']=='omission' else '')+b['text'],
+                           pdf_pages=[b['pdfPage']]) for i,b in enumerate(e['blocks'],1)]
+                parts=[b['text'] for b in blocks]
+                original=''.join(b['text'] for b in e['blocks'] if b['kind']=='original')
+                rowout={'n':n,'historicalOrdinal':historical,'legacyArticleN':int(aid.split(':',1)[1]),
+                        'sourceId':aid,'page':p,'last':row['last_page'],'end':row['legacy_end_exclusive'],
+                        'title':row['title'],'author':row['author'],'blocks':blocks,'paras':parts,
+                        'py':[pinyins(t) for t in parts],'chars':sum(map(len,parts)),'summary':'',
+                        'core':[],'cids':[],'progress':[],'notes':[],'easy':False,'rare':[],'ratio':0,
+                        'links':[],'stableLinkCandidates':[],'pendingLinks':[],
+                        'verification':{'status':'editorial_excerpt'},
+                        'editorialModernNote':{'warning':e['warning'],'text':e['modernNote'],'sources':e['sources']}}
+                by_id[aid]=rowout
+                vdata[vid]['articles'].append(rowout)
+                search.append([stem,p,rowout['title'],original,n,aid,historical])
+                # Use the same block-aware index, but keep editorial callouts and omissions out of it.
+                search_fields[aid]=focused_fields({'author':row['author'],'blocks':[
+                    b for b,source in zip(blocks,e['blocks']) if source['kind']=='original']},[])
+                continue
             require(aid not in excluded,'Attempted open of a held article')
             raw=g.read(article_path(aid))
             require(sha(raw)==row['source_sha256'],'Frozen approved article differs from tested Stage 1 data')
@@ -303,7 +338,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             vdata[vid]['articles'].append(rowout)
             search.append([stem,p,rowout['title'],''.join(parts),n,aid,historical])
         require(set(emitted_assets)==set(original_asset_paths),'Approved figure inventory did not match emitted files')
-        require(len(search)==len(by_id)==len(allowed) and not set(by_id)&excluded,'Generated search and article identity drift')
+        require(len(search)==len(by_id)==len(visible) and set(by_id)==visible,'Generated search and article identity drift')
         h=hashlib.sha256()
         h.update(APPDATA.encode())
         h.update(COMMIT.encode())
@@ -331,15 +366,13 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         for file in (Path(__file__),Path(__file__).with_name('verified_reader_scope.py'),SCHEMA_FILE):
             h.update(file.read_bytes())
         if excerpt_report is not None:
-            for path,raw in excerpt_pages.items():
-                h.update(path.encode())
-                h.update(raw)
+            h.update(bytes.fromhex(excerpt_report['registry_sha256']))
         h.update(pinyin_version.encode('ascii'))
         manifest={'stamp':h.hexdigest()[:16],'sourceFingerprint':h.hexdigest(),'sourceMode':APPDATA,
                   'volumes':volumes_meta,'built':list(c['name'] for c in catalog.values()),'builtIds':list(catalog),
-                  'stats':{'volumes':len(volumes),'builtVolumes':len(volumes),'catalogTitles':len(allowed),'digitizedArticles':len(allowed),
+                  'stats':{'volumes':len(volumes),'builtVolumes':len(volumes),'catalogTitles':len(visible),'digitizedArticles':len(visible),
                            'digitizedPages':sum(len(v['pageMap'])-1 for v in vdata.values()),'concepts':0},
-                  'verification':{'verifiedArticles':len(allowed),'totalArticles':len(allowed)+len(excluded),'identityOnly':len(excluded),
+                  'verification':{'verifiedArticles':len(allowed),'totalArticles':len(allowed)+len(excluded),'identityOnly':len(excluded-set(excerpts)),'renderedArticles':len(visible),
                                   'notesIncluded':False,'scanFilesIncluded':False},
                   'commit':COMMIT,'private':True,'searchFieldsVersion':SEARCH_FIELDS_VERSION}
         if pilot is not None:
@@ -359,7 +392,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         write_js(work,'manifest.js','SWHY_MANIFEST',manifest)
         require(g.body_reads=={article_path(aid) for aid in allowed},'Read-body audit differs from verified metadata gate')
         report={'commit':COMMIT,'tree':g.tree,'eligible_source_digest':meta['eligible_source_digest'],'mode':APPDATA,'counts':dict(
-                volumes=len(volumes),identity=len(allowed)+len(excluded),verified=len(allowed),excluded=len(excluded),search=len(search),figures=len(emitted_assets)),
+                volumes=len(volumes),identity=len(allowed)+len(excluded),verified=len(allowed),excluded=len(excluded-set(excerpts)),editorial=len(excerpts),search=len(search),figures=len(emitted_assets)),
                 'approved_unique_body_blobs_opened':len(g.body_reads),'excluded_body_blobs_opened':0,
                 'pinyin_version':pinyin_version,'shell_source':'selected Git revision' if shell is None else 'explicit isolated original-reader shell',
                 'shell_sha256':{path:sha(raw) for path,raw in shell_files.items()},
@@ -378,7 +411,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             report['guards'][1]='no legacy annotations; modern notes use a separate file'
         if excerpt_report is not None:
             report['editorial_excerpt']=excerpt_report
-            report['guards'].append('separate opt-in editorial companion; no full held article or scan')
+            report['guards'].append('edited readings on ordinary routes; no held source body or scan')
         (work/'pack-report.json').write_text(pack_json(report)+'\n',encoding='utf-8',newline='\n')
     require(not os.path.lexists(out),'Output became occupied during build')
     work.rename(out)
@@ -397,8 +430,8 @@ def main():
     ap.add_argument('--no-modern-notes',dest='modern_notes',action='store_false',
                     help='Build without modern notes, e.g. for archive-only comparison')
     ap.set_defaults(modern_notes=None)
-    ap.add_argument('--editorial-excerpt',action='store_true',
-                    help='Include the separately labeled sunspots excerpt pilot (off by default)')
+    ap.add_argument('--editorial-excerpt',action='store_true',default=None,
+                    help='Include reviewed edited articles in their normal reading routes (default when registry exists)')
     args=ap.parse_args()
     try:
         build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot,args.modern_notes,args.editorial_excerpt)

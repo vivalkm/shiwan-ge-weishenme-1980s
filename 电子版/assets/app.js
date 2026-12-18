@@ -418,10 +418,27 @@
     return modernNotesLoading;
   }
   function renderModernNotes() {
-    if (!modernNotesEnabled) return;
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
     var a = activeVerifiedArticle();
+    var note = a && a.verification.status === 'editorial_excerpt' && a.editorialModernNote;
+    var anchor = note ? $('content') : status;
+    if (anchor && box.parentNode && anchor.parentNode === box.parentNode && box.nextElementSibling !== anchor) {
+      anchor.parentNode.insertBefore(box, anchor);
+    }
+    if (note) {
+      var refs = note.sources.map(function (source) {
+        return '<li><a class="modern-note-source" href="' + esc(source.url) +
+          '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>';
+      }).join('');
+      box.hidden = false;
+      box.innerHTML = '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
+        '<aside class="modern-note-safety" role="note" aria-label="安全提示">' +
+        '<h3>安全提示</h3><p>' + esc(note.warning) + '</p></aside>' +
+        '<p class="modern-note-text">' + esc(note.text) + '</p><h4>参考来源</h4><ul>' + refs + '</ul>';
+      status.textContent = '';
+      return;
+    }
     var rows = modernNotesData && a ?
       window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, a) : [];
     box.hidden = !rows.length;
@@ -567,7 +584,7 @@
     var byId = data && data.historicalRoutes && data.historicalRoutes.byId;
     if (!byId || !Object.hasOwn(byId, id)) return null;
     var entry = byId[id], a = entry && Number.isSafeInteger(entry.n) && data.articles[entry.n - 1];
-    return a && a.sourceId === id && a.verification && a.verification.status === 'verified' ? a : null;
+    return a && a.sourceId === id && a.verification && (a.verification.status === 'verified' || a.verification.status === 'editorial_excerpt' && a.editorialModernNote) ? a : null;
   }
   function bookmarkExactRoute(request, resolved, data) {
     if (!bookmarkEnabled || request.bookmarkInvalid || request.externalRoute || resolved.blocked) return false;
@@ -847,7 +864,7 @@
       }
       var rows = raw.filter(usableSearchRow);
       if (!archiveLinks) {
-        var expected = M.verification && M.verification.verifiedArticles;
+        var expected = M.verification && (M.verification.renderedArticles ?? M.verification.verifiedArticles);
         if (rows.length !== raw.length || new Set(rows.map(function (r) { return r[5]; })).size !== rows.length ||
             (Number.isSafeInteger(expected) && expected !== rows.length)) {
           throw new Error('verified search scope mismatch');

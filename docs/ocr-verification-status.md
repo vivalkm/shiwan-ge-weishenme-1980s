@@ -94,7 +94,7 @@ and the existing full-article gate was not broadened.
   distinct. Next tranche: assess 087 (PDF 205–207) for a safe standalone
   excerpt and identify benign excluded entries that can be made readable with a
   specific scan-gap notice. Do not bulk-admit procedural holds.
-- Latest local build: `电子版/.work/verified-reader-editorial-current/index.html`,
+- Previous trial: `电子版/.work/verified-reader-editorial-current/index.html`,
   with 1,611 full verified entries, two editorial companions, 11 modern
   notes and nine candidate cross-links. No app script or existing copy replaced.
 
@@ -104,6 +104,15 @@ and the existing full-article gate was not broadened.
   The historical paragraphs, search index and print behavior remain unchanged.
   Safety is a distinct, labeled annotation with a high-contrast bordered callout
   before each excerpt. It stays visible independently of ordinary modern notes.
+
+- Lincoln rejected standalone excerpt pages. Astronomy I 056 and 062 now
+  use ordinary article IDs, contents rows, search and reader navigation.
+  The safety callout is in “现代补注 · 非原书内容”, above the original text on
+  those two entries. Marked omissions and verified-source separation remain.
+  New builds do not create either standalone HTML companion. The reader
+  contains 1,613 readable entries (1,611 fully verified plus these two);
+  289 archive-only entries remain. Latest local entry point:
+  `电子版/.work/verified-reader-integrated/index.html`.
 
 ## Product handoff: verified content feeds the existing webapp
 
