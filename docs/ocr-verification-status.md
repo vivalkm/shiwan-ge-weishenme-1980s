@@ -45,13 +45,15 @@ reason, and no replacement entries account for the change.
   latitudes, p002/p002a and p003). There are seven trial links total; no
   legacy link was retargeted. Both sidecars passed validation against the
   immutable verified article titles and content fingerprints.
-- Next: continue evidence-backed notes and related-article links, not
-  editorial holds. For the next set, start with the existing astronomy
-  notes on Gaia (天文_1:103) and exoplanets (天文_1:108), and identify a
-  scan-verified optics or observation article that explains each mechanism
-  before adding a link. Keep the pilot size limits explicit before adding
-  more than 12 notes. Feature testing, UI/navigation redesign, and any release
-  remain deferred. No generated data or offline copies were replaced.
+- Follow-up added two mechanism links, also validated against both
+  pinned endpoints: 地学_1:007 → 天文_1:103 (terrestrial triangulation to
+  stellar parallax, p005 and p002–003) and 物理_1:108 → 天文_1:108
+  (the train-whistle Doppler effect to radial-velocity detection, p005 and
+  p003 plus the existing modern note). The pilot now has nine links.
+- Next: continue evidence-backed notes and related-article links, not editorial
+  holds. Keep the pilot size limits explicit before adding more than 12 notes
+  or 12 topics. Feature testing, UI/navigation redesign, and release remain
+  deferred. No generated data or offline copies were replaced.
 
 ## Product handoff: verified content feeds the existing webapp
 

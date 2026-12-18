@@ -58,6 +58,18 @@
       "type": "topic",
       "label": "极昼与极夜",
       "aliases": []
+    },
+    {
+      "id": "triangulation-and-parallax",
+      "type": "topic",
+      "label": "三角测量与视差",
+      "aliases": []
+    },
+    {
+      "id": "doppler-and-exoplanets",
+      "type": "topic",
+      "label": "多普勒效应与系外行星",
+      "aliases": []
     }
   ],
   "articleTags": [
@@ -159,6 +171,42 @@
       "contentSha256": "f5e93599362ee09f9f36af7ffca8f19907a34708385d330aa4747b3d4b417504",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "地学_1:007",
+      "conceptId": "triangulation-and-parallax",
+      "title": "地球的总面积是怎样知道的？",
+      "printedPage": 15,
+      "contentSha256": "1dcf3d09255b7a77512e1e213105952d623205cea857d2b96489d245f05326b9",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:103",
+      "conceptId": "triangulation-and-parallax",
+      "title": "怎样测量恒星与我们的距离？",
+      "printedPage": 229,
+      "contentSha256": "20a7c8f7b5c70ba92ac23116f319b8a99890264267066529452ce4b4824e07d3",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "物理_1:108",
+      "conceptId": "doppler-and-exoplanets",
+      "title": "为什么火车开近时，汽笛声是尖的；开远后就变成了低音？",
+      "printedPage": 203,
+      "contentSha256": "2c511d5f47bf18e017db6263d094e6142ae724ca4c178964a88f39cc119b2caf",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:108",
+      "conceptId": "doppler-and-exoplanets",
+      "title": "每一颗恒星都带有行星吗？",
+      "printedPage": 240,
+      "contentSha256": "ce249e149b3a2aa32dc2ec41d55331950b19aea6a6f262f3209d0b30c078683f",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -209,6 +257,20 @@
       "targetId": "气象_1:023",
       "type": "same_topic_different_angle",
       "rationaleZh": "天文篇解释为什么两个极点的极昼和极夜相反；气象篇从极圈往极点看，比较不同纬度的极昼和极夜有多长。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "地学_1:007",
+      "targetId": "天文_1:103",
+      "type": "background_for",
+      "rationaleZh": "测地球大小时用过三角测量。测恒星距离也用角度和已知基线，只是基线长到要借地球绕太阳公转来取得。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:108",
+      "targetId": "天文_1:108",
+      "type": "background_for",
+      "rationaleZh": "先从汽笛的声调变化认识多普勒效应，再读行星如何让恒星来回摆动。补注里的视向速度法不是听声音，而是测恒星光谱线的周期性偏移。",
       "decision": "candidate"
     }
   ]
