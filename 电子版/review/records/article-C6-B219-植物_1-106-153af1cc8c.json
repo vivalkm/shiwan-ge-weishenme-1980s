@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B219-植物_1-106-153af1cc8c",
+  "kind": "article_transcription",
+  "article_id": "植物_1:106",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "153af1cc8c07d3e28baf5a1aeda926e1086c863047fec901c19f1453a0f8af26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:12:48.694255+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    261,
+    262
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陆时万",
+      "after": "叶永烈",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "海带也是海里藻类植物，被称为“海底森林”，生长在海底。海带的长度一般在三四米左右，看上去好象一条一条棕色的大蛇。",
+      "after": "海带也是海里的藻类植物，被称为“海底森林”，生长在海底。海带的长度一般在三四米左右，看上去好象一条一条棕色的大蛇。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "与陆地上的花草比起来，海带真是大不相同。海带有假根，但它并不是用来吸取养料而是为了能够使海带固定在岩石上，所以又称作固着器。海带既没有茎，也没有枝，全身就是一条长长的“叶子”。更有趣的是，海带并不会开花结实但是也能繁殖。它的繁殖方法很奇特——先在“叶子”上长出许多口袋一样的孢子囊，囊里有许多孢子。成熟时，孢子囊破裂，里头的孢子就出来了，用长在一侧的两根鞭毛，在海里游泳。当它们落在海底的岩石上，在合适的条件下，就会发芽长成一条海带。",
+      "after": "与陆地上的花草比起来，海带真是大不相同。海带有假根，但它并不是用来吸取养料的，而是为了能够使海带固定在岩石上，所以又称作固着器。海带既没有茎，也没有枝，全身就是一条长长的“叶子”。更有趣的是，海带并不会开花结实，但是也能繁殖。它的繁殖方法很奇特——先在“叶子”上长出许多口袋一样的孢子囊，囊里有许多孢子。成熟时，孢子囊破裂，里头的孢子就出来了，用长在一侧的两根鞭毛，在海里游泳。当它们落在海底的岩石上，在合适的条件下，就会发芽长成一条海带。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p246_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-kelp-farm",
+      "before": "",
+      "after": "assets/restored/植物_1/106-kelp-farm.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Full PDF page 261, printed 246, including the part of article 106 and its figures."
+    },
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "Full PDF page 262, printed 247, including the part of article 106 and its figures."
+    }
+  ],
+  "images": []
+}

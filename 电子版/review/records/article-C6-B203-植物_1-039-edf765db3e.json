@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B203-植物_1-039-edf765db3e",
+  "kind": "article_transcription",
+  "article_id": "植物_1:039",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "edf765db3e6ce692c37c07a422873b8b35a4619cc81d9b4ddb885670ace81088",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:04:56.392444+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    98,
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "能！因为这些叶子虽然是红色的，但是叶子里也有叶绿素。至于这些叶子所以成为红色，主要是含有红色花青素的缘故，它们含的花青素很多，颜色很浓，把叶绿素的绿色盖住了。",
+      "after": "能！因为这些叶子虽然是红色的，但是叶子里也有叶绿素。至于这些叶子所以成为红色，主要是含有红色的花青素的缘故，它们含的花青素很多，颜色很浓，把叶绿素的绿色盖住了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里确有叶绿素存在。",
+      "after": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水的。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里确有叶绿素存在。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水的。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里确有叶绿素存在。",
+      "after": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水的。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里的确有叶绿素存在。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "另外，许多生长在海底的植物，象海带、紫菜，也常常是褐色或者红色的。其实，它们同样含有叶绿素，只不过绿色被另一类色素——藻褐素或藻红素遮住罢了。（湜介）",
+      "after": "另外，许多生长在海底的植物，象海带、紫菜，也常常是褐色或者红色的。其实，它们同样含有叶绿素，只不过绿色被另一类色素——藻褐素或藻红素遮住罢了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p083_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-red-leafed-tree",
+      "before": "",
+      "after": "assets/restored/植物_1/039-red-leafed-tree.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-leaf-pigment-demonstration",
+      "before": "",
+      "after": "assets/restored/植物_1/039-leaf-pigment-demonstration.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Full PDF page 98, printed 83, including the part of article 039 and its figures."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Full PDF page 99, printed 84, including the part of article 039 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "C6-B216",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:146",
+    "植物_1:091",
+    "植物_1:094",
+    "植物_1:092",
+    "植物_1:093"
+  ],
+  "pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233
+  ],
+  "input_article_sha256": {
+    "植物_1:091": "05a211d2bfa26d3e37294f5d4a85fd8257f0fba8210c4b9765926830ad6bb8ce",
+    "植物_1:094": "787950595a2f74545df007c53ed10d698de659333be3e866e718f5b8d8a35bd2",
+    "植物_1:092": "40125973ed17f52e198b7cef4e7ad891520cf9beb39cb191cf0be6307814cb02",
+    "植物_1:093": "e49a38f058a8c1d998e12bda5e490c46c922aca14f534ee757927b89aff7786d",
+    "植物_1:146": "0211f12e885d0a7453bfd552596e5e8ecb433b883dafae54bc1287ede3b3557f"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:11:56.454611+00:00",
+  "findings": [
+    "F019",
+    "F020"
+  ],
+  "unresolved": [
+    "植物_1:092: A separately titled narcissus article appears at the end of the archived combined entry. Its historical child-facing sharps demonstration is held; no duplicated text or figures were created.",
+    "植物_1:093: Historical indoor fumigation and pesticide guidance on editorial hold; source unchanged."
+  ],
+  "completed": [
+    "植物_1:146",
+    "植物_1:091",
+    "植物_1:094"
+  ],
+  "remaining": [
+    "植物_1:092",
+    "植物_1:093"
+  ],
+  "sealed_articles": {
+    "植物_1:146": "article-C6-B216-植物_1-146-1da8e4d5b4",
+    "植物_1:091": "article-C6-B216-植物_1-091-24b097c7c1",
+    "植物_1:094": "article-C6-B216-植物_1-094-193969ed68"
+  },
+  "record_ids": [
+    "mapping-C6-B216",
+    "mapping-C6-B216-219-folio",
+    "mapping-C6-B216-221-folio",
+    "mapping-C6-B216-229-folio",
+    "article-C6-B216-植物_1-146-1da8e4d5b4",
+    "article-C6-B216-植物_1-091-24b097c7c1",
+    "article-C6-B216-植物_1-094-193969ed68"
+  ],
+  "reviewed_pdf_pages": [
+    219,
+    220,
+    221,
+    229,
+    230,
+    231,
+    232
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:146": "dc91908f2f852ad439f471c6fec996e882a6d806b47272406eaad8bc2a4ca8b4",
+    "植物_1:091": "bc11fe8eb09b3d571aa45bca9aab442ea24b009956ba3912ed5262be9a69057d",
+    "植物_1:094": "ede7d8ba7330b5204e4d81f108822dc5df89b6b4cce49dc33d021b1e5a3dfe0f",
+    "植物_1:092": "40125973ed17f52e198b7cef4e7ad891520cf9beb39cb191cf0be6307814cb02",
+    "植物_1:093": "e49a38f058a8c1d998e12bda5e490c46c922aca14f534ee757927b89aff7786d"
+  },
+  "updated_at": "2026-12-18T00:12:04.912348+00:00",
+  "finished_at": "2026-12-18T00:12:04.912354+00:00",
+  "next_action": "Continue C6-B217 at Plant I 095 on PDF 233.",
+  "changed_files": [
+    "assets/restored/植物_1/091-bonsai-pine.png",
+    "assets/restored/植物_1/091-bonsai-split-plum.png",
+    "assets/restored/植物_1/091-bonsai-stem-cross-section.png",
+    "assets/restored/植物_1/091-bonsai-trained-tree.png",
+    "assets/restored/植物_1/094-cordyceps-fungi-on-insect-hosts.png",
+    "assets/restored/植物_1/146-lingzhi-fruiting-bodies.png",
+    "assets/restored/植物_1/146-lingzhi-variable-form.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B216-219-folio-only.png",
+    "review/evidence/pilot/C6-B216-221-folio-only.png",
+    "review/evidence/pilot/C6-B216-229-folio-only.png",
+    "review/evidence/pilot/C6-B216-footers.png",
+    "review/findings/F019.json",
+    "review/findings/F020.json",
+    "review/history/coverage/植物_1-06463ef0758e536e91a268bc1f293a710e575e0726be2f5cfc8b46215c53e91d.json",
+    "review/records/article-C6-B216-植物_1-091-24b097c7c1.json",
+    "review/records/article-C6-B216-植物_1-094-193969ed68.json",
+    "review/records/article-C6-B216-植物_1-146-1da8e4d5b4.json",
+    "review/records/mapping-C6-B216-219-folio.json",
+    "review/records/mapping-C6-B216-221-folio.json",
+    "review/records/mapping-C6-B216-229-folio.json",
+    "review/records/mapping-C6-B216.json",
+    "review/whole-pages/植物_1-0219.json",
+    "review/whole-pages/植物_1-0220.json",
+    "review/whole-pages/植物_1-0221.json",
+    "review/whole-pages/植物_1-0229.json",
+    "review/whole-pages/植物_1-0230.json",
+    "review/whole-pages/植物_1-0231.json",
+    "review/whole-pages/植物_1-0232.json",
+    "source/articles/植物_1/091.json",
+    "source/articles/植物_1/094.json",
+    "source/articles/植物_1/146.json",
+    "source/context/illus.json",
+    "source/volumes/植物_1.json"
+  ]
+}

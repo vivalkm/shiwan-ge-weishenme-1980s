@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B200-植物_1-027-783eb15ba3",
+  "kind": "article_transcription",
+  "article_id": "植物_1:027",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "783eb15ba37185957be65cc6d2a77db805a066837fbfe90914869dd426423032",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:04:06.272714+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    69,
+    70,
+    71
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么小檗开花时雄蕊会打虫子？",
+      "after": "为什么小蘗开花时雄蕊会打虫子？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "马炜梁",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p006",
+      "before": "十大功劳属植物在我国约有五十种，它和小蘖属植物一样，也有花丝扑打昆虫的特点。这两类植物在一般公园和植物园里都有栽培，可供观赏。",
+      "after": "十大功劳属植物在我国约有五十种，它和小蘗属植物一样，也有花丝扑打昆虫的特点。这两类植物在一般公园和植物园里都有栽培，可供观赏。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p054_0.jpg, assets/illus/植物_1/p055_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-barberry-stamens",
+      "before": "",
+      "after": "assets/restored/植物_1/027-barberry-stamens.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-barberry-branch",
+      "before": "",
+      "after": "assets/restored/植物_1/027-barberry-branch.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Full PDF page 69, printed 54, including the part of article 027 and its figures."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Full PDF page 70, printed 55, including the part of article 027 and its figures."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Full PDF page 71, printed 56, including the part of article 027 and its figures."
+    }
+  ],
+  "images": []
+}

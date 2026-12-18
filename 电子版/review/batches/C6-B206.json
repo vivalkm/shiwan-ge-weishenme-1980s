@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "C6-B206",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:051",
+    "植物_1:052",
+    "植物_1:138",
+    "植物_1:053",
+    "植物_1:054"
+  ],
+  "pdf_pages": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "input_article_sha256": {
+    "植物_1:051": "44da7c40cdece10dfedd5457300de2211dcf0ed2fceeb85ef82ab2978527d8e0",
+    "植物_1:052": "ee1e1450bb1160d86351c5e8de06f561b4efc9f2f1acb034fdf2dc91690a563c",
+    "植物_1:053": "f50db4c2c3cb00a43c781eda8a64173d729f28b467e2bb2ed6346c5849129af7",
+    "植物_1:054": "2115ec569302d8d93b90ff8cb099a63e0b4b66701ee413e91763a9dee8181a8f",
+    "植物_1:138": "9edca54548ee3b09a45f6932164b3ec0df09c3ad47261e9835fcf77bc8e73dcf"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:05:54.669485+00:00",
+  "findings": [
+    "F010",
+    "F011"
+  ],
+  "unresolved": [
+    "植物_1:051: The independent leaf-fertilizer article includes an unsafe historical tracer demonstration. Preserve source text, and do not prepare reader-facing instructions.",
+    "植物_1:053: The independent article on flower color includes an unsafe historical demonstration with corrosives. Existing source is unchanged."
+  ],
+  "completed": [
+    "植物_1:138",
+    "植物_1:052",
+    "植物_1:054"
+  ],
+  "remaining": [
+    "植物_1:051",
+    "植物_1:053"
+  ],
+  "sealed_articles": {
+    "植物_1:138": "article-C6-B206-植物_1-138-f047cffbb4",
+    "植物_1:052": "article-C6-B206-植物_1-052-c2495864a7",
+    "植物_1:054": "article-C6-B206-植物_1-054-b472ffbf7f"
+  },
+  "record_ids": [
+    "mapping-C6-B206",
+    "article-C6-B206-植物_1-138-f047cffbb4",
+    "article-C6-B206-植物_1-052-c2495864a7",
+    "article-C6-B206-植物_1-054-b472ffbf7f"
+  ],
+  "reviewed_pdf_pages": [
+    124,
+    125,
+    126,
+    127,
+    130,
+    131,
+    132
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:051": "44da7c40cdece10dfedd5457300de2211dcf0ed2fceeb85ef82ab2978527d8e0",
+    "植物_1:052": "bc16a42953b8d3c277da3ce20f1800379ce5ead5717e8744bc9a37dd75a25fa6",
+    "植物_1:138": "cfbf372a3cf4fd90e41a62b18bc0e1c742a50250ca4748a39d710a5aea6ba579",
+    "植物_1:053": "f50db4c2c3cb00a43c781eda8a64173d729f28b467e2bb2ed6346c5849129af7",
+    "植物_1:054": "919d135c3262a5a89c3f0881182dbf07ee55052d53e75734805de719390c0c32"
+  },
+  "updated_at": "2026-12-18T00:06:03.494514+00:00",
+  "finished_at": "2026-12-18T00:06:03.494521+00:00",
+  "next_action": "Continue C6-B207 at Plant I 055 on PDF 133.",
+  "changed_files": [
+    "assets/restored/植物_1/054-jasmine-volatile-oils.png",
+    "assets/restored/植物_1/054-rose-volatile-oils.png",
+    "assets/restored/植物_1/054-smelling-flower-garden.png",
+    "assets/restored/植物_1/138-plant-flavors-botanical-and-produce.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B206-footers.png",
+    "review/findings/F010.json",
+    "review/findings/F011.json",
+    "review/history/coverage/植物_1-fff2bc84381b6859f8c6ab9528fd49f15765378f62fd2dc5aedf751f738cea3b.json",
+    "review/records/article-C6-B206-植物_1-052-c2495864a7.json",
+    "review/records/article-C6-B206-植物_1-054-b472ffbf7f.json",
+    "review/records/article-C6-B206-植物_1-138-f047cffbb4.json",
+    "review/records/mapping-C6-B206.json",
+    "review/whole-pages/植物_1-0124.json",
+    "review/whole-pages/植物_1-0125.json",
+    "review/whole-pages/植物_1-0126.json",
+    "review/whole-pages/植物_1-0127.json",
+    "review/whole-pages/植物_1-0130.json",
+    "review/whole-pages/植物_1-0131.json",
+    "review/whole-pages/植物_1-0132.json",
+    "source/articles/植物_1/052.json",
+    "source/articles/植物_1/054.json",
+    "source/articles/植物_1/138.json",
+    "source/context/illus.json",
+    "source/volumes/植物_1.json"
+  ]
+}

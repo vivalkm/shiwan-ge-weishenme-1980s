@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B210",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:067",
+    "植物_1:068",
+    "植物_1:069",
+    "植物_1:070"
+  ],
+  "pdf_pages": [
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+  ],
+  "input_article_sha256": {
+    "植物_1:067": "56c39894b4c8a0c373c7ca45b2bbdf76a6ad91996adff463a01735533c6a754f",
+    "植物_1:068": "594f0421912031e905c1a504d928baf7bd97545980ba2e1d26cdc9ed0eec167b",
+    "植物_1:069": "70102386c8ccda35dd3df11dcc8bdad247738fb4c100e8da626ee09b79d6e0ae",
+    "植物_1:070": "173dab8b589cec68e32e491bdb499e8d77478f2c6521da52de1bae395cbf25d0"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:08:46.309888+00:00",
+  "findings": [
+    "F015"
+  ],
+  "unresolved": [
+    "植物_1:069: An unsafe historical wilderness ingestion suggestion is on editorial hold. Existing source is unchanged."
+  ],
+  "completed": [
+    "植物_1:067",
+    "植物_1:068",
+    "植物_1:070"
+  ],
+  "remaining": [
+    "植物_1:069"
+  ],
+  "sealed_articles": {
+    "植物_1:067": "article-C6-B210-植物_1-067-adb99564f5",
+    "植物_1:068": "article-C6-B210-植物_1-068-7f7a7671d3",
+    "植物_1:070": "article-C6-B210-植物_1-070-e4c80452e7"
+  },
+  "record_ids": [
+    "mapping-C6-B210",
+    "article-C6-B210-植物_1-067-adb99564f5",
+    "article-C6-B210-植物_1-068-7f7a7671d3",
+    "article-C6-B210-植物_1-070-e4c80452e7"
+  ],
+  "reviewed_pdf_pages": [
+    162,
+    163,
+    164,
+    165,
+    168,
+    169
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:067": "06e804645ec8aed2a64e69a700bc34a9687d3f86f9f2204d0255724415385c91",
+    "植物_1:068": "609f8c6a93f893fe54b8fa2a26abded1b6005bf62c4aa0bed7f4096f2bb3cca8",
+    "植物_1:069": "70102386c8ccda35dd3df11dcc8bdad247738fb4c100e8da626ee09b79d6e0ae",
+    "植物_1:070": "9ba86d193114a484034eb4b9ac83c1a8046c7431d36755b95712e8969f554093"
+  },
+  "updated_at": "2026-12-18T00:08:55.379977+00:00",
+  "finished_at": "2026-12-18T00:08:55.379986+00:00",
+  "next_action": "Continue C6-B211 at Plant I 071 on PDF 169.",
+  "changed_files": [
+    "assets/restored/植物_1/067-sensitive-plant.png",
+    "assets/restored/植物_1/068-lotus-pond.png",
+    "assets/restored/植物_1/068-water-chestnut.png",
+    "assets/restored/植物_1/070-desert-oleander.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B210-footers.png",
+    "review/findings/F015.json",
+    "review/history/coverage/植物_1-b1467caa9b4f86569e9fde724f383f2821f977a5ecde327f689502c3dc5266bb.json",
+    "review/records/article-C6-B210-植物_1-067-adb99564f5.json",
+    "review/records/article-C6-B210-植物_1-068-7f7a7671d3.json",
+    "review/records/article-C6-B210-植物_1-070-e4c80452e7.json",
+    "review/records/mapping-C6-B210.json",
+    "review/whole-pages/植物_1-0162.json",
+    "review/whole-pages/植物_1-0163.json",
+    "review/whole-pages/植物_1-0164.json",
+    "review/whole-pages/植物_1-0165.json",
+    "review/whole-pages/植物_1-0168.json",
+    "review/whole-pages/植物_1-0169.json",
+    "source/articles/植物_1/067.json",
+    "source/articles/植物_1/068.json",
+    "source/articles/植物_1/070.json",
+    "source/context/illus.json"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B223-植物_1-120-27ba99b56d",
+  "kind": "article_transcription",
+  "article_id": "植物_1:120",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "27ba99b56d96603c85df1d3d4294ba4b1983d9d938b9d699d8192fad6d358936",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:13:52.015618+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    285,
+    286
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "黃智明",
+      "after": "褚瑞芝",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "地球上有几十万种植物。在所有这么多的植物中，有爬在地上的小草也有几十米甚至百余米高的大树。最小的小草我们暂且别说它，那么，世界上哪一种树算得上最大最高呢？",
+      "after": "地球上有几十万种植物。在所有这么多的植物中，有爬在地上的小草，也有几十米甚至百余米高的大树。最小的小草我们暂且别说它，那么，世界上哪一种树算得上最大最高呢？",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p270_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-giant-sequoia-with-trunk-tunnel",
+      "before": "",
+      "after": "assets/restored/植物_1/120-giant-sequoia-with-trunk-tunnel.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 285,
+      "view": "full_page",
+      "note": "Full PDF page 285, printed 270, including the part of article 120 and its figures."
+    },
+    {
+      "pdf_page": 286,
+      "view": "full_page",
+      "note": "Full PDF page 286, printed 271, including the part of article 120 and its figures."
+    }
+  ],
+  "images": []
+}

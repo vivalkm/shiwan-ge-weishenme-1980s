@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B207-植物_1-056-1fb4ebc79b",
+  "kind": "article_transcription",
+  "article_id": "植物_1:056",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1fb4ebc79b5e5e0945a4bf2644e2db2fda9747f7a6abb97d8c4ba6a911514f92",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:06:12.288080+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 121; observed fragments: 植物_1:056. Printed 122; observed fragments: 植物_1:056, 植物_1:057.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "赵同芳",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "那么，植物体内的电是怎样产生的呢？植物产生电流的原因很多，例如在根部，电流可以从一个部位向另一部位周转。引起电流流动的原因是根细胞对于矿物质元素的吸收和分布不平衡的关系。假如把豆苗的根培植在氯化钾溶液中，氯化钾的离子就进入根内，钾在根内向尖端细胞集中，由此产生上部的细胞内阴离子的浓度高，而根尖阳离子多，结果，电流就向阳极移动。但这种电流强度很小，据计算，需要一千亿条这种根发的电，才可以点亮一盏100瓦的电灯。所以，有的人把这种根的发电，比做一台微型发电机。",
+      "after": "那么，植物体内的电是怎样产生的呢？植物产生电流的原因很多，例如在根部，电流可以从一个部位向另一部位周转。引起电流流动的原因是根细胞对于矿物质元素的吸收和分布不平衡的关系。假如把豆苗的根培植在氯化钾溶液中，氯化钾的离子就进入根内，钾在根内向尖端细胞集中，由此产生上部的细胞内阴离子的浓度高，而根尖阳离子多，结果，电流就向阳极移动。但这种电流的强度很小，据计算，需要一千亿条这种根发的电，才可以点亮一盏100瓦的电灯。所以，有的人把这种根的发电，比做一台微型发电机。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "由于科学技术的不断发展，今天，已把生物电作为一项专门的科学来研究了。这门新学科叫电生理学。（赵同芳）",
+      "after": "由于科学技术的不断发展，今天，已把生物电作为一项专门的科学来研究了。这门新学科叫电生理学。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p121_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-seedling-root-electrical-polarity",
+      "before": "",
+      "after": "assets/restored/植物_1/056-seedling-root-electrical-polarity.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Full PDF page 136, printed 121, including the part of article 056 and its figures."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Full PDF page 137, printed 122, including the part of article 056 and its figures."
+    }
+  ],
+  "images": []
+}

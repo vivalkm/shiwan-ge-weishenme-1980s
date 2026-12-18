@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B209-植物_1-064-bb40f109c1",
+  "kind": "article_transcription",
+  "article_id": "植物_1:064",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "bb40f109c1b6aced1e24402e4bc67629f0793764bc69e73e45d9fa96412a456c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:07:11.816422+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "黄智明",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "一般来说，春天开花的树木，它们的叶和花的各部分都在上年秋天就已长成，并包在芽里，如果在秋末冬初，当叶子落了以后，摘一个芽解剖开来看看，就可以看见它们的雏形了。到春天，气温逐渐升高，各部分细胞都很快分裂生长起来，因此，花的各部分和叶都伸展开来，讓出芽的外面，形成开花长叶的现象。",
+      "after": "一般来说，春天开花的树木，它们的叶和花的各部分都在上年秋天就已长成，并包在芽里，如果在秋末冬初，当叶子落了以后，摘一个芽解剖开来看看，就可以看见它们的雏形了。到春天，气温逐渐升高，各部分的细胞都很快分裂生长起来，因此，花的各部分和叶都伸展开来，露出芽的外面，形成开花长叶的现象。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "不同的植物有不同结构的芽，一种发育为营养枝叫叶芽，一种是里面有花或花序的雏形叫花芽，还有一种发育为枝但又有花或花序的叫混合芽。",
+      "after": "不同的植物有不同结构的芽，一种发育为营养枝的叫叶芽，一种是里面有花或花序的雏形叫花芽，还有一种发育为枝但又有花或花序的叫混合芽。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "每一种植物的各个器官的功能，对环境的温度条件都是有它的特殊要求的。桃树的叶芽和花芽生长，对温度的要求差不多相同，因此，到春天花和叶就差不多同时开放。腊梅和玉兰则有点不同，它们花芽生长所需要的温度比较低，初春的温度已满足了它生长的需要，花芽就逐渐长大起来而开花。但对叶芽来说，这种气温还是太低，没有满足它生长需要，因而仍然潜伏着，没有长大。后来，温度逐渐升高，满足它生长需要的时候，叶芽才慢慢长大。因此腊梅和玉兰就形成先开花后长叶的现象。",
+      "after": "每一种植物的各个器官的功能，对环境的温度条件都是有它的特殊要求的。桃树的叶芽和花芽的生长，对温度的要求差不多相同，因此，到春天花和叶就差不多同时开放。腊梅和玉兰则有点不同，它们的花芽生长所需要的温度比较低，初春的温度已满足了它生长的需要，花芽就逐渐长大起来而开花。但对叶芽来说，这种气温还是太低，没有满足它生长需要，因而仍然潜伏着，没有长大。后来，温度逐渐升高，满足它生长需要的时候，叶芽才慢慢长大。因此，腊梅和玉兰就形成先开花后长叶的现象。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p141_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-wintersweet-magnolia-and-buds",
+      "before": "",
+      "after": "assets/restored/植物_1/064-wintersweet-magnolia-and-buds.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Full PDF page 156, printed 141, including the part of article 064 and its figures."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Full PDF page 157, printed 142, including the part of article 064 and its figures."
+    }
+  ],
+  "images": []
+}

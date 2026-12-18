@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "C6-B214",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:084",
+    "植物_1:085",
+    "植物_1:086",
+    "植物_1:144",
+    "植物_1:145",
+    "植物_1:083"
+  ],
+  "pdf_pages": [
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "input_article_sha256": {
+    "植物_1:084": "609e63a0b83014f98dc397e89056c455665b8d3ea4f6cdbf26f3c9cf0c8712b6",
+    "植物_1:085": "f1cdcdb86b365850e60642c1b462ac63941ad9ce3e3f7d02a4ccab2a3c5c20b7",
+    "植物_1:086": "2968eca2081e26d5cf71dc3ad2b89bea802c393b272c8df00fee1c90c05758a7",
+    "植物_1:083": "26954a607e0c8df13e82120799976e967362954265bf40ef91818df8167fbc3a",
+    "植物_1:144": "634af0c4400557f603cdacdffb68d432dc16adc56047e956bec648cc8257e2e9",
+    "植物_1:145": "bec487b8d7b437349fd126f3f50b994f2804a02bd36ff2365a491ce0b1926c00"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:11:04.551816+00:00",
+  "findings": [
+    "F017"
+  ],
+  "unresolved": [
+    "植物_1:083: Historical environmental warnings rely on unsupported hazardous-exposure thresholds; archived text unchanged."
+  ],
+  "completed": [
+    "植物_1:144",
+    "植物_1:145",
+    "植物_1:084",
+    "植物_1:085",
+    "植物_1:086"
+  ],
+  "remaining": [
+    "植物_1:083"
+  ],
+  "sealed_articles": {
+    "植物_1:144": "article-C6-B214-植物_1-144-9f6227682e",
+    "植物_1:145": "article-C6-B214-植物_1-145-3f2d67778c",
+    "植物_1:084": "article-C6-B214-植物_1-084-4366af78e2",
+    "植物_1:085": "article-C6-B214-植物_1-085-d87cd7875f",
+    "植物_1:086": "article-C6-B214-植物_1-086-7f9542b963"
+  },
+  "record_ids": [
+    "mapping-C6-B214",
+    "mapping-C6-B214-200-folio",
+    "article-C6-B214-植物_1-144-9f6227682e",
+    "article-C6-B214-植物_1-145-3f2d67778c",
+    "article-C6-B214-植物_1-084-4366af78e2",
+    "article-C6-B214-植物_1-085-d87cd7875f",
+    "article-C6-B214-植物_1-086-7f9542b963"
+  ],
+  "reviewed_pdf_pages": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:084": "8c33a3e8ab64a575d6e3276cf1d86a62b77ae2336a82e96e5f37952f4139157e",
+    "植物_1:085": "5435f67a6d18523812b27d14e0f27a1daaea904e9c256398424d7d92b2397e70",
+    "植物_1:086": "1f434f3dda46f0e6c68d5efa2cc4b371a34b36c131ab8f28ffda6bcdd2539995",
+    "植物_1:144": "4aa3259e2835049e8802fc26b4c08fecb82b1e9334a9f869fdde297009644f70",
+    "植物_1:145": "c71285dd515df483c1d012f82c6bcbd16f19a69cfdd0537dbd116b4daed9b33f",
+    "植物_1:083": "26954a607e0c8df13e82120799976e967362954265bf40ef91818df8167fbc3a"
+  },
+  "updated_at": "2026-12-18T00:11:18.150672+00:00",
+  "finished_at": "2026-12-18T00:11:18.150677+00:00",
+  "next_action": "Continue C6-B215 at Plant I 087 on PDF 210.",
+  "changed_files": [
+    "assets/restored/植物_1/085-park-tree-noise-buffer.png",
+    "assets/restored/植物_1/085-urban-traffic-and-noise.png",
+    "assets/restored/植物_1/086-begonia-leaf-cutting.png",
+    "assets/restored/植物_1/086-leafy-cutting-rooting.png",
+    "assets/restored/植物_1/086-stem-cutting-in-bed.png",
+    "assets/restored/植物_1/144-bark-graft.png",
+    "assets/restored/植物_1/144-cut-graft.png",
+    "assets/restored/植物_1/144-tongue-graft.png",
+    "assets/restored/植物_1/144-woody-stem-cross-section.png",
+    "assets/restored/植物_1/145-flowering-cactus-assortment.png",
+    "assets/restored/植物_1/145-grafted-cactus.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B214-200-folio-only.png",
+    "review/evidence/pilot/C6-B214-footers.png",
+    "review/findings/F017.json",
+    "review/history/coverage/植物_1-863dadaf8401cedc8217c3d25363c892c46d4b75d01c5e1aa43f7a4169081eb6.json",
+    "review/records/article-C6-B214-植物_1-084-4366af78e2.json",
+    "review/records/article-C6-B214-植物_1-085-d87cd7875f.json",
+    "review/records/article-C6-B214-植物_1-086-7f9542b963.json",
+    "review/records/article-C6-B214-植物_1-144-9f6227682e.json",
+    "review/records/article-C6-B214-植物_1-145-3f2d67778c.json",
+    "review/records/mapping-C6-B214-200-folio.json",
+    "review/records/mapping-C6-B214.json",
+    "review/whole-pages/植物_1-0200.json",
+    "review/whole-pages/植物_1-0201.json",
+    "review/whole-pages/植物_1-0202.json",
+    "review/whole-pages/植物_1-0203.json",
+    "review/whole-pages/植物_1-0204.json",
+    "review/whole-pages/植物_1-0205.json",
+    "review/whole-pages/植物_1-0206.json",
+    "review/whole-pages/植物_1-0207.json",
+    "review/whole-pages/植物_1-0208.json",
+    "review/whole-pages/植物_1-0209.json",
+    "review/whole-pages/植物_1-0210.json",
+    "source/articles/植物_1/084.json",
+    "source/articles/植物_1/085.json",
+    "source/articles/植物_1/086.json",
+    "source/articles/植物_1/144.json",
+    "source/articles/植物_1/145.json",
+    "source/context/illus.json",
+    "source/volumes/植物_1.json"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B198-植物_1-019-eb40300fab",
+  "kind": "article_transcription",
+  "article_id": "植物_1:019",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "eb40300fab322914fe3d43ffa0f46be65b295804e05e77789bab6f52720c9624",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:03:18.168811+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    55,
+    56
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "汪嘉熙",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "原来，竹子是一种属于禾本科的常绿植物，它有长在地下的地下茎（俗称竹鞭），地下茎是横着长的，中间稍空，和地上的竹子一样有着节，而且节多而密，在节上长着许多须根和芽。一些芽发育成为竹笋或竹子，另一些并不长出地面，只在土壤里横向生长，发育成新的竹鞭，当它还嫩的时候，把它挖出来吃，就叫“鞭笋”。在秋冬时芽在土壤里生长，外面包着笋壳还没有露出地面，肥大的采掘出来就是“冬笋”。",
+      "after": "原来，竹子是一种属于禾本科的常绿植物，它有长在地下的地下茎（俗称竹鞭），地下茎是横着长的，中间稍空，和地上的竹子一样有着节，而且节多而密，在节上长着许多须根和芽。一些芽发育成为竹笋或竹子，另一些并不长出地面，只在土壤里横向生长，发育成新的竹鞭，当它还嫩的时候，把它挖出来吃，就叫“鞭笋”。在秋冬时，芽在土壤里生长，外面包着笋壳还没有露出地面，肥大的采掘出来就是“冬笋”。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "原来，竹子是一种属于禾本科的常绿植物，它有长在地下的地下茎（俗称竹鞭），地下茎是横着长的，中间稍空，和地上的竹子一样有着节，而且节多而密，在节上长着许多须根和芽。一些芽发育成为竹笋或竹子，另一些并不长出地面，只在土壤里横向生长，发育成新的竹鞭，当它还嫩的时候，把它挖出来吃，就叫“鞭笋”。在秋冬时，芽在土壤里生长，外面包着笋壳还没有露出地面，肥大的采掘出来就是“冬笋”。",
+      "after": "原来，竹子是一种属于禾本科的常绿植物，它有长在地下的地下茎（俗称竹鞭），地下茎是横着长的，中间稍空，和地上的竹子一样有着节，而且节多而密，在节上长着许多须根和芽。一些芽发育成为竹笋或竹子，另一些并不长出地面，只在土壤里横向生长，发育成新的竹鞭，当它还嫩的时候，把它挖出来吃，就叫“鞭笋”。在秋冬时，芽在土壤里生长，外面包着笋壳，还没有露出地面，肥大的采掘出来就是“冬笋”。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p001-question",
+      "before": "",
+      "after": "为什么春季下雨后，竹笋长得特别快呢？",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p040_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-bamboo-shoot-and-culm-sections",
+      "before": "",
+      "after": "assets/restored/植物_1/019-bamboo-shoot-and-culm-sections.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-mature-bamboo-clump",
+      "before": "",
+      "after": "assets/restored/植物_1/019-mature-bamboo-clump.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Full PDF page 55, printed 40, including the part of article 019 and its figures."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Full PDF page 56, printed 41, including the part of article 019 and its figures."
+    }
+  ],
+  "images": []
+}

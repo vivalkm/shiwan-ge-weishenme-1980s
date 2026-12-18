@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "C6-B209",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:063",
+    "植物_1:064",
+    "植物_1:065",
+    "植物_1:066"
+  ],
+  "pdf_pages": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+  ],
+  "input_article_sha256": {
+    "植物_1:063": "adfb796112608d9d02554fcbed4efd0c8773646d19e318e3bde8d0685cb63b88",
+    "植物_1:064": "232312ad54c571de03d047c5c968436bdb92ae577e6d6798f319140d1c5aaba4",
+    "植物_1:065": "752105624e605a25516e3e3d9ce0862bd2ef07dd1c3d0492212cc5f5ba093131",
+    "植物_1:066": "aefd798830b6ee660ebbdb364cc9ce36812d9e07eb270196b23401cec4c69f2c"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:07:09.770617+00:00",
+  "findings": [
+    "F014"
+  ],
+  "unresolved": [
+    "植物_1:063: Historical treatment parameters are tied to a poisonous plant example. Leave the source text untouched; preserve only safe heading, author and folio evidence."
+  ],
+  "completed": [
+    "植物_1:064",
+    "植物_1:065",
+    "植物_1:066"
+  ],
+  "remaining": [
+    "植物_1:063"
+  ],
+  "sealed_articles": {
+    "植物_1:064": "article-C6-B209-植物_1-064-bb40f109c1",
+    "植物_1:065": "article-C6-B209-植物_1-065-c81602d56d",
+    "植物_1:066": "article-C6-B209-植物_1-066-e245ebe535"
+  },
+  "record_ids": [
+    "mapping-C6-B209",
+    "article-C6-B209-植物_1-064-bb40f109c1",
+    "article-C6-B209-植物_1-065-c81602d56d",
+    "article-C6-B209-植物_1-066-e245ebe535"
+  ],
+  "reviewed_pdf_pages": [
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:063": "adfb796112608d9d02554fcbed4efd0c8773646d19e318e3bde8d0685cb63b88",
+    "植物_1:064": "5513760b91a1bf5a01e0c1eee1c7a3cde0c3aac92d703cd0a216b198ee6d900d",
+    "植物_1:065": "42624d628647e55a0aca75673dfadc0b3f9350b3459aaf6d94e0efc0ed753198",
+    "植物_1:066": "8a7f477cad76c60e65fb66a640ed6ddd1d781588713054048349a54cd1cea143"
+  },
+  "updated_at": "2026-12-18T00:07:17.606400+00:00",
+  "finished_at": "2026-12-18T00:07:17.606407+00:00",
+  "next_action": "Continue C6-B210 at Plant I 067 on PDF 162.",
+  "changed_files": [
+    "assets/restored/植物_1/064-wintersweet-magnolia-and-buds.png",
+    "assets/restored/植物_1/065-dodder-on-host-plant.png",
+    "assets/restored/植物_1/065-dodder-parasitic-root.png",
+    "assets/restored/植物_1/066-climbing-tendril-sequence.png",
+    "assets/restored/植物_1/066-morning-glory-twining.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B209-footers.png",
+    "review/findings/F014.json",
+    "review/history/coverage/植物_1-994ac76514bf4ae096ae816235c25c21d2a77d870073d505ceae668c65af9f12.json",
+    "review/records/article-C6-B209-植物_1-064-bb40f109c1.json",
+    "review/records/article-C6-B209-植物_1-065-c81602d56d.json",
+    "review/records/article-C6-B209-植物_1-066-e245ebe535.json",
+    "review/records/mapping-C6-B209.json",
+    "review/whole-pages/植物_1-0156.json",
+    "review/whole-pages/植物_1-0157.json",
+    "review/whole-pages/植物_1-0158.json",
+    "review/whole-pages/植物_1-0159.json",
+    "review/whole-pages/植物_1-0160.json",
+    "review/whole-pages/植物_1-0161.json",
+    "source/articles/植物_1/064.json",
+    "source/articles/植物_1/065.json",
+    "source/articles/植物_1/066.json",
+    "source/context/illus.json"
+  ]
+}

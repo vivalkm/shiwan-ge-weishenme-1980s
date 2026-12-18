@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B213-植物_1-081-0dd109b9fc",
+  "kind": "article_transcription",
+  "article_id": "植物_1:081",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "0dd109b9fc578bd9493cef6a8fcb38f7029d3141ab09788467986f76de0516a0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:10:25.465850+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    195,
+    196
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "赵同芳",
+      "after": "严德庆",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "夏季下阵雨以后比较凉爽，这是由于水从液体蒸发成气体时，需要吸收大量热，随着水分不断的蒸发，地面热逐渐被带走，因此会使人觉得凉爽。",
+      "after": "夏季下阵雨以后比较凉爽，这是由于水从液体蒸发成气体时，需要吸收大量的热，随着水分不断的蒸发，地面热逐渐被带走，因此会使人觉得凉爽。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p001",
+      "before": "夏季下阵雨以后比较凉爽，这是由于水从液体蒸发成气体时，需要吸收大量的热，随着水分不断的蒸发，地面热逐渐被带走，因此会使人觉得凉爽。",
+      "after": "夏季下阵雨以后比较凉爽，这是由于水从液体蒸发成气体时，需要吸收大量的热，随着水分不断的蒸发，地面的热逐渐被带走，因此会使人觉得凉爽。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "懂得了这个道理，就很容易爽的原因了。",
+      "after": "懂得了这个道理，就很容易了解为什么夏天在树林里比较凉爽的原因了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "你不要以为树林里静悄悄的，没有什么动静；其实那里正在进行着繁忙的生命活动。你不相信吗？别的不说，先说树木蒸腾作用吧，树上的叶子在不断地散发着大量的水分，好象不断地在向空中喷水一样。树林越茂密，向空中散发出的水分越多，就越使人感到涼爽。",
+      "after": "你不要以为树林里静悄悄的，没有什么动静；其实那里正在进行着繁忙的生命活动。你不相信吗？别的不说，先说树木的蒸腾作用吧，树上的叶子在不断地散发着大量的水分，好象不断地在向空中喷水一样。树林越茂密，向空中散发出的水分越多，就越使人感到涼爽。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "你不要以为树林里静悄悄的，没有什么动静；其实那里正在进行着繁忙的生命活动。你不相信吗？别的不说，先说树木的蒸腾作用吧，树上的叶子在不断地散发着大量的水分，好象不断地在向空中喷水一样。树林越茂密，向空中散发出的水分越多，就越使人感到涼爽。",
+      "after": "你不要以为树林里静悄悄的，没有什么动静；其实那里正在进行着繁忙的生命活动。你不相信吗？别的不说，先说树木的蒸腾作用吧，树上的叶子在不断地散发着大量的水分，好象不断地在向空中喷水一样。树林越茂密，向空中散发出的水分越多，就越使人感到凉爽。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p180_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-forest-evaporation-and-shade",
+      "before": "",
+      "after": "assets/restored/植物_1/081-forest-evaporation-and-shade.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Full PDF page 195, printed 180, including the part of article 081 and its figures."
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Full PDF page 196, printed 181, including the part of article 081 and its figures."
+    }
+  ],
+  "images": []
+}

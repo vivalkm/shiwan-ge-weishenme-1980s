@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B199-植物_1-023-b829e59930",
+  "kind": "article_transcription",
+  "article_id": "植物_1:023",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b829e5993042ac283cef645a911712705beb8fc22a120b09cc48fd329f278eb5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:03:47.856595+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed gloss recorded without body duplication: [{'page': 61, 'word': '荑', 'printed': 'tí'}, {'page': 62, 'word': '杞', 'printed': 'qǐ'}]\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    60,
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "汪劲武",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "植物学上，杨和柳是有严格区别的：杨树有四十种以上，统一归成杨属；柳树有三百多种，统一名为柳属。因此如果能分清这两个属，就算是找到了区分杨和柳的窍门。",
+      "after": "植物学上，杨和柳是有严格区别的：杨树有四十种以上，统一归成杨属；柳树有三百多种，统一名为柳属。因此，如果能分清这两个属，就算是找到了区分杨和柳的窍门。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "春天，杨和柳都要放花，到树下去拾些花看看，杨和柳的花都成串，样子象毛毛虫，植物学上叫做柔荑〔t花序。仔细检查一下这种花序可以看到，杨树的花序上每朵花都有一苞片，苞片边缘分裂成尖尖的裂片；而柳树的苞片就没有裂口。此外，杨树的雄花内没有蜜腺，而柳树的雄花内却有蜜腺。",
+      "after": "春天，杨和柳都要放花，到树下去拾些花看看，杨和柳的花都成串，样子象毛毛虫，植物学上叫做柔荑花序。仔细检查一下这种花序可以看到，杨树的花序上每朵花都有一苞片，苞片边缘分裂成尖尖的裂片；而柳树的苞片就没有裂口。此外，杨树的雄花内没有蜜腺，而柳树的雄花内却有蜜腺。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "不管杨属和柳属都有柔荑花序，它们果实中的种子总要带白毛，成熟时随风飞舞，称为柳絮或杨花，形成了“春城无处不飞花”的景色。由于这个共同性格，所以植物学上把它们统称为杨柳科。最普通的种类有：毛白杨、银白杨、加拿大杨、笔杨、小叶杨、青杨等。柳树常见的为垂柳、旱柳、河柳、杞〔q门柳等。",
+      "after": "不管杨属和柳属都有柔荑花序，它们果实中的种子总要带白毛，成熟时随风飞舞，称为柳絮或杨花，形成了“春城无处不飞花”的景色。由于这个共同性格，所以植物学上把它们统称为杨柳科。最普通的种类有：毛白杨、银白杨、加拿大杨、笔杨、小叶杨、青杨等。柳树常见的为垂柳、旱柳、河柳、杞柳等。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p046_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-poplar-willow-branches",
+      "before": "",
+      "after": "assets/restored/植物_1/023-poplar-willow-branches.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-poplar-willow-trees",
+      "before": "",
+      "after": "assets/restored/植物_1/023-poplar-willow-trees.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Full PDF page 60, printed 45, including the part of article 023 and its figures."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Full PDF page 61, printed 46, including the part of article 023 and its figures."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Full PDF page 62, printed 47, including the part of article 023 and its figures."
+    }
+  ],
+  "images": []
+}

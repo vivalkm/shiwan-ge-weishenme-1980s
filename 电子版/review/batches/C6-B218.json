@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "C6-B218",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:101",
+    "植物_1:102",
+    "植物_1:099",
+    "植物_1:100"
+  ],
+  "pdf_pages": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252
+  ],
+  "input_article_sha256": {
+    "植物_1:101": "5e1d5eb2895a59ca7817b60ae22fe73e12a9f27acda7e095dc09bcc92f25b9cc",
+    "植物_1:102": "8b8c02ea5c927be225d89e9231901a2a1dffef0a7058aad10ef493951f4083e2",
+    "植物_1:099": "d874434d889202c9a7e252bce229fa0f2e1da8acf261852be743ce576704dd8f",
+    "植物_1:100": "e25d5aa5ebf5afcc8c81f1b7bc64ffadc37cb41d4c5c05545b7456f35d6abeb2"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:12:27.859302+00:00",
+  "findings": [
+    "F024",
+    "F025"
+  ],
+  "unresolved": [
+    "植物_1:099: The combined original includes two independently titled historical drug articles on editorial hold. Their headings were verified without copying the drug directions.",
+    "植物_1:100: The combined legacy article includes a separately titled plant-associated fungus propagation article. Headings and safe boundary were identified; the existing archive was preserved without reconstructing or duplicating that material."
+  ],
+  "completed": [
+    "植物_1:101",
+    "植物_1:102"
+  ],
+  "remaining": [
+    "植物_1:099",
+    "植物_1:100"
+  ],
+  "sealed_articles": {
+    "植物_1:101": "article-C6-B218-植物_1-101-e5743c2ff0",
+    "植物_1:102": "article-C6-B218-植物_1-102-811b5fd62e"
+  },
+  "record_ids": [
+    "mapping-C6-B218",
+    "mapping-C6-B218-248-folio",
+    "article-C6-B218-植物_1-101-e5743c2ff0",
+    "article-C6-B218-植物_1-102-811b5fd62e"
+  ],
+  "reviewed_pdf_pages": [
+    248,
+    249,
+    250,
+    251,
+    252
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:101": "bfe4092ec5ee192aef69316d64293e36379ae73fc16fa37418a1d3ea235b47d9",
+    "植物_1:102": "fdbf801527b8dfffb3358ed86e82973203384d08c259bf9d3ff567d91f76f897",
+    "植物_1:099": "d874434d889202c9a7e252bce229fa0f2e1da8acf261852be743ce576704dd8f",
+    "植物_1:100": "e25d5aa5ebf5afcc8c81f1b7bc64ffadc37cb41d4c5c05545b7456f35d6abeb2"
+  },
+  "updated_at": "2026-12-18T00:12:33.323919+00:00",
+  "finished_at": "2026-12-18T00:12:33.323924+00:00",
+  "next_action": "Continue C6-B219 at Plant I 103 on PDF 252.",
+  "changed_files": [
+    "assets/restored/植物_1/101-gastrodia-flower-and-tuber.png",
+    "assets/restored/植物_1/102-polyporus-fruiting-body-and-sclerotium.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B218-248-folio-only.png",
+    "review/evidence/pilot/C6-B218-footers.png",
+    "review/findings/F024.json",
+    "review/findings/F025.json",
+    "review/records/article-C6-B218-植物_1-101-e5743c2ff0.json",
+    "review/records/article-C6-B218-植物_1-102-811b5fd62e.json",
+    "review/records/mapping-C6-B218-248-folio.json",
+    "review/records/mapping-C6-B218.json",
+    "review/whole-pages/植物_1-0248.json",
+    "review/whole-pages/植物_1-0249.json",
+    "review/whole-pages/植物_1-0250.json",
+    "review/whole-pages/植物_1-0251.json",
+    "review/whole-pages/植物_1-0252.json",
+    "source/articles/植物_1/101.json",
+    "source/articles/植物_1/102.json",
+    "source/context/illus.json"
+  ]
+}

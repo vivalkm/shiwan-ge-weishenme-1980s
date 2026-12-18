@@ -4,37 +4,68 @@
   "volume_id": "植物_1",
   "legacy_n": 39,
   "title": "为什么红色的叶子也能进行光合作用？",
-  "author": "",
+  "author": "湜介",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "植物的绿叶，被人们称为“绿色的工厂”。谁都知道，植物要制造有机物质，要进行光合作用，一定要有叶绿素存在。",
-      "pdf_pages": null
+      "pdf_pages": [
+        98
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "但是，有些植物，例如糖萝卜、红苋菜、秋海棠的叶子，常常是红色或者紫红色的，它们也能进行光合作用吗？",
-      "pdf_pages": null
+      "pdf_pages": [
+        98
+      ]
+    },
+    {
+      "id": "fig-red-leafed-tree",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        98
+      ],
+      "asset": "assets/restored/植物_1/039-red-leafed-tree.png",
+      "asset_sha256": "19ca0f4f0a7aef9d42a22d503a7f5bc4a9027f5baa0bb638b57052d5b5767be6"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "能！因为这些叶子虽然是红色的，但是叶子里也有叶绿素。至于这些叶子所以成为红色，主要是含有红色花青素的缘故，它们含的花青素很多，颜色很浓，把叶绿素的绿色盖住了。",
-      "pdf_pages": null
+      "text": "能！因为这些叶子虽然是红色的，但是叶子里也有叶绿素。至于这些叶子所以成为红色，主要是含有红色的花青素的缘故，它们含的花青素很多，颜色很浓，把叶绿素的绿色盖住了。",
+      "pdf_pages": [
+        98
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里确有叶绿素存在。",
-      "pdf_pages": null
+      "text": "要证明这件事并不困难，只消把红叶子放在热水里煮一下，就真相大白了。花青素是很容易溶于水的，而叶绿素是不溶于水的。在热水里，花青素溶解了，叶绿素仍留在叶子中，煮过后的叶子由红变绿了，这就证明红叶子里的确有叶绿素存在。",
+      "pdf_pages": [
+        98,
+        99
+      ]
+    },
+    {
+      "id": "fig-leaf-pigment-demonstration",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        98
+      ],
+      "asset": "assets/restored/植物_1/039-leaf-pigment-demonstration.png",
+      "asset_sha256": "37b72a5522bd469821ee254acbb7a1f3d7b6163c963ba4496d05a1d88d3725d9"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "另外，许多生长在海底的植物，象海带、紫菜，也常常是褐色或者红色的。其实，它们同样含有叶绿素，只不过绿色被另一类色素——藻褐素或藻红素遮住罢了。（湜介）",
-      "pdf_pages": null
+      "text": "另外，许多生长在海底的植物，象海带、紫菜，也常常是褐色或者红色的。其实，它们同样含有叶绿素，只不过绿色被另一类色素——藻褐素或藻红素遮住罢了。",
+      "pdf_pages": [
+        99
+      ]
     }
   ],
   "source": {
@@ -72,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B203-植物_1-039-edf765db3e"
+    ]
   },
   "publication": {
     "cids": [

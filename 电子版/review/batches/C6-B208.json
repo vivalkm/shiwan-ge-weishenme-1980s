@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "C6-B208",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:059",
+    "植物_1:060",
+    "植物_1:061",
+    "植物_1:139",
+    "植物_1:062"
+  ],
+  "pdf_pages": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+  ],
+  "input_article_sha256": {
+    "植物_1:059": "35c0b2325a03835e9bfb70fe1f15cbcb4fa492609b1534fc314de6585eae8f9b",
+    "植物_1:060": "6d7259778f762edc61af5f986ab3905e957ac2da021f772b8728b52078e89de5",
+    "植物_1:061": "4beaeb5900a437a83085562d6e278a3dce2f4ea9899d07d1eb3256681217675a",
+    "植物_1:062": "c0ba45641e90446490a71040c253ef44095387473dc25de31177c5bba889d032",
+    "植物_1:139": "f58496ad3dccba8cc13d597980a0cf6e15de76cc1fca59413b79b4775e56045d"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:06:46.501262+00:00",
+  "findings": [
+    "F013"
+  ],
+  "unresolved": [
+    "植物_1:060: The legacy plant-latex entry contains unsafe ingestion and preparation advice. Its original combined archive is unchanged; two separately headed safe fragments were documented as drafts but not duplicated in the reader."
+  ],
+  "completed": [
+    "植物_1:139",
+    "植物_1:059",
+    "植物_1:061",
+    "植物_1:062"
+  ],
+  "remaining": [
+    "植物_1:060"
+  ],
+  "sealed_articles": {
+    "植物_1:139": "article-C6-B208-植物_1-139-0559e78646",
+    "植物_1:059": "article-C6-B208-植物_1-059-d089f987e4",
+    "植物_1:061": "article-C6-B208-植物_1-061-2eefc3170a",
+    "植物_1:062": "article-C6-B208-植物_1-062-94ed631a00"
+  },
+  "record_ids": [
+    "mapping-C6-B208",
+    "mapping-C6-B208-142-folio",
+    "article-C6-B208-植物_1-139-0559e78646",
+    "article-C6-B208-植物_1-059-d089f987e4",
+    "article-C6-B208-植物_1-061-2eefc3170a",
+    "article-C6-B208-植物_1-062-94ed631a00"
+  ],
+  "reviewed_pdf_pages": [
+    141,
+    142,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:059": "de8c88438fd163b644706847eb09e12d09a9597185d3262f18047b312df56649",
+    "植物_1:060": "6d7259778f762edc61af5f986ab3905e957ac2da021f772b8728b52078e89de5",
+    "植物_1:061": "6b7e3d76c68b0a7b5c3087de67c0ebbacf8fceb7c496b827a043fd4d9c0c0990",
+    "植物_1:139": "11e5189f28dc1f1f10e70be01c2883f6083f1ce0c89a64e50cc8a7a1fa105342",
+    "植物_1:062": "6a7a24c729c414ad29d047a167b9cfce213180676bb24ef726991218d7ae2c9b"
+  },
+  "updated_at": "2026-12-18T00:06:56.674532+00:00",
+  "finished_at": "2026-12-18T00:06:56.674540+00:00",
+  "next_action": "Continue C6-B209 at Plant I 063 on PDF 153.",
+  "changed_files": [
+    "assets/restored/植物_1/059-chicken-blood-vine-leaves-and-pods.png",
+    "assets/restored/植物_1/062-flower-clock-dial.png",
+    "assets/restored/植物_1/062-papaya-leaf-movement-graph.png",
+    "assets/restored/植物_1/139-morning-glory-in-sunlight.png",
+    "assets/restored/植物_1/139-night-blooming-epiphyllum.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B208-142-folio-only.png",
+    "review/evidence/pilot/C6-B208-footers.png",
+    "review/findings/F013.json",
+    "review/history/coverage/植物_1-3175c3175ecd4a4a3fe2c0e1ff073f416133b57b5dfb96f9df3fcd32a53953c9.json",
+    "review/records/article-C6-B208-植物_1-059-d089f987e4.json",
+    "review/records/article-C6-B208-植物_1-061-2eefc3170a.json",
+    "review/records/article-C6-B208-植物_1-062-94ed631a00.json",
+    "review/records/article-C6-B208-植物_1-139-0559e78646.json",
+    "review/records/mapping-C6-B208-142-folio.json",
+    "review/records/mapping-C6-B208.json",
+    "review/whole-pages/植物_1-0142.json",
+    "review/whole-pages/植物_1-0148.json",
+    "review/whole-pages/植物_1-0149.json",
+    "review/whole-pages/植物_1-0150.json",
+    "review/whole-pages/植物_1-0151.json",
+    "review/whole-pages/植物_1-0152.json",
+    "review/whole-pages/植物_1-0153.json",
+    "source/articles/植物_1/059.json",
+    "source/articles/植物_1/061.json",
+    "source/articles/植物_1/062.json",
+    "source/articles/植物_1/139.json",
+    "source/context/illus.json",
+    "source/volumes/植物_1.json"
+  ]
+}

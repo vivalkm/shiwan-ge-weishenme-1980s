@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B220-植物_1-108-882e76a2da",
+  "kind": "article_transcription",
+  "article_id": "植物_1:108",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "882e76a2da0cc43649232e1afbc0d132159478f8894b74cfb1de71cc533c0a8a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:13:02.694350+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    264,
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "卞咏梅",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "小球藻不但繁殖得快，在它小小的身躯里，可蕴藏着极丰富的蛋白质、糖、脂肪和维生素A、C，营养价值很高，远在第一次世界大战期间，曾被人用来代粮。现在有国家在糕点、菜肴里加点小球藻提取液，据说能保持香味久久不衰。这是什么缘故呢？原来，小球藻起着一种挥发成分保持剂的作用。随着科学的发展，人们将开始到宇宙间航行。小球藻体态轻盈，富有营养，在太空食品名单中占显赫地位。小球藻居然能上天，可真不简单啊！",
+      "after": "小球藻不但繁殖得快，在它小小的身躯里，可蕴藏着极丰富的蛋白质、糖、脂肪和维生素A、C，营养价值很高，远在第一次世界大战期间，曾被人用来代粮。现在有国家在糕点、菜肴里加点小球藻提取液，据说能保持香味久久不衰。这是什么缘故呢？原来，小球藻起着一种挥发成分保持剂的作用。随着科学的发展，人们将开始到宇宙间航行。小球藻体态轻盈，富有营养，在太空食品的名单中占显赫地位。小球藻居然能上天，可真不简单啊！",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "它还能下深海哩！它的光合效率非常高，可达23.5%，这个数值超过陆生植物10倍。能利用它光合作用来制造氧气吗？有人计算过：1克小球藻一天可放出1～1.5克氧气，这在军事上可大派用场了，在核潜艇上装上个质轻体小的小球藻空气净化器，它吸收人呼出的二氧化碳，不断放出氧气，循环不已，能让潜入深海的潜艇中始终保持清新的空气。",
+      "after": "它还能下深海哩！它的光合效率非常高，可达23.5%，这个数值超过陆生植物的10倍。能利用它的光合作用来制造氧气吗？有人计算过：1克小球藻一天可放出1～1.5克氧气，这在军事上可大派用场了，在核潜艇上装上个质轻体小的小球藻空气净化器，它吸收人呼出的二氧化碳，不断放出氧气，循环不已，能让潜入深海的潜艇中始终保持清新的空气。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p249_0.jpg, assets/illus/植物_1/p250_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-chlorella-vessels",
+      "before": "",
+      "after": "assets/restored/植物_1/108-chlorella-vessels.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 264,
+      "view": "full_page",
+      "note": "Full PDF page 264, printed 249, including the part of article 108 and its figures."
+    },
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "Full PDF page 265, printed 250, including the part of article 108 and its figures."
+    },
+    {
+      "pdf_page": 266,
+      "view": "full_page",
+      "note": "Full PDF page 266, printed 251, including the part of article 108 and its figures."
+    }
+  ],
+  "images": []
+}

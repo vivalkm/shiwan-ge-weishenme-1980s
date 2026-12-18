@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "C6-B223",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:120",
+    "植物_1:121",
+    "植物_1:122",
+    "植物_1:119"
+  ],
+  "pdf_pages": [
+    283,
+    284,
+    285,
+    286,
+    287,
+    288
+  ],
+  "input_article_sha256": {
+    "植物_1:120": "61079967fd8434c552f21a67b9d00586b6d040b36372ffeb9b68202ffd7fadf2",
+    "植物_1:121": "8b7f47680700713687d4c3a4e167d0c87386d87a47a91f25a6c2cc7c249a5c28",
+    "植物_1:122": "882caa5b4fe406693a6998ab3aaa72ccac24839e26f7a883604ecd596e681254",
+    "植物_1:119": "7ca86af0d4516dd7ebc5f78f76d7bd0e6a30967a01110fdc3113ef8402709318"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:13:50.202264+00:00",
+  "findings": [
+    "F027"
+  ],
+  "unresolved": [
+    "植物_1:119: Historical oral remedy for a serious symptom is on editorial hold. Original body and figures remain unchanged."
+  ],
+  "completed": [
+    "植物_1:120",
+    "植物_1:121",
+    "植物_1:122"
+  ],
+  "remaining": [
+    "植物_1:119"
+  ],
+  "sealed_articles": {
+    "植物_1:120": "article-C6-B223-植物_1-120-27ba99b56d",
+    "植物_1:121": "article-C6-B223-植物_1-121-13f0fbfc97",
+    "植物_1:122": "article-C6-B223-植物_1-122-b0e78bb39f"
+  },
+  "record_ids": [
+    "mapping-C6-B223",
+    "mapping-C6-B223-285-folio",
+    "article-C6-B223-植物_1-120-27ba99b56d",
+    "article-C6-B223-植物_1-121-13f0fbfc97",
+    "article-C6-B223-植物_1-122-b0e78bb39f"
+  ],
+  "reviewed_pdf_pages": [
+    285,
+    286,
+    287,
+    288
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:120": "1d2e1e3d022fd1087cd0d1add7f53a276c9701d4d85c39c052fee8f7f85ac6ff",
+    "植物_1:121": "d06e960b34a5675d351c011eaa77759b777631b916e121ef0b71ceb100dfe852",
+    "植物_1:122": "ddd6eb76f8c65682de3d552338b8229bb3297ad3d0abebace92947dd53da7372",
+    "植物_1:119": "7ca86af0d4516dd7ebc5f78f76d7bd0e6a30967a01110fdc3113ef8402709318"
+  },
+  "updated_at": "2026-12-18T00:13:58.020680+00:00",
+  "finished_at": "2026-12-18T00:13:58.020687+00:00",
+  "next_action": "Continue C6-B224 at Plant I 123 on PDF 289.",
+  "changed_files": [
+    "assets/restored/植物_1/120-giant-sequoia-with-trunk-tunnel.png",
+    "assets/restored/植物_1/122-ancient-cypress-by-the-yellow-emperor-mausoleum.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B223-285-folio-only.png",
+    "review/evidence/pilot/C6-B223-footers.png",
+    "review/findings/F027.json",
+    "review/history/coverage/植物_1-f31b3e07ab5ad6467360990610bf2e0abf948476f086a7cd9d1b00017f84ef30.json",
+    "review/records/article-C6-B223-植物_1-120-27ba99b56d.json",
+    "review/records/article-C6-B223-植物_1-121-13f0fbfc97.json",
+    "review/records/article-C6-B223-植物_1-122-b0e78bb39f.json",
+    "review/records/mapping-C6-B223-285-folio.json",
+    "review/records/mapping-C6-B223.json",
+    "review/whole-pages/植物_1-0285.json",
+    "review/whole-pages/植物_1-0286.json",
+    "review/whole-pages/植物_1-0287.json",
+    "review/whole-pages/植物_1-0288.json",
+    "source/articles/植物_1/120.json",
+    "source/articles/植物_1/121.json",
+    "source/articles/植物_1/122.json",
+    "source/context/illus.json"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B200-植物_1-028-4354c6e172",
+  "kind": "article_transcription",
+  "article_id": "植物_1:028",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "4354c6e172a408f19d451002a2040dcffb4fbd2b5ef65a1db1216bb58fec2924",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:04:08.514380+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "马炜梁",
+      "after": "汪嘉熙",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p005",
+      "before": "最惊人的是它的叶子。一张叶子的直径一般在2米以上，有时足有3米多，浮在水面，就象一个翠绿色的大玉盘，又象一张圆圆的桌子。一株王莲有二三十片叶子，所以能占很大一片水面。这种叶子的载重力特别大，有人曾经做了一个试验：在一张叶子上铺沙子，一碗一碗地往上倒，一直倒了75公斤沙子，那张叶子还没有下沉。难怪一个30来公斤重的孩子坐在叶子上，就安稳得好象坐在一张桌子上似的，丝毫不会摇动。大王莲的叶子哪里来的这股力量呢？关键在它的叶背面。如果把它的叶子翻过来观察，就可见到一种特殊的构造：叶脉又粗又壮，并且排列成肋条状，很象大铁桥的梁架，所以承重力特别强，是一般植物无法比拟。",
+      "after": "最惊人的是它的叶子。一张叶子的直径一般在2米以上，有时足有3米多，浮在水面，就象一个翠绿色的大玉盘，又象一张圆圆的桌子。一株王莲有二三十片叶子，所以能占很大一片水面。这种叶子的载重力特别大，有人曾经做了一个试验：在一张叶子上铺沙子，一碗一碗地往上倒，一直倒了75公斤沙子，那张叶子还没有下沉。难怪一个30来公斤重的孩子坐在叶子上，就安稳得好象坐在一张桌子上似的，丝毫不会摇晃。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "大王莲的叶子哪里来的这股力量呢？关键在它的叶背面。如果把它的叶子翻过来观察，就可见到一种特殊的构造：叶脉又粗又壮，并且排列成肋条状，很象大铁桥的梁架，所以承重力特别强，是一般植物无法比拟的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "大王莲的老家在南美洲亚马孙河，1801年欧洲人第一次发现了它，到1846年欧洲各地的植物园学会了在温室里栽培大王莲。因为它原产热带，所以要求水暖、气温高、湿度大。在温室里必须创造这样的条件，我国北京植物园就专门安排了一间暖房给它居住，每年有许多人去参",
+      "after": "大王莲的老家在南美洲亚马孙河，1801年欧洲人第一次发现了它，到1846年欧洲各地的植物园学会了在温室里栽培大王莲。因为它原产热带，所以要求水暖、气温高、湿度大。在温室里必须创造这样的条件，我国北京植物园就专门安排了一间暖房给它居住，每年有许多人去参观。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p057_0.jpg, assets/illus/植物_1/p057_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-lily-child",
+      "before": "",
+      "after": "assets/restored/植物_1/028-lily-child.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-lily-veins",
+      "before": "",
+      "after": "assets/restored/植物_1/028-lily-veins.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Full PDF page 71, printed 56, including the part of article 028 and its figures."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Full PDF page 72, printed 57, including the part of article 028 and its figures."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Full PDF page 73, printed 58, including the part of article 028 and its figures."
+    }
+  ],
+  "images": []
+}

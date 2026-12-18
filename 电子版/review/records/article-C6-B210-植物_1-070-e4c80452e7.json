@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B210-植物_1-070-e4c80452e7",
+  "kind": "article_transcription",
+  "article_id": "植物_1:070",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e4c80452e749d6d7df004865574c14bf973afefa569a9bac1c4a765248e88a54",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:08:53.127056+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么沙生植物不怕早？",
+      "after": "为什么沙生植物不怕旱？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "汪劲武",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "有的沙生植物靠深根吸地下水来抗早，根深程度往往惊人，如骆驼刺的根，可深入地下15米水源处吸水。骆刺生于我国西北沙漠里。",
+      "after": "有的沙生植物靠深根吸地下水来抗旱，根深的程度往往惊人，如骆驼刺的根，可深入地下15米水源处吸水。骆驼刺生于我国西北沙漠里。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "非洲撒哈拉大沙漠中，有一种叫“沙漠夹竹桃”植物它的叶片下面的气孔是陷在一个洞洞里的，洞口有茸毛，防止水分蒸腾过快。奇怪是它本身有一种由挥发油散出的蒸汽，笼罩树身，这样也可以防止过度蒸腾而达到抗早目的。",
+      "after": "非洲撒哈拉大沙漠中，有一种叫“沙漠夹竹桃”的植物，它的叶片下面的气孔是陷在一个洞洞里的，洞口有茸毛，防止水分蒸腾过快。奇怪的是它本身有一种由挥发油散出的蒸汽，笼罩树身，这样也可以防止过度蒸腾而达到抗旱目的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "最妙的是沙漠短命菊，这是一种小草，它的生命周期（种子—＞种子）只有几个星期，正好是在漠雨季里，下雨时，种子赶快萌发，然后出叶开花结实，结实后枯死，靠果实传代。等到旱季来时，它已经完成了生命周期，下年有雨时又靠种子萌发。巧妙地避过了干早季节。",
+      "after": "最妙的是沙漠短命菊，这是一种小草，它的生命周期（种子→种子）只有几个星期，正好是在沙漠雨季里，下雨时，种子赶快萌发，然后出叶开花结实，结实后枯死，靠果实传代。等到旱季来时，它已经完成了生命周期，下年有雨时又靠种子萌发。巧妙地避过了干旱季节。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p153_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-desert-oleander",
+      "before": "",
+      "after": "assets/restored/植物_1/070-desert-oleander.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Full PDF page 168, printed 153, including the part of article 070 and its figures."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Full PDF page 169, printed 154, including the part of article 070 and its figures."
+    }
+  ],
+  "images": []
+}

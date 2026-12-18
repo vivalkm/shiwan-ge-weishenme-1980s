@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B207-植物_1-057-35c4643caf",
+  "kind": "article_transcription",
+  "article_id": "植物_1:057",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "35c4643caf6823b8db968c0c72d25f1a47a43e840f3c892bb58b8ec09f3369f8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:06:14.077690+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 122; observed fragments: 植物_1:056, 植物_1:057. Printed 123; observed fragments: 植物_1:057. Printed 124; observed fragments: 植物_1:057, 植物_1:058.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "卞味梅",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p122_0.jpg, assets/illus/植物_1/p123_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-luminous-willow-stumps",
+      "before": "",
+      "after": "assets/restored/植物_1/057-luminous-willow-stumps.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-underwater-diver-bioluminescence",
+      "before": "",
+      "after": "assets/restored/植物_1/057-underwater-diver-bioluminescence.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Full PDF page 137, printed 122, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Full PDF page 138, printed 123, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Full PDF page 139, printed 124, including the part of article 057 and its figures."
+    }
+  ],
+  "images": []
+}

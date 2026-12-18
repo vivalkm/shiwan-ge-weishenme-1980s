@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B195-植物_1-010-1131b225a5",
+  "kind": "article_transcription",
+  "article_id": "植物_1:010",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1131b225a5ce2adf11894d06f107a04f989ca01ca1e9b31b3ecb2a5fcbcef8ad",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:02:23.515952+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    35,
+    36,
+    37
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陆时万",
+      "after": "褚瑞芝",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "当时，冰川在中国分布也很广。经我国地质学家研究，发现我国华东、华中、华南到处可以找到冰川的遗迹。不过中国的第四纪冰川，并非与欧美的冰川一样，不是成片的，而是东一块、西一块，各块不相连的“山地冰川”性质，因此，我国有许多地区未受冰川的严重影响，使极少部分的水杉幸免于难，象我国四川、湖北交界一带就成了它们的“避难所”。从此，它们就一直默默无闻地遗存在山沟里。在欧美，人们只是从地层中发掘到它的化石。",
+      "after": "当时，冰川在中国分布也很广。经我国地质学家研究，发现我国华东、华中、华南到处可以找到冰川的遗迹。不过中国的第四纪冰川，并非与欧美的冰川一样，不是成片的，而是东一块、西一块，各块不相连的“山地冰川”性质，因此，我国有许多地区未受冰川的严重影响，使极少部分的水杉幸免于难，象我国的四川、湖北交界一带就成了它们的“避难所”。从此，它们就一直默默无闻地遗存在山沟里。在欧美，人们只是从地层中发掘到它的化石。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p020_0.jpg, assets/illus/植物_1/p021_0.jpg, assets/illus/植物_1/p021_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-metasequoia-tree",
+      "before": "",
+      "after": "assets/restored/植物_1/010-metasequoia-tree.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-metasequoia-branch",
+      "before": "",
+      "after": "assets/restored/植物_1/010-metasequoia-branch.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Full PDF page 35, printed 20, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Full PDF page 36, printed 21, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Full PDF page 37, printed 22, including the part of article 010 and its figures."
+    }
+  ],
+  "images": []
+}

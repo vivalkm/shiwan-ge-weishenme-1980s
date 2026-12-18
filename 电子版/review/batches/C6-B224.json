@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "C6-B224",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:123",
+    "植物_1:125",
+    "植物_1:126",
+    "植物_1:124"
+  ],
+  "pdf_pages": [
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296
+  ],
+  "input_article_sha256": {
+    "植物_1:123": "4f5e1d45495e75cc7ae43fe972595b9a298ca15eae4fe4a80423921605153c6f",
+    "植物_1:125": "2bd8ea1308e8579d7ed3b5985b45e488806cf98c5161aa36d9cda12b8c571f83",
+    "植物_1:126": "efb716543a361dbb242ecd27413ecb208126330cb50c9bb7a26e2c3acb5a3ca8",
+    "植物_1:124": "e704304e1a62588fb10dd876d89252ddd071a0448d6e06dbe03c7a99b29b9ae4"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:14:04.999108+00:00",
+  "findings": [
+    "F028"
+  ],
+  "unresolved": [
+    "植物_1:124: Historical ingestion directions for ambiguously identified tree sap are on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_1:123",
+    "植物_1:125",
+    "植物_1:126"
+  ],
+  "remaining": [
+    "植物_1:124"
+  ],
+  "sealed_articles": {
+    "植物_1:123": "article-C6-B224-植物_1-123-a0337108ab",
+    "植物_1:125": "article-C6-B224-植物_1-125-795c4d204e",
+    "植物_1:126": "article-C6-B224-植物_1-126-fa0c2b3f1b"
+  },
+  "record_ids": [
+    "mapping-C6-B224",
+    "mapping-C6-B224-290-folio",
+    "mapping-C6-B224-292-folio",
+    "article-C6-B224-植物_1-123-a0337108ab",
+    "article-C6-B224-植物_1-125-795c4d204e",
+    "article-C6-B224-植物_1-126-fa0c2b3f1b"
+  ],
+  "reviewed_pdf_pages": [
+    289,
+    290,
+    292,
+    293,
+    294,
+    295,
+    296
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:123": "35f5f9f5b4700f99083ac50113ce8524e1de8a29bc7951c76fa9b1e18aeceaa1",
+    "植物_1:125": "5bfa51b687affb079b87ec4bf81b73c7272ee9d98016a7bb3423f215cba9dd2d",
+    "植物_1:126": "40288cb01ac28ab76a08ba258a30f5cad37fe99afeb1c37979ae2020727c0da6",
+    "植物_1:124": "e704304e1a62588fb10dd876d89252ddd071a0448d6e06dbe03c7a99b29b9ae4"
+  },
+  "updated_at": "2026-12-18T00:14:12.273070+00:00",
+  "finished_at": "2026-12-18T00:14:12.273078+00:00",
+  "next_action": "Continue C6-B225 at Plant I 127 on PDF 297.",
+  "changed_files": [
+    "assets/restored/植物_1/125-polar-plants-and-lichens.png",
+    "assets/restored/植物_1/125-reindeer-on-tundra.png",
+    "assets/restored/植物_1/126-plant-derived-foods.png",
+    "assets/restored/植物_1/126-plant-derived-materials.png",
+    "assets/restored/植物_1/126-plant-derived-textiles.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B224-290-folio-only.png",
+    "review/evidence/pilot/C6-B224-292-folio-only.png",
+    "review/evidence/pilot/C6-B224-footers.png",
+    "review/findings/F028.json",
+    "review/history/coverage/植物_1-149573592dd182f426ecc986ba63704261e49217b4ce895e6fd441f310d47b4d.json",
+    "review/records/article-C6-B224-植物_1-123-a0337108ab.json",
+    "review/records/article-C6-B224-植物_1-125-795c4d204e.json",
+    "review/records/article-C6-B224-植物_1-126-fa0c2b3f1b.json",
+    "review/records/mapping-C6-B224-290-folio.json",
+    "review/records/mapping-C6-B224-292-folio.json",
+    "review/records/mapping-C6-B224.json",
+    "review/whole-pages/植物_1-0289.json",
+    "review/whole-pages/植物_1-0290.json",
+    "review/whole-pages/植物_1-0292.json",
+    "review/whole-pages/植物_1-0293.json",
+    "review/whole-pages/植物_1-0294.json",
+    "review/whole-pages/植物_1-0295.json",
+    "review/whole-pages/植物_1-0296.json",
+    "source/articles/植物_1/123.json",
+    "source/articles/植物_1/125.json",
+    "source/articles/植物_1/126.json",
+    "source/context/illus.json"
+  ]
+}

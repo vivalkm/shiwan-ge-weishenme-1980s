@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B207",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:055",
+    "植物_1:056",
+    "植物_1:057",
+    "植物_1:058"
+  ],
+  "pdf_pages": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+  ],
+  "input_article_sha256": {
+    "植物_1:055": "f69d3376efc7768f3144f2b7c162887440b20045b4662c8f16abf65bc4be65e9",
+    "植物_1:056": "0074b8c277cbf005d46bfcbd24d78ce0ccfa5c0350f99c39846e5cb5269fd77c",
+    "植物_1:057": "6ab3d1dcfa78a3c8aaf5a63306dc4941e184a67fc4ea2e300b43f2974c87afea",
+    "植物_1:058": "41af08e5b907877cf7ff47c0c82096c03882b96c68af5784e0eb9b0f037fa6ab"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:06:10.480815+00:00",
+  "findings": [
+    "F012"
+  ],
+  "unresolved": [
+    "植物_1:055: The article contains historical handling of a highly toxic plant product and unfit preparation advice. The source remains untouched."
+  ],
+  "completed": [
+    "植物_1:056",
+    "植物_1:057",
+    "植物_1:058"
+  ],
+  "remaining": [
+    "植物_1:055"
+  ],
+  "sealed_articles": {
+    "植物_1:056": "article-C6-B207-植物_1-056-1fb4ebc79b",
+    "植物_1:057": "article-C6-B207-植物_1-057-35c4643caf",
+    "植物_1:058": "article-C6-B207-植物_1-058-157f9d9594"
+  },
+  "record_ids": [
+    "mapping-C6-B207",
+    "article-C6-B207-植物_1-056-1fb4ebc79b",
+    "article-C6-B207-植物_1-057-35c4643caf",
+    "article-C6-B207-植物_1-058-157f9d9594"
+  ],
+  "reviewed_pdf_pages": [
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:055": "f69d3376efc7768f3144f2b7c162887440b20045b4662c8f16abf65bc4be65e9",
+    "植物_1:056": "07383d6a97bc5705d02a6b1fd3b14b5f4529e2f93d6bc9b45d6bc5033e9c027b",
+    "植物_1:057": "3bec787f232883b94347774a21ba64880e349a1e2dfff624606230fe44805461",
+    "植物_1:058": "9f54410dfe84754cf76842a7402f8ff7bdea86ffb352fb395607d9033a656816"
+  },
+  "updated_at": "2026-12-18T00:06:17.919035+00:00",
+  "finished_at": "2026-12-18T00:06:17.919042+00:00",
+  "next_action": "Continue C6-B208 at Plant I 059 on PDF 141.",
+  "changed_files": [
+    "assets/restored/植物_1/056-seedling-root-electrical-polarity.png",
+    "assets/restored/植物_1/057-luminous-willow-stumps.png",
+    "assets/restored/植物_1/057-underwater-diver-bioluminescence.png",
+    "assets/restored/植物_1/058-halophytes-triptych.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B207-footers.png",
+    "review/findings/F012.json",
+    "review/records/article-C6-B207-植物_1-056-1fb4ebc79b.json",
+    "review/records/article-C6-B207-植物_1-057-35c4643caf.json",
+    "review/records/article-C6-B207-植物_1-058-157f9d9594.json",
+    "review/records/mapping-C6-B207.json",
+    "review/whole-pages/植物_1-0136.json",
+    "review/whole-pages/植物_1-0137.json",
+    "review/whole-pages/植物_1-0138.json",
+    "review/whole-pages/植物_1-0139.json",
+    "review/whole-pages/植物_1-0140.json",
+    "review/whole-pages/植物_1-0141.json",
+    "source/articles/植物_1/056.json",
+    "source/articles/植物_1/057.json",
+    "source/articles/植物_1/058.json",
+    "source/context/illus.json"
+  ]
+}

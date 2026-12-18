@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B204-植物_1-043-b5ac01a1d2",
+  "kind": "article_transcription",
+  "article_id": "植物_1:043",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b5ac01a1d28f3eba657ab695cc82d7abf6dbf247d5dc169afeb1ea415d39dd91",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:05:13.145634+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "91",
+      "after": "90",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "这样看来，空气对植物的重要性就很明显了。没有空气，植物就要被闷死和饿死。虽说植物平时除了制造日常生活所需要的食物外，还贮备着一些多余的食物。但植物体贮藏的东西毕竟有限，“吃”完了就要饿死。另外，也因为植物的能量是通过呼吸作用，将有机养料分解以后得到的，因此，呼吸不能有片刻停止。如果没有氧气，植物也就没有“力气”来活动了。将一个玻璃罩子罩住一株植物，不到二天，植物就会萎蔫下来。有时候田间积水时间一长，大豆、棉花等旱作物的根，由于得不到氧气，不能进行正常呼吸而会死亡，就是这个原因。",
+      "after": "这样看来，空气对植物的重要性就很明显了。没有空气，植物就要被闷死和饿死。虽说植物平时除了制造日常生活所需要的食物外，还贮备着一些多余的食物。但植物体贮藏的东西毕竟有限，“吃”完了就要饿死。另外，也因为植物的能量是通过呼吸作用，将有机养料分解以后得到的，因此，呼吸不能有片刻停止。如果没有氧气，植物也就没有“力气”来活动了。将一个玻璃罩子罩住一株植物，不到二天，植物就会萎蔫下来。有时候田间积水的时间一长，大豆、棉花等旱作物的根，由于得不到氧气，不能进行正常呼吸而会死亡，就是这个原因。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p089_0.jpg, assets/illus/植物_1/p090_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-leaf-stomata",
+      "before": "",
+      "after": "assets/restored/植物_1/043-leaf-stomata.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-plant-under-cover",
+      "before": "",
+      "after": "assets/restored/植物_1/043-plant-under-cover.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-uncovered-plant",
+      "before": "",
+      "after": "assets/restored/植物_1/043-uncovered-plant.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full PDF page 104, printed 89, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Full PDF page 105, printed 90, including the part of article 043 and its figures."
+    }
+  ],
+  "images": []
+}

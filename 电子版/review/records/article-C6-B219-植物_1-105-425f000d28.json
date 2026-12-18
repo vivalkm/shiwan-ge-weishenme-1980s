@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B219-植物_1-105-425f000d28",
+  "kind": "article_transcription",
+  "article_id": "植物_1:105",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "425f000d28556656d06ae57c3068aa0c9ad0911b51340ffc995ceda125cd69e4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:12:46.689629+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    259,
+    260,
+    261
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘梨",
+      "after": "陆时万",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "说乌龟会生毛，这不是怪事吗？说乌龟会长绿毛，这不是更怪的事了吗？的确有一种绿毛乌龟，身上长了绿色毛。把绿毛乌龟放在白的瓷水缸里，柔软的绿毛显得格外有趣。",
+      "after": "说乌龟会生毛，这不是怪事吗？说乌龟会长绿毛，这不是更怪的事了吗？的确有一种绿毛乌龟，身上长了绿色的毛。把绿毛乌龟放在白的瓷水缸里，柔软的绿毛显得格外有趣。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "究竟绿毛乌龟身上的毛是怎样生的呢？根据显微镜下的观察，生在绿毛乌龟身上的毛实际上是一些水生低等绿色植物——丝状绿藻，包括刚毛藻、基枝藻等，它们都具有分枝，长约3～4厘米，着生在金龟和水龟的背甲上，很象绿色毛。刚毛藻和基枝藻在基部都生有固着器，是一种根状的构造，能牢固地着生在绿毛乌龟的背甲上。这些藻繁殖得很快，满布整个背甲。",
+      "after": "究竟绿毛乌龟身上的毛是怎样生的呢？根据显微镜下的观察，生在绿毛乌龟身上的毛实际上是一些水生低等绿色植物——丝状的绿藻，包括刚毛藻、基枝藻等，它们都具有分枝，长约3～4厘米，着生在金龟和水龟的背甲上，很象绿色毛。刚毛藻和基枝藻在基部都生有固着器，是一种根状的构造，能牢固地着生在绿毛乌龟的背甲上。这些藻繁殖得很快，满布整个背甲。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p245_0.jpg, assets/illus/植物_1/p245_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-green-turtle",
+      "before": "",
+      "after": "assets/restored/植物_1/105-green-turtle.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-water-mold-detail",
+      "before": "",
+      "after": "assets/restored/植物_1/105-water-mold-detail.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fish-with-water-mold",
+      "before": "",
+      "after": "assets/restored/植物_1/105-fish-with-water-mold.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Full PDF page 259, printed 244, including the part of article 105 and its figures."
+    },
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "Full PDF page 260, printed 245, including the part of article 105 and its figures."
+    },
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Full PDF page 261, printed 246, including the part of article 105 and its figures."
+    }
+  ],
+  "images": []
+}

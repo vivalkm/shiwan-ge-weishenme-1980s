@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "C6-B220",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:107",
+    "植物_1:108",
+    "植物_1:109",
+    "植物_1:110"
+  ],
+  "pdf_pages": [
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269
+  ],
+  "input_article_sha256": {
+    "植物_1:107": "b7cb4bcad1ae723a5c42f39437b8cf93fa093c84fe22e1168d12a87df9d8fe7d",
+    "植物_1:108": "f97864d6243dc46e5498b986f71d28b54d7ae1376a5864be6b7c317e87f43aaa",
+    "植物_1:109": "1b836451dcc22f08fdb181a8f6dfa062182da64fc699a6de8b7ab8462adaa7bf",
+    "植物_1:110": "3e5b01f02d8223b743dd57cebd5e59fd9880408899aa90b77e6e49eda8f0567e"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:12:59.006559+00:00",
+  "findings": [
+    "F026"
+  ],
+  "unresolved": [
+    "植物_1:110: Unsafe visual guidance for identifying edible wild mushrooms is on editorial hold. Existing archive unchanged."
+  ],
+  "completed": [
+    "植物_1:107",
+    "植物_1:108",
+    "植物_1:109"
+  ],
+  "remaining": [
+    "植物_1:110"
+  ],
+  "sealed_articles": {
+    "植物_1:107": "article-C6-B220-植物_1-107-3101e5bf38",
+    "植物_1:108": "article-C6-B220-植物_1-108-882e76a2da",
+    "植物_1:109": "article-C6-B220-植物_1-109-c1be8e4de3"
+  },
+  "record_ids": [
+    "mapping-C6-B220",
+    "mapping-C6-B220-268-folio",
+    "article-C6-B220-植物_1-107-3101e5bf38",
+    "article-C6-B220-植物_1-108-882e76a2da",
+    "article-C6-B220-植物_1-109-c1be8e4de3"
+  ],
+  "reviewed_pdf_pages": [
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:107": "4a5d3c4f6a1bb7818bb52b114d99de29b2433927bc43f0c857813bb88e6bdc50",
+    "植物_1:108": "58844b49f0910f8447e306f5636fd34fd86e0d4af966cc037223d50e9a9b02b2",
+    "植物_1:109": "1cebea6df72fbf148152b06b3439bb23fd6f02b7ecda01e2eb7a104533766f45",
+    "植物_1:110": "3e5b01f02d8223b743dd57cebd5e59fd9880408899aa90b77e6e49eda8f0567e"
+  },
+  "updated_at": "2026-12-18T00:13:06.314801+00:00",
+  "finished_at": "2026-12-18T00:13:06.314808+00:00",
+  "next_action": "Continue C6-B221 at Plant I 111 on PDF 270.",
+  "changed_files": [
+    "assets/restored/植物_1/107-microscopic-green-algae.png",
+    "assets/restored/植物_1/107-pond-sampling.png",
+    "assets/restored/植物_1/108-chlorella-vessels.png",
+    "assets/restored/植物_1/109-agar-source-and-product.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B220-268-folio-only.png",
+    "review/evidence/pilot/C6-B220-footers.png",
+    "review/findings/F026.json",
+    "review/records/article-C6-B220-植物_1-107-3101e5bf38.json",
+    "review/records/article-C6-B220-植物_1-108-882e76a2da.json",
+    "review/records/article-C6-B220-植物_1-109-c1be8e4de3.json",
+    "review/records/mapping-C6-B220-268-folio.json",
+    "review/records/mapping-C6-B220.json",
+    "review/whole-pages/植物_1-0263.json",
+    "review/whole-pages/植物_1-0264.json",
+    "review/whole-pages/植物_1-0265.json",
+    "review/whole-pages/植物_1-0266.json",
+    "review/whole-pages/植物_1-0267.json",
+    "review/whole-pages/植物_1-0268.json",
+    "source/articles/植物_1/107.json",
+    "source/articles/植物_1/108.json",
+    "source/articles/植物_1/109.json",
+    "source/context/illus.json"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "C6-B217",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:096",
+    "植物_1:095",
+    "植物_1:097",
+    "植物_1:098"
+  ],
+  "pdf_pages": [
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241
+  ],
+  "input_article_sha256": {
+    "植物_1:096": "81fdee29536a9be8dc04a08b2a4f17c6fa61b7d67b66dfdaabfe66358a768611",
+    "植物_1:095": "47180efded5c1b1ac55a01253db9c9ac915c73ae18a4614a82cfacef0642a69c",
+    "植物_1:097": "cce3ae44a30c7da74641e74713b1b505684dd3a83b845026f5aa2b9431da5903",
+    "植物_1:098": "382a72f250b1992d7e0f89df2c545f0f14856f05a25564a178b8899b9c17a2ec"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:12:11.427923+00:00",
+  "findings": [
+    "F021",
+    "F022",
+    "F023"
+  ],
+  "unresolved": [
+    "植物_1:095: Historical emergency-treatment claims on editorial hold; source unchanged.",
+    "植物_1:097: The coptis article and a separately titled mint article within its archive contain treatment or preparation content under editorial hold. Distinct headings were confirmed; no procedure was reproduced.",
+    "植物_1:098: Historical medicinal directions held; source unchanged."
+  ],
+  "completed": [
+    "植物_1:096"
+  ],
+  "remaining": [
+    "植物_1:095",
+    "植物_1:097",
+    "植物_1:098"
+  ],
+  "sealed_articles": {
+    "植物_1:096": "article-C6-B217-植物_1-096-a937b8a077"
+  },
+  "record_ids": [
+    "mapping-C6-B217",
+    "mapping-C6-B217-236-folio",
+    "article-C6-B217-植物_1-096-a937b8a077"
+  ],
+  "reviewed_pdf_pages": [
+    235,
+    236
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:096": "47a70ed505ba8717e319ee6fb4bde623290f156884ab6b1ae0063cb320c244c3",
+    "植物_1:095": "47180efded5c1b1ac55a01253db9c9ac915c73ae18a4614a82cfacef0642a69c",
+    "植物_1:097": "cce3ae44a30c7da74641e74713b1b505684dd3a83b845026f5aa2b9431da5903",
+    "植物_1:098": "382a72f250b1992d7e0f89df2c545f0f14856f05a25564a178b8899b9c17a2ec"
+  },
+  "updated_at": "2026-12-18T00:12:15.125495+00:00",
+  "finished_at": "2026-12-18T00:12:15.125501+00:00",
+  "next_action": "Continue C6-B218 at Plant I 099 on PDF 241.",
+  "changed_files": [
+    "assets/restored/植物_1/096-garden-and-wild-ginseng-roots.png",
+    "assets/restored/植物_1/096-whole-ginseng-plant.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B217-236-folio-only.png",
+    "review/evidence/pilot/C6-B217-footers.png",
+    "review/findings/F021.json",
+    "review/findings/F022.json",
+    "review/findings/F023.json",
+    "review/records/article-C6-B217-植物_1-096-a937b8a077.json",
+    "review/records/mapping-C6-B217-236-folio.json",
+    "review/records/mapping-C6-B217.json",
+    "review/whole-pages/植物_1-0235.json",
+    "review/whole-pages/植物_1-0236.json",
+    "source/articles/植物_1/096.json",
+    "source/context/illus.json"
+  ]
+}

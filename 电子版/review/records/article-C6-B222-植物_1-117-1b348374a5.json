@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B222-植物_1-117-1b348374a5",
+  "kind": "article_transcription",
+  "article_id": "植物_1:117",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1b348374a54d3bf7dd2ede2c9b613c22b4d3d774a7d40a4c9e622e0f134f3c2c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:13:39.555314+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 265; observed fragments: 植物_1:116, 植物_1:117. Printed 266; observed fragments: 植物_1:117, 植物_1:118.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    280,
+    281
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "汪嘉熙",
+      "after": "汪劲武",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p002",
+      "before": "例如，长在山边路沿的松树，常常多向外伸出枝干，正好与里面的斜坡配合形成奇突而又平衡的感觉。象玉屏楼东的“迎客松”，树不高但它的分枝伸出来象条巨臂，犹如打出欢迎客人的手势，给人印象很深。而生在地势平坦处的松树，四面八方阳光雨露比较均衡（当然也有差别），枝叶就象一把大伞，四面匀盖而出，如云谷寺旁“异萝松”就在北海的“蒲团松”树虽不高，但枝叶密集于树冠，密得几乎不透光，由于紧密的关系，上面能坐几个人，甚至可放个席子睡睡觉。这是它长期承受冬天大雪雪压的威胁而形成的。",
+      "after": "例如，长在山边路沿的松树，常常多向外伸出枝干，正好与里面的斜坡配合形成奇突而又平衡的感觉。象玉屏楼东的“迎客松”，树不高，但它的分枝伸出来象条巨臂，犹如打出欢迎客人的手势，给人印象很深。而生在地势平坦处的松树，四面八方阳光雨露比较均衡（当然也有差别），枝叶就象一把大伞，四面匀盖而出，如云谷寺旁的“异萝松”就是。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "在北海的“蒲团松”，树虽不高，但枝叶密集于树冠，密得几乎不透光，由于紧密的关系，上面能坐几个人，甚至可放个席子睡睡觉。这是它长期承受冬天大雪雪压的威胁而形成的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "黄山还有些松树长在悬崖峭壁上，更为奇特，如西海和石笋峰等处的松树，有的枝干伸出几米远象条长臂一样，有的枝干卷曲甚至绕旁边的树后又再向上生长，有的则倒生向下至十数米之处，如果你细心观察，会发现峭壁上松树，它们的近根部分从岩石缝中出来时，只有碗口那样粗，往上长时，树干变大成盆口粗了，这是松树与石头顽强斗争来求得生存的好例证。",
+      "after": "黄山还有些松树长在悬崖峭壁上，更为奇特，如西海和石笋峰等处的松树，有的枝干伸出几米远象条长臂一样，有的枝干卷曲甚至绕旁边的树后又再向上生长，有的则倒生向下至十数米之处，……如果你细心观察，会发现峭壁上的松树，它们的近根部分从岩石缝中出来时，只有碗口那样粗，往上长时，树干变大成盆口粗了，这是松树与石头顽强斗争来求得生存的好例证。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p265_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-huangshan-welcoming-pine",
+      "before": "",
+      "after": "assets/restored/植物_1/117-huangshan-welcoming-pine.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-huangshan-pines-rock-face",
+      "before": "",
+      "after": "assets/restored/植物_1/117-huangshan-pines-rock-face.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Full PDF page 280, printed 265, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "Full PDF page 281, printed 266, including the part of article 117 and its figures."
+    }
+  ],
+  "images": []
+}

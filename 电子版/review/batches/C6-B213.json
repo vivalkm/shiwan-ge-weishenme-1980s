@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B213",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:079",
+    "植物_1:080",
+    "植物_1:081",
+    "植物_1:082"
+  ],
+  "pdf_pages": [
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198
+  ],
+  "input_article_sha256": {
+    "植物_1:079": "28eccb5f9699ceb885eadc35466e35ad6beeee7162c9864acc88beaee8eb0997",
+    "植物_1:080": "b5ec75166bd284eeabcf3d2f5ee2d8d5b231d77453f575750fde9254410fc970",
+    "植物_1:081": "d86568db68b78a11a0b4f27db6834dcdec561417185a39c712d6649ec332beb5",
+    "植物_1:082": "6c9a1cbc8742647361bfede023209ed914fc210d0eae0bd7ebbd274dcc1c8152"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:10:20.757774+00:00",
+  "findings": [
+    "F016"
+  ],
+  "unresolved": [
+    "植物_1:080: Archived field-burning article on editorial hold. The source remains unchanged."
+  ],
+  "completed": [
+    "植物_1:079",
+    "植物_1:081",
+    "植物_1:082"
+  ],
+  "remaining": [
+    "植物_1:080"
+  ],
+  "sealed_articles": {
+    "植物_1:079": "article-C6-B213-植物_1-079-682e000d33",
+    "植物_1:081": "article-C6-B213-植物_1-081-0dd109b9fc",
+    "植物_1:082": "article-C6-B213-植物_1-082-655289aaf4"
+  },
+  "record_ids": [
+    "mapping-C6-B213",
+    "mapping-C6-B213-193-folio",
+    "mapping-C6-B213-195-folio",
+    "mapping-C6-B213-198-folio",
+    "article-C6-B213-植物_1-079-682e000d33",
+    "article-C6-B213-植物_1-081-0dd109b9fc",
+    "article-C6-B213-植物_1-082-655289aaf4"
+  ],
+  "reviewed_pdf_pages": [
+    191,
+    192,
+    193,
+    195,
+    196,
+    197,
+    198
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:079": "0d75f6f6345914245b015afa2add38ce5be4d43212a76e598b60469f35cb0112",
+    "植物_1:080": "b5ec75166bd284eeabcf3d2f5ee2d8d5b231d77453f575750fde9254410fc970",
+    "植物_1:081": "ef123bb595cce9497885c1acf70c800a98cc55eb81c098a1537fddddebbc76f4",
+    "植物_1:082": "beae363026db3cbca00cfc8e1ece08f19d66a314660601e2fd13380a0937bea8"
+  },
+  "updated_at": "2026-12-18T00:10:29.320877+00:00",
+  "finished_at": "2026-12-18T00:10:29.320885+00:00",
+  "next_action": "Continue C6-B214 at Plant I 083 on PDF 198.",
+  "changed_files": [
+    "assets/restored/植物_1/079-bladderwort-and-three-trap-stages.png",
+    "assets/restored/植物_1/079-pitcher-plant-digestive-gland-section.png",
+    "assets/restored/植物_1/079-pitcher-plant.png",
+    "assets/restored/植物_1/079-sundew-habit-and-insects.png",
+    "assets/restored/植物_1/081-forest-evaporation-and-shade.png",
+    "assets/restored/植物_1/082-industrial-air-pollution-and-trees.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B213-193-folio-only.png",
+    "review/evidence/pilot/C6-B213-195-folio-only.png",
+    "review/evidence/pilot/C6-B213-198-folio-only.png",
+    "review/evidence/pilot/C6-B213-footers.png",
+    "review/findings/F016.json",
+    "review/records/article-C6-B213-植物_1-079-682e000d33.json",
+    "review/records/article-C6-B213-植物_1-081-0dd109b9fc.json",
+    "review/records/article-C6-B213-植物_1-082-655289aaf4.json",
+    "review/records/mapping-C6-B213-193-folio.json",
+    "review/records/mapping-C6-B213-195-folio.json",
+    "review/records/mapping-C6-B213-198-folio.json",
+    "review/records/mapping-C6-B213.json",
+    "review/whole-pages/植物_1-0191.json",
+    "review/whole-pages/植物_1-0192.json",
+    "review/whole-pages/植物_1-0193.json",
+    "review/whole-pages/植物_1-0195.json",
+    "review/whole-pages/植物_1-0196.json",
+    "review/whole-pages/植物_1-0197.json",
+    "review/whole-pages/植物_1-0198.json",
+    "source/articles/植物_1/079.json",
+    "source/articles/植物_1/081.json",
+    "source/articles/植物_1/082.json",
+    "source/context/illus.json"
+  ]
+}

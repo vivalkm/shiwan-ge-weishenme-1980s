@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B198-植物_1-020-e0a7dcaecf",
+  "kind": "article_transcription",
+  "article_id": "植物_1:020",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e0a7dcaecf294cba5ac35ada4efdc31715a006265b2e5273b7c40cf1ef0c1fa4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:03:20.119572+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "汪嘉照",
+      "after": "汪嘉熙",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "43",
+      "after": "42",
+      "why": "PDF58 starts article 021."
+    },
+    {
+      "target": "p001",
+      "before": "许多树木都会越长越粗。譬如加拿大白杨，刚栽下的时候只有筷子那么粗，以后一年一年地长，茎干就慢慢粗起来，十来年后就变成很粗一根树干了。",
+      "after": "许多树木都会越长越粗。譬如加拿大白杨，刚栽下的时候只有筷子那么粗，以后一年一年地长，茎干慢慢粗起来，十来年后就变成很粗一根树干了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p001",
+      "before": "许多树木都会越长越粗。譬如加拿大白杨，刚栽下的时候只有筷子那么粗，以后一年一年地长，茎干慢慢粗起来，十来年后就变成很粗一根树干了。",
+      "after": "许多树木都会越长越粗。譬如加拿大白杨，刚栽下的时候只有筷子那么粗，以后一年一年地长，茎干慢慢粗起来，十来年后就变成很粗的一根树干了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "可是竹子就不同了。竹子也能生长许多年，但是它的茎一出土面，就不再长粗了，年龄再大，也只能长这么粗，这是什么原因呢？",
+      "after": "可是竹子就不同了。竹子也能生长许多年，但是它的茎一出土面，就不再长粗了，年龄再大，也只能长这么粗。这是什么原因呢？",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p006",
+      "before": "如果把单子叶植物的茎横切成薄片放在显微镜下面观察，也可以看到一个一个维管束，维管束的外层同样是韧皮部，内层是木质部，但是韧皮部与木质部之间，并没有一层活跃的形成层。所以单子叶植物的茎，只有在开始长出来的时候能够长粗，到一定程度后，就不会长粗了。",
+      "after": "如果把单子叶植物的茎横切成薄片放在显微镜下面观察，也可以看到一个一个的维管束，维管束的外层同样是韧皮部，内层是木质部，但是韧皮部与木质部之间，并没有一层活跃的形成层。所以单子叶植物的茎，只有在开始长出来的时候能够长粗，到一定程度后，就不会长粗了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "可是竹子就不同了。竹子也能生长许多年，但是它的茎一出土面，就不再长粗了，年龄再大，也只能长这么粗。这是什么原因呢？",
+      "after": "可是竹子就不同了。竹子也能生长许多年，但是它的茎一出土面，就不再长粗了，年龄再大，也只能长这么粗。\n\n这是什么原因呢？",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p041_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-bamboo-grove-and-foresters",
+      "before": "",
+      "after": "assets/restored/植物_1/020-bamboo-grove-and-foresters.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Full PDF page 56, printed 41, including the part of article 020 and its figures."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Full PDF page 57, printed 42, including the part of article 020 and its figures."
+    }
+  ],
+  "images": []
+}

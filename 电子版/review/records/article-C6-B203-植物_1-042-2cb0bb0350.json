@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B203-植物_1-042-2cb0bb0350",
+  "kind": "article_transcription",
+  "article_id": "植物_1:042",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "2cb0bb0350c04389fdb2f3abcee99dfbe376f5a19b90f1f5d3f6ff8fa5c9556b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:05:02.828346+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上一些小孔与薄膜而进进出出，吸进氧气吐出二氧化碳。",
+      "after": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上的一些小孔与薄膜而进进出出，吸进氧气吐出二氧化碳。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上的一些小孔与薄膜而进进出出，吸进氧气吐出二氧化碳。",
+      "after": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上的一些小孔与薄膜而进进出出，吸进氧气，吐出二氧化碳。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p088_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-plant-gas-exchange-at-night",
+      "before": "",
+      "after": "assets/restored/植物_1/042-plant-gas-exchange-at-night.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-leaf-surface-and-stomata",
+      "before": "",
+      "after": "assets/restored/植物_1/042-leaf-surface-and-stomata.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Full PDF page 103, printed 88, including the part of article 042 and its figures."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full PDF page 104, printed 89, including the part of article 042 and its figures."
+    }
+  ],
+  "images": []
+}

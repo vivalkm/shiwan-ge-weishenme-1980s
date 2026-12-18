@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B210-植物_1-067-adb99564f5",
+  "kind": "article_transcription",
+  "article_id": "植物_1:067",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "adb99564f5f722a08ccb8c94f8d965f0c41ea419e076155cb79f9284ad42534e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:08:48.652322+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "俗话常说：“呆若木鸡。”又说：“麻木不仁。”好象说“木”植物是一动不动，没有知觉似的。不！当你用手轻轻地碰一下含羞草的叶子，它就象害了羞一样，把叶子合拢来，垂下去。",
+      "after": "俗话常说：“呆若木鸡。”又说：“麻木不仁。”好象说“木”——植物是一动不动，没有知觉似的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "不！当你用手轻轻地碰一下含羞草的叶子，它就象害了羞一样，把叶子合拢来，垂下去。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "含羞草竟然会动！你触得轻，它动得慢，折叠的范围也小。如果你触得重，它动作非常迅速，不到10秒钟，所有叶子全折叠起来。为什么含羞草会动呢？这全靠它叶子的“膨压作用”。在含羞草叶柄的基部，有着一个“水鼓鼓”的薄壁细胞组织——叶褥〔ru］，里头充满水分。当你用手一触含羞草，叶子振动了，叶褥下部细胞里的水分，立即向上部与两侧流去。于是，叶褥下部象泄了气的皮球似地瘪下去，上部象打足气的皮球似地鼓起来，叶柄也就下垂、合拢了。",
+      "after": "含羞草竟然会动！你触得轻，它动得慢，折叠的范围也小。如果你触得重，它动作非常迅速，不到10秒钟，所有的叶子全折叠起来。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "为什么含羞草会动呢？这全靠它叶子的“膨压作用”。在含羞草叶柄的基部，有着一个“水鼓鼓”的薄壁细胞组织——叶褥〔rù〕，里头充满水分。当你用手一触含羞草，叶子振动了，叶褥下部细胞里的水分，立即向上部与两侧流去。于是，叶褥下部象泄了气的皮球似地瘪下去，上部象打足气的皮球似地鼓起来，叶柄也就下垂、合拢了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "含羞草的这股怪脾气，对它的生长很有利，是它对自然条件的一种适应：在南方，时常会碰到猛烈的风雨，如果含羞草不在刚碰到第一滴雨点、第一阵疾风时就把叶子收起来，那么狂风暴雨就会摧残含羞草的娇嫩叶片。",
+      "after": "含羞草的这股怪脾气，对它的生长很有利，是它对自然条件的一种适应：在南方，时常会碰到猛烈的风雨，如果含羞草不在刚碰到第一滴雨点、第一阵疾风时就把叶子收起来，那么，狂风暴雨就会摧残含羞草的娇嫩叶片。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p147_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-sensitive-plant",
+      "before": "",
+      "after": "assets/restored/植物_1/067-sensitive-plant.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Full PDF page 162, printed 147, including the part of article 067 and its figures."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Full PDF page 163, printed 148, including the part of article 067 and its figures."
+    }
+  ],
+  "images": []
+}

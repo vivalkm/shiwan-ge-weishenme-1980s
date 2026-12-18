@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B200-植物_1-029-77844b61f4",
+  "kind": "article_transcription",
+  "article_id": "植物_1:029",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "77844b61f4823daa72e4f95c9ac04e9c38986bcac153d7b615be0b48168cd81e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:04:10.789556+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    73,
+    74
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "而非全部一律增厚",
+      "after": "湜介",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "为什么藕断丝连呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "这就要观察一下藕的结构了。原来植物要生长，需要有运输水和养料的组织。植物运水的组织，主要是一些空心的长筒形细胞组成的导管。导管内壁在一定的部位，特别增厚竊丝前自然形決。",
+      "after": "这就要观察一下藕的结构了。原来植物要生长，需要有运输水和养料的组织。植物运水的组织，主要是一些空心的长筒形细胞组成的导管。导管内壁在一定的部位，特别增厚（而非全部一律增厚），成种种纹理，有的呈环状，有的呈梯形，有的呈网形。而藕的导管壁增厚部却连续成螺旋状的，特称螺旋纹导管。藕和荷梗的维管束中，螺旋纹导管很多。在折断藕或荷梗时，导管内壁增厚的螺旋部脱离，成为螺旋状的细丝，很象拉长后的弹簧。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "满等粒出后お为状。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p005",
+      "before": "成种种纹理，有的呈环状，有的呈梯形，有的呈网形。而藕的导管壁增厚部却连续成螺旋状的，特称螺旋纹导管。藕和荷梗的维管束中，螺旋纹导管很多。在折断藕或荷梗时，导管内壁增厚的螺旋部脱离，成为螺旋状的细丝，很象拉长后的弹簧。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_1/p058_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-lotus-pulled-strands",
+      "before": "",
+      "after": "assets/restored/植物_1/029-lotus-pulled-strands.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-lotus-vessels",
+      "before": "",
+      "after": "assets/restored/植物_1/029-lotus-vessels.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-spring-comparison",
+      "before": "",
+      "after": "assets/restored/植物_1/029-spring-comparison.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Full PDF page 73, printed 58, including the part of article 029 and its figures."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Full PDF page 74, printed 59, including the part of article 029 and its figures."
+    }
+  ],
+  "images": []
+}

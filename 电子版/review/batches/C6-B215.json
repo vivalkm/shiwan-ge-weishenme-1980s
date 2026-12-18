@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "C6-B215",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:087",
+    "植物_1:088",
+    "植物_1:089",
+    "植物_1:090"
+  ],
+  "pdf_pages": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218
+  ],
+  "input_article_sha256": {
+    "植物_1:087": "1cce9ccf7b129cbe8fcf7f4454971038f424efaaa1b9382a8d34d2d78c88950d",
+    "植物_1:088": "3f5e57afc1f166bbbdda05a40c533ce452de564dd4bd424c8b90ea8677110411",
+    "植物_1:089": "ad80207c4234d25be35cb28ac085f594764d460a8d1e4333a077c7bf2466c4d5",
+    "植物_1:090": "d2424d793060bd0069f7d7dde3a78fc0b8c28ffa213a88020e9f700b5c491004"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:11:34.374657+00:00",
+  "findings": [
+    "F018"
+  ],
+  "unresolved": [
+    "植物_1:090: Archived illustrative procedure involves an open flame and is on editorial hold. Original source unchanged."
+  ],
+  "completed": [
+    "植物_1:087",
+    "植物_1:088",
+    "植物_1:089"
+  ],
+  "remaining": [
+    "植物_1:090"
+  ],
+  "sealed_articles": {
+    "植物_1:087": "article-C6-B215-植物_1-087-78c917ad70",
+    "植物_1:088": "article-C6-B215-植物_1-088-a278bd3ae9",
+    "植物_1:089": "article-C6-B215-植物_1-089-4c24983af7"
+  },
+  "record_ids": [
+    "mapping-C6-B215",
+    "mapping-C6-B215-217-folio",
+    "article-C6-B215-植物_1-087-78c917ad70",
+    "article-C6-B215-植物_1-088-a278bd3ae9",
+    "article-C6-B215-植物_1-089-4c24983af7"
+  ],
+  "reviewed_pdf_pages": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:087": "716dcf4954bbe2c54d7a8a9df7d93ce024d877b37e2fd5ba9cb6f90face6da1e",
+    "植物_1:088": "d854bff9611ba20ff90cd5f37c5bfde25ec2fcb0b0ac7a0c6e3eb46e21bda384",
+    "植物_1:089": "a3fa043766cdb04ae581b13a2312d24220ab89eb9100b3e6775945a20f0566e2",
+    "植物_1:090": "d2424d793060bd0069f7d7dde3a78fc0b8c28ffa213a88020e9f700b5c491004"
+  },
+  "updated_at": "2026-12-18T00:11:43.516854+00:00",
+  "finished_at": "2026-12-18T00:11:43.516862+00:00",
+  "next_action": "Continue C6-B216 at Plant I 091 on PDF 219.",
+  "changed_files": [
+    "assets/restored/植物_1/087-chrysanthemum-before-and-after-pinching.png",
+    "assets/restored/植物_1/087-chrysanthemum-shaping-views.png",
+    "assets/restored/植物_1/087-large-chrysanthemum-show.png",
+    "assets/restored/植物_1/088-chrysanthemum-horticultural-scenes.png",
+    "assets/restored/植物_1/088-chrysanthemum-varieties-show.png",
+    "assets/restored/植物_1/089-repotting-root-and-soil-conditions.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B215-217-folio-only.png",
+    "review/evidence/pilot/C6-B215-footers.png",
+    "review/findings/F018.json",
+    "review/records/article-C6-B215-植物_1-087-78c917ad70.json",
+    "review/records/article-C6-B215-植物_1-088-a278bd3ae9.json",
+    "review/records/article-C6-B215-植物_1-089-4c24983af7.json",
+    "review/records/mapping-C6-B215-217-folio.json",
+    "review/records/mapping-C6-B215.json",
+    "review/whole-pages/植物_1-0211.json",
+    "review/whole-pages/植物_1-0212.json",
+    "review/whole-pages/植物_1-0213.json",
+    "review/whole-pages/植物_1-0214.json",
+    "review/whole-pages/植物_1-0215.json",
+    "review/whole-pages/植物_1-0216.json",
+    "review/whole-pages/植物_1-0217.json",
+    "source/articles/植物_1/087.json",
+    "source/articles/植物_1/088.json",
+    "source/articles/植物_1/089.json",
+    "source/context/illus.json"
+  ]
+}

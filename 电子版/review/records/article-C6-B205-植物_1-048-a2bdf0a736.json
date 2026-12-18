@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B205-植物_1-048-a2bdf0a736",
+  "kind": "article_transcription",
+  "article_id": "植物_1:048",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "a2bdf0a736c57ea4be1c8117f26a2e09a237060367dee0b3a31678d5bb7359a7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:05:39.692238+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    115,
+    116,
+    117
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "秋季落叶时为什么栈梢的叶子最后落下？",
+      "after": "秋季落叶时为什么枝梢的叶子最后落下？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "褚瑞芝",
+      "after": "湜介",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "为什么树叶子枯落，不是一下子都落尽，而要这样一步一步来呢？",
+      "after": "为什么树叶子的枯落，不是一下子都落尽，而要这样一步一步来呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-sapling",
+      "before": "",
+      "after": "assets/restored/植物_1/048-sapling.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-late-foliage",
+      "before": "",
+      "after": "assets/restored/植物_1/048-late-foliage.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Full PDF page 115, printed 100, including the part of article 048 and its figures."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Full PDF page 116, printed 101, including the part of article 048 and its figures."
+    },
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "Full PDF page 117, printed 102, including the part of article 048 and its figures."
+    }
+  ],
+  "images": []
+}

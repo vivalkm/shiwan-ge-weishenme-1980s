@@ -4,43 +4,76 @@
   "volume_id": "植物_1",
   "legacy_n": 42,
   "title": "植物为什么也进行呼吸？",
-  "author": "",
+  "author": "叶永烈",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "人不停地在进行呼吸：吸进氧气，吐出二氧化碳。",
-      "pdf_pages": null
+      "pdf_pages": [
+        103
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "人是这样，牛啦、马啦、狗啦、猪啦，也是这样。然而，奇怪的是：植物也同样日夜不停地在进行呼吸。只因为白天有阳光，光合作用很强烈，光合作用所需要的二氧化碳，远远地超过了呼吸作用所能产生的二氧化碳。因此，白天植物好象只有光合作用，吸进二氧化碳，吐出氧气。到了晚上，阳光没有了，光合作用停止，这时，植物就只进行呼吸作用，吸进氧气，吐出二氧化碳。",
-      "pdf_pages": null
+      "pdf_pages": [
+        103
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "然而，植物从哪儿吸气，又从哪儿吐气呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        103
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上一些小孔与薄膜而进进出出，吸进氧气吐出二氧化碳。",
-      "pdf_pages": null
+      "text": "植物与人可不一样，它全身都是“鼻孔”，它的每一个生活着的细胞都进行呼吸：气体通过植物体上的一些小孔与薄膜而进进出出，吸进氧气，吐出二氧化碳。",
+      "pdf_pages": [
+        103
+      ]
+    },
+    {
+      "id": "fig-plant-gas-exchange-at-night",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        103
+      ],
+      "asset": "assets/restored/植物_1/042-plant-gas-exchange-at-night.png",
+      "asset_sha256": "f9f862648ab4ba3e7e723dc1c1835f0ac5bacd4fb19ddd3db2085520599b3468"
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "植物的呼吸作用，要消耗身体里的一些有机物的。但是要知道，它消耗些有机物不是没有意义的。植物的呼吸作用消耗有机物，实际上就是把吸进去的氧气使有机物分解。有机物分解以后，把能量释放出来，作为生长、吸收等生理活动不可缺少的动力。当然也有一部分能量，转变成热以后散失掉了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        103,
+        104
+      ]
+    },
+    {
+      "id": "fig-leaf-surface-and-stomata",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        103
+      ],
+      "asset": "assets/restored/植物_1/042-leaf-surface-and-stomata.png",
+      "asset_sha256": "31730925fa6cbb09fd9406c6bc3d6743a4fee7c399b064b8cd0053b0efe94a24"
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "植物这种呼吸作用叫作“光呼吸”，和光合作用有密切的关系，光呼吸要消耗掉光合作用所产生的一部分有机物。有些植物的光呼吸较强，消耗就多些，有些植物的光呼吸较弱，消耗就少些，这对作物的产量有直接的关系，所以大家对植物光呼吸生理功能的研究相当重视。",
-      "pdf_pages": null
+      "pdf_pages": [
+        104
+      ]
     }
   ],
   "source": {
@@ -78,8 +111,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B203-植物_1-042-2cb0bb0350"
+    ]
   },
   "publication": {
     "cids": [

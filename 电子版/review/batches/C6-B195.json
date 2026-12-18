@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "C6-B195",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:007",
+    "植物_1:008",
+    "植物_1:009",
+    "植物_1:010"
+  ],
+  "pdf_pages": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "input_article_sha256": {
+    "植物_1:007": "dffcf4bb5b66bc841a72aac2b54fb26723ea1fd6cac281fc7059b2057513d8f4",
+    "植物_1:008": "da95f27c1aadf4a00257b81359cb423cd64566b63007301d4deaf1d615871b93",
+    "植物_1:009": "fc41a5436c3e492e2cc6676fe28940086efa9dcf2fceb94022cf782e951449c6",
+    "植物_1:010": "9dea382c8e6b9a4f26ed44006fffb7d175adfde9e0b326527d939fee078924e6"
+  },
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "created_at": "2026-12-18T00:02:18.035606+00:00",
+  "findings": [
+    "F009"
+  ],
+  "unresolved": [
+    "Plant I 007 remains on editorial hold. No hazardous text or crop was added."
+  ],
+  "completed": [
+    "植物_1:008",
+    "植物_1:009",
+    "植物_1:010"
+  ],
+  "remaining": [
+    "植物_1:007"
+  ],
+  "sealed_articles": {
+    "植物_1:008": "article-C6-B195-植物_1-008-7c09475682",
+    "植物_1:009": "article-C6-B195-植物_1-009-2baf889ac1",
+    "植物_1:010": "article-C6-B195-植物_1-010-1131b225a5"
+  },
+  "record_ids": [
+    "mapping-C6-B195",
+    "article-C6-B195-植物_1-008-7c09475682",
+    "article-C6-B195-植物_1-009-2baf889ac1",
+    "article-C6-B195-植物_1-010-1131b225a5"
+  ],
+  "reviewed_pdf_pages": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "checkpoint_article_sha256": {
+    "植物_1:007": "dffcf4bb5b66bc841a72aac2b54fb26723ea1fd6cac281fc7059b2057513d8f4",
+    "植物_1:008": "2be988c93264054190380ce1343581c4701691ca69276c85691a2fcefff5f098",
+    "植物_1:009": "2b2b3dcc025d5b81f428b443ef11e799806c842f3acf282d903e8d59b0b64cc5",
+    "植物_1:010": "a62218dba5cdb826127a84b45bb76168a204d080a844ad813ce65ae3a9a6f235"
+  },
+  "updated_at": "2026-12-18T00:02:25.694727+00:00",
+  "finished_at": "2026-12-18T00:02:25.694736+00:00",
+  "next_action": "Continue C6-B196 at Plant I 011 on PDF 37.",
+  "changed_files": [
+    "assets/restored/植物_1/008-garden-labels.png",
+    "assets/restored/植物_1/009-five-family-podium.png",
+    "assets/restored/植物_1/010-metasequoia-branch.png",
+    "assets/restored/植物_1/010-metasequoia-tree.png",
+    "review/coverage/植物_1.json",
+    "review/evidence/pilot/C6-B195-footers.png",
+    "review/findings/F009.json",
+    "review/history/coverage/植物_1-2010cedcf7545017a62544877b59c98b2d1e237a2d4b41fde4affb2674e8013e.json",
+    "review/records/article-C6-B195-植物_1-008-7c09475682.json",
+    "review/records/article-C6-B195-植物_1-009-2baf889ac1.json",
+    "review/records/article-C6-B195-植物_1-010-1131b225a5.json",
+    "review/records/mapping-C6-B195.json",
+    "review/whole-pages/植物_1-0030.json",
+    "review/whole-pages/植物_1-0031.json",
+    "review/whole-pages/植物_1-0032.json",
+    "review/whole-pages/植物_1-0033.json",
+    "review/whole-pages/植物_1-0034.json",
+    "review/whole-pages/植物_1-0035.json",
+    "review/whole-pages/植物_1-0036.json",
+    "review/whole-pages/植物_1-0037.json",
+    "source/articles/植物_1/008.json",
+    "source/articles/植物_1/009.json",
+    "source/articles/植物_1/010.json",
+    "source/context/illus.json"
+  ]
+}
