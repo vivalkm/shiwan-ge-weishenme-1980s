@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B372-医学_1-053-25ca81142f",
+  "kind": "article_transcription",
+  "article_id": "医学_1:053",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "25ca81142f93916cca803e26f8700273fcd3d2c6420a30fa7b5bfd540aeb0ae7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:20:17.386175+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    105,
+    106
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "秦立模",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "指甲比头发生长要慢，每天的生长只有头发的三分之一，大约0.1毫米长，比一根头发还要细。按照这样的生长速度，那么，一个已经拔除的指甲差不多需要三个多月时间才能完全长好。",
+      "after": "指甲比头发生长要慢，每天的生长只有头发的三分之一，大约0.1毫米长，比一根头发还要细。按照这样的生长速度，那么，一个已经拔除的指甲差不多需要三个多月的时间才能完全长好。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "营养好，身体强壮，那么，表皮细胞合成角蛋白的能力也强，所以指甲也长得快。有病的人，不论是全身或局部的（如手臂和手指）疾病，也会影响指甲的生长。",
+      "after": "营养好，身体强壮，那么，表皮细胞合成角蛋白的能力也强，所以指甲也长得快。有病的人，不论是全身性或局部的（如手臂和手指）疾病，也会影响指甲的生长。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "在夏秋季节，身体各个器官新陈代谢都比较快，这个时候指甲生长也比较快。相反的，冬季就比较慢些。",
+      "after": "在夏秋季节，身体各个器官的新陈代谢都比较快，这个时候指甲生长也比较快。相反的，冬季就比较慢些。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Original PDF page 105, printed 91; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Original PDF page 106, printed 92; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B389-医学_1-124-4f6c4d7f7c",
+  "kind": "article_transcription",
+  "article_id": "医学_1:124",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "4f6c4d7f7cc3796d19cf94277727c6d9e730b34f7001e47ce3df52d36fba7739",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:26.640539+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    211,
+    212,
+    213
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "薛兆圣",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p005",
+      "before": "此外，在炊具方面，铜锅煮菜损失维生素C最多，比其他锅损失多2～6倍，铁锅次之，铝锅损失最少。（薛兆圣）",
+      "after": "此外，在炊具方面，铜锅煮菜损失维生素C最多，比其他锅损失多2～6倍，铁锅次之，铝锅损失最少。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "Original PDF page 211, printed 197; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Original PDF page 212, printed 198; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Original PDF page 213, printed 199; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

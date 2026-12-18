@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B382-医学_1-094-2503647fc4",
+  "kind": "article_transcription",
+  "article_id": "医学_1:094",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "2503647fc4e1e120797f28eed11313baafbc911802716126e82ddeafb365ead7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:25:35.907980+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "讲话久了声音为什么会嘶？",
+      "after": "讲话久了声音为什么会嘶哑？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "林俊郷",
+      "after": "盛丹菁",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "一般总认为发音是很简单的事，不但张开喉咙就能发出声音，即使闭上嘴，鼻子也会出声。其实，人发声不象我们所想象的那样简单，而是个很复杂的过程。",
+      "after": "一般总认为发音是很简单的事，不但张开喉咙就能发出声音，即使闭上嘴，鼻子也会出声。其实，人的发声不象我们所想象的那样简单，而是个很复杂的过程。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "至于音调高低，主要决定于声带的振动频率、紧张度、长短、厚薄和呼出气流压力的大小。",
+      "after": "至于音调的高低，主要决定于声带的振动频率、紧张度、长短、厚薄和呼出气流压力的大小。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "那么，为什么话讲久了声音会嘶哑呢？因为话讲久了声带运动过度，当然也会疲劳而发不出响亮的声音来。话讲多讲久了，首先会觉得喉咙干、舌头燥，然后，声音粗糙变沙。这时候如果仍不加注意，让充血和水肿的声带有机会休息一下，那么，声音将会越来越哑、越来越低和越来越轻直至完全发不出声音为止。",
+      "after": "那么，为什么话讲久了声音会嘶哑呢？因为话讲久了，声带运动过度，当然也会疲劳而发不出响亮的声音来。话讲多讲久了，首先会觉得喉咙干、舌头燥，然后，声音粗糙变沙。这时候如果仍不加注意，让充血和水肿的声带有机会休息一下，那么，声音将会越来越哑、越来越低和越来越轻，直至完全发不出声音为止。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p153_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Original PDF page 167, printed 153; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Original PDF page 168, printed 154; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B373-医学_1-059-907b7cf7ec",
+  "kind": "article_transcription",
+  "article_id": "医学_1:059",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "907b7cf7ec60401e1b129c7c6293830f6303c3b013b8b17a16a66bbbdccf1032",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:20:37.788475+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "孙克锦",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "头发生长和身体健康状况、年龄与气候有关系，身体好，头发长得快，长得多。一个健康人，头发总是丰满的，乌黑的。不健康的人头发比较稀少，甚至成片地脱落而且颜色发黄，没有光泽。年纪轻的人头发长得快些，年纪大了，长得慢些。夏天，整个人体新陈代谢速度加快，所以头发也长得快些，冬天就慢些。",
+      "after": "头发的生长和身体的健康状况、年龄与气候有关系，身体好，头发长得快，长得多。一个健康的人，头发总是丰满的，乌黑的。不健康的人头发比较稀少，甚至成片地脱落，而且颜色发黄，没有光泽。年纪轻的人头发长得快些，年纪大了，长得慢些。夏天，整个人体的新陈代谢速度加快，所以头发也长得快些，冬天就慢些。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "如果皮肤因外伤、烫伤、患疮疖等造成皮肤组织损坏结成疤痕而引起头发脱落，那以后就没有希望再长出来了。",
+      "after": "如果皮肤因外伤、烫伤、患疮疖等造成皮肤组织损坏、结成疤痕而引起头发脱落，那以后就没有希望再长出来了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-seated-hair-combing",
+      "before": "",
+      "after": "assets/restored/医学_1/059-seated-hair-combing.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p100_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Original PDF page 114, printed 100; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Original PDF page 115, printed 101; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

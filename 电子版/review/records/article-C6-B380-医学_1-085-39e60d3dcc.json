@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B380-医学_1-085-39e60d3dcc",
+  "kind": "article_transcription",
+  "article_id": "医学_1:085",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "39e60d3dccd3aa29e25e405a0f27884763c187770efb96f996aee931188b6bc6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:24:57.625076+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "余孝基",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "整个听觉器官包括外耳、中耳和内耳三个组成部分。外耳是收集声音用的，我们的耳廓不是象个喇叭吗？这种外形有利于将声音收集到耳朵里面去。人类耳廓上肌肉已经退化了，所以不能活动。很多动物的耳廓可以向各个方向转动，更有利于将声波收集进来。但是，我们也不要以为没有耳廓声音就不能进到耳朵里来，实际上声音是借空气传导的，没有耳廓也能进来，不过有耳廓声音进来更集中一些。",
+      "after": "整个听觉器官包括外耳、中耳和内耳三个组成部分。外耳是收集声音用，我们的耳廓不是象个喇叭吗？这种外形有利于将声音收集到耳朵里面去。人类耳廓上的肌肉已经退化了，所以不能活动，很多动物的耳廓可以向各个方向转动，更有利于将声波收集进来。但是，我们也不要以为没有耳廓声音就不能进到耳朵里来，实际上声音是借空气传导的，没有耳廓也能进来，不过有耳廓声音进来更集中一些。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "所谓声音，实际上就是一种振动的波，我们称它为声波。声波从外界收集到耳内以后，振动了鼓膜和三块听小骨，鼓膜是中耳的一部分，中耳的作用是通过鼓膜的振动将声波继续向内传导，同时中耳还有使声音扩大的作用。",
+      "after": "所谓声音，实际上就是一种振动的波，我们称它为声波。声波从外界收集到耳内以后，振动了鼓膜和三块听小骨，鼓膜是中耳的一部分，中耳的作用是通过鼓膜的振动，将声波继续向内传导，同时中耳还有使声音扩大的作用。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-ear-anatomy-cross-section",
+      "before": "",
+      "after": "assets/restored/医学_1/085-ear-anatomy-cross-section.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p138_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Original PDF page 152, printed 138; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF page 153, printed 139; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

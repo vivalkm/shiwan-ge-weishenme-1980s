@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "C6-B374",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:064",
+    "医学_1:061",
+    "医学_1:062",
+    "医学_1:063"
+  ],
+  "pdf_pages": [
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+  ],
+  "input_article_sha256": {
+    "医学_1:064": "996b1d600891b8eda80df04165ed0e2d663b2511d277de3562f5ec415faa596c",
+    "医学_1:061": "0e419d1fc511d0935c8a1cf38fddd53887694c89dab74b45bb2e28224f84db89",
+    "医学_1:062": "3d67c5b582b132855b9b3cbfd5d7031e2eed34daf4b6d9d06889b9f97bbccaf5",
+    "医学_1:063": "eff7eafe8657f30336ceaf8d964df412da1a74893b62a41c37e0918a6cfb97b5"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:20:53.107890+00:00",
+  "updated_at": "2026-12-18T01:20:53.107897+00:00",
+  "finished_at": "2026-12-18T01:20:53.107899+00:00",
+  "completed": [
+    "医学_1:064"
+  ],
+  "remaining": [
+    "医学_1:061",
+    "医学_1:062",
+    "医学_1:063"
+  ],
+  "findings": [
+    "F107",
+    "F108",
+    "F109"
+  ],
+  "unresolved": [
+    "医学_1:061: Unsafe historical lesion self-triage reassurance; archive unchanged.",
+    "医学_1:062: Obsolete clinical treatment instructions; archive unchanged.",
+    "医学_1:063: Unsafe historical infant UV exposure advice; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:064": "article-C6-B374-医学_1-064-21def834ee"
+  },
+  "record_ids": [
+    "mapping-C6-B374",
+    "article-C6-B374-医学_1-064-21def834ee"
+  ],
+  "reviewed_pdf_pages": [
+    122,
+    123
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:064": "25028c4b5affb95dee4775e49cda3ce2e0bce73ae4b66e47041f485f7d405cf9",
+    "医学_1:061": "0e419d1fc511d0935c8a1cf38fddd53887694c89dab74b45bb2e28224f84db89",
+    "医学_1:062": "3d67c5b582b132855b9b3cbfd5d7031e2eed34daf4b6d9d06889b9f97bbccaf5",
+    "医学_1:063": "eff7eafe8657f30336ceaf8d964df412da1a74893b62a41c37e0918a6cfb97b5"
+  },
+  "next_action": "Continue C6-B375 at Medicine I 065 on PDF 123.",
+  "changed_files": [
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B374-footers.png",
+    "review/findings/F107.json",
+    "review/findings/F108.json",
+    "review/findings/F109.json",
+    "review/records/article-C6-B374-医学_1-064-21def834ee.json",
+    "review/records/mapping-C6-B374.json",
+    "review/whole-pages/医学_1-0122.json",
+    "review/whole-pages/医学_1-0123.json",
+    "source/articles/医学_1/064.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

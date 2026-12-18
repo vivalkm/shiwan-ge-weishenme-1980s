@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B372-医学_1-054-524aee474f",
+  "kind": "article_transcription",
+  "article_id": "医学_1:054",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "524aee474f738dadd633f8e1304cb8689d4eabbe037f339f1b2794fc51ef793c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:20:19.840471+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    106,
+    107
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么胖子肚子比较大？",
+      "after": "为什么胖子的肚子比较大？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "秦立模",
+      "after": "陈瑟希",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "肥胖是指人体内脂肪积聚过多。一般所说的肥胖，是指单纯肥胖，不是指有些人体内神经方面或内分泌方面的疾病引起的所谓继发性肥胖，或者是家属遗传性肥胖。有些人饮食过多，特别是长期内吃的油水较足，而又很少从事或不从事体力劳动时，多余的物质往往主要转化为脂肪而储存在脂肪层及各种组织中，这就形成肥胖。",
+      "after": "肥胖是指人体内脂肪积聚过多。一般所说的肥胖，是指单纯性肥胖，不是指有些人体内神经方面或内分泌方面的疾病引起的所谓继发性肥胖，或者是家属遗传性的肥胖。有些人饮食过多，特别是长期内吃的油水较足，而又很少从事或不从事体力劳动时，多余的物质往往主要转化为脂肪而储存在脂肪层及各种组织中，这就形成肥胖。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-standing-child-body-shape-illustration",
+      "before": "",
+      "after": "assets/restored/医学_1/054-standing-child-body-shape-illustration.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Original PDF page 106, printed 92; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Original PDF page 107, printed 93; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

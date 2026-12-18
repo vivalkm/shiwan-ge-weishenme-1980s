@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B389-医学_1-121-cb9d363175",
+  "kind": "article_transcription",
+  "article_id": "医学_1:121",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "cb9d363175a0c66226812452bde745f5b53cf89104ddcb53f8b71cf30ac8722a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:21.204096+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "吴其乐",
+      "why": "Compared the original heading or signed byline."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Original PDF page 207, printed 193; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Original PDF page 208, printed 194; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

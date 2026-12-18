@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B379-医学_1-083-4c7ff1172e",
+  "kind": "article_transcription",
+  "article_id": "医学_1:083",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "4c7ff1172e0ee3e32d596065bf9b9e874f279c97a31b6e5a90d6545b3836d6b5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:24:44.739442+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨敬文",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "此外，如果泪点位置改变，或者得了感冒，因鼻子肿胀压迫泪道，使泪道发生阻塞，或者由于泪道发炎，这样虽然眼泪分泌量正常，但由于泪点和泪道失去疏导作用，因此也会发生流泪。",
+      "after": "此外，如果泪点的位置改变，或者得了感冒，因鼻子肿胀压迫泪道，使泪道发生阻塞，或者由于泪道发炎，这样虽然眼泪分泌量正常，但由于泪点和泪道失去疏导作用，因此也会发生流泪。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-lacrimal-puncta-eye",
+      "before": "",
+      "after": "assets/restored/医学_1/083-lacrimal-puncta-eye.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p136_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Original PDF page 150, printed 136; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Original PDF page 151, printed 137; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

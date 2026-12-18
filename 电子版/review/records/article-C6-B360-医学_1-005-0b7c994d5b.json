@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B360-医学_1-005-0b7c994d5b",
+  "kind": "article_transcription",
+  "article_id": "医学_1:005",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "0b7c994d5bf15e22a64f0c91102158daaba5eef98c89dba31346bc89757c8b59",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:13.871647+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    21,
+    22
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "9",
+      "after": "8",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "引起面红耳赤心又跳的原因很多，不过仔细分析起来多半是情绪上发生波动的缘故。",
+      "after": "引起面红耳赤心又跳的原因很多，不过仔细分析起来，多半是情绪上发生波动的缘故。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "几个人坐下来讨论一个问题，刚开始时大家总是心平气和的，脸色不会变。但是在意见分歧的时候，就会彼此争执。相反意见不能统一，必然越争越厉害。争得越厉害，情绪越激动，精神也就越紧张。情绪上的变化和精神上的紧张对大脑皮质来说，都是种兴奋性刺激。由于大脑皮质的兴奋，引起了交感神经系统兴奋。交感神经系统兴奋又促进肾上腺髓质分泌更多的肾上腺素。两者的共同作用，一方面使心搏动加强加快和血压上升；同时又使肌肉和皮肤血管扩张。心搏动加强加快，我们就会感到心跳；皮肤血管扩张，我们就会变得面红耳赤而浑身发热。等到争辩结束，激动的心情回复平静，紧张的精神趋向松弛，那么，心跳也慢了，脸也就不红了。因为这时候大脑皮质的兴奋过程已经随着情绪和精神状况的平稳而过去了。",
+      "after": "几个人坐下来讨论一个问题，刚开始时大家总是心平气和的，脸色不会变。但是在意见分歧的时候，就会彼此争执。相反的意见不能统一，必然越争越厉害。争得越厉害，情绪越激动，精神也就越紧张。情绪上的变化和精神上的紧张对大脑皮质来说，都是种兴奋性刺激。由于大脑皮质的兴奋，引起了交感神经系统的兴奋。交感神经系统兴奋又促进肾上腺髓质分泌更多的肾上腺素。两者的共同作用，一方面使心搏动加强加快和血压上升；同时又使肌肉和皮肤血管扩张。心搏动加强加快，我们就会感到心跳；皮肤血管扩张，我们就会变得面红耳赤而浑身发热。等到争辩结束，激动的心情回复平静，紧张的精神趋向松弛，那么，心跳也慢了，脸也就不红了。因为这时候大脑皮质的兴奋过程，已经随着情绪和精神状况的平稳而过去了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-people-debating-at-table",
+      "before": "",
+      "after": "assets/restored/医学_1/005-people-debating-at-table.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p008_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Original PDF page 21, printed 7; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Original PDF page 22, printed 8; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

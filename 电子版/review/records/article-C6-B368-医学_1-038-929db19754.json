@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B368-医学_1-038-929db19754",
+  "kind": "article_transcription",
+  "article_id": "医学_1:038",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "929db1975489a2b91e25dc046722a10576ce8976ab059de4f0708b6afc8f6939",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:18:40.592351+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    80,
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "林淑蓉",
+      "after": "曹凤岗",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "人在出生以前，心脏就已经在跳动了，一直要跳到生命的结束。若是以每分钟心跳60次来计算，对一位80岁老公公来说，心脏已经跳动了约24亿次啦！",
+      "after": "人在出生以前，心脏就已经在跳动了，一直要跳到生命的结束。若是以每分钟心跳60次来计算，对一位80岁的老公公来说，心脏已经跳动了约24亿次啦！",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "心脏所以能不息地跳动，是因为它的构造和其他器官不同。心脏内有一套特殊组织，它们的名字叫窦房结、房室结和希氏束；希氏束又分出许多细枝，就象天罗地网似地密布于左右两个心室肌内。这些特殊组织有其一定的独特性，可以自动地发出信号，引起心脏肌肉兴奋，从而引起心脏的跳动。",
+      "after": "心脏所以能不息地跳动，是因为它的构造和其他器官不同。心脏内有一套特殊组织，它们的名字叫窦房结、房室结和希氏束；希氏束又分出许多细枝，就象天罗地网似地密布于左右两个心室肌内。这些特殊组织有其一定的独特性，可以自动地发出信号，引起心脏肌肉的兴奋，从而引起心脏的跳动。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "科学家们曾经将小狗麻醉后取出了它的心脏，用温暖而富于氧气的液体灌注它的冠状动脉，使心肌得到营养，这个心脏可以继续跳动数小时之久。小鸡在出生以前在神经组织还未到达心脏的时候，它已开始跳动了。由此可见，心跳是从心脏自己发生的，显然不依赖身体任何其他部分。人的心脏也是这样。在正常的情况下，它的活动是受窦房结所支配，所以叫它“起搏点”，由此发出冲动传到心房肌肉，同时也达到房室结，再沿希氏束及其分枝达到心室肌肉。",
+      "after": "科学家们曾经将小狗麻醉后取出了它的心脏，用温暖而富于氧气的液体灌注它的冠状动脉，使心肌得到营养，这个心脏可以继续跳动数小时之久。小鸡在出生以前，在神经组织还未到达心脏的时候，它已开始跳动了。由此可见，心跳是从心脏自己发生的，显然不依赖身体任何其他部分。人的心脏也是这样。在正常的情况下，它的活动是受窦房结所支配，所以叫它“起搏点”，由此发出冲动传到心房肌肉，同时也达到房室结，再沿希氏束及其分枝达到心室肌肉。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-heart-anatomy",
+      "before": "",
+      "after": "assets/restored/医学_1/038-heart-anatomy.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-heart-contraction-stages",
+      "before": "",
+      "after": "assets/restored/医学_1/038-heart-contraction-stages.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p067_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Original PDF page 80, printed 66; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Original PDF page 81, printed 67; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Original PDF page 82, printed 68; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

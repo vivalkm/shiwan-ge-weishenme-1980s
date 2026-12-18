@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "C6-B384",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:101",
+    "医学_1:104",
+    "医学_1:102",
+    "医学_1:103"
+  ],
+  "pdf_pages": [
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184
+  ],
+  "input_article_sha256": {
+    "医学_1:101": "0d083d9a4adbf40efdbcc04f697d77c48460b5e6ca266623e1609dcfd496c116",
+    "医学_1:104": "8f8db882c70a00fbb4c480daaff512eeece9782f43798817f992845c5efc19d5",
+    "医学_1:102": "3b0a917bc841feb1e8efc0e37140f0313c0cc5b50df31a9ce5c4786313689d41",
+    "医学_1:103": "02600d0fa9f06d9bb2d4a0d264099ff6fa08fd491553bba95c206fdaee8917f1"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:26:10.026426+00:00",
+  "updated_at": "2026-12-18T01:26:10.026435+00:00",
+  "finished_at": "2026-12-18T01:26:10.026437+00:00",
+  "completed": [
+    "医学_1:101",
+    "医学_1:104"
+  ],
+  "remaining": [
+    "医学_1:102",
+    "医学_1:103"
+  ],
+  "findings": [
+    "F114",
+    "F115"
+  ],
+  "unresolved": [
+    "医学_1:102: Harmful historical animal experiment and obsolete treatment claim; original archive unchanged.",
+    "医学_1:103: Second character of closing byline remains unclear. Body compared but the original remains unsealed pending corroboration."
+  ],
+  "sealed_articles": {
+    "医学_1:101": "article-C6-B384-医学_1-101-d7fb284312",
+    "医学_1:104": "article-C6-B384-医学_1-104-ee77d2c030"
+  },
+  "record_ids": [
+    "mapping-C6-B384",
+    "article-C6-B384-医学_1-101-d7fb284312",
+    "article-C6-B384-医学_1-104-ee77d2c030"
+  ],
+  "reviewed_pdf_pages": [
+    178,
+    179,
+    182,
+    183,
+    184
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:101": "6d5572c2169cdca5a89e3d3fee434431da3f3b0ff94690e8a91ef049b16731c2",
+    "医学_1:104": "9a15bb64e0ce03f782e69c60e34ae9d7eacfc484ac21721e91e943c9a7579fda",
+    "医学_1:102": "3b0a917bc841feb1e8efc0e37140f0313c0cc5b50df31a9ce5c4786313689d41",
+    "医学_1:103": "02600d0fa9f06d9bb2d4a0d264099ff6fa08fd491553bba95c206fdaee8917f1"
+  },
+  "next_action": "Continue C6-B385 at Medicine I 105 on PDF 184.",
+  "changed_files": [
+    "assets/restored/医学_1/101-digestive-tract-cartoon.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B384-footers.png",
+    "review/findings/F114.json",
+    "review/findings/F115.json",
+    "review/history/coverage/医学_1-8da3aa4b9b10718df5f7c1eceef749a9ef5814ed1c0e0d37385f934bebd72978.json",
+    "review/records/article-C6-B384-医学_1-101-d7fb284312.json",
+    "review/records/article-C6-B384-医学_1-104-ee77d2c030.json",
+    "review/records/mapping-C6-B384.json",
+    "review/whole-pages/医学_1-0179.json",
+    "review/whole-pages/医学_1-0182.json",
+    "review/whole-pages/医学_1-0183.json",
+    "review/whole-pages/医学_1-0184.json",
+    "source/articles/医学_1/101.json",
+    "source/articles/医学_1/104.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

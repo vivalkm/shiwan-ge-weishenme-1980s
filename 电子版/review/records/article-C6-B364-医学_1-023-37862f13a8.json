@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B364-医学_1-023-37862f13a8",
+  "kind": "article_transcription",
+  "article_id": "医学_1:023",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "37862f13a8d961fff459331a81e98c494bcd240fffca073526a1dba26789b07e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:17:31.905073+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    50,
+    51
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "38",
+      "after": "37",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "很多人有午睡习惯，特别是在夏天。",
+      "after": "很多人有午睡的习惯，特别是在夏天。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "当睡着时，不但大脑皮质的神经细胞受到保护抑制，得到休息，同时身体各部分也得到一个全面的休息，全身肌肉松弛了，因活动而消耗的体力就可以逐渐恢复过来，身体内部的各种器官就可以平静地更有规律地工作。不论大人、小孩，体力劳动和脑力劳动者在夏天最好都有适当午睡以保证身心健康，更好地进行工作和学习。",
+      "after": "当睡着时，不但大脑皮质的神经细胞受到保护抑制，得到休息，同时身体各部分也得到一个全面的休息，全身肌肉松弛了，因活动而消耗的体力就可以逐渐恢复过来，身体内部的各种器官就可以平静地更有规律地工作。不论大人、小孩，体力劳动和脑力劳动者在夏天最好都有适当的午睡，以保证身心健康，更好地进行工作和学习。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-four-timepoints-of-study-fatigue-rest-and-study",
+      "before": "",
+      "after": "assets/restored/医学_1/023-four-timepoints-of-study-fatigue-rest-and-study.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p037_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Original PDF page 50, printed 36; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Original PDF page 51, printed 37; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

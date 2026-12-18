@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B377-医学_1-075-febc95ccc1",
+  "kind": "article_transcription",
+  "article_id": "医学_1:075",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "febc95ccc1dfc416cae3014f0fb1eff96051085213a7813b70a568f2ef2a6146",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:50.030519+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    139,
+    140
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "倪連",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "为什么躺在床上读书就容易疲劳呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "读书，就得用脑子，得让大脑皮质里的神经细胞在最有利条件下活动，脑力活动时不仅消耗大，而且要求补充得快。躺下时脑子里血量增多，心跳得慢，血液循环也不如坐着或站起的时候好，血流迟缓，补充赶不上消耗，自然就容易疲劳。",
+      "after": "读书，就得用脑子，得让大脑皮质里的神经细胞在最有利的条件下活动，脑力活动时不仅消耗大，而且要求补充得快。躺下时脑子里血量增多，心跳得慢，血液循环也不如坐着或站起的时候好，血流迟缓，补充赶不上消耗，自然就容易疲劳。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "读书，眼睛的晶状体要持续不断地调节，要求书面和眼保持一定的距离而不能忽远忽近。由于躺着姿势不容易保持书面的距离稳定，调节比较吃力，也容易引起眼疲劳。",
+      "after": "读书，眼睛的晶状体要持续不断地调节，要求书面和眼保持一定的距离而不能忽远忽近。由于躺着的姿势不容易保持书面的距离稳定，调节比较吃力，也容易引起眼疲劳。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0139",
+      "before": "",
+      "after": "assets/restored/医学_1/075-fig01-pdf0139.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p125_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF page 139, printed 125; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Original PDF page 140, printed 126; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

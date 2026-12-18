@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "C6-B363",
+  "status": "done",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:017",
+    "医学_1:018",
+    "医学_1:019",
+    "医学_1:020"
+  ],
+  "pdf_pages": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "input_article_sha256": {
+    "医学_1:017": "8cb240b054d8f69810a2bc99cea816a8ce0c9206b59f272c0a3502e85722c029",
+    "医学_1:018": "98f1360e20380f11da8a6e5fb8385a2099c7815e9fbaa278cefd370ac7b27e58",
+    "医学_1:019": "a78131c3ab3d303e3c7d52f53b761bf61f44f411245fa66c2b36763d82a80e26",
+    "医学_1:020": "89025f9ed95f5926fabc3a3c9c98502ea3ec6d686158e9c81de6991760e87305"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:17:18.754330+00:00",
+  "updated_at": "2026-12-18T01:17:18.754344+00:00",
+  "finished_at": "2026-12-18T01:17:18.754348+00:00",
+  "completed": [
+    "医学_1:017",
+    "医学_1:018",
+    "医学_1:019",
+    "医学_1:020"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "sealed_articles": {
+    "医学_1:017": "article-C6-B363-医学_1-017-8e3953d8a1",
+    "医学_1:018": "article-C6-B363-医学_1-018-3071c3ad23",
+    "医学_1:019": "article-C6-B363-医学_1-019-53e701b59e",
+    "医学_1:020": "article-C6-B363-医学_1-020-61d6d8975e"
+  },
+  "record_ids": [
+    "mapping-C6-B363",
+    "article-C6-B363-医学_1-017-8e3953d8a1",
+    "article-C6-B363-医学_1-018-3071c3ad23",
+    "article-C6-B363-医学_1-019-53e701b59e",
+    "article-C6-B363-医学_1-020-61d6d8975e"
+  ],
+  "reviewed_pdf_pages": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:017": "750be2b1b38585c5f75a9fa1ddd9d88d7e6325bdc78235ccc94f33298bf57084",
+    "医学_1:018": "d64af8e3df0d57a80e30d3f19ce5c5590665b392d15ea16a86f7f50bf243ff5c",
+    "医学_1:019": "6033b6889879d1e113fe01ad7b2df68ce876305935a29f85b7c3e12e03a0b00d",
+    "医学_1:020": "bbedbc6afccaf7ca1e411fed658bf9a15795eb8ca1a132e82985a733a1db7e84"
+  },
+  "next_action": "Continue C6-B364 at Medicine I 021 on PDF 46.",
+  "changed_files": [
+    "assets/restored/医学_1/017-infant-and-older-adult.png",
+    "assets/restored/医学_1/018-infant-and-caregiver.png",
+    "assets/restored/医学_1/018-salivary-gland-diagram.png",
+    "assets/restored/医学_1/018-sleeping-child-and-bed.png",
+    "assets/restored/医学_1/019-child-rising-from-bed.png",
+    "assets/restored/医学_1/020-sleeping-child-curtain.png",
+    "assets/restored/医学_1/020-sleeping-child-window.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B363-footers.png",
+    "review/records/article-C6-B363-医学_1-017-8e3953d8a1.json",
+    "review/records/article-C6-B363-医学_1-018-3071c3ad23.json",
+    "review/records/article-C6-B363-医学_1-019-53e701b59e.json",
+    "review/records/article-C6-B363-医学_1-020-61d6d8975e.json",
+    "review/records/mapping-C6-B363.json",
+    "review/whole-pages/医学_1-0041.json",
+    "review/whole-pages/医学_1-0042.json",
+    "review/whole-pages/医学_1-0043.json",
+    "review/whole-pages/医学_1-0044.json",
+    "review/whole-pages/医学_1-0045.json",
+    "review/whole-pages/医学_1-0046.json",
+    "source/articles/医学_1/017.json",
+    "source/articles/医学_1/018.json",
+    "source/articles/医学_1/019.json",
+    "source/articles/医学_1/020.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B366-医学_1-031-e946e0e657",
+  "kind": "article_transcription",
+  "article_id": "医学_1:031",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "e946e0e6571a92e6b0c89465151776d8f6d86ae0091cf25cc66e016d1bea48a8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:18:04.833505+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "54",
+      "after": "53",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "婴儿刚出娘胎哭是假哭，只能说是啼。因为，首先，只有声音没有眼泪。第二，刚生下来的小娃儿根本没什么伤心事要哭，并且他也根本不懂得哭。既然婴儿的哭不是真哭，不是伤心悲哀到极点的表现，不是感情的发泄，那他这么大声吵闹干吗？婴儿的哭意味着他呼吸运动的建立。婴儿出生后如果不哭，别说妈妈着急，医生更急，因为，不哭表示不呼吸，表示窒息。正常胎儿（还没出世的婴儿）在母体子宫里是不呼吸的，他所需要的氧气和养料都通过脐带和胎盘直接从母亲的血液中摄取，他所不需要的二氧化碳和废料也采取同样途径由母亲代为排泄。但是，出世后的情况就不同了。婴儿既然脱离了母亲独立生活，就必须建立起自己的呼吸活动来吸入氧气和排出二氧化碳，也必须建立起自己的血液循环周流全身，更必须自己饮食以摄入营养…",
+      "after": "婴儿刚出娘胎的哭是假哭，只能说是啼。因为，首先，只有声音没有眼泪。第二，刚生下来的小娃儿根本没什么伤心事要哭，并且他也根本不懂得哭。既然婴儿的哭不是真哭，不是伤心悲哀到极点的表现，不是感情的发泄，那他这么大声吵闹干吗？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "婴儿的哭意味着他呼吸运动的建立。婴儿出生后如果不哭，别说妈妈着急，医生更急，因为，不哭表示不呼吸，表示窒息。正常胎儿（还没出世的婴儿）在母体子宫里是不呼吸的，他所需要的氧气和养料都通过脐带和胎盘直接从母亲的血液中摄取，他所不需要的二氧化碳和废料也采取同样途径由母亲代为排泄。但是，出世后的情况就不同了。婴儿既然脱离了母亲独立生活，就必须建立起自己的呼吸活动来吸入氧气和排出二氧化碳，也必须建立起自己的血液循环周流全身，更必须自己饮食以摄入营养……",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0066",
+      "before": "",
+      "after": "assets/restored/医学_1/031-fig01-pdf0066.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p052_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Original PDF page 66, printed 52; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Original PDF page 67, printed 53; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

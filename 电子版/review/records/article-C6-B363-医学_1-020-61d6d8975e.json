@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B363-医学_1-020-61d6d8975e",
+  "kind": "article_transcription",
+  "article_id": "医学_1:020",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "61d6d8975eb9f0421740fb1464f6c7e31c91dba3dd040a37a66a83c4b12b914b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:17:15.820051+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    45,
+    46
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "倪达",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "为什么神经细胞可以一直在工作呢？为了探索这个司令部的谜，科学家们曾经做过许多实验，用电刺激，用化学方法测量，把动物脑子切成薄片放在显微镜下看，最后终于明白神经细胞活动的规律。它们不仅新陈代谢快，而且恢复也快，每次神经细胞被兴奋之后，很快地进入抑制，兴奋——抑制——再兴奋——再抑制，这就是神经活动规律，当大部分神经细胞都进入抑制状态后，人就入睡了。",
+      "after": "为什么神经细胞可以一直在工作呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "为了探索这个司令部的谜，科学家们曾经做过许多实验，用电刺激，用化学方法测量，把动物脑子切成薄片，放在显微镜下看，最后终于明白神经细胞活动的规律。它们不仅新陈代谢快，而且恢复也快，每次神经细胞被兴奋之后，很快地进入抑制，兴奋——抑制——再兴奋——再抑制，这就是神经活动的规律，当大部分神经细胞都进入抑制状态后，人就入睡了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-sleeping-child-curtain",
+      "before": "",
+      "after": "assets/restored/医学_1/020-sleeping-child-curtain.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-sleeping-child-window",
+      "before": "",
+      "after": "assets/restored/医学_1/020-sleeping-child-window.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p031_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Original PDF page 45, printed 31; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Original PDF page 46, printed 32; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

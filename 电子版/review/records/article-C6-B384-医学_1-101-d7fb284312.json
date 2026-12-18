@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B384-医学_1-101-d7fb284312",
+  "kind": "article_transcription",
+  "article_id": "医学_1:101",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "d7fb28431217e12202299a4a417c086768085a108915feb19de100931ba57ccb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:26:04.782254+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "166",
+      "after": "165",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p009",
+      "before": "肛门",
+      "after": "",
+      "why": "Original scan places or structures this material elsewhere."
+    },
+    {
+      "target": "fig-digestive-tract-cartoon",
+      "before": "",
+      "after": "assets/restored/医学_1/101-digestive-tract-cartoon.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p165_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF page 178, printed 164; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF page 179, printed 165; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

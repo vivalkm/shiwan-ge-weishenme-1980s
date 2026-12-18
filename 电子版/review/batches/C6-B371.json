@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B371",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:049",
+    "医学_1:050",
+    "医学_1:052",
+    "医学_1:051"
+  ],
+  "pdf_pages": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "input_article_sha256": {
+    "医学_1:049": "4fdd88797e8a7c7ab97252e437e89bf622f6f6a27b4b01e8f864549a32a0f315",
+    "医学_1:050": "bf0184cc5b271d6fbd9e394688b5d44e88c4444d75b5c9b1b3cfca7c721206d3",
+    "医学_1:052": "a78593d998333a48d06e2e5d89426d573507446085cf49c65c8767d04e53a2c5",
+    "医学_1:051": "751a13f5f4fe2fe8d71c6ef9ec926fcb5a58401f332bfd55fda0c58b2ada2799"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:20:09.764565+00:00",
+  "updated_at": "2026-12-18T01:20:09.764571+00:00",
+  "finished_at": "2026-12-18T01:20:09.764573+00:00",
+  "completed": [
+    "医学_1:049",
+    "医学_1:050",
+    "医学_1:052"
+  ],
+  "remaining": [
+    "医学_1:051"
+  ],
+  "findings": [
+    "F105"
+  ],
+  "unresolved": [
+    "医学_1:051: Obsolete harmful frostbite handling advice; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:049": "article-C6-B371-医学_1-049-6148ca0867",
+    "医学_1:050": "article-C6-B371-医学_1-050-17616773de",
+    "医学_1:052": "article-C6-B371-医学_1-052-5a0bce3f91"
+  },
+  "record_ids": [
+    "mapping-C6-B371",
+    "mapping-C6-B371-102-folio",
+    "article-C6-B371-医学_1-049-6148ca0867",
+    "article-C6-B371-医学_1-050-17616773de",
+    "article-C6-B371-医学_1-052-5a0bce3f91"
+  ],
+  "reviewed_pdf_pages": [
+    100,
+    101,
+    102,
+    104,
+    105
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:049": "98cae74753be132be8eb055d91dbc6e287e49111cd1695660b7e4816a3d5ba11",
+    "医学_1:050": "80d67e1c9506a14e848dc70fdaf87039ed75a2be2334f42b00a5373a593f5cc0",
+    "医学_1:052": "a4b4b97a3a65de5242d1f670880d5ec4d6042bc49f7c82cd7bb43d698fe160b2",
+    "医学_1:051": "751a13f5f4fe2fe8d71c6ef9ec926fcb5a58401f332bfd55fda0c58b2ada2799"
+  },
+  "next_action": "Continue C6-B372 at Medicine I 053 on PDF 105.",
+  "changed_files": [
+    "assets/restored/医学_1/049-fig01-pdf0100.png",
+    "assets/restored/医学_1/049-fig02-pdf0100.png",
+    "assets/restored/医学_1/049-fig03-pdf0100.png",
+    "assets/restored/医学_1/050-fig01-pdf0101.png",
+    "assets/restored/医学_1/050-fig02-pdf0102.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B371-102-folio-only.png",
+    "review/evidence/pilot/C6-B371-footers.png",
+    "review/findings/F105.json",
+    "review/records/article-C6-B371-医学_1-049-6148ca0867.json",
+    "review/records/article-C6-B371-医学_1-050-17616773de.json",
+    "review/records/article-C6-B371-医学_1-052-5a0bce3f91.json",
+    "review/records/mapping-C6-B371-102-folio.json",
+    "review/records/mapping-C6-B371.json",
+    "review/whole-pages/医学_1-0100.json",
+    "review/whole-pages/医学_1-0101.json",
+    "review/whole-pages/医学_1-0102.json",
+    "review/whole-pages/医学_1-0104.json",
+    "review/whole-pages/医学_1-0105.json",
+    "source/articles/医学_1/049.json",
+    "source/articles/医学_1/050.json",
+    "source/articles/医学_1/052.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

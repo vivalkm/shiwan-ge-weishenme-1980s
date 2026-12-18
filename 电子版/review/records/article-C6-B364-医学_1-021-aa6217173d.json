@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B364-医学_1-021-aa6217173d",
+  "kind": "article_transcription",
+  "article_id": "医学_1:021",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "aa6217173d6d150fd209101bb09c5b0d08216f69e9b715d82409c7c8bf5c8f77",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:17:27.008858+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    46,
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "35",
+      "after": "34",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "fig-sleeping-child-and-elephant-in-dream",
+      "before": "",
+      "after": "assets/restored/医学_1/021-sleeping-child-and-elephant-in-dream.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p033_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Original PDF page 46, printed 32; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Original PDF page 47, printed 33; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Original PDF page 48, printed 34; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

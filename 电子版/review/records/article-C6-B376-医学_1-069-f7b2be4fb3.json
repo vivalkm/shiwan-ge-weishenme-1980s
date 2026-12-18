@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B376-医学_1-069-f7b2be4fb3",
+  "kind": "article_transcription",
+  "article_id": "医学_1:069",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "f7b2be4fb37b880d9acf0c6ab4bcd3135cf5d346209868ec8ffcd0e8ff6237c9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:25.995318+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有些人脸上会长雀班为什么小孩的皮肤又嫩又有弹性？",
+      "after": "为什么小孩的皮肤又嫩又有弹性？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "秦立模",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "小孩的皮肤和大人有些不同。第一，皮肤薄，结构松。",
+      "after": "小孩的皮肤和大人有些不同：",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "第一，皮肤薄，结构松。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "小孩的皮肤不但薄，而且结构松。表皮细胞的空隙大，表皮和真皮结合得不够紧，真皮里纤维组织比较少，而间质所含透明质酸较多。所以小孩生了皮肤病容易起疱。",
+      "after": "小孩的皮肤不但薄，而且结构松。表皮细胞的空隙大，表皮和真皮结合得不够紧，真皮里的纤维组织比较少，而间质所含透明质酸较多。所以小孩生了皮肤病容易起疱。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "脂肪是人和动物维持生命不可缺少的东西，同时在维持体温和保护身体抵挡撞击也有很大的功用。皮下脂肪好比垫子一样，皮肤放在它的上面，好比人坐在沙发椅子上既软又有弹性。小孩的皮肤软而有弹性，不但因为皮下脂肪多，而且皮肤里一种有弹力的纤维也比较多。（秦立模）",
+      "after": "脂肪是人和动物维持生命不可缺少的东西，同时在维持体温和保护身体抵挡撞击也有很大的功用。皮下脂肪好比垫子一样，皮肤放在它的上面，好比人坐在沙发椅子上，既软又有弹性。小孩的皮肤软而有弹性，不但因为皮下脂肪多，而且皮肤里一种有弹力的纤维也比较多。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-caregiver-holding-child",
+      "before": "",
+      "after": "assets/restored/医学_1/069-caregiver-holding-child.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Original PDF page 131, printed 117; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Original PDF page 132, printed 118; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

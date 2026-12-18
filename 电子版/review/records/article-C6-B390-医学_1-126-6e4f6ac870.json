@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B390-医学_1-126-6e4f6ac870",
+  "kind": "article_transcription",
+  "article_id": "医学_1:126",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "6e4f6ac870ccd9a93e616377341fb89a09a9776f9a13aae2a592206675a9714b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:36.908562+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "202",
+      "after": "201",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "就拿火车和汽车来说，它们所以能运行，必须由煤和汽油作为燃料，而煤和汽油的燃烧能产生一种力量，使得火车和汽车开动，我们把这种力量称为“能量”。同样，人体从事各种活动，也需要消耗能量，这些能量主要是从食物中不断得到补充。通常，一个人能量消耗的多少，与活动的强度大小，时间长短有密切关系，如同火车、汽车运行速度越快、时间越长，所消耗能量就越多是一样。",
+      "after": "就拿火车和汽车来说，它们所以能运行，必须由煤和汽油作为燃料，而煤和汽油的燃烧能产生一种力量，使得火车和汽车开动，我们把这种力量称为“能量”。同样，人体从事各种活动，也需要消耗能量，这些能量主要是从食物中不断得到补充。通常，一个人能量消耗的多少，与活动的强度大小，时间长短有密切关系，如同火车、汽车运行速度越快，时间越长，所消耗的能量就越多是一样的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "据统计，一个做一般工作一般I人人，平均一天约消耗2500卡热量，一个农民每天需消耗3200卡一天消耗热量，一个搬运工人一天消耗的热量高达4000卡左右。可知，做不同的工作，劳动强度不同，所消耗的热量也就不同。",
+      "after": "据统计，一个做一般工作的人，平均一天约消耗2500卡热量，一个农民每天需消耗3200卡热量，一个搬运工人一天消耗的热量高达4000卡左右。可知，做不同的工作，劳动强度不同，所消耗的热量也就不同。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "我们参加体力劳动时，能量消耗也就比安静时增加，劳动中大量消耗的能量需要从食物中摄取更多的营养物质来补充，于是便促进了消化吸收机能的增强，不仅使我们食欲旺盛，而且消化和吸收效率也大大提高，因此劳动过后饭量就会增加。",
+      "after": "我们参加体力劳动时，能量消耗也就比安静时增加，劳动中大量消耗的能量需要从食物中摄取更多的营养物质来补充，于是便促进了消化吸收机能的增强，不仅使我们食欲旺盛，而且消化和吸收的效率也大大提高，因此劳动过后饭量就会增加。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-daily-expenditure-occupations",
+      "before": "",
+      "after": "assets/restored/医学_1/126-daily-expenditure-occupations.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-meal-after-work",
+      "before": "",
+      "after": "assets/restored/医学_1/126-meal-after-work.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p201_0.jpg, assets/illus/医学_1/p201_1.jpg, assets/illus/医学_1/p201_2.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Original PDF page 214, printed 200; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Original PDF page 215, printed 201; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

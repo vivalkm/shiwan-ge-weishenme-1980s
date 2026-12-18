@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "C6-B369",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:041",
+    "医学_1:043",
+    "医学_1:044",
+    "医学_1:042"
+  ],
+  "pdf_pages": [
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "input_article_sha256": {
+    "医学_1:041": "28eec7b59bcc0017c280403de2224b3a2404532691c689d78edb63eb59929227",
+    "医学_1:043": "c9d755b9f264edc5342676d24ff03b2442c212eb4afe97971d1f833ecbb398f0",
+    "医学_1:044": "452e6f97fd1a184289d9c9d70ba65b4992450908e7de7693fc933a3ae11a2ee9",
+    "医学_1:042": "997996237c47f3653501e3c3eb2435f58f89c09ff2b30e0658116be0fa2bc317"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:19:04.501542+00:00",
+  "updated_at": "2026-12-18T01:19:04.501549+00:00",
+  "finished_at": "2026-12-18T01:19:04.501551+00:00",
+  "completed": [
+    "医学_1:041",
+    "医学_1:043",
+    "医学_1:044"
+  ],
+  "remaining": [
+    "医学_1:042"
+  ],
+  "findings": [
+    "F104"
+  ],
+  "unresolved": [
+    "医学_1:042: Obsolete clinical assessment and invasive or unsafe resuscitation guidance on editorial hold. Original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:041": "article-C6-B369-医学_1-041-0ac86708cc",
+    "医学_1:043": "article-C6-B369-医学_1-043-eaf4016043",
+    "医学_1:044": "article-C6-B369-医学_1-044-f1188c15ac"
+  },
+  "record_ids": [
+    "mapping-C6-B369",
+    "mapping-C6-B369-90-folio",
+    "article-C6-B369-医学_1-041-0ac86708cc",
+    "article-C6-B369-医学_1-043-eaf4016043",
+    "article-C6-B369-医学_1-044-f1188c15ac"
+  ],
+  "reviewed_pdf_pages": [
+    86,
+    87,
+    90,
+    91,
+    92,
+    93
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:041": "c80dff6af2ac5ec7913bb601575e4bf99840ca243b31aca8039b4141d9dc42ab",
+    "医学_1:043": "ae39cbe4006aeebf6ae73cb3976cc8f49150e16aa6d3e839faa7ce671b830384",
+    "医学_1:044": "842dd4d6cef6218862a11bd345cb6f98879e0b92afedded8b86c4a0104f6be04",
+    "医学_1:042": "997996237c47f3653501e3c3eb2435f58f89c09ff2b30e0658116be0fa2bc317"
+  },
+  "next_action": "Continue C6-B370 at Medicine I 045 on PDF 93.",
+  "changed_files": [
+    "assets/restored/医学_1/041-blood-circulation-cartoon.png",
+    "assets/restored/医学_1/043-evening-height-measurement.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B369-90-folio-only.png",
+    "review/evidence/pilot/C6-B369-footers.png",
+    "review/findings/F104.json",
+    "review/history/coverage/医学_1-958931a715ca514ccf02cd8036c8224c2525b1b93e020da72c40ef0eb2a97425.json",
+    "review/records/article-C6-B369-医学_1-041-0ac86708cc.json",
+    "review/records/article-C6-B369-医学_1-043-eaf4016043.json",
+    "review/records/article-C6-B369-医学_1-044-f1188c15ac.json",
+    "review/records/mapping-C6-B369-90-folio.json",
+    "review/records/mapping-C6-B369.json",
+    "review/whole-pages/医学_1-0086.json",
+    "review/whole-pages/医学_1-0087.json",
+    "review/whole-pages/医学_1-0090.json",
+    "review/whole-pages/医学_1-0091.json",
+    "review/whole-pages/医学_1-0092.json",
+    "review/whole-pages/医学_1-0093.json",
+    "source/articles/医学_1/041.json",
+    "source/articles/医学_1/043.json",
+    "source/articles/医学_1/044.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

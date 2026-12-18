@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "C6-B391",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:129",
+    "医学_1:130",
+    "医学_1:132",
+    "医学_1:131"
+  ],
+  "pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226
+  ],
+  "input_article_sha256": {
+    "医学_1:129": "129d5e6198e33d723fafea257a87a6cff3d98bc844bc9eb7c38f0b1044340218",
+    "医学_1:130": "1c9f2a81965eadecb6db1522a079670bc0c6dd6f13d071336bb2687214843146",
+    "医学_1:132": "f35da63bd8e8172c046cc059865f5902a087c4a465e45035012b1dd397bae73d",
+    "医学_1:131": "af022155ba06933a24a88c2976c7a9849b474b1fac95abafbeba4a150756d9b4"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:28:01.331694+00:00",
+  "updated_at": "2026-12-18T01:28:01.331700+00:00",
+  "finished_at": "2026-12-18T01:28:01.331702+00:00",
+  "completed": [
+    "医学_1:129",
+    "医学_1:130",
+    "医学_1:132"
+  ],
+  "remaining": [
+    "医学_1:131"
+  ],
+  "findings": [
+    "F122"
+  ],
+  "unresolved": [
+    "医学_1:131: Unsafe historical topical treatment on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:129": "article-C6-B391-医学_1-129-79b15062c1",
+    "医学_1:130": "article-C6-B391-医学_1-130-5044eb2800",
+    "医学_1:132": "article-C6-B391-医学_1-132-a56a15fd12"
+  },
+  "record_ids": [
+    "mapping-C6-B391",
+    "mapping-C6-B391-222-folio",
+    "mapping-C6-B391-224-folio",
+    "article-C6-B391-医学_1-129-79b15062c1",
+    "article-C6-B391-医学_1-130-5044eb2800",
+    "article-C6-B391-医学_1-132-a56a15fd12"
+  ],
+  "reviewed_pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    224,
+    225,
+    226
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:129": "dc1e73696afd1987e55a2212e6329cd87c5a7dd34b4dba63b0101c1d45070550",
+    "医学_1:130": "92ce7b863e799c4cb092cb4f6d3a9ecb45221140b5cacef851179f9f1eceb1d7",
+    "医学_1:132": "6040c606efa63af7f55d10055c354c4c0312334917089faee0d9e4a4f8302c9a",
+    "医学_1:131": "af022155ba06933a24a88c2976c7a9849b474b1fac95abafbeba4a150756d9b4"
+  },
+  "next_action": "Continue C6-B392 at Medicine II 001 on PDF 15.",
+  "changed_files": [
+    "assets/restored/医学_1/129-child-skipping-rope.png",
+    "assets/restored/医学_1/129-children-jumping-elastic-band.png",
+    "assets/restored/医学_1/130-musculature-and-athletic-training.png",
+    "assets/restored/医学_1/132-player-reaching-with-racket.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B391-222-folio-only.png",
+    "review/evidence/pilot/C6-B391-224-folio-only.png",
+    "review/evidence/pilot/C6-B391-footers.png",
+    "review/findings/F122.json",
+    "review/records/article-C6-B391-医学_1-129-79b15062c1.json",
+    "review/records/article-C6-B391-医学_1-130-5044eb2800.json",
+    "review/records/article-C6-B391-医学_1-132-a56a15fd12.json",
+    "review/records/mapping-C6-B391-222-folio.json",
+    "review/records/mapping-C6-B391-224-folio.json",
+    "review/records/mapping-C6-B391.json",
+    "review/whole-pages/医学_1-0220.json",
+    "review/whole-pages/医学_1-0221.json",
+    "review/whole-pages/医学_1-0222.json",
+    "review/whole-pages/医学_1-0224.json",
+    "review/whole-pages/医学_1-0225.json",
+    "review/whole-pages/医学_1-0226.json",
+    "source/articles/医学_1/129.json",
+    "source/articles/医学_1/130.json",
+    "source/articles/医学_1/132.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B377-医学_1-074-a79670cc79",
+  "kind": "article_transcription",
+  "article_id": "医学_1:074",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "a79670cc7917e1ba3d5df574823363a87233f3e4b9469787d0e6ad80d37f63a2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:47.368282+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么眼泪水是咸够？",
+      "after": "为什么眼泪水是咸的？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "科学家们经过辛勤的劳动，用微量分析的方法揭开了这个生理学上的“谜”。原来在人们泪水中，99%是水分，1%是固体，这固体里一半以上是盐，怪不得泪水落到嘴里会有咸味。",
+      "after": "科学家们经过辛勤的劳动，用微量分析的方法揭开了这个生理学上的“谜”。原来在人们的泪水中，99%是水分，1%是固体，这固体里一半以上是盐，怪不得泪水落到嘴里会有咸味。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "泪水里的盐分是打哪里来的呢？原来，眼球的外上方有一个象小手指头大小的腺体——泪腺。眼泪是从这里分泌出来。盐在人体内分布得很广，血里、体液里、组织内到处都有它的踪迹。眼泪就是用血做原料，由泪腺加工后制造出来的，因而泪水里很自然地就会含有盐。盐在血中占0.9%，在泪水中占眼泪水有什么用处呢？",
+      "after": "泪水里的盐分是打哪里来的呢？原来，眼球的外上方有一个象小手指头大小的腺体——泪腺。眼泪是从这里分泌出来的。盐在人体内分布得很广，血里、体液里、组织内到处都有它的踪迹。眼泪，就是用血做原料，由泪腺加工后制造出来的，因而泪水里很自然地就会含有盐。盐在血中占0.9%，在泪水中占0.6%。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "眼泪水有什么用处呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "泪水里不仅含有盐，还含有能够溶解细菌的酶，有杀菌和轻微消毒作用。平常暗藏在眼结膜囊（即眼皮和眼珠之间的空隙）里的细菌，就受到泪水的消毒作用的影响，减弱了活动。",
+      "after": "泪水里不仅含有盐，还含有能够溶解细菌的酶，有杀菌和轻微消毒作用。平常暗藏在眼结膜囊（即眼皮和眼珠之间的空隙）里的细菌，就受到泪水消毒作用的影响，减弱了活动。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0138",
+      "before": "",
+      "after": "assets/restored/医学_1/074-fig01-pdf0138.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p124_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original PDF page 138, printed 124; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF page 139, printed 125; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

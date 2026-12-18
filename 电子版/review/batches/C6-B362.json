@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "C6-B362",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:014",
+    "医学_1:015",
+    "医学_1:016",
+    "医学_1:133",
+    "医学_1:013"
+  ],
+  "pdf_pages": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "input_article_sha256": {
+    "医学_1:014": "dc71ce702a9083497e5187813b21b773af392d1abd721300fc6cf24adc182549",
+    "医学_1:015": "b73576ebe349b6d3d61cc10abb24d1573ed182bf6bba3dfc18e56fc39593494a",
+    "医学_1:016": "464515c4d4e07549610f8128df4f03bb971b529a5ebb64f7d90c47128db4ea6d",
+    "医学_1:013": "a63551d05c2bb855ae459e70fa8c3277e4af212efd14235df8fb9404d403feec",
+    "医学_1:133": "48f2d4ad1722fcf4348e862f903254be6fc7c8bf7e1a68fec0d76f27f5836457"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:17:00.218954+00:00",
+  "updated_at": "2026-12-18T01:17:00.218960+00:00",
+  "finished_at": "2026-12-18T01:17:00.218962+00:00",
+  "completed": [
+    "医学_1:014",
+    "医学_1:015",
+    "医学_1:016",
+    "医学_1:133"
+  ],
+  "remaining": [
+    "医学_1:013"
+  ],
+  "findings": [
+    "F101"
+  ],
+  "unresolved": [
+    "医学_1:013: Historical obsolete sedative and restraint recommendations are on editorial hold. Original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:014": "article-C6-B362-医学_1-014-ff1d6fe3a7",
+    "医学_1:015": "article-C6-B362-医学_1-015-95d1fcc0f2",
+    "医学_1:016": "article-C6-B362-医学_1-016-d4767e9a53",
+    "医学_1:133": "article-C6-B362-医学_1-133-7d3e81c0a0"
+  },
+  "record_ids": [
+    "mapping-C6-B362",
+    "mapping-C6-B362-35-folio",
+    "article-C6-B362-医学_1-014-ff1d6fe3a7",
+    "article-C6-B362-医学_1-015-95d1fcc0f2",
+    "article-C6-B362-医学_1-016-d4767e9a53",
+    "article-C6-B362-医学_1-133-7d3e81c0a0"
+  ],
+  "reviewed_pdf_pages": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:014": "8d301bf507583104f6edc78dfdc077a4aab0ae4e483d0732a7202d3a02a4cb10",
+    "医学_1:015": "7cba01f33be1fa25d5c634802ed15243540edc6f139ae7fd3284c93df5da37bf",
+    "医学_1:016": "61b9f769bb4e5b00131e0606ef251199aa3274a3e6e799c33e47d44a1c359387",
+    "医学_1:133": "a0e82331f16d3676a8392cf3174ea20bf906027c205407c82c87d12613277f15",
+    "医学_1:013": "a63551d05c2bb855ae459e70fa8c3277e4af212efd14235df8fb9404d403feec"
+  },
+  "next_action": "Continue C6-B363 at Medicine I 017 on PDF 40.",
+  "changed_files": [
+    "assets/restored/医学_1/014-young-flute-player.png",
+    "assets/restored/医学_1/015-looking-down-from-height.png",
+    "assets/restored/医学_1/016-snoring-sleeper.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B362-35-folio-only.png",
+    "review/evidence/pilot/C6-B362-footers.png",
+    "review/findings/F101.json",
+    "review/history/coverage/医学_1-cc01ca9d5ac76c4ab351a5c85be8d273ecd319d6d8d66d9bd3a0c7e517c26a3d.json",
+    "review/records/article-C6-B362-医学_1-014-ff1d6fe3a7.json",
+    "review/records/article-C6-B362-医学_1-015-95d1fcc0f2.json",
+    "review/records/article-C6-B362-医学_1-016-d4767e9a53.json",
+    "review/records/article-C6-B362-医学_1-133-7d3e81c0a0.json",
+    "review/records/mapping-C6-B362-35-folio.json",
+    "review/records/mapping-C6-B362.json",
+    "review/whole-pages/医学_1-0035.json",
+    "review/whole-pages/医学_1-0036.json",
+    "review/whole-pages/医学_1-0037.json",
+    "review/whole-pages/医学_1-0038.json",
+    "review/whole-pages/医学_1-0039.json",
+    "review/whole-pages/医学_1-0040.json",
+    "source/articles/医学_1/014.json",
+    "source/articles/医学_1/015.json",
+    "source/articles/医学_1/016.json",
+    "source/articles/医学_1/133.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

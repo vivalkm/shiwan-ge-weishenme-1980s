@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B380-医学_1-086-485eb4ed03",
+  "kind": "article_transcription",
+  "article_id": "医学_1:086",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "485eb4ed039c1d34401009936ec435d6e964365c547e28c004d86800908f98aa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:25:00.285624+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    153,
+    154
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "游泳时在水里为什公听不见岸上人的声音？",
+      "after": "游泳时在水里为什么听不见岸上人的声音？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "游泳时，如果把头部潜在水下，水上面的人讲话，我们不能听见，这是因为说话的声音是通过空气传导的，人潜在水下时，耳朵被水封住了，与外界空气隔绝，因而空气中振动波就无法传到我们耳朵里面去，所以无法听见。",
+      "after": "游泳时，如果把头部潜在水下，水上面的人讲话，我们不能听见，这是因为说话的声音是通过空气传导的，人潜在水下时，耳朵被水封住了，与外界的空气隔绝，因而空气中的振动波就无法传到我们耳朵里面去，所以无法听见。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "当我们潜在水下时，虽然水上面说话声不能听见，但是水下的声音却能听得很清楚，这主要是通过骨传导听到的。假如我们拿两块石头，在水下互相轻轻扣击，那么，即使相隔很远的另一个潜在水下的人，也能听到扣击的声音，而且比空气中听得更远，更清楚，因为在水中声音的吸收只有空气中的1%，而传播的速度又要快4倍。所以水下声音，可利用来作为远距离内联系的信号。",
+      "after": "当我们潜在水下时，虽然水上面的说话声不能听见，但是水下的声音却能听得很清楚，这主要是通过骨传导听到的。假如我们拿两块石头，在水下互相轻轻扣击，那么，即使相隔很远的另一个潜在水下的人，也能听到扣击的声音，而且比空气中听得更远，更清楚，因为在水中声音的吸收只有空气中的1%，而传播的速度又要快4倍。所以水下声音，可利用来作为远距离内联系的信号。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF page 153, printed 139; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Original PDF page 154, printed 140; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

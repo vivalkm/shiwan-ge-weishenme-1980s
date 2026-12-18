@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B360-医学_1-008-2c23e7a46f",
+  "kind": "article_transcription",
+  "article_id": "医学_1:008",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "2c23e7a46f1d12be7c66c2806ab67c034eabc6ca3c507257a25861177db9a2ac",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:21.557350+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    26,
+    27
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "吴其乐",
+      "after": "刘胜泉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "当你第一次乘火车时，车厢外一片又一片金黄的麦浪，一座又一座的大桥，使你目不暇接。但是，过不了多久，你就困倦了，再也无心去欣赏车窗外疾驰而过的景色。因为，车轮掠过钢轨时发出单调而有节奏的声响，加上车厢的轻微摇晃，使你犹如置身于摇篮里听着母亲的催眠曲一样，睡意很快就降临了。",
+      "after": "当你第一次乘火车时，车厢外一片又一片金黄的麦浪，一座又一座的大桥，使你目不暇接。但是，过不了多久，你就困倦了，再也无心去欣赏车窗外疾驰而过的景色。因为，车轮掠过钢轨时发出的单调而有节奏的声响，加上车厢的轻微摇晃，使你犹如置身于摇篮里听着母亲的催眠曲一样，睡意很快就降临了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "在生活里，类似这样的事情很多。夜里，整个屋子静悄悄的，只有桌上的钟走动时发出“滴答、滴答”的声响，你听着听着，不知不觉就睡着了。有些失眠的人，则躺在床上默念“一、二、三、四•••”数字来使自己入睡，念到一定的时候也就渐渐睡着了。母亲轻轻地拍着婴儿，哼着催眠曲，这种有节奏的按拍，也很快地使婴儿入睡。近代医学上的睡眠疗法，还用单调的声音刺激来唤起睡眠治疗疾病。",
+      "after": "在生活里，类似这样的事情很多。夜里，整个屋子静悄悄的，只有桌上的钟走动时发出“滴答、滴答”的声响，你听着听着，不知不觉就睡着了。有些失眠的人，则躺在床上默念“一、二、三、四……”的数字来使自己入睡，念到一定的时候也就渐渐睡着了。母亲轻轻地拍着婴儿，哼着催眠曲，这种有节奏的按拍，也很快地使婴儿入睡。近代医学上的睡眠疗法，还用单调的声音刺激来唤起睡眠，治疗疾病。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "现代生理学的研究证明：单调刺激长期地作用于大脑皮质同一部分的各点上，就会产生深重的抑制过程，向全部大脑皮质扩散并下降至皮质下部分，引起困倦，从而进入睡眠。我们乘长途火车和长途汽车容易困倦，就是这个原因。",
+      "after": "现代生理学的研究证明：单调的刺激长期地作用于大脑皮质同一部分的各点上，就会产生深重的抑制过程，向全部大脑皮质扩散并下降至皮质下部分，引起困倦，从而进入睡眠。我们乘长途火车和长途汽车容易困倦，就是这个原因。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-mother-soothing-baby",
+      "before": "",
+      "after": "assets/restored/医学_1/008-mother-soothing-baby.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-sleepy-railway-passenger",
+      "before": "",
+      "after": "assets/restored/医学_1/008-sleepy-railway-passenger.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p012_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Original PDF page 26, printed 12; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Original PDF page 27, printed 13; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

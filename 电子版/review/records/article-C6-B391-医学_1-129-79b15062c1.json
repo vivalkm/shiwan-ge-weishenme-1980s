@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B391-医学_1-129-79b15062c1",
+  "kind": "article_transcription",
+  "article_id": "医学_1:129",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "79b15062c148b383bfdd39d7d348acbeb892455cd0ae2bf5f7c3e4113d649092",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:53.161079+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    219,
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "徐玉祺",
+      "after": "戴伊",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "跳橡皮筋也是一种体育运动形式，它可使身体得到锻炼。譬如在寒冷的冬季，小孩子在室外跳橡皮筋，越跳越觉得身体暖和舒适。跳橡皮筋也和跑、跳等体育项目一样，跳的时间长了，呼吸加深加快，心跳也加快起来，这就说明跳橡皮筋时，体内的呼吸系统、心血管系统都得到了锻炼。",
+      "after": "跳橡皮筋也是一种体育运动形式，它可使身体得到锻炼。譬如在寒冷的冬季，小孩子在室外跳橡皮筋，越跳越觉得身体暖和和舒适。跳橡皮筋也和跑、跳等体育项目一样，跳的时间长了，呼吸加深加快，心跳也加快起来，这就说明跳橡皮筋时，体内的呼吸系统、心血管系统都得到了锻炼。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "在跳橡皮筋时，常常按照嘴里唱的儿歌拍子，有节奏地而又很协调地跳着各式各样动作，有时还要正确地判断几根橡皮筋先后跳的顺序，这就要求神经系统对肌肉要有条不紊的支配。由此可见，经常跳橡皮筋，可提高神经系统对肌肉活动的调节能力，从而使运动动作的协调性得到改善。",
+      "after": "在跳橡皮筋时，常常按照嘴里唱的儿歌拍子，有节奏地而又很协调地跳着各式各样的动作，有时还要正确地判断几根橡皮筋先后跳的顺序，这就要求神经系统对肌肉要有条不紊的支配。由此可见，经常跳橡皮筋，可提高神经系统对肌肉活动的调节能力，从而使运动动作的协调性得到改善。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-children-jumping-elastic-band",
+      "before": "",
+      "after": "assets/restored/医学_1/129-children-jumping-elastic-band.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-child-skipping-rope",
+      "before": "",
+      "after": "assets/restored/医学_1/129-child-skipping-rope.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p206_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Original PDF page 219, printed 205; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Original PDF page 220, printed 206; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Original PDF page 221, printed 207; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

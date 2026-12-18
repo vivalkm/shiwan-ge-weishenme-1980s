@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B390",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:126",
+    "医学_1:127",
+    "医学_1:128",
+    "医学_1:125"
+  ],
+  "pdf_pages": [
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+  ],
+  "input_article_sha256": {
+    "医学_1:126": "86ed3228b3ad36e31b697e026486bf2101dd62e7973de7bb175c64955a5c9635",
+    "医学_1:127": "3f3aebc69ad8da1857131d0c843b6d2a66c781da6f30f6ec21019da00338f077",
+    "医学_1:128": "83b3429fd2a53d717b28db6114acdefc1eefe8cf96eb30576ae5957d548cf704",
+    "医学_1:125": "07711246f5247e0462bd89ef5f2a6821a5dc0f3e3667a1ce051d326ca582ee91"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:27:45.145755+00:00",
+  "updated_at": "2026-12-18T01:27:45.145765+00:00",
+  "finished_at": "2026-12-18T01:27:45.145768+00:00",
+  "completed": [
+    "医学_1:126",
+    "医学_1:127",
+    "医学_1:128"
+  ],
+  "remaining": [
+    "医学_1:125"
+  ],
+  "findings": [
+    "F121"
+  ],
+  "unresolved": [
+    "医学_1:125: Unsafe historical chemical food treatment and obsolete medical claims; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:126": "article-C6-B390-医学_1-126-6e4f6ac870",
+    "医学_1:127": "article-C6-B390-医学_1-127-eebfc3112a",
+    "医学_1:128": "article-C6-B390-医学_1-128-e015b4ecb8"
+  },
+  "record_ids": [
+    "mapping-C6-B390",
+    "mapping-C6-B390-214-folio",
+    "article-C6-B390-医学_1-126-6e4f6ac870",
+    "article-C6-B390-医学_1-127-eebfc3112a",
+    "article-C6-B390-医学_1-128-e015b4ecb8"
+  ],
+  "reviewed_pdf_pages": [
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:126": "193c2a8a31d513d28ee182b7b7cee360e79b57a0677eccd4e34aaa8f3e406c0a",
+    "医学_1:127": "46d76e614957ebae63ad25c515e52785366416166adf0d67d9b728416897b643",
+    "医学_1:128": "546848aba349fdc9e6333d35fccd3ea5353f9eb82c94e014c1561fd69da0c818",
+    "医学_1:125": "07711246f5247e0462bd89ef5f2a6821a5dc0f3e3667a1ce051d326ca582ee91"
+  },
+  "next_action": "Continue C6-B391 at Medicine I 129 on PDF 219.",
+  "changed_files": [
+    "assets/restored/医学_1/126-daily-expenditure-occupations.png",
+    "assets/restored/医学_1/126-meal-after-work.png",
+    "assets/restored/医学_1/127-worker-hand-blister.png",
+    "assets/restored/医学_1/128-active-person-silhouette.png",
+    "assets/restored/医学_1/128-digesting-person-silhouette.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B390-214-folio-only.png",
+    "review/evidence/pilot/C6-B390-footers.png",
+    "review/findings/F121.json",
+    "review/history/coverage/医学_1-1b83212b0fdd5efc6b127470351a7ae7dc8d344bdf926b8e235e6d155704f695.json",
+    "review/records/article-C6-B390-医学_1-126-6e4f6ac870.json",
+    "review/records/article-C6-B390-医学_1-127-eebfc3112a.json",
+    "review/records/article-C6-B390-医学_1-128-e015b4ecb8.json",
+    "review/records/mapping-C6-B390-214-folio.json",
+    "review/records/mapping-C6-B390.json",
+    "review/whole-pages/医学_1-0214.json",
+    "review/whole-pages/医学_1-0215.json",
+    "review/whole-pages/医学_1-0216.json",
+    "review/whole-pages/医学_1-0217.json",
+    "review/whole-pages/医学_1-0218.json",
+    "review/whole-pages/医学_1-0219.json",
+    "source/articles/医学_1/126.json",
+    "source/articles/医学_1/127.json",
+    "source/articles/医学_1/128.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

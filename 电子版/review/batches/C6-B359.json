@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "C6-B359",
+  "status": "done",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:001",
+    "医学_1:002",
+    "医学_1:003",
+    "医学_1:004"
+  ],
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "input_article_sha256": {
+    "医学_1:001": "01940e308c995d3b7306cafd7aed06cb8b7a94e5b035ce3909aa32fef4081523",
+    "医学_1:002": "44ea3e9890fad9ce8e5847a99b7a43841c702591c73d1977674131148603216b",
+    "医学_1:003": "c9722dad8d772d215eef0e07dc80c4adf5cc896173bc8204e64ec147f066f8ae",
+    "医学_1:004": "4ef68689bad480915cdcd6d3405c2121fb5e6188041b999db5da5267a892789c"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:16:06.145274+00:00",
+  "updated_at": "2026-12-18T01:16:06.145279+00:00",
+  "finished_at": "2026-12-18T01:16:06.145281+00:00",
+  "completed": [
+    "医学_1:001",
+    "医学_1:002",
+    "医学_1:003",
+    "医学_1:004"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "sealed_articles": {
+    "医学_1:001": "article-C6-B359-医学_1-001-26b8c4384f",
+    "医学_1:002": "article-C6-B359-医学_1-002-d45e07b39c",
+    "医学_1:003": "article-C6-B359-医学_1-003-3e7694df99",
+    "医学_1:004": "article-C6-B359-医学_1-004-e64edb8c75"
+  },
+  "record_ids": [
+    "mapping-C6-B359",
+    "article-C6-B359-医学_1-001-26b8c4384f",
+    "article-C6-B359-医学_1-002-d45e07b39c",
+    "article-C6-B359-医学_1-003-3e7694df99",
+    "article-C6-B359-医学_1-004-e64edb8c75"
+  ],
+  "reviewed_pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:001": "d6b61bac206d5d81d290a11b787b27bc8822c9fc5388ff9cc12afbdc49b6df8d",
+    "医学_1:002": "6d0a1327ac39388e09645f2ac80990decad5bd0613006d9ce1da9f80ad037b80",
+    "医学_1:003": "a01419cad8e6b0601bd3ab15cedb3d39e9b9712e744698a6ec949cfdaa7bb714",
+    "医学_1:004": "09d7e13b2e3899f17f15b5eda355dc9aae676a0e381f56ec22d385aba09d9b47"
+  },
+  "next_action": "Continue C6-B360 at Medicine I 005 on PDF 21.",
+  "changed_files": [
+    "assets/restored/医学_1/001-brain-and-body-function-illustration.png",
+    "assets/restored/医学_1/002-child-recalls-a-picture.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B359-footers.png",
+    "review/history/coverage/医学_1-c65c3da75797ac1078a0f7376ee4c800c778b53a58a83b21f29cb6def5094ab9.json",
+    "review/records/article-C6-B359-医学_1-001-26b8c4384f.json",
+    "review/records/article-C6-B359-医学_1-002-d45e07b39c.json",
+    "review/records/article-C6-B359-医学_1-003-3e7694df99.json",
+    "review/records/article-C6-B359-医学_1-004-e64edb8c75.json",
+    "review/records/mapping-C6-B359.json",
+    "review/whole-pages/医学_1-0015.json",
+    "review/whole-pages/医学_1-0016.json",
+    "review/whole-pages/医学_1-0017.json",
+    "review/whole-pages/医学_1-0018.json",
+    "review/whole-pages/医学_1-0019.json",
+    "review/whole-pages/医学_1-0020.json",
+    "review/whole-pages/医学_1-0021.json",
+    "source/articles/医学_1/001.json",
+    "source/articles/医学_1/002.json",
+    "source/articles/医学_1/003.json",
+    "source/articles/医学_1/004.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

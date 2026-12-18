@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B361-医学_1-012-41d6f716e4",
+  "kind": "article_transcription",
+  "article_id": "医学_1:012",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "41d6f716e4c67b2de7fcbfd1f423d20af3228c4ef579923901cfd210c3d80546",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:40.075622+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "20",
+      "after": "19",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "这是一种神经反射，是在姿势突然改变中，每个健康的人都会出现一种反应。",
+      "after": "这是一种神经反射，是在姿势突然改变中，每个健康的人都会出现的一种反应。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "头昏，是因为脑子缺血，神经细胞活动受影响；眼前冒金星，是因为眼睛的视网膜的血液供应减少，视细胞受到刺激的结果，两者都是由于突然起立时，头部忽然发生的暂时性贫血的结果。",
+      "after": "头昏，是因为脑子缺血，神经细胞的活动受影响；眼前冒金星，是因为眼睛的视网膜的血液供应减少，视细胞受到刺激的结果，两者都是由于突然起立时，头部忽然发生的暂时性贫血的结果。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0033",
+      "before": "",
+      "after": "assets/restored/医学_1/012-fig01-pdf0033.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0033",
+      "before": "",
+      "after": "assets/restored/医学_1/012-fig02-pdf0033.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Original PDF page 32, printed 18; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Original PDF page 33, printed 19; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

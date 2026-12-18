@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B359-医学_1-002-d45e07b39c",
+  "kind": "article_transcription",
+  "article_id": "医学_1:002",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "d45e07b39cd06b7c0124782428cf525627e33a661c52c54a0019a565c41a7808",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:15:57.800143+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "5",
+      "after": "4",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "在日常生活中，我们知道糖是甜的，火能灼伤皮肤，…⋯但是，当我们第一次吃糖以前，根本就不知道糖是什么滋味，吃过一次，就不会忘记了；当我们第一次接触火的时候，并不知道火会灼伤皮肤，只是经验过的人这样告诉以后，就记住了，再碰到火，就知道了火的危害。",
+      "after": "在日常生活中，我们知道糖是甜的，火能灼伤皮肤，……但是，当我们第一次吃糖以前，根本就不知道糖是什么滋味，吃过一次，就不会忘记了；当我们第一次接触火的时候，并不知道火会灼伤皮肤，只是经验过的人这样告诉以后，就记住了，再碰到火，就知道了火的危害。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "从懂事开始，我们生活中所经历的一切事情，想过的做过的、体验过的，我们的脑子都可能把它们记住，并且在一定的条件下重现出来。在学校里，如果你自己亲手做过大海轮的模型，那么，当你以后看到了停泊在港口的大海轮时，立刻就会想起自己做过的那个模型。",
+      "after": "从懂事开始，我们生活中所经历的一切事情，想过的、做过的、体验过的，我们的脑子都可能把它们记住，并且在一定的条件下重现出来。在学校里，如果你自己亲手做过大海轮的模型，那么，当你以后看到了停泊在港口的大海轮时，立刻就会想起自己做过的那个模型。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "记忆是人体大脑半球的重要机能。借助于记忆，人的脑子能记许多许多东西。人没有记忆是不可想象的事。通过记忆，我们积累知识和经验，加深对周围事物的认识，并且把积累的知识和经验保存下来，在需要时候运用到实践中去。",
+      "after": "记忆是人体大脑半球的重要机能。借助于记忆，人的脑子能记许多许多东西。人没有记忆是不可想象的事。通过记忆，我们积累知识和经验，加深对周围事物的认识，并且把积累的知识和经验保存下来，在需要的时候运用到实践中去。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-child-recalls-a-picture",
+      "before": "",
+      "after": "assets/restored/医学_1/002-child-recalls-a-picture.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF page 17, printed 3; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original PDF page 18, printed 4; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B362-医学_1-015-95d1fcc0f2",
+  "kind": "article_transcription",
+  "article_id": "医学_1:015",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "95d1fcc0f23da309b1e51ba8f00001dc6f3af91c0246662243d9006d3ca11de4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:52.828605+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "从很高地方往下望会心慌腿软，也就是这个道理。人们从高处往下望的时候，同时还联系着过去经验，小时候跌过跤，懂得从很高地方跌下去的危险后果。因此，一旦自己处在那种条件下的时候，就可能心慌腿软。",
+      "after": "从很高地方往下望会心慌腿软，也就是这个道理。人们从高处往下望的时候，同时还联系着过去的经验，小时候跌过跤，懂得从很高地方跌下去的危险后果。因此，一旦自己处在那种条件下的时候，就可能心慌腿软。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "如果事先不作说明，让一个双目失明的人站在十层高楼的屋檐边上，他未必会有这种感觉。站在高山之顶，向远方望去，人们心旷神怡；但是，站在悬崖峭壁的边沿，向万丈深谷望下去，心里就可能有点害怕了。初学跳伞的人，心理上空虚、恐惧感觉很严重。但是，人们用顽强勇敢的性格，克服了心理上的波动，就能沉着地向空气的深渊中跳去。我们应该克服“从很高地方往下望会害怕起来”的心理，培养自己大胆勇敢的性格。",
+      "after": "如果事先不作说明，让一个双目失明的人站在十层高楼的屋檐边上，他未必会有这种感觉。站在高山之顶，向远方望去，人们心旷神怡；但是，站在悬崖峭壁的边沿，向万丈深谷望下去，心里就可能有点害怕了。初学跳伞的人，心理上空虚、恐惧的感觉很严重。但是，人们用顽强勇敢的性格，克服了心理上的波动，就能沉着地向空气的深渊中跳去。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "我们应该克服“从很高地方往下望会害怕起来”的心理，培养自己大胆勇敢的性格。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-looking-down-from-height",
+      "before": "",
+      "after": "assets/restored/医学_1/015-looking-down-from-height.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p023_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Original PDF page 37, printed 23; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Original PDF page 38, printed 24; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "C6-B383",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:097",
+    "医学_1:098",
+    "医学_1:100",
+    "医学_1:099"
+  ],
+  "pdf_pages": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "input_article_sha256": {
+    "医学_1:097": "6f070ef773ea463bd4cdb6f9bba8882cb1c99eae38c9c414911624b5153289d0",
+    "医学_1:098": "71ebdd0a22206ebda5356ee5dd196d8cae0ccd1ee41efc8bc6157af4ec666de8",
+    "医学_1:100": "74c726667543760cf18f13380580ecae43c314117e2dcbeb70adf8cd442b54e1",
+    "医学_1:099": "d6d927a9be8cd09c422c1a173017c54c90d6adf7bdadfaf2bfc78519d58576e7"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:25:57.033140+00:00",
+  "updated_at": "2026-12-18T01:25:57.033147+00:00",
+  "finished_at": "2026-12-18T01:25:57.033149+00:00",
+  "completed": [
+    "医学_1:097",
+    "医学_1:098",
+    "医学_1:100"
+  ],
+  "remaining": [
+    "医学_1:099"
+  ],
+  "findings": [
+    "F113"
+  ],
+  "unresolved": [
+    "医学_1:099: Unsafe infant food advice with a choking risk; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:097": "article-C6-B383-医学_1-097-8af5727a91",
+    "医学_1:098": "article-C6-B383-医学_1-098-9a1fa83983",
+    "医学_1:100": "article-C6-B383-医学_1-100-777c6743e6"
+  },
+  "record_ids": [
+    "mapping-C6-B383",
+    "mapping-C6-B383-172-folio",
+    "mapping-C6-B383-175-folio",
+    "article-C6-B383-医学_1-097-8af5727a91",
+    "article-C6-B383-医学_1-098-9a1fa83983",
+    "article-C6-B383-医学_1-100-777c6743e6"
+  ],
+  "reviewed_pdf_pages": [
+    172,
+    173,
+    174,
+    175,
+    177,
+    178
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:097": "a83472caad35e05c254f12294a9f9f7c1736321286a93a43d597f862eb5285d7",
+    "医学_1:098": "b32e580e86b93f92f34b2ed29c4a8d3571859f17789204f003d088e59c46e634",
+    "医学_1:100": "ee35bd49b1a33fdde0da1f04fa2520e50b11e97ebaecff08c46e43a8a3a9e2d9",
+    "医学_1:099": "d6d927a9be8cd09c422c1a173017c54c90d6adf7bdadfaf2bfc78519d58576e7"
+  },
+  "next_action": "Continue C6-B384 at Medicine I 101 on PDF 178.",
+  "changed_files": [
+    "assets/restored/医学_1/097-fig01-pdf0172.png",
+    "assets/restored/医学_1/098-fig01-pdf0174.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B383-172-folio-only.png",
+    "review/evidence/pilot/C6-B383-175-folio-only.png",
+    "review/evidence/pilot/C6-B383-footers.png",
+    "review/findings/F113.json",
+    "review/records/article-C6-B383-医学_1-097-8af5727a91.json",
+    "review/records/article-C6-B383-医学_1-098-9a1fa83983.json",
+    "review/records/article-C6-B383-医学_1-100-777c6743e6.json",
+    "review/records/mapping-C6-B383-172-folio.json",
+    "review/records/mapping-C6-B383-175-folio.json",
+    "review/records/mapping-C6-B383.json",
+    "review/whole-pages/医学_1-0172.json",
+    "review/whole-pages/医学_1-0173.json",
+    "review/whole-pages/医学_1-0174.json",
+    "review/whole-pages/医学_1-0175.json",
+    "review/whole-pages/医学_1-0177.json",
+    "review/whole-pages/医学_1-0178.json",
+    "source/articles/医学_1/097.json",
+    "source/articles/医学_1/098.json",
+    "source/articles/医学_1/100.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

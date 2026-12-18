@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B382",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:093",
+    "医学_1:094",
+    "医学_1:095",
+    "医学_1:096"
+  ],
+  "pdf_pages": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172
+  ],
+  "input_article_sha256": {
+    "医学_1:093": "bd503d912f4d183e78fb6c11f48d8d7ef1832cd3d93742a92c128e7eb9c4bc65",
+    "医学_1:094": "cca5795753ac22acd6539f292be9f8e752449d22e56e4eb09f575a7501898aef",
+    "医学_1:095": "04b35d4527612bd77d6d3f5cb4e3f5348f09911c86a9071fe7fad3b206f367bc",
+    "医学_1:096": "3296ad665b3bf27d4a720c7acc95131cdc02bdc02724b7a79afd77b4b9929acb"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:25:41.266355+00:00",
+  "updated_at": "2026-12-18T01:25:41.266362+00:00",
+  "finished_at": "2026-12-18T01:25:41.266364+00:00",
+  "completed": [
+    "医学_1:093",
+    "医学_1:094",
+    "医学_1:095"
+  ],
+  "remaining": [
+    "医学_1:096"
+  ],
+  "findings": [
+    "F112"
+  ],
+  "unresolved": [
+    "医学_1:096: Unsafe historical infant feeding recommendations; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:093": "article-C6-B382-医学_1-093-0672815c29",
+    "医学_1:094": "article-C6-B382-医学_1-094-2503647fc4",
+    "医学_1:095": "article-C6-B382-医学_1-095-b8760dcd3d"
+  },
+  "record_ids": [
+    "mapping-C6-B382",
+    "mapping-C6-B382-170-folio",
+    "article-C6-B382-医学_1-093-0672815c29",
+    "article-C6-B382-医学_1-094-2503647fc4",
+    "article-C6-B382-医学_1-095-b8760dcd3d"
+  ],
+  "reviewed_pdf_pages": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:093": "593a580e2ec7ca2b9bb49d66ddd5eb160924b3045232a94ca45154aa8656985f",
+    "医学_1:094": "decd3f465710696c1ef54e7cab8b7a772b05b8e5e3dcf513558792d8a45132a0",
+    "医学_1:095": "1d66345e09c519b675484e2eeac62a406072927ed28327758f53342fbf39320b",
+    "医学_1:096": "3296ad665b3bf27d4a720c7acc95131cdc02bdc02724b7a79afd77b4b9929acb"
+  },
+  "next_action": "Continue C6-B383 at Medicine I 097 on PDF 172.",
+  "changed_files": [
+    "assets/restored/医学_1/093-larynx-and-vocal-folds-two-section-drawings.png",
+    "assets/restored/医学_1/093-reed-and-string-instruments-comparison.png",
+    "assets/restored/医学_1/095-paired-breathing-and-swallowing-profiles.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B382-170-folio-only.png",
+    "review/evidence/pilot/C6-B382-footers.png",
+    "review/findings/F112.json",
+    "review/records/article-C6-B382-医学_1-093-0672815c29.json",
+    "review/records/article-C6-B382-医学_1-094-2503647fc4.json",
+    "review/records/article-C6-B382-医学_1-095-b8760dcd3d.json",
+    "review/records/mapping-C6-B382-170-folio.json",
+    "review/records/mapping-C6-B382.json",
+    "review/whole-pages/医学_1-0165.json",
+    "review/whole-pages/医学_1-0166.json",
+    "review/whole-pages/医学_1-0167.json",
+    "review/whole-pages/医学_1-0168.json",
+    "review/whole-pages/医学_1-0169.json",
+    "review/whole-pages/医学_1-0170.json",
+    "source/articles/医学_1/093.json",
+    "source/articles/医学_1/094.json",
+    "source/articles/医学_1/095.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

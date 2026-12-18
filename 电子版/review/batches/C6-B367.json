@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "C6-B367",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:033",
+    "医学_1:034",
+    "医学_1:035",
+    "医学_1:134",
+    "医学_1:036"
+  ],
+  "pdf_pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "input_article_sha256": {
+    "医学_1:033": "18e239fafbd29daf9019c74b56fc07d590c30fe1ee0f9db64d983f6dcff07b90",
+    "医学_1:034": "2b8dc3fe28df3188270004ec2dbb572f3e7a33910228270e4ef1a081006b7903",
+    "医学_1:035": "d38ad3aa566e6793f164f122719b1bf0b20853ff2cb2d3bf4a7c61c01dae620c",
+    "医学_1:036": "17a82f2aafbefe8ed80ff59a4d8221655a35aa263a1fa47497cef490ab34faf4",
+    "医学_1:134": "599157ede385506bf9e005b917ff254737d9885349874ae91f62bf117b879f55"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:18:29.961239+00:00",
+  "updated_at": "2026-12-18T01:18:29.961245+00:00",
+  "finished_at": "2026-12-18T01:18:29.961247+00:00",
+  "completed": [
+    "医学_1:033",
+    "医学_1:034",
+    "医学_1:035",
+    "医学_1:134"
+  ],
+  "remaining": [
+    "医学_1:036"
+  ],
+  "findings": [
+    "F103"
+  ],
+  "unresolved": [
+    "医学_1:036: Obsolete hazardous transfusion recommendations are on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:033": "article-C6-B367-医学_1-033-6f376a7ea7",
+    "医学_1:034": "article-C6-B367-医学_1-034-5a33d72f40",
+    "医学_1:035": "article-C6-B367-医学_1-035-004a90c62e",
+    "医学_1:134": "article-C6-B367-医学_1-134-413a19a457"
+  },
+  "record_ids": [
+    "mapping-C6-B367",
+    "mapping-C6-B367-76-folio",
+    "article-C6-B367-医学_1-033-6f376a7ea7",
+    "article-C6-B367-医学_1-034-5a33d72f40",
+    "article-C6-B367-医学_1-035-004a90c62e",
+    "article-C6-B367-医学_1-134-413a19a457"
+  ],
+  "reviewed_pdf_pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:033": "236451806dde37a152a9b3c7270175332fddcd4e50ef2f8986cc0b862533e3d8",
+    "医学_1:034": "735a2907bb6e5372056b1ab8545eb84fceab06c6ed5fd789f712106f8c9d4626",
+    "医学_1:035": "4ea01928fac1fc5373970c0d6f6173fc62b389b54163616c85f1b708eb0cc1cb",
+    "医学_1:134": "665aa900688501e10ded191ab6833bcfefda6815de6be6d64cf1ec698ed284eb",
+    "医学_1:036": "17a82f2aafbefe8ed80ff59a4d8221655a35aa263a1fa47497cef490ab34faf4"
+  },
+  "next_action": "Continue C6-B368 at Medicine I 037 on PDF 79.",
+  "changed_files": [
+    "assets/restored/医学_1/033-red-blood-cells-sketch.png",
+    "assets/restored/医学_1/034-two-clotting-fibrin-mesh-illustrations.png",
+    "assets/restored/医学_1/035-historical-blood-group-slide-conceptual-sketch.png",
+    "assets/restored/医学_1/134-six-white-cell-and-bacteria-vignettes.png",
+    "assets/restored/医学_1/134-white-cells-fighting-bacteria-cartoon.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B367-76-folio-only.png",
+    "review/evidence/pilot/C6-B367-footers.png",
+    "review/findings/F103.json",
+    "review/history/coverage/医学_1-912a290d01caa1e81b8d994c320df97ec1d6df23717600c42c04f350cf1dd5d9.json",
+    "review/records/article-C6-B367-医学_1-033-6f376a7ea7.json",
+    "review/records/article-C6-B367-医学_1-034-5a33d72f40.json",
+    "review/records/article-C6-B367-医学_1-035-004a90c62e.json",
+    "review/records/article-C6-B367-医学_1-134-413a19a457.json",
+    "review/records/mapping-C6-B367-76-folio.json",
+    "review/records/mapping-C6-B367.json",
+    "review/whole-pages/医学_1-0070.json",
+    "review/whole-pages/医学_1-0071.json",
+    "review/whole-pages/医学_1-0072.json",
+    "review/whole-pages/医学_1-0073.json",
+    "review/whole-pages/医学_1-0074.json",
+    "review/whole-pages/医学_1-0075.json",
+    "review/whole-pages/医学_1-0076.json",
+    "source/articles/医学_1/033.json",
+    "source/articles/医学_1/034.json",
+    "source/articles/医学_1/035.json",
+    "source/articles/医学_1/134.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

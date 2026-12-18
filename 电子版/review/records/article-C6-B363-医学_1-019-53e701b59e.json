@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B363-医学_1-019-53e701b59e",
+  "kind": "article_transcription",
+  "article_id": "医学_1:019",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "53e701b59e20f034b0d69a65bb03022af9250fdac2d2c0aaf85de4f0d67c16fc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:17:13.087376+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    43,
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "一个人多睡了是会少力气的。你一定有这个经验，如果生病在床上连躺几天，当病刚好，开始下床活动的时候的确不象生病以前那样浑身有劲。就说我们平常睡觉，在早晨刚睡醒时，也是浑身没劲。并且，晚上愈是睡得沉，早晨醒来时，愈是没劲。这样说来，似乎睡觉只有坏处没有好处了。那我们是不是就不该睡了呢？不是这么回事，睡眠是人身自然生理现象，它具有合乎人体生理需要的保护作用。",
+      "after": "一个人多睡了是会少力气的。你一定有这个经验，如果生病在床上连躺几天，当病刚好，开始下床活动的时候的确不象生病以前那样浑身有劲。就说我们平常睡觉，在早晨刚睡醒时，也是浑身没劲。并且，晚上愈是睡得沉，早晨醒来时，愈是没劲。这样说来，似乎睡觉只有坏处没有好处了。那我们是不是就不该睡了呢？不是这么回事，睡眠是人身自然的生理现象，它具有合乎人体生理需要的保护作用。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "人疲劳了就会想睡觉，正因为睡觉大有好处。睡眠是大脑皮质抑制过程的发展。它不但具有保护大脑皮质细胞的作用而且由于皮质下中枢也处于抑制状态，全身各部分活动普遍减少，这样就使有机体获得了消除疲劳的机会。",
+      "after": "人疲劳了就会想睡觉，正因为睡觉大有好处。睡眠是大脑皮质抑制过程的发展。它不但具有保护大脑皮质细胞的作用，而且由于皮质下中枢也处于抑制状态，全身各部分活动普遍减少，这样就使有机体获得了消除疲劳的机会。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-child-rising-from-bed",
+      "before": "",
+      "after": "assets/restored/医学_1/019-child-rising-from-bed.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p029_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Original PDF page 43, printed 29; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Original PDF page 44, printed 30; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Original PDF page 45, printed 31; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

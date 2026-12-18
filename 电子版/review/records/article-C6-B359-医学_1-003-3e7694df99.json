@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B359-医学_1-003-3e7694df99",
+  "kind": "article_transcription",
+  "article_id": "医学_1:003",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "3e7694df994ce61ba6f850141203d2ce7d62188bfa1ef4bd84cbcd95830b9de3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:00.483013+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    19,
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "老年人对眼前的事记性不好，可是对小时候的许多事情，甚至是非常琐碎的，也记得清清楚楚。这是怎么一回事呢？这是大脑皮质的事情。原来随便什么事只要在大脑皮质上引起过兴奋现象，建立起条件反射，这件事就算登上了帐。记忆，只不过是再查查帐，重复一遍条件反射罢了。",
+      "after": "老年人对眼前的事记性不好，可是对小时候的许多事情，甚至是非常琐碎的，也记得清清楚楚。这是怎么一回事呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "这是大脑皮质的事情。原来随便什么事只要在大脑皮质上引起过兴奋现象，建立起条件反射，这件事就算登上了帐。记忆，只不过是再查查帐，重复一遍条件反射罢了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "有的老年人脑神经细胞机能减弱，不但近事记忆不清而且对年轻时的事情也会越来越记不住。",
+      "after": "有的老年人脑神经细胞机能减弱，不但近事记忆不清，而且对年轻时的事情也会越来越记不住。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Original PDF page 19, printed 5; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Original PDF page 20, printed 6; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

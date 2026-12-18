@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B368",
+  "status": "done",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:037",
+    "医学_1:038",
+    "医学_1:039",
+    "医学_1:040"
+  ],
+  "pdf_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "input_article_sha256": {
+    "医学_1:037": "2e2db06546d232ad5b787dee97a74c259dde4899e625cce4f83f431630e81174",
+    "医学_1:038": "bd5f16d761359fea655c1d239f8c49aaaf62d8640727da59520bbfed4d244283",
+    "医学_1:039": "37346b8afb1446dba49c85d33d1af7c41b14f4fc78c6099ed7a0d149c6d89f88",
+    "医学_1:040": "5a7724e2bb19aa68c2718354a21cb25a89561d366a4015a91696612ec697d4f2"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:18:48.360154+00:00",
+  "updated_at": "2026-12-18T01:18:48.360163+00:00",
+  "finished_at": "2026-12-18T01:18:48.360165+00:00",
+  "completed": [
+    "医学_1:037",
+    "医学_1:038",
+    "医学_1:039",
+    "医学_1:040"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "sealed_articles": {
+    "医学_1:037": "article-C6-B368-医学_1-037-4ea0d8045a",
+    "医学_1:038": "article-C6-B368-医学_1-038-929db19754",
+    "医学_1:039": "article-C6-B368-医学_1-039-6529196854",
+    "医学_1:040": "article-C6-B368-医学_1-040-b85ebc1977"
+  },
+  "record_ids": [
+    "mapping-C6-B368",
+    "mapping-C6-B368-79-folio",
+    "article-C6-B368-医学_1-037-4ea0d8045a",
+    "article-C6-B368-医学_1-038-929db19754",
+    "article-C6-B368-医学_1-039-6529196854",
+    "article-C6-B368-医学_1-040-b85ebc1977"
+  ],
+  "reviewed_pdf_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:037": "5e147f9263dd289ffb9da96b783a740efa1ed6b837a0491faa27600b700c7837",
+    "医学_1:038": "786b64c82d124b60adc9963bf16bd2bb235f880c69c09906d7e30919cee3ed2a",
+    "医学_1:039": "79162186d1c1e29ec529ffacdcb8c05f562d4dec20ebba9a77599d922b45ea06",
+    "医学_1:040": "ffeff41eaeea5a05055445df1818fff4d92a593bbba4be93962b5b41d312d3cf"
+  },
+  "next_action": "Continue C6-B369 at Medicine I 041 on PDF 86.",
+  "changed_files": [
+    "assets/restored/医学_1/037-supervised-blood-donation.png",
+    "assets/restored/医学_1/038-heart-anatomy.png",
+    "assets/restored/医学_1/038-heart-contraction-stages.png",
+    "assets/restored/医学_1/039-adult-and-child-heartbeat-comparison.png",
+    "assets/restored/医学_1/040-autonomic-balance-seesaw.png",
+    "assets/restored/医学_1/040-brain-and-autonomic-nerves.png",
+    "assets/restored/医学_1/040-startled-child-and-snake.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B368-79-folio-only.png",
+    "review/evidence/pilot/C6-B368-footers.png",
+    "review/history/coverage/医学_1-6d4588b3e388c327c3f63a7fde668ecdba9575127597e021b3b6204bb3e1c631.json",
+    "review/records/article-C6-B368-医学_1-037-4ea0d8045a.json",
+    "review/records/article-C6-B368-医学_1-038-929db19754.json",
+    "review/records/article-C6-B368-医学_1-039-6529196854.json",
+    "review/records/article-C6-B368-医学_1-040-b85ebc1977.json",
+    "review/records/mapping-C6-B368-79-folio.json",
+    "review/records/mapping-C6-B368.json",
+    "review/whole-pages/医学_1-0079.json",
+    "review/whole-pages/医学_1-0080.json",
+    "review/whole-pages/医学_1-0081.json",
+    "review/whole-pages/医学_1-0082.json",
+    "review/whole-pages/医学_1-0083.json",
+    "review/whole-pages/医学_1-0084.json",
+    "review/whole-pages/医学_1-0085.json",
+    "source/articles/医学_1/037.json",
+    "source/articles/医学_1/038.json",
+    "source/articles/医学_1/039.json",
+    "source/articles/医学_1/040.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

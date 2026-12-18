@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B371-医学_1-049-6148ca0867",
+  "kind": "article_transcription",
+  "article_id": "医学_1:049",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "6148ca0867894827321275c27b1d7c654623763c1d7273101b39544be731884c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:20:02.636464+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "盛丹菁",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "凡是高等动物都能够保持一定的体温，不受外界温度变化的影响。各种动物的体温都不同，不过相差不大。人的正常体温一般在37°C左右，一天24小时中稍微有点变化，通常总是清晨最低，下午最高。",
+      "after": "凡是高等动物都能够保持一定的体温，不受外界温度变化的影响。各种动物的体温都不同，不过相差不大。人的正常体温一般在37℃左右，一天24小时中稍微有点变化，通常总是清晨最低，下午最高。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "大冷天要使我们身体暖和必须增加活动以增加热的产生。",
+      "after": "大冷天要使我们身体暖和，必须增加活动以增加热的产生。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "人所以站着不倒，坐着不摇那是因为肌肉的张力在维持我们的姿势。躺着时，用不到维持姿势，所以肌肉松弛，不处于紧张状态。肌肉的张力是从肌肉的收缩来的。肌肉收缩会产生热。既然站着和坐着时肌肉都处于紧张状态，而躺着时肌肉是放松的，那么当然站着和坐着要比躺着暖。我们每个人大概都有这么个经验：坐久了觉得脚冷，起来走走脚就暖和，即使不走走而只起来站站脚也会暖些。因为站着时全身肌肉，尤其是下肢肌肉均处于紧张状态，而坐时下半身是放松的，由于肌肉工作的程度和范围不同，所以站着要比坐着暖。",
+      "after": "人所以站着不倒，坐着不摇，那是因为肌肉的张力在维持我们的姿势。躺着时，用不到维持姿势，所以肌肉松弛，不处于紧张状态。肌肉的张力是从肌肉的收缩来的。肌肉收缩会产生热。既然站着和坐着时肌肉都处于紧张状态，而躺着时肌肉是放松的，那么当然站着和坐着要比躺着暖。我们每个人大概都有这么个经验：坐久了觉得脚冷，起来走走脚就暖和，即使不走走而只起来站站脚也会暖些。因为站着时全身肌肉，尤其是下肢肌肉均处于紧张状态，而坐时下半身是放松的，由于肌肉工作的程度和范围不同，所以站着要比坐着暖。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0100",
+      "before": "",
+      "after": "assets/restored/医学_1/049-fig01-pdf0100.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0100",
+      "before": "",
+      "after": "assets/restored/医学_1/049-fig02-pdf0100.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig03-pdf0100",
+      "before": "",
+      "after": "assets/restored/医学_1/049-fig03-pdf0100.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p086_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Original PDF page 100, printed 86; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Original PDF page 101, printed 87; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

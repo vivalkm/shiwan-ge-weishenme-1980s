@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B385-医学_1-107-441b24aa5d",
+  "kind": "article_transcription",
+  "article_id": "医学_1:107",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "441b24aa5d3af30c3c5d20268392e8d79cbbb1234dc05004102b43ffff3a72bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:26:23.800229+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "倪达",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "食物的消化和吸收要经过一个很复杂的处理和加工过程。在口腔里，牙齿管咀嚼和磨研，舌头会把磨碎的食物均匀搅拌。唾液里有淀粉酶，能把淀粉变成麦芽糖，胃里有胃蛋白酶，主要把蛋白质分解为蛋白胨。小肠是食物的最大“化学加工厂”，各色各样消化酶一应俱全，未经处理的蛋白质、淀粉和脂肪都在这里进行加工处理。",
+      "after": "食物的消化和吸收要经过一个很复杂的处理和加工过程。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "在口腔里，牙齿管咀嚼和磨研，舌头会把磨碎的食物均匀搅拌。唾液里有淀粉酶，能把淀粉变成麦芽糖，胃里有胃蛋白酶，主要把蛋白质分解为蛋白胨。小肠是食物的最大“化学加工厂”，各色各样消化酶一应俱全，未经处理的蛋白质、淀粉和脂肪都在这里进行加工处理。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF page 187, printed 173; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Original PDF page 188, printed 174; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "C6-B366",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:030",
+    "医学_1:031",
+    "医学_1:032",
+    "医学_1:029"
+  ],
+  "pdf_pages": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "input_article_sha256": {
+    "医学_1:030": "e0395bdce7561df70abb3ee80e3b91917368e7113160fe430aef2b39cd34ff64",
+    "医学_1:031": "ec0b64d95d0bca6fa8a6080bf4d6fd44f7aaf88e8257c3e4650989695d458b28",
+    "医学_1:032": "308d32bce1a82e0c24f3ab8a68f9d00f5b4e97394a2fc5dff795375754c225de",
+    "医学_1:029": "4a0625f742534a8a4fa4ba7a51f607c9710963fa7b5d5e14db607e5727483d25"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:18:10.411637+00:00",
+  "updated_at": "2026-12-18T01:18:10.411649+00:00",
+  "finished_at": "2026-12-18T01:18:10.411651+00:00",
+  "completed": [
+    "医学_1:030",
+    "医学_1:031",
+    "医学_1:032"
+  ],
+  "remaining": [
+    "医学_1:029"
+  ],
+  "findings": [
+    "F102"
+  ],
+  "unresolved": [
+    "医学_1:029: An independently titled section absorbed in the existing archive promotes unsafe oxygen-deprivation behavior. Archive unchanged; no procedure reconstructed."
+  ],
+  "sealed_articles": {
+    "医学_1:030": "article-C6-B366-医学_1-030-664ceb2ac1",
+    "医学_1:031": "article-C6-B366-医学_1-031-e946e0e657",
+    "医学_1:032": "article-C6-B366-医学_1-032-1dc03508e5"
+  },
+  "record_ids": [
+    "mapping-C6-B366",
+    "article-C6-B366-医学_1-030-664ceb2ac1",
+    "article-C6-B366-医学_1-031-e946e0e657",
+    "article-C6-B366-医学_1-032-1dc03508e5"
+  ],
+  "reviewed_pdf_pages": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:030": "5f05921f9e0977d617824d62d01889c5d4f067af507de56381261685eb9be6a5",
+    "医学_1:031": "59e44cc47a8dde4d06fc93788181d31456e24f4ff6ba8fbd61adb273ae48e2e9",
+    "医学_1:032": "e5b245943c5a9a27b730cf493de9b45c37a2ab21842db3028143b8e87c7a8456",
+    "医学_1:029": "4a0625f742534a8a4fa4ba7a51f607c9710963fa7b5d5e14db607e5727483d25"
+  },
+  "next_action": "Continue C6-B367 at Medicine I 033 on PDF 69.",
+  "changed_files": [
+    "assets/restored/医学_1/030-fig01-pdf0064.png",
+    "assets/restored/医学_1/031-fig01-pdf0066.png",
+    "assets/restored/医学_1/032-fig01-pdf0068.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B366-footers.png",
+    "review/findings/F102.json",
+    "review/history/coverage/医学_1-f2cdfa4d717821fc5c047c1ef8abe6850919698164eaea3059505f3c027c6b76.json",
+    "review/records/article-C6-B366-医学_1-030-664ceb2ac1.json",
+    "review/records/article-C6-B366-医学_1-031-e946e0e657.json",
+    "review/records/article-C6-B366-医学_1-032-1dc03508e5.json",
+    "review/records/mapping-C6-B366.json",
+    "review/whole-pages/医学_1-0064.json",
+    "review/whole-pages/医学_1-0065.json",
+    "review/whole-pages/医学_1-0066.json",
+    "review/whole-pages/医学_1-0067.json",
+    "review/whole-pages/医学_1-0068.json",
+    "review/whole-pages/医学_1-0069.json",
+    "source/articles/医学_1/030.json",
+    "source/articles/医学_1/031.json",
+    "source/articles/医学_1/032.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

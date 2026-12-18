@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B379-医学_1-084-9541759874",
+  "kind": "article_transcription",
+  "article_id": "医学_1:084",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "954175987419f22ff0fd97adb5693741b43862b179f185923ff5d9879281c4b3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:24:47.181627+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    151,
+    152
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "余孝基",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "原来我们的各个感觉器官，不论它所感受的是光线或者是声音，对于刺激都有一定要求，太弱或太强的刺激都不合适。",
+      "after": "原来我们的各个感觉器官，不论它所感受的是光线或者是声音，对于刺激都有一定的要求，太弱或太强的刺激都不合适。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "那么，怎样的声音才是最适合我们耳朵的声音呢？要了解这个问题，先要对声音这个东西有一定的认识。声音是一种波动，所以又叫声波，声波的性质主要是由两个因素来决定。一个叫做频率，也就是指声波每秒钟振动次数。振动次数少是低音，次数多的是高音，所以，频率代表的就是声音的高低（或说是声音的尖粗）。人耳朵所能感受的最低音是每秒钟振动16次的声波，最高音每秒钟振动20000次，但是，这是人耳对频率要求的极限。平时我们听起来最舒服的声音是在250～4000每秒周的范围以内，太低或太高的声音听起来都不舒适，尤其是很高的声音（也就是尖声音）听起来更刺耳。",
+      "after": "那么，怎样的声音才是最适合我们耳朵的声音呢？要了解这个问题，先要对声音这个东西有一定的认识。声音是一种波动，所以又叫声波，声波的性质主要是由两个因素来决定。一个叫做频率，也就是指声波每秒钟振动的次数。振动次数少的是低音，次数多的是高音，所以，频率代表的就是声音的高低（或说是声音的尖粗）。人的耳朵所能感受的最低音是每秒钟振动16次的声波，最高音每秒钟振动20000次，但是，这是人耳对频率要求的极限。平时我们听起来最舒服的声音是在250～4000每秒周的范围以内，太低或太高的声音听起来都不舒适，尤其是很高的声音（也就是尖声音）听起来更刺耳。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "另一个声音要素叫做强度，强度就是声音的大小，太强的声音不但听了难受，而且还会使耳内发痛，甚至使鼓膜破裂。",
+      "after": "另一个声音的要素叫做强度，强度就是声音的大小，太强的声音不但听了难受，而且还会使耳内发痛，甚至使鼓膜破裂。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "所以，如果声音很尖（频率高）而且强度很大，两个不利的条件凑在一起，听起来当然会很难受，很刺耳。（余孝基）",
+      "after": "所以，如果声音很尖（频率高）而且强度很大，两个不利的条件凑在一起，听起来当然会很难受，很刺耳。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Original PDF page 151, printed 137; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Original PDF page 152, printed 138; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

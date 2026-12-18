@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "C6-B373",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:058",
+    "医学_1:059",
+    "医学_1:060",
+    "医学_1:057"
+  ],
+  "pdf_pages": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+  ],
+  "input_article_sha256": {
+    "医学_1:058": "d9403d0da26d521a9fc826bb6370b30c9acef158d139e1665952c906c9be8126",
+    "医学_1:059": "61b9012e24d77011aa4ce9b59dc7e96f1f0422013d9ccc425e7da87873368325",
+    "医学_1:060": "9e6687f720bc07b16e2b0a1eeb6d5af612e5a878eb07c4820184bcccb93d7ee0",
+    "医学_1:057": "2b037d01c89a88637e1e169522942ab914311f8ab1faef771d9abd8148f25be2"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:20:42.939152+00:00",
+  "updated_at": "2026-12-18T01:20:42.939162+00:00",
+  "finished_at": "2026-12-18T01:20:42.939164+00:00",
+  "completed": [
+    "医学_1:058",
+    "医学_1:059",
+    "医学_1:060"
+  ],
+  "remaining": [
+    "医学_1:057"
+  ],
+  "findings": [
+    "F106"
+  ],
+  "unresolved": [
+    "医学_1:057: Unsafe historical timed cold exposure involving a child; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:058": "article-C6-B373-医学_1-058-5816f20867",
+    "医学_1:059": "article-C6-B373-医学_1-059-907b7cf7ec",
+    "医学_1:060": "article-C6-B373-医学_1-060-9113381790"
+  },
+  "record_ids": [
+    "mapping-C6-B373",
+    "mapping-C6-B373-112-folio",
+    "mapping-C6-B373-117-folio",
+    "article-C6-B373-医学_1-058-5816f20867",
+    "article-C6-B373-医学_1-059-907b7cf7ec",
+    "article-C6-B373-医学_1-060-9113381790"
+  ],
+  "reviewed_pdf_pages": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:058": "c44f78d6467df01235c57f06d5d562b6090b60aed2a7567d7a229a1b51432abf",
+    "医学_1:059": "53fc09a2f264553d8a69fd988d646e1d2e4642cffb0509abf3ea67e9df96625c",
+    "医学_1:060": "43ac977cc84daa0ef85eff24478a9c02510cdf733b0220f4c37a9bea3a86fa97",
+    "医学_1:057": "2b037d01c89a88637e1e169522942ab914311f8ab1faef771d9abd8148f25be2"
+  },
+  "next_action": "Continue C6-B374 at Medicine I 061 on PDF 117.",
+  "changed_files": [
+    "assets/restored/医学_1/058-comb-and-scalp-flakes.png",
+    "assets/restored/医学_1/059-seated-hair-combing.png",
+    "assets/restored/医学_1/060-steelworker-drinking-water.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B373-112-folio-only.png",
+    "review/evidence/pilot/C6-B373-117-folio-only.png",
+    "review/evidence/pilot/C6-B373-footers.png",
+    "review/findings/F106.json",
+    "review/history/coverage/医学_1-2ca7c599438833da3452b148010aa923778d0008dddb445262ad7c9c9446187a.json",
+    "review/records/article-C6-B373-医学_1-058-5816f20867.json",
+    "review/records/article-C6-B373-医学_1-059-907b7cf7ec.json",
+    "review/records/article-C6-B373-医学_1-060-9113381790.json",
+    "review/records/mapping-C6-B373-112-folio.json",
+    "review/records/mapping-C6-B373-117-folio.json",
+    "review/records/mapping-C6-B373.json",
+    "review/whole-pages/医学_1-0112.json",
+    "review/whole-pages/医学_1-0113.json",
+    "review/whole-pages/医学_1-0114.json",
+    "review/whole-pages/医学_1-0115.json",
+    "review/whole-pages/医学_1-0116.json",
+    "review/whole-pages/医学_1-0117.json",
+    "source/articles/医学_1/058.json",
+    "source/articles/医学_1/059.json",
+    "source/articles/医学_1/060.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

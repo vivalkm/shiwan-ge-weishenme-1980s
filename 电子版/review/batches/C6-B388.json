@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "C6-B388",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:118",
+    "医学_1:119",
+    "医学_1:120",
+    "医学_1:117"
+  ],
+  "pdf_pages": [
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "input_article_sha256": {
+    "医学_1:118": "0ba5c3db1e38c4b73091787f205e2dfdbae0ecb67ace9434204387b0a1bfe111",
+    "医学_1:119": "ba29cbb8df5315ea15e69038f966d2815ea5e54cd6aba1e44b55a97da9245c65",
+    "医学_1:120": "ea82b95c2849d8d5cd59198802ed1ccbced25507bc2e92985fe66053b51f49ab",
+    "医学_1:117": "4253ac81156bdb433e6ec4066fb70b128dac3b2f134eb9e8ea7f994ec7689ee3"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:27:13.691377+00:00",
+  "updated_at": "2026-12-18T01:27:13.691387+00:00",
+  "finished_at": "2026-12-18T01:27:13.691389+00:00",
+  "completed": [
+    "医学_1:118",
+    "医学_1:119",
+    "医学_1:120"
+  ],
+  "remaining": [
+    "医学_1:117"
+  ],
+  "findings": [
+    "F119"
+  ],
+  "unresolved": [
+    "医学_1:117: Historical pathogen handling and unsafe treatment claims are on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:118": "article-C6-B388-医学_1-118-163e3a1363",
+    "医学_1:119": "article-C6-B388-医学_1-119-9ee26a3d5f",
+    "医学_1:120": "article-C6-B388-医学_1-120-0cfca68eb6"
+  },
+  "record_ids": [
+    "mapping-C6-B388",
+    "mapping-C6-B388-203-folio",
+    "article-C6-B388-医学_1-118-163e3a1363",
+    "article-C6-B388-医学_1-119-9ee26a3d5f",
+    "article-C6-B388-医学_1-120-0cfca68eb6"
+  ],
+  "reviewed_pdf_pages": [
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:118": "f9ac9af9a4d73834120b5282076db5909288b072d86538d38f26ddd8566bd882",
+    "医学_1:119": "6aa45cef5101b68b7dbddbdf063f20d38a242fc3e4f3bd0010a2a239e294f419",
+    "医学_1:120": "2c361e7ad76be1920aff89487c89b2fff27ea1cb858071403327b9a29ff184fb",
+    "医学_1:117": "4253ac81156bdb433e6ec4066fb70b128dac3b2f134eb9e8ea7f994ec7689ee3"
+  },
+  "next_action": "Continue C6-B389 at Medicine I 121 on PDF 207.",
+  "changed_files": [
+    "assets/restored/医学_1/119-fermented-tofu-jar-and-serving.png",
+    "assets/restored/医学_1/119-food-fermentation-red-koji-illustration.png",
+    "assets/restored/医学_1/119-food-fermentation-yeast-illustration.png",
+    "assets/restored/医学_1/120-bean-sprouts-illustration.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B388-203-folio-only.png",
+    "review/evidence/pilot/C6-B388-footers.png",
+    "review/findings/F119.json",
+    "review/records/article-C6-B388-医学_1-118-163e3a1363.json",
+    "review/records/article-C6-B388-医学_1-119-9ee26a3d5f.json",
+    "review/records/article-C6-B388-医学_1-120-0cfca68eb6.json",
+    "review/records/mapping-C6-B388-203-folio.json",
+    "review/records/mapping-C6-B388.json",
+    "review/whole-pages/医学_1-0203.json",
+    "review/whole-pages/医学_1-0204.json",
+    "review/whole-pages/医学_1-0205.json",
+    "review/whole-pages/医学_1-0206.json",
+    "review/whole-pages/医学_1-0207.json",
+    "source/articles/医学_1/118.json",
+    "source/articles/医学_1/119.json",
+    "source/articles/医学_1/120.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

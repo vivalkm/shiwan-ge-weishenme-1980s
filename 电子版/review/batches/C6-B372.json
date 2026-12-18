@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B372",
+  "status": "done",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:053",
+    "医学_1:054",
+    "医学_1:055",
+    "医学_1:056"
+  ],
+  "pdf_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "input_article_sha256": {
+    "医学_1:053": "16458d50bdbceba63de6b711a9b54e66af000cf7a83797042249f542e10d70a8",
+    "医学_1:054": "dc7e3ee34a54e907ce122e7ea5482ab84f6a74a32563d3e80e7539286eb53c92",
+    "医学_1:055": "2f48a869cb9132fb7575823bf167a54910796b96c9d1c5749238a56986ba44a4",
+    "医学_1:056": "a7332b8b257b289ad6bc03deaef071dbf117e8ef61efec92e6fa7f4d36b0a755"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:20:27.488598+00:00",
+  "updated_at": "2026-12-18T01:20:27.488603+00:00",
+  "finished_at": "2026-12-18T01:20:27.488606+00:00",
+  "completed": [
+    "医学_1:053",
+    "医学_1:054",
+    "医学_1:055",
+    "医学_1:056"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "sealed_articles": {
+    "医学_1:053": "article-C6-B372-医学_1-053-25ca81142f",
+    "医学_1:054": "article-C6-B372-医学_1-054-524aee474f",
+    "医学_1:055": "article-C6-B372-医学_1-055-50e0876d93",
+    "医学_1:056": "article-C6-B372-医学_1-056-e3ff8b8c8a"
+  },
+  "record_ids": [
+    "mapping-C6-B372",
+    "mapping-C6-B372-111-folio",
+    "article-C6-B372-医学_1-053-25ca81142f",
+    "article-C6-B372-医学_1-054-524aee474f",
+    "article-C6-B372-医学_1-055-50e0876d93",
+    "article-C6-B372-医学_1-056-e3ff8b8c8a"
+  ],
+  "reviewed_pdf_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:053": "da1e090037239353ed4edc29969c6efaaa33fece71a81176e4cd4c3e7ca0c5e9",
+    "医学_1:054": "7b294e34edcce46108303420fea23d62616c4fe972092ec7aa008f2a6874cd98",
+    "医学_1:055": "0c324353adab8989bd035c3ecc02c527c441962d74c5d2503daf72fc69fe254b",
+    "医学_1:056": "2cdb2d8aef3a3eab1dbe496afe772f918fd16195a8c2f41e05736f3513ea2e3d"
+  },
+  "next_action": "Continue C6-B373 at Medicine I 057 on PDF 111.",
+  "changed_files": [
+    "assets/restored/医学_1/054-standing-child-body-shape-illustration.png",
+    "assets/restored/医学_1/055-digestive-tract-and-appendix-inset.png",
+    "assets/restored/医学_1/056-children-dressed-for-changing-seasons.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B372-111-folio-only.png",
+    "review/evidence/pilot/C6-B372-footers.png",
+    "review/records/article-C6-B372-医学_1-053-25ca81142f.json",
+    "review/records/article-C6-B372-医学_1-054-524aee474f.json",
+    "review/records/article-C6-B372-医学_1-055-50e0876d93.json",
+    "review/records/article-C6-B372-医学_1-056-e3ff8b8c8a.json",
+    "review/records/mapping-C6-B372-111-folio.json",
+    "review/records/mapping-C6-B372.json",
+    "review/whole-pages/医学_1-0106.json",
+    "review/whole-pages/医学_1-0107.json",
+    "review/whole-pages/医学_1-0108.json",
+    "review/whole-pages/医学_1-0109.json",
+    "review/whole-pages/医学_1-0110.json",
+    "review/whole-pages/医学_1-0111.json",
+    "source/articles/医学_1/053.json",
+    "source/articles/医学_1/054.json",
+    "source/articles/医学_1/055.json",
+    "source/articles/医学_1/056.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

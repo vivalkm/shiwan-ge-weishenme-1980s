@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B366-医学_1-032-1dc03508e5",
+  "kind": "article_transcription",
+  "article_id": "医学_1:032",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "1dc03508e5da01c8b5f4511118e7342b1b1da8d118c9722c0ae239f4c38f0377",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:18:07.592455+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘胜泉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "打呵欠是疲劳征兆。",
+      "after": "打呵欠是疲劳的征兆。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "打呵欠的时候，两眼闭合，用力张口加深呼吸，而且常常伴有四肢、面颈部、舌及咽喉部肌肉的紧张收缩，大脑原来进行的兴奋活动暂时减弱，呼吸加深，全身大部分肌肉活动了一下，身体对周围环境刺激感觉敏度降低，在这瞬间，人们获得了短暂的休息。",
+      "after": "打呵欠的时候，两眼闭合，用力张口加深呼吸，而且常常伴有四肢、面颈部、舌及咽喉部肌肉的紧张收缩，大脑原来进行的兴奋活动暂时减弱，呼吸加深，全身大部分肌肉活动了一下，身体对周围环境刺激的感觉敏度降低，在这瞬间，人们获得了短暂的休息。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "早上刚起床时候，由于大脑活动正在从抑制向兴奋转化；肌肉松弛浑身无力，身体仍然带有疲劳的感觉，因此，也常常呵欠连绵，在睡眠不足时更是如此。",
+      "after": "早上刚起床的时候，由于大脑活动正在从抑制向兴奋转化，肌肉松弛，浑身无力，身体仍然带有疲劳的感觉，因此，也常常呵欠连绵，在睡眠不足时更是如此。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0068",
+      "before": "",
+      "after": "assets/restored/医学_1/032-fig01-pdf0068.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Original PDF page 68, printed 54; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Original PDF page 69, printed 55; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

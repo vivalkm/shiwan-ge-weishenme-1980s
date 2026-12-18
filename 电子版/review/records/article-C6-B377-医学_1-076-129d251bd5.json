@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B377-医学_1-076-129d251bd5",
+  "kind": "article_transcription",
+  "article_id": "医学_1:076",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "129d251bd525f5e0b15320eb907dd6dfdcc907d374368aeaf57e678220ca2863",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:52.926857+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "倪连",
+      "after": "杨敬文",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "128",
+      "after": "127",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "如果有人问，在人身体上什么器官配合得最好，那么可以肯定地回答是两只眼球，它们之间的互相配合，密切协作，是无可指责的。如果一个要向上，另一个决不单独向下。什么东西促使它们俩这样密切配合的呢？原来在每只眼球上面，都有六条象松紧带一样的肌肉，叫做“眼外肌”。这种肌肉每条都有它自己名称和作用，在上面的一条叫“上直肌”，在下面的一条叫“下直肌”，在里面的一条叫“内直肌”，在外面一条叫“外直肌”，在上面有条斜叫“上斜肌”，在下面有条斜叫“下斜肌”。它们都受大脑统一指挥。当眼睛要看某一方向物体的时候，它就非常迅速地向大脑发出信号，大脑就会下命令支配肌肉之间的互相配合。譬如：当眼睛向左看的时候，大脑就吩咐左眼的外直肌和右眼的内直肌互相配合一起收缩，而左眼的内直肌和右眼的外直肌则互相一起放松，这样就使左眼的眼球移向外面，右眼的眼球移向内面，取得一致的方向。因此，人们的眼睛虽然有两只，但由于这样形影不离的密切配合，所以看外界物体总是一个。当然，如果大脑或者眼外肌当中的某一条肌肉发生疾病，那就另当别论了。",
+      "after": "如果有人问，在人身体上什么器官配合得最好，那么，可以肯定地回答是两只眼球，它们之间的互相配合，密切协作，是无可指责的。如果一个要向上，另一个决不单独向下。什么东西促使它们俩这样密切配合的呢？原来在每只眼球上面，都有六条象松紧带一样的肌肉，叫做“眼外肌”。这种肌肉每条都有它自己的名称和作用，在上面的一条叫“上直肌”，在下面的一条叫“下直肌”，在里面的一条叫“内直肌”，在外面的一条叫“外直肌”，在上面有条斜的叫“上斜肌”，在下面有条斜的叫“下斜肌”。它们都受大脑统一指挥。当眼睛要看某一方向物体的时候，它就非常迅速地向大脑发出信号，大脑就会下命令支配肌肉之间的互相配合。譬如：当眼睛向左看的时候，大脑就吩咐左眼的外直肌和右眼的内直肌互相配合一起收缩，而左眼的内直肌和右眼的外直肌互相一起放松，这样就使左眼的眼球移向外面，右眼的眼球移向内面，取得一致的方向。因此，人们的眼睛虽然有两只，但由于这样形影不离的密切配合，所以看外界物体总是一个。当然，如果大脑或者眼外肌当中的某一条肌肉发生疾病，那就另当别论了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0141",
+      "before": "",
+      "after": "assets/restored/医学_1/076-fig01-pdf0141.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0141",
+      "before": "",
+      "after": "assets/restored/医学_1/076-fig02-pdf0141.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p127_0.jpg, assets/illus/医学_1/p127_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Original PDF page 140, printed 126; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Original PDF page 141, printed 127; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

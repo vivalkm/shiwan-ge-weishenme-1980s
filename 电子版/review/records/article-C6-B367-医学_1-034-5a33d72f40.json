@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B367-医学_1-034-5a33d72f40",
+  "kind": "article_transcription",
+  "article_id": "医学_1:034",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "5a33d72f40334fb8ad9f6568b315bd57e564f1a9bb93dbb30b443333fca61955",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:18:21.597150+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    73,
+    74
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王国忠",
+      "after": "叶永烈",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "血小板与白细胞一起只占人体总血量的0.5%。但血小板的个儿挺小，是血细胞中最小的一种，每1立方毫米血液里，有10万到30万个。",
+      "after": "血小板与白细胞一起只占人体总血量的0.5%。但血小板的个儿挺小，是血细胞中最小的一种，每1立方毫米的血液里，有10万到30万个。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "血小板对皮肤伤口进行修补工作时非常有趣：它一从血管里流出来，立即“粉身碎骨”，破裂了放出血小板因子和血浆凝血致活酶元，在钙离子的帮助下相互作用形成凝血致活酶；血液里的凝血酶元在钙离子以及凝血致活酶的作用下，转变成少量凝血酶；血浆中的纤维蛋白元在凝血酶和血小板因子的作用下，变成网状固体的纤维蛋白。纤维蛋白是人体里的“水泥”，它会很快地凝固，凝成一根根又细又长的纤维。这些纤维再相互交错、重迭，终于堵住了“决口”，使血液不再往外流了。过了几天，凝结成为坚硬的痂皮。",
+      "after": "血小板对皮肤伤口进行修补工作时非常有趣：它一从血管里流出来，立即“粉身碎骨”，破裂了，放出血小板因子和血浆凝血致活酶元，在钙离子的帮助下，相互作用形成凝血致活酶；血液里的凝血酶元在钙离子以及凝血致活酶的作用下，转变成少量凝血酶；血浆中的纤维蛋白元在凝血酶和血小板因子的作用下，变成网状固体的纤维蛋白。纤维蛋白是人体里的“水泥”，它会很快地凝固，凝成一根根又细又长的纤维。这些纤维再相互交错、重迭，终于堵住了“决口”，使血液不再往外流了。过了几天，凝结成为坚硬的痂皮。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "血小板不光是会修理皮肤裂口，当血管的管壁发生损伤时，它也能加以修补。",
+      "after": "血小板不光是会修理皮肤的裂口，当血管的管壁发生损伤时，它也能加以修补。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-two-clotting-fibrin-mesh-illustrations",
+      "before": "",
+      "after": "assets/restored/医学_1/034-two-clotting-fibrin-mesh-illustrations.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p059_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Original PDF page 73, printed 59; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Original PDF page 74, printed 60; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B375-医学_1-067-525a5668b4",
+  "kind": "article_transcription",
+  "article_id": "医学_1:067",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "525a5668b4b7408c7809be0bb26031df99be06f70b477a402b6c1b74fc10ad26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:07.365329+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    128,
+    129
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "倪連",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "在人的皮肤上，每平方厘米有100～200个痛点，25个触点，12~13个冷点，1～2个热点，没有痒点。但是，人们会时常感到痒。",
+      "after": "在人的皮肤上，每平方厘米有100～200个痛点，25个触点，12～13个冷点，1～2个热点，没有痒点。但是，人们会时常感到痒。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "那么，为什么自己呵痒时，就不大觉得痒呢？这是因为当你自己呵痒时，思想上已有了准备，这就在大脑皮质里先形成了一个兴奋灶，影响了刺激皮肤痒的感受时的兴奋痒的感受器虽然同样受到刺激，可是在大脑里所形成的兴奋灶却受到扰乱，所以人的感觉也就完全两样，因而也就不觉得痒。",
+      "after": "那么，为什么自己呵痒时，就不大觉得痒呢？这是因为当你自己呵痒时，思想上已有了准备，这就在大脑皮质里先形成了一个兴奋灶，影响了刺激皮肤痒的感受器时的兴奋，痒的感受器虽然同样受到刺激，可是在大脑里所形成的兴奋灶却受到扰乱，所以人的感觉也就完全两样，因而也就不觉得痒。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-children-and-tickle-response",
+      "before": "",
+      "after": "assets/restored/医学_1/067-children-and-tickle-response.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p114_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF page 128, printed 114; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Original PDF page 129, printed 115; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

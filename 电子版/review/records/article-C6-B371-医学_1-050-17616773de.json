@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B371-医学_1-050-17616773de",
+  "kind": "article_transcription",
+  "article_id": "医学_1:050",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "17616773dec252872fa5f6d992fc206badf8322c05b486c3003a187311b7d2d8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:20:05.003093+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    101,
+    102
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "秦立模",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "皮肤是一个“多面手”，它既是人体的“边防军”，又是大脑的“情报员”。通过皮肤上的神经末梢感受器，把各种“情报”—冷、热、痛和碰到一切东西感觉传到大脑，然后大脑根据情况，发出号令，指挥动作。",
+      "after": "皮肤是一个“多面手”，它既是人体的“边防军”，又是大脑的“情报员”。通过皮肤上的神经末梢感受器，把各种“情报”——冷、热、痛和碰到一切东西的感觉传到大脑，然后大脑根据情况，发出号令，指挥动作。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "-表皮棘细胞层据统计，每平方厘-表皮基底层米皮肤大约有12～13触党小体个专门管冷的神经末梢真皮乳头层结締组织感受器，1～2个管热100～200个管痛，25个管触觉。它们不是平均分布的，在手指、脚底、嘴唇等地方特别多，因此这些部位感觉也特别灵敏。",
+      "after": "据统计，每平方厘米的皮肤大约有12～13个专门管冷的神经末梢感受器，1～2个管热的，100～200个管痛的，25个管触觉的。它们不是平均分布的，在手指、脚底、嘴唇等地方特别多，因此这些部位的感觉也特别灵敏。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0101",
+      "before": "",
+      "after": "assets/restored/医学_1/050-fig01-pdf0101.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0102",
+      "before": "",
+      "after": "assets/restored/医学_1/050-fig02-pdf0102.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Original PDF page 101, printed 87; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Original PDF page 102, printed 88; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B368-医学_1-037-4ea0d8045a",
+  "kind": "article_transcription",
+  "article_id": "医学_1:037",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "4ea0d8045a56fa1037177f2644519392487f9aaefe3c56387eb8e625c64c7ec6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:18:37.906181+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "林淑蓉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "血液，是由血浆和血细胞（白细胞、红细胞、血小板）组成的。健康的成年人，全身血量约占体重的7～8%（体重50公斤的人，血量约为3800毫升）。血液的新陈代谢活动非常旺盛，红细胞平均寿命120天，白细胞平均寿命13天或几星期不等，血小板大约9.6天就衰老破坏而失去生命力，由新的血小板补充替代。所以，正常人体内每天都有一定量的血细胞死亡，又有一定量的血细胞诞生。一个身体健康的人，一次失血量如果不超过血液总量10%的话，对健康没有明显的影响。因为在失去10%血以后，循环血量首先从贮血库（肝、肺、腹腔静脉丛、皮下静脉丛）里得到补充，同时，血浆水分和无机盐在1～2小时内就可以从组织液中得到补充，血浆蛋白质在1～2天内也可以完全复原，只是红细胞和血色素恢复得比较慢，大约需要一个月左右。因此，健康人一次献血200～300毫升，不会伤害身体。当然，失血过多，如超过20%，那就要明显地影响健康了。",
+      "after": "血液，是由血浆和血细胞（白细胞、红细胞、血小板）组成的。健康的成年人，全身血量约占体重的7～8%（体重50公斤的人，血量约为3800毫升）。血液的新陈代谢活动非常旺盛，红细胞平均寿命120天，白细胞平均寿命13天或几星期不等，血小板大约9.6天就衰老破坏而失去生命力，由新的血小板补充替代。所以，正常人体内每天都有一定量的血细胞死亡，又有一定量的血细胞诞生。一个身体健康的人，一次失血量如果不超过血液总量10%的话，对健康没有明显的影响。因为在失去10%血以后，循环血量首先从贮血库（肝、肺、腹腔静脉丛、皮下静脉丛）里得到补充，同时，血浆水分和无机盐在1～2小时内就可以从组织液中得到补充，血浆蛋白质在1～2天内也可以完全复原，只是红细胞和血色素恢复得比较慢，大约需要一个月左右。因此，健康的人一次献血200～300毫升，不会伤害身体。当然，失血过多，如超过20%，那就要明显地影响健康了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-supervised-blood-donation",
+      "before": "",
+      "after": "assets/restored/医学_1/037-supervised-blood-donation.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p065_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF page 79, printed 65; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Original PDF page 80, printed 66; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

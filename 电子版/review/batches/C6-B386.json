@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "C6-B386",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:109",
+    "医学_1:111",
+    "医学_1:110",
+    "医学_1:112"
+  ],
+  "pdf_pages": [
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196
+  ],
+  "input_article_sha256": {
+    "医学_1:109": "46dd1b7399f1a6bc322f98487f955240dc573449f49127baba6b2d4426d4ca55",
+    "医学_1:111": "9b14cbe0a5847a5dc0cdee6b76c1a575d04f2e43b8d0433a8b3fdd6a43718478",
+    "医学_1:110": "f85a868d74c41787e703290e86b892e62fcde82ead2a385e2f7aa5fa27555e0c",
+    "医学_1:112": "c84cb19655c4cab02c7a1852f3085924af2a9dff6e181b71b3020ed5656997f5"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:26:41.962223+00:00",
+  "updated_at": "2026-12-18T01:26:41.962229+00:00",
+  "finished_at": "2026-12-18T01:26:41.962231+00:00",
+  "completed": [
+    "医学_1:109",
+    "医学_1:111"
+  ],
+  "remaining": [
+    "医学_1:110",
+    "医学_1:112"
+  ],
+  "findings": [
+    "F116",
+    "F117"
+  ],
+  "unresolved": [
+    "医学_1:110: Unsafe historical infant sleep positioning is on editorial hold; original archive unchanged.",
+    "医学_1:112: Unsafe historical survival drinking guidance is on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:109": "article-C6-B386-医学_1-109-899918cc60",
+    "医学_1:111": "article-C6-B386-医学_1-111-3d222c2d86"
+  },
+  "record_ids": [
+    "mapping-C6-B386",
+    "mapping-C6-B386-191-folio",
+    "mapping-C6-B386-193-folio",
+    "article-C6-B386-医学_1-109-899918cc60",
+    "article-C6-B386-医学_1-111-3d222c2d86"
+  ],
+  "reviewed_pdf_pages": [
+    190,
+    191,
+    193,
+    194
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:109": "26b73ec7d236bb11bc4edd0038f5681ce824535c75b358cfb2cf9c0d1832ac2e",
+    "医学_1:111": "916f022d059ef7ec60925433aabb4bd46653edc936963d84f08b966c1fe35f37",
+    "医学_1:110": "f85a868d74c41787e703290e86b892e62fcde82ead2a385e2f7aa5fa27555e0c",
+    "医学_1:112": "c84cb19655c4cab02c7a1852f3085924af2a9dff6e181b71b3020ed5656997f5"
+  },
+  "next_action": "Continue C6-B387 at Medicine I 113 on PDF 196.",
+  "changed_files": [
+    "assets/restored/医学_1/111-children-near-snack-stand.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B386-191-folio-only.png",
+    "review/evidence/pilot/C6-B386-193-folio-only.png",
+    "review/evidence/pilot/C6-B386-footers.png",
+    "review/findings/F116.json",
+    "review/findings/F117.json",
+    "review/history/coverage/医学_1-813985ff8c19341ed75430f4c52ebb7546f1626605f9b0ef1fbed027fb51a9dd.json",
+    "review/records/article-C6-B386-医学_1-109-899918cc60.json",
+    "review/records/article-C6-B386-医学_1-111-3d222c2d86.json",
+    "review/records/mapping-C6-B386-191-folio.json",
+    "review/records/mapping-C6-B386-193-folio.json",
+    "review/records/mapping-C6-B386.json",
+    "review/whole-pages/医学_1-0191.json",
+    "review/whole-pages/医学_1-0193.json",
+    "review/whole-pages/医学_1-0194.json",
+    "source/articles/医学_1/109.json",
+    "source/articles/医学_1/111.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

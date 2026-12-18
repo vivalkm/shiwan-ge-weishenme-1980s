@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B376-医学_1-070-9ef8e075b6",
+  "kind": "article_transcription",
+  "article_id": "医学_1:070",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "9ef8e075b64b27a6cf9b1ebce5f89bdda2269d8f556255e6050ee5ee49eef852",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:21:28.726051+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    132,
+    133,
+    134
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "倪达",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "但，也有例外，那即是在不同的季节里，体重也略有差异。夏天体重减轻，冬天体重增加，虽然这时你的身体完全健康，并没有病。为什么一般人到了夏季，体重就明显下降呢？",
+      "after": "但，也有例外，那即是在不同的季节里，体重也略有差异。夏天体重减轻，冬天体重增加，虽然这时你的身体完全健康，并没有病。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "为什么一般人到了夏季，体重就明显下降呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-seasonal-heat-appetite-and-sleep",
+      "before": "",
+      "after": "assets/restored/医学_1/070-seasonal-heat-appetite-and-sleep.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Original PDF page 132, printed 118; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Original PDF page 133, printed 119; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Original PDF page 134, printed 120; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

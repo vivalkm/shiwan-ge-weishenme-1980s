@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B386-医学_1-111-3d222c2d86",
+  "kind": "article_transcription",
+  "article_id": "医学_1:111",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "3d222c2d86b84b2484fe1ddafe245949ccdfc062518f737faaf52aea390fa520",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:26:39.413409+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    193,
+    194
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "181",
+      "after": "180",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p005",
+      "before": "所以，我们说多吃零食没有什么好处，最好不吃或者少",
+      "after": "所以，我们说多吃零食没有什么好处，最好不吃或者少吃。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-children-near-snack-stand",
+      "before": "",
+      "after": "assets/restored/医学_1/111-children-near-snack-stand.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p180_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Original PDF page 193, printed 179; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Original PDF page 194, printed 180; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "C6-B387",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:114",
+    "医学_1:115",
+    "医学_1:116",
+    "医学_1:113"
+  ],
+  "pdf_pages": [
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202
+  ],
+  "input_article_sha256": {
+    "医学_1:114": "e841a344a4c023bd5feffcec6d473a7b7f010e352c81187628c4ac55e2204726",
+    "医学_1:115": "19f2a86789aa3b96d85dddc1ad1d7a17ba14fb07168a453abac3c4b6c6afa0d4",
+    "医学_1:116": "60c8478d5e9bcb965a9cef4ff5639efbe0970e0fcd24bea2378298f708cf3f64",
+    "医学_1:113": "7b7e84d3dcee2f3a3d9b18449b0e975609271f1c942834669fb4d5d36b148d79"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:26:57.878145+00:00",
+  "updated_at": "2026-12-18T01:26:57.878157+00:00",
+  "finished_at": "2026-12-18T01:26:57.878160+00:00",
+  "completed": [
+    "医学_1:114",
+    "医学_1:115",
+    "医学_1:116"
+  ],
+  "remaining": [
+    "医学_1:113"
+  ],
+  "findings": [
+    "F118"
+  ],
+  "unresolved": [
+    "医学_1:113: Unsafe historical therapeutic claims for serious conditions remain on editorial hold. Original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:114": "article-C6-B387-医学_1-114-1781a5f854",
+    "医学_1:115": "article-C6-B387-医学_1-115-322a7c1c22",
+    "医学_1:116": "article-C6-B387-医学_1-116-e2fdcb9040"
+  },
+  "record_ids": [
+    "mapping-C6-B387",
+    "mapping-C6-B387-202-folio",
+    "article-C6-B387-医学_1-114-1781a5f854",
+    "article-C6-B387-医学_1-115-322a7c1c22",
+    "article-C6-B387-医学_1-116-e2fdcb9040"
+  ],
+  "reviewed_pdf_pages": [
+    198,
+    199,
+    200,
+    201,
+    202
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:114": "98a0d570a19adea9afaf24732f7ad076207dfabfe3e052727b401c5747e72aff",
+    "医学_1:115": "89cf70678ef949e9617bc6e407fb54075f6df5d4fcba9d64e95ef0be4b673fdd",
+    "医学_1:116": "3d7dcfdfc4ef1294f110ddda20e0ccaf420766e1706a48d5fd286acac4643b2e",
+    "医学_1:113": "7b7e84d3dcee2f3a3d9b18449b0e975609271f1c942834669fb4d5d36b148d79"
+  },
+  "next_action": "Continue C6-B388 at Medicine I 117 on PDF 202.",
+  "changed_files": [
+    "assets/restored/医学_1/114-food-sources-and-vitamin-bottles.png",
+    "assets/restored/医学_1/115-egg-with-bowl-and-spoon.png",
+    "assets/restored/医学_1/116-chili-peppers.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B387-202-folio-only.png",
+    "review/evidence/pilot/C6-B387-footers.png",
+    "review/findings/F118.json",
+    "review/records/article-C6-B387-医学_1-114-1781a5f854.json",
+    "review/records/article-C6-B387-医学_1-115-322a7c1c22.json",
+    "review/records/article-C6-B387-医学_1-116-e2fdcb9040.json",
+    "review/records/mapping-C6-B387-202-folio.json",
+    "review/records/mapping-C6-B387.json",
+    "review/whole-pages/医学_1-0198.json",
+    "review/whole-pages/医学_1-0199.json",
+    "review/whole-pages/医学_1-0200.json",
+    "review/whole-pages/医学_1-0201.json",
+    "review/whole-pages/医学_1-0202.json",
+    "source/articles/医学_1/114.json",
+    "source/articles/医学_1/115.json",
+    "source/articles/医学_1/116.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

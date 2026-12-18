@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "C6-B379",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:081",
+    "医学_1:083",
+    "医学_1:084",
+    "医学_1:082"
+  ],
+  "pdf_pages": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+  ],
+  "input_article_sha256": {
+    "医学_1:081": "c535c254e0596616b0e8810d6d7e42c845a6d95af4684ff7c3a154560b63141f",
+    "医学_1:083": "4ee121c73c741ba082542f22d2d14f0ed2308a80bb26aa8a70821a622dc20937",
+    "医学_1:084": "172cb8814ab2616cf10e77c8f4e7e0fb27a58360f2ea55345a94d56c40137736",
+    "医学_1:082": "441509244834330472577ae69d0138fe616508e4304893b6d8661d56180cd89d"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:24:49.838271+00:00",
+  "updated_at": "2026-12-18T01:24:49.838276+00:00",
+  "finished_at": "2026-12-18T01:24:49.838278+00:00",
+  "completed": [
+    "医学_1:081",
+    "医学_1:083",
+    "医学_1:084"
+  ],
+  "remaining": [
+    "医学_1:082"
+  ],
+  "findings": [
+    "F110"
+  ],
+  "unresolved": [
+    "医学_1:082: Obsolete direct eye-medication instructions remain metadata-only; the archive is unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:081": "article-C6-B379-医学_1-081-d6d77254e8",
+    "医学_1:083": "article-C6-B379-医学_1-083-4c7ff1172e",
+    "医学_1:084": "article-C6-B379-医学_1-084-9541759874"
+  },
+  "record_ids": [
+    "mapping-C6-B379",
+    "mapping-C6-B379-148-folio",
+    "article-C6-B379-医学_1-081-d6d77254e8",
+    "article-C6-B379-医学_1-083-4c7ff1172e",
+    "article-C6-B379-医学_1-084-9541759874"
+  ],
+  "reviewed_pdf_pages": [
+    147,
+    148,
+    150,
+    151,
+    152
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:081": "d570ed4f776cfc934b36a6dcb3f8fabd574a042306364a7256134c6cd98928fb",
+    "医学_1:083": "f61bfae927404753c5d05bb2cf675f371fb0255c300b29461561cf5b1c635651",
+    "医学_1:084": "14e1ea756d178fa0017962cc0954bce147b93d6c59634dee1c135c07f080f1b4",
+    "医学_1:082": "441509244834330472577ae69d0138fe616508e4304893b6d8661d56180cd89d"
+  },
+  "next_action": "Continue C6-B380 at Medicine I 085 on PDF 152.",
+  "changed_files": [
+    "assets/restored/医学_1/081-child-underwater-cartoon.png",
+    "assets/restored/医学_1/083-lacrimal-puncta-eye.png",
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B379-148-folio-only.png",
+    "review/evidence/pilot/C6-B379-footers.png",
+    "review/findings/F110.json",
+    "review/records/article-C6-B379-医学_1-081-d6d77254e8.json",
+    "review/records/article-C6-B379-医学_1-083-4c7ff1172e.json",
+    "review/records/article-C6-B379-医学_1-084-9541759874.json",
+    "review/records/mapping-C6-B379-148-folio.json",
+    "review/records/mapping-C6-B379.json",
+    "review/whole-pages/医学_1-0148.json",
+    "review/whole-pages/医学_1-0150.json",
+    "review/whole-pages/医学_1-0151.json",
+    "review/whole-pages/医学_1-0152.json",
+    "source/articles/医学_1/081.json",
+    "source/articles/医学_1/083.json",
+    "source/articles/医学_1/084.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

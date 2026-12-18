@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B378-医学_1-080-cd818d66eb",
+  "kind": "article_transcription",
+  "article_id": "医学_1:080",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "cd818d66eb67bba2d205e4f6b39b6d289eb3e2611c6253d10dbe7572c250b6c0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:22:12.184998+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    146,
+    147
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "么眼前会一片黑？",
+      "after": "在阳光下看过东西后，走进光暗的屋子里为什么眼前会一片黑？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨敬文",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "fig-visitors-entering-dark-cinema",
+      "before": "",
+      "after": "assets/restored/医学_1/080-visitors-entering-dark-cinema.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p132_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Original PDF page 146, printed 132; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Original PDF page 147, printed 133; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

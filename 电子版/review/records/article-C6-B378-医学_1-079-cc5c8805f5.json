@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B378-医学_1-079-cc5c8805f5",
+  "kind": "article_transcription",
+  "article_id": "医学_1:079",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "cc5c8805f5755b55304dd73529d029ec4dcd20342ca1f8578b57110fd0049eba",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:22:09.565821+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "132",
+      "after": "131",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "当你在紧张学习或工作之后，倚在窗口眺望一下远处的树木，紧张的神经就会顿觉轻松，眼睛的疲劳很快也就消失了。因此，在日常学习和工作之后多看青色和绿色，对眼睛有保护作用。",
+      "after": "当你在紧张的学习或工作之后，倚在窗口眺望一下远处的树木，紧张的神经就会顿觉轻松，眼睛的疲劳很快也就消失了。因此，在日常学习和工作之后多看青色和绿色，对眼睛有保护作用。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "在阳光下看过东西后，走进光",
+      "after": "",
+      "why": "Original scan places or structures this material elsewhere."
+    },
+    {
+      "target": "fig-student-looking-out-at-greenery",
+      "before": "",
+      "after": "assets/restored/医学_1/079-student-looking-out-at-greenery.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p130_0.jpg, assets/illus/医学_1/p131_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Original PDF page 144, printed 130; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Original PDF page 145, printed 131; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

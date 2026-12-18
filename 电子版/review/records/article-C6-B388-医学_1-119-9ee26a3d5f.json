@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B388-医学_1-119-9ee26a3d5f",
+  "kind": "article_transcription",
+  "article_id": "医学_1:119",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "9ee26a3d5ff1867955b7b12cdf5d3dbe6db976abd70657db5884627013fc5087",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:08.638519+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    204,
+    205
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "豆腐是用黄豆做的，豆腐乳是用豆腐做的，为什么味道差得那么远？原来从豆腐到豆腐乳，发生过化学变化。在黄豆里，含有很多蛋白质，豆腐的主要成分就是蛋白质。蛋白质的营养很好，但是味道并不怎么鲜。",
+      "after": "豆腐是用黄豆做的，豆腐乳是用豆腐做的，为什么味道差得那么远？原来，从豆腐到豆腐乳，发生过化学变化。在黄豆里，含有很多蛋白质，豆腐的主要成分就是蛋白质。蛋白质的营养很好，但是味道并不怎么鲜。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-food-fermentation-yeast-illustration",
+      "before": "",
+      "after": "assets/restored/医学_1/119-food-fermentation-yeast-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-food-fermentation-red-koji-illustration",
+      "before": "",
+      "after": "assets/restored/医学_1/119-food-fermentation-red-koji-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fermented-tofu-jar-and-serving",
+      "before": "",
+      "after": "assets/restored/医学_1/119-fermented-tofu-jar-and-serving.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "Original PDF page 204, printed 190; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Original PDF page 205, printed 191; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B359-医学_1-004-e64edb8c75",
+  "kind": "article_transcription",
+  "article_id": "医学_1:004",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "e64edb8c752c95280e613e007f590206e5536403f80f8defa9c54afb1bbcc2a1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:03.423281+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "湜介",
+      "after": "刘胜泉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p006",
+      "before": "读书，是人们大脑皮质的一种积极的思维活动，要自己动脑子，才能学得好。因此，早晨是读书的好时光，正如俗话所说，“一日之计在于晨”，我们应该好好利用这个宝贵时间。",
+      "after": "读书，是人们大脑皮质的一种积极的思维活动，要自己动脑子，才能学得好。因此，早晨是读书的好时光，正如俗话所说，“一日之计在于晨”，我们应该好好利用这个宝贵的时间。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "你看，在校园里的垂柳下、走道上、水池边，在学校教室里，已经有那么多人在活动了，他们聚精会神地在读书，一天的紧张学习，从这时开始了。",
+      "after": "你看，在校园里的垂柳下、走道上、水池边，在学校的教室里，已经有那么多人在活动了，他们聚精会神地在读书，一天的紧张学习，从这时开始了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Original PDF page 20, printed 6; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Original PDF page 21, printed 7; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

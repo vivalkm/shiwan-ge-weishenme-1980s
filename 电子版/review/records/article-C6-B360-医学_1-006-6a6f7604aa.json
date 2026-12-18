@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B360-医学_1-006-6a6f7604aa",
+  "kind": "article_transcription",
+  "article_id": "医学_1:006",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "6a6f7604aaf20f000472c4a8aeab314be11113cf632d127d89c4894671e40abe",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:16:16.208748+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    23,
+    24
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘胜泉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "当我们走长路的时候，手脚机械地、不假思索地交错摆动着，一次又一次，重复再重复，显得单调、刻板和枯燥，路程越远，这种感觉越厉害。随着这种感觉的加深，大脑皮质相应部分的兴奋活动就越来越低，终于使人感到吃力。但是，如果一边走一边哼哼唱唱，或者有个旅伴谈谈，情况就完全两样了。这时，在大脑皮质原来的兴奋点周围又出现了新兴奋活动，并且削弱和抑制原来的兴奋活动，使原来的兴奋活动降低，新的、高亢的兴奋活动暂时占了优势，不断鼓起人们的精神。因此，两个人边谈边走就不感觉那样吃力了。",
+      "after": "当我们走长路的时候，手脚机械地、不假思索地交错摆动着，一次又一次，重复再重复，显得单调、刻板和枯燥，路程越远，这种感觉越厉害。随着这种感觉的加深，大脑皮质相应部分的兴奋活动就越来越低，终于使人感到吃力。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "然而，这只在一般情况下是这样。对一个有明确目的和任务、意志坚决、责任心强的人来说，高亢的兴奋活动占了优势，即使路途遥远也能健步如飞。",
+      "after": "但是，如果一边走一边哼哼唱唱，或者有个旅伴谈谈，情况就完全两样了。这时，在大脑皮质原来的兴奋点周围，又出现了新的兴奋活动，并且削弱和抑制原来的兴奋活动，使原来的兴奋活动降低，新的、高亢的兴奋活动暂时占了优势，不断鼓起人们的精神。因此，两个人边谈边走就不感觉那样吃力了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "然而，这只在一般情况下是这样。对一个有明确目的和任务、意志坚决、责任心强的人来说，高亢的兴奋活动占了优势，即使路途遥远也能健步如飞。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-two-children-walking-and-talking",
+      "before": "",
+      "after": "assets/restored/医学_1/006-two-children-walking-and-talking.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p009_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF page 23, printed 9; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Original PDF page 24, printed 10; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

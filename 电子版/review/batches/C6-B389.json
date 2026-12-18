@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B389",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:121",
+    "医学_1:123",
+    "医学_1:124",
+    "医学_1:122"
+  ],
+  "pdf_pages": [
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213
+  ],
+  "input_article_sha256": {
+    "医学_1:121": "6f990687a45d3f432368bf5ec52d68edd5450f3c00e73bb315bde73ed9944f09",
+    "医学_1:123": "0bf18264b933aa85f2c3dfb00fab76c9425632bb2a264679283b04c86ce90bd8",
+    "医学_1:124": "945951f2fe5c20e1d2579629812ffd1dacf8c0b0e57cebc7d54d294b45aad5ab",
+    "医学_1:122": "cef9748f7c28c5f1ac90cabcc7f8769fedb60c361e805b6fe5a86754be89a1c5"
+  },
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "created_at": "2026-12-18T01:27:29.147563+00:00",
+  "updated_at": "2026-12-18T01:27:29.147573+00:00",
+  "finished_at": "2026-12-18T01:27:29.147575+00:00",
+  "completed": [
+    "医学_1:121",
+    "医学_1:123",
+    "医学_1:124"
+  ],
+  "remaining": [
+    "医学_1:122"
+  ],
+  "findings": [
+    "F120"
+  ],
+  "unresolved": [
+    "医学_1:122: Historical biological experimentation and unsafe health claims on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_1:121": "article-C6-B389-医学_1-121-cb9d363175",
+    "医学_1:123": "article-C6-B389-医学_1-123-aa9e190de0",
+    "医学_1:124": "article-C6-B389-医学_1-124-4f6c4d7f7c"
+  },
+  "record_ids": [
+    "mapping-C6-B389",
+    "mapping-C6-B389-208-folio",
+    "mapping-C6-B389-213-folio",
+    "article-C6-B389-医学_1-121-cb9d363175",
+    "article-C6-B389-医学_1-123-aa9e190de0",
+    "article-C6-B389-医学_1-124-4f6c4d7f7c"
+  ],
+  "reviewed_pdf_pages": [
+    207,
+    208,
+    210,
+    211,
+    212,
+    213
+  ],
+  "checkpoint_article_sha256": {
+    "医学_1:121": "09c24865aa5a5c46ab8812b2c8ba132c39fe1270861c9fc053164b19cc9e8373",
+    "医学_1:123": "b883910063c379e0d6fa588eecf7450e993599927fdacd8d66f27ec115dee95d",
+    "医学_1:124": "f2aa7da3fed7e6ee4d8be350ed687a409e4b01b9a151a8ed51152e90928a3c7f",
+    "医学_1:122": "cef9748f7c28c5f1ac90cabcc7f8769fedb60c361e805b6fe5a86754be89a1c5"
+  },
+  "next_action": "Continue C6-B390 at Medicine I 125 on PDF 213.",
+  "changed_files": [
+    "review/coverage/医学_1.json",
+    "review/evidence/pilot/C6-B389-208-folio-only.png",
+    "review/evidence/pilot/C6-B389-213-folio-only.png",
+    "review/evidence/pilot/C6-B389-footers.png",
+    "review/findings/F120.json",
+    "review/records/article-C6-B389-医学_1-121-cb9d363175.json",
+    "review/records/article-C6-B389-医学_1-123-aa9e190de0.json",
+    "review/records/article-C6-B389-医学_1-124-4f6c4d7f7c.json",
+    "review/records/mapping-C6-B389-208-folio.json",
+    "review/records/mapping-C6-B389-213-folio.json",
+    "review/records/mapping-C6-B389.json",
+    "review/whole-pages/医学_1-0208.json",
+    "review/whole-pages/医学_1-0210.json",
+    "review/whole-pages/医学_1-0211.json",
+    "review/whole-pages/医学_1-0212.json",
+    "review/whole-pages/医学_1-0213.json",
+    "source/articles/医学_1/121.json",
+    "source/articles/医学_1/123.json",
+    "source/articles/医学_1/124.json",
+    "source/context/illus.json",
+    "source/volumes/医学_1.json"
+  ]
+}

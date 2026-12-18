@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B388-医学_1-120-0cfca68eb6",
+  "kind": "article_transcription",
+  "article_id": "医学_1:120",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "0cfca68eb6f0bd1cfd0092820aab31ec5fc128a95da181c44881976e966469e8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:27:11.094959+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    205,
+    206,
+    207
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "黄豆芽虽然是从黄豆变来的，它的营养成分却和黄豆大不相同。黄豆的营养价值很高：一、它的蛋白质含量高达36.3%，比任何动物性食物的蛋白质含量都高，一磅黄豆所含的蛋白质量大约相当于两磅半牛肉、鸡肉或猪肉，也相当于20多个鸡蛋或12磅牛奶或5磅面包。不过，黄豆的蛋白质含量虽高，质量却没有动物性食物的蛋白质好。",
+      "after": "黄豆芽虽然是从黄豆变来的，它的营养成分却和黄豆大不相同。黄豆的营养价值很高：",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "一、它的蛋白质含量高达36.3%，比任何动物性食物的蛋白质含量都高，一磅黄豆所含的蛋白质量大约相当于两磅半牛肉、鸡肉或猪肉，也相当于20多个鸡蛋或12磅牛奶或5磅面包。不过，黄豆的蛋白质含量虽高，质量却没有动物性食物的蛋白质好。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "黄豆芽吃起来味道非常鲜美。喜欢吃黄豆芽的人很多。不过，喜欢吃和会吃是两回事。会吃黄豆芽的人，他懂得吃黄豆芽要多嚼，否则就会整根吃下去，整个排泄出来，身体不能吸收它所含的养料，仅仅起了通大便作用。会吃黄豆芽的人更懂得吃黄豆芽要全部吃，不能只吃芽而不吃豆瓣。为什么呢？道理很简单。黄豆芽的营养成分，尤其是维生素C主要存在于豆瓣里。所以，吃黄豆芽不应该不吃豆瓣，否则就是白白地浪费大好的营养料。",
+      "after": "黄豆芽吃起来味道非常鲜美。喜欢吃黄豆芽的人很多，不过，喜欢吃和会吃是两回事。会吃黄豆芽的人，他懂得吃黄豆芽要多嚼，否则就会整根吃下去，整个排泄出来，身体不能吸收它所含的养料，仅仅起了通大便作用。会吃黄豆芽的人更懂得吃黄豆芽要全部吃，不能只吃芽而不吃豆瓣。为什么呢？道理很简单。黄豆芽的营养成分，尤其是维生素C主要存在于豆瓣里。所以，吃黄豆芽不应该不吃豆瓣，否则就是白白地浪费大好的营养料。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-bean-sprouts-illustration",
+      "before": "",
+      "after": "assets/restored/医学_1/120-bean-sprouts-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p191_0.jpg, assets/illus/医学_1/p192_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Original PDF page 205, printed 191; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 206,
+      "view": "full_page",
+      "note": "Original PDF page 206, printed 192; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Original PDF page 207, printed 193; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

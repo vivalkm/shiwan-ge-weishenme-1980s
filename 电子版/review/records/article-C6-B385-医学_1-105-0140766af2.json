@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B385-医学_1-105-0140766af2",
+  "kind": "article_transcription",
+  "article_id": "医学_1:105",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "0140766af21f8ef6a75933710e2e25c01ac0d161eb5ead706de1e4700e88eaca",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:26:18.119999+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    184,
+    185
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "受了凉以后的泻肚子和一般食物中毒、肠炎、细菌性痢疾、阿米巴性痢疾等等都不同。受凉导致的腹泻有两个特点，一是腹部咕嚕嚕地响个不停，还伴有阵痛，二是水泻——排出来不是成形的、结团的粪便，却是稀烂粪水和未经完全消化的食物残渣。",
+      "after": "受了凉以后的泻肚子和一般食物中毒、肠炎、细菌性痢疾、阿米巴性痢疾等等都不同。受凉导致的腹泻有两个特点，一是腹部咕噜噜地响个不停，还伴有阵痛，二是水泻——排泄出来的不是成形的、结团的粪便，却是稀烂的粪水和未经完全消化的食物残渣。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "寒冷是种强有力的刺激，当我们受了凉，特别是小肚子受了凉时，人体抗病能力下降，导致肠道发炎，引起阵阵腹痛（俗称冷肚皮痛）和肠子蠕动增加，肠子里的水和气体被推来推去；肠子里还没很好消化和吸收的食物残渣，以及大量的水分和炎性分泌物，就会被迫排泄出来，所以，肚子里咕噜嚕地响，一阵阵作痛而解出来不是干粪。因此，我们平时要注意保暖，尤其是腹部的保暖，即使在夏天，晚上睡觉时也不要贪风凉，最好腹部盖块薄毛巾，否则是很容易泻肚子的。",
+      "after": "寒冷是种强有力的刺激，当我们受了凉，特别是小肚子受了凉时，人体抗病能力下降，导致肠道发炎，引起阵阵腹痛（俗称冷肚皮痛）和肠子蠕动增加，肠子里的水和气体被推来推去；肠子里还没很好消化和吸收的食物残渣，以及大量的水分和炎性分泌物，就会被迫排泄出来，所以，肚子里咕噜噜地响，一阵阵作痛而解出来的不是干粪。因此，我们平时要注意保暖，尤其是腹部的保暖，即使在夏天，晚上睡觉时也不要贪风凉，最好腹部盖块薄毛巾，否则是很容易泻肚子的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-caregiver-tucking-child-in",
+      "before": "",
+      "after": "assets/restored/医学_1/105-caregiver-tucking-child-in.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_1/p170_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Original PDF page 184, printed 170; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Original PDF page 185, printed 171; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}
