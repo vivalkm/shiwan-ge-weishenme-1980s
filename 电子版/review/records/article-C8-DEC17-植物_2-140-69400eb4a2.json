@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-140-69400eb4a2",
+  "kind": "article_transcription",
+  "article_id": "植物_2:140",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "69400eb4a24d857ddc80cf7b96db777dd0907eab6fa817fc409da37cf7ea9f4c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:32:25.906267+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Original complete forest/water text, punctuation and exact source boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored lower comparison panel without surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    278,
+    279,
+    280
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "雨水降落地面，森林",
+      "after": "雨水降落地面；森林",
+      "why": "Original PDF 278 shows a semicolon, confirmed at native enlargement."
+    },
+    {
+      "target": "fig-forested-and-cleared-hillside-runoff",
+      "before": "assets/restored/植物_2/140-forested-and-cleared-hillside-runoff.png",
+      "after": "assets/restored/植物_2/140-forested-and-cleared-hillside-runoff-full.png",
+      "why": "Original complete figure PDF 279, normalized box (0.083418, 0.141447, 0.542218, 0.501316)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Original PDF 279 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Original PDF 280 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

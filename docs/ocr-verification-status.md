@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,613 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,880 pages covered by known verified articles and 2,834
+totals are 1,902 sources, 1,612 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,879 pages covered by known verified articles and 2,833
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r27`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r28`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -297,6 +297,13 @@ its held text was not copied or restructured. F021 and F022 remain open.
 Earth I 104–108 rechecked with no source changes. Continue independently
 with Earth 109–113, Meteorology 021–025, Plant I 098–102, Plant II 140–144
 (safe scope only), and Physics II 086–090.
+
+Next scan pass: Meteorology I 021–025 needed no wording changes; the clipped
+original orbital diagram in 025 was restored. Plant II 140 restores the
+printed semicolon and complete forest illustration. Earlier holds were
+preserved, and Plant II 150 is now archival-only under F182; no original
+text or drawing was changed for that article. Continue the independent safe
+ranges. The webapp remains the target, and no app data has been published.
 
 ## Offline release preflight
 
