@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-025-65f1ac85d6",
+  "kind": "article_transcription",
+  "article_id": "物理_2:025",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "65f1ac85d646a55f7a1f5b2a1ad20f3916b9be549a25077caf67ead53a4f9210",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:59:07.739667+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 山边石.\nbody: Full text matches, including the printed noun for the previously formed ice droplet.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored missing lower edge of diagram without including adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-roof-eaves-icicles-diagram",
+      "before": "assets/restored/物理_2/025-roof-eaves-icicles-diagram.png",
+      "after": "assets/restored/物理_2/025-roof-eaves-icicles-diagram-full.png",
+      "why": "Original complete figure PDF 50, normalized box (0.009, 0.291, 0.294, 0.554)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Original PDF 50 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

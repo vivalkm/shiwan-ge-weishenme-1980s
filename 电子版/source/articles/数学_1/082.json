@@ -76,7 +76,7 @@
     {
       "id": "eq-pond-difference",
       "kind": "equation",
-      "text": "a²−（c−b）²＝c²−b²−（c−b）²\n　　　　　　＝c²−b²−（c²−2bc＋b²）\n　　　　　　＝2bc−2b²\n　　　　　　＝2b（c−b）",
+      "text": "a²−（c−b）²＝c²−b²−（c−b）²\n　　　　　　＝c²−b²−（c²−2bc＋b²）\n　　　　　　＝2bc−2b³\n　　　　　　＝2b（c−b）",
       "pdf_pages": [
         234
       ]
@@ -159,7 +159,7 @@
   "verification": {
     "status": "verified",
     "record_ids": [
-      "article-C6-B183-数学_1-082-4c18197a1a"
+      "article-C8-DEC17-数学_1-082-aec49e9e9c"
     ]
   },
   "publication": {
@@ -172,7 +172,17 @@
       "气体交换",
       "气泡形成"
     ],
-    "notes": [],
+    "notes": [
+      {
+        "title": "原书此处的指数",
+        "text": "原书此行印作 2bc−2b³。由上一行展开应得 2bc−2b²，才能得到下一行的 2b（c−b）。正文照录印本。",
+        "kind": "source_note",
+        "status": "approved",
+        "sources": [
+          "原书第 220 页（PDF 第 234 页）"
+        ]
+      }
+    ],
     "links": [
       {
         "v": "《十万个为什么》动物_2",

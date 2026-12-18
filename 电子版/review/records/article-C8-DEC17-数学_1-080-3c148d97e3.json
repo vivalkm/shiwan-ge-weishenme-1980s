@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-080-3c148d97e3",
+  "kind": "article_transcription",
+  "article_id": "数学_1:080",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3c148d97e3d72dd02b2a87543926a4170c4406e5aae7889ab7bbbe7bc2c57fe3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:59:01.106554+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄松年.\nbody: Full text and symbols match apart from this punctuation.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Six illustrations complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    226,
+    227,
+    228,
+    229,
+    230
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "E₁＝V₁，也就是",
+      "after": "E₁＝V₁也就是",
+      "why": "The enlarged original on PDF 226 has no comma here."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Original PDF 226 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Original PDF 227 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Original PDF 228 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Original PDF 229 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Original PDF 230 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
