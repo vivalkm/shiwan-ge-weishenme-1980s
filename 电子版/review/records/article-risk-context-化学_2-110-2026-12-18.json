@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-化学_2-110-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "化学_2:110",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "20aa1f0a8baf7541d3bac8120cd0b6b6c177ac742e7eb7d1d3fecc9ab52be224",
+  "result": "verified",
+  "reviewer": "Independent original scan recheck and dot integration",
+  "reviewed_at": "2026-12-18T19:19:40.574691+00:00",
+  "method": "Visually compared the complete original wording and printed paragraph boundaries, title, folios, signed ending, and original illustration. Historical medical claims are preserved in the original, not incorporated into current guidance; adjacent modern warnings remain separately labeled.",
+  "pdf_pages": [
+    224,
+    225,
+    226
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002–p008",
+      "before": "Ordinary OCR punctuation, gloss and character-sequence differences",
+      "after": "Restored scan punctuation, dropped characters and original single-syllable gloss",
+      "why": "Direct comparison on PDF 224–226; no modern claim inserted into the source."
+    },
+    {
+      "target": "p010 printed structure",
+      "before": "Three original paragraphs merged",
+      "after": "Separate the nutrition, historical clinical discussion, and final materials paragraph",
+      "why": "Distinct indents and line breaks on PDF 226. Wording retained intact."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Printed 211; title, complete uncaptained dining drawing and opening paragraphs agree with the original."
+    },
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Printed 212; complete continuation visually compared, including the printed single-syllable gloss."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Printed 213; complete conclusion, the distinct original paragraph boundaries and 胡学智 credit compared with the scan."
+    }
+  ],
+  "images": []
+}

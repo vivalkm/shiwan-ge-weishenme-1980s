@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceRevision": "33452b4d0f82066a1efa0929dcb6b250e39c2f3b",
+  "sourceRevision": "40612e09f6f4b293746de0e563d119122bc94eb7",
   "provenance": {
     "origin": "assistant",
     "basis": "verified-title",
@@ -99,6 +99,20 @@
       "id": "tooth-replacement",
       "type": "topic",
       "label": "儿童换牙",
+      "aliases": []
+    },
+    {
+      "id": "atmospheric-entry",
+      "type": "topic",
+      "label": "进入大气层",
+      "aliases": [
+        "大气层再入"
+      ]
+    },
+    {
+      "id": "breathing-air-exchange",
+      "type": "topic",
+      "label": "呼吸与空气交换",
       "aliases": []
     }
   ],
@@ -336,6 +350,42 @@
       "contentSha256": "8af5727a916bac02ba6dbc2b928ce72c1ed4c258ea80c0e6ef6c87c9c4ae7615",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "物理_1:129",
+      "conceptId": "atmospheric-entry",
+      "title": "为什么星际飞船飞回地面时不会烧掉？",
+      "printedPage": 164,
+      "contentSha256": "75e3d6fa51798fc54a54421b082dae45bc0051a6efc75b2b642f6ead56e50d3b",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:092",
+      "conceptId": "atmospheric-entry",
+      "title": "天空为什么常常会出现流星？",
+      "printedPage": 206,
+      "contentSha256": "4513c55af81ff42eb33175b7b04b7a502a2ad9106096b0f966b08c3ffac235dc",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "医学_1:137",
+      "conceptId": "breathing-air-exchange",
+      "title": "为什么不能把头蒙在被里睡觉？",
+      "printedPage": 46,
+      "contentSha256": "2b89cd81fedea96d726d86d30f358b90a3185e146b728a29d21bfcc9b2614a96",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "医学_1:030",
+      "conceptId": "breathing-air-exchange",
+      "title": "深呼吸有什么好处和坏处？",
+      "printedPage": 50,
+      "contentSha256": "664ceb2ac148371c0eadc501fdcd16529d0b3a2c74499c579c30141a2866ff6e",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -442,6 +492,20 @@
       "targetId": "医学_1:097",
       "type": "same_topic_different_angle",
       "rationaleZh": "一篇讲乳牙为什么要为恒牙保留萌出的位置；另一篇解释换牙期的颌骨为什么要给更大的恒牙腾空间。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:129",
+      "targetId": "天文_1:092",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "飞船和流星体高速进入大气层时，周围的气体都会被加热。一篇讲飞船怎样防热，另一篇讲流星为何发光。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "医学_1:137",
+      "targetId": "医学_1:030",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "一篇问蒙头时周围空气的交换，另一篇讲肋骨和膈肌怎样让空气进出肺。对照着读，可以分清空气如何到达身边，又如何进入肺里。",
       "decision": "candidate"
     }
   ]

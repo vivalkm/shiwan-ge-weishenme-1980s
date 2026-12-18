@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-135-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:135",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "44eb30388ce8cc646a98bcf9a7b5380ac0175b4e2d93c095c03a480d24907390",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:20:06.194339+00:00",
+  "method": "Compared the entire bounded article against the native scan: title, six paragraphs, printed folios, both page seams, complete uncaptioned drawings and signed close. Retained prior evidence and the historical crop unchanged.",
+  "pdf_pages": [
+    268,
+    269,
+    270
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "大风遇到了防护林带就被",
+      "after": "大风遇到了防护林带，就被",
+      "why": "Restore the clearly visible comma after 防护林带 on PDF 268."
+    },
+    {
+      "target": "fig-forest-evapotranspiration",
+      "before": "assets/restored/植物_2/135-forest-evapotranspiration.png",
+      "after": "assets/restored/植物_2/135-forest-evapotranspiration-3e484de3a6a9.png",
+      "why": "Recover the full lower outline of the sloped soil bank; retain the superseded crop as historical evidence."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 268,
+      "view": "full_page",
+      "note": "Visible printed 253. Confirmed title, opening, comma omitted in p002 and full first uncaptioned drawing; no neighboring text included."
+    },
+    {
+      "pdf_page": 269,
+      "view": "full_page",
+      "note": "Visible printed 254. Compared p002 continuation, rain figure, two complete paragraphs and start of p005."
+    },
+    {
+      "pdf_page": 270,
+      "view": "full_page",
+      "note": "Visible printed 255. Confirmed p005 continuation and p006 signed close, then separate question."
+    }
+  ],
+  "images": []
+}

@@ -22,6 +22,34 @@ The separate modern science explanation and sources now appear below the
 article in 当代科学进展 · 按主题补注, even when legacy notes are turned off.
 The duplicate top callout is hidden only for this article.
 
+### Forest climate illustration repair
+
+Rechecked 植物_2:135 against PDF 268–270, restored the clipped soil-bank outline
+in the first figure, and corrected one missing comma. The previous image and
+review remain in the archive. Counts are unchanged.
+
+### Physics II folio evidence correction
+
+The older crop assigned to PDF 84 did not show its printed page number.
+PDFs 83 and 85 now have direct evidence for printed 69 and 71; printed 70 on
+PDF 84 is recorded as inferred from the sequence. The old evidence was kept
+in the archive. Ten other sampled Physics II legacy crops also missed the
+digits, so each was replaced in current coverage by a directly readable new
+crop; old files remain archived. These are findings from the sampled pages,
+not a count of problems in the rest of the collection. No article, hold, or
+whole-page transcription decision changed.
+
+Two more exact related-article links connect the capsule-return article to
+meteors and the covered-head breathing article to diaphragm and rib movement.
+
+## Scan continuation: why MSG tastes savory
+
+- Restored the complete scan-verified 化学_2:110, preserving its original
+  illustration and printed gloss. Added separate FDA and pharmacy-guidance
+  context distinguishing ordinary food use from historical medicinal claims.
+- Latest total: 1,634 fully verified articles, plus two contextual Astronomy
+  entries; 277 legacy entries remain outside the reader.
+
 ## Scan continuation: food-contact packaging
 
 - Restored the complete verified 化学_2:019 with the missing question,

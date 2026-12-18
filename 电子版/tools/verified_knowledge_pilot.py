@@ -11,7 +11,7 @@ from verified_reader_scope import PREFIX, require, sha
 REGISTRY = PREFIX + 'knowledge/pilot.json'
 VERSION = 1
 LIMIT = 32768
-MAX_TOPICS = 14
+MAX_TOPICS = 16
 EDGE_TYPES = {'same_topic_different_angle', 'background_for'}
 PROVENANCE = {
     'origin': 'assistant',

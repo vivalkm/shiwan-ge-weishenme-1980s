@@ -37,11 +37,11 @@
   "completed": [
     "化学_2:106",
     "化学_2:107",
-    "化学_2:109"
+    "化学_2:109",
+    "化学_2:110"
   ],
   "remaining": [
-    "化学_2:108",
-    "化学_2:110"
+    "化学_2:108"
   ],
   "findings": [],
   "unresolved": [],
@@ -78,13 +78,16 @@
     "source/articles/化学_2/108.json",
     "source/articles/化学_2/109.json",
     "source/articles/化学_2/110.json",
-    "source/context/illus.json"
+    "source/context/illus.json",
+    "review/records/article-risk-context-化学_2-110-2026-12-18.json",
+    "knowledge/contextual-safety-notes.json"
   ],
-  "next_action": "Resume C6-B108.",
+  "next_action": "110 sealed with adjacent historical medical context. Keep 108 on its previously recorded hold.",
   "sealed_articles": {
     "化学_2:106": "article-C6-B107-化学_2-106-89c70feff4",
     "化学_2:109": "article-C6-B107-化学_2-109-2593347c6c",
-    "化学_2:107": "article-C6-B107-化学_2-107-646a099625"
+    "化学_2:107": "article-C6-B107-化学_2-107-646a099625",
+    "化学_2:110": "article-risk-context-化学_2-110-2026-12-18"
   },
   "record_ids": [
     "mapping-C6-B107",
@@ -93,14 +96,15 @@
     "article-C6-B107-化学_2-107-dcf7698435",
     "article-C6-B107-化学_2-107-646a099625",
     "article-C6-B107-化学_2-108-followup",
-    "article-C6-B107-化学_2-110-followup"
+    "article-C6-B107-化学_2-110-followup",
+    "article-risk-context-化学_2-110-2026-12-18"
   ],
   "checkpoint_article_sha256": {
     "化学_2:106": "8e3c08ca82de51849904765b648c7c56deaf1e1ae72481060316dcec9765ed42",
     "化学_2:107": "f977037fe0bd7c11a11894ecad94a85abe1a7dbb95a45fc4e7a7bd8cc698ee44",
     "化学_2:108": "40052a73813a71ad2df3b9ac10ef47478472f0b08634a042cde92813dcd8c3ac",
     "化学_2:109": "a3822bd8473cf43d87ab0a9c8d75d2389945ac40895e2a792941cadca5400652",
-    "化学_2:110": "7840ed1173273e7d6f7f47234519ed65582357a99800a0661a1fae582ad85cad"
+    "化学_2:110": "553d9f402aa9a12d7cf02ac64fad66cc3d245aea141398335546a28486fffbe2"
   },
   "reviewed_pdf_pages": [
     215,
@@ -118,13 +122,14 @@
     227
   ],
   "finished_at": "2026-12-16T06:36:05.002373+00:00",
-  "updated_at": "2026-12-17T05:36:42.104183+00:00",
+  "updated_at": "2026-12-18T19:19:40.574691+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Obsolete home preservation, chemical generation or therapeutic details are unchanged and unverified.",
     "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
     "Follow-up fully verified 107 on PDF 217–218 and corrected the byline and punctuation. Restored the original broken-egg cartoon.",
     "108: completed a partial scan follow-up. The historical home-preservation advice in p012–015 and p020–022 remains an editorial hold.",
-    "110: completed a partial scan follow-up. The historical therapeutic and child-health claims in p010 remain on editorial hold."
+    "110: completed a partial scan follow-up. The historical therapeutic and child-health claims in p010 remain on editorial hold.",
+    "110 complete original rechecked on PDF 224–226. Kept signed original and uncaptained illustration; exact OCR and paragraph structure restored. Historical medical context is separate and the folio mappings are unchanged."
   ]
 }

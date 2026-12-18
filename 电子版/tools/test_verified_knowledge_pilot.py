@@ -33,9 +33,9 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(14))['concepts']),14)
+        self.assertEqual(len(validate(with_topics(16))['concepts']),16)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(15))
+            validate(with_topics(17))
 
     def test_tag_edits(self):
         for field, value in [('title','wrong'),('printedPage',True),('printedPage',2),('contentSha256','d'*64),
