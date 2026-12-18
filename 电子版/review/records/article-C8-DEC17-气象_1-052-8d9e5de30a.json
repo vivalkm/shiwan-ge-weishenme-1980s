@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-052-8d9e5de30a",
+  "kind": "article_transcription",
+  "article_id": "气象_1:052",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "8d9e5de30a1a5ada049baca1a35da41ba52f0306b4d27dffb8e68278c1449b44",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:40:01.584008+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严济远.\nbody: Full original historical observation and exact paragraphs checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Removed a neighboring body line from the complete sky photograph.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "好象鱼的鳞片",
+      "after": "好象鱼的细鳞片",
+      "why": "Printed PDF125 includes 细."
+    },
+    {
+      "target": "fig-mackerel-sky-cirrocumulus-photo",
+      "before": "assets/restored/气象_1/052-mackerel-sky-cirrocumulus-photo.png",
+      "after": "assets/restored/气象_1/052-mackerel-sky-cirrocumulus-photo-full.png",
+      "why": "Original complete figure PDF 125, normalized box (0.139, 0.251, 0.57, 0.459)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Original PDF 125 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

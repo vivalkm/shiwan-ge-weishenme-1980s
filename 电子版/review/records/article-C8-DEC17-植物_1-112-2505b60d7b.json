@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-112-2505b60d7b",
+  "kind": "article_transcription",
+  "article_id": "植物_1:112",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "2505b60d7b7cb1679358e9947dd460710e02cca47bfc8cbc422f1647e1e68428",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:40:14.734622+00:00",
+  "method": "Complete original geology text checked; removed a legacy figure actually printed above predecessor 111’s signature. 111 retains its own restored original figure.\ntitle_author: Complete original article matched; predecessor figure was separately compared to source.\nbody: Complete original article matched; predecessor figure was separately compared to source.\nformulas_tables: Complete original article matched; predecessor figure was separately compared to source.\nfigures_captions: Complete original article matched; predecessor figure was separately compared to source.\nomissions_duplicates: Complete original article matched; predecessor figure was separately compared to source.\narticle_boundaries: Complete original article matched; predecessor figure was separately compared to source.",
+  "pdf_pages": [
+    271,
+    272
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "legacy_figure",
+      "before": "assets/illus/植物_1/p256_0.jpg",
+      "after": "",
+      "why": "PDF271 image belongs to preceding article 111, not 112."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 271,
+      "view": "full_page",
+      "note": "Original article begins after predecessor 111 signature; preceding figure therefore not part of this article."
+    },
+    {
+      "pdf_page": 272,
+      "view": "full_page",
+      "note": "Original continuing geology exposition and closing signature matched."
+    }
+  ],
+  "images": []
+}

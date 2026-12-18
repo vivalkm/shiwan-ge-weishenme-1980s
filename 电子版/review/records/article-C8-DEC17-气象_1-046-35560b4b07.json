@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-046-35560b4b07",
+  "kind": "article_transcription",
+  "article_id": "气象_1:046",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "35560b4b07ff54b898ea520b64427465f76d23410710ee3cc7b2fc936b4cdfac",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:39:47.180674+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈世训.\nbody: Complete original prose, byline and physical folios confirmed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered complete lower original drawing, excluding surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    113,
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "溽［rù］暑",
+      "after": "溽〔rù〕暑",
+      "why": "Original PDF113 uses angled Chinese pronunciation brackets."
+    },
+    {
+      "target": "fig-three-fu-periods",
+      "before": "assets/restored/气象_1/046-three-fu-periods.png",
+      "after": "assets/restored/气象_1/046-three-fu-periods-full.png",
+      "why": "Original complete figure PDF 113, normalized box (0.115, 0.463, 0.402, 0.863)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Original PDF 113 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Original PDF 114 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Original PDF 115 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

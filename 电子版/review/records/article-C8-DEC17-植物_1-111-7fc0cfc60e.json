@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-111-7fc0cfc60e",
+  "kind": "article_transcription",
+  "article_id": "植物_1:111",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7fc0cfc60e020d355e7742a05a198ce8a15c2be36323b21841b687a61d67be9a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:40:04.944406+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘犁.\nbody: Complete original descriptive fungal anatomy and signed boundary matched.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored anatomy labels and the original complete growth-sequence illustrations.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    270,
+    271
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fungal-hymenium",
+      "before": "assets/restored/植物_1/111-fungal-hymenium.png",
+      "after": "assets/restored/植物_1/111-fungal-hymenium-full.png",
+      "why": "Original complete figure PDF 270, normalized box (0.514, 0.647, 0.899, 0.858)."
+    },
+    {
+      "target": "fig-mushroom-growth-sequence",
+      "before": "assets/restored/植物_1/111-mushroom-growth-sequence.png",
+      "after": "assets/restored/植物_1/111-mushroom-growth-sequence-full.png",
+      "why": "Original complete figure PDF 271, normalized box (0.092, 0.113, 0.577, 0.253)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 270,
+      "view": "full_page",
+      "note": "Original PDF 270 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 271,
+      "view": "full_page",
+      "note": "Original PDF 271 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

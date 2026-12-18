@@ -10,7 +10,7 @@ PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
 totals are 1,902 sources, 1,612 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,879 pages covered by known verified articles and 2,833
+3 inferred locations, 2,880 pages covered by known verified articles and 2,834
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r31`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r32`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -337,6 +337,23 @@ the complete original figures in Meteorology I 041–044. Article prose in those
 ranges and Meteorology I 045 matched the original. Continue with separate safe
 scan-review ranges; the existing browser baseline is still the app handoff
 reference, not a reason to delay text and figure corrections.
+
+Meteorology I 046–050 matched the original except 046's pronunciation brackets
+and two figure crop boundaries. Existing Meteorology I 138 was directly checked:
+it already contains the separate 《云是怎样形成的？》 on PDF 121–123, signed
+许以平, with all eight paragraphs and the original labeled illustration.
+Do not duplicate its stable ID. Meteorology I 051/052 also received three scan-confirmed corrections; its
+separate 139 already matches its original source and was not duplicated.
+Earth I 124/125 split remains intact and the original 125 map is complete.
+Plant I 110 has corrected archive-only folio/byline metadata under F026;
+111 has complete original morphology art and 112 no longer displays the
+predecessor’s figure. The eight entries removed between r4 and r31 are
+precisely F175–F182 (open editorial holds); no articles were lost or added
+to force the count. Animals I 011–012 matched the original.
+Animals I 020's terminal mark after 证据 is worn; leave the existing punctuation
+and note this narrow ambiguity rather than guessing. Other aspects of 020
+match. Adjacent unsafe handling material was not freshly verified. The frozen r31
+source passed all 19 local regression tests before this next integration.
 
 ## Offline release preflight
 

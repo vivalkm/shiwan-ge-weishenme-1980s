@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-048-7f51d4a1c5",
+  "kind": "article_transcription",
+  "article_id": "气象_1:048",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "7f51d4a1c548107219bc2c4af4bea5085b8dad9ddbf4b5fdd9d778d99890c726",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:39:51.030017+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈、林春育.\nbody: Complete original historical description and boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered complete original depiction and its season labels, masking surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    116,
+    117,
+    118
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-summer-autumn-winter-weather",
+      "before": "assets/restored/气象_1/048-summer-autumn-winter-weather.png",
+      "after": "assets/restored/气象_1/048-summer-autumn-winter-weather-full.png",
+      "why": "Original complete figure PDF 117, normalized box ((0.099, 0.661, 0.779, 0.894), (0.099, 0.661, 0.307, 0.727), (0.099, 0.727, 0.779, 0.894))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Original PDF 116 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "Original PDF 117 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 118,
+      "view": "full_page",
+      "note": "Original PDF 118 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

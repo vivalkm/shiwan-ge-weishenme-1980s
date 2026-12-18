@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-051-3f19d3c4ac",
+  "kind": "article_transcription",
+  "article_id": "气象_1:051",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "3f19d3c4ac3552b2877167939a6ec4ca2396439805656ee4902088d6676ae0b6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:39:58.052882+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴期.\nbody: Full original weather folklore and editorial scope checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original illustration is complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    123,
+    124
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "上端有小钩或小簇白色云丝",
+      "after": "上端有小钩或小簇的白色云丝",
+      "why": "Printed PDF123 includes 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Original PDF 123 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Original PDF 124 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
