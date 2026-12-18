@@ -42,6 +42,12 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Modern notes: 24
+
+Added a source-bound note to 植物_1:054 on how petals make and release floral
+scent, citing direct snapdragon and petunia research. The source and
+illustrations are unchanged; the verified article count remains 1,634.
+
 ## Modern notes and complete source art: 23 notes
 
 Added sourced explanations of ground-level ozone and the smell of rain
