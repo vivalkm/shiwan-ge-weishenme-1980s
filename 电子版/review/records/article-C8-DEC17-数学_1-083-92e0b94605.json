@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-083-92e0b94605",
+  "kind": "article_transcription",
+  "article_id": "数学_1:083",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "92e0b94605d625e6f8347b5203376b9cfb54fc5bca306c72d8eefdcabfc4f71a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:01:28.308792+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 郭书春.\nbody: Compared the complete article and restored a printed phonetic gloss.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original illustrations are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    235,
+    236,
+    237,
+    238
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "《周髀算经》",
+      "after": "《周髀（bi）算经》",
+      "why": "PDF 235 prints unaccented bi after 髀."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Original PDF 235 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "Original PDF 237 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Original PDF 238 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

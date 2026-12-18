@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r11`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r12`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -151,9 +151,17 @@ ranges. Math I 082 follows the printed exponent and explains the correct algebra
 in a separate note. Plant I 052 remains unverified; the inherited figure is part
 of the next distinctly titled article and is not shown in the verified ebook.
 
-Continue without an approval checkpoint: Math I 083–086, Earth Science I
-045–048, Plant I 053–057 (including checking separate heading boundaries),
-Plant II 031–034 after screening, and Physics II 026–030 after screening.
+The next pass restored a missing phonetic gloss in Math I 083, fixed Earth I 047
+and Plant II 031–033, restored Math I 084's full ray and six Physics II figures
+in 026–028 and 030. Math I 085–086 and Earth I 045–046/048 matched. Recheck only
+safe archival scope for Plant II 034 and Physics II 029; the existing text is
+untouched, and the fan crop is not claimed reverified here. Plant II 030 remains
+on its prior hold. Plant I 053 comprises two independently signed headings on
+PDF 126–129; the second historical practical passage remains unverified, and
+neither article has been changed in this checkpoint.
+
+Continue without an approval checkpoint: Math I 087–091, Earth Science I
+049–053, Plant I 053–057 safe scope, Plant II 026–029, and Physics II 031–035.
 Use the fallback only if the active review session is interrupted.
 
 

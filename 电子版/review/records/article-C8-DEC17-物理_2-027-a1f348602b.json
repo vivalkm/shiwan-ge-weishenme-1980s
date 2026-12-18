@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-027-a1f348602b",
+  "kind": "article_transcription",
+  "article_id": "物理_2:027",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "a1f348602b3265161f261f15e5a8a484f9b47d80418e93db599e239f9839fc13",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:01:38.155209+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Original complete text and printed page seams match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the complete figures, excluding neighboring body prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    53,
+    54,
+    55
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-salt-solution-saturation-example",
+      "before": "assets/restored/物理_2/027-salt-solution-saturation-example.png",
+      "after": "assets/restored/物理_2/027-salt-solution-saturation-example-full.png",
+      "why": "Original complete figure PDF 53, normalized box (0.713, 0.646, 0.895, 0.845)."
+    },
+    {
+      "target": "fig-visible-winter-breath-and-saturation-label",
+      "before": "assets/restored/物理_2/027-visible-winter-breath-and-saturation-label.png",
+      "after": "assets/restored/物理_2/027-visible-winter-breath-and-saturation-label-full.png",
+      "why": "Original complete figure PDF 54, normalized box (0.121, 0.644, 0.475, 0.858)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Original PDF 53 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Original PDF 54 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Original PDF 55 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

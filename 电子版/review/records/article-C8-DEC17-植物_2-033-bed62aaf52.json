@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-033-bed62aaf52",
+  "kind": "article_transcription",
+  "article_id": "植物_2:033",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "bed62aaf5230137eb3700dc283c765fb724aee645e259b4afbf96a00fa8a3de5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:00:35.017371+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄智明.\nbody: Compared complete original prose and retained the printed pronunciation.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original figures checked intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    79,
+    80,
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "抹赘芽等",
+      "after": "抹赘〔zhuì〕芽等",
+      "why": "Enlarged source on PDF 80 includes the printed pronunciation zhuì."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Original PDF 80 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Original PDF 81 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Original PDF 82 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

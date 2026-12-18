@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-031-d77f212c5a",
+  "kind": "article_transcription",
+  "article_id": "植物_2:031",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d77f212c5ab7df1fd3067bc876082b2302de878ce41e785cbfa677fa3a9dc8cb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:00:28.629686+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨素珍.\nbody: Compared the complete original prose.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original illustration checked.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    75,
+    76,
+    77
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "结果使棉花发育得晚",
+      "after": "结果使棉花发得晚",
+      "why": "Original on PDF 75 uses 发, not 发育."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Original PDF 75 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Original PDF 76 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF 77 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

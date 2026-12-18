@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-032-53e446f1b3",
+  "kind": "article_transcription",
+  "article_id": "植物_2:032",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "53e446f1b37ec0c75421cb49cfdd9114aa3814af7f1c1a804c61d7ca8821fa95",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:00:31.849469+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陆时万.\nbody: Compared complete original prose and quantities.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original figures checked intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "真正能吐絮却",
+      "after": "真正能吐絮的却",
+      "why": "Original on PDF 77 includes 的."
+    },
+    {
+      "target": "p001",
+      "before": "棉花蕾铃脱落率一般",
+      "after": "棉花蕾铃的脱落率一般",
+      "why": "Original on PDF 77 includes 的 after 蕾铃."
+    },
+    {
+      "target": "p002",
+      "before": "没有受精",
+      "after": "没有受好精",
+      "why": "Enlarged original on PDF 78 prints 好."
+    },
+    {
+      "target": "p002",
+      "before": "棉株茎秆壮健",
+      "after": "棉株茎干壮健",
+      "why": "Original on PDF 78 prints 茎干."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF 77 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Original PDF 78 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
