@@ -2,6 +2,22 @@
 
 Last checkpoint: 2026-12-18 (America/Los_Angeles).
 
+## Latest local reader checkpoint: three restored plant articles
+
+- Recovered three independently headed and signed originals from merged entries:
+  植物_1:148 (night fragrance), 植物_1:149 (night-flowering colors), and
+  植物_2:151 (sunflower orientation). Compared the full text, article
+  boundaries, and six illustrations with the source scans. The two merged
+  entries remain out of the reader; the review index links their restored articles.
+- The original sunflower text is intact. A dated modern note cites experimental
+  research distinguishing young plants that track the sun from mature flowers
+  that usually face east.
+- 1,623 fully verified articles; 1,625 local reader entries including two
+  contextual Astronomy entries. 282 legacy entries remain out of the reader
+  pending disposition; the scan re-audit is not complete.
+- Open `电子版/.work/verified-reader-plant-splits-r2/index.html` locally.
+  `review-index.html` next to it lists the previously excluded entries.
+
 ## Resume here
 
 The user approved the editable-source direction and requested durable planning

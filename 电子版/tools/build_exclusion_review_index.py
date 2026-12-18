@@ -88,9 +88,14 @@ def build(root,reader):
                     require(aid in blocked,'Missing normal route')
                     state='待审：编辑保留' if aid in holds else '待审：早期批次例外'
                     title=escape(legacy.get(int(aid.split(':')[1]),'—'))
-                    if aid=='数学_1:067':
+                    restored_splits={
+                        '数学_1:067': ('数学_1:134','数学_1:135'),
+                        '植物_1:060': ('植物_1:148','植物_1:149'),
+                        '植物_2:061': ('植物_2:151',),
+                    }
+                    if aid in restored_splits:
                         recovered=[]
-                        for child in ('数学_1:134','数学_1:135'):
+                        for child in restored_splits[aid]:
                             if child not in verified:
                                 continue
                             cn=data['historicalRoutes']['byId'][child]['n']
