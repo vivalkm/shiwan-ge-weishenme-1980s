@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-098-7a8e878275",
+  "kind": "article_transcription",
+  "article_id": "气象_1:098",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "7a8e878275b4258fb391b0c1bc124add92356befd98dc792292ab932140f2c5e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:01:43.807314+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严济远.\nbody: Compared all article text and seams.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both diagram panels, including the shoreline and 海风 label.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-land-and-sea-breeze-comparison",
+      "before": "assets/restored/气象_1/098-land-and-sea-breeze-comparison.png",
+      "after": "assets/restored/气象_1/098-land-and-sea-breeze-comparison-full.png",
+      "why": "Original complete figure PDF 208, normalized box (0.554, 0.124, 0.892, 0.481)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 192 starts the article and opening prose."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 193 includes the pair of original diagrams and the closing 严济远 credit."
+    }
+  ],
+  "images": []
+}

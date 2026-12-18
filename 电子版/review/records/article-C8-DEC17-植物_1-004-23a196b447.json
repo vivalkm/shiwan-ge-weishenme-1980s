@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-004-23a196b447",
+  "kind": "article_transcription",
+  "article_id": "植物_1:004",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "23a196b447564950d0b00fcc935eb9e4a1c0e9dff75721387341a7d6228b3201",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:02:03.475058+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 吴国芳.\nbody: Independently checked all four original pages and restored two omitted particles.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No original figures or captions in article.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "经过数亿年漫长岁月",
+      "after": "经过数亿年的漫长岁月",
+      "why": "PDF22 original contains 的 before 漫长岁月."
+    },
+    {
+      "target": "p008",
+      "before": "隔离使得不同种群有机会",
+      "after": "隔离使得不同的种群有机会",
+      "why": "PDF23 original contains 的 before 种群."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Printed 6: begins after the pollen article credit."
+    },
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Printed 7: continuation, with original particle 的 before 漫长岁月."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Printed 8: continuation, including original 的 before 种群."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Printed 9: closing paragraph and 吴国芳 credit before 005."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-003-f97f144268",
+  "kind": "article_transcription",
+  "article_id": "植物_1:003",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "f97f14426864496ed2c3c92af8515bb406338482a8b8dddb44a8cf3465856c4c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:00:11.095169+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Checked heading and signed ending 张德颐.\nbody: Independently compared all three paragraphs through the PDF20–21 seam.\nformulas_tables: No equations or tables; confirmed in-text number wording.\nfigures_captions: Existing fig-pollen-development crop matches the full original diagram; no external caption.\nomissions_duplicates: Verified all three paragraphs without omissions or duplicates, including 二个／小核.\narticle_boundaries: Full article runs PDF20 title to PDF21 byline.",
+  "pdf_pages": [
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "花粉粒是单个细胞组成吗？",
+      "after": "花粉粒是单个细胞组成的吗？",
+      "why": "PDF20 / printed 5 visibly includes 的 in the title."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed 5: title, opening paragraphs and uncaptained pollen-development diagram; continuation ends at 二个."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Printed 6: continues 小核, then remaining paragraphs to 张德颐."
+    }
+  ],
+  "images": []
+}

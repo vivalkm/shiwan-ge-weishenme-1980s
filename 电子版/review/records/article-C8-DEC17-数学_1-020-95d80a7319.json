@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-020-95d80a7319",
+  "kind": "article_transcription",
+  "article_id": "数学_1:020",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "95d80a7319750d648ae8e8e8b84db5d58bb8a42f9fef2f7003b8c43e77375329",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:01:32.723306+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 顾忠德.\nbody: Compared full exposition and the proof across PDFs61–63.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored A/B labels and full top graph, retaining all five panels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    61,
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "至少放上二本书。",
+      "after": "至少放上二本书的。",
+      "why": "PDF61 / printed 47 visibly includes 的."
+    },
+    {
+      "target": "fig-two-color-triangles",
+      "before": "assets/restored/数学_1/020-two-color-triangles.png",
+      "after": "assets/restored/数学_1/020-two-color-triangles-full.png",
+      "why": "Original complete figure PDF 63, normalized box (0.722, 0.108, 0.867, 0.782)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Printed 47 title and opening examples, restored 的."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Printed 48 full continuation and illustrated argument."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Printed 49 end, 顾忠德 credit, and complete corrected five-panel graph before 021."
+    }
+  ],
+  "images": []
+}

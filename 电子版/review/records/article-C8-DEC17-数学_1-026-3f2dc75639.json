@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-026-3f2dc75639",
+  "kind": "article_transcription",
+  "article_id": "数学_1:026",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3f2dc756391df9727d74a8b5c4e5601c490bdfe2accc9f0bfd62493d21cb1a72",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:59:06.077394+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Printed heading and both closing names compared.\nbody: Compared all prose and paragraph seams on PDFs 74–75.\nformulas_tables: Independently checked both equation groups; retained the printed superscript anomaly and noted it separately.\nfigures_captions: No illustrations, captions or tables on the article span.\nomissions_duplicates: Compared every prose and equation block, including the two separate derivations.\narticle_boundaries: Starts at the first title on PDF74 and ends at 张元书、路明 on PDF75.",
+  "pdf_pages": [
+    74,
+    75
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "a²−b²=ab−b²",
+      "after": "a²−b³=ab−b²",
+      "why": "PDF 74: the first occurrence prints a left b cubed; the same line has a right b squared, and the later proof prints both squared."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Printed 60: complete first and second equation groups, no illustrations or tables."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Printed 61: division-by-zero explanation, closing credits 张元书、路明 and next title."
+    }
+  ],
+  "images": []
+}

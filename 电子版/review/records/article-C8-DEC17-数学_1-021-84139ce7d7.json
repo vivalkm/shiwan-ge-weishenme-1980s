@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-021-84139ce7d7",
+  "kind": "article_transcription",
+  "article_id": "数学_1:021",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "84139ce7d78527cac9b0e5ecb9325d25241207ca6807b3ba35e8dc54ecc57d13",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:01:35.629438+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵宪初.\nbody: Compared full text, including theater example and the distinction between finite and infinite sets.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: The sole figure is complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    63,
+    64,
+    65
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "只要扫视一下剧场立刻",
+      "after": "只要扫视一下剧场，立刻",
+      "why": "PDF63 / printed 49 has a comma after 剧场."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Printed 49 title and opening theater example; comma after 剧场."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Printed 50 continuation and intact integers/evens figure."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Printed 51 conclusion and 赵宪初 closing credit before 022."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-089-af3b13e7ac",
+  "kind": "article_transcription",
+  "article_id": "植物_2:089",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "af3b13e7ac17aa50d61454a4d01c43b66452a90b568a0cd6595705fdc269e67e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:59:09.232411+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared opening title and closing 庄恩及 credit.\nbody: Independent full prose check; corrected one sentence-ending mark.\nformulas_tables: No equations or tables; all in-text numbers checked.\nfigures_captions: Compared both existing original figure crops, intact.\nomissions_duplicates: Compared paragraph order and text through the page seam.\narticle_boundaries: PDF184 title to PDF185 byline, before article 090.",
+  "pdf_pages": [
+    184,
+    185
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "不好剥离，不易剥皮",
+      "after": "不好剥离。不易剥皮",
+      "why": "Visible full stop after 离 on PDF184 / printed 169."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Printed 169: heading and first four paragraphs, with the original illustrations compared."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Printed 170: remainder of 089 and 庄恩及 credit, followed by 090."
+    }
+  ],
+  "images": []
+}

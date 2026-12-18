@@ -2,6 +2,10 @@
 """Build a private, offline text preview of exactly the validated C7 subset."""
 import argparse
 import csv
+import hashlib
+import re
+import shutil
+from xml.etree import ElementTree
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,6 +16,8 @@ from source_build import APP, generate
 STYLE = """html{color-scheme:light dark}body{max-width:46rem;margin:2rem auto;padding:0 1rem;
 font:1.1rem/1.85 system-ui,"Microsoft YaHei",sans-serif}a{color:LinkText}
 h1,h2{line-height:1.35}p{margin:1em 0}pre{overflow:auto}
+figure{margin:1.3rem 0}figure img{display:block;max-width:100%;height:auto}
+figcaption,aside{font-size:.93rem}aside{border-left:.18rem solid;padding:.35rem .9rem;margin-top:1.3rem}
 input{box-sizing:border-box;width:100%;padding:.65rem;font:inherit}
 nav{display:flex;gap:1rem;flex-wrap:wrap}.note{font-size:.9rem;opacity:.75}"""
 FILTER = """const field=document.querySelector('#q');
@@ -39,7 +45,7 @@ def document(title, content):
 class Check(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.links, self.blocks = [], []
+        self.links, self.blocks, self.images = [], [], []
         self.capture = False
         self.skip_intro = False
 
@@ -51,8 +57,12 @@ class Check(HTMLParser):
             self.blocks.append('')
             self.capture = True
             self.skip_intro = tag == 'pre'
-        if tag in ('img', 'iframe', 'object', 'embed') or 'src' in attrs:
-            raise ValueError('A local text preview must not load assets')
+        if tag == 'img':
+            if not re.fullmatch(r'figures/[a-f0-9]{64}\.(?:png|jpg|svg)', attrs.get('src', '')):
+                raise ValueError('Non-local or unexpected image reference')
+            self.images.append(attrs['src'])
+        elif tag in ('iframe', 'object', 'embed') or 'src' in attrs:
+            raise ValueError('Offline reader must not load other assets')
 
     def handle_data(self, data):
         if self.capture:
@@ -66,7 +76,54 @@ class Check(HTMLParser):
             self.capture = False
 
 
-def build(out):
+def checked_asset(reference, assets):
+    app_assets = (APP / 'assets').resolve()
+    source = (APP / reference).resolve()
+    if not source.is_relative_to(app_assets) or not source.is_file():
+        raise ValueError(f'Not a local reader asset: {reference}')
+    ext = source.suffix.lower()
+    raw = source.read_bytes()
+    if ext == '.svg':
+        if b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper() or b'<?xml-stylesheet' in raw.lower():
+            raise ValueError(f'Unexpected SVG declaration: {reference}')
+        allowed = {
+            'svg': {'width', 'height', 'viewBox'},
+            'image': {'width', 'height', '{http://www.w3.org/1999/xlink}href'},
+            'rect': {'width', 'height', 'fill'},
+        }
+        root = ElementTree.fromstring(raw)
+        if root.tag != '{http://www.w3.org/2000/svg}svg':
+            raise ValueError(f'Unexpected SVG root: {reference}')
+        for node in root.iter():
+            tag = node.tag.removeprefix('{http://www.w3.org/2000/svg}')
+            if tag not in allowed or not set(node.attrib) <= allowed[tag]:
+                raise ValueError(f'Unexpected SVG content: {reference}')
+            for key, val in node.attrib.items():
+                if node.text and node.text.strip() or node.tail and node.tail.strip():
+                    raise ValueError(f'Unexpected SVG text: {reference}')
+                if key.endswith('href'):
+                    if not re.fullmatch(r'data:image/jpeg;base64,[A-Za-z0-9+/=]+', val):
+                        raise ValueError(f'SVG image is not embedded JPEG: {reference}')
+                elif key == 'fill':
+                    if not re.fullmatch(r'[a-zA-Z]+|#[a-fA-F0-9]{3,8}', val):
+                        raise ValueError(f'Unexpected SVG fill: {reference}')
+                elif not re.fullmatch(r'[-.0-9 ,]+', val):
+                    raise ValueError(f'Unexpected SVG size: {reference}')
+    elif not (ext == '.png' and raw.startswith(b'\x89PNG\r\n\x1a\n') or
+              ext == '.jpg' and raw.startswith(b'\xff\xd8\xff')):
+        raise ValueError(f'Not a supported native image: {reference}')
+    path = f'figures/{hashlib.sha256(raw).hexdigest()}{ext}'
+    assets[path] = source
+    return path
+
+
+def image_figure(reference, caption, assets):
+    src = checked_asset(reference, assets)
+    return (f'<figure><img src="{e(src)}" alt="{e(caption or "原书插图")}" loading="lazy">'
+            + (f'<figcaption>{e(caption)}</figcaption>' if caption else '') + '</figure>')
+
+
+def build(out, illustrated=False):
     outputs = generate()
     manifest = outputs['manifest.js'][1]
     volumes = [v for k, (_, v) in outputs.items() if k.startswith('vols/')]
@@ -82,7 +139,8 @@ def build(out):
     if article_ids - verified != excluded:
         raise ValueError('Effective review states do not match the C7 exception list')
 
-    pages, expected = {}, {}
+    pages, expected, assets = {}, {}, {}
+    context = outputs["illus.js"][1]
     counts = []
     for i, volume in enumerate(volumes, 1):
         name = volume['meta']['name']
@@ -100,25 +158,38 @@ def build(out):
                 nav.append(link(filenames[j+1], '下一篇'))
             blocks = []
             for block in a['blocks']:
-                if block['kind'] == 'illustration':
+                kind = block['kind']
+                if kind == 'illustration' and not illustrated:
                     continue
-                tag = {'equation':'pre','table':'pre','heading':'h2'}.get(block['kind'], 'p')
-                blocks.append((tag, block['text']))
+                tag = {'equation':'pre','table':'pre','heading':'h2','illustration':None}.get(kind, 'p')
+                blocks.append((tag, block['text'], block.get('asset') if illustrated else None))
             expected[filename] = [value.replace('\r\n', '\n').replace('\r', '\n')
-                                  for _, value in blocks]
+                                  for tag, value, _ in blocks if tag]
             body = '<nav aria-label="文章导航">' + ' '.join(nav) + '</nav>'
             body += f'<main><article><h1>{e(title)}</h1>'
             body += f'<p class="note">{e(author)} · 原书第 {a["page"]} 页</p>'
-            for tag, value in blocks:
+            for tag, value, asset in blocks:
                 value = value.replace('\r\n', '\n').replace('\r', '\n')
-                # HTML drops the first newline immediately after a pre start tag.
-                pad = '\n' if tag == 'pre' else ''
-                body += f'<{tag} data-source-block>{pad}{e(value)}</{tag}>'
+                if tag:
+                    # HTML drops the first newline immediately after a pre start tag.
+                    pad = '\n' if tag == 'pre' else ''
+                    body += f'<{tag} data-source-block>{pad}{e(value)}</{tag}>'
+                if asset:
+                    body += image_figure(asset, value if not tag else '原书图版', assets)
+            if illustrated:
+                explicit = {b.get('asset') for b in a['blocks']}
+                for fig in context.get(volume['meta']['id'], {}).get(str(a['n']), []):
+                    if fig['src'] not in explicit:
+                        body += image_figure(fig['src'], fig.get('caption') or '', assets)
+            for note in a.get('notes', []):
+                if note.get('status') == 'approved' and note.get('kind') == 'source_note':
+                    body += f'<aside><strong>{e(note["title"])}</strong><p>{e(note["text"])}</p></aside>'
             pages[filename] = document(title, body + '</article></main>')
         counts.append((i, name, len(articles), ''.join(rows)))
     jump = ' '.join(link(f'#v{i:02d}', name) for i, name, _, _ in counts)
-    index = (f'<main><h1>十万个为什么 · 本地预览</h1>'
-             f'<p class="note">逐篇校对：{len(verified):,} 篇。未校定的 {len(excluded)} 篇及扫描图像不在此预览中。原文是历史资料，不作当代操作或医疗建议。</p>'
+    scope = '含已核对的文章插图。' if illustrated else '不含插图。'
+    index = (f'<main><h1>十万个为什么 · 本地阅读版</h1>'
+             f'<p class="note">逐篇校对：{len(verified):,} 篇。未校定的 {len(excluded)} 篇未收录。{scope}原文是历史资料，不作当代操作或医疗建议。</p>'
              f'<nav aria-label="分册">{jump}</nav>'
              f'<p><label for="q">按标题或作者筛选</label><input id="q" type="search"></p>'
              f'<p id="count" aria-live="polite">{len(verified):,} 篇</p>')
@@ -133,10 +204,17 @@ def build(out):
         if any(urlsplit(url).scheme or urlsplit(url).netloc
                or (urlsplit(url).path or filename) not in pages for url in parsed.links):
             raise ValueError(f'Non-local or broken link: {filename}')
+        if any(src not in assets for src in parsed.images):
+            raise ValueError(f'Missing local image: {filename}')
     out.mkdir(parents=True, exist_ok=False)
+    if assets:
+        (out / 'figures').mkdir()
+        for relative, src in assets.items():
+            shutil.copyfile(src, out / relative)
     for filename, page in pages.items():
         (out / filename).write_text(page, encoding='utf-8', newline='\n')
     print(f'{len(verified)} verified, {len(excluded)} excluded, {len(volumes)} volumes')
+    print(f'{len(assets)} unique local illustrations and scan crops')
     print(f'Source fingerprint: {manifest["sourceFingerprint"]}')
     print(out / 'index.html')
 
@@ -144,8 +222,9 @@ def build(out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True, help='A new, local directory')
+    parser.add_argument('--illustrated', action='store_true', help='Include original verified figures')
     args = parser.parse_args()
-    build(args.output.resolve())
+    build(args.output.resolve(), illustrated=args.illustrated)
 
 
 if __name__ == '__main__':

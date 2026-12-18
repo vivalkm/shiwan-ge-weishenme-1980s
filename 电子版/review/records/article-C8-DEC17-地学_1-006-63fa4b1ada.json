@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-006-63fa4b1ada",
+  "kind": "article_transcription",
+  "article_id": "地学_1:006",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "63fa4b1ada775b4cf9e1fc60070d0c3196e6bd2c322d0028ea145f6d970a3918",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:01:38.313337+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 朱永和、罗定江.\nbody: Compared article prose and all in-text numerals across PDF26–27.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Compared intact polar-motion figure and labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    26,
+    27
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "各按90度来划分。所以",
+      "after": "各按90度来划分的。所以",
+      "why": "PDF26 / printed 13 visibly prints 的 before the full stop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Printed 13 title and description, including 的 after 划分."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Printed 14 continuation and complete embedded polar-motion image through both author credits."
+    }
+  ],
+  "images": []
+}

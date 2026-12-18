@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-001-20eba4a3bb",
+  "kind": "article_transcription",
+  "article_id": "地学_1:001",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "20eba4a3bb857ab0da1a23e37e284fe6f551d472cfc0f454bd44bdbd4a170f26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:00:08.142590+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared original title and 石工 byline.\nbody: Independently compared all prose from PDF14–16.\nformulas_tables: In-text estimates and numbers match; no formulas or table for this article.\nfigures_captions: Original embedded SVG figure compared including the speech balloon and labels.\nomissions_duplicates: Checked all paragraph and scan seams; no dropped or repeated prose.\narticle_boundaries: Verified start PDF14 and closing credit on PDF16 before the next title.",
+  "pdf_pages": [
+    14,
+    15,
+    16
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "因为在海洋出现之前地球早已经出世了。",
+      "after": "因为在海洋出现之前，地球早已经出世了。",
+      "why": "PDF14 bottom: comma visible after 之前."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 14,
+      "view": "full_page",
+      "note": "Printed 1 title and opening paragraphs, including the comma in p004."
+    },
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Printed 2 continuation and original illustrated labels checked for completeness."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Printed 3 ending with 石工, followed by article 002."
+    }
+  ],
+  "images": []
+}

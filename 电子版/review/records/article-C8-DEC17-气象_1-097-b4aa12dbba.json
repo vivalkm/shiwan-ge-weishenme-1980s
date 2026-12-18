@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-097-b4aa12dbba",
+  "kind": "article_transcription",
+  "article_id": "气象_1:097",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "b4aa12dbbaeab9133157a19743072796b5cc56abb894ffd645762c41fefcee38",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:01:40.999596+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴期.\nbody: Compared target prose and paragraph flow throughout PDFs205–207.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No article illustrations or captions.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    205,
+    206,
+    207
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "冬季和夏季海陆气温是不同的。冬季海洋比陆地暖",
+      "after": "冬季和夏季海陆气温是不同的，冬季海洋比陆地暖",
+      "why": "PDF206 / printed 191 visibly joins the clauses with a comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Printed 190 begins the article after the previous credit."
+    },
+    {
+      "pdf_page": 206,
+      "view": "full_page",
+      "note": "Printed 191 continuation, including comma joining the seasonal comparison."
+    },
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 192 ends at 戴期 before the next question."
+    }
+  ],
+  "images": []
+}

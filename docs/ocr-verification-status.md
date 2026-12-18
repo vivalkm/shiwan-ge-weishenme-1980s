@@ -17,6 +17,23 @@ the whole-page completeness rule.
 Read the [C7 validation report](migration/c7-validation-report.md) and [unresolved article list](migration/c7-unresolved-articles.csv).
 Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. Mathematics I 028–029 remain on a folio hold at PDF 78 (F007).
 
+## C8 recheck: PDF-to-ebook accuracy
+
+2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
+Corrected Mathematics I 020/021/026, Earth Science I 001/006, Plant I
+003/004, Plant II 089/090, and Meteorology I 097/098/099. Four clipped or
+contaminated figure crops were replaced with complete source crops. Math I
+026 preserves the originally printed superscript with a separate source
+note. Math I 067 received only two safe-partial OCR corrections; its F008
+hold is unchanged. F007 remains open: Math I 028/029 text and figures
+matched, but the printed folio on PDF 78 is still not visible.
+
+Generate the corrected reading copy in a new local directory with
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17`.
+Only the verified subset is included; the older generated reader and export
+files are not modified. Next audit: Math I 023–025, Earth Science I
+007–009, and Plant I 008–010; skip any known editorial holds.
+
 ## Offline release preflight
 
 The C7 source and supporting verification records are checkpointed separately

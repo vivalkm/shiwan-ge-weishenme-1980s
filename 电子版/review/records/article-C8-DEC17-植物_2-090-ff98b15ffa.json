@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-090-ff98b15ffa",
+  "kind": "article_transcription",
+  "article_id": "植物_2:090",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ff98b15ffa177fc25e01ca880291d701168ec92a9e723b563431fb86f15a42eb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:00:13.735982+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared title and 李载农 credit.\nbody: Original prose and paragraphs match through both seams.\nformulas_tables: No standalone formulas or tables; checked in-text numbers.\nfigures_captions: Re-cropped native art to eliminate stray body glyphs while retaining three printed labels and both arrows.\nomissions_duplicates: Compared all the prose and excluded neighboring text from the illustration.\narticle_boundaries: Confirmed heading and signed ending on PDF185 and PDF187 respectively.",
+  "pdf_pages": [
+    185,
+    186,
+    187
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-seedless-satsuma-grafting",
+      "before": "assets/restored/植物_2/090-seedless-satsuma-grafting.png",
+      "after": "assets/restored/植物_2/090-seedless-satsuma-grafting-clean.png",
+      "why": "PDF 186, normalized regions [0.676501,0.302632,0.923703,0.655263], [0.671414,0.661842,0.923703,0.835526], [0.508647,0.678289,0.671414,0.835526]. Kept all labels and arrows; removed neighboring body strokes."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Printed 170: heading and opening of 090 after 089."
+    },
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Printed 171: continuation and original three-part grafting illustration. Replaced a crop that caught adjacent text."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Printed 172: remainder and 李载农 credit."
+    }
+  ],
+  "images": []
+}
