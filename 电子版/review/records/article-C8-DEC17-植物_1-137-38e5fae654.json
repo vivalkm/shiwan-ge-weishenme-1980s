@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-137-38e5fae654",
+  "kind": "article_transcription",
+  "article_id": "植物_1:137",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "38e5fae6546cce557fbc7132cfb150bca4c3c90b5592edf2c728d8a7db26250d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:55:10.505639+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈曾逸.\nbody: Complete original benign plant-watering explanation and signed boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full leaves and clean margins, masking two isolated unrelated prose fragments.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-water-in-hot-weather",
+      "before": "assets/restored/植物_1/137-water-in-hot-weather.png",
+      "after": "assets/restored/植物_1/137-water-in-hot-weather-full.png",
+      "why": "Original complete figure PDF 121, normalized box ((0.117, 0.089, 0.419, 0.416), (0.117, 0.089, 0.419, 0.133), (0.117, 0.133, 0.369, 0.207), (0.117, 0.207, 0.419, 0.416))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Original PDF 120 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Original PDF 121 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

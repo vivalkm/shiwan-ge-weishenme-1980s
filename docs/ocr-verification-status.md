@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r41`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r42`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -422,6 +422,13 @@ again; no duplicate or new ID, and the browser regression remains valid.
 Animals I 077’s comma is verified in the safe opening but remains an
 unintegrated partial correction; its historical procedures were not reviewed.
 Continue the independently screened safe ranges.
+
+Physics I 040–042 now retain all six complete original illustrations;
+the 043 archive remains outside the verified reader. Plant I 137 now preserves the complete original illustration and uncluttered
+margins. The archive records for Plant I 135 and 136 now carry their individual
+printed bylines (蒋有条、张德颐 respectively); their bodies and unverified status
+are unchanged. No hazardous historical procedures were reopened. Continue safe
+read-only comparison ranges for the existing app’s verified source.
 
 ## Offline release preflight
 

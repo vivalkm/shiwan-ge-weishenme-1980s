@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_1-041-2faca88ad0",
+  "kind": "article_transcription",
+  "article_id": "物理_1:041",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "2faca88ad006f2d6c345a0c0e56e1a8e01778c85ba0ff01094f045f2f5b4cd35",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:55:17.140890+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 孙锦荣、饶忠华.\nbody: Complete original elementary mechanics explanation checked. Printed arithmetic retained as a historical source value.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the full ordinary historical hydraulic-press illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    83,
+    84,
+    85,
+    86
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-industrial-hydraulic-forging-press",
+      "before": "assets/restored/物理_1/041-industrial-hydraulic-forging-press.png",
+      "after": "assets/restored/物理_1/041-industrial-hydraulic-forging-press-full.png",
+      "why": "Original complete figure PDF 84, normalized box (0.088, 0.15, 0.455, 0.512)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Original PDF 83 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Original PDF 84 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Original PDF 85 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
