@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-029-a4d4abeb5e",
+  "kind": "article_transcription",
+  "article_id": "动物_2:029",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "a4d4abeb5ec33807dc56ff4edf6a83a08572e276bdd2592f296346b0f1e4fee5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:31:37.649772+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 劳伯勋.\nbody: Complete original benign cultural and wildlife prose and signature checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original figures retained after native comparison.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    64,
+    65,
+    66
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "“风”字",
+      "after": "“凤”字",
+      "why": "PDF65 uses the 凤 character in the quoted etymology."
+    },
+    {
+      "target": "p005",
+      "before": "鹍鸡",
+      "after": "鹍〔kūn〕鸡",
+      "why": "PDF65 prints a bracketed kūn pronunciation after 鹍."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Original PDF 65 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Original PDF 66 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
