@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-103-ec2968ec13",
+  "kind": "article_transcription",
+  "article_id": "地学_1:103",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "ec2968ec130d1a9c92aa1b2d06601296e9c227794ef8141ec23d866071f7727a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:27:56.607006+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘兴诗.\nbody: Complete original geography text and original page seams verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: All three installed original figures are already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    248,
+    249,
+    250
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "在这荒凉角落里",
+      "after": "在这荒凉的角落里",
+      "why": "Original PDF 249 clearly prints 的 before the two-character word."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Original PDF 248 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 249,
+      "view": "full_page",
+      "note": "Original PDF 249 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Original PDF 250 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

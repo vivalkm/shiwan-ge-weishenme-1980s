@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-096-7acf6713cd",
+  "kind": "article_transcription",
+  "article_id": "植物_1:096",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7acf6713cdb53c9afbe34d6455d683d88046445c288458aa0a2eb87c8f42f4fa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:27:59.880340+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘学儒.\nbody: Complete original safe descriptive text and byline compared; historical text unchanged.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full root illustrations and preserved the original in-image labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-whole-ginseng-plant",
+      "before": "assets/restored/植物_1/096-whole-ginseng-plant.png",
+      "after": "assets/restored/植物_1/096-whole-ginseng-plant-full.png",
+      "why": "Original complete figure PDF 235, normalized box (0.073, 0.369, 0.282, 0.871)."
+    },
+    {
+      "target": "fig-garden-and-wild-ginseng-roots",
+      "before": "assets/restored/植物_1/096-garden-and-wild-ginseng-roots.png",
+      "after": "assets/restored/植物_1/096-garden-and-wild-ginseng-roots-full.png",
+      "why": "Original complete figure PDF 236, normalized box (0.483, 0.088, 0.916, 0.395)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Original PDF 235 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

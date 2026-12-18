@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r24`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r25`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -273,6 +273,13 @@ Meteorology I 010 now has all three intact original figures in source sequence;
 Plant I 091 and Plant II 127 received complete clean art; Physics II 077's
 conveyor illustration follows the full scan. Continue the next safe independent
 ranges, with known archival holds unchanged.
+
+Next scan pass: Earth I 099–103 completed with only 103's missing 的;
+Plant I 093 now has its original author credit (metadata only, unverified
+body), and Plant I 096 has its two full original labeled figures. The reader
+baseline is unchanged. Continue Meteorology I 011 onward, Earth I 104 onward,
+Plant I 094 onward in safe scope, Plant II 135 onward, and Physics II 081 onward.
+Keep ordinary batches moving without approval gates.
 
 ## Offline release preflight
 
