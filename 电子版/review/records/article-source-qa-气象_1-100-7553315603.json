@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-气象_1-100-7553315603",
+  "kind": "article_transcription",
+  "article_id": "气象_1:100",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "7553315603aad726ea139341dfbaa0a54f969b70d3b43d92328b53c29e2b252d",
+  "result": "verified",
+  "reviewer": "Independent complete figure and article-boundary recheck",
+  "reviewed_at": "2026-12-18T19:46:40.244204+00:00",
+  "method": "Compared the original text, title and boundaries on PDF pages 209–210 and the complete wind-profile drawing on PDF page 210. The prior figure cut through the bottom of the buildings and removed the ground line. This native crop restores the lower scene without introducing adjacent prose. No original caption is present; article text is unchanged.",
+  "pdf_pages": [
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wind-flow-above-rough-ground",
+      "before": "assets/restored/气象_1/100-wind-flow-above-rough-ground-full.png",
+      "after": "assets/restored/气象_1/100-wind-flow-above-rough-ground-native-full.png",
+      "why": "Original PDF 210, printed 195: 250 DPI native crop x=1125, y=561, width=1000, height=508 restores all buildings, foreground terrain and ground baseline."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 194 begins the article and initial text."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Printed 195 continuation, complete foreground buildings/streamlines figure and 陈世训."
+    }
+  ],
+  "images": []
+}

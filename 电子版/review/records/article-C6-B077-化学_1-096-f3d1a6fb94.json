@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B077-化学_1-096-f3d1a6fb94",
+  "kind": "article_transcription",
+  "article_id": "化学_1:096",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "f3d1a6fb947562332df4feb383c0a342e6653e232226a4930d3b4720f05a75f3",
+  "result": "verified",
+  "reviewer": "Independent native-scan proof check",
+  "reviewed_at": "2026-12-18T19:46:13.508221+00:00",
+  "method": "Retained complete prior scan evidence article-C6-B077-化学_1-096-86b21b1b20; independently compared two printed characters against tight original scans on PDF 204 and 205. Both illustrations and all other article content and mappings are unchanged.",
+  "pdf_pages": [
+    203,
+    204,
+    205
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "原情并不奇怪，普通玻璃所以呈绿色，是因为它含有铁，而制造玻璃的原料——石英砂、苏打、长石、石灰石，或多或少总含有一些铁。这样，制出来的玻璃当然总是绿色的罗！",
+      "after": "事情并不奇怪，普通玻璃所以呈绿色，是因为它含有铁，而制造玻璃的原料——石英砂、苏打、长石、石灰石，或多或少总含有一些铁。这样，制出来的玻璃当然总是绿色的罗！",
+      "why": "Native source directly shows 事情并不奇怪 on PDF 204, printed 190."
+    },
+    {
+      "target": "p006",
+      "before": "制造无色玻璃，要除去铁，当然比较麻烦，价格也就贵一些。绿色玻璃是最便宜的玻璃，象油瓶、墨水瓶之类是最常用的玻璃器皿，平常大都用绿色玻璃来制造。说且，这些瓶子带点绿色不仅无碍于事，反而更有好处，可以防止酱油、墨水因受到阳光的照射而变质。",
+      "after": "制造无色玻璃，要除去铁，当然比较麻烦，价格也就贵一些。绿色玻璃是最便宜的玻璃，象油瓶、墨水瓶之类是最常用的玻璃器皿，平常大都用绿色玻璃来制造。况且，这些瓶子带点绿色不仅无碍于事，反而更有好处，可以防止酱油、墨水因受到阳光的照射而变质。",
+      "why": "Native source directly shows 况且，这些 on PDF 205, printed 191."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Printed page 189; original scan shows 化学_1:095 then 化学_1:096."
+    },
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "Printed page 190; original scan shows 化学_1:096."
+    },
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Printed page 191; original scan shows 化学_1:096."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/followup/化学_1-096-p0204-printed-shi.png",
+      "sha256": "0038367eb82affed293ad5d1de81a73aff6f0ccaf8b73d08317cb94e78d9f54b",
+      "pdf_pages": [
+        204
+      ]
+    },
+    {
+      "path": "review/evidence/followup/化学_1-096-p0205-printed-kuang.png",
+      "sha256": "132b70e0fb25b461d6b85ee7d66b4971746a08b45a3e9cad237227c6924c0b17",
+      "pdf_pages": [
+        205
+      ]
+    }
+  ]
+}

@@ -15,6 +15,14 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Targeted OCR and illustration rechecks
+
+Corrected five scan-visible character differences in 化学_1:096, 化学_2:093,
+and 医学_1:076. Restored the full poplar twig, catkin, and original figure
+label in 植物_2:138, plus the buildings and ground line in 气象_1:100.
+No prose changed in the two figure repairs. Previous evidence stays in the
+archive. Reader and verification counts are unchanged.
+
 ### Sunspots reader presentation
 
 For 天文_1:056, the original text and inline safety callouts are unchanged.

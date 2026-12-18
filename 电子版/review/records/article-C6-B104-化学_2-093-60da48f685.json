@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B104-化学_2-093-60da48f685",
+  "kind": "article_transcription",
+  "article_id": "化学_2:093",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "60da48f6857c75aaf76de343830a6e59fd1e0e1425f7ff0403df0435ba72222e",
+  "result": "verified",
+  "reviewer": "Independent native-scan proof check",
+  "reviewed_at": "2026-12-18T19:44:22.112264+00:00",
+  "method": "Retained complete prior scan evidence article-C6-B104-化学_2-093-c7d8a6de05; independently compared the correction against a tight native PDF 195 crop. Both illustrations and all other article content and mappings are unchanged.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "所以，在图书馆里，往往装饰上一些彩色玻璃，使组成光线红、橙、黄……等各种色光被同色玻璃“吃”掉，或者故意使光线走进图书馆时要转弯抹角，不能长驱直入，这样也可以减轻光线对书籍纸张的“杀伤力”，延长书报的寿命。",
+      "after": "所以，在图书馆里，往往装饰上一些彩色玻璃，使组成光线的红、橙、黄……等各种色光被同色玻璃“吃”掉，或者故意使光线走进图书馆时要转弯抹角，不能长驱直入，这样也可以减轻光线对书籍纸张的“杀伤力”，延长书报的寿命。",
+      "why": "Printed page 182 (PDF page 195) visibly has 的 between 光线 and 红."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed page 181; original scan shows 化学_2:092 then 化学_2:093."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed page 182; original scan shows 化学_2:093."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/followup/化学_2-093-p0195-printed-de.png",
+      "sha256": "bf17de828b46184dbffca62f21424dc630a81bf11f03f936ab0fd0f7a8e68e75",
+      "pdf_pages": [
+        195
+      ]
+    }
+  ]
+}

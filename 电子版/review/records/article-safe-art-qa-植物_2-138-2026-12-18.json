@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-138-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:138",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "24b5866604a89d16b47a487f138cb4f68c391df0db8545642a4241674cbe0228",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:45:59.867837+00:00",
+  "method": "Compared the complete bounded article against native scans, including the title, five paragraphs, exact page seam, signed close, visible folios, and original artwork. The only change replaces a clipped illustration with the entire figure and its native embedded label.",
+  "pdf_pages": [
+    273,
+    274
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-poplar-branch-and-catkin",
+      "before": "assets/restored/植物_2/138-poplar-branch-and-catkin-full.png",
+      "after": "assets/restored/植物_2/138-poplar-branch-and-catkin-32972fada9b2.png",
+      "why": "Remove the neighboring prose accidentally captured by the earlier crop and restore the whole lower twig, hanging catkin and printed illustration label without interpreting or duplicating the label as body text."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Visible printed 258. Checked main heading, p001 and p002, p003 opening and the full native poplar branch and catkin including its label. The new crop contains no nearby prose."
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Visible printed 259. Checked p003 continuation, p004–p005, and the signed close 伍寿彭 before the next independent question."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-fidelity-text-recheck-医学_1-076-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_1:076",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "84cc60629f45d8b73dcbb82dd9108349d7dd2dad8a585b7b35412230bac5fc08",
+  "result": "verified",
+  "reviewer": "Independent native source seam and OCR recheck",
+  "reviewed_at": "2026-12-18T19:46:00.672775+00:00",
+  "method": "Visually compared full scoped native original paragraph, PDF-page continuation, title, byline and both existing illustrations; matched all except two exact OCR details documented below.",
+  "pdf_pages": [
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "象松紧带一样",
+      "after": "象宽紧带一样",
+      "why": "Printed 宽 rather than the semantically more familiar 松; retain the edition reading."
+    },
+    {
+      "target": "p001",
+      "before": "右眼的外直肌互相一起放松",
+      "after": "右眼的外直肌则互相一起放松",
+      "why": "Restore printed 则 between 肌 and 互."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Printed 126: standalone heading and opening line beneath previous title/author boundary, article continues without paragraph break after 那么，."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Printed 127: continuation 可以, both in-article figures are complete, two precise OCR details verified at increased magnification, full paragraph ends immediately above 杨敬文 signature."
+    }
+  ],
+  "images": []
+}
