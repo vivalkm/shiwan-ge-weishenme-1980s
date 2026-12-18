@@ -77,5 +77,20 @@ class ModernNotesTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'size bound'):
             validated_payload(b' '*32769,APPROVED,bool)
 
+    def test_note_count_ceiling_accepts_24_and_rejects_25(self):
+        approved={}
+        entries=[]
+        for i in range(1,26):
+            aid=f'v:{i:03d}'
+            digest=f'{i:064x}'
+            entries.append(dict(NOTE,id=f'sourced-note-{i}',articleId=aid,contentSha256=digest))
+            approved[aid]=(NOTE['articleTitle'],digest)
+        payload=dict(GOOD,notes=entries[:24])
+        accepted=validated_payload(json.dumps(payload).encode(),approved,lambda s:s==BASE)
+        self.assertEqual(len(accepted['notes']),24)
+        payload['notes']=entries
+        with self.assertRaisesRegex(ValueError,'Invalid modern note item count'):
+            validated_payload(json.dumps(payload).encode(),approved,lambda s:s==BASE)
+
 
 if __name__=='__main__':unittest.main()

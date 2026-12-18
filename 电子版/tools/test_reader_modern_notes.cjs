@@ -52,3 +52,12 @@ test('modern note date validates calendar, source dates are optional/partial and
   assert.equal(M.notes(M.read(raw,[V]),article)[0].sources[0].published,publication||'');
  }
 });
+
+test('modern registry accepts 24 unique article notes and rejects 25',()=>{
+  const raw=make(), template=raw.notes[0];
+  raw.notes=Array.from({length:25},(_,i)=>({...template,
+    id:'sourced-note-'+(i+1), articleId:'天文_1:'+String(i+1).padStart(3,'0'),
+  }));
+  assert.equal(M.read({...raw,notes:raw.notes.slice(0,24)},[V]).byArticle.size,24);
+  assert.throws(()=>M.read(raw,[V]),/Invalid modern-note registry/);
+});

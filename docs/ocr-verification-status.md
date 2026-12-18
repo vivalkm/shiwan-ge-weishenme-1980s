@@ -42,6 +42,18 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Modern source notes: 21 in the registry
+
+Added five separately labeled, source-hash-bound explanations: apparent
+motion and flicker (物理_2:108), fig crop timing (植物_2:087), banana
+seedlessness (植物_2:088), prenatal tooth development (医学_2:032), and
+fever and chills (医学_2:071). The original articles are unchanged.
+
+The registry accepts up to 24 notes under the existing size limit. The imported
+动物_2:128 link still lists both 天文_1:110 and 天文_1:137 as candidates:
+both occur on printed page 245 and the original musk article does not resolve
+which imported title was intended. No link destination was invented.
+
 ## Legacy single-folio evidence audit complete
 
 - Checked all 139 references in the scoped legacy single-folio crop family

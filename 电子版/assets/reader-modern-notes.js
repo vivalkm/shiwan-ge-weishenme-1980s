@@ -9,6 +9,7 @@
   const NOTE = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
   const SHA = /^[0-9a-f]{64}$/;
   const REVISION = /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/;
+  const MAX_NOTES = 24;
   const PROVENANCE = '助手编写的现代补注，不是原书内容。';
   const NON_PUBLIC = new Set(['localhost','local','localdomain','internal','onion','test','invalid','example','lan','home']);
   function shape(record, required, optional = []) {
@@ -52,7 +53,7 @@
         !REVISION.test(raw.sourceRevision) || raw.sourceRevision !== raw.sourceRevision.trim() || !Array.isArray(volumes) ||
         !shape(raw.provenance, ['origin','labelZh']) || raw.provenance.origin !== 'assistant' ||
         raw.provenance.labelZh !== PROVENANCE ||
-        !Array.isArray(raw.notes) || !raw.notes.length || raw.notes.length > 16) {
+        !Array.isArray(raw.notes) || !raw.notes.length || raw.notes.length > MAX_NOTES) {
       throw new TypeError('Invalid modern-note registry');
     }
     const used = new Set(), byArticle = new Map();

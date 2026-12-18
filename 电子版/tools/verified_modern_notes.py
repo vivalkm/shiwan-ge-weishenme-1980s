@@ -13,6 +13,7 @@ from verified_reader_scope import PREFIX, require, sha
 REGISTRY=PREFIX+'knowledge/modern-notes.json'
 VERSION=1
 LIMIT=32768
+MAX_NOTES=24
 PROVENANCE={'origin':'assistant','labelZh':'助手编写的现代补注，不是原书内容。'}
 DNS=re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}')
 PATH=re.compile(r'/(?:[A-Za-z0-9._~-]+/)*[A-Za-z0-9._~-]*')
@@ -91,7 +92,7 @@ def validated_payload(raw,verified,is_ancestor):
     require(payload['provenance']==PROVENANCE,'Missing or incorrect modern notes provenance')
     note_ids=set()
     article_ids=set()
-    for note in bounded_items(payload['notes'],16):
+    for note in bounded_items(payload['notes'],MAX_NOTES):
         shape(note,'id articleId articleTitle title contentSha256 asOf text sources')
         nid,aid=note['id'],note['articleId']
         require(isinstance(nid,str) and len(nid)<=64 and re.fullmatch(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*',nid)
