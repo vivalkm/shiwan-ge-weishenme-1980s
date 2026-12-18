@@ -402,6 +402,21 @@ test('live scan-only hash preserves reader and same inline action without popup'
    assert.doesNotMatch(a.searchHtml,/data-match="author"[^<]*早期查找夹具/);
    assert.equal(a.loads.filter(x=>x==='data/search-fields.js').length,1);
  });
+ test('global hits persist when opening cross-volume body/author results and changing presentation',async()=>{
+   const a=await setup(H(P,'n=1'),[],rankedFixture());
+   const result=await a.locateResult('作者乙');
+   assert.match(result,/全部册/);
+   assert.match(result,/data-match="author"/);
+   assert.doesNotMatch(result,/本册没有匹配|class="toc-item/);
+   await a.search('作者乙');
+   assert.equal(a.title,'Shared exact');
+   assert.equal(a.searchHtml,result);
+   await a.button('btn-pinyin');
+   assert.equal(a.searchHtml,result);
+   await a.clearSearch();
+   assert.doesNotMatch(a.searchHtml,/class="global-item"/);
+   assert.match(a.searchHtml,/class="toc-item/);
+ });
  test('Escape cancels pending search and keeps delayed results off the page',async()=>{
    const a=await setup(H(P,'n=1'),['data/search-fields.js'],rankedFixture());
    await a.locateResult('作者乙');await a.clearSearch();a.release('data/search-fields.js');await idle();

@@ -174,6 +174,16 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
     await run('real result click restores Astronomy exact stable ID and approved text',()=>{
       Array.from(document.querySelectorAll('.global-item')).find(e=>e.firstChild?.textContent.trim()===a2.title).click();
     },()=>original(a2));
+    await run('sidebar keeps all-volume results after opening a match',()=>{},
+      ()=>search.value===a2.title&&Array.from(document.querySelectorAll('a.global-item'))
+        .some(e=>e.getAttribute('href').includes(id(a2.id)))&&!document.querySelector('#toc-list .toc-item'));
+    await run('pinyin redraw preserves the all-volume result list and keyword',()=>document.getElementById('btn-pinyin').click(),
+      ()=>search.value===a2.title&&Array.from(document.querySelectorAll('a.global-item'))
+        .some(e=>e.getAttribute('href').includes(id(a2.id))));
+    document.getElementById('btn-pinyin').click();
+    await run('clearing search restores the current volume contents',()=>{
+      search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));
+    },()=>!document.querySelector('#toc-list .global-item')&&!!document.querySelector('#toc-list .toc-item'));
     await run('reviewed stable-only exact-title suggestion renders without adding an unresolved editorial edge',()=>select(stable.source),
       ()=>hashHas(stable.source)&&Array.from(document.querySelectorAll('a.link-row .lt')).some(
         e=>e.textContent===stable.title&&e.parentElement.getAttribute('href').includes(id(stable.target.id))));

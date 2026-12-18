@@ -6,6 +6,7 @@
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
   var routes = window.SWHY_ROUTES, readerSearch = window.SWHY_READER_SEARCH;
   var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0;
+  var searchView = {q:'', state:'idle'}, paintedSearch = null, paintedSearchVolume = '';
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
   var archiveLinks = M.sourceMode !== 'verified-reader-v1' &&
     !(M.verification && M.verification.scanFilesIncluded === false);
@@ -193,6 +194,7 @@
         }
       }
     }
+    return list.length;
   }
   function currentArticle(data) { return data.articles[state.n - 1] || null; }
   function ownNotesHtml(a) {
@@ -354,7 +356,7 @@
     }
     sel.value = v;
     document.title = '十万个为什么 · ' + cat.name + (routeMessage ? ' · 未收录链接' : ' · 第 ' + state.n + ' 篇');
-    renderToc(data, ($('search').value || '').trim());
+    renderSidebar(data);
     $('page-title').textContent = a ? '第 ' + a.n + ' 篇 · ' + a.title : cat.name;
     $('article-title').textContent = a ? a.title : '';
     $('article-title').style.display = a ? '' : 'none';
@@ -881,23 +883,39 @@
       return part.highlight ? '<em>' + content + '</em>' : content;
     }).join('') + (snippet.after ? '…' : '');
   }
-  function globalSearch(q, revision) {
-    if (!q) { render(); return; }
-    var list = $('toc-list'), parsed = readerSearch.query(q);
-    if (!parsed) {
-      list.insertAdjacentHTML('beforeend', '<div class="global-head">请使用不超过 160 个字符、8 个词的关键词</div>');
+  function renderSidebar(data) {
+    if (!data) return;
+    var list = $('toc-list'), count = $('toc-count'), view = searchView;
+    if (!view.q) {
+      paintedSearch = null;
+      renderToc(data, '');
       return;
     }
-    list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索中…</div>');
-    function latest() { return revision === searchRevision && $('search').value.trim() === q; }
-    ensureSearch().then(function (indexed) {
-      if (!latest()) return;
-      var result = readerSearch.search(indexed, parsed, 18), hits = result.hits;
-      renderToc(volCache[state.v], q);
-      list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' +
-        (result.total > hits.length ? '显示前 ' + hits.length + ' / ' + result.total : result.total) + ' 条' +
-        (archiveLinks ? '（含未上线册的篇名）' : '（已校对篇目）') + '</div>');
-      list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
+    // A navigation or presentation change must not replace global hits with a
+    // title-only table of contents, move its scroll position, or steal focus.
+    if (view === paintedSearch && (view.state !== 'error' || paintedSearchVolume === state.v)) return;
+    var changedQuery = !paintedSearch || paintedSearch.q !== view.q;
+    paintedSearch = view;
+    paintedSearchVolume = state.v;
+    if (changedQuery) list.scrollTop = 0;
+    if (view.state === 'error') {
+      var local = renderToc(data, view.q);
+      count.textContent = '本册 ' + local + ' 条';
+      list.insertAdjacentHTML('afterbegin', '<div class="global-head" role="status">检索数据暂不可用。下方仅显示本册匹配的题目。</div>');
+      return;
+    }
+    if (view.state !== 'ready') {
+      count.textContent = '全库检索';
+      list.innerHTML = '<div class="global-head" role="status">' +
+        (view.state === 'invalid' ? '请使用不超过 160 个字符、8 个词的关键词' : '全库检索中…') + '</div>';
+      return;
+    }
+    var result = view.result, hits = result.hits;
+    count.textContent = result.total + ' 条结果';
+    list.innerHTML = '<div class="global-head" role="status">全部册 · ' +
+      (result.total > hits.length ? '显示前 ' + hits.length + ' / ' + result.total : result.total) + ' 条' +
+      (archiveLinks ? '（含未上线册的篇名）' : '（已校对篇目）') + '</div>' +
+      (hits.map(function (h, i) {
         var hit = routes.fromHit(h.row), built = M.builtIds.indexOf(hit.v) >= 0;
         var href = built ? articleHref(hit.v, hit.id, hit.n, hit.p) : pdfUrl(hit.v, hit.p);
         var label = matchLabels[h.kind];
@@ -908,18 +926,23 @@
           (label ? ' <span class="match-kind">· ' + label + '</span>' : '') + '</span>' +
           (label ? '<span class="snip">' + snippetHtml(h.match) + '</span>' : '') + '</a>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
-      Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
-        el.onclick = function (event) {
-          if (!followClick(event)) return;
-          var hit = routes.fromHit(hits[+el.dataset.hit].row);
-          switchVol(hit.v, hit.p, hit.n == null ? undefined : hit.n, hit.id, hit);
-        };
-      });
-    }).catch(function () {
-      if (!latest()) return;
-      var h = list.querySelector('.global-head:last-child');
-      if (h) h.textContent = '检索数据暂不可用，请重试；仍可使用本册目录';
+    Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
+      el.onclick = function (event) {
+        if (!followClick(event)) return;
+        var hit = routes.fromHit(hits[+el.dataset.hit].row);
+        switchVol(hit.v, hit.p, hit.n == null ? undefined : hit.n, hit.id, hit);
+      };
     });
+  }
+  function runSidebarSearch(q, parsed, revision) {
+    function finish(phase, result) {
+      if (revision !== searchRevision || $('search').value.trim() !== q) return;
+      searchView = {q:q, state:phase, result:result};
+      renderSidebar(volCache[state.v]);
+    }
+    ensureSearch().then(function (indexed) {
+      if (revision === searchRevision) finish('ready', readerSearch.search(indexed, parsed, 18));
+    }).catch(function () { finish('error'); });
   }
 
   /* ---------- 打印本篇 ---------- */
@@ -1006,26 +1029,33 @@
       } else fallbackCopy(url);
     };
     var timer, composing = false, input = $('search');
-    function scheduleSearch() {
+    function scheduleSearch(now) {
       clearTimeout(timer);
       var revision = ++searchRevision, q = input.value.trim();
-      timer = setTimeout(function () {
-        renderToc(volCache[state.v], q);
-        globalSearch(q, revision);
-      }, 180);
+      var parsed = q && readerSearch.query(q);
+      if (q === searchView.q && searchView.state === 'ready') return;
+      searchView = {q:q, state:q ? (parsed ? 'loading' : 'invalid') : 'idle'};
+      renderSidebar(volCache[state.v]);
+      if (!parsed) return;
+      if (now) runSidebarSearch(q, parsed, revision);
+      else timer = setTimeout(function () { runSidebarSearch(q, parsed, revision); }, 180);
     }
     input.oncompositionstart = function () {
       composing = true;
       clearTimeout(timer); searchRevision++;
     };
-    input.oncompositionend = function () { composing = false; scheduleSearch(); };
+    input.oncompositionend = function () { composing = false; scheduleSearch(false); };
     input.oninput = function (event) {
-      if (!composing && !(event && event.isComposing)) scheduleSearch();
+      if (!composing && !(event && event.isComposing)) scheduleSearch(false);
     };
+    input.onsearch = function () { if (!composing) scheduleSearch(true); };
     input.onkeydown = function (e) {
-      if (e.key !== 'Escape' || composing || e.isComposing) return;
+      if (composing || e.isComposing) return;
+      if (e.key === 'Enter') { e.preventDefault(); scheduleSearch(true); return; }
+      if (e.key !== 'Escape') return;
       clearTimeout(timer); ++searchRevision;
-      input.value = ''; render(); input.blur();
+      searchView = {q:'', state:'idle'};
+      input.value = ''; renderSidebar(volCache[state.v]); input.blur();
     };
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA/.test(document.activeElement.tagName) ||

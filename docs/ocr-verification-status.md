@@ -296,6 +296,22 @@ The 291 excluded articles remain excluded. Any later review of clearer
 source material or a genuine transcription gap is a separate selective
 OCR task, not a consequence of this display or note change.
 
+## All-volume sidebar search fix (2026-12-17, PT)
+
+The active keyword now keeps a single ranked list across all 14 volumes
+in the sidebar. Before this change, opening a result or toggling pinyin
+could replace the list with the title-only contents of the current volume
+while leaving the keyword in the box. Clearing the keyword restores the
+current volume contents. Search index formats, article data and IDs,
+scan evidence, print content, optional notes, and bookmarks are unchanged.
+
+Independently reproduced the original on Edge with a body-only Animals
+query and an exact cross-volume Astronomy title. The fix passed the full
+Node suite and 70 desktop / 71 narrow Edge checks, including persistent
+global results and current-volume contents after clearing. The fresh offline
+copy is 电子版/.work/verified-reader-search-fix/index.html. Prior copies were
+not replaced or published.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
