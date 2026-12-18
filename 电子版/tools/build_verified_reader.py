@@ -145,7 +145,7 @@ def historical_maps(d,vid,volume_rows,full_set):
         withheld[p].add(aid)
     return dense,byid,byord,withheld
 
-def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=False,editorial_excerpt=False):
+def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=None,editorial_excerpt=False):
     root=resolve_repo(root)
     out=under_work(root,output)
     require(out.parent.is_dir(),'Create the dedicated ignored output parent first')
@@ -184,7 +184,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
             from verified_knowledge_pilot import read_pilot
             pilot,pilot_report=read_pilot(g,d)
         notes=None
-        if modern_notes:
+        if modern_notes is True or (modern_notes is None and PREFIX+'knowledge/modern-notes.json' in g.objects):
             from verified_modern_notes import read_modern_notes
             notes,notes_report=read_modern_notes(g,d)
         excerpt_report=None
@@ -375,7 +375,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
             report['knowledge_pilot']=pilot_report
         if notes is not None:
             report['modern_notes']=notes_report
-            report['guards'][1]='no legacy annotations; modern notes use a separate opt-in file'
+            report['guards'][1]='no legacy annotations; modern notes use a separate file'
         if excerpt_report is not None:
             report['editorial_excerpt']=excerpt_report
             report['guards'].append('separate opt-in editorial companion; no full held article or scan')
@@ -392,8 +392,11 @@ def main():
     ap.add_argument('--shell',help='Optional existing isolated original-reader shell under 电子版/.work')
     ap.add_argument('--knowledge-pilot',action='store_true',
                     help='Include vetted text-only topic metadata from the selected commit (off by default)')
-    ap.add_argument('--modern-notes',action='store_true',
-                    help='Include separate, vetted modern notes from the selected commit (off by default)')
+    ap.add_argument('--modern-notes',dest='modern_notes',action='store_true',
+                    help='Include separately labeled modern notes (included by default)')
+    ap.add_argument('--no-modern-notes',dest='modern_notes',action='store_false',
+                    help='Build without modern notes, e.g. for archive-only comparison')
+    ap.set_defaults(modern_notes=None)
     ap.add_argument('--editorial-excerpt',action='store_true',
                     help='Include the separately labeled sunspots excerpt pilot (off by default)')
     args=ap.parse_args()

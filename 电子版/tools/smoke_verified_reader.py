@@ -297,11 +297,15 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
           const u = new URL(a.getAttribute('href'));
           return u.protocol==='https:'&&u.hostname===host&&a.target==='_blank'&&a.relList.contains('noreferrer');
         });
-      await run('modern notes are separate and do not load before explicit opt-in',()=>select(moon),
-        ()=>original(moon)&&modernToggle&&!modernToggle.hidden&&modernToggle.getAttribute('aria-pressed')==='false'&&
-          !showModern()&&!modernData()&&!window.SWHY_MODERN_NOTES);
-      await run('lunar water note is dated, separately sourced, and leaves original scan text intact',()=>modernToggle.click(),
-        ()=>original(moon)&&modernToggle.getAttribute('aria-pressed')==='true'&&evidence('2020','www.nasa.gov'));
+      if(modernToggle){
+        await run('older reader loads notes on explicit opt-in',()=>select(moon),
+          ()=>original(moon)&&!showModern()&&!modernData()&&!window.SWHY_MODERN_NOTES);
+        await run('opted-in note has a separate dated source',()=>modernToggle.click(),
+          ()=>original(moon)&&evidence('2020','www.nasa.gov'));
+      }else{
+        await run('modern notes display automatically apart from the original',()=>select(moon),
+          ()=>original(moon)&&evidence('2020','www.nasa.gov'));
+      }
       let printCalls=0;
       const nativePrint=window.print; window.print=()=>{printCalls++;};
       try{
@@ -318,8 +322,8 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
         ()=>original(E['天文_1:137'])&&!showModern()&&!modernSection.querySelector('a'));
       await run('a withheld fallback does not show modern editorial content',()=>{location.hash=make(withheld.v,'n='+withheld.n);},
         ()=>blocked()&&!showModern());
-      await run('returning to a note honors the explicit per-tab setting',()=>select(moon),()=>original(moon)&&evidence('2020','www.nasa.gov'));
-      await run('hiding annotations returns to the unaltered original text',()=>modernToggle.click(),
+      await run('returning to an annotated article restores its note',()=>select(moon),()=>original(moon)&&evidence('2020','www.nasa.gov'));
+      if(modernToggle) await run('hiding annotations returns to the unaltered original text',()=>modernToggle.click(),
         ()=>original(moon)&&!showModern()&&modernToggle.getAttribute('aria-pressed')==='false');
     }else{
       await run('ordinary reader neither exposes nor requests modern annotations',()=>{},
@@ -425,7 +429,7 @@ else:
     need(not any(s in requests for s in ('assets/reader-knowledge.js','data/knowledge-pilot.js')),'default reader requested optional pilot')
 if manifest.get('modernNotesVersion') == 1:
     need(requests.count('data/modern-notes.js') == 1 and requests.count('assets/reader-modern-notes.js') == 1,
-         'modern notes should load exactly once on opt-in')
+         'modern notes should load exactly once')
 else:
     need(not any(s in requests for s in ('assets/reader-modern-notes.js','data/modern-notes.js')),
          'default reader requested modern notes')

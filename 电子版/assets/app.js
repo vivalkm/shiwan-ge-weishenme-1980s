@@ -14,7 +14,7 @@
   var bookmarkEnabled = M.sourceMode === 'verified-reader-v1' &&
     !!M.verification && M.verification.scanFilesIncluded === false;
   var modernNotesEnabled = M.modernNotesVersion === 1 && bookmarkEnabled;
-  var modernNotesOn = false, modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
+  var modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
   var pilotEnabled = M.knowledgePilotVersion === 1 && !archiveLinks;
   var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
   var conceptMap = {};
@@ -422,7 +422,7 @@
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
     var a = activeVerifiedArticle();
-    var rows = modernNotesOn && modernNotesData && a ?
+    var rows = modernNotesData && a ?
       window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, a) : [];
     box.hidden = !rows.length;
     box.innerHTML = rows.length ? '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
@@ -437,29 +437,14 @@
                 esc(source.published) + '</time>）' : '') + '</li>';
           }).join('') + '</ul></div>';
       }).join('') : '';
-    status.textContent = !modernNotesOn ? '' :
-      modernNotesError ? '现代补注暂不可用。关闭后重新开启可重试。' :
-      !modernNotesData ? '正在读取本地现代补注…' :
-      bookmarkPendingNav ? '正在切换篇目…' :
-      rows.length ? '本篇有 ' + rows.length + ' 条现代补注（非原书内容）。' : '本篇没有可用的现代补注。';
+    status.textContent = modernNotesError ? '现代补注暂不可用。' : '';
   }
   function bindModernNotes() {
-    var toggle = $('modern-notes-toggle');
-    if (!modernNotesEnabled || !toggle) return;
-    toggle.hidden = false;
-    toggle.setAttribute('aria-pressed', 'false');
-    toggle.onclick = function () {
-      modernNotesOn = !modernNotesOn;
-      toggle.setAttribute('aria-pressed', String(modernNotesOn));
-      modernNotesError = false;
+    if (!modernNotesEnabled) return;
+    ensureModernNotes().then(renderModernNotes).catch(function () {
+      modernNotesError = true;
       renderModernNotes();
-      if (modernNotesOn && !modernNotesData) {
-        ensureModernNotes().then(renderModernNotes).catch(function () {
-          modernNotesError = true;
-          renderModernNotes();
-        });
-      }
-    };
+    });
   }
 
   function ensurePilot() {
