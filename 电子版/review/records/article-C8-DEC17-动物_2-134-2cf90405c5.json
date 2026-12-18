@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-134-2cf90405c5",
+  "kind": "article_transcription",
+  "article_id": "动物_2:134",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "2cf90405c5df2f1c8a6a01e3f466d956aabb14b08094be8257a1482781f9e92f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:44:16.936171+00:00",
+  "method": "Independent complete original scan-to-source rereview of benign content.\ntitle_author: Original title and signature matched.\nbody: Full benign source wording and punctuation compared.\nformulas_tables: Any printed numbers/formulas preserved.\nfigures_captions: All existing original illustrations and labels compared.\nomissions_duplicates: Original text transitions matched with no lost or duplicated blocks.\narticle_boundaries: Source start and signed end matched.",
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "也常用牙来插入地面",
+      "after": "也常用牙来扦入地面",
+      "why": "The native enlarged PDF238 line prints 扌 and 千 as 扦, not 插."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Original PDF 238: original safe article prose, figures and contextual boundaries checked."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Original PDF 239: original safe article prose, figures and contextual boundaries checked."
+    }
+  ],
+  "images": []
+}
