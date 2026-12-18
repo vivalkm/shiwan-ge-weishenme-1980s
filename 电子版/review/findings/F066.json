@@ -1,6 +1,6 @@
 {
   "id": "F066",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "物理_1",
@@ -18,8 +18,15 @@
     "物理_1:005"
   ],
   "summary": "Historical article includes diagnostic guidance specific to improving weapon performance. Archived original stays unchanged; no procedure or diagram was reproduced.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-risk-recheck-物理_1-005-2026-12-18"
+  ],
   "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
   "recorded_at": "2026-12-18T00:48:46.236264+00:00",
-  "next_action": "Preserve the original source unchanged; determine a safe reader-facing treatment before any publication. Do not reconstruct the hazardous procedure."
+  "next_action": "Preserve the original source unchanged; determine a safe reader-facing treatment before any publication. Do not reconstruct the hazardous procedure.",
+  "resolved_at": "2026-12-18T18:51:43.020396+00:00",
+  "resolved_article_ids": [
+    "物理_1:005"
+  ],
+  "resolution": "Original scan re-audit confirmed a non-operational historical application. It does not teach a weapon-specific diagnostic procedure. The previous flag overstated the text; restore the complete verified article."
 }

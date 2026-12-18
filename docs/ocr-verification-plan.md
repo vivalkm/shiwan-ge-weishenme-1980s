@@ -88,7 +88,12 @@ Default to an accurate digital edition, not a silently modernized one. Preserve
 scan-checked historical wording, context, and illustrations when they can be
 shown responsibly. Outdated terminology or a superseded explanation alone is
 not a reason to omit an article. Record transcription fidelity separately from
-whether advice is safe, current, or suitable for display.
+whether advice is safe, current, or suitable for display. Discomfort,
+controversy, or the mere mention of a sensitive subject is not a reason to
+change the transcription or withhold an article. Ask what the passage
+actually says and whether it enables harm, not how readers might feel
+about the subject. Keep historical examples that name an application
+without teaching a harmful method.
 
 - **Make the issue visible at the point of reading.** Keep the article in its
   normal contents and reader route. Place a conspicuous, always-visible

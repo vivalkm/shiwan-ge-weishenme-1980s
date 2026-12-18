@@ -207,6 +207,32 @@ not lost in reader, search or print. Documentation only; no reader rebuild.
   unchanged. Latest private build: `电子版/.work/verified-reader-safe-math/index.html`
   and `review-index.html` alongside it.
 
+## Risk-flag recheck (2026-12-18)
+
+Frozen starting cohort: all 286 currently excluded entries from `b24ed68f`.
+The [per-article review queue](migration/risk-flag-recheck-2026-12-18.csv)
+records evidence quality, not an automated editorial decision: 13 flags
+cite a review record; 68 more have a page or passage anchor detected in
+review notes; 205 have no risk-specific anchor detected on the first
+structured metadata pass. A cited record can be only a mapping or title
+check. The counts are not proof that a flag is valid or invalid. Mark an
+entry cleared only after a safe, complete source comparison; preserve
+original wording and surrounding context. Do not judge the topic by
+discomfort or substitute an old label for the actual evidence.
+
+- First source-verified correction: Physics I 005 《时间能放大吗？》 (周扃,
+  PDF 26–28 / printed 12–14). The historical example describes where
+  high-speed photography was used, not a weapon-specific test, adjustment,
+  or how-to process. F066 overstated the scope and is resolved. Restored the
+  full original article, gymnast filmstrip, missing text and paragraph break,
+  and removed a fragment from the next independent heading. No warning was
+  added to the general physics explanation.
+- Latest offline reader: `电子版/.work/verified-reader-risk-recheck/index.html`;
+  the review index tracks newly restored full articles against the earlier
+  cohort. Next: inspect the remaining unsupported flags in independent batches,
+  prioritizing full safe source units and distinguishing OCR defects, outdated
+  descriptions, and actual actionable content. No bulk flag removal.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification

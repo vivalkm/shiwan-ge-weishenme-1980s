@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-recheck-物理_1-005-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "物理_1:005",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "479e5076dcee398f22ad5a479aaa8a011ba64859deec27b5ad80105d8a3fcd65",
+  "result": "verified",
+  "reviewer": "Independent original scan recheck with dot integration",
+  "reviewed_at": "2026-12-18T18:51:43.020396+00:00",
+  "method": "Full visual comparison of PDF 26–28. Historical research example names an application of high-speed photography but supplies no weapon-specific test, settings, adjustment, or diagnostic procedure.",
+  "pdf_pages": [
+    26,
+    27,
+    28
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "Missing printed factor and paragraph split",
+      "after": "10倍。; restored paragraph break and one missing 的",
+      "why": "Original text differs from OCR."
+    },
+    {
+      "target": "p007",
+      "before": "高速粒子运动过程",
+      "after": "高速粒子的运动过程",
+      "why": "Missing 的 in OCR."
+    },
+    {
+      "target": "figure / article boundary",
+      "before": "Missing gymnast filmstrip; partial next heading attached",
+      "after": "Complete original filmstrip; remove neighboring title fragment",
+      "why": "Restored the source article boundaries and art."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Original folio and complete text boundaries checked; independent source comparison."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Original folio and complete text boundaries checked; independent source comparison."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Original folio and complete text boundaries checked; independent source comparison."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/physics005-folio13.png",
+      "sha256": "dd22040161bc124bbcdf681ba0a0a26cbf3376ac3183bf9f93e26bc767efeebe",
+      "pdf_pages": [
+        27
+      ]
+    }
+  ]
+}
