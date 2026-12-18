@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-105-a282a66c7c",
+  "kind": "article_transcription",
+  "article_id": "物理_2:105",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "a282a66c7c46f4206ff063cc76eeba24dd3a06bc8c25ec19d93d1fb5f615fe94",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:41:43.566003+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈嘉榴.\nbody: Complete original historical explanation of analogue broadcasting checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered both original panel baselines without touching source prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    187,
+    188,
+    189
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fig01-pdf0188",
+      "before": "assets/restored/物理_2/105-fig01-pdf0188.png",
+      "after": "assets/restored/物理_2/105-fig01-pdf0188-full.png",
+      "why": "Original complete figure PDF 188, normalized box (0.095, 0.625, 0.596, 0.855)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF 187 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Original PDF 188 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF 189 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

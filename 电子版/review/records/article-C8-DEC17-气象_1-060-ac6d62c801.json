@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-060-ac6d62c801",
+  "kind": "article_transcription",
+  "article_id": "气象_1:060",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "ac6d62c80121635dfedeb1f463084e3976304958adc9913f7528ee4570c57d3f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:41:33.361817+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 蒋德隆.\nbody: Complete original explanatory weather prose checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete paving and excluded bordering text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    137,
+    138
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-condensation-on-stone-floor",
+      "before": "assets/restored/气象_1/060-condensation-on-stone-floor.png",
+      "after": "assets/restored/气象_1/060-condensation-on-stone-floor-full.png",
+      "why": "Original complete figure PDF 137, normalized box (0.101, 0.639, 0.526, 0.898)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original PDF 137 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original PDF 138 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

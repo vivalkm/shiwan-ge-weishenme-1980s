@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-057-dc72d0ddac",
+  "kind": "article_transcription",
+  "article_id": "气象_1:057",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "dc72d0ddace30908329cbace99273f75c1699f9b674936ff4666c564d3b77fd9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:41:26.860521+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 蒋德隆.\nbody: Complete weather prose checked; restore a missing printed paragraph break without changing characters.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete rain images and the original thunderstorm visual order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    133,
+    134
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rainfall-landscape",
+      "before": "assets/restored/气象_1/057-rainfall-landscape.png",
+      "after": "assets/restored/气象_1/057-rainfall-landscape-full.png",
+      "why": "Original complete figure PDF 133, normalized box (0.09, 0.246, 0.433, 0.435)."
+    },
+    {
+      "target": "fig-thunderstorm-and-large-drops",
+      "before": "assets/restored/气象_1/057-thunderstorm-and-large-drops.png",
+      "after": "assets/restored/气象_1/057-thunderstorm-and-large-drops-full.png",
+      "why": "Original complete figure PDF 133, normalized box (0.544, 0.669, 0.808, 0.894)."
+    },
+    {
+      "target": "p001",
+      "before": "不同性质的雨云所下的雨，雨点子的大小是不同的。决定雨点子大小的因素，主要是由空气中水汽含量的多少和云中垂直运动是否强烈决定的。水汽含量越多，垂直运动越强，那么雨点子就越大。",
+      "after": "不同性质的雨云所下的雨，雨点子的大小是不同的。\n\n决定雨点子大小的因素，主要是由空气中水汽含量的多少和云中垂直运动是否强烈决定的。水汽含量越多，垂直运动越强，那么雨点子就越大。",
+      "why": "Original PDF133 starts an indented new paragraph; wording preserved."
+    },
+    {
+      "target": "fig-thunderstorm-and-large-drops",
+      "before": "position 3",
+      "after": "after p002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Original PDF 133 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Original PDF 134 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r32`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r33`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -354,6 +354,13 @@ Animals I 020's terminal mark after 证据 is worn; leave the existing punctuati
 and note this narrow ambiguity rather than guessing. Other aspects of 020
 match. Adjacent unsafe handling material was not freshly verified. The frozen r31
 source passed all 19 local regression tests before this next integration.
+
+Next exact scan updates: Meteorology I 057 restores the original paragraph
+break, and 057/059/060 use complete weather illustrations. Physics II
+102/103/105 retain their original explanatory wording with full original
+conceptual art. The historical powered-enclosure discussion in 104 was not
+reopened. Previously restored Physics I 001–003 already have legacy
+illustration overlays, so no duplicate blocks were added.
 
 ## Offline release preflight
 
