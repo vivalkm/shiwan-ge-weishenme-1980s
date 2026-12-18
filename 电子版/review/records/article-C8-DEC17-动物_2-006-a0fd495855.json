@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-006-a0fd495855",
+  "kind": "article_transcription",
+  "article_id": "动物_2:006",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "a0fd4958551e53469d1802206ca2814f594e952130258192ff214872a50ee33e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:27:47.034145+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Complete benign mosquito natural-history prose and signature compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both complete original figures preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    24,
+    25,
+    26
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "子孓",
+      "after": "孑孓",
+      "why": "PDF25 compares the visible 孑 glyph directly with adjacent 蚊子; all five occurrences are 孑孓."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Original PDF 24 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Original PDF 25 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Original PDF 26 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
