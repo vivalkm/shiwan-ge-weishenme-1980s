@@ -209,13 +209,35 @@
         (state.kids ? '' : '<div class="src">来源：' + esc(host) + '</div>') + '</div>';
     }).join('');
   }
+  function progressEditorialNote(a) {
+    var note = a && a.editorialModernNote;
+    return note && note.placement === 'progress' ? note : null;
+  }
+  function editorialProgressHtml(note) {
+    function sources(role, title) {
+      var links = note.sources.filter(function (s) { return s.role === role; }).map(function (s) {
+        return '<li><a class="modern-note-source" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' +
+          esc(s.label) + '</a></li>';
+      }).join('');
+      return links ? '<div class="src">' + title + '</div><ul>' + links + '</ul>' : '';
+    }
+    return '<div class="progress-item own editorial-progress-note"><div class="src">非原书内容</div>' +
+      '<p class="ptext modern-note-text">' + esc(note.text) + '</p>' +
+      sources('science', '科学来源') + sources('safety', '观测安全参考') + '</div>';
+  }
   function progressHtml(a, v) {
-    var items = (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean);
-    var sub = C.subjects[(CAT[v] || {}).subject];
-    var own = (a.notes || []).length;
+    var editorial = progressEditorialNote(a);
+    var items = state.notes ? (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean) : [];
+    var sub = state.notes && C.subjects[(CAT[v] || {}).subject];
+    var own = state.notes ? (a.notes || []).length : 0;
     var total = own + items.length + ((sub && !state.kids) ? 1 : 0);
     var html = '<div class="progress-card"><div class="note-head"><span>当代科学进展 · 按主题补注</span>' +
-      '<button class="prog-toggle" id="prog-toggle">' + (progressOpen ? '收起' : '展开 ' + total + ' 条补注') + '</button></div>';
+      (editorial && !total ? '' : '<button class="prog-toggle" id="prog-toggle">' +
+        (progressOpen ? '收起' : '展开 ' + total + ' 条补注') + '</button>') + '</div>';
+    if (editorial) {
+      html += editorialProgressHtml(editorial);
+      if (!total) return html + '</div>';
+    }
     if (!progressOpen) {
       var c = items[0], n = own ? a.notes[0] : (c && c.note);
       html += '<div class="progress-intro">本书成书于 1980 年代，此处按本篇主题补入此后确立的科学进展。</div>' +
@@ -374,7 +396,8 @@
     var i = M.builtIds.indexOf(v), nb = M.builtIds.length;
     $('btn-prev').disabled = $('btn-prev2').disabled = (state.n <= 1 && i <= 0);
     $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
-    $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
+    $('notes').innerHTML = state.notes ? notesHtml(data, a) :
+      (progressEditorialNote(a) ? progressHtml(a, v) : '');
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
@@ -433,7 +456,7 @@
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
     var a = activeVerifiedArticle();
-    var note = a && a.editorialModernNote;
+    var note = a && !progressEditorialNote(a) && a.editorialModernNote;
     var anchor = note ? $('content') : status;
     if (anchor && box.parentNode && anchor.parentNode === box.parentNode && box.nextElementSibling !== anchor) {
       anchor.parentNode.insertBefore(box, anchor);

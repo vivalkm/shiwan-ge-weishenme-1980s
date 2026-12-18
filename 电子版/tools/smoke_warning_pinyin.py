@@ -41,30 +41,45 @@ PROBE = r'''
  function warningSurfaces(a) {
     const top=$('modern-notes').querySelector('.modern-note-safety');
     const inline=[...$('content').querySelectorAll('.modern-note-safety')];
-    return {top,inline,warns:[top,...inline],blocks:a.blocks.filter(b=>b.notice)};
+    return {top,inline,warns:top?[top,...inline]:inline,blocks:a.blocks.filter(b=>b.notice)};
  }
- function hrefs() {
-    return [...$('modern-notes').querySelectorAll('.modern-note-source')].map(x=>[x.href,x.getAttribute('rel'),x.getAttribute('target')]);
+ function hrefs(moved) {
+    const area = moved ? $('notes').querySelector('.editorial-progress-note') : $('modern-notes');
+    return [...area.querySelectorAll('.modern-note-source')].map(x=>[x.href,x.getAttribute('rel'),x.getAttribute('target')]);
  }
- async function test(aid,status) {
+ async function test(aid,status,moved=false) {
     const vol='《十万个为什么》'+aid.split(':')[0];
-    location.hash='v='+encodeURIComponent(vol)+'&id='+encodeURIComponent(aid)+'&py=1';
+    location.hash='v='+encodeURIComponent(vol)+'&id='+encodeURIComponent(aid)+'&py=1'+(moved?'&notes=0':'&notes=1');
     const a=await until(()=>{
       const row=window.SWHY_VOL?.[vol]?.articles.find(v=>v.sourceId===aid);
       if(!row || $('article-title').textContent!==row.title || !row.editorialModernNote)return null;
-      if(!$('modern-notes').querySelector('.modern-note-safety'))return null;
+      if(moved ? !$('notes').querySelector('.editorial-progress-note') :
+                   !$('modern-notes').querySelector('.modern-note-safety'))return null;
       return row;
     });
     check(aid+' registry',a.verification.status===status);
     let s=warningSurfaces(a);
-    const warningTexts=[a.editorialModernNote.warning,...s.blocks.map(b=>b.notice)];
-    const warnPys=[a.editorialModernNote.warningPy,...s.blocks.map(b=>b.noticePy)];
-    const links=hrefs();
-    check(aid+' both warning registries rendered',s.inline.length>0 && s.warns.length===warningTexts.length && links.length>0);
+    const warningTexts=[...(moved?[]:[a.editorialModernNote.warning]),...s.blocks.map(b=>b.notice)];
+    const warnPys=[...(moved?[]:[a.editorialModernNote.warningPy]),...s.blocks.map(b=>b.noticePy)];
+    const links=hrefs(moved);
+    check(aid+' warning surfaces rendered',s.inline.length>0 && s.warns.length===warningTexts.length && links.length>0);
+    if(moved) {
+      const footer=$('notes').querySelector('.editorial-progress-note');
+      check(aid+' modern explanation shown once at bottom with notes disabled',
+        a.editorialModernNote.placement==='progress' && !s.top && $('modern-notes').hidden &&
+        footer.closest('.progress-card').querySelector('.note-head').textContent.includes('当代科学进展 · 按主题补注') &&
+        footer.querySelector('.modern-note-text').textContent===a.editorialModernNote.text &&
+        !footer.textContent.includes(a.editorialModernNote.warning));
+      check(aid+' NASA science and AAS safety sources remain accessible',
+        eq(links.map(x=>x[0]),['https://science.nasa.gov/sun/sunspots/',
+          'https://eclipse.aas.org/eye-safety','https://eclipse.aas.org/eye-safety/projection']) &&
+        links.every(x=>x[1]==='noopener noreferrer' && x[2]==='_blank'));
+    }
     check(aid+' warning pinyin aligned in data',warnPys.every((py,i)=>py.split(' ').length===warningTexts[i].match(/[\u4e00-\u9fff]/g).length));
     check(aid+' warning and heading ruby on',s.warns.every((w,i)=>rubyOK(w.querySelector('p')) &&
       rubyOK(w.querySelector('h3,strong')) && base(w.querySelector('p'))===warningTexts[i]));
-    check(aid+' existing accessibility and yellow emphasis',s.top.getAttribute('aria-label')==='安全提示' &&
+    check(aid+' existing accessibility and yellow emphasis',
+      (moved ? !s.top : s.top.getAttribute('aria-label')==='安全提示') &&
       s.warns.every(w=>w.getAttribute('role')==='note' && getComputedStyle(w).backgroundColor==='rgb(255, 244, 214)'));
     check(aid+' original adjacent quotes intact',s.blocks.every((b,i)=>{
       const next=s.inline[i].nextElementSibling;
@@ -77,15 +92,16 @@ PROBE = r'''
     $('btn-pinyin').click();
     s=warningSurfaces(a);
     check(aid+' heading and body plain when off',s.warns.every((w,i)=>!w.querySelector('ruby,rt') &&
-      w.querySelector('p').textContent===warningTexts[i] && w.querySelector('h3,strong').textContent===(i===0?'安全提示':'安全提示 · 非原书内容')));
-    check(aid+' source links unchanged when off',eq(links,hrefs()));
+      w.querySelector('p').textContent===warningTexts[i] && w.querySelector('h3,strong').textContent===(!moved && i===0?'安全提示':'安全提示 · 非原书内容')));
+    check(aid+' source links unchanged when off',eq(links,hrefs(moved)));
     $('btn-pinyin').click();
     s=warningSurfaces(a);
     check(aid+' ruby restored when toggled back on',s.warns.every(w=>rubyOK(w.querySelector('p'))));
   }
   try {
     await test('地学_1:061','verified');
-    await test('天文_1:056','editorial_excerpt');
+    await test('天文_1:062','editorial_excerpt');
+    await test('天文_1:056','editorial_excerpt',true);
     log.dataset.result='pass';
   } catch(e) {
     log.dataset.result='fail';

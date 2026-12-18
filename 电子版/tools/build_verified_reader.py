@@ -198,7 +198,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         context_notes,context_report=read_context_notes(g,d)
         excerpts={}; excerpt_report=None
         if editorial_excerpt is True or (editorial_excerpt is None and PREFIX+'knowledge/editorial-excerpts.json' in g.objects):
-            from verified_editorial_excerpt import read_excerpt
+            from verified_editorial_excerpt import PROFILES as excerpt_profiles, read_excerpt
             excerpts,excerpt_report=read_excerpt(g,d)
         require(set(excerpts) <= excluded, 'Edited entries cannot replace a verified original')
         visible=allowed | set(excerpts)
@@ -298,6 +298,12 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                         'verification':{'status':'editorial_excerpt'},
                         'editorialModernNote':{'warning':e['warning'],'warningPy':warning_pinyins(e['warning']),
                                                'text':e['modernNote'],'sources':e['sources']}}
+                if e.get('modernNotePlacement') == 'progress':
+                    note = rowout['editorialModernNote']
+                    science = excerpt_profiles[aid][-1]
+                    note['placement'] = 'progress'
+                    note['sources'] = [dict(s, role='science' if s['url'] == science else 'safety')
+                                       for s in note['sources']]
                 by_id[aid]=rowout
                 vdata[vid]['articles'].append(rowout)
                 search.append([stem,p,rowout['title'],original,n,aid,historical])

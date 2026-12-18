@@ -34,9 +34,14 @@ def read_excerpt(frozen, db):
                    'registry_sha256':sha(raw),'archive_bodies_included':0}
 
 def validate_entry(frozen,db,entry):
-    shape(entry, 'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources', 'editorial excerpt')
+    placement = 'modernNotePlacement' in entry
+    shape(entry, 'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources'
+          + (' modernNotePlacement' if placement else ''), 'editorial excerpt')
     aid = entry['articleId']
     require(isinstance(aid,str) and aid in PROFILES,'Unknown editorial excerpt identity')
+    if placement:
+        require(aid == '天文_1:056' and entry['modernNotePlacement'] == 'progress',
+                'Unsupported editorial note placement')
     expected_pdf,expected_print,record_path,expected_context,science = PROFILES[aid]
     require(entry['pdfPages'] == expected_pdf and entry['printedPages'] == expected_print,
             'Unexpected editorial excerpt pages')

@@ -739,6 +739,34 @@ test('an edited reading uses a regular route and displays a distinct safety note
 });
 
 
+test('a footer-placed editorial note stays visible at notes=0 and leaves inline warning intact',async()=>{
+ const f=modernFixture({modernVersion:undefined});
+ const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
+ x.verification.status='editorial_excerpt';
+ x.blocks=[{kind:'historical',notice:'注意',noticePy:'zhù yì'}];
+ x.editorialModernNote={placement:'progress',warning:'No duplicated top warning',
+   text:'Modern explanation unchanged & plain.',
+   sources:[{url:'https://science.nasa.gov/sun/sunspots/',label:'NASA science',role:'science'},
+            {url:'https://eclipse.aas.org/eye-safety',label:'AAS eye safety',role:'safety'}]};
+ const a=await setup(H(C,id('化学_1:136')+'&notes=0&py=1'),[],f);
+ assert.equal(a.modern.section.hidden,true);
+ assert.doesNotMatch(a.modern.section.innerHTML,/No duplicated top warning|Modern explanation/);
+ assert.match(a.notes,/当代科学进展 · 按主题补注/);
+ assert.match(a.notes,/Modern explanation unchanged &amp; plain/);
+ assert.match(a.notes,/科学来源[^]*science.nasa.gov[^]*观测安全参考[^]*eclipse.aas.org/);
+ assert.doesNotMatch(a.notes,/展开 0 条|No duplicated top warning/);
+ assert.match(a.original,/<ruby>注<rt>zhù<\/rt><\/ruby>/);
+ await a.button('btn-pinyin');
+ assert.match(a.original,/<p>注意<\/p>/);
+ assert.match(a.notes,/Modern explanation unchanged/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/<p>注意<\/p>/);
+ await a.button('btn-notes');
+ assert.match(a.notes,/Modern explanation unchanged/);
+ await a.hash(H(C,id('化学_1:001')+'&notes=0'));
+ assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
+});
+
 function pinyinFixture(options={}) {
  const f=bookmarkFixture(options);
  const a=f.data[A].articles[0];

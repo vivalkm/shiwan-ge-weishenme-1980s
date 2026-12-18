@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Sunspots reader presentation
+
+For 天文_1:056, the original text and inline safety callouts are unchanged.
+The separate modern science explanation and sources now appear below the
+article in 当代科学进展 · 按主题补注, even when legacy notes are turned off.
+The duplicate top callout is hidden only for this article.
+
 ## Scan continuation: capsule return and breathing
 
 - Restored verified standalone 物理_1:129 and 医学_1:137, including their signed
