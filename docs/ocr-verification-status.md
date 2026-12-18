@@ -511,6 +511,19 @@ Animals II 124 restores the printed 的 and complete uncaptained hippo illustrat
 
 Animals II 131, 135 and 141 now retain four source-exact punctuation, phrase and character differences. The elephant illustration on PDF 240 has its complete tusks and neighboring water restored without nearby printed text. All original signatures, stable IDs and other art are unchanged.
 
+### C8 safe-audit stopping point
+
+2026-12-17, 22:00 PT: Reconciled the 117 older exceptions by volume:
+Chemistry I 60, Chemistry II 49, Earth Science I 4, Astronomy I 4.
+The current evidence does not clear any of these for full verification;
+their records are partial or have documented exclusions. No archived
+bodies were reopened for this reconciliation. The 173 editorial holds
+and one omitted historical passage remain excluded as before. The
+current scan audit stops at 1,611 verified of 1,902, not at full-book
+verification. The separate next app step is to integrate the tested
+verified-only build and stable links into the tracked reader without
+replacing the existing generated files or publishing.
+
 ## Offline release preflight
 
 The C7 source and supporting verification records are checkpointed separately
