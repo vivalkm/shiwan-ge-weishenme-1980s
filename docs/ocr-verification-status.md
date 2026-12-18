@@ -112,7 +112,13 @@ and the existing full-article gate was not broadened.
   New builds do not create either standalone HTML companion. The reader
   contains 1,613 readable entries (1,611 fully verified plus these two);
   289 archive-only entries remain. Latest local entry point:
-  `电子版/.work/verified-reader-integrated/index.html`.
+  `电子版/.work/verified-reader-integrated-safety/index.html`.
+
+- Safety annotations should identify the historical method without teaching it
+  and explain the mechanism of injury. The sunspots note distinguishes a dim
+  image from sufficient filtration and explains that the eye focuses radiation
+  onto the retina. The eclipse note explains optical concentration and why a
+  partially covered Sun still poses a risk. Sources remain adjacent.
 
 ## Product handoff: verified content feeds the existing webapp
 

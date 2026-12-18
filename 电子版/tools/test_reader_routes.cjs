@@ -653,20 +653,19 @@ function modernFixture(options={}) {
   notes:[note('split-other','化学_1:136','Split second'),note('motion','物理_1:121','Physics opening')]};
  return Object.assign(f,options);
 }
-test('modern notes default off, even when a preloaded registry or markerless legacy route exists',async()=>{
+test('modern notes show automatically only with a compatible reader and registry',async()=>{
  for(const [verified,modernVersion] of [[true,undefined],[false,1],[true,2]]){
   const a=await setup(H(C,id('化学_1:136')),[],modernFixture({verified,modernVersion}));
   assert.equal(a.modern.toggle.hidden,true);assert.equal(a.modern.section.hidden,true);
   assert.ok(!a.loads.some(x=>x.includes('modern-notes.js')));
  }
  const a=await setup(H(C,id('化学_1:136')),[],modernFixture());
- assert.equal(a.modern.toggle.hidden,false);assert.equal(a.modern.section.hidden,true);
- assert.equal(a.modern.toggle['aria-pressed'],'false');assert.ok(!a.loads.some(x=>x.includes('modern-notes.js')));
+ assert.equal(a.modern.toggle.hidden,true);assert.equal(a.modern.section.hidden,false);
+ assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
 });
-test('modern notes opt in lazily, separate original and print, native citations and review/publication dates',async()=>{
+test('automatic notes stay separate from original and print, with citations and dates',async()=>{
  const a=await setup(H(C,id('化学_1:136')),[],modernFixture()), before=a.original, originalNotes=a.notes, originalHash=a.hashValue;
- await a.button('modern-notes-toggle');
- assert.equal(a.modern.toggle['aria-pressed'],'true');assert.equal(a.modern.section.hidden,false);
+ assert.equal(a.modern.section.hidden,false);
  assert.match(a.modern.section.innerHTML,/现代补注 · 非原书内容/);
  assert.match(a.modern.section.innerHTML,/<h3>现代补注小标题<\/h3>/);
  assert.match(a.modern.section.innerHTML,/time datetime="2026-12-17"/);
@@ -679,17 +678,17 @@ test('modern notes opt in lazily, separate original and print, native citations 
  await a.button('btn-print');
  assert.match(a.printHtml,/Synthetic harmless fixture/);
  assert.doesNotMatch(a.printHtml,/Sourced fixture|参考来源|现代补注/);
- await a.button('modern-notes-toggle');assert.equal(a.modern.section.hidden,true);
+ await a.hash(H(C,id('化学_1:001')));assert.equal(a.modern.section.hidden,true);
  assert.doesNotMatch(a.modern.section.innerHTML,/https/);
- await a.button('modern-notes-toggle');
+ await a.hash(H(C,id('化学_1:136')));
  assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
 });
 test('modern notes follow exact approved IDs only, unavailable/unknown fallback stays free of additions',async()=>{
  const a=await setup(H(C,id('化学_1:136')),[],modernFixture());
- await a.button('modern-notes-toggle');assert.equal(a.modern.section.hidden,false);
+ assert.equal(a.modern.section.hidden,false);
  for(const query of [id('化学_1:001'),id('化学_1:099'),id('化学_1:999')+'&n=2','p=777','id=%FF&n=2']){
   await a.hash(H(C,query));assert.equal(a.modern.section.hidden,true,query);
-  assert.equal(a.modern.toggle['aria-pressed'],'true');assert.match(a.modern.status,/本篇没有可用/);
+  assert.equal(a.modern.status,'');
  }
  await a.hash(H(P,id('物理_1:121')));assert.equal(a.modern.section.hidden,false);
  assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
@@ -697,7 +696,6 @@ test('modern notes follow exact approved IDs only, unavailable/unknown fallback 
 test('modern notes are not searchable or coupled to bookmark or topic controls',async()=>{
  const f=modernFixture();f.pilotVersion=1;
  const a=await setup(H(C,id('化学_1:136')),[],f);
- await a.button('modern-notes-toggle');
  assert.ok(!a.loads.some(x=>x.includes('reader-knowledge')||x.includes('knowledge-pilot')||x.includes('reader-bookmarks')));
  assert.equal(a.pilot.panel.hidden,true);assert.equal(a.bookmarks.storageReads,0);
  assert.doesNotMatch(await a.locateResult('Sourced fixture'),/Sourced fixture/);
@@ -707,19 +705,31 @@ test('modern notes cannot survive stale title or load failure, original reader s
  const stale=modernFixture();stale.modernData.notes[0].articleTitle='Stale exact ID/title pair';
  for(const fixture of [stale,modernFixture({noModernHelper:true}),modernFixture({modernData:undefined})]){
   const a=await setup(H(C,id('化学_1:136')),[],fixture);
-  await a.button('modern-notes-toggle');
-  assert.equal(a.modern.section.hidden,true);assert.match(a.modern.status,/没有可用|暂不可用/);
+   assert.equal(a.modern.section.hidden,true);assert.match(a.modern.status,/^(?:|现代补注暂不可用。)$/);
   assert.match(a.original,/Synthetic harmless fixture/);
  }
 });
-test('closing during lazy load does not leak modern text; late result is checked on the current article',async()=>{
+test('late automatic note load follows the current article',async()=>{
  const a=await setup(H(C,id('化学_1:136')),['data/modern-notes.js'],modernFixture());
- await a.button('modern-notes-toggle');assert.match(a.modern.status,/正在读取/);
- await a.button('modern-notes-toggle');await a.hash(H(C,id('化学_1:001')));
+ assert.equal(a.modern.section.hidden,true);
+ await a.hash(H(C,id('化学_1:001')));
  a.release('data/modern-notes.js');await idle();assert.equal(a.modern.section.hidden,true);
- assert.equal(a.modern.status,'');
- await a.button('modern-notes-toggle');assert.equal(a.modern.section.hidden,true);
  await a.hash(H(C,id('化学_1:136')));assert.equal(a.modern.section.hidden,false);
+});
+test('an edited reading uses a regular route and displays a distinct safety note',async()=>{
+ const f=modernFixture();
+ const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
+ x.verification.status='editorial_excerpt';
+ x.editorialModernNote={warning:'Safety fixture & context',text:'Modern science fixture',
+  sources:[{url:'https://science.nasa.gov/test-page',label:'Primary source'}]};
+ const a=await setup(H(C,id('化学_1:136')),[],f);
+ assert.match(a.original,/Synthetic harmless fixture/);
+ assert.doesNotMatch(a.original,/Safety fixture/);
+ assert.equal(a.modern.section.hidden,false);
+ assert.match(a.modern.section.innerHTML,/class="modern-note-safety"/);
+ assert.match(a.modern.section.innerHTML,/Safety fixture &amp; context/);
+ await a.hash(H(C,id('化学_1:001')));
+ assert.doesNotMatch(a.modern.section.innerHTML,/Safety fixture/);
 });
 
 
