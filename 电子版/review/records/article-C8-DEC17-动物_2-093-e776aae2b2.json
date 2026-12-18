@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-093-e776aae2b2",
+  "kind": "article_transcription",
+  "article_id": "动物_2:093",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "e776aae2b25bffddd7086af19b64a09aca7710eda7eddf4fa494695f4cbd98ef",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:39:20.181559+00:00",
+  "method": "Independent full benign native scan-to-text and original-art comparison.\ntitle_author: Title and signed author checked against original.\nbody: Complete benign wording, punctuation and printed readings compared.\nformulas_tables: Original scanned table/formula content checked where present.\nfigures_captions: Original figure placement, labels and captions checked.\nomissions_duplicates: Source sequence checked for gaps and repetitions.\narticle_boundaries: Both original article boundaries checked.",
+  "pdf_pages": [
+    164,
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "狼、獴、狮",
+      "after": "狼、獴〔měng〕、狮",
+      "why": "Original on PDF165 prints the bracketed reading after 獴."
+    },
+    {
+      "target": "p005",
+      "before": "鹿、麂、獐、麋、麝以及",
+      "after": "鹿、麂、獐〔zhāng〕、麋〔mí〕、麝〔shè〕以及",
+      "why": "PDF166 prints the three bracketed glosses."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Native original PDF 164: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Native original PDF 165: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Native original PDF 166: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}
