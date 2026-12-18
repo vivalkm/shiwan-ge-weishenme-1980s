@@ -154,6 +154,21 @@ author field blank and verify the complete text and art; never infer a credit.
   Chemistry I 036/110 and Chemistry II 049; benign titles alone do not
   show the entire article is safe or scan-verified.
 
+## Historical context and eye safety (2026-12-18)
+
+Lincoln found that removing the wording made remaining references easy to
+read as endorsement. The normal reader now shows the original 056 passages on
+PDF 129 and 130 rather than silently omitting them. It keeps the original
+illustrations for 056 and 062 alongside passages with clear, separately labeled
+warnings where needed. The callouts precede the historical wording or drawing,
+also in the app’s print output; those quoted paragraphs are not used as
+standalone search snippets. The modern note distinguishes apparent dimness from
+eye protection, clarifies that any visible bright face is unsafe to view
+without proper protection, and explains why optical instruments magnify the
+hazard. The historical text is not the instruction. No archived article blob
+was added to the verified corpus. Current local reader:
+`电子版/.work/verified-reader-solar-context/index.html`.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification

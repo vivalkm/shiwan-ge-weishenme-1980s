@@ -720,10 +720,16 @@ test('an edited reading uses a regular route and displays a distinct safety note
  const f=modernFixture();
  const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
  x.verification.status='editorial_excerpt';
+ x.blocks=[{kind:'historical',notice:'Do not imitate this archival reference.'}];
  x.editorialModernNote={warning:'Safety fixture & context',text:'Modern science fixture',
   sources:[{url:'https://science.nasa.gov/test-page',label:'Primary source'}]};
  const a=await setup(H(C,id('化学_1:136')),[],f);
  assert.match(a.original,/Synthetic harmless fixture/);
+ assert.ok(a.original.indexOf('Do not imitate') >= 0);
+ assert.ok(a.original.indexOf('Do not imitate') < a.original.indexOf('Synthetic harmless fixture'));
+ await a.button('btn-print');
+ assert.ok(a.printHtml.indexOf('Do not imitate') >= 0);
+ assert.ok(a.printHtml.indexOf('Do not imitate') < a.printHtml.indexOf('Synthetic harmless fixture'));
  assert.doesNotMatch(a.original,/Safety fixture/);
  assert.equal(a.modern.section.hidden,false);
  assert.match(a.modern.section.innerHTML,/class="modern-note-safety"/);

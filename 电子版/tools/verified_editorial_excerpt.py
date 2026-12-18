@@ -6,12 +6,13 @@ from verified_knowledge_pilot import no_duplicate_keys, safe_text, shape
 REGISTRY = PREFIX + 'knowledge/editorial-excerpts.json'
 PROFILES = {
     '天文_1:056': ([129,130,131],[115,116,117],
-        'article-C6-B145-天文_1-056-opening-followup.json',[129,130],
+        'article-C6-B145-天文_1-056-opening-followup.json',[129,130,130],
         'https://science.nasa.gov/sun/sunspots/'),
     '天文_1:062': ([146,147,148],[132,133,134],
         'article-C6-B146-天文_1-062-followup.json',[147],
         'https://science.nasa.gov/helio-and-you-studying-eclipses-near-and-far/'),
 }
+ASSETS = {'天文_1:056': {'assets/restored/天文_1/056-printed-sunspot-detail.png', 'assets/restored/天文_1/056-historical-observation-drawing.png', 'assets/restored/天文_1/056-sunspot-pair.png'}, '天文_1:062': {'assets/restored/天文_1/062-sun-sketch.png', 'assets/restored/天文_1/062-historical-observation-drawing.png', 'assets/restored/天文_1/062-prominence-panels.png'}}
 SAFETY = 'https://eclipse.aas.org/eye-safety'
 
 def read_excerpt(frozen, db):
@@ -29,14 +30,14 @@ def read_excerpt(frozen, db):
         require(aid not in pages,'Duplicate editorial excerpt')
         pages[aid] = entry
         reports.append({'article_id':aid})
-    return pages, {'articles':reports,'scope':'editorial excerpts only',
+    return pages, {'articles':reports,'scope':'historical originals with in-context annotations; separate from full verification gate',
                    'registry_sha256':sha(raw),'archive_bodies_included':0}
 
 def validate_entry(frozen,db,entry):
     shape(entry, 'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources', 'editorial excerpt')
     aid = entry['articleId']
     require(isinstance(aid,str) and aid in PROFILES,'Unknown editorial excerpt identity')
-    expected_pdf,expected_print,record_path,expected_omissions,science = PROFILES[aid]
+    expected_pdf,expected_print,record_path,expected_context,science = PROFILES[aid]
     require(entry['pdfPages'] == expected_pdf and entry['printedPages'] == expected_print,
             'Unexpected editorial excerpt pages')
     require(tuple(db.execute('SELECT eligible FROM identity WHERE id=?',(aid,)).fetchone() or ()) == (0,),
@@ -54,17 +55,31 @@ def validate_entry(frozen,db,entry):
         safe_text(entry[key],key,limit)
     require(isinstance(entry['blocks'],list) and 3 <= len(entry['blocks']) <= 24,'Invalid excerpt block count')
     last = 0
-    omissions = []
+    context = []
+    figures = set()
     for block in entry['blocks']:
-        shape(block,'pdfPage kind text','excerpt block')
+        kind = block.get('kind')
+        is_figure = kind in ('figure','historical_figure')
+        is_historical = kind in ('historical','historical_figure')
+        shape(block,'pdfPage kind text'+(' asset assetSha256' if is_figure else '')+
+              (' notice' if is_historical else ''),'excerpt block')
         page = block['pdfPage']
         require(type(page) is int and page in entry['pdfPages'] and page >= last
-                and block['kind'] in ('original','omission'), 'Invalid excerpt block provenance')
+                and kind in ('original','historical','figure','historical_figure'), 'Invalid excerpt block provenance')
         last = page
-        if block['kind'] == 'omission':
-            omissions.append(page)
+        if is_historical:
+            context.append(page)
+            safe_text(block['notice'],'adjacent safety note',400)
+        if is_figure:
+            filename=block['asset']
+            require(isinstance(filename,str) and filename in ASSETS[aid]
+                    and filename not in figures,'Unexpected contextual original illustration')
+            image=frozen.read(PREFIX+filename)
+            require(image.startswith(b'\x89PNG\r\n\x1a\n') and sha(image)==block['assetSha256'],
+                    'Contextual original illustration hash mismatch')
+            figures.add(filename)
         safe_text(block['text'],'excerpt block',700)
-    require(omissions == expected_omissions,'Original omissions must be visible in the pilot')
+    require(context == expected_context and figures == ASSETS[aid], 'Historical passages or figures require adjacent context')
     citations = {SAFETY,science}
     require(isinstance(entry['sources'],list) and len(entry['sources']) == len(citations),'Missing excerpt references')
     for source in entry['sources']:

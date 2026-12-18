@@ -264,10 +264,21 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             vid,stem,n,historical,p=locations[aid]
             if aid in excerpts:
                 e=excerpts[aid]
-                blocks=[dict(id='excerpt-'+str(i),kind='paragraph',format='plain',
-                           text=('【原文节选，略去部分内容】' if b['kind']=='omission' else '')+b['text'],
-                           pdf_pages=[b['pdfPage']]) for i,b in enumerate(e['blocks'],1)]
+                blocks=[]
+                for i,b in enumerate(e['blocks'],1):
+                    kind=b['kind']
+                    item=dict(id='excerpt-'+str(i),kind=kind if kind!='original' else 'paragraph',
+                              format='plain',text=b['text'],pdf_pages=[b['pdfPage']])
+                    if 'notice' in b:
+                        item['notice']=b['notice']
+                    if 'asset' in b:
+                        item['asset']=b['asset']
+                        dst=work/b['asset']
+                        dst.parent.mkdir(parents=True,exist_ok=True)
+                        dst.write_bytes(g.read(PREFIX+b['asset']))
+                    blocks.append(item)
                 parts=[b['text'] for b in blocks]
+                # Quotes requiring warnings cannot be separated into a bare search snippet.
                 original=''.join(b['text'] for b in e['blocks'] if b['kind']=='original')
                 rowout={'n':n,'historicalOrdinal':historical,'legacyArticleN':int(aid.split(':',1)[1]),
                         'sourceId':aid,'page':p,'last':row['last_page'],'end':row['legacy_end_exclusive'],

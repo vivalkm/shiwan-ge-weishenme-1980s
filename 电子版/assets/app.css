@@ -227,9 +227,14 @@ a.link-row:focus-visible, a.global-item:focus-visible { outline:2px solid var(--
 .modern-note+.modern-note { border-top:1px solid var(--line); padding-top:8px }
 .modern-note-text { white-space:pre-line }
 
-.modern-notes .modern-note-safety {
+.modern-note-safety {
   background:#fff4d6;color:#352100;border:1px solid #9a5200;
   border-inline-start:.4rem solid #9a5200;border-radius:.4rem;padding:1rem 1.15rem;
 }
-.modern-notes .modern-note-safety h3 { color:inherit;margin:0; }
-.modern-notes .modern-note-safety p { color:inherit;margin:.55rem 0 0; }
+.modern-note-safety h3 { color:inherit;margin:0; }
+.modern-note-safety p { color:inherit;margin:.55rem 0 0; }
+
+.historical-context { margin:1.2rem 0;break-inside:avoid; }
+.historical-context blockquote { margin:.55rem 0 0; padding:.2rem .8rem; border-inline-start:2px solid currentColor; }
+.historical-context img { display:block; max-width:100%; max-height:25rem; margin:.6rem auto; }
+@media print { .historical-context .modern-note-safety { color:#000;background:#fff;border-color:#000; } }

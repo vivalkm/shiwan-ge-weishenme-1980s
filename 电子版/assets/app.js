@@ -298,6 +298,13 @@
   }
   function bodyBlockHtml(a, txt, i, py, readerView) {
     var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
+    if ((kind === 'historical' || kind === 'historical_figure') && b.notice) {
+      var original = b.asset ? '<img src="' + esc(b.asset) + '" alt="' + esc(txt) + '">' :
+        '<blockquote>' + rich(txt, py) + '</blockquote>';
+      return '<div class="historical-context"><aside class="modern-note-safety" role="note">' +
+        '<strong>安全提示 · 以下原文或原图不是观测指南</strong><p>' + esc(b.notice) +
+        '</p></aside>' + original + '</div>';
+    }
     if (b && b.asset) {
       return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
     }
@@ -369,6 +376,9 @@
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
+    // Do not let browser-native printing reuse a previous article's rendered page.
+    var printArea = $('print-area');
+    if (printArea) printArea.innerHTML = '';
     renderUnavailable(content);
     renderPilotRelated(a);
     refreshBookmarkSave();
