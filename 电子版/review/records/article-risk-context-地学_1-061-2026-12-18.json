@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-地学_1-061-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "地学_1:061",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "1fe554a0bfd5a62bbe29982b3041456df2da4c23700e8c9604c9c574bc385f55",
+  "result": "verified",
+  "reviewer": "Independent original scan recheck and dot integration",
+  "reviewed_at": "2026-12-18T18:55:53.995451+00:00",
+  "method": "Compared the complete original wording, source structure and figures. Historical factual or medical claims are preserved verbatim after OCR correction; the correction is a separate in-reader annotation.",
+  "pdf_pages": [
+    163,
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "whole original",
+      "before": "Not admitted in earlier review",
+      "after": "Full original, exact OCR fixes and any original art",
+      "why": "Two missing 的 restored; complete original flotation image restored. The misleading reassurance is historical text, not a procedure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Original folio, article boundaries, text and art visually compared."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Original folio, article boundaries, text and art visually compared."
+    }
+  ],
+  "images": []
+}

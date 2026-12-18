@@ -188,6 +188,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if modern_notes is True or (modern_notes is None and PREFIX+'knowledge/modern-notes.json' in g.objects):
             from verified_modern_notes import read_modern_notes
             notes,notes_report=read_modern_notes(g,d)
+        from verified_context_notes import read_context_notes
+        context_notes,context_report=read_context_notes(g,d)
         excerpts={}; excerpt_report=None
         if editorial_excerpt is True or (editorial_excerpt is None and PREFIX+'knowledge/editorial-excerpts.json' in g.objects):
             from verified_editorial_excerpt import read_excerpt
@@ -311,11 +313,14 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                 copy_asset(f['asset_path'])
                 imgs.append({'src':f['asset_path'],'caption':f['caption'] or '', 'page':f['printed_page'] or p})
             if imgs:gallery[stem][str(n)]=imgs
-            focused=focused_fields(canon,imgs)
+            correction=context_notes.get(aid)
+            affected=set(correction['affectedBlocks']) if correction else set()
+            searchable=[b for b in blocks if b['id'] not in affected]
+            focused=focused_fields(dict(canon,blocks=searchable),imgs)
             search_fields[aid]=focused
             sy=[pinyins(t) for t in parts]
             require(all(len(CJK.findall(t))==len(z.split()) for t,z in zip(parts,sy)),'Original render pinyin alignment failed: '+aid)
-            body=''.join(t for t,b in zip(parts,blocks) if b['kind']!='illustration')
+            body=''.join(b['text'] for b in searchable if b['kind']!='illustration')
             first=re.split(r'[。！？]',body,maxsplit=1)[0]
             summary=first[:76]+('…' if len(first)>76 else '。') if first else ''
             uncommon=collections.Counter(ch for ch in CJK.findall(body[:1500]) if ch not in rare_set)
@@ -345,9 +350,12 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                   'verification':{'status':'verified','record_ids':[x[0] for x in d.execute(
                       'SELECT record_id FROM article_evidence WHERE article_id=? ORDER BY ordinal',(aid,))],
                       'inferred_folios':json.loads(row['inferred_folios_json']),'issues':[]}}
+            if correction:
+                rowout['editorialModernNote']={k:correction[k] for k in ('warning','text','sources')}
+                rowout['blocks']=[dict(b,notice=correction['warning']) if b['id'] in affected else b for b in blocks]
             by_id[aid]=rowout
             vdata[vid]['articles'].append(rowout)
-            search.append([stem,p,rowout['title'],''.join(parts),n,aid,historical])
+            search.append([stem,p,rowout['title'],''.join(b['text'] for b in searchable),n,aid,historical])
         require(set(emitted_assets)==set(original_asset_paths),'Approved figure inventory did not match emitted files')
         require(len(search)==len(by_id)==len(visible) and set(by_id)==visible,'Generated search and article identity drift')
         h=hashlib.sha256()
@@ -378,6 +386,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             h.update(file.read_bytes())
         if excerpt_report is not None:
             h.update(bytes.fromhex(excerpt_report['registry_sha256']))
+        if context_report is not None:
+            h.update(bytes.fromhex(context_report['registry_sha256']))
         h.update(pinyin_version.encode('ascii'))
         manifest={'stamp':h.hexdigest()[:16],'sourceFingerprint':h.hexdigest(),'sourceMode':APPDATA,
                   'volumes':volumes_meta,'built':list(c['name'] for c in catalog.values()),'builtIds':list(catalog),
@@ -393,6 +403,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             h.update(Path(__file__).with_name('verified_knowledge_pilot.py').read_bytes())
             manifest.update(stamp=h.hexdigest()[:16],sourceFingerprint=h.hexdigest())
             write_js(work,'knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT',pilot)
+        if context_notes:
+            manifest['contextNoteArticleIds']=sorted(context_notes)
         if notes is not None:
             manifest['modernNotesVersion']=notes['schemaVersion']
             h.update(b'modern-notes-v1')
@@ -420,6 +432,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if notes is not None:
             report['modern_notes']=notes_report
             report['guards'][1]='no legacy annotations; modern notes use a separate file'
+        if context_report is not None:
+            report['contextual_safety_notes']=context_report
         if excerpt_report is not None:
             report['editorial_excerpt']=excerpt_report
             report['guards'].append('edited readings on ordinary routes; no held source body or scan')

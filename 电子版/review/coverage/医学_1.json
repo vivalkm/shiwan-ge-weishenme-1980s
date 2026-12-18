@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》医学_1.pdf",
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "pdf_page_count": 226,
-  "source_extent_sha256": "477f199651ec851917390757ce613c39ab0c9ae28d9df6b69fb7dd88ebba6fdd",
+  "source_extent_sha256": "16a684c37c7341a32be1e6bbc7ba0491251d7c83d73aab5574a7e0919afa2f0a",
   "legacy_offset": 14,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -2576,12 +2576,14 @@
       "candidate_article_ids": [
         "医学_1:061"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 104,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-factual-context-med1-061-2026-12-18"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -2594,7 +2596,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 105,
       "candidate_article_ids": [
-        "医学_1:061",
         "医学_1:062"
       ],
       "classification": "body_candidate",

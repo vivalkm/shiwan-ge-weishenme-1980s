@@ -1,6 +1,6 @@
 {
   "id": "F107",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,15 @@
     "医学_1:061"
   ],
   "summary": "Unsafe historical lesion self-triage reassurance; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-risk-context-医学_1-061-2026-12-18"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:20:53.080929+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information.",
+  "resolved_at": "2026-12-18T18:55:53.995451+00:00",
+  "resolved_article_ids": [
+    "医学_1:061"
+  ],
+  "resolution": "Full source independently verified. Historical diagnostic reassurance is not a procedure; corrected in a separately labeled note accompanying the original."
 }

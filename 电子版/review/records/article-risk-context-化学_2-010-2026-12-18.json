@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-化学_2-010-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "化学_2:010",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "8ccab19768207eb8e914bb9dc269717fbdf170eb7b10d115c4ecaac42f0ffa64",
+  "result": "verified",
+  "reviewer": "Independent original scan recheck and dot integration",
+  "reviewed_at": "2026-12-18T18:55:53.995451+00:00",
+  "method": "Compared the complete original wording, source structure and figures. Historical factual or medical claims are preserved verbatim after OCR correction; the correction is a separate in-reader annotation.",
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "whole original",
+      "before": "Not admitted in earlier review",
+      "after": "Full original, exact OCR fixes and any original art",
+      "why": "Restored punctuation, one line of prose and its paragraph break, and a complete uncaptained illustration; no research procedure was changed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Original folio, article boundaries, text and art visually compared."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Original folio, article boundaries, text and art visually compared."
+    }
+  ],
+  "images": []
+}

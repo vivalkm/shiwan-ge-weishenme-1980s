@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B122",
-  "status": "blocked",
+  "status": "done",
   "volume_id": "地学_1",
   "article_ids": [
     "地学_1:061",
@@ -35,11 +35,10 @@
     "地学_1:062",
     "地学_1:063",
     "地学_1:064",
-    "地学_1:065"
-  ],
-  "remaining": [
+    "地学_1:065",
     "地学_1:061"
   ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
   "changed_files": [
@@ -83,7 +82,8 @@
     "地学_1:062": "article-C6-B122-地学_1-062-88d8dc9d54",
     "地学_1:063": "article-C6-B122-地学_1-063-ca9156b950",
     "地学_1:064": "article-C6-B122-地学_1-064-2961b70b72",
-    "地学_1:065": "article-C6-B122-地学_1-065-019117e1ee"
+    "地学_1:065": "article-C6-B122-地学_1-065-019117e1ee",
+    "地学_1:061": "article-risk-context-地学_1-061-2026-12-18"
   },
   "record_ids": [
     "mapping-C6-B122",
@@ -113,11 +113,12 @@
     172
   ],
   "finished_at": "2026-12-16T06:49:34.701651+00:00",
-  "updated_at": "2026-12-17T05:36:37.419438+00:00",
+  "updated_at": "2026-12-18T18:55:53.995451+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Article 061 remains unverified due to a historical unsafe swimming claim. Existing prose unchanged.",
     "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
-    "Follow-up confirmed 061 through PDF 164, recovered 肖建亨, corrected safe salinity prose, and restored two benign illustrations. Historical swimming claim and swimmer image remain on editorial hold."
+    "Follow-up confirmed 061 through PDF 164, recovered 肖建亨, corrected safe salinity prose, and restored two benign illustrations. Historical swimming claim and swimmer image remain on editorial hold.",
+    "地学_1:061: full original rechecked and restored; in-reader correction is separate from original wording."
   ]
 }

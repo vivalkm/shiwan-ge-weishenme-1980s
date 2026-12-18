@@ -298,11 +298,11 @@
   }
   function bodyBlockHtml(a, txt, i, py, readerView) {
     var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
-    if ((kind === 'historical' || kind === 'historical_figure') && b.notice) {
+    if (b && b.notice) {
       var original = b.asset ? '<img src="' + esc(b.asset) + '" alt="' + esc(txt) + '">' :
         '<blockquote>' + rich(txt, py) + '</blockquote>';
       return '<div class="historical-context"><aside class="modern-note-safety" role="note">' +
-        '<strong>安全提示 · 以下原文或原图不是观测指南</strong><p>' + esc(b.notice) +
+        '<strong>安全提示 · 非原书内容</strong><p>' + esc(b.notice) +
         '</p></aside>' + original + '</div>';
     }
     if (b && b.asset) {
@@ -431,7 +431,7 @@
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
     var a = activeVerifiedArticle();
-    var note = a && a.verification.status === 'editorial_excerpt' && a.editorialModernNote;
+    var note = a && a.editorialModernNote;
     var anchor = note ? $('content') : status;
     if (anchor && box.parentNode && anchor.parentNode === box.parentNode && box.nextElementSibling !== anchor) {
       anchor.parentNode.insertBefore(box, anchor);
@@ -935,6 +935,7 @@
           (built ? '' : ' target="_blank" rel="noopener"') + '>' +
           esc(h.row[2]) + '<span class="meta">《' + esc(volName(hit.v)) + '》· 第 ' + hit.p + ' 页' +
           (!built ? ' · 跳转扫描原页' : '') +
+          ((M.contextNoteArticleIds || []).includes(hit.id) ? ' · 有现代安全补注' : '') +
           (label ? ' <span class="match-kind">· ' + label + '</span>' : '') + '</span>' +
           (label ? '<span class="snip">' + snippetHtml(h.match) + '</span>' : '') + '</a>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');

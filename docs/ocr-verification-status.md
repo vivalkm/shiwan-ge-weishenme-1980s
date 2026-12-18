@@ -233,6 +233,25 @@ discomfort or substitute an old label for the actual evidence.
   prioritizing full safe source units and distinguishing OCR defects, outdated
   descriptions, and actual actionable content. No bulk flag removal.
 
+## Complete originals with factual corrections (2026-12-18)
+
+Three rechecks found historical claims that warrant correction, not a whole
+article hold: Earth I 061 (Dead Sea flotation), Chemistry II 010 (clothing
+static), and Medicine I 061 (moles). The original articles, corrected only
+against scan OCR and boundaries, are fully verified and included with their
+original art. The dated review outcomes distinguish a factual-correction case
+from unsafe actionable directions. Modern corrections are bound to exact
+verified source fingerprints and block IDs, show before the relevant original
+text or art, and stay in the print rendering. Search retains other original
+prose but does not lift the affected claim into an isolated snippet.
+
+The review queue now records four full original restorations from the 286
+starting exclusions (Physics I 005 plus these three), with 282 outside the
+reader. The first evidence inventory is not a completed passage-level audit.
+Latest entry point: `电子版/.work/verified-reader-factual-context/index.html`
+and its adjacent review index. Continue with the next independently verified
+sources; no affected original or warned claim was silently trimmed.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification
