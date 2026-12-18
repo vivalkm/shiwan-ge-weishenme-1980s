@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-127-3065f3f4ea",
+  "kind": "article_transcription",
+  "article_id": "植物_1:127",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "3065f3f4eabafdbfd4db7bb3feeb25efa91f1a939f9dc73ee184d3e5cb4f1647",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:48:10.147072+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王一川.\nbody: Complete original textbook prose, signed credit, table and source numbers compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original example figure is complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    297,
+    298,
+    299,
+    300
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p009",
+      "before": "项目｜电报｜遗传密码",
+      "after": "项目　结果　名称｜电报｜遗传密码",
+      "why": "The original diagonal header contains three words. The linearly rendered cell preserves all three; data cells have not changed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 297,
+      "view": "full_page",
+      "note": "Original PDF 297 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 298,
+      "view": "full_page",
+      "note": "Original PDF 298 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 299,
+      "view": "full_page",
+      "note": "Original PDF 299 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 300,
+      "view": "full_page",
+      "note": "Original PDF 300 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

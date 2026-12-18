@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-118-c6800fcaa7",
+  "kind": "article_transcription",
+  "article_id": "物理_2:118",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "c6800fcaa70af9faff7606f1c22e100b97f09c201e65bb810df100c4edfb9415",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:48:06.920005+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 姚退.\nbody: Complete original non-operational semiconductor explanation and historical quantities confirmed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Removed adjacent folio ink from the original four component silhouettes.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    215,
+    216,
+    217,
+    218
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fig01-pdf0215",
+      "before": "assets/restored/物理_2/118-fig01-pdf0215.png",
+      "after": "assets/restored/物理_2/118-fig01-pdf0215-full.png",
+      "why": "Original complete figure PDF 215, normalized box (0.22, 0.798, 0.856, 0.878)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Original PDF 215 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Original PDF 216 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 217,
+      "view": "full_page",
+      "note": "Original PDF 217 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Original PDF 218 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-117-f342535761",
+  "kind": "article_transcription",
+  "article_id": "物理_2:117",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f3425357617c1885fc53cf3b7c192cad768f98e2bd1236b72f8bcf61a64c2342",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:48:03.546601+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杜嘉珍.\nbody: Complete original historical scanning description confirmed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both source figures are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    213,
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "改进办法，一般是把扫描行数减半",
+      "after": "改进的办法，一般是把扫描行数减半",
+      "why": "Original PDF214 includes 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Original PDF 213 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Original PDF 214 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Original PDF 215 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

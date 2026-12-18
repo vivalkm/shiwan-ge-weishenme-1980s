@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r36`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r37`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -382,6 +382,13 @@ original illustration crops, with Meteorology I 086’s later figure restored
 to its scan-relative location. Animals I 052 now includes its missing printed
 particle. Previously scoped unsafe passages were not reopened. Continue the
 five separate exact-source checks and keep the existing webapp as the target.
+
+Next corrections: Physics II 116/117 restore their printed wording, 118 restores
+the clean original component silhouettes, and Plant I 127 preserves all three
+original words in its flattened diagonal table cell. Physics II 119 remains held;
+120’s rocket-control-related archival segment was not reverified. Animals I
+056 and 059 have safe missing pronunciation evidence (黠〔xiá〕 and 蚁冢〔zhǒng〕)
+but were not newly sealed because the whole articles were outside the safe scope.
 
 ## Offline release preflight
 
