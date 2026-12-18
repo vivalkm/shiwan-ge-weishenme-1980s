@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r42`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r43`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -429,6 +429,14 @@ margins. The archive records for Plant I 135 and 136 now carry their individual
 printed bylines (蒋有条、张德颐 respectively); their bodies and unverified status
 are unchanged. No hazardous historical procedures were reopened. Continue safe
 read-only comparison ranges for the existing app’s verified source.
+
+Physics I 054–057 now has the seven complete original artwork crops; 058
+preserves its exact printed final particle; Animals I 101 restores the original
+pronunciation for 鳖; in Plant I 140 the
+original roof-tile figure is now complete. Plant I 138’s independently
+checked original taste essay and existing illustration matched, as did
+Plant I 139; the frozen r42 source passed all 19 local regression tests; no duplicate restoration was made. Continue independently
+screened ranges and keep the existing webapp as the output target.
 
 ## Offline release preflight
 

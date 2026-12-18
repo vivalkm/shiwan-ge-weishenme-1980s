@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_1-058-72abc7b847",
+  "kind": "article_transcription",
+  "article_id": "物理_1:058",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "72abc7b847f8c70c75c33f125b0e118149e85ff66840fe580d49e9138a33302d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:58:22.302871+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 林秀.\nbody: Complete original prose, byline and unusual printed construction wording verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original illustrations independently checked.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    113,
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "来支承房子力量。",
+      "after": "来支承房子力量的。",
+      "why": "Original PDF115 visibly prints the final 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Original PDF 113 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Original PDF 114 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Original PDF 115 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
