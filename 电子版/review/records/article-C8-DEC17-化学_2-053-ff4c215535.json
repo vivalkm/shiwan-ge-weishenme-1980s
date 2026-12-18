@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-化学_2-053-ff4c215535",
+  "kind": "article_transcription",
+  "article_id": "化学_2:053",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ff4c21553501ef0d38f13a396fbb72d4e97e213c0cf079d9cc5d74408fd1a378",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:25:43.937162+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Complete original benign explanatory text on rice paper packaging reviewed with byline.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both complete original illustrations preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    123,
+    124
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "白色半透明的糯米纸",
+      "after": "白色、半透明的糯米纸",
+      "why": "PDF123 uses a list separator."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Original PDF 123 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Original PDF 124 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

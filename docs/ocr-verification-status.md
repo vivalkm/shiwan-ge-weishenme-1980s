@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r50`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r51`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -454,15 +454,6 @@ complete uncaptained figures separately. Other safe no-change ranges remain vali
 source-proofed batches and keep the application handoff anchored to verified
 article IDs rather than display order.
 
-Physics I 066/068/076/077/079 now display the eleven complete original
-conceptual illustrations, with source text unchanged. 074/075/078’s excluded
-historical operating discussions and 081–083's existing holds were not
-reopened. Physics I 088 original wave pictures and Animals I 109’s printed pronunciation
-are restored; Plant I 147 now keeps the exact original caption 地衣的诞生 and
-complete uncaptained figures separately. Other safe no-change ranges remain valid; continue separate
-source-proofed batches and keep the application handoff anchored to verified
-article IDs rather than display order.
-
 Physics I 094–098 were checked against the scan again. Two printed sound-and-music readings and seven complete original figures were restored, preserving five existing article IDs and original reading order.
 
 Physics I 111–115/118/120 now use eleven complete original figures, and two exact original readings in 111 were restored. Five scan-confirmed corrections in Animals I 118 and 120 restore printed grammatical particles and pronunciation marks. The original fish illustrations and all nine stable article IDs are unchanged.
@@ -472,6 +463,8 @@ Chemistry II 004 now uses the two exact source phrasings from PDF 22 and 24. The
 Animals I 132 restores the original sentence boundary and the printed wording on PDF 245–246. Animals I 136 and Chemistry II 006/007/009 matched the source without changes. Animals I 133–135 and Chemistry II 008/010 were not given new whole-article verification.
 
 Animals I 139 restores the source punctuation and phrase on PDF 259. Animals I 128 restores the two printed pronunciations on PDF 237. Animals I 131 restores the complete flatfish drawing without four stray lines of body text; the art already associated with the following drawing was preserved. Animals I 127 and 130 matched the original without changes. 129 was not given renewed whole-article evidence in this pass.
+
+Chemistry II 053/054 restores three printed punctuation and wording details on PDF 123 and 125. All three original illustrations and both stable article IDs are unchanged. The r50 reader preserves every one of r44’s 1,611 article URLs and contains all 35 original crops restored after the reconnect. Seventeen changed review-batch files independently matched their source hashes and evidence.
 
 ## Offline release preflight
 
@@ -486,9 +479,9 @@ python 电子版/tools/local_c7_preview.py --output 电子版/.work/verified-rea
 ```
 
 Use a new output directory on each run. Open its `index.html` directly; there
-is no server or network dependency. This historical text preview includes
-only C7's 1,617 effectively verified articles and omits all 285 documented
-exceptions, original scans, and illustrations. The normal site and its exports
+is no server or network dependency. The builder uses the current effectively
+verified subset rather than the historical C7 count. It leaves exceptions
+out of the preview and omits illustrations unless `--illustrated` is used. The normal site and its exports
 are not changed. This is not a release or a publication rights decision.
 
 ## Chunk tracker

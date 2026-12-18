@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-化学_2-054-de696c1dc9",
+  "kind": "article_transcription",
+  "article_id": "化学_2:054",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "de696c1dc9bb744e39243e83d5031793405fc2f97f97dce77a52647bd115e1f2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:25:47.709173+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王缉民.\nbody: Complete benign original carbohydrate article compared from heading through signature.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Complete original illustration preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    124,
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "很多葡萄糖构成，为什么",
+      "after": "很多葡萄糖构成的，为什么",
+      "why": "PDF125 includes 的."
+    },
+    {
+      "target": "p008a",
+      "before": "平均有200～980多个，它们",
+      "after": "平均有200～980多个。它们",
+      "why": "The enlarged PDF125 shows a full stop, not a comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Original PDF 124 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Original PDF 125 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
