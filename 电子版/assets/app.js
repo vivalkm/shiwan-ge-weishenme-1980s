@@ -12,6 +12,8 @@
   // The vetted pilot is session opt-in, not a setting encoded in article links.
   var bookmarkEnabled = M.sourceMode === 'verified-reader-v1' &&
     !!M.verification && M.verification.scanFilesIncluded === false;
+  var modernNotesEnabled = M.modernNotesVersion === 1 && bookmarkEnabled;
+  var modernNotesOn = false, modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
   var pilotEnabled = M.knowledgePilotVersion === 1 && !archiveLinks;
   var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
   var conceptMap = {};
@@ -106,7 +108,7 @@
   }
   function navigate(request, starting) {
     var v = request.v, serial = ++navSerial;
-    bookmarkPendingNav = true; refreshBookmarkSave();
+    bookmarkPendingNav = true; refreshBookmarkSave(); renderModernNotes();
     if (M.builtIds.indexOf(v) < 0) {
       if (request.userGesture) {
         openPdf(v, request.p);
@@ -364,6 +366,7 @@
     renderUnavailable(content);
     renderPilotRelated(a);
     refreshBookmarkSave();
+    renderModernNotes();
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
@@ -393,6 +396,66 @@
       };
     });
   }
+
+  /* Modern additions stay outside original article, index and print. */
+  function ensureModernNotes() {
+    if (modernNotesData) return Promise.resolve(modernNotesData);
+    if (modernNotesLoading) return modernNotesLoading;
+    var helper = window.SWHY_READER_MODERN_NOTES ? Promise.resolve() : loadScript('assets/reader-modern-notes.js');
+    modernNotesLoading = Promise.all([helper, loadScript('data/modern-notes.js')]).then(function () {
+      modernNotesData = window.SWHY_READER_MODERN_NOTES.read(window.SWHY_MODERN_NOTES, M.builtIds);
+      return modernNotesData;
+    }).catch(function (error) {
+      modernNotesLoading = null;
+      throw error;
+    });
+    return modernNotesLoading;
+  }
+  function renderModernNotes() {
+    if (!modernNotesEnabled) return;
+    var box = $('modern-notes'), status = $('modern-notes-status');
+    if (!box || !status) return;
+    var a = activeVerifiedArticle();
+    var rows = modernNotesOn && modernNotesData && a ?
+      window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, a) : [];
+    box.hidden = !rows.length;
+    box.innerHTML = rows.length ? '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
+      '<p class="modern-notes-provenance">' + esc(modernNotesData.provenance) + '</p>' +
+      rows.map(function (note) {
+        return '<div class="modern-note"><h3>' + esc(note.title) + '</h3><p class="modern-note-date">核对日期：<time datetime="' +
+          esc(note.asOf) + '">' + esc(note.asOf) + '</time></p><p class="modern-note-text">' + esc(note.text) +
+          '</p><h4>参考来源</h4><ul>' + note.sources.map(function (source) {
+            return '<li><a class="modern-note-source" href="' + esc(source.href) +
+              '" target="_blank" rel="noopener noreferrer">' + esc(source.title) + '</a>' +
+              (source.published ? '（发布日期：<time datetime="' + esc(source.published) + '">' +
+                esc(source.published) + '</time>）' : '') + '</li>';
+          }).join('') + '</ul></div>';
+      }).join('') : '';
+    status.textContent = !modernNotesOn ? '' :
+      modernNotesError ? '现代补注暂不可用。关闭后重新开启可重试。' :
+      !modernNotesData ? '正在读取本地现代补注…' :
+      bookmarkPendingNav ? '正在切换篇目…' :
+      rows.length ? '本篇有 ' + rows.length + ' 条现代补注（非原书内容）。' : '本篇没有可用的现代补注。';
+  }
+  function bindModernNotes() {
+    var toggle = $('modern-notes-toggle');
+    if (!modernNotesEnabled || !toggle) return;
+    toggle.hidden = false;
+    toggle.setAttribute('aria-pressed', 'false');
+    toggle.onclick = function () {
+      modernNotesOn = !modernNotesOn;
+      toggle.setAttribute('aria-pressed', String(modernNotesOn));
+      modernNotesError = false;
+      renderModernNotes();
+      if (modernNotesOn && !modernNotesData) {
+        ensureModernNotes().then(renderModernNotes).catch(function () {
+          modernNotesError = true;
+          renderModernNotes();
+        });
+      }
+    };
+  }
+
   function ensurePilot() {
     if (pilotData) return Promise.resolve(pilotData);
     if (pilotLoading) return pilotLoading;
@@ -529,7 +592,7 @@
     if (p != null) return h.pageMode && h.pageMode[p] === 'verified' && h.byPage[p] === a.sourceId;
     return n == null || matchesNumber();
   }
-  function bookmarkActive() {
+  function activeVerifiedArticle() {
     if (!bookmarkEnabled || !bookmarkEligibleRoute || bookmarkPendingNav || routeMessage || scanNotice) return null;
     var d = volCache[state.v], a = d && currentArticle(d);
     return a && bookmarkExactArticle(d, a.sourceId) === a ? a : null;
@@ -538,7 +601,7 @@
     if (!bookmarkEnabled) return;
     var button = $('bookmark-save');
     if (!button) return;
-    var a = bookmarkActive(), yes = !!(a && bookmarkSaved.indexOf(a.sourceId) >= 0);
+    var a = activeVerifiedArticle(), yes = !!(a && bookmarkSaved.indexOf(a.sourceId) >= 0);
     button.disabled = !a || bookmarkBusy;
     button.setAttribute('aria-pressed', String(yes));
     button.textContent = yes ? '已收藏' : '收藏本篇';
@@ -640,7 +703,7 @@
     return next;
   }
   function changeBookmark(id, saved) {
-    var a = bookmarkActive();
+    var a = activeVerifiedArticle();
     if (saved && (!a || a.sourceId !== id)) return;
     if (saved) bookmarkRows.set(id, {id:id, v:state.v, title:a.title});
     var result = bookmarkMutation(function () {
@@ -688,11 +751,11 @@
     var save = $('bookmark-save'), toggle = $('bookmark-toggle');
     save.hidden = toggle.hidden = false;
     save.onclick = function () {
-      var a = bookmarkActive(), nav = navSerial;
+      var a = activeVerifiedArticle(), nav = navSerial;
       if (!a) return;
       var id = a.sourceId, alreadyShown = bookmarkSaved.indexOf(id) >= 0;
       bookmarkAction(function () {
-        if (nav !== navSerial || bookmarkActive() !== a) return;
+        if (nav !== navSerial || activeVerifiedArticle() !== a) return;
         // A new tab has intentionally not touched storage. An initially unpressed
         // Save must be idempotent, never remove a saved article unseen by the user.
         changeBookmark(id, !alreadyShown);
@@ -908,6 +971,7 @@
   function bind() {
     bindPilot();
     bindBookmarks();
+    bindModernNotes();
     var exportIndex = $('export-index');
     if (archiveLinks && exportIndex) {
       exportIndex.href = 'export/index.html';

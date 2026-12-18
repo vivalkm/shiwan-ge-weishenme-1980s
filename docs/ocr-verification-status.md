@@ -224,6 +224,39 @@ Edge reload preserved a saved ID; explicit JSON export/import was exercised
 between isolated profiles. Original article and search data are unchanged.
 No preview or live output was replaced or published.
 
+## Modern science notes pilot (2026-12-17, PT)
+
+The verified reader has three optional, dated Chinese notes alongside
+the Apollo, Pluto and black hole articles. The notes cover lunar water
+observations after Apollo, Pluto's classification and flyby, and
+black hole imaging. Each note links its primary sources: NASA,
+the International Astronomical Union, the Event Horizon Telescope
+collaboration or the published lunar-water study. The note's review date
+is separate from the source publication dates.
+
+The **ordinary build stays off**. To build a separate trial with topics
+and the three notes:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --knowledge-pilot --modern-notes --output 电子版/.work/verified-reader-modern-notes
+```
+
+Open that copy's `index.html` in Edge, then choose **现代补注**.
+**现代补注 · 非原书内容** appears in a separate section, only on the exact
+verified article. The toggle stays on for that tab until switched off.
+The notes are not included in search or printed article text. Reading
+and toggling use local files only; a linked source opens on a click.
+
+The committed text-only registry is `电子版/knowledge/modern-notes.json`.
+The opt-in build rejects unverified IDs, stale article titles or review
+hashes, malformed dates and unsupported citation URLs. Both pilots are
+independent and optional. Tests include 101 Node and five Python cases,
+57 desktop and 58 narrow Edge checks with notes, and 49 desktop checks
+with notes off in the same shell. The 1,611 verified articles, 291
+exclusions and existing local reader copies remain unchanged. Nothing
+was published. This is a three-note pilot, not an audit of all current
+science in the collection.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.

@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="swhy-modern-notes-helper" content="assets/reader-modern-notes.js">
+<meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="swhy-bookmarks-helper" content="assets/reader-bookmarks.js">
 <meta name="swhy-knowledge-helper" content="assets/reader-knowledge.js">
 <title>十万个为什么 · 电子版</title>
@@ -39,6 +41,7 @@
       <button class="tool" id="btn-kids" title="低龄友好阅读模式">少儿版</button>
       <button class="tool" type="button" id="bookmark-save" aria-pressed="false" hidden disabled>收藏本篇</button>
       <button class="tool" type="button" id="bookmark-toggle" aria-controls="bookmark-panel" aria-expanded="false" hidden>书签</button>
+      <button class="tool" type="button" id="modern-notes-toggle" aria-pressed="false" aria-controls="modern-notes" hidden>现代补注</button>
       <button class="tool" id="btn-print" title="打印当前篇目">打印本篇</button>
       <button class="tool" id="btn-share" title="复制当前页链接">分享</button>
     </div>
@@ -94,6 +97,8 @@
         <section id="illus" class="illus"></section>
         <div id="notes"></div>
         <section id="pilot-related" class="pilot-related" aria-labelledby="pilot-related-heading" hidden></section>
+        <section id="modern-notes" class="modern-notes" aria-labelledby="modern-notes-heading" hidden></section>
+        <p id="modern-notes-status" class="modern-notes-status" role="status"></p>
         <div class="page-foot" id="page-foot"></div>
       </div>
       <div class="bottom-nav">

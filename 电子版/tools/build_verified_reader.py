@@ -16,12 +16,13 @@ SHELL_FILES=('index.html','assets/app.css','assets/app.js','assets/reader-routes
 SEARCH_HELPER='assets/reader-search.js'
 KNOWLEDGE_HELPER='assets/reader-knowledge.js'
 BOOKMARKS_HELPER='assets/reader-bookmarks.js'
+MODERN_NOTES_HELPER='assets/reader-modern-notes.js'
 SEARCH_FIELDS_VERSION=1
 
 
 def shell_names(index):
     # Older selected revisions remain buildable without the optional search UI.
-    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER) if name.encode('ascii') in index)
+    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER,MODERN_NOTES_HELPER) if name.encode('ascii') in index)
 
 
 def resolve_repo(repo):
@@ -143,7 +144,7 @@ def historical_maps(d,vid,volume_rows,full_set):
         withheld[p].add(aid)
     return dense,byid,byord,withheld
 
-def build(root,revision,output,shell=None,knowledge_pilot=False):
+def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=False):
     root=resolve_repo(root)
     out=under_work(root,output)
     require(out.parent.is_dir(),'Create the dedicated ignored output parent first')
@@ -181,6 +182,10 @@ def build(root,revision,output,shell=None,knowledge_pilot=False):
         if knowledge_pilot:
             from verified_knowledge_pilot import read_pilot
             pilot,pilot_report=read_pilot(g,d)
+        notes=None
+        if modern_notes:
+            from verified_modern_notes import read_modern_notes
+            notes,notes_report=read_modern_notes(g,d)
         work.mkdir()
         vdata={}; catalog={}; locations={}; ordered=[]; by_id={}
         volumes_meta=[]
@@ -331,6 +336,13 @@ def build(root,revision,output,shell=None,knowledge_pilot=False):
             h.update(Path(__file__).with_name('verified_knowledge_pilot.py').read_bytes())
             manifest.update(stamp=h.hexdigest()[:16],sourceFingerprint=h.hexdigest())
             write_js(work,'knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT',pilot)
+        if notes is not None:
+            manifest['modernNotesVersion']=notes['schemaVersion']
+            h.update(b'modern-notes-v1')
+            h.update(bytes.fromhex(notes_report['registry_sha256']))
+            h.update(Path(__file__).with_name('verified_modern_notes.py').read_bytes())
+            manifest.update(stamp=h.hexdigest()[:16],sourceFingerprint=h.hexdigest())
+            write_js(work,'modern-notes.js','SWHY_MODERN_NOTES',notes)
         write_js(work,'manifest.js','SWHY_MANIFEST',manifest)
         require(g.body_reads=={article_path(aid) for aid in allowed},'Read-body audit differs from verified metadata gate')
         report={'commit':COMMIT,'tree':g.tree,'eligible_source_digest':meta['eligible_source_digest'],'mode':APPDATA,'counts':dict(
@@ -348,6 +360,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False):
                 'role':'Private standalone copy of the verified-only original reader'}
         if pilot is not None:
             report['knowledge_pilot']=pilot_report
+        if notes is not None:
+            report['modern_notes']=notes_report
         (work/'pack-report.json').write_text(pack_json(report)+'\n',encoding='utf-8',newline='\n')
     require(not os.path.lexists(out),'Output became occupied during build')
     work.rename(out)
@@ -361,9 +375,11 @@ def main():
     ap.add_argument('--shell',help='Optional existing isolated original-reader shell under 电子版/.work')
     ap.add_argument('--knowledge-pilot',action='store_true',
                     help='Include vetted text-only topic metadata from the selected commit (off by default)')
+    ap.add_argument('--modern-notes',action='store_true',
+                    help='Include separate, vetted modern notes from the selected commit (off by default)')
     args=ap.parse_args()
     try:
-        build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot)
+        build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot,args.modern_notes)
     except (OSError,ValueError,KeyError,subprocess.CalledProcessError) as err:
         ap.exit(1,f'Build refused: {err}\n')
 

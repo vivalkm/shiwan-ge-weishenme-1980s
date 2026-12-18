@@ -62,6 +62,8 @@ targets=['物理_1:121','化学_1:001','化学_1:136','天文_1:110','天文_1:1
          '动物_1:080','动物_1:143','动物_2:106','数学_1:001','数学_1:116']
 if manifest.get('knowledgePilotVersion') == 1:
     targets+=['天文_1:129','气象_1:045','数学_1:005']
+if manifest.get('modernNotesVersion') == 1:
+    targets += ['天文_1:047','天文_1:082','天文_1:114']
 vol=lambda sid:'《十万个为什么》'+sid.split(':')[0]
 def slim(aid):
     a=all_active[aid]
@@ -96,7 +98,7 @@ math_text=next(b['text'] for b in all_active['数学_1:116']['blocks'] if b['kin
 stable=next((x,link) for x in all_active.values() for link in x['stableLinkCandidates']
             if all(l['t']!=link['t'] for l in x['links']))
 stable_request=dict(source=slim(stable[0]['sourceId']), target=slim(stable[1]['sourceId']), title=stable[1]['t'])
-proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),knowledgePilotVersion=manifest.get('knowledgePilotVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
+proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),knowledgePilotVersion=manifest.get('knowledgePilotVersion'),modernNotesVersion=manifest.get('modernNotesVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
            ill=ill,mathAsset=math_asset,mathText=math_text,stable=stable_request,
            pending=all_active['动物_2:106']['pendingLinks'][0]['v'] if all_active['动物_2:106']['pendingLinks'] and
               'v' in all_active['动物_2:106']['pendingLinks'][0] else None)
@@ -106,7 +108,7 @@ need(index.count('</body>') == 1 and 'assets/reader-routes.js' in index, 'untrac
 index=index.replace('</body>','<script src="probe.js"></script>\n</body>',1)
 probe='window.PROBE='+js(proof)+';\n'+r'''
 (function () {
-  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion,knowledgePilotVersion}=window.PROBE;
+  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion,knowledgePilotVersion,modernNotesVersion}=window.PROBE;
   const id=s=>'id='+encodeURIComponent(s);
   const make=(v,field)=>'#v='+encodeURIComponent(v)+'&'+field;
   const title=()=>document.getElementById('article-title').textContent;
@@ -268,12 +270,54 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
         document.querySelector('#bookmark-list .bookmark-remove').click();
       },()=>original(c2)&&!link()&&save.getAttribute('aria-pressed')!=='true');
     }
+    const modernToggle=document.getElementById('modern-notes-toggle');
+    const modernSection=document.getElementById('modern-notes');
+    const showModern=()=>modernSection&&!modernSection.hidden&&modernSection.getClientRects().length>0;
+    const modernData=()=>performance.getEntriesByType('resource')
+      .filter(x=>new URL(x.name).pathname.endsWith('/data/modern-notes.js')).length;
+    if(modernNotesVersion===1){
+      const moon=E['天文_1:047'], pluto=E['天文_1:082'], black=E['天文_1:114'];
+      const evidence=(year,host)=>showModern()&&!content.contains(modernSection)&&
+        modernSection.textContent.includes('非原书内容')&&modernSection.textContent.includes(year)&&
+        !!modernSection.querySelector('time[datetime="2026-12-17"]')&&
+        Array.from(modernSection.querySelectorAll('a.modern-note-source[href]')).some(a=>{
+          const u = new URL(a.getAttribute('href'));
+          return u.protocol==='https:'&&u.hostname===host&&a.target==='_blank'&&a.relList.contains('noreferrer');
+        });
+      await run('modern notes are separate and do not load before explicit opt-in',()=>select(moon),
+        ()=>original(moon)&&modernToggle&&!modernToggle.hidden&&modernToggle.getAttribute('aria-pressed')==='false'&&
+          !showModern()&&!modernData()&&!window.SWHY_MODERN_NOTES);
+      await run('lunar water note is dated, separately sourced, and leaves original scan text intact',()=>modernToggle.click(),
+        ()=>original(moon)&&modernToggle.getAttribute('aria-pressed')==='true'&&evidence('2020','www.nasa.gov'));
+      let printCalls=0;
+      const nativePrint=window.print; window.print=()=>{printCalls++;};
+      try{
+        await run('print path still contains only the original article, not modern notes',()=>document.getElementById('btn-print').click(),
+          ()=>printCalls===1&&document.getElementById('print-area').textContent.includes(moon.title)&&
+          !document.getElementById('print-area').textContent.includes('月面向阳处的水分子')&&
+          !document.getElementById('print-area').querySelector('.modern-note-source'));
+      }finally{window.print=nativePrint;}
+      await run('classification note follows Pluto exact stable ID',()=>select(pluto),
+        ()=>original(pluto)&&evidence('2006','www.iau.org')&&!modernSection.textContent.includes('克拉维乌斯'));
+      await run('black-hole imaging note has the research collaboration citation',()=>select(black),
+        ()=>original(black)&&evidence('2019','eventhorizontelescope.org'));
+      await run('an unannotated verified article never inherits an annotation',()=>select(E['天文_1:137']),
+        ()=>original(E['天文_1:137'])&&!showModern()&&!modernSection.querySelector('a'));
+      await run('a withheld fallback does not show modern editorial content',()=>{location.hash=make(withheld.v,'n='+withheld.n);},
+        ()=>blocked()&&!showModern());
+      await run('returning to a note honors the explicit per-tab setting',()=>select(moon),()=>original(moon)&&evidence('2020','www.nasa.gov'));
+      await run('hiding annotations returns to the unaltered original text',()=>modernToggle.click(),
+        ()=>original(moon)&&!showModern()&&modernToggle.getAttribute('aria-pressed')==='false');
+    }else{
+      await run('ordinary reader neither exposes nor requests modern annotations',()=>{},
+        ()=>(!modernToggle||modernToggle.hidden||modernToggle.closest('[hidden]'))&&!showModern()&&!modernData()&&!window.SWHY_MODERN_NOTES);
+    }
     log.dataset.status='pass';log.textContent=JSON.stringify(checks);
   })().catch(e=>{log.dataset.status='failure';log.textContent=JSON.stringify({checks,error:String(e)});});
 })();
 ''';
 static = {'index.html':index.encode('utf8'),'probe.js':probe.encode('utf8')}
-shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js','assets/reader-bookmarks.js'}
+shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js','assets/reader-bookmarks.js','assets/reader-modern-notes.js'}
 data_files = {'data/'+f.relative_to(PACK/'data').as_posix() for f in (PACK/'data').rglob('*.js')}
 requests=[]
 class Handler(BaseHTTPRequestHandler):
@@ -328,6 +372,12 @@ if manifest.get('knowledgePilotVersion') == 1:
     need(requests.count('data/knowledge-pilot.js') == 1,'opt-in metadata should load exactly once')
 else:
     need(not any(s in requests for s in ('assets/reader-knowledge.js','data/knowledge-pilot.js')),'default reader requested optional pilot')
+if manifest.get('modernNotesVersion') == 1:
+    need(requests.count('data/modern-notes.js') == 1 and requests.count('assets/reader-modern-notes.js') == 1,
+         'modern notes should load exactly once on opt-in')
+else:
+    need(not any(s in requests for s in ('assets/reader-modern-notes.js','data/modern-notes.js')),
+         'default reader requested modern notes')
 need(not any(s.lower().endswith('.pdf') or s.startswith(('export/','source/','review/','corrections/')) for s in requests),'unexpected archive request')
 output={'status':m[1],'checks':result,'tested_committed_articles':targets,
         'withheld_fixture':{'id':held_id,'ordinal':held['historicalOrdinal'],'folio':held_page},

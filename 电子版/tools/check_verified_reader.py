@@ -50,6 +50,14 @@ def main():
             pilot,pilot_report=read_pilot(g,d)
             require(loadjs('knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT')==pilot and report['knowledge_pilot']==pilot_report,
                     'Knowledge pilot bytes or provenance do not match the approved frozen registry')
+        notes_version=manifest.get('modernNotesVersion')
+        require(('modernNotesVersion' not in manifest or type(notes_version) is int and notes_version==1)
+                and (notes_version is not None)==('modern_notes' in report),'Modern-notes marker/provenance mismatch')
+        if notes_version is not None:
+            from verified_modern_notes import read_modern_notes
+            notes,notes_report=read_modern_notes(g,d)
+            require(loadjs('modern-notes.js','SWHY_MODERN_NOTES')==notes and report['modern_notes']==notes_report,
+                    'Modern notes bytes or provenance do not match the approved frozen registry')
         cons=loadjs('concepts.js','SWHY_CONCEPTS')
         gallery=loadjs('illus.js','SWHY_ILLUS')
         editorial=loadjs('identity.js','SWHY_EDITORIAL_CASES')
@@ -178,6 +186,7 @@ def main():
         abi_js={'data/'+n+'.js' for n in ('manifest','catalog','concepts','illus','search','identity')}
         if focused is not None:abi_js.add('data/search-fields.js')
         if pilot_version is not None:abi_js.add('data/knowledge-pilot.js')
+        if notes_version is not None:abi_js.add('data/modern-notes.js')
         abi_js.update('data/vols/'+v['id']+'.js' for v in vols)
         shell_files=shell_names((OUT/'index.html').read_bytes())
         actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
@@ -217,6 +226,13 @@ if(w.SWHY_MANIFEST.knowledgePilotVersion===1){
         pilot.edges.every(e=>approved.has(e.sourceId)&&approved.has(e.targetId)),
         'Pilot must target only exact approved stable identities');
 }
+if(w.SWHY_MANIFEST.modernNotesVersion===1){
+ const approved=new Map(w.SWHY_SEARCH.map(r=>[r[5],r[2]]));
+ vm.runInContext(fs.readFileSync(path.join(root,'data','modern-notes.js'),'utf8'),c,{timeout:30000});
+ const payload=w.SWHY_MODERN_NOTES;
+ demand(payload.schemaVersion===1&&payload.notes.every(note=>approved.get(note.articleId)===note.articleTitle),
+        'Modern notes must target only exact approved stable identities and original titles');
+}
 for (const id of w.SWHY_MANIFEST.builtIds){
  const m=/《十万个为什么》(.+)_([12])/.exec(id);
  vm.runInContext(fs.readFileSync(path.join(root,'data','vols',m[1]+'_'+m[2]+'.js'),'utf8'),c,{timeout:30000});
@@ -246,6 +262,7 @@ process.stdout.write('Node verified all reader JavaScript data blocks and clicka
             'exact_search_rows':len(search),'focused_search':report.get('focused_search'),'javascript':p.stdout,'byte_identical_repeat_files':repeat_files,'excluded_blob_probe_refused':True,'tracked_or_live_changes':False,
             'not_run':'Actual browser UI integration handled separately with isolated original-app shell; no PDF scan files or exports in this pack.'}
     if pilot_version is not None:result['knowledge_pilot']=pilot_report
+    if notes_version is not None:result['modern_notes']=notes_report
     report_path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
