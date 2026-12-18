@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-079-b373d374f7",
+  "kind": "article_transcription",
+  "article_id": "气象_1:079",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "b373d374f773674ba783f999113fcc202f8b04a4a9789d3409bcd42e30b51e12",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:20.309569+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王鹏飞.\nbody: Complete original snow description, byline and physical folios checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original snow crystal illustrations are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "拾起黑色的衣袖",
+      "after": "抬起黑色的衣袖",
+      "why": "Original PDF167 prints 抬."
+    },
+    {
+      "target": "p005",
+      "before": "六角形的千变百态",
+      "after": "六角形的千姿百态",
+      "why": "Original PDF168 prints 姿."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Original PDF 167 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Original PDF 168 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

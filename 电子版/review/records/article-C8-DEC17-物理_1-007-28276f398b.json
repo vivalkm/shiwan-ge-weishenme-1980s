@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_1-007-28276f398b",
+  "kind": "article_transcription",
+  "article_id": "物理_1:007",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "28276f398bbe268be03ecfd99a81686bdeb35c5ee983e9a775e8ed21ba6108b1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:40.357764+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨谋.\nbody: Complete original non-operational embankment description checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full source landscape and force illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    30,
+    31
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-river-embankment-landscape",
+      "before": "assets/restored/物理_1/007-river-embankment-landscape.png",
+      "after": "assets/restored/物理_1/007-river-embankment-landscape-full.png",
+      "why": "Original complete figure PDF 30, normalized box (0.136, 0.265, 0.637, 0.479)."
+    },
+    {
+      "target": "fig-embankment-force-comparison",
+      "before": "assets/restored/物理_1/007-embankment-force-comparison.png",
+      "after": "assets/restored/物理_1/007-embankment-force-comparison-full.png",
+      "why": "Original complete figure PDF 30, normalized box (0.174, 0.768, 0.819, 0.9)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Original PDF 30 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Original PDF 31 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

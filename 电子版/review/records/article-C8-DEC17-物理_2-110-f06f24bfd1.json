@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-110-f06f24bfd1",
+  "kind": "article_transcription",
+  "article_id": "物理_2:110",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f06f24bfd1f069ee0b91005b13b4b4348edf75ef48db6fe95861d4afd7e92d2a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:47.135559+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈嘉榴.\nbody: Complete original historical descriptive frequency explanation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the original lower front edge of the complete image.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    197,
+    198
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-television-screen-with-two-horizontal-bars",
+      "before": "assets/restored/物理_2/110-television-screen-with-two-horizontal-bars.png",
+      "after": "assets/restored/物理_2/110-television-screen-with-two-horizontal-bars-full.png",
+      "why": "Original complete figure PDF 197, normalized box (0.588, 0.51, 0.905, 0.757)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Original PDF 197 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Original PDF 198 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-106-b2c944d576",
+  "kind": "article_transcription",
+  "article_id": "物理_2:106",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "b2c944d5765f1672dba508e78f44e73a4603cbf69e86e2a9bc65495be861137e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:43.845930+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈嘉榴.\nbody: Complete original conceptual optics text and original paragraph order checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered four full original explanations and related images without neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fig01-pdf0189",
+      "before": "assets/restored/物理_2/106-fig01-pdf0189.png",
+      "after": "assets/restored/物理_2/106-fig01-pdf0189-full.png",
+      "why": "Original complete figure PDF 189, normalized box (0.625, 0.566, 0.889, 0.646)."
+    },
+    {
+      "target": "fig-fig03-pdf0190",
+      "before": "assets/restored/物理_2/106-fig03-pdf0190.png",
+      "after": "assets/restored/物理_2/106-fig03-pdf0190-full.png",
+      "why": "Original complete figure PDF 190, normalized box (0.088, 0.317, 0.423, 0.559)."
+    },
+    {
+      "target": "fig-fig04-pdf0190",
+      "before": "assets/restored/物理_2/106-fig04-pdf0190.png",
+      "after": "assets/restored/物理_2/106-fig04-pdf0190-full.png",
+      "why": "Original complete figure PDF 190, normalized box (0.368, 0.668, 0.802, 0.855)."
+    },
+    {
+      "target": "fig-fig05-pdf0191",
+      "before": "assets/restored/物理_2/106-fig05-pdf0191.png",
+      "after": "assets/restored/物理_2/106-fig05-pdf0191-full.png",
+      "why": "Original complete figure PDF 191, normalized box (0.49, 0.334, 0.863, 0.566)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF 189 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Original PDF 190 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Original PDF 191 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

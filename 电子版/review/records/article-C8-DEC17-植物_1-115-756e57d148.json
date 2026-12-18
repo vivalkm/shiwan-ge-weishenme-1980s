@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-115-756e57d148",
+  "kind": "article_transcription",
+  "article_id": "植物_1:115",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "756e57d148d731105250f4f2d7e871e1318f2a3d1f86e500e9a28da6e756718f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:23.870253+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 卞咏梅.\nbody: Full original safe text and original signature independently checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete figure base without neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    275,
+    276,
+    277,
+    278
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卞味梅",
+      "after": "卞咏梅",
+      "why": "Original signature on PDF278 reads 卞咏梅."
+    },
+    {
+      "target": "fig-spruce-and-television-tower",
+      "before": "assets/restored/植物_1/115-spruce-and-television-tower.png",
+      "after": "assets/restored/植物_1/115-spruce-and-television-tower-full.png",
+      "why": "Original complete figure PDF 276, normalized box (0.664, 0.475, 0.896, 0.872)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Original PDF 275 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 276,
+      "view": "full_page",
+      "note": "Original PDF 276 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Original PDF 277 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-116-c965d1da89",
+  "kind": "article_transcription",
+  "article_id": "植物_1:116",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "c965d1da89da02f4365dd48315b453e45526e550a241c836bdffe84427c463cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:27.122890+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Full original geological indicator-plant description and folio seams checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the complete leaves on the original illustration without prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    278,
+    279,
+    280
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-copper-indicator-plant",
+      "before": "assets/restored/植物_1/116-copper-indicator-plant.png",
+      "after": "assets/restored/植物_1/116-copper-indicator-plant-full.png",
+      "why": "Original complete figure PDF 279, normalized box (0.134, 0.667, 0.393, 0.89)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Original PDF 279 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Original PDF 280 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

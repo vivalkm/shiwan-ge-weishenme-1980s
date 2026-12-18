@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_1-004-b3a81d3492",
+  "kind": "article_transcription",
+  "article_id": "物理_1:004",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "b3a81d349206a627e8f1f5a1cd4abd07c7f332000664add6c6be0198afa2878c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:33.769932+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 周扃.\nbody: Complete original prose and physical byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full original measurement bar without adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    24,
+    25,
+    26
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-platinum-iridium-metre-bar",
+      "before": "assets/restored/物理_1/004-platinum-iridium-metre-bar.png",
+      "after": "assets/restored/物理_1/004-platinum-iridium-metre-bar-full.png",
+      "why": "Original complete figure PDF 25, normalized box (0.576, 0.323, 0.899, 0.452)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Original PDF 24 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Original PDF 25 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Original PDF 26 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

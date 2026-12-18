@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-117-fd2f3d0844",
+  "kind": "article_transcription",
+  "article_id": "植物_1:117",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "fd2f3d084481302196b7cf061d9969d15b4d8de176052753a589a424450af575",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:43:30.481912+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪劲武.\nbody: Full original pine description and site labels checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored clean full foreground and roots of both original images.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    280,
+    281
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-huangshan-welcoming-pine",
+      "before": "assets/restored/植物_1/117-huangshan-welcoming-pine.png",
+      "after": "assets/restored/植物_1/117-huangshan-welcoming-pine-full.png",
+      "why": "Original complete figure PDF 280, normalized box (0.468, 0.568, 0.883, 0.872)."
+    },
+    {
+      "target": "fig-huangshan-pines-rock-face",
+      "before": "assets/restored/植物_1/117-huangshan-pines-rock-face.png",
+      "after": "assets/restored/植物_1/117-huangshan-pines-rock-face-full.png",
+      "why": "Original complete figure PDF 281, normalized box (0.096, 0.107, 0.496, 0.285)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Original PDF 280 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "Original PDF 281 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

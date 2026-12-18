@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r33`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r34`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -361,6 +361,13 @@ break, and 057/059/060 use complete weather illustrations. Physics II
 conceptual art. The historical powered-enclosure discussion in 104 was not
 reopened. Previously restored Physics I 001–003 already have legacy
 illustration overlays, so no duplicate blocks were added.
+
+Next exact safe passes: Animals I 038 restores the first printed pronunciation;
+Meteorology I 079 restores two literal snow-crystal readings; Plant I 115–117
+restore an original byline and complete illustrations. Physics I 004/006/007 and
+Physics II 106/110 now use the full original crop extents, without duplicate legacy
+illustrations. Weather I 066–075 was not freshly verified where text access was
+limited to metadata. Safe checks continue independently in the next ranges.
 
 ## Offline release preflight
 
