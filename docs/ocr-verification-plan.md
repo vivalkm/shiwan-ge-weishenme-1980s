@@ -82,6 +82,42 @@ editable baseline from regenerated output after proofreading begins.
   reconstruction, and a partial legacy build can remove other generated volumes.
 - Keep the existing pause on generating combined PDFs unless explicitly requested.
 
+## Editorial practice for risky historical wording
+
+Default to an accurate digital edition, not a silently modernized one. Preserve
+scan-checked historical wording, context, and illustrations when they can be
+shown responsibly. Outdated terminology or a superseded explanation alone is
+not a reason to omit an article. Record transcription fidelity separately from
+whether advice is safe, current, or suitable for display.
+
+- **Make the issue visible at the point of reading.** Keep the article in its
+  normal contents and reader route. Place a conspicuous, always-visible
+  `安全提示 · 非原书内容` immediately before the statement or illustration a
+  reader might copy. If it affects the whole reading, add a brief note near
+  the top as well. A bottom note alone is not enough. Label editorial text
+  separately from the original, and do not rely on color alone.
+- **Explain why, not just what to avoid.** Identify the specific claim or
+  historical method, say what makes it risky or misleading in plain language,
+  and give a useful safer alternative or a link to current guidance where
+  applicable. Distinguish a genuine historical observation from a safe method
+  to repeat. Cite a reliable primary or authoritative source; distinguish
+  established facts from uncertainties. Use ordinary modern notes for scientific
+  updates that do not need a safety callout.
+- **Keep context attached.** The warning must travel with the historical
+  material in reader and print views. Don't show a passage or image that
+  depends on its warning as an unqualified search snippet, preview, or export.
+- **Be explicit about exceptions.** Where a warning cannot make actionable
+  harmful details suitable for the reader, leave the archival original intact,
+  record the affected passage or image and why it is withheld, and expose only
+  appropriate non-procedural context. Keep that disposition in the review index;
+  don't silently trim the original or mark an excerpt as the complete article.
+- **Record and verify.** Log the stable article ID, PDF page and block or figure,
+  warning rationale, citations, and reader disposition. Confirm the reader's
+  actual output separates original from editorial text and shows the warning
+  before the passage or image it applies to. For example, the sunspot article
+  retains the historical reference but the adjacent note explains why apparent
+  dimness is not proof that the eye is protected.
+
 ## Efficient comparison method
 
 Render scans once at about 300 DPI and cache them; zoom/crop ambiguous material.

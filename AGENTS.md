@@ -4,6 +4,9 @@ For work on OCR, proofreading, or the ebook build, read
 `docs/ocr-verification-plan.md` and `docs/ocr-verification-status.md` first.
 They record the agreed design, completed work, and the next resumable chunk.
 
+Before preparing a reader-facing article with risky historical wording or art,
+follow [Editorial practice for risky historical wording](docs/ocr-verification-plan.md#editorial-practice-for-risky-historical-wording).
+
 Update the status file after each chunk and before pausing. Record partial work,
 validation, blockers, and an exact next action. Do not mark text as scan-verified
 merely because it was imported or passed automated checks.

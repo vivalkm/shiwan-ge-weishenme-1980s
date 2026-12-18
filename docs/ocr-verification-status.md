@@ -177,6 +177,12 @@ remain hazards; and the telescope drawing does not show protective equipment.
 The projection clarification cites the American Astronomical Society.
 Original wording and artwork are unchanged in this refinement.
 
+General practice confirmed on 2026-12-18:
+[Editorial practice for risky historical wording](ocr-verification-plan.md#editorial-practice-for-risky-historical-wording)
+now applies to all volumes. Preserve the original when suitable, put a labeled
+note beside the risky claim or image, explain why, and verify that context is
+not lost in reader, search or print. Documentation only; no reader rebuild.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification
