@@ -34,12 +34,12 @@
   },
   "created_at": "2026-12-16T06:19:30.529392+00:00",
   "completed": [
-    "化学_2:016"
+    "化学_2:016",
+    "化学_2:019"
   ],
   "remaining": [
     "化学_2:017",
     "化学_2:018",
-    "化学_2:019",
     "化学_2:020"
   ],
   "findings": [],
@@ -81,11 +81,14 @@
     "source/articles/化学_2/018.json",
     "source/articles/化学_2/019.json",
     "source/articles/化学_2/020.json",
-    "source/context/illus.json"
+    "source/context/illus.json",
+    "assets/restored/化学_2/019-packaged-food.png",
+    "review/records/article-risk-context-化学_2-019-2026-12-18.json"
   ],
   "next_action": "Resume C6-B090.",
   "sealed_articles": {
-    "化学_2:016": "article-C6-B089-化学_2-016-80ad3368c0"
+    "化学_2:016": "article-C6-B089-化学_2-016-80ad3368c0",
+    "化学_2:019": "article-risk-context-化学_2-019-2026-12-18"
   },
   "record_ids": [
     "mapping-C6-B089",
@@ -93,13 +96,14 @@
     "article-C6-B089-化学_2-017-followup",
     "article-C6-B089-化学_2-018-followup",
     "article-C6-B089-化学_2-019-followup",
-    "article-C6-B089-化学_2-020-followup"
+    "article-C6-B089-化学_2-020-followup",
+    "article-risk-context-化学_2-019-2026-12-18"
   ],
   "checkpoint_article_sha256": {
     "化学_2:016": "da2d906f3a11a1d9f80da8972a47f2b201adb1a91e22ae1a82b174abe6673fb0",
     "化学_2:017": "68fa716f037962434009bb1ddcfdba933ae2559c3cabb4bed62e508e829d23e8",
     "化学_2:018": "c392ecda320a880423bdb95af7e9935253ed6b882f4528720557a72bd2399cf8",
-    "化学_2:019": "67f19a57fe45200ed306516942740aa69b4d6778864e7b19a3152f56d778d126",
+    "化学_2:019": "249e20f3b2a609df22688655a63429ca566fd999a0d72938ae694cb0440ea91e",
     "化学_2:020": "f50a6d15a5b021fd1265f24a082ce8d1d9a197dcbd3feff774166efd40fa2343"
   },
   "reviewed_pdf_pages": [
@@ -117,7 +121,7 @@
     57
   ],
   "finished_at": "2026-12-16T06:23:31.559189+00:00",
-  "updated_at": "2026-12-17T19:05:54.748020+00:00",
+  "updated_at": "2026-12-18T19:17:35.269000+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "017–020: legacy high-risk processes or quantified settings remain unchanged and unverified. PDF57 starts 021 exclusively; the held legacy 020 still has the old additional candidate association.",
@@ -125,6 +129,7 @@
     "017 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 48–51. Historical industrial production details remain on editorial hold.",
     "018 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 51–53. Historical luminous plastic formulation and handling material remain on editorial hold.",
     "019 follow-up. Confirmed the printed heading and 鲁正国、湜介 credit, with the article occupying PDF 53–55. Historical advice and safety assertions about storing food in unidentified plastic remain on editorial hold.",
-    "020 follow-up. Confirmed the printed heading and 蒋冀平 credit, with the article occupying PDF 55–56. Historical plating preparation and working conditions remain on editorial hold."
+    "020 follow-up. Confirmed the printed heading and 蒋冀平 credit, with the article occupying PDF 55–56. Historical plating preparation and working conditions remain on editorial hold.",
+    "2026-12-18 source recheck: 019 now verified with its complete illustration and a separate cited note correcting obsolete food-contact safety claims; adjacent articles remain held."
   ]
 }

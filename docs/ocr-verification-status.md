@@ -22,6 +22,14 @@ The separate modern science explanation and sources now appear below the
 article in 当代科学进展 · 按主题补注, even when legacy notes are turned off.
 The duplicate top callout is hidden only for this article.
 
+## Scan continuation: food-contact packaging
+
+- Restored the complete verified 化学_2:019 with the missing question,
+  original paragraph breaks and complete illustration. A separate FDA/USDA
+  note explains why food-contact labels and intended uses matter.
+- Latest total: 1,633 fully verified articles, plus two contextual Astronomy
+  entries; 278 legacy entries remain outside the reader.
+
 ## Scan continuation: eucommia, mangoes, contact lenses, and dumplings
 
 - Restored the independently headed 杜仲 article as 植物_1:150, including two

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-化学_2-019-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "化学_2:019",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "665a59643eb4d2415940454127927ab14fc9868a6907d4efbc3d83f8a474b6ea",
+  "result": "verified",
+  "reviewer": "Independent original scan recheck and dot integration",
+  "reviewed_at": "2026-12-18T19:11:19.464083+00:00",
+  "method": "Visually compared the complete bounded original article, exact title and closing credit, printed folios, and complete original illustration. Historical wording is preserved after OCR repairs; current food-contact guidance appears only as separately labeled adjacent context.",
+  "pdf_pages": [
+    53,
+    54,
+    55
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 boundaries",
+      "before": "Three printed paragraphs collapsed and question missing",
+      "after": "Restore both paragraph boundaries and the standalone printed question",
+      "why": "PDF 53–54 shows the sequence with original indentation and a separate heading-like question."
+    },
+    {
+      "target": "p004 punctuation",
+      "before": "以甲醛为基本材料合成的塑料在与水",
+      "after": "以甲醛为基本材料合成的塑料，在与水",
+      "why": "Comma printed at the PDF 54–55 continuation."
+    },
+    {
+      "target": "fig-019-packaged-food",
+      "before": "Legacy context image with cut right edge and false OCR caption",
+      "after": "Complete original two-package figure in reading order, with no external caption",
+      "why": "PDF 53 crop includes the entirety of both packages; the printed package lettering is part of the picture."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed 40; bounded title and opening, standalone restored question, start of next paragraph, and complete original illustration. Neighboring article 018 is not part of this review."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Printed 41; continuation and separate paragraphs visually compared; this leaf pertains only to 019."
+    },
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Printed 42; final continuation, legacy conclusion and closing 鲁正国、湜介 credit above next heading. No neighboring body reviewed."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0053-heading.png",
+      "sha256": "874152258f8cf2151a0885f37210b0f10873fbf17e0f4c440091098d7064ed01",
+      "pdf_pages": [
+        53
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0055-credit.png",
+      "sha256": "8ef0eda4f4d9e045c47b27a2cdd2cc1728b36695b5334fc2e914c05bacb227ac",
+      "pdf_pages": [
+        55
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0055-heading.png",
+      "sha256": "e230003800fe7b00e8298beb3c378a12f94f4744e4f67dd822ab14a0e60d0d48",
+      "pdf_pages": [
+        55
+      ]
+    }
+  ]
+}
