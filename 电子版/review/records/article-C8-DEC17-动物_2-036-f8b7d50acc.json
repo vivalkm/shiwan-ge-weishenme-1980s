@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-036-f8b7d50acc",
+  "kind": "article_transcription",
+  "article_id": "动物_2:036",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "f8b7d50accef4164a59ba14c0d2d5b195048fff950deaf0dc91b69912bde6199",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:33:45.022625+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王家骏.\nbody: Complete safe original bird article and signature compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: All three complete original SVG illustrations preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "兀鹫的大型猛禽",
+      "after": "兀鹫〔jiù〕的大型猛禽",
+      "why": "PDF78 prints the jiù gloss."
+    },
+    {
+      "target": "p005",
+      "before": "隼类猛禽",
+      "after": "隼〔sǔn〕类猛禽",
+      "why": "PDF78 prints the sǔn gloss."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF 77 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Original PDF 78 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

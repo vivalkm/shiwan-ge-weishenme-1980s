@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-041-8474908c12",
+  "kind": "article_transcription",
+  "article_id": "动物_2:041",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "8474908c12aec6c3540ad3af3c6dc49599a88aed37febd9db0533cd1747fd993",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:33:38.383655+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 唐蟾珠.\nbody: Complete original benign discussion of bird posture compared, with both figures and attribution.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original illustrations are complete and unchanged.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "常能见到鹭鸶、鹤等鸟类只用一只脚站着。",
+      "after": "常能见到鹭鸶〔lùsī〕、鹤等鸟类只用一只脚站着。",
+      "why": "PDF86 original explicitly includes the in-line lùsī gloss."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

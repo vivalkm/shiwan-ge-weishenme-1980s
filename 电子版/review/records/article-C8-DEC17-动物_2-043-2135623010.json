@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-043-2135623010",
+  "kind": "article_transcription",
+  "article_id": "动物_2:043",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "2135623010befbec6efaac0ba95de8d40302e15b97e0fd9fe33e94b45fde1d1f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:33:41.656228+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王世维.\nbody: Complete original benign discussion of wild geese and original signature compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original complete figures are unchanged.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "大雁发出“嘎、嘎”叫声干什么呀？",
+      "after": "大雁发出“嘎、嘎”的叫声干什么呀？",
+      "why": "PDF89 original includes 的 after the quoted sound."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF 88 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

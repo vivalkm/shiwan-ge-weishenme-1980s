@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r56`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r57`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -475,6 +475,8 @@ Animals II 011 restores the original printed pronunciation in 上颞〔niè〕�
 Animals II 029 now matches the printed 凤 character and the first pronunciation gloss. Animals II 030 restores the bracketed pronunciation only at the first occurrence on PDF 67. Both stable IDs, credit lines and already-complete original illustrations are unchanged.
 
 Animals II 013 restores the original pronunciation on PDF 37; Animals II 033 restores both printed bone-name pronunciations on PDF 72. Their original figures and stable IDs are unchanged; neighboring fully safe Animals II 032 matched the scan without corrections. Archive and excluded scopes retain their existing states.
+
+Animals II 036/041/046 restore the printed glosses 兀鹫〔jiù〕, 隼〔sǔn〕, 鹭鸶〔lùsī〕 and 纸鹞〔yào〕. Animals II 043 restores the printed 的 after the quotation. The source-complete figures and stable IDs are unchanged.
 
 ## Offline release preflight
 
