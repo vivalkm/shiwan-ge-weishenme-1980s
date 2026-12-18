@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-131-ac4ce171fa",
+  "kind": "article_transcription",
+  "article_id": "数学_1:131",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "ac4ce171fa13d87c33450fd7033e14593d6696019d30e217acf7805dca29e5a0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:07.020585+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵宪初.\nbody: Complete original source text and printed chronology checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the full Zhejiang map.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    305,
+    306
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "但随着计算工具不断发展，1976年终于在电子计算机帮助下",
+      "after": "但随着计算工具的不断发展，1976年，终于在电子计算机的帮助下",
+      "why": "Original PDF 306 includes both 的 characters and a comma after the year."
+    },
+    {
+      "target": "fig-four-color-zhejiang-map",
+      "before": "assets/restored/数学_1/131-four-color-zhejiang-map.png",
+      "after": "assets/restored/数学_1/131-four-color-zhejiang-map-full.png",
+      "why": "Original complete figure PDF 305, normalized box (0.202, 0.652, 0.832, 0.884)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 305,
+      "view": "full_page",
+      "note": "Original PDF 305 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 306,
+      "view": "full_page",
+      "note": "Original PDF 306 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

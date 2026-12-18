@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-128-26dcb37ac4",
+  "kind": "article_transcription",
+  "article_id": "数学_1:128",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "26dcb37ac415a527b9e73c66bbed10690cd96f68b65765f19356612f5726426d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:00.616292+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谈祥柏.\nbody: Full mathematical and optical explanation and values checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both clipped original figures; thermometer was already intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    186,
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-resistor-nomogram",
+      "before": "assets/restored/数学_1/128-resistor-nomogram.png",
+      "after": "assets/restored/数学_1/128-resistor-nomogram-full.png",
+      "why": "Original complete figure PDF 187, normalized box (0.175, 0.535, 0.746, 0.77)."
+    },
+    {
+      "target": "fig-convex-lens",
+      "before": "assets/restored/数学_1/128-convex-lens.png",
+      "after": "assets/restored/数学_1/128-convex-lens-full.png",
+      "why": "Original complete figure PDF 188, normalized box (0.231, 0.475, 0.713, 0.639)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Original PDF 186 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF 187 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Original PDF 188 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

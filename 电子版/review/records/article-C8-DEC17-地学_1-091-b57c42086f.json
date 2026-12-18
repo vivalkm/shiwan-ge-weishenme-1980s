@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-091-b57c42086f",
+  "kind": "article_transcription",
+  "article_id": "地学_1:091",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "b57c42086f5b65c23e2103644f54836c0f35fe052c3cef48af3547ec9ddc41be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:16.832414+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 冷兆和.\nbody: Complete original descriptive prose and boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Removed unrelated prose while preserving bridge, tree and foreground.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    225,
+    226
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig001",
+      "before": "assets/restored/地学_1/091-p225-ocr-01.svg",
+      "after": "assets/restored/地学_1/091-p225-ocr-01-full.png",
+      "why": "Original complete figure PDF 225, normalized box (0.098, 0.634, 0.556, 0.887)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Original PDF 225 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Original PDF 226 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

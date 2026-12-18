@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-117-605e1d594b",
+  "kind": "article_transcription",
+  "article_id": "植物_2:117",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "605e1d594b0a8ae72835953f7c327f3173ae09c6d76f915e362f25e388b4c341",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:24.055698+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 马炜梁.\nbody: Complete original bamboo treatment in descriptive agricultural context checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the full shoot head and cleaned surrounding prose from rhizome illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "玉兰片、风尾、羊角",
+      "after": "玉兰片、凤尾、羊角",
+      "why": "Original PDF 233 clearly prints 凤."
+    },
+    {
+      "target": "fig-bamboo-shoot-types",
+      "before": "assets/restored/植物_2/117-bamboo-shoot-types.png",
+      "after": "assets/restored/植物_2/117-bamboo-shoot-types-full.png",
+      "why": "Original complete figure PDF 231, normalized box (0.088505, 0.619079, 0.466938, 0.811842)."
+    },
+    {
+      "target": "fig-bamboo-rhizome-and-shoot",
+      "before": "assets/restored/植物_2/117-bamboo-rhizome-and-shoot.png",
+      "after": "assets/restored/植物_2/117-bamboo-rhizome-and-shoot-full.png",
+      "why": "Original complete figure PDF 232, normalized box ((0.198372, 0.539474, 0.81587, 0.840132), (0.198372, 0.539474, 0.448627, 0.778947), (0.198372, 0.778947, 0.81587, 0.840132))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Original PDF 231 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Original PDF 232 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Original PDF 233 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

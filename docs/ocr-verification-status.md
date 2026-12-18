@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,615 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,881 pages covered by known verified articles and 2,836
+totals are 1,902 sources, 1,614 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,880 pages covered by known verified articles and 2,835
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r21`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r22`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -253,6 +253,13 @@ has the original title and signature, but no verified body claim and F017
 continues unchanged. Held historical safety passages were not rechecked.
 Continue Math I 128–133, Earth I 089–093, Plant I 084 onward, Plant II 115–119,
 and Physics II 071–075 in separate consecutive ranges.
+
+Scan continuation: Math I 128/130–133 received nine cleaned original
+figures and exact prose corrections in 130 and 131. 129 matched unchanged.
+Earth I 091 lost stray adjacent text from its figure. Plant II 116–118 has
+five restored figures and the printed term 凤尾 in 117. Plant II 124 is only
+an archival entry pending editorial hold F180. Continue unaffected
+work across the next separate ranges without waiting for approval.
 
 ## Offline release preflight
 

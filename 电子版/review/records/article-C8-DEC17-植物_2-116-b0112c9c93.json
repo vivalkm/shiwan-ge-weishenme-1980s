@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-116-b0112c9c93",
+  "kind": "article_transcription",
+  "article_id": "植物_2:116",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b0112c9c93f75dd8d875a712a03d3817155985d6b723c46adbb0cbb0b74a8f6c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:20.478434+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王缉民.\nbody: Complete original history and descriptive text of commercial edible fungi checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored clean original mushroom illustrations. Existing straw-mushroom illustration preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    229,
+    230,
+    231
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-shiitake-mushrooms",
+      "before": "assets/restored/植物_2/116-shiitake-mushrooms.png",
+      "after": "assets/restored/植物_2/116-shiitake-mushrooms-full.png",
+      "why": "Original complete figure PDF 229, normalized box (0.083418, 0.498684, 0.271617, 0.6)."
+    },
+    {
+      "target": "fig-agaricus-mushrooms",
+      "before": "assets/restored/植物_2/116-agaricus-mushrooms.png",
+      "after": "assets/restored/植物_2/116-agaricus-mushrooms-full.png",
+      "why": "Original complete figure PDF 230, normalized box (0.712106, 0.645395, 0.925738, 0.765789)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Original PDF 229 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Original PDF 230 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Original PDF 231 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-130-33a7d3e27d",
+  "kind": "article_transcription",
+  "article_id": "数学_1:130",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "33a7d3e27dccfdc57f8dbb2f640e70b701f3a9e8f3792aadaac326a5e523c950",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:03.886769+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨荣祥.\nbody: Complete original prose, notation and figure relations checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored all three diagrams and put the induction figure with its original conclusion.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    303,
+    304,
+    305
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "要使所有相邻区域",
+      "after": "要使所有相邻的区域",
+      "why": "Original PDF 303 prints 的."
+    },
+    {
+      "target": "fig-two-color-one-line",
+      "before": "assets/restored/数学_1/130-two-color-one-line.png",
+      "after": "assets/restored/数学_1/130-two-color-one-line-full.png",
+      "why": "Original complete figure PDF 303, normalized box (0.775, 0.696, 0.934, 0.862)."
+    },
+    {
+      "target": "fig-two-color-second-line",
+      "before": "assets/restored/数学_1/130-two-color-second-line.png",
+      "after": "assets/restored/数学_1/130-two-color-second-line-full.png",
+      "why": "Original complete figure PDF 304, normalized box (0.135, 0.282, 0.462, 0.451)."
+    },
+    {
+      "target": "fig-two-color-induction",
+      "before": "assets/restored/数学_1/130-two-color-induction.png",
+      "after": "assets/restored/数学_1/130-two-color-induction-full.png",
+      "why": "Original complete figure PDF 304, normalized box (0.165, 0.709, 0.782, 0.886)."
+    },
+    {
+      "target": "fig-two-color-induction",
+      "before": "position 10",
+      "after": "after p010",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 303,
+      "view": "full_page",
+      "note": "Original PDF 303 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 304,
+      "view": "full_page",
+      "note": "Original PDF 304 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 305,
+      "view": "full_page",
+      "note": "Original PDF 305 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

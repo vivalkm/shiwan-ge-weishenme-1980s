@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-118-893e85ceee",
+  "kind": "article_transcription",
+  "article_id": "植物_2:118",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "893e85ceee3404e0c2803395950376489d57cc15c388d9dda54cf8d221af8f25",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:23:27.508115+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 蒋有条.\nbody: Complete original descriptive botany and commercial dried-food context checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the upper leaf in the original illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-daylily-anatomy",
+      "before": "assets/restored/植物_2/118-daylily-anatomy.png",
+      "after": "assets/restored/植物_2/118-daylily-anatomy-full.png",
+      "why": "Original complete figure PDF 234, normalized box (0.675483, 0.461184, 0.908444, 0.809211)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Original PDF 235 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
