@@ -28,7 +28,7 @@
   },
   "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
   "created_at": "2026-12-18T00:58:40.225711+00:00",
-  "updated_at": "2026-12-18T00:58:40.225723+00:00",
+  "updated_at": "2026-12-18T04:18:14.462640+00:00",
   "finished_at": "2026-12-18T00:58:40.225725+00:00",
   "completed": [
     "物理_1:092",
@@ -42,15 +42,17 @@
   "sealed_articles": {
     "物理_1:092": "article-C6-B320-物理_1-092-f57afd50a7",
     "物理_1:093": "article-C6-B320-物理_1-093-36ea10d9cb",
-    "物理_1:094": "article-C6-B320-物理_1-094-168c8e96e8",
-    "物理_1:095": "article-C6-B320-物理_1-095-e4f5f9074d"
+    "物理_1:094": "article-C8-DEC17-物理_1-094-3fdabcd643",
+    "物理_1:095": "article-C8-DEC17-物理_1-095-2b4cb8ed4b"
   },
   "record_ids": [
     "mapping-C6-B320",
     "article-C6-B320-物理_1-092-f57afd50a7",
     "article-C6-B320-物理_1-093-36ea10d9cb",
     "article-C6-B320-物理_1-094-168c8e96e8",
-    "article-C6-B320-物理_1-095-e4f5f9074d"
+    "article-C6-B320-物理_1-095-e4f5f9074d",
+    "article-C8-DEC17-物理_1-094-3fdabcd643",
+    "article-C8-DEC17-物理_1-095-2b4cb8ed4b"
   ],
   "reviewed_pdf_pages": [
     190,
@@ -66,8 +68,8 @@
   "checkpoint_article_sha256": {
     "物理_1:092": "52ccdb82a9f8fb89a8b5a50eaa0f7792281e1eb954fb801fb9f1d6c9d558d378",
     "物理_1:093": "f9c2aa569b5f10a29d58090cdf65d16cad89ce257b53b7cc09c48e27d4c584b0",
-    "物理_1:094": "a93408b51c39a421080a9dab1f431261f708212f7be75e5f0a44d09bc991cb12",
-    "物理_1:095": "f8853333f27586e27fe04abde4ff80bfc4d14fb143c74b988e20aea61becb134"
+    "物理_1:094": "5c689a1451fa6c32a2216a819855fd63f55ae3fa06de0c4bc67aac5b7e11806b",
+    "物理_1:095": "47f7406a181cc9172625c4567f620fe8ea0270c75fb743ea0b7db7495f59c87d"
   },
   "next_action": "Continue C6-B321 at Physics I 096 on PDF 198.",
   "changed_files": [
@@ -100,6 +102,15 @@
     "source/articles/物理_1/094.json",
     "source/articles/物理_1/095.json",
     "source/context/illus.json",
-    "source/volumes/物理_1.json"
+    "source/volumes/物理_1.json",
+    "review/records/article-C8-DEC17-物理_1-094-3fdabcd643.json",
+    "assets/restored/物理_1/094-theater-reflection-diagrams-full.png",
+    "review/records/article-C8-DEC17-物理_1-095-2b4cb8ed4b.json",
+    "assets/restored/物理_1/095-traditional-chime-bells-full.png",
+    "assets/restored/物理_1/095-water-cup-chimes-full.png"
+  ],
+  "observations": [
+    "Follow-up: 物理_1:094: 2 scan-confirmed correction(s). Complete verification renewed.",
+    "Follow-up: 物理_1:095: 2 scan-confirmed correction(s). Complete verification renewed."
   ]
 }

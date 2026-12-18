@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r45-rebuilt`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r46`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -462,6 +462,8 @@ are restored; Plant I 147 now keeps the exact original caption 地衣的诞生 a
 complete uncaptained figures separately. Other safe no-change ranges remain valid; continue separate
 source-proofed batches and keep the application handoff anchored to verified
 article IDs rather than display order.
+
+Physics I 094–098 were checked against the scan again. Two printed sound-and-music readings and seven complete original figures were restored, preserving five existing article IDs and original reading order.
 
 ## Offline release preflight
 
