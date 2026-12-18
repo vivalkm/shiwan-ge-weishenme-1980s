@@ -161,6 +161,38 @@ and generated files in the checkout are not changed. No publication was made.
 The next roadmap step is a small, optional concept and related-article pilot
 that remains distinct from the verified source text.
 
+## Optional topic browsing pilot (2026-12-17, PT)
+
+The existing reader can opt into five trial topics spanning seven verified
+articles in Mathematics I, Astronomy I and Meteorology I. The small registry
+also contains three suggested links, kept separate from original article
+links. The interface labels this as assistant-authored editorial navigation,
+not part of the scanned book or a human editorial review. Tags are based on
+verified titles, and no surveys, generated summaries or modern scientific
+claims were added.
+
+The **normal build remains off**. It requests no pilot script or data, and
+does not display a topic control. To build a separate local trial:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --knowledge-pilot --output 电子版/.work/verified-reader-topics
+```
+
+Open that copy's `index.html` in Edge and select **主题试验**. For example,
+廿四个节气 finds the matching Astronomy and Meteorology articles under
+二十四节气. Suggested links appear under **编辑试验 · 非原书内容** only
+while the pilot is enabled. No user data is saved or sent.
+
+The opt-in builder reads only the committed registry at the selected
+revision. It rejects unverified IDs, stale title/page/review fingerprints,
+duplicate entries and invalid relations before emitting pilot data. Both
+build modes preserve all 1,611 verified articles and leave the 291
+exclusions out. Original article/illustration/search data compared
+byte-for-byte across modes. Tests: 76 Node, six Python pilot validator
+cases, and 32 default, 39 opted-in desktop, and 40 opted-in narrow Edge
+checks on the existing reader. No source, existing preview or production
+output was altered. The candidate links are not automatically promoted.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "3cddce5d2191b50458c6c6c8a69764a0b3808970",
+  "provenance": {
+    "origin": "assistant",
+    "basis": "verified-title",
+    "labelZh": "由助手依据已校对篇名拟订；属于试验性的编辑导航，不是原书内容，未经人工审定。"
+  },
+  "concepts": [
+    {
+      "id": "time-angle-units",
+      "type": "topic",
+      "label": "六十进位制",
+      "aliases": [
+        "六十进制",
+        "60进位制",
+        "60进制"
+      ]
+    },
+    {
+      "id": "earth-rotation-day",
+      "type": "topic",
+      "label": "地球自转与一天",
+      "aliases": []
+    },
+    {
+      "id": "solar-terms",
+      "type": "topic",
+      "label": "二十四节气",
+      "aliases": [
+        "廿四节气",
+        "廿四个节气",
+        "二十四个节气"
+      ]
+    },
+    {
+      "id": "seasons",
+      "type": "topic",
+      "label": "四季",
+      "aliases": [
+        "春夏秋冬"
+      ]
+    },
+    {
+      "id": "daylight-shadow-length",
+      "type": "topic",
+      "label": "日照与影长",
+      "aliases": []
+    }
+  ],
+  "articleTags": [
+    {
+      "articleId": "数学_1:005",
+      "conceptId": "time-angle-units",
+      "title": "为什么时间和角度的单位都用60进位制？",
+      "printedPage": 11,
+      "contentSha256": "3280506845790a1d43b75be138eccb532d29142083be83dd1be01566fccaa767",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "数学_1:084",
+      "conceptId": "daylight-shadow-length",
+      "title": "为什么人影有时比人长，有时比人短？",
+      "printedPage": 225,
+      "contentSha256": "a87d1cf5b10d0704dfb02768189c14f2560992a7b4b81052747c5405c93d9dd1",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:121",
+      "conceptId": "earth-rotation-day",
+      "title": "地球自转一周不是24小时，为什么一天是24小时？",
+      "printedPage": 273,
+      "contentSha256": "cb6767aa6e6d7765263311208a008f52ff2c7bddfe9d56446d1627f07fda6d2f",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:129",
+      "conceptId": "solar-terms",
+      "title": "廿四节气是阴历的，还是阳历的？",
+      "printedPage": 290,
+      "contentSha256": "303c9a78257d1eab7c417afec132e52ce0d01058f40e04693db41a9d290c16f0",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:016",
+      "conceptId": "seasons",
+      "title": "一年中的春夏秋冬四季是怎样划分的？",
+      "printedPage": 33,
+      "contentSha256": "7de5aeea47572f1f72c70ff2a36b4f59ebd84530dd5302f6e69a38300a0685f6",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:025",
+      "conceptId": "seasons",
+      "title": "在北半球为什么冬天地球离太阳近，天气反而冷；夏天地球离太阳远，反而热？",
+      "printedPage": 52,
+      "contentSha256": "1303cfbddcdda95cd337fd277a21eaecfee706885f25256ff528711d67d4d4b1",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:045",
+      "conceptId": "solar-terms",
+      "title": "廿四个节气是怎样定出来的？",
+      "printedPage": 95,
+      "contentSha256": "fc58acca6d403057d0a75f1398ceabed4c1ef01bf1534a5a025ec34b90088ae4",
+      "evidence": "verified-title",
+      "decision": "approved"
+    }
+  ],
+  "edges": [
+    {
+      "sourceId": "天文_1:129",
+      "targetId": "气象_1:045",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "都是在问二十四节气：一篇问它属于哪一种历法，另一篇问它是怎样划定的。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "数学_1:005",
+      "targetId": "天文_1:121",
+      "type": "background_for",
+      "rationaleZh": "先读时间和角度为何采用六十进位制，再读地球自转一周和一天的计时差别。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "气象_1:016",
+      "targetId": "气象_1:025",
+      "type": "background_for",
+      "rationaleZh": "先看春夏秋冬怎样划分，再看北半球冬夏冷暖与地球离太阳远近的问题。",
+      "decision": "candidate"
+    }
+  ]
+}

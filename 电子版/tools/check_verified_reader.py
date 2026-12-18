@@ -42,6 +42,14 @@ def main():
         require(report['approved_notes_included']==report['scan_files_included']==0,'Report claims notes/scan inclusion')
         manifest=loadjs('manifest.js','SWHY_MANIFEST')
         catalog=loadjs('catalog.js','SWHY_CATALOG')
+        pilot_version=manifest.get('knowledgePilotVersion')
+        require(('knowledgePilotVersion' not in manifest or type(pilot_version) is int and pilot_version==1)
+                and (pilot_version is not None)==('knowledge_pilot' in report),'Knowledge pilot marker/provenance mismatch')
+        if pilot_version is not None:
+            from verified_knowledge_pilot import read_pilot
+            pilot,pilot_report=read_pilot(g,d)
+            require(loadjs('knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT')==pilot and report['knowledge_pilot']==pilot_report,
+                    'Knowledge pilot bytes or provenance do not match the approved frozen registry')
         cons=loadjs('concepts.js','SWHY_CONCEPTS')
         gallery=loadjs('illus.js','SWHY_ILLUS')
         editorial=loadjs('identity.js','SWHY_EDITORIAL_CASES')
@@ -169,6 +177,7 @@ def main():
             assetfiles.add(path)
         abi_js={'data/'+n+'.js' for n in ('manifest','catalog','concepts','illus','search','identity')}
         if focused is not None:abi_js.add('data/search-fields.js')
+        if pilot_version is not None:abi_js.add('data/knowledge-pilot.js')
         abi_js.update('data/vols/'+v['id']+'.js' for v in vols)
         shell_files=shell_names((OUT/'index.html').read_bytes())
         actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
@@ -200,6 +209,14 @@ if(w.SWHY_MANIFEST.searchFieldsVersion===1){
  const ends=w.SWHY_SEARCH_FIELDS[row[5]].bodyEnds;
  demand(at>=0&&ends.some(end=>at<end&&end<at+needle.length),'Known cross-block false match must be split');
 }
+if(w.SWHY_MANIFEST.knowledgePilotVersion===1){
+ const approved=new Set(w.SWHY_SEARCH.map(r=>r[5]));
+ vm.runInContext(fs.readFileSync(path.join(root,'data','knowledge-pilot.js'),'utf8'),c,{timeout:30000});
+ const pilot=w.SWHY_KNOWLEDGE_PILOT;
+ demand(pilot.schemaVersion===1&&pilot.articleTags.every(t=>approved.has(t.articleId))&&
+        pilot.edges.every(e=>approved.has(e.sourceId)&&approved.has(e.targetId)),
+        'Pilot must target only exact approved stable identities');
+}
 for (const id of w.SWHY_MANIFEST.builtIds){
  const m=/《十万个为什么》(.+)_([12])/.exec(id);
  vm.runInContext(fs.readFileSync(path.join(root,'data','vols',m[1]+'_'+m[2]+'.js'),'utf8'),c,{timeout:30000});
@@ -228,6 +245,7 @@ process.stdout.write('Node verified all reader JavaScript data blocks and clicka
             'pending_unpinned':pending,'cases_including_withheld_source':len(editorial),
             'exact_search_rows':len(search),'focused_search':report.get('focused_search'),'javascript':p.stdout,'byte_identical_repeat_files':repeat_files,'excluded_blob_probe_refused':True,'tracked_or_live_changes':False,
             'not_run':'Actual browser UI integration handled separately with isolated original-app shell; no PDF scan files or exports in this pack.'}
+    if pilot_version is not None:result['knowledge_pilot']=pilot_report
     report_path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))
 

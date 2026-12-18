@@ -60,6 +60,8 @@ need(not any((PACK/p).exists() for p in ('export','source','review','corrections
 need(all(all_active[aid]['pendingLinks'] for aid in ('动物_2:106','动物_2:128')), 'ambiguous links unexpectedly missing or promoted')
 targets=['物理_1:121','化学_1:001','化学_1:136','天文_1:110','天文_1:137',
          '动物_1:080','动物_1:143','动物_2:106','数学_1:001','数学_1:116']
+if manifest.get('knowledgePilotVersion') == 1:
+    targets+=['天文_1:129','气象_1:045','数学_1:005']
 vol=lambda sid:'《十万个为什么》'+sid.split(':')[0]
 def slim(aid):
     a=all_active[aid]
@@ -94,7 +96,7 @@ math_text=next(b['text'] for b in all_active['数学_1:116']['blocks'] if b['kin
 stable=next((x,link) for x in all_active.values() for link in x['stableLinkCandidates']
             if all(l['t']!=link['t'] for l in x['links']))
 stable_request=dict(source=slim(stable[0]['sourceId']), target=slim(stable[1]['sourceId']), title=stable[1]['t'])
-proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
+proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),knowledgePilotVersion=manifest.get('knowledgePilotVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
            ill=ill,mathAsset=math_asset,mathText=math_text,stable=stable_request,
            pending=all_active['动物_2:106']['pendingLinks'][0]['v'] if all_active['动物_2:106']['pendingLinks'] and
               'v' in all_active['动物_2:106']['pendingLinks'][0] else None)
@@ -104,7 +106,7 @@ need(index.count('</body>') == 1 and 'assets/reader-routes.js' in index, 'untrac
 index=index.replace('</body>','<script src="probe.js"></script>\n</body>',1)
 probe='window.PROBE='+js(proof)+';\n'+r'''
 (function () {
-  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion}=window.PROBE;
+  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion,knowledgePilotVersion}=window.PROBE;
   const id=s=>'id='+encodeURIComponent(s);
   const make=(v,field)=>'#v='+encodeURIComponent(v)+'&'+field;
   const title=()=>document.getElementById('article-title').textContent;
@@ -205,12 +207,43 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
     }
     await run('verified reader never advertises an unbuilt export or scan',()=>{},
       ()=>document.getElementById('export-index')?.hidden && !document.getElementById('export-index')?.hasAttribute('href') && !href());
+    const pilotButton=document.getElementById('pilot-toggle');
+    const pilotShell=document.getElementById('pilot-shell');
+    const pilotData=()=>performance.getEntriesByType('resource').filter(x=>new URL(x.name).pathname.endsWith('/data/knowledge-pilot.js')).length;
+    if(knowledgePilotVersion===1){
+      const astronomy=E['天文_1:129'], weather=E['气象_1:045'];
+      const topicHits=()=>Array.from(document.querySelectorAll('a.pilot-topic-link[href]'));
+      const contains=(a,sid)=>a.getAttribute('href').includes(id(sid));
+      const input=q=>{const box=document.getElementById('pilot-query');box.value=q;box.dispatchEvent(new Event('input',{bubbles:true}));};
+      if(mobile && document.getElementById('layout').classList.contains('no-toc'))document.getElementById('btn-toc').click();
+      await run('eligible reader waits for explicit opt-in before loading editorial content',()=>{},
+        ()=>pilotButton&&!pilotShell.hidden&&!pilotData()&&!window.SWHY_KNOWLEDGE_PILOT&&pilotButton.getAttribute('aria-expanded')==='false');
+      await run('optional topic panel opens on user action',()=>pilotButton.click(),
+        ()=>pilotData()===1&&pilotButton.getAttribute('aria-expanded')==='true'&&topicHits().length>=7);
+      await run('an exact alias returns both solar-term articles by stable ID',()=>input('廿四个节气'),
+        ()=>topicHits().length===2&&topicHits().some(a=>contains(a,astronomy.id))&&topicHits().some(a=>contains(a,weather.id)));
+      await run('an unknown alias does not conflate unrelated expressions',()=>input('太阳日'),()=>topicHits().length===0);
+      await run('restoring the alias restores the same two links',()=>input('廿四个节气'),
+        ()=>topicHits().length===2&&topicHits().some(a=>contains(a,astronomy.id)));
+      await run('topic link loads exact original article blocks',()=>topicHits().find(a=>contains(a,astronomy.id)).click(),()=>original(astronomy));
+      await run('suggested links are in a separate editorial area',()=>{},()=>{
+        const a=document.getElementById('pilot-related');
+        return a&&!a.hidden&&!content.contains(a)&&a.textContent.includes('非原书内容')
+          &&Array.from(a.querySelectorAll('a.pilot-related-link[href]')).some(link=>contains(link,weather.id));
+      });
+      await run('editorial suggestion links to the exact verified article',()=>{
+        Array.from(document.querySelectorAll('#pilot-related a.pilot-related-link[href]')).find(a=>contains(a,weather.id)).click();
+      },()=>original(weather));
+    }else{
+      await run('default verified reader neither exposes nor requests the topic pilot',()=>{},
+        ()=>(!pilotShell||pilotShell.hidden)&&!pilotData()&&!window.SWHY_KNOWLEDGE_PILOT);
+    }
     log.dataset.status='pass';log.textContent=JSON.stringify(checks);
   })().catch(e=>{log.dataset.status='failure';log.textContent=JSON.stringify({checks,error:String(e)});});
 })();
 ''';
 static = {'index.html':index.encode('utf8'),'probe.js':probe.encode('utf8')}
-shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js'}
+shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js'}
 data_files = {'data/'+f.relative_to(PACK/'data').as_posix() for f in (PACK/'data').rglob('*.js')}
 requests=[]
 class Handler(BaseHTTPRequestHandler):
@@ -261,6 +294,10 @@ if m is None:
 result=json.loads(html.unescape(m[2]))
 if manifest.get('searchFieldsVersion') == 1:
     need(requests.count('data/search-fields.js') == 1,'focused index was not lazily fetched exactly once')
+if manifest.get('knowledgePilotVersion') == 1:
+    need(requests.count('data/knowledge-pilot.js') == 1,'opt-in metadata should load exactly once')
+else:
+    need(not any(s in requests for s in ('assets/reader-knowledge.js','data/knowledge-pilot.js')),'default reader requested optional pilot')
 need(not any(s.lower().endswith('.pdf') or s.startswith(('export/','source/','review/','corrections/')) for s in requests),'unexpected archive request')
 output={'status':m[1],'checks':result,'tested_committed_articles':targets,
         'withheld_fixture':{'id':held_id,'ordinal':held['historicalOrdinal'],'folio':held_page},

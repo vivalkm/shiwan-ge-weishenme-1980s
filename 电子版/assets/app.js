@@ -9,6 +9,9 @@
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
   var archiveLinks = M.sourceMode !== 'verified-reader-v1' &&
     !(M.verification && M.verification.scanFilesIncluded === false);
+  // The vetted pilot is session opt-in, not a setting encoded in article links.
+  var pilotEnabled = M.knowledgePilotVersion === 1 && !archiveLinks;
+  var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
   var conceptMap = {};
   C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
   var volCache = {}, searchData = null, loadingSearch = null, progressOpen = false;
@@ -352,6 +355,7 @@
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
     renderUnavailable(content);
+    renderPilotRelated(a);
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
@@ -381,6 +385,102 @@
       };
     });
   }
+  function ensurePilot() {
+    if (pilotData) return Promise.resolve(pilotData);
+    if (pilotLoading) return pilotLoading;
+    var helper = window.SWHY_READER_KNOWLEDGE ? Promise.resolve() : loadScript('assets/reader-knowledge.js');
+    pilotLoading = Promise.all([helper, loadScript('data/knowledge-pilot.js')]).then(function () {
+      var api = window.SWHY_READER_KNOWLEDGE;
+      var model = api.read(window.SWHY_KNOWLEDGE_PILOT, M.builtIds);
+      return Promise.all(model.volumes.map(function (v) {
+        return getVol(v).then(function (data) { return [v, data]; });
+      })).then(function (pairs) { return api.confirm(model, new Map(pairs)); });
+    }).then(function (model) {
+      pilotData = model;
+      return model;
+    }).catch(function (error) {
+      pilotLoading = null;
+      throw error;
+    });
+    return pilotLoading;
+  }
+  function pilotHref(article) {
+    // Native anchors keep browser history and share only an exact verified identity.
+    return articleHref(article.volume, article.id, null, null);
+  }
+  function renderPilotTopics() {
+    if (!pilotEnabled || !pilotOpen) return;
+    var query = $('pilot-query'), status = $('pilot-status'), box = $('pilot-topics');
+    query.disabled = !pilotData;
+    if (!pilotData) {
+      $('pilot-provenance').textContent = '';
+      status.textContent = pilotError ? '主题试验暂不可用。原书阅读不受影响。重新打开可重试。' : '正在核对试验导航…';
+      box.innerHTML = '';
+      return;
+    }
+    $('pilot-provenance').textContent = pilotData.provenance;
+    var shown = window.SWHY_READER_KNOWLEDGE.topics(pilotData, query.value);
+    status.textContent = shown.length ? '显示 ' + shown.length + ' 个主题' : '没有匹配的主题。';
+    box.innerHTML = shown.map(function (topic) {
+      var names = topic.aliases.length ? '<p class="pilot-aliases">别名：' + esc(topic.aliases.join('、')) + '</p>' : '';
+      return '<section class="pilot-topic"><h3>' + esc(topic.label) + '</h3>' + names + '<ul>' +
+        topic.articles.map(function (a) {
+          return '<li><a class="pilot-topic-link" href="' + esc(pilotHref(a)) + '">' + esc(a.title) + '</a></li>';
+        }).join('') + '</ul></section>';
+    }).join('');
+    Array.prototype.forEach.call(box.querySelectorAll('.pilot-topic-link'), function (link) {
+      link.onclick = function (e) {
+        // Do not hijack native hash navigation or modifier-clicks.
+        if (window.innerWidth < 900 && e && !e.defaultPrevented && e.button === 0 &&
+            !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+          setToc(false);
+          $('btn-toc').focus();
+        }
+      };
+    });
+  }
+  function renderPilotRelated(a) {
+    if (!pilotEnabled) return;
+    var box = $('pilot-related');
+    var rows = pilotOpen && pilotData && a && !routeMessage ?
+      window.SWHY_READER_KNOWLEDGE.related(pilotData, a.sourceId) : [];
+    box.hidden = !rows.length;
+    box.innerHTML = rows.length ? '<h2 id="pilot-related-heading">编辑试验 · 非原书内容</h2>' +
+      '<p class="pilot-provenance">' + esc(pilotData.provenance) + '</p><ul>' +
+      rows.map(function (entry) {
+        var kind = entry.type === 'same_topic_different_angle' ? '同主题，不同角度' : '由背景到延伸';
+        return '<li><a class="pilot-related-link" href="' + esc(pilotHref(entry.article)) + '">' +
+          esc(entry.article.title) + '</a><span class="pilot-relation-kind">' + kind +
+          '</span><p>' + esc(entry.rationaleZh) + '</p></li>';
+      }).join('') + '</ul>' : '';
+  }
+  function refreshPilotRelated() {
+    var data = volCache[state.v];
+    renderPilotRelated(data && currentArticle(data));
+  }
+  function bindPilot() {
+    if (!pilotEnabled) return;
+    var toggle = $('pilot-toggle'), panel = $('pilot-panel');
+    $('pilot-shell').hidden = false;
+    $('pilot-query').oninput = renderPilotTopics;
+    toggle.onclick = function () {
+      pilotOpen = !pilotOpen;
+      toggle.setAttribute('aria-expanded', String(pilotOpen));
+      panel.hidden = !pilotOpen;
+      if (pilotOpen) {
+        pilotError = false;
+        renderPilotTopics();
+        if (!pilotData) ensurePilot().then(function () {
+          if (pilotOpen) { renderPilotTopics(); refreshPilotRelated(); }
+        }).catch(function () {
+          pilotError = true;
+          if (pilotOpen) { renderPilotTopics(); refreshPilotRelated(); }
+        });
+      }
+      refreshPilotRelated();
+    };
+  }
+
   function go(n, allowPreviousBoundary) {
     var d = volCache[state.v]; if (!d) return;
     n = +n;
@@ -541,6 +641,7 @@
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
   }
   function bind() {
+    bindPilot();
     var exportIndex = $('export-index');
     if (archiveLinks && exportIndex) {
       exportIndex.href = 'export/index.html';

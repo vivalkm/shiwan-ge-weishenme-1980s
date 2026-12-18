@@ -172,3 +172,26 @@ a.link-row:focus-visible, a.global-item:focus-visible { outline:2px solid var(--
 #export-index[hidden] { display:none }
 
 .global-item .match-kind { color:var(--green-d) }
+
+/* Optional editorial navigation; no box or tab stop while the pilot is unavailable. */
+#pilot-shell[hidden], #pilot-panel[hidden], #pilot-related[hidden] { display:none }
+.pilot-shell { padding:0 16px 8px; font:13px/1.5 var(--ui); color:var(--ink) }
+#pilot-toggle { background:var(--green-l); color:var(--green-d); border:1px solid var(--line);
+  border-radius:5px; font:inherit; padding:5px 9px }
+#pilot-panel { max-height:min(34vh,235px); overflow:auto; margin-top:7px; padding:7px 6px;
+  border:1px solid var(--line); border-radius:5px; background:var(--paper) }
+#pilot-panel label { display:block; font-size:12px }
+#pilot-query { display:block; width:100%; padding:5px 6px; font:inherit; color:var(--ink);
+  background:var(--paper); border:1px solid var(--muted); border-radius:4px }
+.pilot-topic { margin:8px 0 0; border-top:1px solid var(--line); padding-top:5px }
+.pilot-topic h3, .pilot-related h2 { margin:0; font-size:14px; color:var(--green-d) }
+.pilot-provenance, .pilot-aliases, .pilot-status { margin:3px 0 6px; font-size:12px }
+.pilot-topic ul, .pilot-related ul { margin:4px 0 0; padding-inline-start:20px }
+.pilot-topic li, .pilot-related li { margin-block:3px }
+.pilot-topic-link, .pilot-related-link { color:var(--green-d); text-underline-offset:2px }
+.pilot-topic-link:focus-visible, .pilot-related-link:focus-visible, #pilot-toggle:focus-visible,
+#pilot-query:focus-visible { outline:2px solid var(--green); outline-offset:2px }
+.pilot-related { margin:22px 0 12px; padding:12px 13px; border:1px dashed var(--muted);
+  border-radius:6px; font:14px/1.55 var(--ui); color:var(--ink); background:var(--bg) }
+.pilot-related p { margin:4px 0 6px }
+.pilot-relation-kind { margin-inline-start:7px; font-size:12px }

@@ -14,12 +14,13 @@ RUNS=re.compile(r'[\u4e00-\u9fff]+')
 APPDATA='verified-reader-v1'
 SHELL_FILES=('index.html','assets/app.css','assets/app.js','assets/reader-routes.js')
 SEARCH_HELPER='assets/reader-search.js'
+KNOWLEDGE_HELPER='assets/reader-knowledge.js'
 SEARCH_FIELDS_VERSION=1
 
 
 def shell_names(index):
     # Older selected revisions remain buildable without the optional search UI.
-    return (*SHELL_FILES, SEARCH_HELPER) if SEARCH_HELPER.encode('ascii') in index else SHELL_FILES
+    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER) if name.encode('ascii') in index)
 
 
 def resolve_repo(repo):
@@ -66,8 +67,8 @@ def shell_blobs(root,g,shell):
             require(p.is_file(),f'Staged shell missing {name}')
             raw=p.read_bytes()
         blobs[name]=raw
-        if name=='index.html' and SEARCH_HELPER in shell_names(raw):
-            names.append(SEARCH_HELPER)
+        if name=='index.html':
+            names.extend(name for name in shell_names(raw) if name not in SHELL_FILES)
     require(b'assets/reader-routes.js' in blobs['index.html'] and
             b'scanFilesIncluded' in blobs['assets/app.js'],
             'Original reader shell lacks the verified-route/scan guards')
@@ -141,7 +142,7 @@ def historical_maps(d,vid,volume_rows,full_set):
         withheld[p].add(aid)
     return dense,byid,byord,withheld
 
-def build(root,revision,output,shell=None):
+def build(root,revision,output,shell=None,knowledge_pilot=False):
     root=resolve_repo(root)
     out=under_work(root,output)
     require(out.parent.is_dir(),'Create the dedicated ignored output parent first')
@@ -164,7 +165,6 @@ def build(root,revision,output,shell=None):
         meta=project(g,d,volume_metadata)
         COMMIT=g.commit
         d.row_factory=sqlite3.Row
-        work.mkdir()
         require(d.execute('PRAGMA integrity_check').fetchone()[0]=='ok','Invalid Stage 1 SQLite output')
         require(not d.execute('PRAGMA foreign_key_check').fetchall(),'Stage 1 has unexpected invalid foreign keys')
         verified={r[0] for r in d.execute('SELECT id FROM article')}
@@ -176,6 +176,11 @@ def build(root,revision,output,shell=None):
             LEFT JOIN article_evidence e ON e.article_id=i.id WHERE i.eligible=0
             AND (a.id IS NOT NULL OR b.article_id IS NOT NULL OR f.article_id IS NOT NULL OR e.article_id IS NOT NULL)''').fetchone(),
             'Excluded identity unexpectedly has content')
+        pilot=None
+        if knowledge_pilot:
+            from verified_knowledge_pilot import read_pilot
+            pilot,pilot_report=read_pilot(g,d)
+        work.mkdir()
         vdata={}; catalog={}; locations={}; ordered=[]; by_id={}
         volumes_meta=[]
         for vol in volumes:
@@ -318,6 +323,13 @@ def build(root,revision,output,shell=None):
                   'verification':{'verifiedArticles':len(allowed),'totalArticles':len(allowed)+len(excluded),'identityOnly':len(excluded),
                                   'notesIncluded':False,'scanFilesIncluded':False},
                   'commit':COMMIT,'private':True,'searchFieldsVersion':SEARCH_FIELDS_VERSION}
+        if pilot is not None:
+            manifest['knowledgePilotVersion']=pilot['schemaVersion']
+            h.update(b'knowledge-pilot-v1')
+            h.update(bytes.fromhex(pilot_report['registry_sha256']))
+            h.update(Path(__file__).with_name('verified_knowledge_pilot.py').read_bytes())
+            manifest.update(stamp=h.hexdigest()[:16],sourceFingerprint=h.hexdigest())
+            write_js(work,'knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT',pilot)
         write_js(work,'manifest.js','SWHY_MANIFEST',manifest)
         require(g.body_reads=={article_path(aid) for aid in allowed},'Read-body audit differs from verified metadata gate')
         report={'commit':COMMIT,'tree':g.tree,'eligible_source_digest':meta['eligible_source_digest'],'mode':APPDATA,'counts':dict(
@@ -333,6 +345,8 @@ def build(root,revision,output,shell=None):
                 'historical_page_modes':dict(collections.Counter(mode for v in vdata.values() for mode in v['historicalRoutes']['pageMode'][1:])),
                 'guards':['approved immutable article and figure blobs only','no notes/modern annotation','no full PDF or archive/export files; only allow-listed original-reader shell'],
                 'role':'Private standalone copy of the verified-only original reader'}
+        if pilot is not None:
+            report['knowledge_pilot']=pilot_report
         (work/'pack-report.json').write_text(pack_json(report)+'\n',encoding='utf-8',newline='\n')
     require(not os.path.lexists(out),'Output became occupied during build')
     work.rename(out)
@@ -344,9 +358,11 @@ def main():
     ap.add_argument('--revision',default='HEAD',help='Committed source revision (default: HEAD)')
     ap.add_argument('--output',required=True,help='New isolated path under 电子版/.work')
     ap.add_argument('--shell',help='Optional existing isolated original-reader shell under 电子版/.work')
+    ap.add_argument('--knowledge-pilot',action='store_true',
+                    help='Include vetted text-only topic metadata from the selected commit (off by default)')
     args=ap.parse_args()
     try:
-        build(args.repo,args.revision,args.output,args.shell)
+        build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot)
     except (OSError,ValueError,KeyError,subprocess.CalledProcessError) as err:
         ap.exit(1,f'Build refused: {err}\n')
 

@@ -3,6 +3,7 @@ const assert=require('node:assert/strict'), {test}=require('node:test'), vm=requ
 const helper='../assets/reader-routes.js', app='../assets/app.js';
 const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
 const appJS=fs.readFileSync(require.resolve(app),'utf8');
+const pilotJS=fs.readFileSync(require.resolve('../assets/reader-knowledge.js'),'utf8');
 const searchJS=fs.readFileSync(require.resolve('../assets/reader-search.js'),'utf8');
 const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const A='《十万个为什么》动物_1',P='《十万个为什么》物理_1',C='《十万个为什么》化学_1',U='《十万个为什么》目录_2';
@@ -52,11 +53,12 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  const all=[P,A,C,U],M={builtIds:[P,A,C],volumes:all.map(id=>({id,name:id})),stamp:'fixture'};
  if(fixture.verified){M.sourceMode='verified-reader-v1';M.verification={scanFilesIncluded:false};}
  if(fixture.fieldsVersion!=null)M.searchFieldsVersion=fixture.fieldsVersion;
+ if(fixture.pilotVersion!=null)M.knowledgePilotVersion=fixture.pilotVersion;
  const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:v+'.pdf',subject:'fixture',offset:14}])),
  SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
  const loc={hash};
  const el=k=>{
-   if(!elements.has(k)){const e=new El();if(k==='export-index')e.hidden=true;elements.set(k,e);}
+   if(!elements.has(k)){const e=new El();if(['export-index','pilot-shell','pilot-panel','pilot-related'].includes(k))e.hidden=true;elements.set(k,e);}
    return elements.get(k);
  };
  const document={body:new El('body'),createElement:t=>new El(t),activeElement:new El(),querySelectorAll:()=>[],addEventListener(){},getElementById:el,
@@ -67,6 +69,14 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
      else if(src==='data/search-fields.js'){
        if(fixture.fields===undefined){s.onerror();return;}
        window.SWHY_SEARCH_FIELDS=fixture.fields;
+     }
+     else if(src==='assets/reader-knowledge.js') {
+       if(fixture.noPilotHelper){s.onerror();return;}
+       vm.runInContext(pilotJS,ctx,{filename:'reader-knowledge.js'});
+     }
+     else if(src==='data/knowledge-pilot.js'){
+       if(fixture.pilotData==null){s.onerror();return;}
+       window.SWHY_KNOWLEDGE_PILOT=fixture.pilotData;
      }
      else if(src==='data/manifest.js')window.SWHY_MANIFEST=M;
      else {const k=Object.keys(fixture.data).find(v=>src.endsWith(v.split('》')[1]+'.js'));if(!k){s.onerror();return;}window.SWHY_VOL[k]=fixture.data[k];}
@@ -95,6 +105,13 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
     timers.clear();fn.forEach(cb=>cb());await idle();},
   get searchHtml(){return el('toc-list').innerHTML;},
   get exportLink(){return el('export-index');},
+  get original(){return el('content').innerHTML;},
+  get pilot(){return {
+    shell:el('pilot-shell'),panel:el('pilot-panel'),toggle:el('pilot-toggle'),
+    status:el('pilot-status').textContent,topics:el('pilot-topics').innerHTML,
+    provenance:el('pilot-provenance').textContent,related:el('pilot-related')
+  };},
+  filterPilot(q){const f=el('pilot-query');f.value=q;f.oninput();},
   async button(k){el(k).onclick();await idle();},
   release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
   get title(){return el('article-title').textContent;},get hashValue(){return loc.hash;},
@@ -354,5 +371,87 @@ test('live scan-only hash preserves reader and same inline action without popup'
    const a=await setup(H(P,'n=1'),[],rankedFixture());
    await a.startComposing('作者甲');assert.ok(!a.loads.includes('data/search-fields.js'));
    await a.finishComposing();assert.match(a.searchHtml,/data-match="author"/);
+ });
+
+ const pilotFixture=()=>{
+   const f=structuredClone(approved), a=f.data[P].articles[0], b=f.data[A].articles[2];
+   f.pilotVersion=1;
+   for(const [v,art] of [[P,a],[A,b]]){
+     art.verification={status:'verified'};
+     if(!f.data[v].historicalRoutes)f.data[v].historicalRoutes={byId:{}};
+     f.data[v].historicalRoutes.byId[art.sourceId]={n:art.n,page:art.page};
+   }
+   f.pilotData={
+     schemaVersion:1,sourceRevision:'d'.repeat(40),
+     provenance:{origin:'assistant',basis:'verified-title',labelZh:'由助手依据已校对篇名；不是原书内容，未经人工审定。'},
+     concepts:[{id:'solar-terms',type:'topic',label:'节气',aliases:['廿四个节气']}],
+     articleTags:[a,b].map(art=>({
+       articleId:art.sourceId,conceptId:'solar-terms',title:art.title,printedPage:art.page,
+       decision:'approved',evidence:'verified-title',contentSha256:'a'.repeat(64)
+     })),
+     edges:[{sourceId:a.sourceId,targetId:b.sourceId,type:'same_topic_different_angle',rationaleZh:'试验 <strong>理由</strong>。',decision:'candidate'}]
+   };
+   return f;
+ };
+ const pilotRequests=a=>a.loads.filter(n=>n==='assets/reader-knowledge.js'||n==='data/knowledge-pilot.js');
+ test('default and legacy-mode marked reader leave Stage 3 inactive with no requests',async()=>{
+   for(const fixture of [approved,{...pilotFixture(),verified:false}]){
+     const a=await setup(H(P,'n=1&pilot=1'),[],fixture);
+     assert.equal(a.pilot.shell.hidden,true);
+     assert.equal(a.pilot.related.hidden,true);
+     assert.deepEqual(pilotRequests(a),[]);
+   }
+ });
+ test('explicit pilot opt-in validates registered active IDs and preserves original prose and legacy notes',async()=>{
+   const a=await setup(H(P,'n=1&pilot=1'),[],pilotFixture());
+   assert.equal(a.pilot.shell.hidden,false);
+   assert.equal(a.pilot.panel.hidden,true);
+   assert.deepEqual(pilotRequests(a),[]);
+   const prose=a.original, notes=a.notes, hash=a.hashValue;
+   await a.button('pilot-toggle');
+   assert.equal(a.pilot.panel.hidden,false);
+   assert.equal(a.pilot.toggle['aria-expanded'],'true');
+   assert.equal(a.pilot.related.hidden,false);
+   assert.match(a.pilot.related.innerHTML,/编辑试验 · 非原书内容/);
+   assert.match(a.pilot.related.innerHTML,/&lt;strong&gt;理由&lt;\/strong&gt;/);
+   assert.doesNotMatch(a.pilot.related.innerHTML,/<strong>/);
+   assert.match(a.pilot.provenance,/未经人工审定/);
+   assert.equal(a.original,prose);assert.equal(a.notes,notes);assert.equal(a.hashValue,hash);
+   assert.deepEqual(pilotRequests(a),['assets/reader-knowledge.js','data/knowledge-pilot.js']);
+   await a.button('pilot-toggle');
+   assert.equal(a.pilot.panel.hidden,true);assert.equal(a.pilot.related.hidden,true);
+   assert.equal(a.original,prose);
+   await a.button('pilot-toggle');assert.equal(pilotRequests(a).length,2);
+ });
+ test('topic aliases filter without search-index or article changes; native stable href has no page fallback',async()=>{
+   const a=await setup(H(P,'n=1'),[],pilotFixture());
+   await a.button('pilot-toggle');
+   a.filterPilot('廿四个节气');
+   assert.match(a.pilot.topics,/Physics opening/);assert.match(a.pilot.topics,/Shared exact/);
+   assert.ok(!a.loads.includes('data/search.js'));assert.ok(!a.loads.includes('data/search-fields.js'));
+   const href=a.pilot.topics.match(/href="([^"]+)">Shared exact/)[1].split('href="').pop().replace(/&amp;/g,'&');
+   assert.ok(href.includes(id('动物_1:143')));assert.doesNotMatch(href,/&[np]=/);
+   await a.hash(href);assert.equal(a.title,'Shared exact');
+   assert.equal(a.pilot.related.hidden,false);
+   a.filterPilot('太阳日');assert.equal(a.pilot.topics,'');assert.match(a.pilot.status,/没有匹配/);
+ });
+ test('missing sidecar or an unverified destination shows no editorial links and leaves original visible',async()=>{
+   for(const failure of ['missing','unverified']){
+     const f=pilotFixture();
+     if(failure==='missing')delete f.pilotData;else f.data[A].articles[2].verification.status='pending';
+     const a=await setup(H(P,'n=1'),[],f), before=a.original;
+     await a.button('pilot-toggle');
+     assert.match(a.pilot.status,/暂不可用/);
+     assert.equal(a.pilot.topics,'');assert.equal(a.pilot.related.hidden,true);
+     assert.equal(a.original,before);
+   }
+ });
+ test('closing the pilot during a lazy request cannot show editorial content after it resolves',async()=>{
+   const a=await setup(H(P,'n=1'),['data/knowledge-pilot.js'],pilotFixture());
+   await a.button('pilot-toggle');assert.match(a.pilot.status,/正在/);
+   await a.button('pilot-toggle');a.release('data/knowledge-pilot.js');await idle();
+   assert.equal(a.pilot.panel.hidden,true);assert.equal(a.pilot.related.hidden,true);
+   await a.button('pilot-toggle');assert.equal(a.pilot.related.hidden,false);
+   assert.equal(pilotRequests(a).length,2);
  });
 }
