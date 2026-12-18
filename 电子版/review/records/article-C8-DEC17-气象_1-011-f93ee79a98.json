@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-011-f93ee79a98",
+  "kind": "article_transcription",
+  "article_id": "气象_1:011",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "f93ee79a98e13e63fe864a0fa62bc6ee860820cd3042e1dc719decf8c5e0b9cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:29:02.117218+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 束家欣.\nbody: Complete original atmospheric description, byline, and folios checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored four full source figures and kept their original encounter order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    39,
+    40,
+    41
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-aurora-mountain-sky",
+      "before": "assets/restored/气象_1/011-aurora-mountain-sky.png",
+      "after": "assets/restored/气象_1/011-aurora-mountain-sky-full.png",
+      "why": "Original complete figure PDF 39, normalized box (0.11, 0.675, 0.341, 0.882)."
+    },
+    {
+      "target": "fig-auroral-rays",
+      "before": "assets/restored/气象_1/011-auroral-rays.png",
+      "after": "assets/restored/气象_1/011-auroral-rays-full.png",
+      "why": "Original complete figure PDF 40, normalized box (0.574, 0.149, 0.881, 0.336)."
+    },
+    {
+      "target": "fig-curtain-aurora",
+      "before": "assets/restored/气象_1/011-curtain-aurora.png",
+      "after": "assets/restored/气象_1/011-curtain-aurora-full.png",
+      "why": "Original complete figure PDF 40, normalized box (0.177, 0.685, 0.381, 0.895)."
+    },
+    {
+      "target": "fig-aurora-magnetic-poles",
+      "before": "assets/restored/气象_1/011-aurora-magnetic-poles.png",
+      "after": "assets/restored/气象_1/011-aurora-magnetic-poles-full.png",
+      "why": "Original complete figure PDF 41, normalized box (0.135, 0.145, 0.76, 0.463)."
+    },
+    {
+      "target": "fig-aurora-mountain-sky",
+      "before": "position 5",
+      "after": "after p002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-auroral-rays",
+      "before": "position 3",
+      "after": "after p003",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-curtain-aurora",
+      "before": "position 6",
+      "after": "after p005",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-aurora-magnetic-poles",
+      "before": "position 3",
+      "after": "after fig-curtain-aurora",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Original PDF 39 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Original PDF 40 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Original PDF 41 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

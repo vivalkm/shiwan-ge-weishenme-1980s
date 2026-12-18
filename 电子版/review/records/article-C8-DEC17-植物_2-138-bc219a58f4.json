@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-138-bc219a58f4",
+  "kind": "article_transcription",
+  "article_id": "植物_2:138",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "bc219a58f44682d8da530da4d9e83a396b8a5e4538b0a9d08267a4521448fde9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:29:15.233910+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 伍寿彭.\nbody: Complete wording and flora identification description checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the whole catkin and original spatial label.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    273,
+    274
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-poplar-branch-and-catkin",
+      "before": "assets/restored/植物_2/138-poplar-branch-and-catkin.png",
+      "after": "assets/restored/植物_2/138-poplar-branch-and-catkin-full.png",
+      "why": "Original complete figure PDF 273, normalized box (0.073245, 0.6125, 0.313327, 0.825658)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Original PDF 273 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Original PDF 274 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

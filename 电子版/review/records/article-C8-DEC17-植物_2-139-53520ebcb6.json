@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-139-53520ebcb6",
+  "kind": "article_transcription",
+  "article_id": "植物_2:139",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "53520ebcb6cf6d8e947ec60643d9ad673170f10a465cb95d925fa0a07a968226",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:29:18.583281+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严德庆.\nbody: Complete original forestry physiology and byline compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered all seven complete original pictures with separately transcribed printed captions preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    274,
+    275,
+    276,
+    277,
+    278
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-black-locust",
+      "before": "assets/restored/植物_2/139-black-locust.png",
+      "after": "assets/restored/植物_2/139-black-locust-full.png",
+      "why": "Original complete figure PDF 275, normalized box (0.062055, 0.505263, 0.321465, 0.738816)."
+    },
+    {
+      "target": "fig-white-poplar",
+      "before": "assets/restored/植物_2/139-white-poplar.png",
+      "after": "assets/restored/植物_2/139-white-poplar-full.png",
+      "why": "Original complete figure PDF 276, normalized box (0.630722, 0.096711, 0.916582, 0.321053)."
+    },
+    {
+      "target": "fig-weeping-willow",
+      "before": "assets/restored/植物_2/139-weeping-willow.png",
+      "after": "assets/restored/植物_2/139-weeping-willow-full.png",
+      "why": "Original complete figure PDF 276, normalized box ((0.1353, 0.192763, 0.349949, 0.3625), (0.1353, 0.192763, 0.349949, 0.353289), (0.1353, 0.353289, 0.272635, 0.3625))."
+    },
+    {
+      "target": "fig-white-elm",
+      "before": "assets/restored/植物_2/139-white-elm.png",
+      "after": "assets/restored/植物_2/139-white-elm-full.png",
+      "why": "Original complete figure PDF 276, normalized box ((0.581892, 0.484868, 0.896236, 0.717763), (0.581892, 0.484868, 0.896236, 0.697368), (0.701933, 0.697368, 0.896236, 0.717763))."
+    },
+    {
+      "target": "fig-paulownia",
+      "before": "assets/restored/植物_2/139-paulownia.png",
+      "after": "assets/restored/植物_2/139-paulownia-full.png",
+      "why": "Original complete figure PDF 277, normalized box ((0.11292, 0.119737, 0.4059, 0.306579), (0.11292, 0.119737, 0.4059, 0.288158), (0.11292, 0.288158, 0.261445, 0.306579))."
+    },
+    {
+      "target": "fig-dawn-redwood",
+      "before": "assets/restored/植物_2/139-dawn-redwood.png",
+      "after": "assets/restored/植物_2/139-dawn-redwood-full.png",
+      "why": "Original complete figure PDF 277, normalized box (0.525941, 0.358553, 0.85351, 0.566447)."
+    },
+    {
+      "target": "fig-kapok",
+      "before": "assets/restored/植物_2/139-kapok.png",
+      "after": "assets/restored/植物_2/139-kapok-full.png",
+      "why": "Original complete figure PDF 277, normalized box ((0.091556, 0.630263, 0.457782, 0.799342), (0.091556, 0.630263, 0.457782, 0.773026), (0.091556, 0.773026, 0.315361, 0.799342))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Original PDF 274 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Original PDF 275 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 276,
+      "view": "full_page",
+      "note": "Original PDF 276 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Original PDF 277 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

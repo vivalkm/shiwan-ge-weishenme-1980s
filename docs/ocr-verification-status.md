@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r25`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r26`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -280,6 +280,14 @@ body), and Plant I 096 has its two full original labeled figures. The reader
 baseline is unchanged. Continue Meteorology I 011 onward, Earth I 104 onward,
 Plant I 094 onward in safe scope, Plant II 135 onward, and Physics II 081 onward.
 Keep ordinary batches moving without approval gates.
+
+Next scan pass: Meteorology I 011/012 now preserve the original aurora/rainbow
+illustrations and source sequence; original word 阵雨 restored. Physics II 085
+has its printed 的. Plant II 135–139 was checked; 137 keeps the original 旱燥,
+and 138/139 preserve complete artwork with existing separate printed captions.
+Existing editorial exclusions are unchanged by this batch.
+Continue the next consecutive independent ranges and use the existing webapp
+baseline when validating how the verified source renders.
 
 ## Offline release preflight
 

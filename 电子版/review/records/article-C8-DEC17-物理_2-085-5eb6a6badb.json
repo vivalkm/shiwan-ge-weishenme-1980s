@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-085-5eb6a6badb",
+  "kind": "article_transcription",
+  "article_id": "物理_2:085",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "5eb6a6badbeaeb753e718d4c152297f7da4c6c6e6a60633f0303e9ed2621136f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:29:08.700311+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 俞乐.\nbody: Complete original archived lighting comparison and wording checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Three installed original figures are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "白炽灯浪费了不少电呢！",
+      "after": "白炽灯浪费了不少的电呢！",
+      "why": "Original PDF 155 prints 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Original PDF 154 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Original PDF 155 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
