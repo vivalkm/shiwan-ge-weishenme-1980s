@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B145-天文_1-056-followup",
+  "kind": "article_transcription",
+  "article_id": "天文_1:056",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "81de06491a2ff9af3a5b7d4ae854a15c8b4dcb88e54a9a84c5b21286e2513cb6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:47:01.528763+00:00",
+  "method": "Confirmed both boundaries, title and closing byline on the original scan; compared the existing benign later prose and identified omitted opening material.",
+  "pdf_pages": [
+    129,
+    130,
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "太阳上黑子是什么？",
+      "after": "太阳上的黑子是什么？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "石工",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "118",
+      "after": "117",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-sunspot-pair",
+      "before": "",
+      "after": "assets/restored/天文_1/056-sunspot-pair.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 129 has an omitted opening passage that includes unsafe direct-solar-viewing instructions. The existing archived viewing text also remains on editorial hold. The full article is unverified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-heading.png",
+      "sha256": "c525516a39f8b8b5c4314083e210567c070ac7aec465ceeb5714cb761e22a613",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-byline.png",
+      "sha256": "d416604da000de3f2e7b9efbd3d10ac987db757c49bd415d7e4532658173d310",
+      "pdf_pages": [
+        131
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-next-heading.png",
+      "sha256": "0ce37ee61f1fa489a1f5477250dad66fd84be01f72f3a2cc6832013c0c4a2bbb",
+      "pdf_pages": [
+        132
+      ]
+    }
+  ],
+  "evidence": []
+}

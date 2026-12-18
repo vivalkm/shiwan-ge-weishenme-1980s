@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B084-化学_1-130-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:130",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "f264fc46b4f2620eba2e7288a8d9d9ee41caa6f5ea3f6f25c52bd0a7c18d3672",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:44:23.877280+00:00",
+  "method": "Compared the original heading, closing credit, and adjacent heading or final original folio. Kept the identified historical passage on editorial hold.",
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "王缉民",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 274–275 / p006–p007 and p009–p010: historical disinfectant handling and health-related advice. Associated images remain on hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-130-p0273-heading.png",
+      "sha256": "7e371f852c0cd39e798fd7a4d4eb99fdda27b373325be3794ab7d4b6fdac1552",
+      "pdf_pages": [
+        273
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-130-p0275-byline.png",
+      "sha256": "6043408cfd9c736bfd906e48c6d83c8506f87055d8ab07411e9b85722ffa82d0",
+      "pdf_pages": [
+        275
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-130-p0275-next-heading.png",
+      "sha256": "2215ec3ccd962370e5be09e86c95d30d2f6975a1a1c766ff8385176269533d13",
+      "pdf_pages": [
+        275
+      ]
+    }
+  ],
+  "evidence": []
+}

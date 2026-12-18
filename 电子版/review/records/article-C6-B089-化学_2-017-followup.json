@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B089-化学_2-017-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:017",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "904c01a486f1a6065b6389b11c9aa8f9d8b9c0c93869a77293c26eacb73a5790",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:53.981756+00:00",
+  "method": "Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 48–51. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    48,
+    49,
+    50,
+    51
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么聚四氟乙烯塑料被称为“塑料王？",
+      "after": "为什么聚四氟乙烯塑料被称为“塑料王”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "王缉民",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "聚四氟乙烯是一种新颖塑料。在第二次世界大战期间已被发现，而正式生产还只是近二十年的“塑料王”呢？",
+      "after": "聚四氟乙烯是一种新颖的塑料。在第二次世界大战期间已被发现，而正式生产还只是近二十年的事。为什么聚四氟乙烯塑料被称为“塑料王”呢？",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical industrial production details remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-017-p0048-heading.png",
+      "sha256": "2934b68714310b13e5cd057c29517f112213de3793d84ae4937a9a3d7eca10bf",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-017-p0051-credit.png",
+      "sha256": "41855c7172b76de56d3f422b396122f4e20c9fdb7e87aabe479ca90b80acef0c",
+      "pdf_pages": [
+        51
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-017-p0051-heading.png",
+      "sha256": "dbe872ae9dcb512ba5d6ab76dc9414e54b91000bafae890fcb69d5d4d3f67837",
+      "pdf_pages": [
+        51
+      ]
+    }
+  ],
+  "evidence": []
+}

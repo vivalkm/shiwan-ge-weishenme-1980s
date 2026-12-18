@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B149-天文_1-076-ea561f2d7e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:076",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ea561f2d7e09ca1268aeb70a616b37d98122a9174b548c293730e3c2b489dfb0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:15:31.970283+00:00",
+  "method": "Compared full scan pages and reread edits in place.\ntitle_author: Read the printed heading and closing credit.\nbody: Compared every paragraph in print order.\nformulas_tables: Checked printed numerical values, units and dates. No equation or table.\nfigures_captions: Checked illustration ownership, labels and captions.\nomissions_duplicates: Checked every line beside figures and across page transitions.\narticle_boundaries: Checked both heading and closing credit, and the next heading on a fresh page.",
+  "pdf_pages": [
+    177,
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "166",
+      "after": "165",
+      "why": "Closing author credit and next heading establish the end."
+    },
+    {
+      "target": "p001",
+      "before": "原因一样在太阳系",
+      "after": "原因一样，在太阳系",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p002",
+      "before": "又小又火卫二德莫斯暗",
+      "after": "又小又暗",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p002",
+      "before": "经过长期计算",
+      "after": "经过长期的计算",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p002",
+      "before": "环形山形成“撞击说”",
+      "after": "环形山形成的“撞击说”",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/076-phobos.png",
+      "why": "Original illustration and printed caption or labels checked."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/076-deimos.png",
+      "why": "Original illustration and printed caption or labels checked."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Title, Phobos photograph, discovery and orbital values."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Deimos photograph, conclusion of first paragraph, dimensions and discussion of surface observations."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Concludes the composition and origin discussion at 徐时松. No continuation onto PDF 180."
+    }
+  ],
+  "images": []
+}

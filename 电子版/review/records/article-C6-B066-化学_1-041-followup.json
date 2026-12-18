@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B066-化学_1-041-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:041",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "75e958a50b3649d2612cf1479646e05c3ffe9bdf7f8d15c18700c56bb060aa88",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:39:04.704416+00:00",
+  "method": "Compared the heading, closing credit, and adjacent heading on the original PDF 104–106. Compared non-procedural wording where specified.",
+  "pdf_pages": [
+    104,
+    105,
+    106
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶树滋",
+      "after": "丁德生",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 104–106 / p001 and p003–p005 contain historical acid-and-metal experiments, reactive gas details or a concentrated-acid mixture. The procedure figure on PDF 105 remains unverified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-041-heading.png",
+      "sha256": "2fab031be99cbbea026ec15bbe2ced6afa22e483e506860ce630ff8939b3793b",
+      "pdf_pages": [
+        104
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-041-byline.png",
+      "sha256": "7cf1e2bfb782f77174b742bd32b2851b66f41aa8097e9600500b922ff8808c43",
+      "pdf_pages": [
+        106
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-041-next-heading.png",
+      "sha256": "334639a0e75ae36e4bc43c20785762e6a9b1bfbc82ac502e4dc1ed2b519b252e",
+      "pdf_pages": [
+        106
+      ]
+    }
+  ],
+  "evidence": []
+}

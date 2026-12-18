@@ -1,6 +1,6 @@
 # OCR verification status
 
-Last checkpoint: 2026-12-15 (America/Los_Angeles).
+Last checkpoint: 2026-12-17 (America/Los_Angeles).
 
 ## Resume here
 
@@ -9,14 +9,31 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,844 sources, 629 verified articles, 1467 mappings with visual
-evidence, 1122 pages covered by known verified articles and 1095 pages meeting
+totals are 1,902 sources, 1617 verified articles, 3,370 mappings with visual
+evidence, 2,886 pages covered by known verified articles and 2,843 pages meeting
 the whole-page completeness rule.
 
-**Exact next action** — resume C6-B149. Compare 天文_1:076 against the original scans starting on PDF 177.
-Generated reader files on disk still need build/export/smoke.
+**C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
+Read the [C7 validation report](migration/c7-validation-report.md) and [unresolved article list](migration/c7-unresolved-articles.csv).
+Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. Mathematics I 028–029 remain on a folio hold at PDF 78 (F007).
 
-C6-B043 complete: restored separate entries 143 and 144 in scanned order; all existing article IDs were retained. PDF 134 whole-page completeness is now recorded.
+## Offline release preflight
+
+The C7 source and supporting verification records are checkpointed separately
+from previously generated reader data and export changes. Byte-hashed evidence
+and restored assets are exempt from Git newline conversion.
+
+Once the publish dependency is installed, run this from the repository root:
+
+```powershell
+python 电子版/tools/local_c7_preview.py --output 电子版/.work/verified-reader-preview
+```
+
+Use a new output directory on each run. Open its `index.html` directly; there
+is no server or network dependency. This historical text preview includes
+only C7's 1,617 effectively verified articles and omits all 285 documented
+exceptions, original scans, and illustrations. The normal site and its exports
+are not changed. This is not a release or a publication rights decision.
 
 ## Chunk tracker
 
@@ -29,8 +46,8 @@ C6-B043 complete: restored separate entries 143 and 144 in scanned order; all ex
 | C4 | done | 3,820 pages inventoried; 46 mappings visually checked across 14 volumes; 16 evidence sheets, hash-aware review records, 11 safety tests and full publishing checks pass. 197 front pages remain unknown; unsampled mappings/text remain unverified. Findings F001/F002 open. Report: `migration/page-mapping-report.json`. | C5 must resolve/prioritize findings and continue actual page/text review. |
 | C5 | done | P01-P07 done: 40 viewed pages, 15 verified articles, 35 fully covered pages. F001/F002 resolved. References, measurements and 32 restored assets retained; 17 tests and full build/export/smoke pass. | Continue C6-B001. |
 | C5.5 | done | Page completeness and resume checks, comparison HTML, scan-first excerpts from eight pilot pages. F003 resolved after zoom confirmation. | See C6. |
-| C6 | in_progress | 13 additional articles verified in wave 146–148. 061, 062 remain pending; legacy text unchanged. Astronomy I scanned and 22 original illustrations restored. PDF 177 remains partial until 76. | Resume C6-B149. |
-| C7 | pending | No final validation performed. | Rebuild and validate after review. Link the final report here, then follow the [knowledge library handoff](knowledge-library-plan.md#handoff-after-c7). |
+| C6 | done | Scan pass accounted for all stable article entries; unresolved articles retain explicit reasons. | See the C7 report. |
+| C7 | done | Source build, verified HTML render, independent rechecks and tests completed. | Editorial and publication decisions are separate. |
 
 ## Volume queue
 
@@ -42,19 +59,19 @@ page coverage rather than treating a whole volume as one indivisible task.
 | --- | ---: | --- | --- |
 | 动物_1 | 144 | in_progress | Body scan review complete: articles 001–144 and PDF 15–262 verified. PDF 1–14 front-matter disposition remains pending. |
 | 动物_2 | 145 | in_progress | Main-body scan review complete: 145 articles, PDF 15–249. PDF 1–14 visually inventoried, with inclusion status unchanged. |
-| 化学_1 | 136 | in_progress | Body pages compared through PDF 284; deferred entries are still unverified in their batch records. |
-| 化学_2 | 121 | in_progress | Chemistry II articles verified through 120 with exceptions 107, 108, 110, 112, 115, 117, 118 still pending. All 234 Chemistry II body pages visually mapped; deferred articles and front matter remain pending. |
-| 医学_1 | 132 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| 医学_2 | 120 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| 地学_1 | 125 | in_progress | Earth Science I articles verified through 120 with exceptions 113, 118 still pending. Earth Science I body mapped through the final folio; deferred entries and front-matter disposition remain separate. |
-| 天文_1 | 136 | in_progress | Astronomy I articles verified through 075 with exceptions 061, 062 still pending. PDF 177 remains partial until 76. |
-| 数学_1 | 119 | in_progress | P03: 001-002 verified. |
-| 植物_1 | 136 | in_progress | P07: 001-002 verified. |
-| 植物_2 | 144 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| 气象_1 | 137 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| 物理_1 | 121 | in_progress | P01/P05: 121, 001-003 verified; F001 resolved. |
-| 物理_2 | 128 | pending | 3 mapping anchors checked; no transcription batches yet. |
-| Total | 1,844 | in_progress | 629 articles verified. Remaining 1215 pending. |
+| 化学_1 | 136 | in_progress | Body pages compared through PDF 284. Six earlier-batch articles were fully verified during follow-up. The other 61 have documented holds. |
+| 化学_2 | 121 | in_progress | All 234 body pages visually mapped. 49 articles from earlier batches and front-matter disposition remain pending. |
+| 医学_1 | 136 | in_progress | Medicine I main text compared through its final leaf. 114 verified; flagged originals remain archived. |
+| 医学_2 | 125 | in_progress | Main text checked to final physical page. 74 verified, 51 archived or unresolved. Begin C7 verification. |
+| 地学_1 | 125 | in_progress | Body mapped through the final folio. Four articles from earlier batches and front-matter disposition remain pending. |
+| 天文_1 | 137 | in_progress | Main-body scan review complete: articles 001–137 accounted for, with documented holds on 056, 061–062, 087 and 096. Front-matter disposition remains pending. |
+| 数学_1 | 133 | in_progress | Body complete through PDF 344 (printed 330): 130 verified, holds on 028–029 and 067. Front matter inventoried and awaits publication disposition. |
+| 植物_1 | 147 | in_progress | Compared through 134; terminal 135–136 separate editorial checks. |
+| 植物_2 | 150 | in_progress | Plant II main-text review complete: 126 verified, 24 held. Continue Meteorology I at PDF 16. |
+| 气象_1 | 142 | in_progress | Main-text review to PDF 281: 133 verified, nine on editorial hold. |
+| 物理_1 | 128 | in_progress | Main text checked through the terminal leaf: 110 verified, 18 archived on editorial hold. |
+| 物理_2 | 133 | in_progress | Main text checked through PDF 241. 116 verified, 17 held or unresolved; recovered the separately headed terminal energy article. |
+| Total | 1,902 | in_progress | 1617 articles verified. Remaining 285 pending. |
 
 ## Checkpoint template
 
@@ -73,7 +90,89 @@ Unresolved findings / blockers:
 Exact next action:
 ```
 
-### Deferred-entry follow-up
+### Earlier-batch review queue
+
+The user prioritized previously reviewed batches over new coverage. Reconcile
+the C6-B001–148 batch scopes with effective article verification, including
+entries that earlier summary rows did not list. Keep C6-B150 pending until
+this queue has been reviewed and each remaining hold has a documented reason.
+
+| Volume | Unverified at the start of follow-up | Article IDs |
+| --- | ---: | --- |
+| 化学_1 | 67 | 004, 007–008, 013–017, 021–024, 027, 032–036, 040–044, 051, 057, 060–065, 069, 073–075, 079–081, 083, 087–089, 093, 099–100, 103–104, 108–110, 114, 117–119, 121, 124–135. |
+| 化学_2 | 51 | 008, 010, 012, 017–022, 024, 026, 034, 036–039, 041, 043, 045, 047–050, 052, 057, 059–062, 064, 067–069, 073, 082–083, 087, 089, 092, 095, 098, 101, 104–105, 107–108, 110, 112, 115, 117–118. |
+| 地学_1 | 4 | 061, 088, 113, 118. |
+| 天文_1 | 3 | 056, 061–062. |
+
+- C6-B059 / 化学_1:004 — verified PDF 24–27 and resolved
+  [F004](../电子版/review/findings/F004.json). The ebook uses the Unicode
+  ideographic description sequence ⿰钅哈 for the historical Ha glyph.
+  The original scan crop remains the visual reference.
+- C6-B059 / 化学_1:007–008 — confirmed both headings, the closing 叶永烈
+  credits and the boundary between the articles, with evidence crops and
+  draft records. Their complete transcriptions remain unverified.
+- C6-B060 / 化学_1:013 — compared PDF 47–49, corrected the heading, 王缉民
+  byline and safe prose, and restored the star illustration.
+  [F005](../电子版/review/findings/F005.json) records the omitted historical
+  mercury fabrication passage and the remaining technical illustrations.
+- C6-B061 / 化学_1:014–017 — confirmed headings, bylines and printed
+  boundaries. Corrected 015 to end at PDF 54 and 017 to end at PDF 59.
+  Historical experimental and nuclear-process passages remain on hold.
+- C6-B062 / 化学_1:021–023 — verified 022 against PDF 67–69, correcting the
+  title, byline and text and restoring the margin figure. Saved partial
+  comparisons for 021 and 023, including the restored plaster and cinema
+  illustrations. The historical chemical-handling example in 021 and the
+  indoor ozone passage in 023 remain on editorial hold.
+- C6-B063–067 / 化学_1:024, 027, 032–036, 040–044 — confirmed headings,
+  bylines and boundaries and saved ordinary prose corrections where the scans
+  warranted them. The draft records pinpoint the historical procedure and
+  advice holds. Restored the molecular diagram in 044.
+- C6-B068 / 化学_1:051 — verified PDF 121–123, corrected the two-author
+  credit and restored both industrial illustrations.
+- C6-B069–071 / 化学_1:057, 060–065 — saved seven partial reviews with
+  corrected metadata and ordinary prose, and restored illustrations. The
+  corrected ends of 060 and 061 are PDF 137 and 139.
+- C6-B072–074 / 化学_1:069, 073–075, 079–081, 083 — saved eight partial
+  reviews and their specific historical holds. Corrected the ends of 074
+  and 079 to PDF 164 and 174.
+- C6-B075–078 / 化学_1:087–089, 093, 099–100, 103 — verified 100 against
+  PDF 211–213 and restored its diagram. Six partial reviews retain their
+  archival procedure holds. Corrected 089 to end on PDF 193.
+- C6-B079–085 / 化学_1:104, 108–110, 114, 117–119, 121, 124–135 —
+  verified 104 and 117 and saved partial review records for the other
+  entries. Corrected the bounds of 104, 110, 117, 118 and 132.
+- C6-B087–088 / 化学_2:008, 010, 012 — recorded headings, bylines and
+  boundary evidence. The corrected end of 010 is PDF 35.
+- C6-B089–091 / 化学_2:017–022, 024, 026 — saved eight partial reviews with
+  the corrected printed credits and specific historical holds. Corrected
+  020 and 024 to end on PDF 56 and PDF 65.
+- C6-B092–096 / 化学_2:034, 036–039, 041, 043, 045, 047–050, 052 —
+  applied the 13 scan-backed partial reviews recovered after the usage
+  limit. Article 041 still needs a reliable closing-credit reading.
+- C6-B097–100 / 化学_2:057, 059–062, 064, 067–069, 073 — saved ten partial
+  reviews. Corrected 064, 067 and 069 to end on PDF 144, 147 and 153.
+- C6-B102–106 / 化学_2:082–083, 087, 089, 098, 101, 104–105 — saved eight
+  partial reviews with scan-confirmed metadata and specific editorial
+  holds. Corrected 082 and 098 to end on PDF 175 and 205.
+- C6-B104 / 化学_2:092 and C6-B107 / 化学_2:107 — verified against PDF 193–194
+  and PDF 217–218 respectively. Corrected both bylines and restored the
+  cartoons.
+- C6-B104 / 化学_2:095 — confirmed PDF 197–199 and the 张镇芝 credit.
+  Corrected ordinary prose. The historical flame demonstration and chemical
+  treatment diagrams remain on editorial hold.
+- C6-B107–109 / 化学_2:108, 110, 112, 115, 117–118 — saved scan-backed
+  partial corrections and illustrations. Corrected 110, 112 and 118 to end
+  at PDF 226, 230 and 242 respectively. Each draft record identifies its
+  held food-preservation, therapeutic, sanitation or first-aid material.
+- C6-B122, B127, B132 and B133 / 地学_1:061, 088, 113, 118 — saved all four
+  partial reviews. Confirmed the bounds and corrected the credits and ordinary
+  prose. Holds cover the historical swimming reassurance, obsolete treatment
+  claims, a corrosive spot test, and the remaining figure and reconnaissance
+  discussion in 118.
+- C6-B145–146 / 天文_1:056, 061–062 — corrected headings or bylines, restored
+  benign illustrations, and confirmed 056 ends on PDF 131. Restored four
+  ordinary opening paragraphs from PDF 129. The historical viewing instructions in 056 and
+  061, and the PDF 147 viewing cartoon in 062, remain on editorial hold.
 
 Recheck uncertain readings against enlarged originals and adjacent context, with independent comparison or a clearer edition where available. Keep the exact unresolved locus and do not guess. For unsafe historical procedures, retain the archived text without reconstructing it; verify safe metadata separately and flag the entry for editorial review before public release. Unrelated batches can proceed.
 
@@ -82,6 +181,67 @@ Earth Science I front matter (PDF 1–13) was visually inventoried: cover, plate
 Astronomy I front matter (PDF 1–14) was visually inventoried: cover artwork, two photographic plates, title, editorial note and contents. Inclusion is unchanged.
 
 ## Checkpoint history
+
+- C6-B156 complete. Split the merged legacy 110 into the Altair and Vega
+  article (ID 110, printed 244) and the nebula article (new ID 137,
+  printed 245). Both are verified and PDF 258–260 meet the whole-page rule.
+  The one page-based incoming link with the combined title remains flagged
+  in the knowledge-library plan. Build, staged export and smoke checks
+  passed across all 1,845 articles and 14 volumes. Paused at the user's
+  request before C6-B157. Resume at 111 on PDF 261.
+
+- C6-B155 complete. Verified Astronomy I 106–109 against PDF 250–257,
+  corrected the last folios of 108 and 109, and restored the original
+  illustrations. PDF 250–257 meet the whole-page rule. The next printed
+  heading is on PDF 258, a page earlier than the legacy merged 110 lists.
+
+- C6-B154 complete. Verified Astronomy I 101–105 against PDF 241–250,
+  including all seven rows of the temperature table in 102. Corrected the
+  ending folio for 104 and restored the original diagrams. PDF 241–249
+  meet the whole-page rule. C6-B155 started with 106 and 107.
+
+- C6-B153 reviewed. Verified Astronomy I 097–100 and partially reviewed
+  096 against PDF 229–241. Corrected bylines, restored diagrams and recovered
+  the missing star name in 098. The archival etching passage in 096
+  remains on editorial hold on PDF 230–231. PDF 232–240 meet the
+  whole-page rule, while PDF 229–231 and 241 have partial coverage.
+
+- C6-B152 complete. Verified Astronomy I 091–095 against PDF 218–229,
+  corrected the ending folio of 093, restored printed bylines, paragraph
+  boundaries and illustrations, and checked coverage. PDF 218–228 meet
+  the whole-page rule. PDF 229 is shared with 096.
+
+- C6-B151 complete. Verified Astronomy I 086–090 against PDF 203–218,
+  corrected two ending pages and the printed credits, and restored
+  illustrations and paragraph breaks. PDF 203–217 meet the whole-page
+  rule. Review validation passed. Reader and export checks will run after
+  the next comparison batch.
+
+- C6-B150 complete (December 17, 2026 Pacific). Verified Astronomy I
+  081–085 against PDF 190–203, restored seven original illustrations, and
+  corrected bylines and OCR. PDF 190–202 now meet the whole-page rule.
+  PDF 203 is shared with 086. Build, staged export and smoke checks passed
+  for all 1,844 articles and 14 volume books.
+  C6-B151 is prepared with 086 first on PDF 203.
+
+- Earlier-batch follow-up pass complete (December 17, 2026 Pacific).
+  The audit matched every remaining draft to its current article content
+  hash and PDF hash and confirmed that each has a documented hold.
+  One tracked finding remains open. Resumed new coverage at C6-B150.
+
+- Earlier-batch follow-up paused at the user's request (December 15, 2026
+  Pacific). Verified Chemistry II 092 and 107 and saved partial evidence for
+  the entries above. Refreshed inventory after boundary changes. Two findings
+  are open. Reader data and HTML still reflect the previous publishing run.
+  Resume at C6-B062, Chemistry I 021, PDF 65–67. C6-B150 remains on hold.
+
+- C6-B149 done (December 15, 2026 Pacific). Verified Astronomy I 076–080
+  against PDF 177–190, corrected three ending pages, restored 12 illustrations,
+  and recovered missing bylines. Refreshed inventory and checked review
+  validation. Build, staged export and smoke passed for all 1,844 articles
+  and 14 volume books with the earlier-batch follow-up records in place.
+  Used a staging directory after Windows file locks interrupted in-place export.
+  C6-B150 is prepared and held behind the earlier-batch queue.
 
 - C6-B146–148 (December 15, 2026 Pacific): Verified 13 Astronomy I articles, left 2 flagged articles unchanged, and restored 22 original illustrations. Review and in-memory publishing checks passed. Generated reader files on disk remain unchanged. Resume C6-B149.
 

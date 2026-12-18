@@ -51,9 +51,17 @@
     "assets/restored/化学_1/092-p197-ocr-15.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B076-footers.svg",
+    "review/evidence/pilot/C6-B076-化学_1-089-byline.png",
+    "review/evidence/pilot/C6-B076-化学_1-089-heading.png",
+    "review/evidence/pilot/C6-B076-化学_1-089-next-heading.png",
+    "review/evidence/pilot/C6-B076-化学_1-093-byline.png",
+    "review/evidence/pilot/C6-B076-化学_1-093-heading.png",
+    "review/evidence/pilot/C6-B076-化学_1-093-next-heading.png",
+    "review/records/article-C6-B076-化学_1-089-followup.json",
     "review/records/article-C6-B076-化学_1-090-1979150faf.json",
     "review/records/article-C6-B076-化学_1-091-465550370a.json",
     "review/records/article-C6-B076-化学_1-092-8d51c9cb09.json",
+    "review/records/article-C6-B076-化学_1-093-followup.json",
     "review/records/mapping-C6-B076.json",
     "review/whole-pages/化学_1-0192.json",
     "review/whole-pages/化学_1-0193.json",
@@ -63,9 +71,11 @@
     "review/whole-pages/化学_1-0198.json",
     "review/whole-pages/化学_1-0199.json",
     "review/whole-pages/化学_1-0200.json",
+    "source/articles/化学_1/089.json",
     "source/articles/化学_1/090.json",
     "source/articles/化学_1/091.json",
     "source/articles/化学_1/092.json",
+    "source/articles/化学_1/093.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B077.",
@@ -78,14 +88,16 @@
     "mapping-C6-B076",
     "article-C6-B076-化学_1-090-1979150faf",
     "article-C6-B076-化学_1-091-465550370a",
-    "article-C6-B076-化学_1-092-8d51c9cb09"
+    "article-C6-B076-化学_1-092-8d51c9cb09",
+    "article-C6-B076-化学_1-089-followup",
+    "article-C6-B076-化学_1-093-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:089": "7a74d0acebf4d0972a423366f36dcab0bd34e947551358cb7bdf09581a255a79",
+    "化学_1:089": "f190234172933866fab3d10aa9d2d8150843a8e0560a086ec105507158976a3d",
     "化学_1:090": "bd104fcdf213d6ee1ef2d7a37c786f7731c65b619dc1bab753d16f682da7c71a",
     "化学_1:091": "f12ed741668c301e95f1f05ebb29cb50504281526501a4d7af97e5ff218e1270",
     "化学_1:092": "5d1433ff9b555cd64c909448cc3b7a138995e691c101229b8522758f4d494eb3",
-    "化学_1:093": "e1336ef75636bd8b9ce70a81ad6f595db3deb545de4d226f5f440b126d03622d"
+    "化学_1:093": "3401a4a455ca786bf20e539828184edb472419b95ee716e90f5723c639fbab29"
   },
   "reviewed_pdf_pages": [
     192,
@@ -99,10 +111,12 @@
     200
   ],
   "finished_at": "2026-12-16T06:04:46.490481+00:00",
-  "updated_at": "2026-12-16T06:04:46.490481+00:00",
+  "updated_at": "2026-12-17T05:41:40.928479+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "089 and 093: radioactive or obsolete solvent-treatment procedures were not retranscribed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up established the printed end at PDF 193, corrected safe opening prose, and retained the editorial hold.",
+    "Follow-up confirmed the printed heading, byline and boundaries and restored the original paragraph break in ordinary ink-cleaning prose."
   ]
 }

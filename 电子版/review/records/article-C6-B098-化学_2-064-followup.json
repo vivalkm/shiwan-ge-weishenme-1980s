@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B098-化学_2-064-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:064",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "599312e0fdfe90d572718f05d8da41e490077c65ae1d099a5e5a5acebba63348",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:19.510308+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王緝民",
+      "after": "王缉民",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "132",
+      "after": "131",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "还没有安装电灯的农村，晚上都点煤油灯。你可曾发觉，煤油灯灯芯，拧得太高，就会冒烟。",
+      "after": "还没有安装电灯的农村，晚上都点煤油灯。你可曾发觉，煤油灯的灯芯，拧得太高，就会冒烟。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 143–144 include historical open-flame trials and ignition-transfer examples. The original demonstration figure and procedural passages remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B098-化学_2-064-p0143-heading.png",
+      "sha256": "8655499b33ed74ab2c0dee285209bc921d0528069b8fccff77c2fde1d5f9ba0a",
+      "pdf_pages": [
+        143
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B098-化学_2-064-p0144-byline.png",
+      "sha256": "116e5ef88bb9192a82cd82890aa63dad05709cadc07930546fabbfb699e85652",
+      "pdf_pages": [
+        144
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B098-化学_2-064-p0145-following-heading.png",
+      "sha256": "99d957d83d8931873fc6df0fcda7a4e5597a4f7d759956ade25bd6a348c75f24",
+      "pdf_pages": [
+        145
+      ]
+    }
+  ],
+  "evidence": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B151-天文_1-088-2fdad5119b",
+  "kind": "article_transcription",
+  "article_id": "天文_1:088",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2fdad5119b6a6380e140f00215cbb8c6c8b46feab078a8030420ca2557e7cb8e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:36:46.200599+00:00",
+  "method": "Compared all ten paragraphs with PDF 207–210, checked the two uncaptioned illustrations and verified the byline against a magnified crop.\ntitle_author: Confirmed heading on PDF 207 and 李竞 byline on PDF 210.\nbody: Compared all ten paragraphs and preserved the reported historical scientific claims.\nformulas_tables: Checked printed temperatures, ratios, pressures, years and counts. No displayed formulas or tables.\nfigures_captions: Confirmed and restored both uncaptioned original illustrations.\nomissions_duplicates: Compared the prose near the illustrations and recovered omitted wording.\narticle_boundaries: Article 088 starts beneath 087 on PDF 207 and ends above 089 on PDF 210.",
+  "pdf_pages": [
+    207,
+    208,
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "章兴飞",
+      "after": "李竞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "太阳系至少有40个天然卫星，还有成千上万颗小行星。那里会有生物吗？总的来说，它们都是小天体，不适于作为生物生存的基地。不过，其中也有少数几个并不算太小。先来看我们的月亮。1969-1972年，有12名航天员分六批登临月宫，那儿是下毛之地，根本没有生物。木星有四个大卫星，其中三个都比月亮大；土星和海王星也各有一个比月亮大的大个儿卫星。它们有的还有大气，尽管不排除会出现生命，但存在生物的可能性还是太小。",
+      "after": "太阳系至少有40个天然卫星，还有成千上万颗小行星。那里会有生物吗？总的来说，它们都是小天体，不适于作为生物生存的基地。不过，其中也有少数几个并不算太小。先来看我们的月亮。1969—1972年，有12名航天员分六批登临月宫，那儿是不毛之地，根本没有生物。木星有四个大卫星，其中三个都比月亮大；土星和海王星也各有一个比月亮大的大个儿卫星。它们有的还有大气，尽管不排除会出现生命，但存在生物的可能性还是太小。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-imagined-space-settlement",
+      "before": "",
+      "after": "assets/restored/天文_1/088-imagined-space-settlement.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-alien-terrain",
+      "before": "",
+      "after": "assets/restored/天文_1/088-alien-terrain.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 193. Shared with 087. Contains the heading and p001–p003."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 194. Contains p004, most of p005 and the space-settlement drawing. Only 088."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 195. Continues p005, followed by p006 and opening of p007. Only 088."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Printed 196. Continues p007 beside a terrain drawing and concludes at the confirmed 李竞 credit above article 089."
+    }
+  ],
+  "images": []
+}

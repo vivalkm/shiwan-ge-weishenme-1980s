@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B090-化学_2-021-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:021",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "96b093392fb518eef36a571c5322e2f5867e06428cb26d42ffc803c320102aab",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:56.215564+00:00",
+  "method": "Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 57–60. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    57,
+    58,
+    59,
+    60
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "1493年，当哥伦布第二次航行到美洲时，看到印第安人按照歌曲拍子，快活地把一种黑色的球扔来扔去。这种球落到地上以后，竟然能高高地弹起。这真使欧洲人感到异常惊讶。他们仔细地向印第安人打听，这才第一次明白：原来，这富有弹性的球，是用橡胶做的！",
+      "after": "1493年，当哥伦布第二次航行到美洲时，看到印第安人按照歌曲的拍子，快活地把一种黑色的球扔来扔去。这种球落到地上以后，竟然能高高地弹起。这真使欧洲人感到异常惊讶。他们仔细地向印第安人打听，这才第一次明白：原来，这富有弹性的球，是用橡胶做的！",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical industrial rubber processing details remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-021-p0057-heading.png",
+      "sha256": "a830a236e299bd1721a4f201e80e0f864b708f615b849c02b46a03aff69811eb",
+      "pdf_pages": [
+        57
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-021-p0060-credit.png",
+      "sha256": "3aa7468beeed4b7a11a55f72eb1c3459383d44552d4a8d9d3d60e11b8fee3c31",
+      "pdf_pages": [
+        60
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-021-p0060-heading.png",
+      "sha256": "c4e4905d78fca798a5d8df4c03465615ab2932886be475ee0a3711239bedfc69",
+      "pdf_pages": [
+        60
+      ]
+    }
+  ],
+  "evidence": []
+}

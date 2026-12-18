@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B132-地学_1-113-followup",
+  "kind": "article_transcription",
+  "article_id": "地学_1:113",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "cf270c16eb7ad12bd6f25627b9280309d23a5224301ca07f43f64e684bd15dda",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:39.716330+00:00",
+  "method": "Compared heading, closing credit and printed folios against the scan; checked p001–p002 and p004 in full, and confirmed the original has no illustrations in the article.",
+  "pdf_pages": [
+    269,
+    270
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘兴诗",
+      "after": "刘颖",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "由于孔雀石常常是铜矿矿体出露地表的部分，而且色彩非常引人注目。所以在野外，它是找寻铜矿的一种标志。我国有些铜矿床就是通过找孔雀石而发现的。（刘颖）",
+      "after": "由于孔雀石常常是铜矿矿体出露地表的部分，而且色彩非常引人注目。所以在野外，它是找寻铜矿的一种标志。我国有些铜矿床就是通过找孔雀石而发现的。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 270 / p003 contains the historical corrosive spot-test wording. The held passage has not been corrected or marked verified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B132-地学_1-113-heading.png",
+      "sha256": "cce3196768c0d832b504223d4698870aacd1eb5ec338683ae359d326fa2cf40d",
+      "pdf_pages": [
+        269
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B132-地学_1-113-byline.png",
+      "sha256": "95b4bb3191cf1c89700b4263e35488b2fcda1f2efd1ff9bdb719d263f80ab104",
+      "pdf_pages": [
+        270
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B132-地学_1-113-next-heading.png",
+      "sha256": "3aaa667145841dc616035f160e3292ad8970d8d58394f325e7bb162e0b24b98f",
+      "pdf_pages": [
+        270
+      ]
+    }
+  ],
+  "evidence": []
+}

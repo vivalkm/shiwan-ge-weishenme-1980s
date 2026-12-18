@@ -48,7 +48,23 @@
     "assets/restored/化学_2/016-p047-ocr-01.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B089-footers.svg",
+    "review/evidence/pilot/C6-B089-化学_2-017-p0048-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-017-p0051-credit.png",
+    "review/evidence/pilot/C6-B089-化学_2-017-p0051-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-018-p0051-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-018-p0053-credit.png",
+    "review/evidence/pilot/C6-B089-化学_2-018-p0053-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-019-p0053-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-019-p0055-credit.png",
+    "review/evidence/pilot/C6-B089-化学_2-019-p0055-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-020-p0055-heading.png",
+    "review/evidence/pilot/C6-B089-化学_2-020-p0056-credit.png",
+    "review/evidence/pilot/C6-B089-化学_2-020-p0057-heading.png",
     "review/records/article-C6-B089-化学_2-016-80ad3368c0.json",
+    "review/records/article-C6-B089-化学_2-017-followup.json",
+    "review/records/article-C6-B089-化学_2-018-followup.json",
+    "review/records/article-C6-B089-化学_2-019-followup.json",
+    "review/records/article-C6-B089-化学_2-020-followup.json",
     "review/records/mapping-C6-B089.json",
     "review/whole-pages/化学_2-0047.json",
     "review/whole-pages/化学_2-0048.json",
@@ -61,6 +77,10 @@
     "review/whole-pages/化学_2-0055.json",
     "review/whole-pages/化学_2-0056.json",
     "source/articles/化学_2/016.json",
+    "source/articles/化学_2/017.json",
+    "source/articles/化学_2/018.json",
+    "source/articles/化学_2/019.json",
+    "source/articles/化学_2/020.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B090.",
@@ -69,14 +89,18 @@
   },
   "record_ids": [
     "mapping-C6-B089",
-    "article-C6-B089-化学_2-016-80ad3368c0"
+    "article-C6-B089-化学_2-016-80ad3368c0",
+    "article-C6-B089-化学_2-017-followup",
+    "article-C6-B089-化学_2-018-followup",
+    "article-C6-B089-化学_2-019-followup",
+    "article-C6-B089-化学_2-020-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:016": "da2d906f3a11a1d9f80da8972a47f2b201adb1a91e22ae1a82b174abe6673fb0",
-    "化学_2:017": "172580a3a1270febc2c3c7a9a714a5c35cd572708ccc15c060471854bef5b8ce",
-    "化学_2:018": "747915eb6eb51a161d1901db5999eaa72d9458b1fd06f8e817d86285bdcf7582",
-    "化学_2:019": "322f9604a4fbf6cea8510cc712dd46bb46600ec154d0a36ec816b8007304dcde",
-    "化学_2:020": "ce54ee2a411791992ef6e9b14f8f619ae0a62e114b2e767c0f2fd3dd13bb0a64"
+    "化学_2:017": "68fa716f037962434009bb1ddcfdba933ae2559c3cabb4bed62e508e829d23e8",
+    "化学_2:018": "c392ecda320a880423bdb95af7e9935253ed6b882f4528720557a72bd2399cf8",
+    "化学_2:019": "67f19a57fe45200ed306516942740aa69b4d6778864e7b19a3152f56d778d126",
+    "化学_2:020": "f50a6d15a5b021fd1265f24a082ce8d1d9a197dcbd3feff774166efd40fa2343"
   },
   "reviewed_pdf_pages": [
     46,
@@ -93,10 +117,14 @@
     57
   ],
   "finished_at": "2026-12-16T06:23:31.559189+00:00",
-  "updated_at": "2026-12-16T06:23:31.559189+00:00",
+  "updated_at": "2026-12-17T19:05:54.748020+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "017–020: legacy high-risk processes or quantified settings remain unchanged and unverified. PDF57 starts 021 exclusively; the held legacy 020 still has the old additional candidate association.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "017 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 48–51. Historical industrial production details remain on editorial hold.",
+    "018 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 51–53. Historical luminous plastic formulation and handling material remain on editorial hold.",
+    "019 follow-up. Confirmed the printed heading and 鲁正国、湜介 credit, with the article occupying PDF 53–55. Historical advice and safety assertions about storing food in unidentified plastic remain on editorial hold.",
+    "020 follow-up. Confirmed the printed heading and 蒋冀平 credit, with the article occupying PDF 55–56. Historical plating preparation and working conditions remain on editorial hold."
   ]
 }

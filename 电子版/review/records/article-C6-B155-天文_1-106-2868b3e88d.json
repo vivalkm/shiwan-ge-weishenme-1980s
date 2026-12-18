@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B155-天文_1-106-2868b3e88d",
+  "kind": "article_transcription",
+  "article_id": "天文_1:106",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2868b3e88d71dce2d8498381a2b511de79685f145d7e8d5717e6f2d61a4d0567",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:10:29.012015+00:00",
+  "method": "Full scan comparison of headings, bylines, prose, printed numbers and illustrations.\ntitle_author: Confirmed heading and printed 邹惠成 closing credit.\nbody: Compared every printed paragraph including the lines alongside the illustration.\nformulas_tables: No tables or displayed formulas. Checked the printed temperature.\nfigures_captions: Restored the star-and-dust and observation illustrations, including the atmosphere label.\nomissions_duplicates: Checked both page transitions and the prose beside the tall illustration.\narticle_boundaries: Opens on PDF 250 below 105 and closes on PDF 252 above 107.",
+  "pdf_pages": [
+    250,
+    251,
+    252
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "全和钧",
+      "after": "邹惠成",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "如果一颗天体，它的温度低到4000°C以下，那么它发出的光线，将是又红又暗。这好比一块铁，刚开始烧时，它不发亮，只发热；温度逐渐上升，就越来越红；温度再加高就越亮越白，白中还发蓝光。当它重新冷下来又渐渐变红，最后失去亮光。一些正在诞生的恒星，或衰老到快死亡的恒星，就象铁块刚加热和重新冷却的过程那样，它们发出暗淡的红光或大量的红外线。它们躲在宇宙的深处，可见光就看不到了，这些星星就叫红外星。",
+      "after": "如果一颗天体，它的温度低到4000°C以下，那么它发出的光线，将是又红又暗。这好比一块铁，刚开始烧时，它不发亮，只发热；温度逐渐上升，就越来越红；温度再加高，就越亮越白，白中还发蓝光。当它重新冷下来，又渐渐变红，最后失去亮光。一些正在诞生的恒星，或衰老到快死亡的恒星，就象铁块刚加热和重新冷却的过程那样，它们发出暗淡的红光，或大量的红外线。它们躲在宇宙的深处，可见光就看不到了，这些星星就叫红外星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "还有一些星星，它们被厚厚的星际尘埃和云雾包围着，使原来又热又亮的星星变得又红又暗。有的尘埃甚至完全挡住了炙热明亮的星星，从被它们包围住的星星里吸收热量，自己重新放出红外线。象这些带着尘埃外壳的星星也称它为红外星。",
+      "after": "还有一些星星，它们被厚厚的星际尘埃和云雾包围着，使原来又热又亮的星星变得又红又暗。有的尘埃甚至完全挡住了炙热明亮的星星，从被它们包围住的星星里吸收热量，自己重新放出红外线。象这些带着尘埃外壳的星星，也称它为红外星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "可惜，地球上保护着我们生命的大气层，有时却是天文研究的障碍。大气层吸收了大量红外线，特别是远离可见光波长红外线，差不多被厚厚大气层全部吸收。因此，科学工作者只好将仪器用飞机、气球、火箭和人造卫星，送到大气层外去观测红外星。这也就是红外星到近二十多年来才大量发现主要原因。另外一个原因是过去没有灵敏红外探测器，也只是在近二十多年来，世界上科学技术发展得特别快，研制出了高灵敏度的探测器，这两个因素互相配合起来，才发现了宇宙中存在许多红外星。",
+      "after": "可惜，地球上保护着我们生命的大气层，有时却是天文研究的障碍。大气层吸收了大量的红外线，特别是远离可见光波长的红外线，差不多被厚厚的大气层全部吸收。因此，科学工作者只好将仪器用飞机、气球、火箭和人造卫星，送到大气层外去观测红外星。这也就是红外星到近二十多年来才大量发现的主要原因。另外一个原因是过去没有灵敏的红外探测器，也只是在近二十多年来，世界上科学技术发展得特别快，研制出了高灵敏度的探测器，这两个因素互相配合起来，才发现了宇宙中存在许多红外星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-stars-and-dust",
+      "before": "",
+      "after": "assets/restored/天文_1/106-stars-and-dust.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-infrared-observer",
+      "before": "",
+      "after": "assets/restored/天文_1/106-infrared-observer.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Printed 236. Article starts below the preceding 全和钧 credit."
+    },
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "Printed 237. Contains both drawings and prose on infrared emission and atmospheric absorption."
+    },
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Printed 238. Ends with 邹惠成 before the white-dwarf question."
+    }
+  ],
+  "images": []
+}

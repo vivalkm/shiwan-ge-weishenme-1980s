@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B104-化学_2-092-04d28a6b25",
+  "kind": "article_transcription",
+  "article_id": "化学_2:092",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "04d28a6b25c691bf1d245599818d011babcbab37d4faed3c2c1cb35e4506bc1f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:48:40.958615+00:00",
+  "method": "Independent full scan comparison of all prose, title, byline and illustration, followed by source correction and evidence checks.\ntitle_author: Confirmed heading and 叶永烈 credit.\nbody: Compared the full prose and restored the printed paragraph split and punctuation.\nformulas_tables: No tables or formulas. Compared prose values.\nfigures_captions: Restored the single uncaptioned cartoon with its original lettering.\nomissions_duplicates: Compared all lines around the drawing and across the page transition.\narticle_boundaries: Confirmed opening on PDF 193 and the credit before 093 on PDF 194.",
+  "pdf_pages": [
+    193,
+    194
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "浆糊得随调随用。尤其是在夏天，空气中飘荡着的“小伞兵”—霉菌，会不客气地在浆糊上扎营建寨，长出绿毛毛来，使浆糊发霉、发臭。即使在冬天，虽然不见得会发霉，可是没几天浆糊便变干了，那石头般的硬块，怎能用来糊信封、贴邮票呢！",
+      "after": "浆糊得随调随用。尤其是在夏天，空气中飘荡着的“小伞兵”——霉菌，会不客气地在浆糊上扎营建寨，长出绿毛毛来，使浆糊发霉、发臭。即使在冬天，虽然不见得会发霉，可是没几天浆糊便变干了，那石头般的硬块，怎能用来糊信封、贴邮票呢！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "调浆糊不光是一种手艺，而且也包含着许多科学道理。不懂得调浆糊的人，常常拿来了面粉，就急急忙忙往里倒热水。结果呢，调成一块块的，倒有点象食堂里卖的“疙瘩汤”。正确的调浆糊的方法，应该是这样：先在面粉里加一点点冷水，把它调匀，然后，再加点热水，一边加热，一边不断搅拌。这样调成的浆糊，既匀又粘。",
+      "after": "调浆糊不光是一种手艺，而且也包含着许多科学道理。不懂得调浆糊的人，常常拿来了面粉，就急急忙忙往里倒热水。结果呢，调成一块块的，倒有点象食堂里卖的“疙瘩汤”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "正确的调浆糊的方法，应该是这样：先在面粉里加一点点冷水，把它调匀，然后，再加点热水，一边加热，一边不断搅拌。这样调成的浆糊，既匀又粘。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-paste-mold-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_2/092-paste-mold-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed folio 180 begins with 092. Compared opening instructions and prose, and restored the cartoon."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed folio 181 completes the article, ending at 叶永烈 above the next heading."
+    }
+  ],
+  "images": []
+}

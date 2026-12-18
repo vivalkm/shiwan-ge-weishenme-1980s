@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B154-天文_1-104-81b531b06e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:104",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "81b531b06e22a2187d195fb315207e12a7ad331117f317d9481d85ca9a1a7a7f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:10:11.590572+00:00",
+  "method": "Compared every line with the original printed scan and checked both article boundaries.\ntitle_author: Confirmed the printed heading and 李竞 credit at the close.\nbody: Compared both paragraphs and corrected the OCR omissions and credit.\nformulas_tables: No separate table or equations. Compared each magnitude and brightness ratio.\nfigures_captions: No illustrations or captions on this article.\nomissions_duplicates: Compared both paragraphs and moved the duplicate author string out of the prose.\narticle_boundaries: PDF 247 contains the whole article. PDF 248 starts with the next heading.",
+  "pdf_pages": [
+    247
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "金建敏钱伯辰",
+      "after": "李竞",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "234",
+      "after": "233",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "恒星的亮度是星光投射到人眼视网膜上所造成的感觉。一个极为遥远的、光芒特别强大巨星，和一个距离较近的发光微弱的小星，可以在人眼中得到相同的效果，看上去它们俩的亮度差不多。所以，恒星亮度和恒星的本身光度根本是两回事。在2000年前，人们就开始把肉眼能看到的满天星斗，按照亮度大小分为6等，并且把这种天文学中所特有的亮度等级称为星等。很亮的恒星定为1等星目力刚好看得见的暗星是6等星。",
+      "after": "恒星的亮度是星光投射到人眼视网膜上所造成的感觉。一个极为遥远的、光芒特别强大的巨星，和一个距离较近的发光微弱的小星，可以在人眼中得到相同的效果，看上去它们俩的亮度差不多。所以，恒星的亮度和恒星的本身光度根本是两回事。在2000年前，人们就开始把肉眼能看到的满天星斗，按照亮度大小分为6等，并且把这种天文学中所特有的亮度等级称为星等。很亮的恒星定为1等星，目力刚好看得见的暗星是6等星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "近代天文学根据历史的传统，仍用星等来表示星的亮度，并确定每差1个星等，亮度相差2.512倍。这样一来差5个星等，亮度就正好差100倍。同时还规定比1等星还亮的称为零等星，更亮的则用负数表示。例如，织女星的星等数值是0.03，牛郎星是0.77，北极星是1.99，天狼星是-1.46。用世界上最大的望远镜，用照相方法可以观测到23等星，比肉眼能看到的6等星要暗6300000倍。李竞）",
+      "after": "近代天文学根据历史的传统，仍用星等来表示恒星的亮度，并确定每差1个星等，亮度相差2.512倍。这样一来，差5个星等，亮度就正好差100倍。同时还规定比1等星还亮的称为零等星，更亮的则用负数表示。例如，织女星的星等数值是0.03，牛郎星是0.77，北极星是1.99，天狼星是-1.46。用世界上最大的望远镜，用照相方法可以观测到23等星，比肉眼能看到的6等星要暗6300000倍。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Printed 233. Whole article after the closing credit of 103, ending with 李竞."
+    }
+  ],
+  "images": []
+}

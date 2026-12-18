@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B096-化学_2-052-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:052",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "1eed0a5db8fa1be21e41b918dc24ac65dc7033c894dceaef183e198aed106eda",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:37.201197+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    121,
+    122
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "110",
+      "after": "109",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在一些古代字画中，尽管由于时间太久或者保管不善，使得画的颜色起了变化，或纸张发黄变脆，但是留在字画上的作者的印鉴，总还是那般鲜艳红润。有趣的是，质量较好的红色的印泥无论是薄薄的印在字画上，或者“囫囵”地藏在印色盒里，即使经过几十年甚至几百年仍旧是“面不改色”，红艳可爱。",
+      "after": "在一些古代字画中，尽管由于时间太久或者保管不善，使得画的颜色起了变化，或纸张发黄变脆，但是留在字画上的作者的印鉴，总还是那般鲜艳红润。有趣的是，质量较好的红色的印泥无论是薄薄的印在字画上，或者“囫囵”地藏在印色盒里，即使经过几十年甚至几百年，仍旧是“面不改色”，红艳可爱。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "朱砂还是水银的“母亲”。银光闪闪的水银，绝大多数是从红色朱砂——硫化汞中提炼出来的。",
+      "after": "朱砂还是水银的“母亲”。白光闪闪的水银，绝大多数是从红色的朱砂——硫化汞中提炼出来的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-seal-ink",
+      "before": "",
+      "after": "assets/restored/化学_2/052-seal-ink.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Historic toxic-pigment preparation in p003 and the industrial illustration on PDF 122 remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Verified start after article 051, contextual description and benign seal-ink illustration."
+    },
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Verified concluding descriptive text and closing 叶树滋 credit. PDF 123 begins article 053."
+    }
+  ]
+}

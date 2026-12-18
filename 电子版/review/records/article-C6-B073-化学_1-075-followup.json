@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B073-化学_1-075-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:075",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "bae889b497da603929aecd16677eede9faa2038c756d9baeca84d1e8ad803f36",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:42:56.071021+00:00",
+  "method": "Heading, closing 叶永烈 credit and next heading were compared. The closing printed credit was embedded in the final paragraph. The complete body remains unverified.",
+  "pdf_pages": [
+    165,
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "现在，大量的锌被用来制造白铁皮、黄铜和各种合金等。锌是很有用的金属。你不要把废电池扔掉，而应该把它们收集起来送到废品回收站去。（叶永烈）",
+      "after": "现在，大量的锌被用来制造白铁皮、黄铜和各种合金等。锌是很有用的金属。你不要把废电池扔掉，而应该把它们收集起来送到废品回收站去。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical zinc and alloy procedure passages still require editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B073-化学_1-075-p0165-165-heading.png",
+      "sha256": "3d13c509d23526eae44ba9b63c3310fa7ddc4337a640e3c93602691e07ba2064",
+      "pdf_pages": [
+        165
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B073-化学_1-075-p0167-167-credit.png",
+      "sha256": "bc3146d479b43ac1876c6c9f8db66af7a7672fae1dc26440bfed93053f62bef3",
+      "pdf_pages": [
+        167
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B073-化学_1-075-p0167-167-heading.png",
+      "sha256": "5031bdece5fbad45d947feea87bc42d6c15f3a4ba2a60d4737107b6237e02209",
+      "pdf_pages": [
+        167
+      ]
+    }
+  ],
+  "evidence": []
+}

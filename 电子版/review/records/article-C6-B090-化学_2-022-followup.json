@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B090-化学_2-022-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:022",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d93ec86456c79739f911351f221ab7449db37ce513af6372ad8dc7d07ee46818",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:56.469242+00:00",
+  "method": "Confirmed the printed heading and 叶树滋 credit, with the article occupying PDF 60–62. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    60,
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "叶树滋",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical chemical explanations involving processing and solvent handling remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0060-heading.png",
+      "sha256": "c4e4905d78fca798a5d8df4c03465615ab2932886be475ee0a3711239bedfc69",
+      "pdf_pages": [
+        60
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0062-credit.png",
+      "sha256": "3aceb98a8d4dfe89536541d31a5c9b2bf00442b66429cf19a25505e4b492ef0c",
+      "pdf_pages": [
+        62
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0062-heading.png",
+      "sha256": "2404ea4fb2b9441bdbee589b3ebadad952468ce1aa0c219d933024f8af286707",
+      "pdf_pages": [
+        62
+      ]
+    }
+  ],
+  "evidence": []
+}

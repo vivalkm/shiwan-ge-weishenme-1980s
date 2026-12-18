@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B158-天文_1-119-a51f3354eb",
+  "kind": "article_transcription",
+  "article_id": "天文_1:119",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "a51f3354eb8542d2b3ec972345ace1b52864a4a87d2475210e334e13c0b6a67b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:22:25.117798+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    281,
+    282,
+    283,
+    284
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘金铭",
+      "after": "傅承启",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p013",
+      "before": "专门测定准确时刻的天文台，每个晴朗的晚上都要用上述这种天文望远镜来校准钟表。应用地球自转这具自然的“天文”钟加上地球自转变化的改正和地极移动的改正，可以得到准确到千分之几秒的准确时刻，再把这观测到的时间用几只高精度的钟（现在大多用石英钟、分子钟和原子钟）记下来。",
+      "after": "专门测定准确时刻的天文台，每个晴朗的晚上都要用上述这种天文望远镜来校准钟表。应用地球自转这具自然的“天文”钟加上地球自转变化的改正和地极移动的改正，可以得到准确到千分之几秒的准确时刻，再把这观测到的时间，用几只高精度的钟（现在大多用石英钟、分子钟和原子钟）记下来。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p269_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-transit-instrument",
+      "before": "",
+      "after": "assets/restored/天文_1/119-transit-instrument.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-quartz-clock",
+      "before": "",
+      "after": "assets/restored/天文_1/119-quartz-clock.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "Full PDF page 281, printed 267, including the part of article 119 and its figures."
+    },
+    {
+      "pdf_page": 282,
+      "view": "full_page",
+      "note": "Full PDF page 282, printed 268, including the part of article 119 and its figures."
+    },
+    {
+      "pdf_page": 283,
+      "view": "full_page",
+      "note": "Full PDF page 283, printed 269, including the part of article 119 and its figures."
+    },
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "Full PDF page 284, printed 270, including the part of article 119 and its figures."
+    }
+  ],
+  "images": []
+}

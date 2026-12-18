@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B099-化学_2-069-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:069",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "31e0bb50e912cc4095deb57f3074b79b33cee8fdf6c049a2d311b3864ceb34cf",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:22.750981+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    151,
+    152,
+    153,
+    154
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "141",
+      "after": "140",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 152–153 include historical direct therapeutic advice in p003 and solvent formulation context in p005. The prose and illustrations remain pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-069-p0151-heading.png",
+      "sha256": "7a2146f191b3f024f0c009e34ce806a1d9bdb06e3bfee285837b1749e1f2d687",
+      "pdf_pages": [
+        151
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-069-p0153-byline.png",
+      "sha256": "f1cf366e9183a304dbcbd8e263bfcbd454a240832b0c8e83f5acafa60b21224d",
+      "pdf_pages": [
+        153
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-069-p0154-following-heading.png",
+      "sha256": "3af8a145ae3cb12d53b4936ce302854b249c455f0a788dd5d7d98318a79f12ee",
+      "pdf_pages": [
+        154
+      ]
+    }
+  ],
+  "evidence": []
+}

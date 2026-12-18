@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B061-化学_1-017-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:017",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8accc43efadcd8ef748e4db8ac2a789b347f1490c090097491f47037f7e101eb",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:48:15.069716+00:00",
+  "method": "Compared the printed heading, closing credit and adjacent headings with the original scan.",
+  "pdf_pages": [
+    57,
+    58,
+    59
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么把氘叫做未来燃料？",
+      "after": "为什么把氘叫做未来的燃料？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "46",
+      "after": "45",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Whole-article review remains pending for the held historical nuclear-process material."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B061-化学_1-017-heading.png",
+      "sha256": "7a601690941d586b996ec02614cb333c0887f124820c7e6fcc2dde748c178ace",
+      "pdf_pages": [
+        57
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B061-化学_1-017-byline.png",
+      "sha256": "b6ebec37a552959472fb6b597db744d7937b71e868fc9a85656d8537778a941d",
+      "pdf_pages": [
+        59
+      ]
+    }
+  ],
+  "evidence": []
+}

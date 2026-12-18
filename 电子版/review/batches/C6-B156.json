@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "C6-B156",
+  "status": "done",
+  "volume_id": "天文_1",
+  "article_ids": [
+    "天文_1:110",
+    "天文_1:137"
+  ],
+  "pdf_pages": [
+    258,
+    259,
+    260
+  ],
+  "input_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "input_article_sha256": {
+    "天文_1:110": "022a5a7a9de2abcc0fa3869d6674423b3cb2eb99a79ceb2788605b6c92739b22",
+    "天文_1:137": "2f770fd40ef0260431526771d25604d55def26130adec2146de11eac0a243e98"
+  },
+  "created_at": "2026-12-17T23:13:32.461655+00:00",
+  "completed": [
+    "天文_1:110",
+    "天文_1:137"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/天文_1/110-altair-vega-and-milky-way.png",
+    "assets/restored/天文_1/137-andromeda-nebula.png",
+    "assets/restored/天文_1/137-orion-nebula.png",
+    "review/coverage/天文_1.json",
+    "review/evidence/pilot/C6-B156-110-footers.png",
+    "review/evidence/pilot/C6-B156-137-footers.png",
+    "review/records/article-C6-B156-天文_1-110-938adf44ae.json",
+    "review/records/article-C6-B156-天文_1-137-e17da781df.json",
+    "review/records/mapping-C6-B156-110.json",
+    "review/records/mapping-C6-B156-137.json",
+    "review/whole-pages/天文_1-0258.json",
+    "review/whole-pages/天文_1-0259.json",
+    "review/whole-pages/天文_1-0260.json",
+    "source/articles/天文_1/110.json",
+    "source/articles/天文_1/137.json",
+    "source/context/illus.json",
+    "source/volumes/天文_1.json"
+  ],
+  "next_action": "Continue C6-B157 at Astronomy I 111 on PDF 261, heading 为什么天空中有时会出现十分明亮的星星？.",
+  "checkpoint_article_sha256": {
+    "天文_1:110": "20af6a0b54858172c46b622369171da8941c1ffa5594795ab68a85ee43a29ed1",
+    "天文_1:137": "2c863547ce1ab4471f9bedccfac165f94f5f6f0292091f786a64bf072e6e209c"
+  },
+  "sealed_articles": {
+    "天文_1:110": "article-C6-B156-天文_1-110-938adf44ae",
+    "天文_1:137": "article-C6-B156-天文_1-137-e17da781df"
+  },
+  "updated_at": "2026-12-17T23:14:09.251849+00:00",
+  "record_ids": [
+    "mapping-C6-B156-110",
+    "article-C6-B156-天文_1-110-938adf44ae",
+    "mapping-C6-B156-137",
+    "article-C6-B156-天文_1-137-e17da781df"
+  ],
+  "observations": [
+    "Split the legacy combined item. ID 110 now starts at printed 244 / PDF 258 and ends on PDF 259 under the printed Altair and Vega title.",
+    "Restored the independent nebula article as new stable ID 137 at printed 245 / PDF 259, after 110, with no renumbering of later articles.",
+    "Legacy ID 110 printed start 245 split into 110 (printed 244) and 137 (printed 245). Existing incoming link 动物_2:128 targets printed 245 under the merged title; intended destination is flagged in docs/knowledge-library-plan.md."
+  ],
+  "reviewed_pdf_pages": [
+    258,
+    259,
+    260
+  ],
+  "finished_at": "2026-12-17T23:14:09.251849+00:00"
+}

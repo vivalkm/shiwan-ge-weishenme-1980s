@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B078-化学_1-099-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:099",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "4b39ef5d158338b894fd966eefe059d27c07514c2c5a1be60ca5875f281aabf6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:41.340090+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    209,
+    210,
+    211
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "王缉民",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 210–211 / p002–p005 and the PDF 210 illustration detail historical hazardous fluoride etching and handling. No procedure reconstruction was made."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-099-p0209-heading.png",
+      "sha256": "50ef72d839a0b0a15829940c48a27f79f7b879b43d79e5bfaf0b41665516a999",
+      "pdf_pages": [
+        209
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-099-byline.png",
+      "sha256": "2a5d09a5c9cb52fbb0d687fbc2e147782ee8942aa18e7b82bb63d9458a374c39",
+      "pdf_pages": [
+        211
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-099-p0211-heading.png",
+      "sha256": "4a71e4eed7e5436e5a7cbf9daaf0db0bfcae61f59d747cbf25c99960e8aa78c2",
+      "pdf_pages": [
+        211
+      ]
+    }
+  ],
+  "evidence": []
+}

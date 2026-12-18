@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B089-化学_2-018-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:018",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "9e0f4cff5b4702444d0e51d7242704cd7250d56593e561aa44f20f24986744dd",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:54.249384+00:00",
+  "method": "Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 51–53. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    51,
+    52,
+    53
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "塑料是不会发光的，然而，如今人们制成了一种发光塑料，它能射出浅绿、淡蓝色柔和的光。",
+      "after": "塑料是不会发光的，然而，如今人们制成了一种发光塑料，它能射出浅绿、淡蓝色的柔和的光。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical luminous plastic formulation and handling material remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0051-heading.png",
+      "sha256": "dbe872ae9dcb512ba5d6ab76dc9414e54b91000bafae890fcb69d5d4d3f67837",
+      "pdf_pages": [
+        51
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0053-credit.png",
+      "sha256": "16a52ac09b5c4d03914148e4b8b7248f2283ff81bd3fcb7fde2fa5bdd21decac",
+      "pdf_pages": [
+        53
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0053-heading.png",
+      "sha256": "874152258f8cf2151a0885f37210b0f10873fbf17e0f4c440091098d7064ed01",
+      "pdf_pages": [
+        53
+      ]
+    }
+  ],
+  "evidence": []
+}

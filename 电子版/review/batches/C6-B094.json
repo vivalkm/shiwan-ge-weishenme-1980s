@@ -46,10 +46,15 @@
     "assets/restored/化学_2/042-p102-ocr-03.svg",
     "assets/restored/化学_2/042-p102-ocr-04.svg",
     "assets/restored/化学_2/044-p104-ocr-05.svg",
+    "assets/restored/化学_2/045-boating.png",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B094-footers.svg",
+    "review/evidence/pilot/C6-B094-化学_2-041-p0101-closing-credit.png",
+    "review/records/article-C6-B094-化学_2-041-followup.json",
     "review/records/article-C6-B094-化学_2-042-15ac82b5f2.json",
+    "review/records/article-C6-B094-化学_2-043-followup.json",
     "review/records/article-C6-B094-化学_2-044-7a0d5948e7.json",
+    "review/records/article-C6-B094-化学_2-045-followup.json",
     "review/records/mapping-C6-B094.json",
     "review/whole-pages/化学_2-0099.json",
     "review/whole-pages/化学_2-0100.json",
@@ -61,8 +66,11 @@
     "review/whole-pages/化学_2-0106.json",
     "review/whole-pages/化学_2-0107.json",
     "review/whole-pages/化学_2-0108.json",
+    "source/articles/化学_2/041.json",
     "source/articles/化学_2/042.json",
+    "source/articles/化学_2/043.json",
     "source/articles/化学_2/044.json",
+    "source/articles/化学_2/045.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B095.",
@@ -73,14 +81,17 @@
   "record_ids": [
     "mapping-C6-B094",
     "article-C6-B094-化学_2-042-15ac82b5f2",
-    "article-C6-B094-化学_2-044-7a0d5948e7"
+    "article-C6-B094-化学_2-044-7a0d5948e7",
+    "article-C6-B094-化学_2-041-followup",
+    "article-C6-B094-化学_2-043-followup",
+    "article-C6-B094-化学_2-045-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_2:041": "44838d93e21c4e3a71de30e6f7d42aae5e4aa562d85aa64b87a97f20ae84e95f",
+    "化学_2:041": "1ba32f9fd0d1311d51673213a288c215b5dace7781d07d40410f6fb760d3db47",
     "化学_2:042": "e7b323f8d85d063ce3a4c94510eb06500d61d55e5563a97a455458b7d209d7d1",
-    "化学_2:043": "0bab8f9917c386c5ff45da26cc562cccf2db0367139a8dc262c04e58906f70a2",
+    "化学_2:043": "bfabdeae3cf2d5436ac7a463be3bf42e61ad8788b00b6a4113de613917c2c070",
     "化学_2:044": "14ef1f181cddfad55ff9afb1d676e7dfb3dd9057770503f1a61015fa25bee186",
-    "化学_2:045": "2999a099e6d7868b49d54b30fc4f64c49ff513a9975881a66d1ec2857930aabb"
+    "化学_2:045": "bd0b1d58189a9e18a3f29d530645953b3e1006cec078798f04987d3505d24393"
   },
   "reviewed_pdf_pages": [
     99,
@@ -95,10 +106,13 @@
     108
   ],
   "finished_at": "2026-12-16T06:24:32.681298+00:00",
-  "updated_at": "2026-12-16T06:24:32.681298+00:00",
+  "updated_at": "2026-12-17T19:04:32.076520+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "041 heading, byline, and boundaries only; no operational rocket content extracted. 043,045 legacy gas generation/ignition unchanged and not verified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "041: completed a partial scan follow-up. Specialized rocketry coating details remain on editorial hold. Printed closing credit differs from the previous article and needs a second glyph read.",
+    "043: completed a partial scan follow-up. Historical gas preparation and ignition prose and the burner drawing remain on editorial hold.",
+    "045: completed a partial scan follow-up. Historic gas collection, deliberate ignition and household gas-generation advice remain on editorial hold."
   ]
 }

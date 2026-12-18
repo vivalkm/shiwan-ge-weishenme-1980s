@@ -33,17 +33,18 @@
   },
   "created_at": "2026-12-16T06:07:48.768198+00:00",
   "completed": [
+    "化学_1:100",
     "化学_1:101",
     "化学_1:102"
   ],
   "remaining": [
     "化学_1:099",
-    "化学_1:100",
     "化学_1:103"
   ],
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/100-microporous-glass.png",
     "assets/restored/化学_1/101-p214-ocr-09.svg",
     "assets/restored/化学_1/101-p215-ocr-10.svg",
     "assets/restored/化学_1/102-p216-ocr-11.svg",
@@ -51,8 +52,21 @@
     "assets/restored/化学_1/102-p217-ocr-13.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B078-footers.svg",
+    "review/evidence/pilot/C6-B078-化学_1-099-byline.png",
+    "review/evidence/pilot/C6-B078-化学_1-099-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-099-p0209-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-099-p0211-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-100-p0211-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-100-p0213-byline.png",
+    "review/evidence/pilot/C6-B078-化学_1-100-p0214-next-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-103-p0218-heading.png",
+    "review/evidence/pilot/C6-B078-化学_1-103-p0219-byline.png",
+    "review/evidence/pilot/C6-B078-化学_1-103-p0219-next-heading.png",
+    "review/records/article-C6-B078-化学_1-099-followup.json",
+    "review/records/article-C6-B078-化学_1-100-7c701dddbc.json",
     "review/records/article-C6-B078-化学_1-101-5d51407120.json",
     "review/records/article-C6-B078-化学_1-102-4d37323d19.json",
+    "review/records/article-C6-B078-化学_1-103-followup.json",
     "review/records/mapping-C6-B078.json",
     "review/whole-pages/化学_1-0209.json",
     "review/whole-pages/化学_1-0210.json",
@@ -64,26 +78,33 @@
     "review/whole-pages/化学_1-0217.json",
     "review/whole-pages/化学_1-0218.json",
     "review/whole-pages/化学_1-0219.json",
+    "source/articles/化学_1/099.json",
+    "source/articles/化学_1/100.json",
     "source/articles/化学_1/101.json",
     "source/articles/化学_1/102.json",
+    "source/articles/化学_1/103.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B079.",
   "sealed_articles": {
     "化学_1:101": "article-C6-B078-化学_1-101-5d51407120",
-    "化学_1:102": "article-C6-B078-化学_1-102-4d37323d19"
+    "化学_1:102": "article-C6-B078-化学_1-102-4d37323d19",
+    "化学_1:100": "article-C6-B078-化学_1-100-7c701dddbc"
   },
   "record_ids": [
     "mapping-C6-B078",
     "article-C6-B078-化学_1-101-5d51407120",
-    "article-C6-B078-化学_1-102-4d37323d19"
+    "article-C6-B078-化学_1-102-4d37323d19",
+    "article-C6-B078-化学_1-099-followup",
+    "article-C6-B078-化学_1-100-7c701dddbc",
+    "article-C6-B078-化学_1-103-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:099": "e055eb75747123b47e089a8b21509f11fc761bf294e84b228f976194e1cb74cf",
-    "化学_1:100": "2fb05e971cf986c0ed878ea31f8ffd2b7653f5e6c57364376e7f4e016b516685",
+    "化学_1:099": "d706a6ac82e8349182bf32d1e0530681d18469b063604bfa1f06fc2536f4e718",
+    "化学_1:100": "766635d421ccd528b7ee32e939f94c380ceb391c40610729671b1fa7db849830",
     "化学_1:101": "b400af6bb9462ff8a96bc4f8628117c886b3ecce7f96fd4cd912da4271e593af",
     "化学_1:102": "02a01400eaafb63bd3809d0f64cfe09fcb60994640d3b5e070289a7b9495f6e0",
-    "化学_1:103": "1161fe5fa919b5cabc979bb96bca8ec32fc3c504515ed8847db428a151db1698"
+    "化学_1:103": "c33c96aff94a37dfe515a71ca6d56a63bf62d966b1fdeb16ac2906905035d0cd"
   },
   "reviewed_pdf_pages": [
     209,
@@ -99,10 +120,13 @@
     219
   ],
   "finished_at": "2026-12-16T06:07:48.768198+00:00",
-  "updated_at": "2026-12-16T06:07:48.768198+00:00",
+  "updated_at": "2026-12-17T05:42:52.855396+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "099: archived etching procedure not reconstructed. Removed only the misassigned benign climber illustration; 099 source text and its procedure figure are unchanged. 100: historical procedure remains unverified; PDF 214 belongs to 101 but held 100 still has a legacy page association. 103: mixed ballistic/weapon-related context not retranscribed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the printed 王缉民 credit, heading and boundaries. The safe general introduction agrees with the scan.",
+    "Follow-up fully verified 100 after confirming that the original describes general industrial phase separation without an acid identity, concentration or workable formulation. Restored its original absorption diagram and corrected the final page.",
+    "Follow-up corrected the 103 author and general glass-fiber composite description. The historical ballistic and military end-use lines remain on editorial hold."
   ]
 }

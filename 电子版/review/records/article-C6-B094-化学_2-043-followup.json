@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B094-化学_2-043-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:043",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ef7c6bb0540184421b998a388bfb1fa8a424fec5f0dbb0b9db8dcb8015abecac",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:31.847287+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "纯粹乙炔是无色、略有香味的气体。而电石气有一股令人作呕的臭气，原来，这是电石中的杂质带来的。",
+      "after": "纯粹的乙炔是无色、略有香味的气体。而电石气有一股令人作呕的臭气，原来；这是电石中的杂质带来的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "乙炔大量混入空气中，就成为可以引起爆炸的混合气体。所以有乙炔发生器的地方，是严禁烟火。（叶永烈）",
+      "after": "乙炔大量混入空气中，就成为可以引起爆炸的混合气体。所以有乙炔发生器的地方，是严禁烟火。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical gas preparation and ignition prose and the burner drawing remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Confirmed opening heading after article 042 and checked non-procedural descriptive sentences."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Verified closing 叶永烈 credit before article 044, and isolated the gas ignition diagram and procedures."
+    }
+  ]
+}

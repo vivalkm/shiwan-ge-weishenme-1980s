@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B146-天文_1-061-followup",
+  "kind": "article_transcription",
+  "article_id": "天文_1:061",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ea7bee6ed97936d5683d97605b1f42eea397c803c3cb0c1a02929fe005d33eb6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:47:03.207673+00:00",
+  "method": "Compared the printed heading, closing byline, article boundaries and safe historical closing paragraph with PDF 143–146.",
+  "pdf_pages": [
+    143,
+    144,
+    145,
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "徐青山章兴飞沈一元",
+      "after": "张翼轸",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "1980年2月16日，也就是这年春节的那一天，将近黄昏的时候，在我国西南地区发生过一次日食，其中沿瑞丽到昆明一条线上，人们都看到了瑰丽的日全食现象。这是本世纪最后一次在我国领土上发生的日全食。而且广大的西南地区的人们都看到了“带食而没”的现象。（张翼轸）",
+      "after": "1980年2月16日，也就是这年春节的那一天，将近黄昏的时候，在我国西南地区发生过一次日食，其中沿瑞丽到昆明一条线上，人们都看到了瑰丽的日全食现象。这是本世纪最后一次在我国领土上发生的日全食。而且广大的西南地区的人们都看到了“带食而没”的现象。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical unsafe direct-solar-viewing guidance in p007–p008 remains on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-heading.png",
+      "sha256": "343f9448f6a46fddc112404be7f02d90fbfdc3685212e5c25e6b029692f26e94",
+      "pdf_pages": [
+        143
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-byline.png",
+      "sha256": "11ac6c266b85d26492a9d5c79da649dfea35a566d78f3ab0f93a02aa1fdcdc80",
+      "pdf_pages": [
+        146
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-next-heading.png",
+      "sha256": "2258cc112d57cb00a378907d981ddd34955f98a9219c3b95efce775c628d0f23",
+      "pdf_pages": [
+        146
+      ]
+    }
+  ],
+  "evidence": []
+}

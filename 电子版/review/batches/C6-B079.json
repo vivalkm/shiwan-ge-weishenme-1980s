@@ -35,25 +35,30 @@
   },
   "created_at": "2026-12-16T06:07:48.768198+00:00",
   "completed": [
+    "化学_1:104",
     "化学_1:105",
     "化学_1:106",
     "化学_1:107"
   ],
   "remaining": [
-    "化学_1:104",
     "化学_1:108"
   ],
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/104-fiber-optics.png",
+    "assets/restored/化学_1/104-glass-fiber-rope.png",
+    "assets/restored/化学_1/104-glass-fiber-truck.png",
     "assets/restored/化学_1/105-p224-ocr-16.svg",
     "assets/restored/化学_1/106-p226-ocr-14.svg",
     "assets/restored/化学_1/107-p227-ocr-15.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B079-footers.svg",
+    "review/records/article-C6-B079-化学_1-104-4122c17851.json",
     "review/records/article-C6-B079-化学_1-105-8bd140804e.json",
     "review/records/article-C6-B079-化学_1-106-ef7d8f1d83.json",
     "review/records/article-C6-B079-化学_1-107-8ad74eaeca.json",
+    "review/records/article-C6-B079-化学_1-108-followup.json",
     "review/records/mapping-C6-B079.json",
     "review/whole-pages/化学_1-0219.json",
     "review/whole-pages/化学_1-0220.json",
@@ -67,29 +72,34 @@
     "review/whole-pages/化学_1-0229.json",
     "review/whole-pages/化学_1-0230.json",
     "review/whole-pages/化学_1-0231.json",
+    "source/articles/化学_1/104.json",
     "source/articles/化学_1/105.json",
     "source/articles/化学_1/106.json",
     "source/articles/化学_1/107.json",
+    "source/articles/化学_1/108.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B080.",
   "sealed_articles": {
     "化学_1:105": "article-C6-B079-化学_1-105-8bd140804e",
     "化学_1:106": "article-C6-B079-化学_1-106-ef7d8f1d83",
-    "化学_1:107": "article-C6-B079-化学_1-107-8ad74eaeca"
+    "化学_1:107": "article-C6-B079-化学_1-107-8ad74eaeca",
+    "化学_1:104": "article-C6-B079-化学_1-104-4122c17851"
   },
   "record_ids": [
     "mapping-C6-B079",
     "article-C6-B079-化学_1-105-8bd140804e",
     "article-C6-B079-化学_1-106-ef7d8f1d83",
-    "article-C6-B079-化学_1-107-8ad74eaeca"
+    "article-C6-B079-化学_1-107-8ad74eaeca",
+    "article-C6-B079-化学_1-104-4122c17851",
+    "article-C6-B079-化学_1-108-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:104": "e5c3ee854a51c0bdc83054547766038dbb4992bd0855a9c3e509c71a2e58a3a4",
+    "化学_1:104": "8391f9e50a21c1346370f046bfc8f04adbc172a7c52355fdce92eec71f2897e6",
     "化学_1:105": "e139b836155188ffdaddd74342e1cc8a9d3a0ec723ce0c191d1046e1434ebbeb",
     "化学_1:106": "714506f4498eb5811f3b0ea16037be8db3fee667893665d1e6b525c8943ac549",
     "化学_1:107": "490a385e4af15651c7b5690c1164c0c804d347ac2e7460857fed9c9641ecf3e8",
-    "化学_1:108": "eab9aa366b1217f7e9eba91c0f2a92027f92654eee678c834aa7915cf3e89fa8"
+    "化学_1:108": "9b47519779ea22a9dcf09b4f439e36c7f0ed268a05a5a31396aefb1488f5ecfc"
   },
   "reviewed_pdf_pages": [
     219,
@@ -107,10 +117,12 @@
     231
   ],
   "finished_at": "2026-12-16T06:07:48.768198+00:00",
-  "updated_at": "2026-12-16T06:07:48.768198+00:00",
+  "updated_at": "2026-12-17T05:43:52.661057+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "104: historical material handling procedures remain unchanged. PDF 223 starts 105 only, but the held legacy 104 range still includes it. 108: dangerous pressure apparatus/procedure not reconstructed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "104: completed a partial scan follow-up. ",
+    "108: completed a partial scan follow-up. The pressure and explosive synthesis in p005 and its procedure diagrams remain on editorial hold."
   ]
 }

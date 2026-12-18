@@ -49,8 +49,12 @@
     "assets/restored/地学_1/119-p286-ocr-20.svg",
     "review/coverage/地学_1.json",
     "review/evidence/pilot/C6-B133-footers.svg",
+    "review/evidence/pilot/C6-B133-地学_1-118-byline.png",
+    "review/evidence/pilot/C6-B133-地学_1-118-heading.png",
+    "review/evidence/pilot/C6-B133-地学_1-118-next-heading.png",
     "review/records/article-C6-B133-地学_1-116-cc8f6949ae.json",
     "review/records/article-C6-B133-地学_1-117-14a552fb53.json",
+    "review/records/article-C6-B133-地学_1-118-followup.json",
     "review/records/article-C6-B133-地学_1-119-595b02150e.json",
     "review/records/mapping-C6-B133.json",
     "review/whole-pages/地学_1-0276.json",
@@ -67,6 +71,7 @@
     "review/whole-pages/地学_1-0287.json",
     "source/articles/地学_1/116.json",
     "source/articles/地学_1/117.json",
+    "source/articles/地学_1/118.json",
     "source/articles/地学_1/119.json",
     "source/context/illus.json"
   ],
@@ -80,12 +85,13 @@
     "mapping-C6-B133",
     "article-C6-B133-地学_1-116-cc8f6949ae",
     "article-C6-B133-地学_1-117-14a552fb53",
-    "article-C6-B133-地学_1-119-595b02150e"
+    "article-C6-B133-地学_1-119-595b02150e",
+    "article-C6-B133-地学_1-118-followup"
   ],
   "checkpoint_article_sha256": {
     "地学_1:116": "3b94c441befad4fa721c3f43795209fad078cd66801db0909cc260788e498dec",
     "地学_1:117": "38eb8b704826b5f1fd190689692fe009487363e0d7a83dfecb5cb9cc88083c1d",
-    "地学_1:118": "c7f4da97d7a4ae24c2905ee97fdf6bcf0476097856cd592ffcfec0c95d03e4c2",
+    "地学_1:118": "6dda29b2e91bcecff5165e8dc9e3b64ab505fa625add6f52310ae7112053e713",
     "地学_1:119": "d7d963bdfd29e399a130c5e75cd2bfc351165c6fdc5914c22900c95ffdb92696"
   },
   "reviewed_pdf_pages": [
@@ -103,10 +109,11 @@
     287
   ],
   "finished_at": "2026-12-16T06:56:56.087085+00:00",
-  "updated_at": "2026-12-16T06:56:56.087085+00:00",
+  "updated_at": "2026-12-17T05:36:40.746918+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Article 118 contains historical military detail; original text was left unchanged and no new content was extracted.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up recovered the 118 byline 赵不亿, confirmed PDF 280–284, and corrected harmless civilian prose punctuation. Military material and a legacy figure-layout discrepancy remain on editorial hold."
   ]
 }

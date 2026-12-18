@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B104-化学_2-095-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:095",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "b09927b8af0e302a66152e0990dee4e90d4a09dfaf0fae6c54433932bd83037c",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:27.277523+00:00",
+  "method": "Compared the full article and neighboring headings. Corrected the printed credit and ordinary prose while retaining the historical demonstration and treatment passage and diagrams for editorial review.",
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": true,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "二氧化硅",
+      "after": "张镇芝",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "普通纸是用木材或植物纤维为原料制成的，这些天然纤维都是有机物，很容易燃烧。而耐火纸是用石棉或玻璃纤维等无机物制成的，玻璃纤维的主要成分是二氧化硅，不会燃烧。隔热纸板是用硅酸铝和氧化锆纤维制造的，这些纤维熔点很高，火也烧不着它。它们的导热系数都比较小，好象和热没有缘分似的。",
+      "after": "普通纸是用木材或植物纤维为原料制成的，这些天然纤维都是有机物，很容易燃烧。而耐火纸是用石棉或玻璃纤维等无机物制成的，玻璃纤维主要成分是二氧化硅，不会燃烧。隔热纸板是用硅酸铝和氧化锆纤维制造的，这些纤维熔点很高，火也烧不着它。它们的导热系数都比较小，好象和热没有缘分似的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "一般说来，用100%玻璃纤维做成的纸，能耐500～700°C的高温；用硅酸铝纤维做纸能耐1200～1300°C高温；而氧化锆纤维则可耐2500°C高温！",
+      "after": "一般说来，用100%玻璃纤维做成的纸，能耐500～700°C的高温；用硅酸铝纤维做的纸能耐1200～1300°C高温；而氧化锆纤维则可耐2500°C的高温！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "普通的书写纸，经过防火处理，用来印刷需要保存的文件，万一失火，只要文件不与火焰接触，即使装文件的铁壳稍置于高温中，也不致立即焚毁，这种文件防火纸，是应特殊需要而生产的。",
+      "after": "普通的书写纸，经过防火处理，用来印刷需要保存的文件，万一失火，只要文件不与火焰接触，即使装文件的铁壳箱置于高温中，也不致立即焚毁，这种文件防火纸，是应特殊需要而生产的。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical open-flame demonstration, chemical treatment passage and their diagrams on PDF 198–199 remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B104-化学_2-095-heading.png",
+      "sha256": "fd248a4b624e4517575699ab0a6cfc97dbe24344c2cbd532106cb309e7471377",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B104-化学_2-095-byline.png",
+      "sha256": "4f611d224ad9714e3d0d535f1ad8a711818bd95455ffc061432111ab75bd1c9c",
+      "pdf_pages": [
+        199
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "095 begins below the preceding article’s byline."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Continues the first paragraph and describes fire-resistant paper. The paired historical demonstration diagrams are held."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Concludes at 张镇芝 above the next heading. The original chemical treatment diagram is held."
+    }
+  ]
+}

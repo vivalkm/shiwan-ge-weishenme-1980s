@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B156-天文_1-110-938adf44ae",
+  "kind": "article_transcription",
+  "article_id": "天文_1:110",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "938adf44ae9ee3efeb176cca44b8f87657988f0df6db01fde0e43cfacfe44150",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:14:04.747216+00:00",
+  "method": "Compared the full original scan after separating the two printed articles.\ntitle_author: Confirmed the printed title and 张翼轸 credit.\nbody: Compared all three original paragraphs and restored the correct printed distance.\nformulas_tables: No tables or displayed formulas. Compared all distances, speeds, ratios and temperatures.\nfigures_captions: Restored the complete Milky Way drawing and internal labels.\nomissions_duplicates: Checked every line near the drawing and across the page continuation.\narticle_boundaries: Confirmed the title on PDF 258 and ending credit above the independent nebula heading on PDF 259.",
+  "pdf_pages": [
+    258,
+    259
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "牛郎星和织女星距离我们地球也很遥远。牛郎星距离我们16光年，也就是说光线从牛郎星射到地球要经过16年的时间.织女星距离地球更远了，约去光年、正因为它们离我们这样遥远，看起来才成为两颗小小的光点。其实牛郎星和织女星都是比太阳还要巨大的星球。牛郎星的体积比太阳大2倍，表面温度比太阳高2000°C，发出的光线比太阳强10倍。织女星比牛郎星更大，体积比太阳大21倍，发出的光线比太阳强60倍。织女星的表面温度接近10000°C，比太阳的温度还要高3000°C以上。这个温度甚至比电火花的温度还要高几倍，难怪我们看到织女星的光芒白得有点微微发青了。",
+      "after": "牛郎星和织女星距离我们地球也很遥远。牛郎星距离我们16光年，也就是说光线从牛郎星射到地球要经过16年的时间。织女星距离地球更远了，约27光年。正因为它们离我们这样遥远，看起来才成为两颗小小的光点。其实牛郎星和织女星都是比太阳还要巨大的星球。牛郎星的体积比太阳大2倍，表面温度比太阳高2000°C，发出的光线比太阳强10倍。织女星比牛郎星更大，体积比太阳大21倍，发出的光线比太阳强60倍。织女星的表面温度接近10000°C，比太阳的温度还要高3000°C以上。这个温度甚至比电火花的温度还要高几倍，难怪我们看到织女星的光芒白得有点微微发青了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-altair-vega-and-milky-way",
+      "before": "",
+      "after": "assets/restored/天文_1/110-altair-vega-and-milky-way.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Printed 244 begins with the separate Altair and Vega article and contains its uncaptioned diagram."
+    },
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Printed 245. Concludes at 张翼轸; the nebula question and its text belong to 137."
+    }
+  ],
+  "images": []
+}

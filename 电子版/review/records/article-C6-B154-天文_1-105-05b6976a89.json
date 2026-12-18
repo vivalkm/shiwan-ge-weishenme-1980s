@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B154-天文_1-105-05b6976a89",
+  "kind": "article_transcription",
+  "article_id": "天文_1:105",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "05b6976a89c646b899d2f85dfd45f98ed2c3b33a4df2225e7b72b086ed542b37",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:10:13.335067+00:00",
+  "method": "Compared every line with the original printed scan and checked both article boundaries.\ntitle_author: Confirmed heading and printed 全和钧 credit.\nbody: Compared ten paragraphs against all three scan pages and corrected omissions and OCR punctuation.\nformulas_tables: No tables or displayed formulas. Compared all dates, counts and periods.\nfigures_captions: Restored the three originals, including the orbital labels.\nomissions_duplicates: Compared text around the images and at both page transitions.\narticle_boundaries: Starts at top of PDF 248, concludes above article 106 on PDF 250.",
+  "pdf_pages": [
+    248,
+    249,
+    250
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "全和钧",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "有规则的变星，它们的亮度变化非常勻整有规律，反复继续不断地变化着，其中有一种变星，亮度变化一次的时间要300多天。1596年发现鲸鱼座变星就是这种变星，它最亮和最暗时亮度相差达几千倍。10月份正是它变暗的时候，所以肉眼看不见了。",
+      "after": "有规则的变星，它们的亮度变化非常匀整有规律，反复继续不断地变化着，其中有一种变星，亮度变化一次的时间要300多天。1596年发现鲸鱼座变星就是这种变星，它最亮和最暗时亮度相差达几千倍。10月份正是它变暗的时候，所以肉眼看不见了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "有一种有规则的变星叫造父变星（因为最初发现仙王座的一颗名“造父一”的恒星发生这种变化所以把这类星叫造父变星）。这种变“星变化一次的时间最短的才3个多小时，最长的是80天。它们亮度的变化很小，一般只有2倍左右。",
+      "after": "有一种有规则的变星叫造父变星（因为最初发现仙王座的一颗名叫“造父一”的恒星发生这种变化，所以把这类星叫造父变星）。这种变星变化一次的时间最短的才3个多小时，最长的是80天。它们亮度的变化很小，一般只有2倍左右。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "还有一种变星叫食变星（也叫食双星）。它们亮度变化不是本身的发光能力在变化，而是因为两颗星发生掩食的结果。天空中有许多恒星看上去只有一颗星，实际上有两颗或两颗以上的星靠近在一起。它们在引力作用下互相绕转，从地球上看，当一颗暗的星转到亮星前面时，亮星光就逐渐被遮住，看上去星光逐渐地暗了下去。等暗星转过去以后，亮星逐渐地恢复原来的状况。食变星的亮度变化周期，有的几小时一次，有的数十年发生一次，长短不一。到现在，发现的食变星已有4000多颗。",
+      "after": "还有一种变星叫食变星（也叫食双星）。它们亮度的变化不是本身的发光能力在变化，而是因为两颗星发生掩食的结果。天空中有许多恒星看上去只有一颗星，实际上有两颗或两颗以上的星靠近在一起。它们在引力作用下互相绕转，从地球上看，当一颗暗的星转到亮星前面时，亮星的光就逐渐被遮住，看上去星光逐渐地暗了下去。等暗星转过去以后，亮星逐渐地恢复原来的状况。食变星的亮度变化周期，有的几小时一次，有的数十年发生一次，长短不一。到现在，发现的食变星已有4000多颗。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p010",
+      "before": "事实上，随着观测技术的进展，近年来已发现绝大多数恒星的亮度都有不同程度的变化，不变倒是少数，因此变星是普遍，只是用肉眼观测是很难发现它们的亮度变化罢了。",
+      "after": "事实上，随着观测技术的进展，近年来已发现绝大多数恒星的亮度都有不同程度的变化，不变的倒是少数，因此变星是普遍的，只是用肉眼观测是很难发现它们的亮度变化罢了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-variable-star-sequence",
+      "before": "",
+      "after": "assets/restored/天文_1/105-variable-star-sequence.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-binary-star-orbit",
+      "before": "",
+      "after": "assets/restored/天文_1/105-binary-star-orbit.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-observer-and-telescope",
+      "before": "",
+      "after": "assets/restored/天文_1/105-observer-and-telescope.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Printed 234. Begins with the heading and includes the variable-star sequence image."
+    },
+    {
+      "pdf_page": 249,
+      "view": "full_page",
+      "note": "Printed 235. Continues the Cepheid and binary star discussion with the orbit and observer drawings."
+    },
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Printed 236. Concludes at 全和钧 before 106."
+    }
+  ],
+  "images": []
+}

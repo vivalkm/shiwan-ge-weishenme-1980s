@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B102-化学_2-082-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:082",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "98e7c631cfbb8454ad175e457d8a443a69cb42623bf43d17567ad45214e1fee9",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:06:20.254651+00:00",
+  "method": "Compared both printed boundaries, the heading, and the closing credit directly against the original scan.",
+  "pdf_pages": [
+    173,
+    174,
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "比蔗糖更甜的木糖醇为什么不是禱？",
+      "after": "比蔗糖更甜的木糖醇为什么不是糖？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "163",
+      "after": "162",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical chemical preparation, health advice and end-use discussion remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B102-化学_2-082-p0173-heading.png",
+      "sha256": "31c92eb52429993834c21f34c12b884d24d49428e93de66997d53c18a57a003c",
+      "pdf_pages": [
+        173
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B102-化学_2-082-p0175-byline.png",
+      "sha256": "a3887dbd3e564a7f0e2fb3497b7cf776e9516ed3c6c94bd44c80d1ce59c8dcf0",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B102-化学_2-082-p0176-next-heading.png",
+      "sha256": "a8c9e6e59cecf7e874b3d362b3df9b237a270ce1ba22a156862b209a133cdcf8",
+      "pdf_pages": [
+        176
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Confirmed the original heading on PDF 173."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Identified the final paragraph and printed 刘有常 credit on PDF 175."
+    }
+  ]
+}

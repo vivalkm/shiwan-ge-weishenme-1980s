@@ -36,10 +36,10 @@
   "created_at": "2026-12-16T06:34:30.703768+00:00",
   "completed": [
     "化学_2:106",
+    "化学_2:107",
     "化学_2:109"
   ],
   "remaining": [
-    "化学_2:107",
     "化学_2:108",
     "化学_2:110"
   ],
@@ -48,11 +48,19 @@
   "changed_files": [
     "assets/restored/化学_2/106-p215-ocr-01.svg",
     "assets/restored/化学_2/106-p216-ocr-02.svg",
+    "assets/restored/化学_2/107-eggshell-cartoon.png",
+    "assets/restored/化学_2/108-soy-sauce-bottle.png",
+    "assets/restored/化学_2/108-yeast-and-film.png",
     "assets/restored/化学_2/109-p223-ocr-03.svg",
+    "assets/restored/化学_2/110-dining.png",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B107-footers.svg",
     "review/records/article-C6-B107-化学_2-106-89c70feff4.json",
+    "review/records/article-C6-B107-化学_2-107-646a099625.json",
+    "review/records/article-C6-B107-化学_2-107-dcf7698435.json",
+    "review/records/article-C6-B107-化学_2-108-followup.json",
     "review/records/article-C6-B107-化学_2-109-2593347c6c.json",
+    "review/records/article-C6-B107-化学_2-110-followup.json",
     "review/records/mapping-C6-B107.json",
     "review/whole-pages/化学_2-0216.json",
     "review/whole-pages/化学_2-0217.json",
@@ -66,25 +74,33 @@
     "review/whole-pages/化学_2-0225.json",
     "review/whole-pages/化学_2-0226.json",
     "source/articles/化学_2/106.json",
+    "source/articles/化学_2/107.json",
+    "source/articles/化学_2/108.json",
     "source/articles/化学_2/109.json",
+    "source/articles/化学_2/110.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B108.",
   "sealed_articles": {
     "化学_2:106": "article-C6-B107-化学_2-106-89c70feff4",
-    "化学_2:109": "article-C6-B107-化学_2-109-2593347c6c"
+    "化学_2:109": "article-C6-B107-化学_2-109-2593347c6c",
+    "化学_2:107": "article-C6-B107-化学_2-107-646a099625"
   },
   "record_ids": [
     "mapping-C6-B107",
     "article-C6-B107-化学_2-106-89c70feff4",
-    "article-C6-B107-化学_2-109-2593347c6c"
+    "article-C6-B107-化学_2-109-2593347c6c",
+    "article-C6-B107-化学_2-107-dcf7698435",
+    "article-C6-B107-化学_2-107-646a099625",
+    "article-C6-B107-化学_2-108-followup",
+    "article-C6-B107-化学_2-110-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:106": "8e3c08ca82de51849904765b648c7c56deaf1e1ae72481060316dcec9765ed42",
-    "化学_2:107": "9c4c6dc60d4811e60c6a69bed31d8731d0b659d5516f886af673bb841d2bdcda",
-    "化学_2:108": "8dc37ba1f5a0614159095cf452348fdfa3e38179b16cc141e36cb13630bcd47c",
+    "化学_2:107": "f977037fe0bd7c11a11894ecad94a85abe1a7dbb95a45fc4e7a7bd8cc698ee44",
+    "化学_2:108": "40052a73813a71ad2df3b9ac10ef47478472f0b08634a042cde92813dcd8c3ac",
     "化学_2:109": "a3822bd8473cf43d87ab0a9c8d75d2389945ac40895e2a792941cadca5400652",
-    "化学_2:110": "84a027d53fc3dccc0cb8d35877332f25b7fe3062a17b5a4ab4be7184b1f8953d"
+    "化学_2:110": "7840ed1173273e7d6f7f47234519ed65582357a99800a0661a1fae582ad85cad"
   },
   "reviewed_pdf_pages": [
     215,
@@ -102,10 +118,13 @@
     227
   ],
   "finished_at": "2026-12-16T06:36:05.002373+00:00",
-  "updated_at": "2026-12-16T06:36:05.002373+00:00",
+  "updated_at": "2026-12-17T05:36:42.104183+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Obsolete home preservation, chemical generation or therapeutic details are unchanged and unverified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up fully verified 107 on PDF 217–218 and corrected the byline and punctuation. Restored the original broken-egg cartoon.",
+    "108: completed a partial scan follow-up. The historical home-preservation advice in p012–015 and p020–022 remains an editorial hold.",
+    "110: completed a partial scan follow-up. The historical therapeutic and child-health claims in p010 remain on editorial hold."
   ]
 }

@@ -47,7 +47,18 @@
     "assets/restored/化学_2/070-p155-ocr-05.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B099-footers.svg",
+    "review/evidence/pilot/C6-B099-化学_2-067-p0147-byline.png",
+    "review/evidence/pilot/C6-B099-化学_2-067-p0147-heading.png",
+    "review/evidence/pilot/C6-B099-化学_2-067-p0148-following-heading.png",
+    "review/evidence/pilot/C6-B099-化学_2-068-p0148-heading.png",
+    "review/evidence/pilot/C6-B099-化学_2-068-p0151-byline.png",
+    "review/evidence/pilot/C6-B099-化学_2-069-p0151-heading.png",
+    "review/evidence/pilot/C6-B099-化学_2-069-p0153-byline.png",
+    "review/evidence/pilot/C6-B099-化学_2-069-p0154-following-heading.png",
     "review/records/article-C6-B099-化学_2-066-06ef6df544.json",
+    "review/records/article-C6-B099-化学_2-067-followup.json",
+    "review/records/article-C6-B099-化学_2-068-followup.json",
+    "review/records/article-C6-B099-化学_2-069-followup.json",
     "review/records/article-C6-B099-化学_2-070-a19bf196e9.json",
     "review/records/mapping-C6-B099.json",
     "review/whole-pages/化学_2-0146.json",
@@ -59,6 +70,9 @@
     "review/whole-pages/化学_2-0153.json",
     "review/whole-pages/化学_2-0155.json",
     "source/articles/化学_2/066.json",
+    "source/articles/化学_2/067.json",
+    "source/articles/化学_2/068.json",
+    "source/articles/化学_2/069.json",
     "source/articles/化学_2/070.json",
     "source/context/illus.json"
   ],
@@ -70,13 +84,16 @@
   "record_ids": [
     "mapping-C6-B099",
     "article-C6-B099-化学_2-066-06ef6df544",
-    "article-C6-B099-化学_2-070-a19bf196e9"
+    "article-C6-B099-化学_2-070-a19bf196e9",
+    "article-C6-B099-化学_2-067-followup",
+    "article-C6-B099-化学_2-068-followup",
+    "article-C6-B099-化学_2-069-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:066": "76e774a5ac51eb7fbb06578fdc1fddee2cc83001e96079c563c4f1056129d9fa",
-    "化学_2:067": "037a0d2c08e890541b978774903b0aa2856b40e324009f2a1286380ae34f0e92",
-    "化学_2:068": "fa6fc448e550d035bedb4637ef37a542f191ce6218b691ecc59e0067ffdf1c99",
-    "化学_2:069": "8035e10fc11ec69365b26e1bbb9f16fb324dc0b2110890590ede2a72b78e2bba",
+    "化学_2:067": "67555bd6d7447b5e96f0b1ed14e86ec53c7d1ee2887f5f6a080c0f9a3647d512",
+    "化学_2:068": "8e2f0b16a42f0c8fdbf87dd3f3cf0bdb4cd6820e0e79b02d462bab761f8fc9fa",
+    "化学_2:069": "fe4f2bdb80cdf9fbe79a5a94d0ec8b6c5366341d6b3331ffa24646a0274dc30a",
     "化学_2:070": "3538552b9e21868b3b9a2bef761dc5abf136e922c2b671b8cba5ec134d275cdf"
   },
   "reviewed_pdf_pages": [
@@ -92,10 +109,13 @@
     155
   ],
   "finished_at": "2026-12-16T06:30:17.426081+00:00",
-  "updated_at": "2026-12-16T06:30:17.426081+00:00",
+  "updated_at": "2026-12-17T19:07:22.750981+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Deferred historically sensitive material without changing the legacy text.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the printed heading and 叶永烈 credit at PDF 147–147. PDF 147 p003 has diagram OCR mixed into its prose, and p004 recounts historical weaponized toxic gas. Preserve the original held passages and figure pending editorial review.",
+    "Follow-up confirmed the printed heading and 丁德生 credit at PDF 148–151. PDF 148–151 include historical solvent extraction and chemical production. Preserve the original process passages and illustrations pending editorial review.",
+    "Follow-up confirmed the printed heading and 顾永康 credit at PDF 151–153. PDF 152–153 include historical direct therapeutic advice in p003 and solvent formulation context in p005. The prose and illustrations remain pending editorial review."
   ]
 }

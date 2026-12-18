@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B080-化学_1-109-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:109",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "2f16c3e564fef9a365ceac3d92ba1db37d0fd58f149f9ed1d673787fb7c572f1",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:43:53.035082+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "李培俊",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "绿宝石，又叫绿柱石，是大自然中珍贵的宝石之一。我国古代所谓的“猫儿眼”宝石，有的就是绿宝石。天然的绿宝石，最重的有一百多公斤。在过去，绿宝石被当作“宝贝”锁禁在首饰店的柜台里。然而，如今，绿宝石成了真正的“宝”石，成了原子能工业、冶金工业的重要原材料。",
+      "after": "绿宝石，又叫绿柱石，是大自然中珍贵的宝石之一。我国古代所谓的“猫儿眼”宝石，有的就是绿宝石。天然的绿宝石，最重的有一百多公斤。在过去，绿宝石被当作“宝贝”，锁禁在首饰店的柜台里。然而，如今，绿宝石成了真正的“宝”石，成了原子能工业、冶金工业的重要原材料。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "绿宝石“宝”在哪里呢？“宝”在它含有重要金属元素—铍。",
+      "after": "绿宝石“宝”在哪里呢？“宝”在它含有重要金属元素——铍。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "铍是法国化学家路易•尼古拉•伏凯林1798年发现的。铍的希腊文原意，就是“绿宝石”。",
+      "after": "铍是法国化学家路易·尼古拉·伏凯林1798年发现的。铍的希腊文原意，就是“绿宝石”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "绿宝石，又叫绿柱石，是大自然中珍贵的宝石之一。我国古代所谓的“猫儿眼”宝石，有的就是绿宝石。天然的绿宝石，最重的有一百多公斤。在过去，绿宝石被当作“宝贝”，锁禁在首饰店的柜台里。然而，如今，绿宝石成了真正的“宝”石，成了原子能工业、冶金工业的重要原材料。",
+      "after": "绿宝石，又叫绿柱石，是大自然中珍贵的宝石之一。我国古代所谓的“猫儿眼”宝石，有的就是绿宝石。天然的绿宝石，最重的有一百多公斤。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "在过去，绿宝石被当作“宝贝”，锁禁在首饰店的柜台里。然而，如今，绿宝石成了真正的“宝”石，成了原子能工业、冶金工业的重要原材料。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-beryllium-element",
+      "before": "",
+      "after": "assets/restored/化学_1/109-beryllium-element.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-beryllium-weight",
+      "before": "",
+      "after": "assets/restored/化学_1/109-beryllium-weight.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-beryllium-heat",
+      "before": "",
+      "after": "assets/restored/化学_1/109-beryllium-heat.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-beryllium-alloy",
+      "before": "",
+      "after": "assets/restored/化学_1/109-beryllium-alloy.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical beryllium exposure claims and specialized reactor material in p004–005 remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Verified start and beryllium element illustration beneath the previous article."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Verified the transition and comparison cartoon, and isolated the historical exposure passage."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Compared illustrations and safe descriptive sections."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Verified rare-mineral details and actual 叶永烈 credit, above the heading of 110."
+    }
+  ]
+}

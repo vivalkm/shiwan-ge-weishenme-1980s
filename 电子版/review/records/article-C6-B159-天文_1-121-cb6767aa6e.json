@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B159-天文_1-121-cb6767aa6e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:121",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "cb6767aa6e6d7765263311208a008f52ff2c7bddfe9d56446d1627f07fda6d2f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:22:37.669487+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    287,
+    288
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "全和钧",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p002",
+      "before": "我们日常生活中的一天，就是昼夜交替一次的时间，用什么标准来计量一天的长短最准确呢？",
+      "after": "我们日常生活中的一天，就是昼夜交替一次的时间。用什么标准来计量一天的长短最准确呢？",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "天文学家选取了太阳过子午线（南北方向线），也就是当地球上一点正对着太阳的时刻做标准。太阳这一次经过子午线，到下一次经过子午线之间的时间就是一天，这中间所需要时间是24小时。",
+      "after": "天文学家选取了太阳过子午线（南北方向线），也就是当地球上一点正对着太阳的时刻做标准。太阳这一次经过子午线，到下一次经过子午线之间的时间就是一天，这中间所需要的时间是24小时。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "如果地球只有自转没有公转，那么，由于地球的自转太阳两次过子午线的时间，就是地球自转一周的时间。",
+      "after": "如果地球只有自转没有公转，那么，由于地球的自转，太阳两次过子午线的时间，就是地球自转一周的时间。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "事实上，地球在自转的同时，还绕着太阳公转。在地球自转了一周以后，地球不在原处了，而从1点移到了？点。第一次正对着太阳那一点，在地球自转了一周后，还没有再一次正对太阳，必须要等地球再转过一个角度后，才正对太阳。地球自转过这个角度的时间；约需要4分钟左右。",
+      "after": "事实上，地球在自转的同时，还绕着太阳公转。在地球自转了一周以后，地球不在原处了，而从1点移到了2点。第一次正对着太阳那一点，在地球自转了一周后，还没有再一次正对太阳。必须要等地球再转过一个角度后，才正对太阳。地球自转过这个角度的时间；约需要4分钟左右。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "在太阳两次经过子午线时间中，实际地球自转了一周多一点，这段时间才是真正一天—-24小时。",
+      "after": "在太阳两次经过子午线的时间中，实际地球自转了一周多一点，这段时间才是真正的一天——24小时。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "这样，在地球绕太阳公转一周后，地球自转周数实际比一年中天数要多一天。",
+      "after": "这样，在地球绕太阳公转一周后，地球自转的周数实际比一年中的天数要多一天。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "fig-solar-day-diagram",
+      "before": "",
+      "after": "assets/restored/天文_1/121-solar-day-diagram.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 287,
+      "view": "full_page",
+      "note": "Full PDF page 287, printed 273, including the part of article 121 and its figures."
+    },
+    {
+      "pdf_page": 288,
+      "view": "full_page",
+      "note": "Full PDF page 288, printed 274, including the part of article 121 and its figures."
+    }
+  ],
+  "images": []
+}

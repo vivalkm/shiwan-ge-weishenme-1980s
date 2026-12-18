@@ -47,7 +47,24 @@
     "assets/restored/化学_1/082-p179-ocr-02.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B074-footers.svg",
+    "review/evidence/pilot/C6-B074-化学_1-079-p0173-173-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-079-p0174-174-credit.png",
+    "review/evidence/pilot/C6-B074-化学_1-080-p0175-175-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-080-p0176-176-credit.png",
+    "review/evidence/pilot/C6-B074-化学_1-080-p0176-176-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-081-p0176-176-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-081-p0178-178-credit.png",
+    "review/evidence/pilot/C6-B074-化学_1-081-p0178-178-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-083-p0180-180-heading.png",
+    "review/evidence/pilot/C6-B074-化学_1-083-p0180-180-opening.png",
+    "review/evidence/pilot/C6-B074-化学_1-083-p0181-181-benign.png",
+    "review/evidence/pilot/C6-B074-化学_1-083-p0182-182-credit.png",
+    "review/evidence/pilot/C6-B074-化学_1-083-p0182-182-heading.png",
+    "review/records/article-C6-B074-化学_1-079-followup.json",
+    "review/records/article-C6-B074-化学_1-080-followup.json",
+    "review/records/article-C6-B074-化学_1-081-followup.json",
     "review/records/article-C6-B074-化学_1-082-a1c0ba6d6f.json",
+    "review/records/article-C6-B074-化学_1-083-followup.json",
     "review/records/mapping-C6-B074.json",
     "review/whole-pages/化学_1-0174.json",
     "review/whole-pages/化学_1-0176.json",
@@ -57,7 +74,11 @@
     "review/whole-pages/化学_1-0180.json",
     "review/whole-pages/化学_1-0181.json",
     "review/whole-pages/化学_1-0182.json",
+    "source/articles/化学_1/079.json",
+    "source/articles/化学_1/080.json",
+    "source/articles/化学_1/081.json",
     "source/articles/化学_1/082.json",
+    "source/articles/化学_1/083.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B075.",
@@ -66,14 +87,18 @@
   },
   "record_ids": [
     "mapping-C6-B074",
-    "article-C6-B074-化学_1-082-a1c0ba6d6f"
+    "article-C6-B074-化学_1-082-a1c0ba6d6f",
+    "article-C6-B074-化学_1-079-followup",
+    "article-C6-B074-化学_1-080-followup",
+    "article-C6-B074-化学_1-081-followup",
+    "article-C6-B074-化学_1-083-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:079": "9a7010c34aa70c0aac8ef71ddf8c120ae64f3a556d0e67eaf84bdef109253329",
-    "化学_1:080": "5c6b1a225a4b4b505ef45dab2b882be6568d52fb111ecc37513d55eb86b5ddbc",
-    "化学_1:081": "c65c8e985f5fc5057907569c58147effbc4c1231f79913396f1ad4c51b7d1666",
+    "化学_1:079": "08234604a8e58b2ce492f212b4f98802d6cbba55fe46a5ea3290fde0e87c6429",
+    "化学_1:080": "15cdb838faaee76c482c4d4cf3ddf633d207536b692edf1df016a94414722034",
+    "化学_1:081": "8a7087ff48e437fc07f7209a868080a946e379e119f4127bd896262272fee3e8",
     "化学_1:082": "a7eba415ef2b01fda213bf30d1dc878f6e6c07057c6ccc6ecbbdc8b476c14dda",
-    "化学_1:083": "3ca3a8630f2a6056f02c57784a2bbc3de2373e9948ea207ee4c3286ba1eea3af"
+    "化学_1:083": "be63d9245d1377c60967797e0004d03a07bf3d5b196f0fb63c74d2695d0d3555"
   },
   "reviewed_pdf_pages": [
     173,
@@ -88,10 +113,14 @@
     182
   ],
   "finished_at": "2026-12-16T06:04:46.490481+00:00",
-  "updated_at": "2026-12-16T06:04:46.490481+00:00",
+  "updated_at": "2026-12-17T05:42:59.593752+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "079–081 and 083: hazardous reaction material or weapon-specific historical context remains unchanged and unverified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "079, PDF 173–174. Heading, gallium discovery and naming, closing 叶永烈 credit and the next heading were compared. The body includes hazardous materials handling and historical medical material requiring editorial review.",
+    "080, PDF 175–176. Heading, closing 刘有常 credit and following heading were compared. The body includes hazardous reactive-metal demonstrations and historical handling advice requiring editorial review.",
+    "081, PDF 176–178. Heading, closing 湜介 credit and next heading were compared. Historical weapons-related material requires editorial review.",
+    "083, PDF 180–182. Heading, oxide-layer explanation, benign prose about scouring the pot, closing 叶永烈 credit and next heading were compared. The final paragraph contains a historical acid-bath process and remains unverified."
   ]
 }

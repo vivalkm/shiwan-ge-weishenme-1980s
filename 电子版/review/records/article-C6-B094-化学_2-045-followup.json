@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B094-化学_2-045-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:045",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "6ea2539a5f023b413c478262d424909a754b44d84e9789f3ed426f42eb0eb76f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:32.076520+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "湖底，是个天然沼气工厂，工厂的“工人”是那些一丁点儿大的小家伙——细菌。这些细菌大都繁殖在稻草等有机物质里，能产生酵素，使它发酵分解。湖底，经常积存着一些杂草、树根等含有纤维素的东西，在乏空气的情况下，受到细菌的发酵作用，就分解产生出甲烷。",
+      "after": "湖底，是个天然的沼气工厂，工厂的“工人”是那些一丁点儿大的小家伙——细菌。这些细菌大都繁殖在稻草等有机物质里，能产生酵素，使它发酵分解。湖底，经常积存着一些杂草、树根等含有纤维素的东西，在缺乏空气的情况下，受到细菌的发酵作用，就分解产生出甲烷。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-boating",
+      "before": "",
+      "after": "assets/restored/化学_2/045-boating.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Historic gas collection, deliberate ignition and household gas-generation advice remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Verified start at the short lead paragraph below article 044."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Compared benign explanation and isolated the direct ignition demonstration."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Verified inland boating cartoon, conclusion, byline and next start."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B075-化学_1-087-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:087",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "fa0186a6ca0d975cab4cce3be2ca06f0ea651a5a7a6cc37a356c12a5acae8aaf",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:37.839118+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    188,
+    189,
+    190
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "当你画画的时候，手里总拿着块橡皮，画错了，就用橡皮擦掉。虽然橡皮能把别的东西擦掉，但是它自己却越擦越小。",
+      "after": "当你画画的时候，手里总拿着块橡皮：画错了，就用橡皮擦掉。虽然橡皮能把别的东西擦掉，但是它自己却越擦越小。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "这银白色金属，当然不是黄金，也不是银子，却是你听来似乎有点生疏的铱锇、铱铂或铱钌等合金。",
+      "after": "这银白色的金属，当然不是黄金，也不是银子，却是你听来似乎有点生疏的铱锇、铱铂或铱钌等合金。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p010",
+      "before": "铱是英国化学家南特在1804年发现。纯净铱银白色，很重。每立方米铱重达22.5吨，为同体积铅的2倍铁的3倍。铱的化学性质很稳定，又很坚硬，耐磨。保存在法国巴黎的国际米尺标本，就是用含有90%铂和10%铱的合金做成。铱的化合物大都有美丽的色彩，所以铱希腊文原意，是“彩虹”意思。",
+      "after": "铱是英国化学家南特在1804年发现的。纯净的铱银白色，很重。每立方米铱重达22.5吨，为同体积铅的2倍，铁的3倍。铱的化学性质很稳定，又很坚硬，耐磨。保存在法国巴黎的国际米尺标本，就是用含有90%铂和10%铱的合金做成的。铱的化合物大都有美丽的色彩，所以铱的希腊文原意，是“彩虹”的意思。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-element-cards",
+      "before": "",
+      "after": "assets/restored/化学_1/087-element-cards.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-pen-tip",
+      "before": "",
+      "after": "assets/restored/化学_1/087-pen-tip.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 189 / p008 contains a historical corrosive mixture description. It remains archived and unverified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-p0188-heading.png",
+      "sha256": "ef2ac2357bf69922c062f93d7833fd5e7936be68a82479df22b75c9c5c431ecb",
+      "pdf_pages": [
+        188
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-byline.png",
+      "sha256": "c93c8eb1d16822a29ccf26d8cc9af5a581f201b3897f103ed1e5c60b4f2341ed",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-p0190-heading.png",
+      "sha256": "6be30b0728ca7664c71a31284d0112c21558fd4f5f047968c0461750d16d5851",
+      "pdf_pages": [
+        190
+      ]
+    }
+  ],
+  "evidence": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B152-天文_1-091-f672a68646",
+  "kind": "article_transcription",
+  "article_id": "天文_1:091",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "f672a686465b77ee98f72a9cdbba75953ea5dd2adc313e92b76ff019ff0b6630",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:37:42.810592+00:00",
+  "method": "Full scan comparison of headings, bylines, prose, printed values and illustration ownership.\ntitle_author: Confirmed the heading and printed 邹惠成 credit.\nbody: Compared every printed paragraph and restored source wording and paragraph boundaries.\nformulas_tables: No tables or displayed formulas. Compared dates, calendar prediction, orbital references and counts.\nfigures_captions: Checked both original uncaptioned drawings and surviving labels.\nomissions_duplicates: Compared lines around all artwork and at every page transition.\narticle_boundaries: Confirmed starting and closing lines against the neighboring headings.",
+  "pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "湜介",
+      "after": "邹惠成",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "1910年5月19日，哈雷彗星的确经过地球的轨道，它那长达几千万公里的尾巴和地球相碰了……可是地球在彗星的尾巴里照样按自己的轨道运行，人们并没有感觉到什么异样，日月星辰还是东升西落，地球上的一切都还是好好的⋯这时候天文学家又对彗星作进一步研究。发现彗星原来是由很稀薄的气体组成的，所以地球穿过彗星尾巴，好象燕子穿过炊烟一样不会受到什么影响。",
+      "after": "1910年5月19日，哈雷彗星的确经过地球的轨道，它那长达几千万公里的尾巴和地球相碰了……可是地球在彗星的尾巴里照样按自己的轨道运行，人们并没有感觉到什么异样，日月星辰还是东升西落，地球上的一切都还是好好的……这时候天文学家又对彗星作进一步研究。发现彗星原来是由很稀薄的气体组成的，所以地球穿过彗星尾巴，好象燕子穿过炊烟一样，不会受到什么影响。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "1910年5月19日，哈雷彗星的确经过地球的轨道，它那长达几千万公里的尾巴和地球相碰了……可是地球在彗星的尾巴里照样按自己的轨道运行，人们并没有感觉到什么异样，日月星辰还是东升西落，地球上的一切都还是好好的……这时候天文学家又对彗星作进一步研究。发现彗星原来是由很稀薄的气体组成的，所以地球穿过彗星尾巴，好象燕子穿过炊烟一样，不会受到什么影响。",
+      "after": "1910年5月19日，哈雷彗星的确经过地球的轨道，它那长达几千万公里的尾巴和地球相碰了……可是地球在彗星的尾巴里照样按自己的轨道运行，人们并没有感觉到什么异样，日月星辰还是东升西落，地球上的一切都还是好好的……",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "这时候天文学家又对彗星作进一步研究。发现彗星原来是由很稀薄的气体组成的，所以地球穿过彗星尾巴，好象燕子穿过炊烟一样，不会受到什么影响。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-halley-orbit",
+      "before": "",
+      "after": "assets/restored/天文_1/091-halley-orbit.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-earth-and-comet-tail",
+      "before": "",
+      "after": "assets/restored/天文_1/091-earth-and-comet-tail.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Printed 204. Starts below 090’s credit. Compared the heading and first three paragraph starts."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Printed 205. Compared the historical account and restored both diagrams. The independent paragraph begins below the first ellipsis passage."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed 206. Finishes the final two paragraphs and ends at 邹惠成 before 092."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B106-化学_2-101-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:101",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "af807ee1a33d8bac3b2f17fe9e5e9b06d65ab8f10310e8a407f10724f8d4a26d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:06:24.068245+00:00",
+  "method": "Compared both printed boundaries, the heading, and the closing credit directly against the original scan.",
+  "pdf_pages": [
+    208,
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶村滋",
+      "after": "刘有常",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical home preservation conditions described in p003–p004 and p008 remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B106-化学_2-101-p0208-heading.png",
+      "sha256": "36e2e9c105114ef7fa1373730f14047fbfe8260a71b9b5bc28f7ae93b566550e",
+      "pdf_pages": [
+        208
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B106-化学_2-101-p0210-byline.png",
+      "sha256": "926cb5a44cc84be71a9bb3a0fda6a5df9cf441b6d2d40a574e3e6614237654d9",
+      "pdf_pages": [
+        210
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Confirmed the original heading on PDF 208."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Identified the final paragraph and printed 刘有常 credit on PDF 210."
+    }
+  ]
+}

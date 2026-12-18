@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B127-地学_1-088-followup",
+  "kind": "article_transcription",
+  "article_id": "地学_1:088",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "48630a28c5b71f4ce3af4708dfd17927406f0203e90ab16a8d1512a0b3af624a",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:38.752993+00:00",
+  "method": "Compared heading, closing credit, page boundaries and opening historical framing against the original scans. Checked ownership of the legacy PDF 218 illustration.",
+  "pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的矿桌水能治病？",
+      "after": "为什么有的矿泉水能治病？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "石工",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在解放以前，一些地方流传有什么“圣水”从地下冒了出来，说是“仙人”给的治病良药，吃了这种“圣水”可以医治任何毛病，所以许多人都去要“圣水”吃，甚至还烧香拜佛祈求“仙人”能多施舍一些。实际上，这根本不是什么“仙人”留下来的“圣水”，因为世界上根本没有什么神仙，这只是由于各种地质原因而冒出地面的地下水。从前的人因不懂得科学，受到封建迷信愚弄，结果上了当。",
+      "after": "在解放以前，一些地方流传有什么“圣水”从地下冒了出来，说是“仙人”给的治病良药，吃了这种“圣水”可以医治任何毛病，所以许多人都去要“圣水”吃，甚至还烧香拜佛，祈求“仙人”能多施舍一些。实际上，这根本不是什么“仙人”留下来的“圣水”，因为世界上根本没有什么神仙，这只是由于各种地质原因而冒出地面的地下水。从前的人因不懂得科学，受到封建迷信的愚弄，结果上了当。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 219–220 / p002–p005 contain obsolete therapeutic claims and treatment material. The illustrated treatment on PDF 220 remains on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B127-地学_1-088-heading.png",
+      "sha256": "137f76c2d02119ebff7cf9599ff338ae8b8beba792af1e4cda53f597e6493d82",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B127-地学_1-088-byline.png",
+      "sha256": "d9d218eb3b801530ca25fade92575bb1cefa61f67e26a2393c421ba45744b267",
+      "pdf_pages": [
+        220
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B127-地学_1-088-next-heading.png",
+      "sha256": "a5f441ac2eb65f4e8425e7167507632d93809a0866f3c9d3baac8b648f2d0255",
+      "pdf_pages": [
+        220
+      ]
+    }
+  ],
+  "evidence": []
+}

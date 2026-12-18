@@ -36,24 +36,40 @@
   },
   "created_at": "2026-12-16T05:48:02.555065+00:00",
   "completed": [
+    "化学_1:004",
     "化学_1:005",
     "化学_1:006"
   ],
   "remaining": [
-    "化学_1:004",
     "化学_1:007",
     "化学_1:008"
   ],
-  "findings": [],
+  "findings": [
+    "F004"
+  ],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/004-element-discovery-1869.png",
+    "assets/restored/化学_1/004-element-discovery-1976.png",
     "assets/restored/化学_1/005-p028-ocr-01.svg",
     "assets/restored/化学_1/005-p028-ocr-02.svg",
     "assets/restored/化学_1/006-p031-ocr-03.svg",
     "review/coverage/化学_1.json",
+    "review/evidence/pilot/C6-B059-007-byline.png",
+    "review/evidence/pilot/C6-B059-007-heading.png",
+    "review/evidence/pilot/C6-B059-008-byline.png",
+    "review/evidence/pilot/C6-B059-008-heading.png",
+    "review/evidence/pilot/C6-B059-008-next-heading.png",
     "review/evidence/pilot/C6-B059-footers.svg",
+    "review/evidence/pilot/F004-p026-element-names.png",
+    "review/findings/F004.json",
+    "review/records/article-C6-B059-化学_1-004-5c607127c7.json",
+    "review/records/article-C6-B059-化学_1-004-followup.json",
     "review/records/article-C6-B059-化学_1-005-7d3c48da22.json",
     "review/records/article-C6-B059-化学_1-006-aa86870291.json",
+    "review/records/article-C6-B059-化学_1-007-metadata.json",
+    "review/records/article-C6-B059-化学_1-008-metadata.json",
+    "review/records/article-F004-化学_1-004.json",
     "review/records/mapping-C6-B059.json",
     "review/whole-pages/化学_1-0024.json",
     "review/whole-pages/化学_1-0025.json",
@@ -69,22 +85,29 @@
     "review/whole-pages/化学_1-0035.json",
     "review/whole-pages/化学_1-0036.json",
     "review/whole-pages/化学_1-0037.json",
+    "source/articles/化学_1/004.json",
     "source/articles/化学_1/005.json",
     "source/articles/化学_1/006.json",
     "source/context/illus.json"
   ],
-  "next_action": "Resume C6-B060.",
+  "next_action": "Continue the earlier-batch queue at C6-B060, 化学_1:013, PDF 47–49. Return to 004 when F004 can be resolved.",
   "sealed_articles": {
     "化学_1:005": "article-C6-B059-化学_1-005-7d3c48da22",
-    "化学_1:006": "article-C6-B059-化学_1-006-aa86870291"
+    "化学_1:006": "article-C6-B059-化学_1-006-aa86870291",
+    "化学_1:004": "article-C6-B059-化学_1-004-5c607127c7"
   },
   "record_ids": [
     "mapping-C6-B059",
     "article-C6-B059-化学_1-005-7d3c48da22",
-    "article-C6-B059-化学_1-006-aa86870291"
+    "article-C6-B059-化学_1-006-aa86870291",
+    "article-F004-化学_1-004",
+    "article-C6-B059-化学_1-007-metadata",
+    "article-C6-B059-化学_1-008-metadata",
+    "article-C6-B059-化学_1-004-followup",
+    "article-C6-B059-化学_1-004-5c607127c7"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:004": "ee8c24a3dbacb684d1c1176255501dda96b5b815ce29c26ea1de95b7d7818aeb",
+    "化学_1:004": "773f2dc3d4d3b6b5ed13a627a6b491b405d3c5a28ed4088538c567bd45075d1c",
     "化学_1:005": "e09cf24591ce8c5106aa91bd20e0caf9fc4219b4cf5d7f0b9d6b236f735bc506",
     "化学_1:006": "6d165bef444b8680687a97e868e7de8b3661f53726081d878be7dd4e2951c1a9",
     "化学_1:007": "4b1fbf10306f58674d0ae639f8124b89eb65dcfdc4befb75341f2573429d6fcf",
@@ -107,10 +130,14 @@
     37
   ],
   "finished_at": "2026-12-16T05:52:47.792012+00:00",
-  "updated_at": "2026-12-16T05:52:47.792012+00:00",
+  "updated_at": "2026-12-17T05:39:02.642145+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "004: exact historical alternate element glyphs on PDF 26 are unclear. 007 and 008: procedural passages on PDFs 33 and 35 were not retranscribed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up on 004 saved a magnified original and opened F004. Article remains unverified.",
+    "Follow-up verified titles, credits and boundaries for 007 and 008. Both body transcriptions remain unverified.",
+    "Follow-up confirmed three historical glyphs, restored ordinary corrections, credited 刘有常, and restored the two chronology artworks. F004 remains open for Ha representation.",
+    "Resolved F004 with a Unicode ideographic description sequence. Full transcription of 004 verified against PDF 24–27."
   ]
 }

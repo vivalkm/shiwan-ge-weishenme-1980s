@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B103-化学_2-089-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:089",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "dafa005c321c765f3c8e7595204cc293aac56f09697f97cf15162cb09ce514be",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:06:22.338429+00:00",
+  "method": "Compared both printed boundaries, the heading, and the closing credit directly against the original scan.",
+  "pdf_pages": [
+    187,
+    188,
+    189
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘有常",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical animal-feeding guidance and therapeutic claims in p004 and p006 remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B103-化学_2-089-p0187-heading.png",
+      "sha256": "635c843028c1964f6277d8397d463df674cbb79540e6b0c2badcfd02aa029980",
+      "pdf_pages": [
+        187
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B103-化学_2-089-p0189-byline.png",
+      "sha256": "14e01fc1001ecd26aa3deaf421ce69bd5a1061bd978bfa9ac41322e6d53bc9b9",
+      "pdf_pages": [
+        189
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Confirmed the original heading on PDF 187."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Identified the final paragraph and printed 刘有常 credit on PDF 189."
+    }
+  ]
+}

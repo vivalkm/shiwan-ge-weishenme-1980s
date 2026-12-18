@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B153-天文_1-098-e6e540382d",
+  "kind": "article_transcription",
+  "article_id": "天文_1:098",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "e6e540382d1f81b23d5ba00a5b00d37f2c5fab7785d678a97fe2dfc0f5d4c8e9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:39:53.559852+00:00",
+  "method": "Compared the headings, bylines, prose and illustrations directly against the original pages.\ntitle_author: Confirmed title and printed 毛爱珍 credit.\nbody: Compared all original prose and restored the missing end of the star name and paragraph split.\nformulas_tables: No tables or displayed formulas. Compared all distances, light-travel intervals, ratios and magnitude.\nfigures_captions: Restored the constellation diagram, original internal labels and printed caption.\nomissions_duplicates: Checked prose on both sides of the page break and along the original figure.\narticle_boundaries: Confirmed start at the top of PDF 235 and the 毛爱珍 credit above 099 on PDF 236.",
+  "pdf_pages": [
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "毛爱珍",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "晴朗夜晚，天空里繁星密布，似乎是镶嵌在夜幕上的光闪闪的银钉。这一个个银钉，都是一颗颗距离不等的、遥远的恒星。",
+      "after": "晴朗的夜晚，天空里繁星密布，似乎是镶嵌在夜幕上的光闪闪的银钉。这一个个银钉，都是一颗颗距离不等的、遥远的恒星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "“南门二”只是肉眼能看见的，离我们最近的恒星。还有一颗恒星比“南门二”离我们更近，也在半人马星座里。与地球的距离大约是40万亿公里，相当于4.22光年。从它那里发射出来的光，到达地球比从“南门二”发射出来的光约早到一个月。除了太阳以外，它就是距离我们地球真正最近的恒星了。我们给它起了一个形象的名字，叫做“比邻“比邻星”靠在“南门二”的附近，并与南门二一起相互绕转。原来，南门二是颗双星，它是南门二的一颗子星，但是它的亮度太暗了，视星等才十一等，所以我们用肉眼观测时，只能看到“南门二”，而看不见“比邻星”。",
+      "after": "“南门二”只是肉眼能看见的，离我们最近的恒星。还有一颗恒星比“南门二”离我们更近，也在半人马星座里。与地球的距离大约是40万亿公里，相当于4.22光年。从它那里发射出来的光，到达地球比从“南门二”发射出来的光约早到一个月。除了太阳以外，它就是距离我们地球真正最近的恒星了。我们给它起了一个形象的名字，叫做“比邻星”。“比邻星”靠在“南门二”的附近，并与南门二一起相互绕转。原来，南门二是颗双星，它是南门二的一颗子星，但是它的亮度太暗了，视星等才十一等，所以我们用肉眼观测时，只能看到“南门二”，而看不见“比邻星”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "“南门二”只是肉眼能看见的，离我们最近的恒星。还有一颗恒星比“南门二”离我们更近，也在半人马星座里。与地球的距离大约是40万亿公里，相当于4.22光年。从它那里发射出来的光，到达地球比从“南门二”发射出来的光约早到一个月。除了太阳以外，它就是距离我们地球真正最近的恒星了。我们给它起了一个形象的名字，叫做“比邻星”。“比邻星”靠在“南门二”的附近，并与南门二一起相互绕转。原来，南门二是颗双星，它是南门二的一颗子星，但是它的亮度太暗了，视星等才十一等，所以我们用肉眼观测时，只能看到“南门二”，而看不见“比邻星”。",
+      "after": "“南门二”只是肉眼能看见的，离我们最近的恒星。还有一颗恒星比“南门二”离我们更近，也在半人马星座里。与地球的距离大约是40万亿公里，相当于4.22光年。从它那里发射出来的光，到达地球比从“南门二”发射出来的光约早到一个月。除了太阳以外，它就是距离我们地球真正最近的恒星了。我们给它起了一个形象的名字，叫做“比邻星”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "“比邻星”靠在“南门二”的附近，并与南门二一起相互绕转。原来，南门二是颗双星，它是南门二的一颗子星，但是它的亮度太暗了，视星等才十一等，所以我们用肉眼观测时，只能看到“南门二”，而看不见“比邻星”。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-centaurus-and-earth",
+      "before": "",
+      "after": "assets/restored/天文_1/098-centaurus-and-earth.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Printed 221. 098 starts on its own folio and includes the diagram and its caption."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Printed 222. Ends at 毛爱珍, above the heading for 099."
+    }
+  ],
+  "images": []
+}

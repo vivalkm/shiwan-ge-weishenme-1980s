@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B099-化学_2-068-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:068",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "3e0d8fce91ab173fd05b5a13af1ea01896371941d1cfd51a46e54c13111d499e",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:22.523606+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "丁德生",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 148–151 include historical solvent extraction and chemical production. Preserve the original process passages and illustrations pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-068-p0148-heading.png",
+      "sha256": "72e6c61b477c23e98ee4d3732928c2ab1d65eec26278fbb854cbeab4f88d6c9c",
+      "pdf_pages": [
+        148
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-068-p0151-byline.png",
+      "sha256": "0415457d6abe52a59c3e444deebb11cf193883923a26cdb65d643564ddf645e7",
+      "pdf_pages": [
+        151
+      ]
+    }
+  ],
+  "evidence": []
+}

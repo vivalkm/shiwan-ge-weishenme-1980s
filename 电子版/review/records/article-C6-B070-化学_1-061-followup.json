@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B070-化学_1-061-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:061",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ac9acaf7ec595a89e058bac1114bb81596cb0580ebd7c16f0d0d8c0f8a56ca61",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:31.490728+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "126",
+      "after": "125",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "固体物质溶解在液体里，这是司空见惯的事：象白糖或食盐，都能溶解在水里。气体溶解在液体里，这也不是什么希奇的事：汽水，就是二氧化碳气体溶解在水里制成的；氨水，就是气体氨溶解在水里制成的。然而气体能溶解在固体里吗？能！有许多气体，的确能溶解在固体里。",
+      "after": "固体物质溶解在液体里，这是司空见惯的事：象白糖或食盐，都能溶解在水里。气体溶解在液体里，这也不是什么稀奇的事：汽水，就是二氧化碳气体溶解在水里制成的；氨水，就是气体氨溶解在水里制成的。然而气体能溶解在固体里吗？能！有许多气体，的确能溶解在固体里。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "就拿氢气来说吧，它能大量溶解在金属钯〔ba］中。钯是银白色的金属，它的化学性质很稳定，在空气中不会被氧化，然而，它是抓气体的能手。据试验，在常温下，钯片能吸收比它的体积大700倍氢气！它外表随着也改变了体积显著膨胀，变脆，并且布满了裂纹。如果把钯捣成细粉，随着它的表面面积的增大，溶解气体的本领也不断增大。据测定，钯粉在常温下，可吸收比自己体积大850倍氢气。",
+      "after": "就拿氢气来说吧，它能大量溶解在金属钯中。钯是银白色的金属，它的化学性质很稳定，在空气中不会被氧化，然而，它是抓气体的能手。据试验，在常温下，钯片能吸收比它的体积大700倍的氢气！它的外表随着也改变了：体积显著膨胀，变脆，并且布满了裂纹。如果把钯捣成细粉，随着它的表面面积的增大，溶解气体的本领也不断增大。据测定，钯粉在常温下，可吸收比自己体积大850倍的氢气。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "氢气，为什么能溶解在钯中呢？据人们用X射线进行研究后发现，当氢气溶解到钯中以后，钯的晶格就胀大了；当钯中的氢气浓度大到某一程度，钯晶格会转变成另一种更疏松形式。",
+      "after": "氢气，为什么能溶解在钯中呢？据人们用X射线进行研究后发现，当氢气溶解到钯中以后，钯的晶格就胀大了；当钯中的氢气浓度大到某一程度，钯的晶格会转变成另一种更疏松的形式。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "钯不仅能吸收氢气，而且能吸收氧气铤气、乙烯等许多气体。除了钯以外，铂也是一个抓气体的能手。据测定，粉末状的铂在常温下，溶解氢气的本领虽然比钯差一些，但是溶解氧气的本领比钯好。",
+      "after": "钯不仅能吸收氢气，而且能吸收氧气、氮气、乙烯等许多气体。除了钯以外，铂也是一个抓气体的能手。据测定，粉末状的铂在常温下，溶解氢气的本领虽然比钯差一些，但是溶解氧气的本领比钯好。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-gas-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_1/061-gas-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-palladium-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_1/061-palladium-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The reactive gas experiment example in p005 remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Verified clean start, opening paragraphs, glossary-mark location, and benign gas cartoon."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Verified later explanatory prose and closing 叶永烈 credit. Article 062 starts on PDF 140."
+    }
+  ]
+}

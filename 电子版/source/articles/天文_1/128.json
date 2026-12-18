@@ -4,55 +4,83 @@
   "volume_id": "天文_1",
   "legacy_n": 128,
   "title": "2月份为什么只有28天？",
-  "author": "谈祥柏",
+  "author": "王国忠",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "阳历的月份分大月和小月，大月31天，小月30天。可是唯独2月份却只有28天，有的年份又是29天，这是为什么呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        302,
+        303
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "说来很可笑，这个规定也是十分荒唐的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        303
+      ]
+    },
+    {
+      "id": "fig-february-calendar",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        303
+      ],
+      "asset": "assets/restored/天文_1/128-february-calendar.png",
+      "asset_sha256": "f600b7fd3f1bc548a8422f84c55f946346434a140284a749d2ebec42daaa6552"
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "当公元前46年罗马统帅儒略·凯撒着手制订阳历时，本来规定每年12个月里，逢单是大月，31天；逢双是小月，30天。2月份逢双，也应该是30天。这样大小各6个月，记起来很方便。",
-      "pdf_pages": null
+      "pdf_pages": [
+        303
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "但这样算下来，1年就不是365天，而是366天了。所以必须设法在1年中扣去1天。",
-      "pdf_pages": null
+      "pdf_pages": [
+        303
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "在哪一个月里扣去1天呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        303
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "那时候，按照罗马习俗，许多判处死刑的犯人，都是在2月里执行的，所以人们认为这是一个不吉利月份。既然1年里要扣去1天，那么在2月份里扣去1天，让这个不吉利的月份短少1天好了。因此，2月份就成了29天。",
-      "pdf_pages": null
+      "text": "那时候，按照罗马习俗，许多判处死刑的犯人，都是在2月里执行的，所以人们认为这是一个不吉利的月份。既然1年里要扣去1天，那么在2月份里扣去1天，让这个不吉利的月份短少1天好了。因此，2月份就成了29天。",
+      "pdf_pages": [
+        303
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "后来，有一个叫奥古斯都的人，继儒略·凯撒做了罗马皇帝。奥古斯都发觉儒略·凯撒是7月份生，7月份是大月，31天，奥古斯都自己是8月份生，8月份逢双是小月，只30天。为了和儒略·凯撒表示同等的“尊严”，奥古斯都就决定把8月份也改为31天。同时把下半年其他月份也改了，9月和11月逢单，原来是大月，改为小月；10月和12月逢双，原来是小月，改为大月。这多出来1天，依旧从不吉利的2月份内扣掉。于是，2月份就只有28天了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        303,
+        304
+      ]
     },
     {
       "id": "p008",
       "kind": "paragraph",
       "text": "2000年来，人们所以沿用这个不合理的规定，只是一种习惯罢了。世界各国研究历法的人，已经提出许多改进历法的方案，想把历法改得更合理些。",
-      "pdf_pages": null
+      "pdf_pages": [
+        304
+      ]
     }
   ],
   "source": {
@@ -90,8 +118,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B160-天文_1-128-9b7865158b"
+    ]
   },
   "publication": {
     "cids": [

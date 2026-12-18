@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B069-化学_1-057-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:057",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "321d8b07ffd031a36d890d40487c07bb534b585f0dc208c1adabb69d0e3ae518",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:27.513487+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    131,
+    132,
+    133
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "正因为不锈钢不易生锈，所以化工厂里许多耐腐蚀设备用不锈钢制造。如合成氨工厂里，便需要二十多种具有不同性能的不锈钢。在手表中，不锈钢重量差不多占60%以上。平常所谓“全钢手表”，是指它的表壳和表后盖全是用不锈钢做的。而“半钢手表”则是指表后盖用不锈钢做的，表壳用黄铜或其他金属（镀克罗米）做。",
+      "after": "正因为不锈钢不易生锈，所以化工厂里许多耐腐蚀设备用不锈钢制造。如合成氨工厂里，便需要二十多种具有不同性能的不锈钢。在手表中，不锈钢的重量差不多占60%以上。平常所谓“全钢手表”，是指它的表壳和表后盖全是用不锈钢做的。而“半钢手表”则是指表后盖用不锈钢做的，表壳用黄铜或其他金属（镀克罗米）做的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "当然，不锈钢不生锈，这只是指在一般情况下而言的。天下没有不生锈的金属，即使是黄金，在王水里也会被锈蚀。人们在钢里掺进各种各样的合金元素，就能使钢的脾气有所改变，使钢的身体更加健壮。",
+      "after": "当然，不锈钢不生锈，这只是指在一般情况下而言的。天下没有不生锈的金属，即使是黄金，在王水里也会被锈蚀。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "人们在钢里掺进各种各样的合金元素，就能使钢的脾气有所改变，使钢的身体更加健壮。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-steel-illustration",
+      "before": "",
+      "after": "assets/restored/化学_1/057-steel-illustration.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The operational hot-acid corrosion trial in p004 remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Verified heading and the beginning of the discovery account."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Verified explanatory paragraphs and isolated the operational trial on this page."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Verified watch description, last paragraph and 叶永烈 credit above the next heading."
+    }
+  ]
+}

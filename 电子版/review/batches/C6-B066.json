@@ -47,7 +47,23 @@
     "assets/restored/化学_1/039-p102-ocr-06.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B066-footers.svg",
+    "review/evidence/pilot/C6-B066-化学_1-040-byline.png",
+    "review/evidence/pilot/C6-B066-化学_1-040-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-040-next-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-041-byline.png",
+    "review/evidence/pilot/C6-B066-化学_1-041-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-041-next-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-042-byline.png",
+    "review/evidence/pilot/C6-B066-化学_1-042-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-042-next-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-043-byline.png",
+    "review/evidence/pilot/C6-B066-化学_1-043-heading.png",
+    "review/evidence/pilot/C6-B066-化学_1-043-next-heading.png",
     "review/records/article-C6-B066-化学_1-039-88cd69cfb0.json",
+    "review/records/article-C6-B066-化学_1-040-followup.json",
+    "review/records/article-C6-B066-化学_1-041-followup.json",
+    "review/records/article-C6-B066-化学_1-042-followup.json",
+    "review/records/article-C6-B066-化学_1-043-followup.json",
     "review/records/mapping-C6-B066.json",
     "review/whole-pages/化学_1-0101.json",
     "review/whole-pages/化学_1-0102.json",
@@ -60,6 +76,10 @@
     "review/whole-pages/化学_1-0109.json",
     "review/whole-pages/化学_1-0110.json",
     "source/articles/化学_1/039.json",
+    "source/articles/化学_1/040.json",
+    "source/articles/化学_1/041.json",
+    "source/articles/化学_1/042.json",
+    "source/articles/化学_1/043.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B067.",
@@ -68,14 +88,18 @@
   },
   "record_ids": [
     "mapping-C6-B066",
-    "article-C6-B066-化学_1-039-88cd69cfb0"
+    "article-C6-B066-化学_1-039-88cd69cfb0",
+    "article-C6-B066-化学_1-040-followup",
+    "article-C6-B066-化学_1-041-followup",
+    "article-C6-B066-化学_1-042-followup",
+    "article-C6-B066-化学_1-043-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_1:039": "38ce838fad73ee648964b04c0d4a3647226c894ebea8beb40c8c758f8ac45152",
-    "化学_1:040": "140200681873a417db1076eef4bfab7d08879293ffb971d5d691fd1048fe8641",
-    "化学_1:041": "506d0690306fb203fa3389e127ec7fc73807cf7be5dc89a30700d1c9ff558fe1",
-    "化学_1:042": "ff1a4fe8ff52c4cf18b69b297bee2794a4a04c574171153f17b7badbe02119cf",
-    "化学_1:043": "3a5f0c4c17a26584931ea5a588a9a457c40dd67a84343c8ad45afd13f2a1a24b"
+    "化学_1:040": "61a567a7f87237be8fa049605c2732416088f69cb93cf0c2961670ac6a16d017",
+    "化学_1:041": "48fc92156e2f4250abaadf268a13ca5def427cbe5fbc6dd233e94b80db40f8fa",
+    "化学_1:042": "831619df3ddaa222e1089405cd1c3acaf649dd8f172a5a04089d1d0c7fdd5fc2",
+    "化学_1:043": "5dd1b5f7165b065730dbaeedec6d20303daf9e2bbb279da3083015e9e352d5e1"
   },
   "reviewed_pdf_pages": [
     101,
@@ -90,10 +114,14 @@
     110
   ],
   "finished_at": "2026-12-16T05:55:51.467465+00:00",
-  "updated_at": "2026-12-16T05:55:51.467465+00:00",
+  "updated_at": "2026-12-17T05:39:06.696677+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "040–043: reactive/toxic gas and strong acid procedural passages not retranscribed. Sources unchanged.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up corrected 040 to the printed 叶树滋 byline, checked boundaries and repaired non-procedural prose; historical handling passages and diagrams remain unverified.",
+    "Follow-up corrected 041 to the printed 丁德生 byline and confirmed the whole PDF span. The non-procedural p002 agrees with the scan; acid experiments and procedure figure remain on editorial hold.",
+    "Follow-up corrected 042 to the printed 叶永烈 byline and recorded boundaries. Historical acid-handling material and an omitted response paragraph remain on editorial hold.",
+    "Follow-up restored the printed 043 title and repaired the non-procedural hygroscopicity explanation. Experimental and handling passages remain unverified."
   ]
 }

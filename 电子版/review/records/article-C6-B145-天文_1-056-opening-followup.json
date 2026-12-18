@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B145-天文_1-056-opening-followup",
+  "kind": "article_transcription",
+  "article_id": "天文_1:056",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "2e26aa1b2be22e71de107975e2ea70a9c1d81535bc67a00f4382d3cde711196c",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:06.028454+00:00",
+  "method": "Confirmed both boundaries, title and closing byline on the original scan; compared the existing benign later prose and identified omitted opening material. Independently checked and restored four historical or introductory paragraphs on PDF 129.",
+  "pdf_pages": [
+    129,
+    130,
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "太阳上黑子是什么？",
+      "after": "太阳上的黑子是什么？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "石工",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "118",
+      "after": "117",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-sunspot-pair",
+      "before": "",
+      "after": "assets/restored/天文_1/056-sunspot-pair.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "p129-1",
+      "before": "",
+      "after": "人类看到太阳黑子的最早记载，是我国史册《汉书·五行志》中所记：“三月乙未（据考证，“乙未”应为“己未”），日出黄，有黑气大如钱，居日中央。”这是汉成帝河平元年（公元前28年5月10日）观测到的一次太阳黑子的记录。这要比欧洲人发现黑子早八百多年。",
+      "why": "Restored omitted ordinary prose from PDF 129."
+    },
+    {
+      "target": "p129-2",
+      "before": "",
+      "after": "十七世纪初，意大利科学家伽利略用望远镜观测，发现了太阳黑子的存在，还有不少人也看到了。对此教会禁止谈论，否认黑子的存在，因为按照宗教的教义：“太阳是宇宙的眼睛，而宇宙的眼睛无论如何是不可能产生内障的！”教会对那些发现黑子的人们说：“你们大概是眼睛发花，看错了吧。”",
+      "why": "Restored omitted ordinary prose from PDF 129."
+    },
+    {
+      "target": "p129-3",
+      "before": "",
+      "after": "然而伽利略坚持自己所看到的是事实，太阳黑子也一次又一次地再被人们看到，在观测技术提高以后，看得更清楚了。",
+      "why": "Restored omitted ordinary prose from PDF 129."
+    },
+    {
+      "target": "p129-4",
+      "before": "",
+      "after": "太阳上的黑子是什么呢？",
+      "why": "Restored omitted ordinary prose from PDF 129."
+    }
+  ],
+  "unresolved": [
+    "The initial paragraph on PDF 129 and historical direct-viewing guidance in the legacy body remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-heading.png",
+      "sha256": "c525516a39f8b8b5c4314083e210567c070ac7aec465ceeb5714cb761e22a613",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-byline.png",
+      "sha256": "d416604da000de3f2e7b9efbd3d10ac987db757c49bd415d7e4532658173d310",
+      "pdf_pages": [
+        131
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B145-天文_1-056-next-heading.png",
+      "sha256": "0ce37ee61f1fa489a1f5477250dad66fd84be01f72f3a2cc6832013c0c4a2bbb",
+      "pdf_pages": [
+        132
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Compared and restored the historical passages and transition question. The first paragraph remains on editorial hold."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B152-天文_1-094-0460ea2db0",
+  "kind": "article_transcription",
+  "article_id": "天文_1:094",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "0460ea2db0426b9a79449d5659d5c572bbcb80f090f4e71ad2df1360285847b2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:38:13.112090+00:00",
+  "method": "Compared all original prose, measurements and artwork across PDF 224–226; restored the radar illustration as two connected portions around the printed prose.\ntitle_author: Confirmed the opening heading on PDF 224 and the closing 高树 credit on PDF 226.\nbody: Compared all ten paragraphs, correcting omitted particles and OCR mistakes.\nformulas_tables: Checked all printed quantities and units. No displayed tables or formula blocks.\nfigures_captions: Restored the full radar illustration and its printed label 电离气体; no separate caption.\nomissions_duplicates: Checked the prose on both sides of the illustration and both page continuations.\narticle_boundaries: Begins on its own folio PDF 224 and concludes above 095 on PDF 226.",
+  "pdf_pages": [
+    224,
+    225,
+    226
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "高树",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "流星以高速度闯入地球大气层，使空气发光、电离，同时自己也燃烧气化，这样就在大气中划出一条光的痕迹和电离气体痕迹。我们用肉眼或光学望远镜观测，可以发现流星的光和光谱，用雷达观测，可以发现电离气体。从观测中我们可以定出每个流星亮度、位置、高度、距离、速度等等。",
+      "after": "流星以高速度闯入地球大气层，使空气发光、电离，同时自己也燃烧气化，这样就在大气中划出一条光的痕迹和电离气体的痕迹。我们用肉眼或光学望远镜观测，可以发现流星的光和光谱，用雷达观测，可以发现电离气体。从观测中我们可以定出每个流星的亮度、位置、高度、距离、速度等等。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "一般流星都在120公里左右高空开始发光，一直到80公里左右消失，根据流星观测就可以研究这一层大气结构和物理状况，如大气密度、温度、风向、风速等等。这对地球大气层的研究是很重要的。",
+      "after": "一般流星都在120公里左右高空开始发光，一直到80公里左右消失，根据流星观测就可以研究这一层大气的结构和物理状况，如大气密度、温度、风向、风速等等。这对地球大气层的研究是很重要的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "另外，流星电离余迹又是一面很好的“反射镜”，可以用作远距离的无线电通信。现代短波通信都是利用大气电离层反射作用传递信号的，电离层常受到太阳活动的影响，有时候通信甚至会中断。利用流星余迹通信就不受到这种影响，而且这种通信不需要太复杂的天线，发射功率不要很大，可以把信号传递到2000多公里。当然，这种通信最大缺点是我们不知道流星什么时候“光临”，而且流星附电离余还时间很短，太弱的流星还不能利用。不过每昼夜进入大气层的流星数目很多，质量在千分之一克以上的就有一百亿个，因此只要事先准备好利用流星余迹进行通信的机会还是不少的。",
+      "after": "另外，流星的电离余迹又是一面很好的“反射镜”，可以用作远距离的无线电通信。现代的短波通信都是利用大气电离层的反射作用传递信号的，电离层常受到太阳活动的影响，有时候通信甚至会中断。利用流星余迹通信就不受到这种影响，而且这种通信不需要太复杂的天线，发射功率不要很大，可以把信号传递到2000多公里。当然，这种通信最大缺点是我们不知道流星什么时候“光临”，而且流星的电离余迹时间很短，太弱的流星还不能利用。不过每昼夜进入大气层的流星数目很多，质量在千分之一克以上的就有一百亿个，因此只要事先准备好，利用流星余迹进行通信的机会还是不少的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "尽管流星对我们有很大用处，但它却对人造卫星不利。流星的速度从每秒十几公里到七.八十公里，比人造卫星速度还快，如果碰上大的流星，就可能把人造卫星打坏。所以人造卫星、航天飞船都要有坚固“装甲”，保卫自己。不过这也只能阻挡一些微流星，那些大一点的流星还是照样要打穿“装甲”。所以在发射人造卫星、航天飞船时就要考虑星的分布，设法避开它们。因此今天观测流星又有新的意义。",
+      "after": "尽管流星对我们有很大用处，但它却对人造卫星不利。流星的速度从每秒十几公里到七、八十公里，比人造卫星速度还快，如果碰上大的流星，就可能把人造卫星打坏。所以人造卫星、航天飞船都要有坚固的“装甲”，保卫自己。不过这也只能阻挡一些微流星，那些大一点的流星还是照样要打穿“装甲”。所以在发射人造卫星、航天飞船时就要考虑流星的分布，设法避开它们。因此今天观测流星又有新的意义。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "雷达方法的应用，改变了流星观测的面貌。利用流星在大气中划出一条的痕迹上的电离气体可以反射无线电波特点，人们用雷达象搜索飞机似地搜索流星（当然在处理方法和技术细节上略有不同）。雷达向天空发出无线电波，当遇到流星时，电波受到反射产生了回波，雷达系统记录下了发出电波和收到回波的时间，从而由两者心高中求出流星的距离（因为无线电波是以光速传播的，即每秒走30万公里，因此只要知道了电波一去一回的时间，就可以求出流星距离）。这样的观测也可以知道流星的方位和速度，因此，除了流星光谱之外，雷达方法可以非常简易地得到光学观测所有的资料。",
+      "after": "雷达方法的应用，改变了流星观测的面貌。利用流星在大气中划出的一条的痕迹上的电离气体可以反射无线电波的特点，人们用雷达象搜索飞机似地搜索流星（当然在处理方法和技术细节上略有不同）。雷达向天空发出无线电波，当遇到流星时，电波受到反射产生了回波，雷达系统记录下了发出电波和收到回波的时间，从而由两者的间隔中求出流星的距离（因为无线电波是以光速传播的，即每秒走30万公里，因此只要知道了电波一去一回的时间，就可以求出流星的距离）。这样的观测也可以知道流星的方位和速度，因此，除了流星光谱之外，雷达方法可以非常简易地得到光学观测所有的资料。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-meteor-radar",
+      "before": "",
+      "after": "assets/restored/天文_1/094-meteor-radar.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Printed 210. 094 alone begins with heading and first paragraphs."
+    },
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Printed 211. Only 094; prose and both portions of the same radar illustration."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Printed 212. Concludes at 高树 above the separate heading of 095."
+    }
+  ],
+  "images": []
+}

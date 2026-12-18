@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B071-化学_1-064-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:064",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "5d318999fc75548c78b4396398a11f38c4500863f622141ce6da259aae851b8f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:34.985680+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "刘有常",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "一般人都以为，银子是不会溶解于水。其实，世界上绝对不溶于水的东西，几乎是没有。银子和水会面以后，总会有微量的银进入水中，成为银离子。",
+      "after": "一般人都以为，银子是不会溶解于水的。其实，世界上绝对不溶于水的东西，几乎是没有。银子和水会面以后，总会有微量的银进入水中，成为银离子。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-silver-element",
+      "before": "",
+      "after": "assets/restored/化学_1/064-silver-element.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-silver-ions",
+      "before": "",
+      "after": "assets/restored/化学_1/064-silver-ions.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical food-storage assertion in p002 and medical/eye-care passages in p006–008 remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Verified heading and opening paragraphs after article 063."
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Verified explanatory prose and the silver drawings; identified the dated clinical discussion."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Verified article extent and closing 刘有常 credit above article 065."
+    }
+  ]
+}

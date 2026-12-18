@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B081-化学_1-118-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:118",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "004a91133e491cc4cf501fc09c400413d8e968ad92025170eabfea8a4ee22187",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:43:59.740521+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    250,
+    251
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "238",
+      "after": "237",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "金属陶瓷可以用来切削金属，犹如快刀削番薯似；金属陶瓷用在原子能反应堆里，可以抵抗强大敌人——液态金属钠的侵蚀。",
+      "after": "金属陶瓷可以用来切削金属，犹如快刀削番薯似的；金属陶瓷用在原子能反应堆里，可以抵抗强大敌人——液态金属钠的侵蚀。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p010",
+      "before": "金属陶瓷只有短短的三十几年的历史，但是，现在已经成了一种极为重要尖端科学材料。",
+      "after": "金属陶瓷只有短短的三十几年的历史，但是，现在已经成了一种极为重要的尖端科学材料。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-cermet-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_1/118-cermet-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Specialized high-temperature applications and rocket figure remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Verified heading, opening descriptive text and the conceptual metal-ceramic cartoon."
+    },
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "Confirmed last paragraphs and 叶永烈 credit. Article 119 begins on PDF 252."
+    }
+  ]
+}

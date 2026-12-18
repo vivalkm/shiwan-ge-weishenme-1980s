@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B150-天文_1-085-561363aa58",
+  "kind": "article_transcription",
+  "article_id": "天文_1:085",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "561363aa58e2a259e7d8ac5d234c2984561fbb1d199835ffe6a24e9e5b81ccc4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:10:10.074179+00:00",
+  "method": "Compared all prose, headings, credit, and figure with PDF 201–203. Preserved historical scientific claims and confirmed the unusual printed 火气 in p005 with a magnified reading.\ntitle_author: Confirmed heading and printed 韩溥 byline.\nbody: Compared all seven paragraphs and corrected missing particles and a print/OCR discrepancy.\nformulas_tables: No table or displayed formula. Checked verbal ratio and temperature exactly as printed.\nfigures_captions: Restored the complete cartoon and its labels; no standalone caption.\nomissions_duplicates: Checked all page transitions and wording immediately below the figure.\narticle_boundaries: Confirmed both boundaries and the following heading.",
+  "pdf_pages": [
+    201,
+    202,
+    203
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "阎林山毛爱珍",
+      "after": "韩溥",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "物体是由分子组成的。组成气体的分子是最活跃的，它们不断地向四面八方运动着。气体越轻，它的温度越高，这些分子的运动速度就越大。由于分子的运动，天体上的气体都有向物质密度极低的星际空间扩散而变得越来越稀薄的趋向。另一方面，正象地球的地心引力一样，天体表面的引力把天体上的气体分子紧紧拉住，不让它们逃走。只有当气体分子的速度超过天体的“逃逸速度”时，才能摆脱这天体引力的束缚，离开天体表面永不返回。天体的“逃逸速度”决定于它的质量，天体的质量越大，它“逃逸速度”越大，气体分子要离开这天体也越难。因此，一个天体只有当它具有足够大质量，因而有足够大的“逃逸速度”时，才能牢固地保留住它上面的气体。",
+      "after": "物体是由分子组成的。组成气体的分子是最活跃的，它们不断地向四面八方运动着。气体越轻，它的温度越高，这些分子的运动速度就越大。由于分子的运动，天体上的气体都有向物质密度极低的星际空间扩散而变得越来越稀薄的趋向。另一方面，正象地球的地心引力一样，天体表面的引力把天体上的气体分子紧紧拉住，不让它们逃走。只有当气体分子的速度超过天体的“逃逸速度”时，才能摆脱这天体引力的束缚，离开天体表面永不返回。天体的“逃逸速度”决定于它的质量，天体的质量越大，它的“逃逸速度”越大，气体分子要离开这天体也越难。因此，一个天体只有当它具有足够大的质量，因而有足够大的“逃逸速度”时，才能牢固地保留住它上面的气体。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "如果把琼斯的理论，应用到我们太阳系的天体上来，我们不难看出：太阳系的大行星，除了最靠近太阳的水星有极稀薄的大气以外，其他行星都应该是有大气存在的。而我们地球的卫星——月亮上则不可能有大气存在。",
+      "after": "如果把琼斯的理论，应用到我们太阳系的天体上来，我们不难看出：太阳系的大行星，除了最靠近太阳的水星有极稀薄的火气以外，其他行星都应该是有大气存在的。而我们地球的卫星——月亮上则不可能有大气存在。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-planetary-atmospheres",
+      "before": "",
+      "after": "assets/restored/天文_1/085-planetary-atmospheres.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Confirmed opening after the two closing credits of 084, through start of gas-envelope discussion."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Original planet illustration and its labels, body through p006. Magnification confirmed the printed wording 极稀薄的火气."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Final paragraph closes at 韩溥 above the next heading."
+    }
+  ],
+  "images": []
+}

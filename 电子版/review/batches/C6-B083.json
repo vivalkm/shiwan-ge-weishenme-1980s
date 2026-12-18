@@ -45,6 +45,26 @@
   "changed_files": [
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B083-footers.svg",
+    "review/evidence/pilot/C6-B083-化学_1-124-p0260-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-124-p0262-byline.png",
+    "review/evidence/pilot/C6-B083-化学_1-124-p0262-next-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-125-p0262-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-125-p0264-byline.png",
+    "review/evidence/pilot/C6-B083-化学_1-125-p0264-next-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-126-p0264-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-126-p0266-byline.png",
+    "review/evidence/pilot/C6-B083-化学_1-126-p0266-next-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-127-p0266-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-127-p0268-byline.png",
+    "review/evidence/pilot/C6-B083-化学_1-127-p0268-next-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-128-p0268-heading.png",
+    "review/evidence/pilot/C6-B083-化学_1-128-p0270-byline.png",
+    "review/evidence/pilot/C6-B083-化学_1-128-p0270-next-heading.png",
+    "review/records/article-C6-B083-化学_1-124-followup.json",
+    "review/records/article-C6-B083-化学_1-125-followup.json",
+    "review/records/article-C6-B083-化学_1-126-followup.json",
+    "review/records/article-C6-B083-化学_1-127-followup.json",
+    "review/records/article-C6-B083-化学_1-128-followup.json",
     "review/records/mapping-C6-B083.json",
     "review/whole-pages/化学_1-0261.json",
     "review/whole-pages/化学_1-0262.json",
@@ -56,19 +76,29 @@
     "review/whole-pages/化学_1-0268.json",
     "review/whole-pages/化学_1-0269.json",
     "review/whole-pages/化学_1-0270.json",
+    "source/articles/化学_1/124.json",
+    "source/articles/化学_1/125.json",
+    "source/articles/化学_1/126.json",
+    "source/articles/化学_1/127.json",
+    "source/articles/化学_1/128.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B084.",
   "sealed_articles": {},
   "record_ids": [
-    "mapping-C6-B083"
+    "mapping-C6-B083",
+    "article-C6-B083-化学_1-124-followup",
+    "article-C6-B083-化学_1-125-followup",
+    "article-C6-B083-化学_1-126-followup",
+    "article-C6-B083-化学_1-127-followup",
+    "article-C6-B083-化学_1-128-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:124": "a1810f466b7e5c442ecbb817d1f9b3ad4b62bdd9b0baf2b71b757b82bd429129",
-    "化学_1:125": "e75275fd01427192b37ad39321229a1c014e827261fef0ec992b46fee5737c47",
-    "化学_1:126": "251ff1c86206350010956d6c78ed518530209a66ecf7e23bd6d4115a09be9f23",
-    "化学_1:127": "c548bfd3e55fdb41dc15c112b937dfe7efc8a5387cf2d9d040b133ce9980e469",
-    "化学_1:128": "08c77bc51238d61a375538b380334704c67897d10e99a651f3f48d195f4e74da"
+    "化学_1:124": "f8da689ad5fac1f3e766cf3723d4530c515bc92f20ba129b84e1521ada1a388a",
+    "化学_1:125": "6a3ddf8f09ac8b5106e1396dfc6c097f287f7576206edf6145dace3ad07557e7",
+    "化学_1:126": "5527dac580bba5563b979fd55d0100874f9eb9a326978277cddd265f9ccb8fe6",
+    "化学_1:127": "bd9423639136b34aaaa398734895b6959d38ef69f1990845ff70c16e2a1f737d",
+    "化学_1:128": "1c24c4dfc53d91b3843caa87f2a0e0c60b29f2da21f77f114864a1fb7c16edf9"
   },
   "reviewed_pdf_pages": [
     260,
@@ -84,10 +114,15 @@
     270
   ],
   "finished_at": "2026-12-16T06:13:59.786589+00:00",
-  "updated_at": "2026-12-16T06:13:59.786589+00:00",
+  "updated_at": "2026-12-17T05:44:23.198617+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "124–128: archived hazardous accumulator, reactive element, ignition or pyrotechnic processes left unchanged when not safely rechecked. No figures or instructions were reconstructed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 260–262. PDF 260–262 / p003–p010: historical lead-accumulator construction and strong-corrosive handling. The process illustrations remain on hold.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 262–264. PDF 262–264 / p001–p004: historical reactive-element handling, ignition and toxic-exposure material. Any associated handling diagrams remain on hold.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 264–266. PDF 264–266 / p002–p004 and p007–p010: historical match chemistry, ignition examples, and associated handling images.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 266–268. PDF 267 / p005–p008: historical gas/ignition demonstration and its discussion. The related experiment figure remains on hold.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 268–270. PDF 268–270 / p003 and p008–p009: historical explosive device structure, material descriptions and modifications. Associated graphics remain on hold."
   ]
 }

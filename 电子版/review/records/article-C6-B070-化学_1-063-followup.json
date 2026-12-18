@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B070-化学_1-063-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:063",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "d735754e7b474d561a3a06d24517de8db6cfe318b76611ee3887d0187931279c",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:34.521477+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶树滋",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在古代，人们用◎表示金，用D表示银，这是因为金永远闪耀着太阳般的金黄色光芒，而银永远闪耀着月亮般银白色光辉。",
+      "after": "在古代，人们用☉表示金，用☽表示银，这是因为金永远闪耀着太阳般的金黄色光芒，而银永远闪耀着月亮般银白色的光辉。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "正因为这样，在大自然中金矿就是纯金，银矿也有很多就是纯银。至今，人们找到的最大的天然金块，重达112公斤，而人们找到的天然银块竟重达13.5吨！天然的金化合物只有一种——碲化金。而其他金属，几乎全是呈化合物状态存在：铁矿——氧化铁，闪锌矿——硫化锌，铝土矿——氧化铝，锡石一—二氧化锡，方铅矿——硫化铅…",
+      "after": "正因为这样，在大自然中金矿就是纯金，银矿也有很多就是纯银。至今，人们找到的最大的天然金块，重达112公斤，而人们找到的天然的银块竟重达13.5吨！天然的金的化合物只有一种——碲化金。而其他金属，几乎全是呈化合物状态存在：铁矿——氧化铁，闪锌矿——硫化锌，铝土矿——氧化铝，锡石——二氧化锡，方铅矿——硫化铅……",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-gold-element",
+      "before": "",
+      "after": "assets/restored/化学_1/063-gold-element.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-metals-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_1/063-metals-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The corrosive mixture and obsolete chemical-cleaning prose in p004 remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Verified heading, the gold and moon signs, introductory mineral prose and opening illustration."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Confirmed closing 叶永烈 credit and located the corrosive-mixture and cleaning passages below the second illustration."
+    }
+  ]
+}

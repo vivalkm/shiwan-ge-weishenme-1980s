@@ -44,8 +44,17 @@
     "assets/restored/化学_2/102-p210-ocr-17.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B106-footers.svg",
+    "review/evidence/pilot/C6-B106-化学_2-101-p0208-heading.png",
+    "review/evidence/pilot/C6-B106-化学_2-101-p0210-byline.png",
+    "review/evidence/pilot/C6-B106-化学_2-104-p0212-heading.png",
+    "review/evidence/pilot/C6-B106-化学_2-104-p0213-byline.png",
+    "review/evidence/pilot/C6-B106-化学_2-105-p0213-heading.png",
+    "review/evidence/pilot/C6-B106-化学_2-105-p0215-byline.png",
+    "review/records/article-C6-B106-化学_2-101-followup.json",
     "review/records/article-C6-B106-化学_2-102-747e71c586.json",
     "review/records/article-C6-B106-化学_2-103-f3ade55c51.json",
+    "review/records/article-C6-B106-化学_2-104-followup.json",
+    "review/records/article-C6-B106-化学_2-105-followup.json",
     "review/records/mapping-C6-B106.json",
     "review/whole-pages/化学_2-0208.json",
     "review/whole-pages/化学_2-0209.json",
@@ -55,8 +64,11 @@
     "review/whole-pages/化学_2-0213.json",
     "review/whole-pages/化学_2-0214.json",
     "review/whole-pages/化学_2-0215.json",
+    "source/articles/化学_2/101.json",
     "source/articles/化学_2/102.json",
     "source/articles/化学_2/103.json",
+    "source/articles/化学_2/104.json",
+    "source/articles/化学_2/105.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B107.",
@@ -67,14 +79,17 @@
   "record_ids": [
     "mapping-C6-B106",
     "article-C6-B106-化学_2-102-747e71c586",
-    "article-C6-B106-化学_2-103-f3ade55c51"
+    "article-C6-B106-化学_2-103-f3ade55c51",
+    "article-C6-B106-化学_2-101-followup",
+    "article-C6-B106-化学_2-104-followup",
+    "article-C6-B106-化学_2-105-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_2:101": "1b7998799b62e09d933c42ae12a5045e74134d645cb0fdd9e801c581f4a9592d",
+    "化学_2:101": "4934c2ad30251345fcfa16642ae6b4a01b1e88c9e70c951dbb3e98f2b7b4b86b",
     "化学_2:102": "b03d499705156fa465cbb717ffd32c3bcbfd2fed8f227455b8b663e3f3ea3a07",
     "化学_2:103": "8394f5d97db92a938cea3ac08517347a17703e71f792e2df4d7b662d51e56046",
-    "化学_2:104": "db94ba801a6e1bca5350c6a84fc12e59e6b48a1ae73d06a4635b3983d63408dc",
-    "化学_2:105": "546fce60d0a69496cc7535351dba7d35c3c50f65e3a68f77d8515e7d7336c6f3"
+    "化学_2:104": "c0ac687749ea733a0c75ec232287c25f9322b918749a946de6d14724f5ca96ee",
+    "化学_2:105": "e8ff35187497edcfca11db9ecd02f616a3c957d439ecce7b89b656548ea8cb91"
   },
   "reviewed_pdf_pages": [
     208,
@@ -87,10 +102,13 @@
     215
   ],
   "finished_at": "2026-12-16T06:34:30.703768+00:00",
-  "updated_at": "2026-12-16T06:34:30.703768+00:00",
+  "updated_at": "2026-12-17T19:06:24.534689+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Historical food preservation practices in articles 101, 104 and 105 are left unchanged and unverified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the heading, 刘有常 byline and article bounds on PDF 208–210. The historical home preservation conditions described in p003–p004 and p008 remain on editorial hold.",
+    "Follow-up confirmed the heading, 叶永烈 byline and article bounds on PDF 212–213. The historical home egg preservation practices in p003–p004 remain on editorial hold.",
+    "Follow-up confirmed the heading, 叶永烈 byline and article bounds on PDF 213–215. The historical preparation and health-related claims in p003–p005 remain on editorial hold."
   ]
 }

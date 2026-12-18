@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B153-天文_1-100-27eca235d9",
+  "kind": "article_transcription",
+  "article_id": "天文_1:100",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "27eca235d91d513cc1dbbd8173dbdf54cf0b3c225f2f0c1db88366f26c02065e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:40:22.839527+00:00",
+  "method": "Compared all paragraphs and two labeled original figures directly with PDF 238–241, checking the small printed angular values and exact closing credit.\ntitle_author: Confirmed the heading on PDF 238 and 钱伯辰 credit on PDF 241.\nbody: Compared all four original paragraphs, restoring omitted particles and printed punctuation.\nformulas_tables: Checked especially the two 0.05″ values and the 0.001″ value. No displayed formula or table.\nfigures_captions: Restored the labeled star-size comparison and interferometer diagram. Neither has a separate caption.\nomissions_duplicates: Compared prose wrapped around both visuals and both cross-page continuations.\narticle_boundaries: Starts beneath 099 on 238 and ends above 101 on 241.",
+  "pdf_pages": [
+    238,
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "彭金宝",
+      "after": "钱伯辰",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "天上的恒星都是同样大小的吗？不是的，就象地上的人有高个子巨人和个子特别小的矮子一样，天上的恒星也有巨星和矮星之分，巨星的体积特别大，一般都相当亮，而矮星当然就是体积很小的侏儒了，相应地它们的亮度也要暗得多。在成年人中，个子超过2米就相当少了，而个子不到1.5米的也不多，但是恒星的“巨人”和“矮子”却是差别极大，例如，仙王座vv星和御夫座ε星的伴星的直径比太阳大2000倍以上，但是一些白矮星的直径几乎只有太阳直径百分之一、二，只比我们的地球略大而已。白矮星还不是最小侏儒，最小恒星是中子星，它直径大致只有几十公里。因此，白矮星在“矮子”中还是一个庞然大物呢！如果我们把仙王座vv星缩小到地球那样大，那么，按照比例来看，太阳的直径就只有7公里，白矮星的直径只有一百几十米，中子星的直径只有10厘米，和小孩玩的皮球差不多大小。",
+      "after": "天上的恒星都是同样大小的吗？不是的，就象地上的人有高个子的巨人和个子特别小的矮子一样，天上的恒星也有巨星和矮星之分，巨星的体积特别大，一般都相当亮，而矮星当然就是体积很小的侏儒了，相应地它们的亮度也要暗得多。在成年人中，个子超过2米就相当少了，而个子不到1.5米的也不多，但是恒星的“巨人”和“矮子”却是差别极大，例如，仙王座vv星和御夫座ε星的伴星的直径比太阳大2000倍以上，但是一些白矮星的直径几乎只有太阳直径的百分之一、二，只比我们的地球略大而已。白矮星还不是最小的侏儒，最小的恒星是中子星，它的直径大致只有几十公里。因此，白矮星在“矮子”中还是一个庞然大物呢！如果我们把仙王座vv星缩小到地球那样大，那么，按照比例来看，太阳的直径就只有7公里，白矮星的直径只有一百几十米，中子星的直径只有10厘米，和小孩玩的皮球差不多大小。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "有些恒星的大小是经常在变化，它们就象在作呼吸运动的胸脯一样，一直在一胀一缩地运动着，随着它们的体积的膨胀和收缩，它们的亮度也时亮时暗地作周期性变化。这类恒星称为脉动变星。",
+      "after": "有些恒星的大小是经常在变化的，它们就象在作呼吸运动的胸脯一样，一直在一胀一缩地运动着，随着它们的体积的膨胀和收缩，它们的亮度也时亮时暗地作周期性的变化。这类恒星称为脉动变星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "恒星离我们这样遥远，我们怎么知道恒星的大小呢？确实，测量恒星的直径是十分困难的，因为恒星的角径非常小，最大也不超过0.05”，如果我们站在上海的人民广场观测放在我国首都的北京饭店顶上的一只直径为27厘米球，这个球的角径就大致为0.05'。为了要知道恒星大小，科学家们想了许多办法，一种是在巨大的望远镜前面装上一根长达18米的钢梁，在钢梁的上面装有两对接受星光的反射镜，所接受的星光送到望远镜内聚焦后发生干涉现象测出恒星的直径，这样能测出0.001”的角径。近来又有人在试验用几架光学望远镜进行干涉测量，以得到更高精度。第二种方法是在月掩星时用光电光度计准确测定被掩恒星的亮度变化，得到恒星的直径。第三种方法是对于交食双星两个子星的直径可从光变曲线算出，仙王vv星和御夫座ε星都是交食双星，它们直径就是用这种方法得到。",
+      "after": "恒星离我们这样遥远，我们怎么知道恒星的大小呢？确实，测量恒星的直径是十分困难的，因为恒星的角径非常小，最大也不超过0.05″，如果我们站在上海的人民广场观测放在我国首都的北京饭店顶上的一只直径为27厘米的球，这个球的角径就大致为0.05″。为了要知道恒星的大小，科学家们想了许多办法，一种是在巨大的望远镜前面装上一根长达18米的钢梁，在钢梁的上面装有两对接受星光的反射镜，所接受的星光送到望远镜内聚焦后发生干涉现象，测出恒星的直径，这样能测出0.001″的角径。近来又有人在试验用几架光学望远镜进行干涉测量，以得到更高精度。第二种方法是在月掩星时用光电光度计准确测定被掩恒星的亮度变化，得到恒星的直径。第三种方法是对于交食双星的两个子星的直径可从光变曲线算出，仙王vv星和御夫座ε星都是交食双星，它们的直径就是用这种方法得到。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-vv-cephei-and-sun",
+      "before": "",
+      "after": "assets/restored/天文_1/100-vv-cephei-and-sun.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-stellar-interferometer",
+      "before": "",
+      "after": "assets/restored/天文_1/100-stellar-interferometer.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Printed 224. 100 begins below 彭金宝's preceding credit."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Printed 225. 100 alone; size comparison illustration and stellar density prose."
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "Printed 226. 100 alone; variable stars and interferometer figure and prose."
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Printed 227. Final lines close at 钱伯辰 above the 101 heading."
+    }
+  ],
+  "images": []
+}

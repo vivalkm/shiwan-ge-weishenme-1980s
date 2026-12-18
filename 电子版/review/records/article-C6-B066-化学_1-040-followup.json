@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B066-化学_1-040-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:040",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8ed3b001a301ba664d63d062ce60e608fbde74b0dcdbc4049a418fbc344b801b",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:39:03.250978+00:00",
+  "method": "Compared the heading, closing credit, and adjacent heading on the original PDF 102–104. Compared non-procedural wording where specified.",
+  "pdf_pages": [
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王缉民",
+      "after": "叶树滋",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "浓酸和稀酸化学性质所以如此差异，主要是它们所蕴藏的化学能各不相同。稀酸的氧化能力不如浓酸，而浓酸的导电性能却不如稀酸。",
+      "after": "浓酸和稀酸的化学性质所以如此差异，主要是它们所蕴藏的化学能各不相同。稀酸的氧化能力不如浓酸，而浓酸的导电性能却不如稀酸。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 102–104 / p001–p004 and p006 contain historical concentrated-acid, toxic-gas or lead-salt examples, with handling diagrams on PDF 103–104. They remain archived and pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-040-heading.png",
+      "sha256": "36c441ea5ed6a2839fc51aad9d31eab62f80050163451be1e8345bbf785e2db4",
+      "pdf_pages": [
+        102
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-040-byline.png",
+      "sha256": "53f2e2b1828ac3b2b3ceadb2bbbcce661296e1f424491cc3ed5153fa8f962208",
+      "pdf_pages": [
+        104
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-040-next-heading.png",
+      "sha256": "2fab031be99cbbea026ec15bbe2ced6afa22e483e506860ce630ff8939b3793b",
+      "pdf_pages": [
+        104
+      ]
+    }
+  ],
+  "evidence": []
+}

@@ -33,11 +33,11 @@
   "created_at": "2026-12-16T05:52:47.792012+00:00",
   "completed": [
     "化学_1:019",
-    "化学_1:020"
+    "化学_1:020",
+    "化学_1:022"
   ],
   "remaining": [
     "化学_1:021",
-    "化学_1:022",
     "化学_1:023"
   ],
   "findings": [],
@@ -46,10 +46,19 @@
     "assets/restored/化学_1/019-p062-ocr-01.svg",
     "assets/restored/化学_1/019-p063-ocr-02.svg",
     "assets/restored/化学_1/020-p064-ocr-03.svg",
+    "assets/restored/化学_1/021-plaster-mold.png",
+    "assets/restored/化学_1/022-dry-ice-industry.png",
+    "assets/restored/化学_1/023-cinema.png",
+    "assets/restored/化学_1/023-cooling-system.png",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B062-footers.svg",
+    "review/evidence/pilot/C6-B062-化学_1-021-byline.png",
+    "review/evidence/pilot/C6-B062-化学_1-021-heading.png",
     "review/records/article-C6-B062-化学_1-019-3f2a22b434.json",
     "review/records/article-C6-B062-化学_1-020-03c16e0c3f.json",
+    "review/records/article-C6-B062-化学_1-021-followup.json",
+    "review/records/article-C6-B062-化学_1-022-41c932deab.json",
+    "review/records/article-C6-B062-化学_1-023-followup.json",
     "review/records/mapping-C6-B062.json",
     "review/whole-pages/化学_1-0063.json",
     "review/whole-pages/化学_1-0064.json",
@@ -62,24 +71,31 @@
     "review/whole-pages/化学_1-0071.json",
     "source/articles/化学_1/019.json",
     "source/articles/化学_1/020.json",
+    "source/articles/化学_1/021.json",
+    "source/articles/化学_1/022.json",
+    "source/articles/化学_1/023.json",
     "source/context/illus.json"
   ],
-  "next_action": "Resume C6-B063.",
+  "next_action": "Continue the earlier-batch queue at C6-B063, 化学_1:024 and 027, with 021 and 023 on their documented editorial holds.",
   "sealed_articles": {
     "化学_1:019": "article-C6-B062-化学_1-019-3f2a22b434",
-    "化学_1:020": "article-C6-B062-化学_1-020-03c16e0c3f"
+    "化学_1:020": "article-C6-B062-化学_1-020-03c16e0c3f",
+    "化学_1:022": "article-C6-B062-化学_1-022-41c932deab"
   },
   "record_ids": [
     "mapping-C6-B062",
     "article-C6-B062-化学_1-019-3f2a22b434",
-    "article-C6-B062-化学_1-020-03c16e0c3f"
+    "article-C6-B062-化学_1-020-03c16e0c3f",
+    "article-C6-B062-化学_1-021-followup",
+    "article-C6-B062-化学_1-022-41c932deab",
+    "article-C6-B062-化学_1-023-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_1:019": "f3acf9331898df291e3f0dfc42055c3aa913b09b94ff9e653ac077cd95f776e8",
     "化学_1:020": "4b793ee8c848ae60efbf1a21cad6c4dcbb7f0eca4c21e629878bb0da644779dc",
-    "化学_1:021": "3b08b5c48f77f22213c54ed92c3da6c9433b7bbd991b94b28eea0b0f47174a95",
-    "化学_1:022": "6e775575d44d60e5d8768a3612325fcbdba270707a904190e6f3175dc29b34cc",
-    "化学_1:023": "9ce57e616bfe7f9eb20f1c039aad0f75fb695669f5e9a96aaeed4b1611e11500"
+    "化学_1:021": "0db824c2ec466db2bd6c35c83cd68fec0740f40f2ac3002f77ebe904bba83e4f",
+    "化学_1:022": "05b8efd50b10bbad0aacc0dd3e50e54b1577271389d323fc054aab418bd14503",
+    "化学_1:023": "8785d94176fc7763c7fda2753e4dd6e89a6ea6af6ebeb91fd2c40b7df71e3927"
   },
   "reviewed_pdf_pages": [
     62,
@@ -94,10 +110,13 @@
     71
   ],
   "finished_at": "2026-12-16T05:54:15.014459+00:00",
-  "updated_at": "2026-12-16T05:54:15.014459+00:00",
+  "updated_at": "2026-12-17T05:35:19.119136+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "021–023: historical laboratory and indoor-use methods left unchanged and unsealed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed 021 at PDF 65–67, corrected ordinary hydrate terminology, and restored the plaster mold illustration. Historical chemical handling in p006 and adjacent advice remain on editorial hold.",
+    "Follow-up fully verified 022 (PDF 67–69), corrected the title, byline and prose, and restored the margin illustration.",
+    "Follow-up corrected 023 byline and benign refrigeration prose, and restored both original illustrations. The historical indoor ozone passage remains on editorial hold."
   ]
 }

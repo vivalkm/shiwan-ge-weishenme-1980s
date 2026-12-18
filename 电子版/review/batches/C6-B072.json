@@ -51,9 +51,19 @@
     "assets/restored/化学_1/072-p160-ocr-11.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B072-footers.svg",
+    "review/evidence/pilot/C6-B072-化学_1-069-p0154-154-heading.png",
+    "review/evidence/pilot/C6-B072-化学_1-069-p0154-154-opening.png",
+    "review/evidence/pilot/C6-B072-化学_1-069-p0155-155-credit.png",
+    "review/evidence/pilot/C6-B072-化学_1-069-p0155-155-heading.png",
+    "review/evidence/pilot/C6-B072-化学_1-073-p0161-161-heading.png",
+    "review/evidence/pilot/C6-B072-化学_1-073-p0161-161-opening.png",
+    "review/evidence/pilot/C6-B072-化学_1-073-p0163-163-credit.png",
+    "review/evidence/pilot/C6-B072-化学_1-073-p0163-163-heading.png",
+    "review/records/article-C6-B072-化学_1-069-followup.json",
     "review/records/article-C6-B072-化学_1-070-cbc3140980.json",
     "review/records/article-C6-B072-化学_1-071-9716974ef3.json",
     "review/records/article-C6-B072-化学_1-072-95d6fd096e.json",
+    "review/records/article-C6-B072-化学_1-073-followup.json",
     "review/records/mapping-C6-B072.json",
     "review/whole-pages/化学_1-0154.json",
     "review/whole-pages/化学_1-0155.json",
@@ -65,9 +75,11 @@
     "review/whole-pages/化学_1-0161.json",
     "review/whole-pages/化学_1-0162.json",
     "review/whole-pages/化学_1-0163.json",
+    "source/articles/化学_1/069.json",
     "source/articles/化学_1/070.json",
     "source/articles/化学_1/071.json",
     "source/articles/化学_1/072.json",
+    "source/articles/化学_1/073.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B073.",
@@ -80,14 +92,16 @@
     "mapping-C6-B072",
     "article-C6-B072-化学_1-070-cbc3140980",
     "article-C6-B072-化学_1-071-9716974ef3",
-    "article-C6-B072-化学_1-072-95d6fd096e"
+    "article-C6-B072-化学_1-072-95d6fd096e",
+    "article-C6-B072-化学_1-069-followup",
+    "article-C6-B072-化学_1-073-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:069": "a186d4a26bee7c4c09f8cd9881cc98418f2360658ac19acdc1e34fa904ac7d19",
+    "化学_1:069": "af1a10354349baf84d1ce7fec03e754c3801bce64a1e4bd9f6db538094de6054",
     "化学_1:070": "ae48091095769cde5ca4db8f73683217fb1f018ea24e3c7f1afdd881d96a150f",
     "化学_1:071": "021a7e1d866765b38c4c3ef850b92d0aa6491c0b5fae09799ab9b02a04594eb3",
     "化学_1:072": "4eacd349966d6521583c0ab361c903d9231488c471be202a6807975bc98a90b9",
-    "化学_1:073": "3f4e429e4cec9ed92a83a1530373b90699e523d3d4ae291b8026f6ff33a3c7ab"
+    "化学_1:073": "ad1825e50e50b9b3cf1ef51bd43d2a3ed85356b91cdec4f7523cea743b496ddb"
   },
   "reviewed_pdf_pages": [
     154,
@@ -102,10 +116,12 @@
     163
   ],
   "finished_at": "2026-12-16T06:01:50.095437+00:00",
-  "updated_at": "2026-12-16T06:01:50.095437+00:00",
+  "updated_at": "2026-12-17T05:42:53.575538+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "069 legacy pyrotechnic material and 073 historical weapon-coating context were not retranscribed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "069, PDF 154–155. Heading, benign opening on press photography, closing 叶永烈 credit and next heading match the scan after the author correction. The body includes historical pyrotechnics and weapons-related examples that require editorial review.",
+    "073, PDF 161–163. Heading, opening excavation reference, closing 刘有常 credit and next heading were compared. Historical weapon surface treatments require editorial review."
   ]
 }

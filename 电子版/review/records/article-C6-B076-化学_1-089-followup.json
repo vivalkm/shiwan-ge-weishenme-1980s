@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B076-化学_1-089-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:089",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "a6aff32628768991aa430bfb686390d17de678b26e511040a0b87926b34c6be2",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:38.596280+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    192,
+    193,
+    194
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "180",
+      "after": "179",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "煤气灯有个奇妙的纱罩：刚买来时，它是个柔软而且闪耀着蚕丝般光彩的苧麻袋子。但是，点过一次以后，就变成一个硬梆梆白色网状架子，手指一碰就会破碎。然而它却不会烧坏。",
+      "after": "煤气灯有个奇妙的纱罩：刚买来时，它是个柔软而且闪耀着蚕丝般光彩的苧麻袋子。但是，点过一次以后，就变成一个硬梆梆的白色网状的架子，手指一碰就会破碎。然而，它却不会烧坏。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 192–193 / p004 and the corresponding progression graphic give a historical radioactive mantle treatment. This remains archived pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-089-heading.png",
+      "sha256": "4ebdb19d314e96a1be2fc92d3dfdca225428397da47fa40f7ef2571231a0aead",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-089-byline.png",
+      "sha256": "07db6f5c8e98bebe7312028d4e6c758be425778c6e92d53a1cf258b666862b0f",
+      "pdf_pages": [
+        193
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-089-next-heading.png",
+      "sha256": "d3a51f9fb9bd340d1e9985ab0ab797d0980a8ec10620fbf79f676e2262e6b75b",
+      "pdf_pages": [
+        194
+      ]
+    }
+  ],
+  "evidence": []
+}

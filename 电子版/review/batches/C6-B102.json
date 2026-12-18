@@ -55,7 +55,14 @@
     "assets/restored/化学_2/121-p179-ocr-11.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B102-footers.svg",
+    "review/evidence/pilot/C6-B102-化学_2-082-p0173-heading.png",
+    "review/evidence/pilot/C6-B102-化学_2-082-p0175-byline.png",
+    "review/evidence/pilot/C6-B102-化学_2-082-p0176-next-heading.png",
+    "review/evidence/pilot/C6-B102-化学_2-083-p0176-heading.png",
+    "review/evidence/pilot/C6-B102-化学_2-083-p0177-byline.png",
     "review/records/article-C6-B102-化学_2-081-fff8ecb2f8.json",
+    "review/records/article-C6-B102-化学_2-082-followup.json",
+    "review/records/article-C6-B102-化学_2-083-followup.json",
     "review/records/article-C6-B102-化学_2-084-8823f29488.json",
     "review/records/article-C6-B102-化学_2-085-d923693de7.json",
     "review/records/article-C6-B102-化学_2-121-d3e2ac2215.json",
@@ -71,6 +78,7 @@
     "review/whole-pages/化学_2-0180.json",
     "review/whole-pages/化学_2-0181.json",
     "source/articles/化学_2/081.json",
+    "source/articles/化学_2/082.json",
     "source/articles/化学_2/083.json",
     "source/articles/化学_2/084.json",
     "source/articles/化学_2/085.json",
@@ -90,12 +98,14 @@
     "article-C6-B102-化学_2-081-fff8ecb2f8",
     "article-C6-B102-化学_2-121-d3e2ac2215",
     "article-C6-B102-化学_2-084-8823f29488",
-    "article-C6-B102-化学_2-085-d923693de7"
+    "article-C6-B102-化学_2-085-d923693de7",
+    "article-C6-B102-化学_2-082-followup",
+    "article-C6-B102-化学_2-083-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:081": "e6460364fc6210abdecc7cd7528ff6ceba40f0da49ecb9777183fce8ce7898c6",
-    "化学_2:082": "81a511594def3ed654c3391703898cc4eeab3f0d9ea29ae29e89f7cd7fb1ffe4",
-    "化学_2:083": "a5c01e76035ac73fddc496ade5a78feee328296c5278497e674d3e96f5902863",
+    "化学_2:082": "7201a824a3ad622df6a9e3485f60dda4415178bb5aebea6cc1fd20a511c20c13",
+    "化学_2:083": "3e9b79619f8ff27b51c655d31e6126f6f78ae9c0985d59ba4d0b7b9ec874ef8e",
     "化学_2:121": "3cfe1988205faa7a2c1d1f6a5b5ad72109be9ad0c9c2d3d41dcdc2906c229f1a",
     "化学_2:084": "746d20267bea1338d5e0445144d2c77507d6daebfd39cdfaf56ab339d338b026",
     "化学_2:085": "a024e07936d6947d3810b913f90f2b0c538dc579be2f50c6bf557311f6647477"
@@ -114,11 +124,13 @@
     181
   ],
   "finished_at": "2026-12-16T06:33:19.882604+00:00",
-  "updated_at": "2026-12-16T06:33:19.882604+00:00",
+  "updated_at": "2026-12-17T19:06:21.863834+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "The separate maltose heading and byline were restored under a new stable ID; the original saccharin text remains unverified.",
     "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
-    "Restored the distinct maltose article as ID 121 after legacy ID 083, and preserved the remaining original saccharin blocks without new verification."
+    "Restored the distinct maltose article as ID 121 after legacy ID 083, and preserved the remaining original saccharin blocks without new verification.",
+    "Follow-up confirmed the heading, 刘有常 byline and article bounds on PDF 173–175. The historical chemical preparation, health advice and end-use discussion remain on editorial hold.",
+    "Follow-up confirmed the heading, 叶永烈 byline and article bounds on PDF 176–177. The original industrial process diagram and historical dietary claims remain on editorial hold. PDF 177 continues with separately tracked article 121."
   ]
 }

@@ -45,6 +45,12 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/109-beryllium-alloy.png",
+    "assets/restored/化学_1/109-beryllium-element.png",
+    "assets/restored/化学_1/109-beryllium-heat.png",
+    "assets/restored/化学_1/109-beryllium-weight.png",
+    "assets/restored/化学_1/110-gem-bearings.png",
+    "assets/restored/化学_1/110-gem-examples.png",
     "assets/restored/化学_1/111-p236-ocr-01.svg",
     "assets/restored/化学_1/111-p237-ocr-02.svg",
     "assets/restored/化学_1/112-p238-ocr-03.svg",
@@ -54,6 +60,8 @@
     "assets/restored/化学_1/113-p241-ocr-07.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B080-footers.svg",
+    "review/records/article-C6-B080-化学_1-109-followup.json",
+    "review/records/article-C6-B080-化学_1-110-followup.json",
     "review/records/article-C6-B080-化学_1-111-7a6332a378.json",
     "review/records/article-C6-B080-化学_1-112-c9e9138ac1.json",
     "review/records/article-C6-B080-化学_1-113-6a899805bc.json",
@@ -68,6 +76,8 @@
     "review/whole-pages/化学_1-0240.json",
     "review/whole-pages/化学_1-0241.json",
     "review/whole-pages/化学_1-0242.json",
+    "source/articles/化学_1/109.json",
+    "source/articles/化学_1/110.json",
     "source/articles/化学_1/111.json",
     "source/articles/化学_1/112.json",
     "source/articles/化学_1/113.json",
@@ -83,11 +93,13 @@
     "mapping-C6-B080",
     "article-C6-B080-化学_1-111-7a6332a378",
     "article-C6-B080-化学_1-112-c9e9138ac1",
-    "article-C6-B080-化学_1-113-6a899805bc"
+    "article-C6-B080-化学_1-113-6a899805bc",
+    "article-C6-B080-化学_1-109-followup",
+    "article-C6-B080-化学_1-110-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:109": "985ad3111a3bc17eb75d1384e0495b45446aefe49a7924ca55da3edec997857c",
-    "化学_1:110": "e52efed5dac962943eaae01a359278b70c5b5d448fdeb688534d2d3115e38c6d",
+    "化学_1:109": "497a8031a3b8675e352cd969165706502f75a920a08eedd2a9f20bf1139d6f9d",
+    "化学_1:110": "4c551af4006436da98a794819d133298e0006f8f12d48e3b2f667f8f27196471",
     "化学_1:111": "73faa7754cbf174f6372a9158720af19c3a57f36e8bbf13a1591256608adcd17",
     "化学_1:112": "bebfbd1c4ea1ebb6c6ba231b7c04634e2365ed84f9053295a477abb2ea01314a",
     "化学_1:113": "992c06f3c9adea52cb7f059a0941d62c31f44217b9d58a8b947b7140917e92da"
@@ -107,10 +119,12 @@
     242
   ],
   "finished_at": "2026-12-16T06:10:58.340066+00:00",
-  "updated_at": "2026-12-16T06:10:58.340066+00:00",
+  "updated_at": "2026-12-17T05:43:53.519502+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "109 and 110: legacy hazardous exposure/corrosive processes not reconstructed. PDF 236 starts 111 only; held 110 still has the additional legacy association.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "109: completed a partial scan follow-up. Historical beryllium exposure claims and specialized reactor material in p004–005 remain on editorial hold.",
+    "110: completed a partial scan follow-up. The historic hot-acid and irradiation treatment prose in the middle paragraphs remains on editorial hold."
   ]
 }

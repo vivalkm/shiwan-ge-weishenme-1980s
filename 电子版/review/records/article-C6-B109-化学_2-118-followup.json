@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B109-化学_2-118-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:118",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "0c5081d77e7bafa230c0a0ff48df0b58b456d096f9c2d18f6c9b27f4380d8fdc",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:48.016114+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected prose directly against the scanned edition.",
+  "pdf_pages": [
+    241,
+    242
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "230",
+      "after": "229",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "皂角苷溶解在水里以后，会形成肥皂水一样的胶体溶液。一搅动，就产生许多泡沫。芋艿洗下来的水便是这种溶液，上面总是漂着白花花泡沫。",
+      "after": "皂角苷溶解在水里以后，会形成肥皂水一样的胶体溶液。一搅动，就产生许多泡沫。芋艿洗下来的水便是这种溶液，上面总是漂着白花花的泡沫。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "芋艿不仅可作菜，而且可作主食，它含有10～25%的淀粉与2.5%的蛋白质，营养很好。我国很早便开始种植芋艿。芋艿古名叫“蹲鸱【chi”，因为它外貌很象蹲着照鸟。杭州的白梗芋、广州的早芋、宜山的槟榔芋、金华切芋，都是芋艿的名种。",
+      "after": "芋艿不仅可作菜，而且可作主食，它含有10～25%的淀粉与2.5%的蛋白质，营养很好。我国很早便开始种植芋艿。芋艿古名叫“蹲鸱”，因为它外貌很象蹲着的鸱鸟。杭州的白梗芋、广州的早芋、宜山的槟榔芋、金华切芋，都是芋艿的名种。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-washing-taro",
+      "before": "",
+      "after": "assets/restored/化学_2/118-washing-taro.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The assertions about eating affected fish in p003–005 and direct-heat relief advice in p006 remain on editorial hold, along with the direct-heat drawing."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Verified heading and opening after article 117."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Verified the closing 叶永烈 byline, benign food-handling illustration, and isolation of antiquated use and relief advice. Article 119 begins on PDF 243."
+    }
+  ]
+}

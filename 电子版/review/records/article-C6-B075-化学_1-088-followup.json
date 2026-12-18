@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B075-化学_1-088-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:088",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ce4aa22285b1312bdb8ed0eaddbab62669d7547f77b12c76cc43b2ac021627db",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:38.251211+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    190,
+    191,
+    192
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "钢是瑞典化学家莫山吉尔在1839年发现。纯净镧是银白色飽，比锡稍硬，可以打成铺箱，拉成镧丝。在空气巾，它会很快地被氧化，而蒙上一层浅蓝色的外衣-—氧化膜。铈是德国化学家克拉普罗特、瑞典化学家柏齐力阿斯在1803年分别发现。纯净的铈很象锡，穿着朴素从色的外衣，而且与锡一样柔软。",
+      "after": "镧是瑞典化学家莫山吉尔在1839年发现的。纯净的镧是银白色的，比锡稍硬，可以打成镧箔，拉成镧丝。在空气中，它会很快地被氧化，而蒙上一层浅蓝色的外衣——氧化膜。铈是德国化学家克拉普罗特、瑞典化学家柏齐力阿斯在1803年分别发现的。纯净的铈很象锡，穿着朴素的、灰色的外衣，而且与锡一样柔软。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "抽烟的人，往往掏出个打火机来用手指一按，“嚓”的一声，迸出几个火花，里头一个“小灯”立即点燃了。",
+      "after": "抽烟的人，往往掏出个打火机来，用手指一按，“嚓”的一声，迸出几个火花，里头的一个“小灯”立即点燃了。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 190–191 / p003–p006 and the ignition illustrations contain historical ignition and weapon-application material. Those passages and diagrams remain archived and unverified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-p0190-heading.png",
+      "sha256": "6be30b0728ca7664c71a31284d0112c21558fd4f5f047968c0461750d16d5851",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-byline.png",
+      "sha256": "a4683c86827e43b25a558fbbd8928f129084e6c3c4ab96d948e789e609049d64",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-p0192-heading.png",
+      "sha256": "4ebdb19d314e96a1be2fc92d3dfdca225428397da47fa40f7ef2571231a0aead",
+      "pdf_pages": [
+        192
+      ]
+    }
+  ],
+  "evidence": []
+}

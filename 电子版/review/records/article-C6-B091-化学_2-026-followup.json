@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B091-化学_2-026-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:026",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "5381fa1850c7ef12d2ddb8891845bded73a43cecee4e70c0a891f979b02a8eee",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:58.248137+00:00",
+  "method": "Confirmed the printed heading and 陈尔春 credit, with the article occupying PDF 67–70. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶树滋",
+      "after": "陈尔春",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical adhesive preparation and heated corrosive protocol remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B091-化学_2-026-p0067-heading.png",
+      "sha256": "c806f4e5c90cddba92d2599f85ad09c09768a8fc9444897531b52e39bedd82d3",
+      "pdf_pages": [
+        67
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B091-化学_2-026-p0070-credit.png",
+      "sha256": "a46f8ee37e3c1fc448cfe22f64b734002babe2c12af8df0940c12d8f5b43b1e8",
+      "pdf_pages": [
+        70
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B091-化学_2-026-p0070-heading.png",
+      "sha256": "c0de088cbe4fcc7e39622183b889f6178eabca979256f886035a5b269b19758b",
+      "pdf_pages": [
+        70
+      ]
+    }
+  ],
+  "evidence": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B158-天文_1-120-1b0711d1f1",
+  "kind": "article_transcription",
+  "article_id": "天文_1:120",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "1b0711d1f1c560a9e71dabcf3549eb9129ede8fc48c5bade5ec49580ffd7c0b6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:22:26.686379+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    284,
+    285,
+    286
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "273",
+      "after": "272",
+      "why": "The following PDF page starts the next question."
+    },
+    {
+      "target": "p002",
+      "before": "地球一方面绕太阳公转，同时又绕着地轴在自转。如果地轴与公转的轨道平面成垂直的话，则太阳光直射地球的位置永远象下页图中那样，那么地球上各地昼夜的长短都是一样的了。实际上地轴与公转的轨道平面不是垂直的，而是始终保持着66°33的倾斜角，因此当地球在轨道上运动时，由于与太阳的相对位置发生变化，使阳光直射点在地球表面上的位置也不同。一年中太阳直射点变动于南北纬23°27'之间（即南北回归线之间）。当阳光直射点在南回归线，北半球受到阳光是斜照的，照到太阳光的时间短，而照不到太阳光的时间长，因此日短夜长。我们知道，太阳的直射和斜射正是影响地球上天气冷暖的原因，所以当北半球受到阳光斜照时，就是处在冬季。",
+      "after": "地球一方面绕太阳公转，同时又绕着地轴在自转。如果地轴与公转的轨道平面成垂直的话，则太阳光直射地球的位置永远象下页图中那样，那么地球上各地昼夜的长短都是一样的了。实际上地轴与公转的轨道平面不是垂直的，而是始终保持着66°33'的倾斜角，因此当地球在轨道上运动时，由于与太阳的相对位置发生变化，使阳光直射点在地球表面上的位置也不同。一年中太阳直射点变动于南北纬23°27'之间（即南北回归线之间）。当阳光直射点在南回归线，北半球受到阳光是斜照的，照到太阳光的时间短，而照不到太阳光的时间长，因此日短夜长。我们知道，太阳的直射和斜射正是影响地球上天气冷暖的原因，所以当北半球受到阳光斜照时，就是处在冬季。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p271_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-solstices",
+      "before": "",
+      "after": "assets/restored/天文_1/120-solstices.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-equinox",
+      "before": "",
+      "after": "assets/restored/天文_1/120-equinox.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "Full PDF page 284, printed 270, including the part of article 120 and its figures."
+    },
+    {
+      "pdf_page": 285,
+      "view": "full_page",
+      "note": "Full PDF page 285, printed 271, including the part of article 120 and its figures."
+    },
+    {
+      "pdf_page": 286,
+      "view": "full_page",
+      "note": "Full PDF page 286, printed 272, including the part of article 120 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -50,6 +50,14 @@
     "assets/restored/化学_1/078-p171-ocr-15.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B073-footers.svg",
+    "review/evidence/pilot/C6-B073-化学_1-074-p0163-163-heading.png",
+    "review/evidence/pilot/C6-B073-化学_1-074-p0163-163-opening.png",
+    "review/evidence/pilot/C6-B073-化学_1-074-p0164-164-credit3.png",
+    "review/evidence/pilot/C6-B073-化学_1-075-p0165-165-heading.png",
+    "review/evidence/pilot/C6-B073-化学_1-075-p0167-167-credit.png",
+    "review/evidence/pilot/C6-B073-化学_1-075-p0167-167-heading.png",
+    "review/records/article-C6-B073-化学_1-074-followup.json",
+    "review/records/article-C6-B073-化学_1-075-followup.json",
     "review/records/article-C6-B073-化学_1-076-61f6c0be1d.json",
     "review/records/article-C6-B073-化学_1-077-c02f08ccfd.json",
     "review/records/article-C6-B073-化学_1-078-a45287b279.json",
@@ -64,6 +72,8 @@
     "review/whole-pages/化学_1-0171.json",
     "review/whole-pages/化学_1-0172.json",
     "review/whole-pages/化学_1-0173.json",
+    "source/articles/化学_1/074.json",
+    "source/articles/化学_1/075.json",
     "source/articles/化学_1/076.json",
     "source/articles/化学_1/077.json",
     "source/articles/化学_1/078.json",
@@ -79,11 +89,13 @@
     "mapping-C6-B073",
     "article-C6-B073-化学_1-076-61f6c0be1d",
     "article-C6-B073-化学_1-077-c02f08ccfd",
-    "article-C6-B073-化学_1-078-a45287b279"
+    "article-C6-B073-化学_1-078-a45287b279",
+    "article-C6-B073-化学_1-074-followup",
+    "article-C6-B073-化学_1-075-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:074": "5f8849375ee2aaf84dd961e4f44c5bee912b40c87f2d1305df0986d61257f2f3",
-    "化学_1:075": "455bf34ebdf7d407cebe6365c6a6f06839b5fd827054b273cfc8cf5c31a5a075",
+    "化学_1:074": "b6201025269c6636e07dc2b23acdaa5dd643dd41ce0611755d340296ee3abf49",
+    "化学_1:075": "cbc3a1e61108ab2f2ddee34fc5e1f2f750408813bafa2d557eff64371a42b25d",
     "化学_1:076": "75b2075f78d5fa9eeb95f5e628f7b7199f4aa46034fd187b7c018e3d0916d46b",
     "化学_1:077": "dda446aab44c9d79fc2ed5b3f970b177a500b752979cd736947e4ab6402e9513",
     "化学_1:078": "0217319fb1f17373911b837c660c0f3a57b790fc626c3845f0209e01cd61a57b"
@@ -102,10 +114,12 @@
     173
   ],
   "finished_at": "2026-12-16T06:01:50.095437+00:00",
-  "updated_at": "2026-12-16T06:01:50.095437+00:00",
+  "updated_at": "2026-12-17T05:42:56.071021+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "074–075: hazardous legacy material and handling procedures remain unchanged. PDF 165 has no 074 on the scan but the held legacy extent is conserved.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "074, PDF 163–164. Heading, shot-put opening, closing 叶永烈 credit and the next heading establish the article range. The final source paragraph is fragmentary and historical lead handling material remains unverified.",
+    "075, PDF 165–167. Heading, closing 叶永烈 credit and next heading were compared. The closing printed credit was embedded in the final paragraph. Historical zinc and alloy procedure passages still require editorial review."
   ]
 }

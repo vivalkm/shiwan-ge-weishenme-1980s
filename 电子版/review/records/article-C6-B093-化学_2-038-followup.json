@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B093-化学_2-038-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:038",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "9675e7c75dc4ded8cae347fe2d48b7a6e66ae45b887f6e21bdd82a6b2cd06587",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:29.665024+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "83",
+      "after": "82",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在电话、电铃里，有漆包线绕成线圈。电机转子、定子，也是用漆包线绕成的。漆包线为什么能够绝缘？",
+      "after": "在电话、电铃里，有漆包线绕成的线圈。电机的转子、定子，也是用漆包线绕成的。漆包线为什么能够绝缘？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "电气绝缘漆的原料与一般油漆大致相同。里面含有油料、树脂、颜料、填料和溶剂等等。为了达到电气绝缘的要求，电气绝缘漆的膜层结构不同于一般油漆。它的电阻系数大、介电强度高，耐热、导热性能好，并且有坚固的机械性能和良好的抗潮性。正因为漆包线电阻系数大，所以它的绝缘性能很好。",
+      "after": "电气绝缘漆的原料与一般油漆大致相同。里面含有油料、树脂、颜料、填料和溶剂等等。为了达到电气绝缘的要求，电气绝缘漆的膜层结构不同于一般油漆，它的电阻系数大、介电强度高，耐热、导热性能好，并且有坚固的机械性能和良好的抗潮性。正因为漆包线电阻系数大，所以它的绝缘性能很好。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "电气绝缘漆的品种很多，根据用途可分为浸渍绝缘漆、覆盖绝缘漆、粘合绝缘漆和适合特殊需要的特种绝缘漆。浸渍绝缘漆，是把需要涂漆的电机和电绕组（即各种线圈组合）浸渍后，使绕组内部的孔隙填平，排除了内部的潮气和空气，从而提高了器材的导热性、耐热性、防潮性和隔电强度。",
+      "after": "电气绝缘漆的品种很多，根据用途可分为浸渍绝缘漆、覆盖绝缘漆、粘合绝缘漆和适合特殊需要的特种绝缘漆。浸渍绝缘漆，是把需要涂漆的电机和电器的绕组（即各种线圈的组合）浸渍后，使绕组内部的孔隙填平，排除了内部的潮气和空气，从而提高了器材的导热性、耐热性、防潮性和隔电强度。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "覆盖绝缘漆，是用来涂刷已经浸渍的电和电机的绕组，以及各种绝缘零件的外壳、表面，以进一步提高绝缘性能，防止灰尘和脏物粘附。",
+      "after": "覆盖绝缘漆，是用来涂刷已经浸渍的电器和电机的绕组，以及各种绝缘零件的外壳、表面，以进一步提高绝缘性能，防止灰尘和脏物粘附。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-enamelled-wire",
+      "before": "",
+      "after": "assets/restored/化学_2/038-enamelled-wire.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The poison-containing historic anti-mould coating recommendations in p007 remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Verified heading, benign technical explanation, and the enamelled-wire illustration."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Verified concluding 祝沛然 credit. Article 039 starts on PDF 96."
+    }
+  ]
+}

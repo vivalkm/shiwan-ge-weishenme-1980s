@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B081-化学_1-114-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:114",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "27b1d13a3a7cf87bb7020aaaee738e76b6ab63d4cd65cd7eee73961e551e54da",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:43:55.831339+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    242,
+    243,
+    244
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "据说，在中世纪有个法兰克王国，常常受到强邻——拉西德玉国的欺侮。一天，拉西德酋长派了两个代表到法兰克王国去，要法兰克王国的查理曼大帝交出一大片城市。",
+      "after": "据说，在中世纪有个法兰克王国，常常受到强邻——拉西德王国的欺侮。一天，拉西德酋长派了两个代表到法兰克王国去，要法兰克王国的查理曼大帝交出一大片城市。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "查理曼大帝叫侍从们把菜盆拿走，把那块肚桌布往火里一扔。烧了一会儿，侍从们从火里又把那块桌布拿出来了，说也奇怪，那块桌布不仅没烧坏，而且变得既洁白又干净了。",
+      "after": "查理曼大帝叫侍从们把菜盆拿走，把那块脏桌布往火里一扔。烧了一会儿，侍从们从火里又把那块桌布拿出来了，说也奇怪，那块桌布不仅没烧坏，而且变得既洁白又干净了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "拉西德的代表们见了吓了一跳，以为查理曼大帝有什么魔法。在谈判时，他们哪里还敢要地、要城市，只是曙喏连声，签订了互不侵犯条约，跑回去了。",
+      "after": "拉西德的代表们见了吓了一跳，以为查理曼大帝有什么魔法。在谈判时，他们哪里还敢要地、要城市，只是喏喏连声，签订了互不侵犯条约，跑回去了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "石棉，长得与棉花一样，不过纤维更粗些、短些，没有棉花那么结实。按照化学成分来说，石棉与棉花大不相同，石棉是矿石—一镁铁、钙的硅酸盐。",
+      "after": "石棉，长得与棉花一样，不过纤维更粗些、短些，没有棉花那么结实。按照化学成分来说，石棉与棉花大不相同，石棉是矿石——镁、铁、钙的硅酸盐。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-mineral-photo",
+      "before": "",
+      "after": "assets/restored/化学_1/114-mineral-photo.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historic asbestos handling and end-use claims in p007–012 and associated application figures remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Confirmed start and the story prose after article 113."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Checked middle section and isolated dated occupational and building uses."
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Verified the closing 叶永烈 byline and the following article heading."
+    }
+  ]
+}

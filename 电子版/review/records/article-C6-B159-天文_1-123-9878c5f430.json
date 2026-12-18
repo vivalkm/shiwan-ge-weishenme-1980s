@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B159-天文_1-123-9878c5f430",
+  "kind": "article_transcription",
+  "article_id": "天文_1:123",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9878c5f430756a9eef6d227a7dd412d1aa4672c1bf16cab00456b347ae0ae41f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:22:40.905603+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    290,
+    291,
+    292
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "天却比24小时短？",
+      "after": "当船西行时，为什么一天比24小时长；东行时，一天却比24小时短？",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p004",
+      "before": "“要知道，今天是9号！”水手们斩钉截铁地对居民们“不，今天是10号！”居民们同样一口咬定。",
+      "after": "“要知道，今天是9号！”水手们斩钉截铁地对居民们说。“不，今天是10号！”居民们同样一口咬定。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "在当时，他们谁也不知道这奇怪一天，是什么时候从他们的身边溜走的。直到后来，人们才把原因找到：原来这是因为他们的船，是朝西绕地球航行的！",
+      "after": "在当时，他们谁也不知道这奇怪的一天，是什么时候从他们的身边溜走的。直到后来，人们才把原因找到：原来，这是因为他们的船，是朝西绕地球航行的！",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p012",
+      "before": "水手们所乘坐的船，比起现代的远洋巨轮、喷气式飞机来，就要慢多了。当这些远洋巨轮、喷气式飞机向西航行时，每天不再是延长2分钟，而是几十分钟，甚至几小时了因为它们追太阳的本领更大。这样，人们不能不在计算航期时，把这些悄悄溜掉或者增加的时间算进去。如果谁忘记了话，那么，轮船将不按“规定时间”泊岸，飞机将不按“规定时间”降落。",
+      "after": "水手们所乘坐的船，比起现代的远洋巨轮、喷气式飞机来，就要慢多了。当这些远洋巨轮、喷气式飞机向西航行时，每天不再是延长2分钟，而是几十分钟，甚至几小时了，因为它们追太阳的本领更大。这样，人们不能不在计算航期时，把这些悄悄溜掉或者增加的时间算进去。如果谁忘记了的话，那么，轮船将不按“规定时间”泊岸，飞机将不按“规定时间”降落。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "“要知道，今天是9号！”水手们斩钉截铁地对居民们说。“不，今天是10号！”居民们同样一口咬定。",
+      "after": "“要知道，今天是9号！”水手们斩钉截铁地对居民们说。\n\n“不，今天是10号！”居民们同样一口咬定。",
+      "why": "Scan has a paragraph break."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p277_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-voyage-west",
+      "before": "",
+      "after": "assets/restored/天文_1/123-voyage-west.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 290,
+      "view": "full_page",
+      "note": "Full PDF page 290, printed 276, including the part of article 123 and its figures."
+    },
+    {
+      "pdf_page": 291,
+      "view": "full_page",
+      "note": "Full PDF page 291, printed 277, including the part of article 123 and its figures."
+    },
+    {
+      "pdf_page": 292,
+      "view": "full_page",
+      "note": "Full PDF page 292, printed 278, including the part of article 123 and its figures."
+    }
+  ],
+  "images": []
+}

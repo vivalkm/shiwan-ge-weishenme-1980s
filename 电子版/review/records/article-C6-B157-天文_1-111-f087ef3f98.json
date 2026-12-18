@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B157-天文_1-111-f087ef3f98",
+  "kind": "article_transcription",
+  "article_id": "天文_1:111",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "f087ef3f9873c293d608f4c31bb7e1ad23aef339abc1607a1bc4d7c11a2b6788",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:21:37.695024+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    261,
+    262
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么天空中有时会出现十分明亮星星？",
+      "after": "为什么天空中有时会出现十分明亮的星星？",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "249",
+      "after": "248",
+      "why": "The following PDF page starts the next question."
+    },
+    {
+      "target": "p007",
+      "before": "如果宇宙中无论在什么地方爆炸新星和超新星发出的光是一样的，那么，我们就可以从观测到的遥远星系中的新星和超新星爆炸的亮度，来推算这些星系的距离，这对于研究宇宙很有用。",
+      "after": "如果宇宙中无论在什么地方爆炸的新星和超新星发出的光是一样的，那么，我们就可以从观测到的遥远星系中的新星和超新星爆炸的亮度，来推算这些星系的距离，这对于研究宇宙很有用。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "这种星不多，离我们比较远，都比较暗。在没有变亮的时候，一般是看不到的。变亮时光度突然增加到原来光度的几万、几十万甚至几百万倍，才被我们看到，因此叫做“新星”，我国古代叫“客星”。其实，它并不是突然变出来的新东西。还有一种亮度增加得更厉害的恒星，叫“超新星”，它们的实际亮度比太阳还要亮几千万倍到几亿倍。它在一瞬间释放出来的能量相当于几百亿亿亿颗百万吨级氢弹爆炸的能量。1885年在仙女座星云附近发现一颗超新星，在6天里发出光的总量，竟相当于太阳在100万年里面发光的总量。",
+      "after": "这种星不多，离我们比较远，都比较暗。在没有变亮的时候，一般是看不到的。变亮时光度突然增加到原来光度的几万、几十万甚至几百万倍，才被我们看到，因此叫做“新星”，我国古代叫“客星”。其实，它并不是突然变出来的新东西。\n\n还有一种亮度增加得更厉害的恒星，叫“超新星”，它们的实际亮度比太阳还要亮几千万倍到几亿倍。它在一瞬间释放出来的能量相当于几百亿亿亿颗百万吨级氢弹爆炸的能量。1885年在仙女座星云附近发现一颗超新星，在6天里发出光的总量，竟相当于太阳在100万年里面发光的总量。",
+      "why": "Scan has a paragraph break."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p248_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-nova-brightness",
+      "before": "",
+      "after": "assets/restored/天文_1/111-nova-brightness.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Full PDF page 261, printed 247, including the part of article 111 and its figures."
+    },
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "Full PDF page 262, printed 248, including the part of article 111 and its figures."
+    }
+  ],
+  "images": []
+}

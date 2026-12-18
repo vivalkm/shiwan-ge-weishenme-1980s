@@ -50,11 +50,23 @@
     "assets/restored/化学_1/085-p184-ocr-06.svg",
     "assets/restored/化学_1/086-p185-ocr-07.svg",
     "assets/restored/化学_1/086-p185-ocr-08.svg",
+    "assets/restored/化学_1/087-element-cards.png",
+    "assets/restored/化学_1/087-pen-tip.png",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B075-footers.svg",
+    "review/evidence/pilot/C6-B075-化学_1-087-byline.png",
+    "review/evidence/pilot/C6-B075-化学_1-087-heading.png",
+    "review/evidence/pilot/C6-B075-化学_1-087-p0188-heading.png",
+    "review/evidence/pilot/C6-B075-化学_1-087-p0190-heading.png",
+    "review/evidence/pilot/C6-B075-化学_1-088-byline.png",
+    "review/evidence/pilot/C6-B075-化学_1-088-heading.png",
+    "review/evidence/pilot/C6-B075-化学_1-088-p0190-heading.png",
+    "review/evidence/pilot/C6-B075-化学_1-088-p0192-heading.png",
     "review/records/article-C6-B075-化学_1-084-99d4f4066c.json",
     "review/records/article-C6-B075-化学_1-085-ce88b00144.json",
     "review/records/article-C6-B075-化学_1-086-9f41db35b5.json",
+    "review/records/article-C6-B075-化学_1-087-followup.json",
+    "review/records/article-C6-B075-化学_1-088-followup.json",
     "review/records/mapping-C6-B075.json",
     "review/whole-pages/化学_1-0182.json",
     "review/whole-pages/化学_1-0183.json",
@@ -70,6 +82,8 @@
     "source/articles/化学_1/084.json",
     "source/articles/化学_1/085.json",
     "source/articles/化学_1/086.json",
+    "source/articles/化学_1/087.json",
+    "source/articles/化学_1/088.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B076.",
@@ -82,14 +96,16 @@
     "mapping-C6-B075",
     "article-C6-B075-化学_1-084-99d4f4066c",
     "article-C6-B075-化学_1-085-ce88b00144",
-    "article-C6-B075-化学_1-086-9f41db35b5"
+    "article-C6-B075-化学_1-086-9f41db35b5",
+    "article-C6-B075-化学_1-087-followup",
+    "article-C6-B075-化学_1-088-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_1:084": "f648c2d485fecfa0c1230eb896c87c77b1abd17911a8352696b9c3ed0cde2240",
     "化学_1:085": "79ab620bbfaf70ae432a348a1e116c85039f37ee51f2c18dc5b6a4ec4b3c838e",
     "化学_1:086": "e3c73ff1a7f175afcd850651219f86623e5b1ebf88c3d395490fef55316cf5c9",
-    "化学_1:087": "6daf188c72e4371a1358071acffcdca01f0d246f1ebb1525759e5305a03767aa",
-    "化学_1:088": "8c660f6cf8f0e158f2502608445a42dc7ef04551d57e37c0d6f1f294d614e5a5"
+    "化学_1:087": "eb769c7e4dcc32fc29c9046b5c5b77df0a4e999ab957e645262609ff880ef240",
+    "化学_1:088": "8e349e190ff5c0dff8c2113a48061336600c09bd7618c3a8f6ccdb63acb46b66"
   },
   "reviewed_pdf_pages": [
     182,
@@ -105,10 +121,12 @@
     192
   ],
   "finished_at": "2026-12-16T06:04:46.490481+00:00",
-  "updated_at": "2026-12-16T06:04:46.490481+00:00",
+  "updated_at": "2026-12-17T05:41:38.251211+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "087–088: legacy corrosive and ignition examples left unchanged. 086’s verified scan ends PDF 187.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up recovered the printed 叶永烈 credit, restored the opening element cards and clean pen-nib drawing, and corrected safe prose. The historical corrosive paragraph remains on editorial hold.",
+    "Follow-up confirmed the heading and closing credit, compared the historical element descriptions, and corrected the OCR of names and physical descriptions. Ignition and military application material remains on editorial hold."
   ]
 }

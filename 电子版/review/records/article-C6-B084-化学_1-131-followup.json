@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B084-化学_1-131-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:131",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8e260e5d628329c59ef613340573fc6624da650615e7f35b851c28450357ab5e",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:44:24.269499+00:00",
+  "method": "Compared the original heading, closing credit, and adjacent heading or final original folio. Kept the identified historical passage on editorial hold.",
+  "pdf_pages": [
+    275,
+    276,
+    277
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王缉民",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 276–277 / p006–p008: historical toxicity and topical treatment recommendations. Treatment guidance remains unverified."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-131-p0275-heading.png",
+      "sha256": "2215ec3ccd962370e5be09e86c95d30d2f6975a1a1c766ff8385176269533d13",
+      "pdf_pages": [
+        275
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-131-p0277-byline.png",
+      "sha256": "4023d3c114e7ea24dd7832d346a4370da3552ccf8cfeddf9e60fef5b6128c0c1",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-131-p0277-next-heading.png",
+      "sha256": "abf3414514730c3b91bab4b57866f12cbd2af84cf7b933c96a30d435eccd9466",
+      "pdf_pages": [
+        277
+      ]
+    }
+  ],
+  "evidence": []
+}

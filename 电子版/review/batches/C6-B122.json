@@ -43,6 +43,8 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/地学_1/061-basin.png",
+    "assets/restored/地学_1/061-evaporation.png",
     "assets/restored/地学_1/062-p165-ocr-01.svg",
     "assets/restored/地学_1/063-p167-ocr-02.svg",
     "assets/restored/地学_1/063-p168-ocr-03.svg",
@@ -51,6 +53,10 @@
     "assets/restored/地学_1/064-p170-ocr-06.svg",
     "review/coverage/地学_1.json",
     "review/evidence/pilot/C6-B122-footers.svg",
+    "review/evidence/pilot/C6-B122-地学_1-061-byline.png",
+    "review/evidence/pilot/C6-B122-地学_1-061-heading.png",
+    "review/evidence/pilot/C6-B122-地学_1-061-next-heading.png",
+    "review/records/article-C6-B122-地学_1-061-followup.json",
     "review/records/article-C6-B122-地学_1-062-88d8dc9d54.json",
     "review/records/article-C6-B122-地学_1-063-ca9156b950.json",
     "review/records/article-C6-B122-地学_1-064-2961b70b72.json",
@@ -65,6 +71,7 @@
     "review/whole-pages/地学_1-0170.json",
     "review/whole-pages/地学_1-0171.json",
     "review/whole-pages/地学_1-0172.json",
+    "source/articles/地学_1/061.json",
     "source/articles/地学_1/062.json",
     "source/articles/地学_1/063.json",
     "source/articles/地学_1/064.json",
@@ -83,10 +90,11 @@
     "article-C6-B122-地学_1-062-88d8dc9d54",
     "article-C6-B122-地学_1-063-ca9156b950",
     "article-C6-B122-地学_1-064-2961b70b72",
-    "article-C6-B122-地学_1-065-019117e1ee"
+    "article-C6-B122-地学_1-065-019117e1ee",
+    "article-C6-B122-地学_1-061-followup"
   ],
   "checkpoint_article_sha256": {
-    "地学_1:061": "e68b607e4a9b18262fa9837db592d2edb0a5dd22747b768c20cec60db35afb17",
+    "地学_1:061": "8684612dfd905bffc6d6fc8793185ad0405f95af88bc5c5149cadf8aec33afb2",
     "地学_1:062": "92652507ae42cce09a8a3885fb676957185499b3a961d065abb2437517d8617d",
     "地学_1:063": "fa4c742c9b178db8d8edaed7c415d3207d6420e82946c45e246a1714ed856f7e",
     "地学_1:064": "f0b220337911331d85528da23a67c14a95dd89de0b14a76ee503fec61d9c3daa",
@@ -105,10 +113,11 @@
     172
   ],
   "finished_at": "2026-12-16T06:49:34.701651+00:00",
-  "updated_at": "2026-12-16T06:49:34.701651+00:00",
+  "updated_at": "2026-12-17T05:36:37.419438+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Article 061 remains unverified due to a historical unsafe swimming claim. Existing prose unchanged.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed 061 through PDF 164, recovered 肖建亨, corrected safe salinity prose, and restored two benign illustrations. Historical swimming claim and swimmer image remain on editorial hold."
   ]
 }

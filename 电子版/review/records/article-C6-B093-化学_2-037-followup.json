@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B093-化学_2-037-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:037",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "2df25de41a23218f6871a8a498da4076c566c8e3ba8b42f4ecbbf5e709ba5878",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:29.411577+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "棉花却漂浮在水面？",
+      "after": "为什么消毒棉花放在水里立即下沉，而普通棉花却漂浮在水面？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "俗话说：“鸭子能浮，靠三条毛。”的确如此，当鸭子出水时，浑身羽毛不湿。因为鸭子尾部有个“皮脂腺”，能够经常分泌出脂肪来，使鸭子的羽毛上涂了一层油，不沾水。",
+      "after": "俗话说：“鸭子能浮，靠三条毛。”的确如此，当鸭子出水时，浑身羽毛不湿。因为鸭子的尾部有个“皮脂腺”，能够经常分泌出脂肪来，使鸭子的羽毛上涂了一层油，不沾水。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "石油，能够溶解油脂。据说，在石油产区附近的湖面上往往漂着一层薄薄的石油。那些路过的野鸭子飞累了，落下来休息，一落到湖面，万万想不到湖面上的石油把鸭毛上的油脂全溶解了。结果，鸭身湿了水，野鸭无力再飞离湖面，活活地被人捉住。",
+      "after": "石油，能够溶解油脂。据说，在石油产区附近的湖面上，往往漂着一层薄薄的石油。那些路过的野鸭子飞累了，落下来休息，一落到湖面，万万想不到湖面上的石油把鸭毛上的油脂全溶解了。结果，鸭身湿了水，野鸭无力再飞离湖面，活活地被人捉住。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-cotton-buoyancy",
+      "before": "",
+      "after": "assets/restored/化学_2/037-cotton-buoyancy.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical caustic-processing text in p006 and p008–009 and lower procedural diagram remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Verified complete heading and opening duck comparison."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Verified the benign buoyancy illustration and isolated the caustic treatment text."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Verified closing 叶永烈 credit above article 038."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B161-天文_1-132-dd5547dfa2",
+  "kind": "article_transcription",
+  "article_id": "天文_1:132",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "dd5547dfa21a616049fe340559290bb45c3f25cbd308b93ef50880c7e37dafed",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:23:50.496183+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    311,
+    312,
+    313
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "全和钧",
+      "after": "阎林山",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p002",
+      "before": "用天文望远镜来看晴朗的夜空，就能看到许多用肉眼看不见的亮点。有些天文望远镜是由一组反射镜组成的，对着物体叫物镜，对着眼睛的叫目镜。物镜面积比人眼瞳孔的面积大得多，接受的光线也比瞳孔多得多。光线经过物镜后，聚集在焦平面（通过透镜焦点而与透镜主轴垂直的平面）附近成为很小的一点，它的强度就大得多了。我们通过目镜去看这束经过聚焦的光线，视神经就能辨别出它的存在。",
+      "after": "用天文望远镜来看晴朗的夜空，就能看到许多用肉眼看不见的亮点。有些天文望远镜是由一组反射镜组成的，对着物体的叫物镜，对着眼睛的叫目镜。物镜面积比人眼瞳孔的面积大得多，接受的光线也比瞳孔多得多。光线经过物镜后，聚集在焦平面（通过透镜焦点而与透镜主轴垂直的平面）附近成为很小的一点，它的强度就大得多了。我们通过目镜去看这束经过聚焦的光线，视神经就能辨别出它的存在。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p298_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-houses-distance-optics",
+      "before": "",
+      "after": "assets/restored/天文_1/132-houses-distance-optics.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-star-ray-diagram",
+      "before": "",
+      "after": "assets/restored/天文_1/132-star-ray-diagram.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 311,
+      "view": "full_page",
+      "note": "Full PDF page 311, printed 297, including the part of article 132 and its figures."
+    },
+    {
+      "pdf_page": 312,
+      "view": "full_page",
+      "note": "Full PDF page 312, printed 298, including the part of article 132 and its figures."
+    },
+    {
+      "pdf_page": 313,
+      "view": "full_page",
+      "note": "Full PDF page 313, printed 299, including the part of article 132 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B068",
-  "status": "blocked",
+  "status": "done",
   "volume_id": "化学_1",
   "article_ids": [
     "化学_1:049",
@@ -34,12 +34,11 @@
   "completed": [
     "化学_1:049",
     "化学_1:050",
+    "化学_1:051",
     "化学_1:052",
     "化学_1:053"
   ],
-  "remaining": [
-    "化学_1:051"
-  ],
+  "remaining": [],
   "findings": [],
   "unresolved": [],
   "changed_files": [
@@ -47,11 +46,15 @@
     "assets/restored/化学_1/049-p119-ocr-02.svg",
     "assets/restored/化学_1/050-p120-ocr-03.svg",
     "assets/restored/化学_1/050-p120-ocr-04.svg",
+    "assets/restored/化学_1/051-lathe-cutting.png",
+    "assets/restored/化学_1/051-steel-types.png",
     "assets/restored/化学_1/053-p126-ocr-05.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B068-footers.svg",
+    "review/evidence/pilot/C6-B068-化学_1-051-byline.png",
     "review/records/article-C6-B068-化学_1-049-e0c2ad641e.json",
     "review/records/article-C6-B068-化学_1-050-3643039624.json",
+    "review/records/article-C6-B068-化学_1-051-eccdcb496c.json",
     "review/records/article-C6-B068-化学_1-052-326f142189.json",
     "review/records/article-C6-B068-化学_1-053-4b931cfb21.json",
     "review/records/mapping-C6-B068.json",
@@ -66,28 +69,31 @@
     "review/whole-pages/化学_1-0127.json",
     "source/articles/化学_1/049.json",
     "source/articles/化学_1/050.json",
+    "source/articles/化学_1/051.json",
     "source/articles/化学_1/052.json",
     "source/articles/化学_1/053.json",
     "source/context/illus.json"
   ],
-  "next_action": "Resume C6-B069.",
+  "next_action": "Continue the unverified earlier articles in batch order.",
   "sealed_articles": {
     "化学_1:049": "article-C6-B068-化学_1-049-e0c2ad641e",
     "化学_1:050": "article-C6-B068-化学_1-050-3643039624",
     "化学_1:052": "article-C6-B068-化学_1-052-326f142189",
-    "化学_1:053": "article-C6-B068-化学_1-053-4b931cfb21"
+    "化学_1:053": "article-C6-B068-化学_1-053-4b931cfb21",
+    "化学_1:051": "article-C6-B068-化学_1-051-eccdcb496c"
   },
   "record_ids": [
     "mapping-C6-B068",
     "article-C6-B068-化学_1-049-e0c2ad641e",
     "article-C6-B068-化学_1-050-3643039624",
     "article-C6-B068-化学_1-052-326f142189",
-    "article-C6-B068-化学_1-053-4b931cfb21"
+    "article-C6-B068-化学_1-053-4b931cfb21",
+    "article-C6-B068-化学_1-051-eccdcb496c"
   ],
   "checkpoint_article_sha256": {
     "化学_1:049": "d04c42aac89bfdc3e122f4919145c9d681ab45db5777251aa662dddeb0885e91",
     "化学_1:050": "d98087ee5252228608a4199ccae26f42ca724949c75fb43c65429ec7c3eb4286",
-    "化学_1:051": "3fdda930f6f34269049dc57ee73d4968a72c2da5597d61da31f32df227252546",
+    "化学_1:051": "c4b2f66c8d2d6053ec0e7b5c1bf6185b13911c051c08cd2374ba2f82e0a875fa",
     "化学_1:052": "da433ff7b237ba5d30754db7e9af840c3f8f1b604da21f23cd1b8fad94d25d35",
     "化学_1:053": "ea05d1f962bdb470dc770894585188e2e0a1827848ba065ac948d050daab4ed8"
   },
@@ -104,10 +110,11 @@
     127
   ],
   "finished_at": "2026-12-16T05:58:54.477523+00:00",
-  "updated_at": "2026-12-16T05:58:54.477523+00:00",
+  "updated_at": "2026-12-17T05:37:42.964630+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "051: small literal difference in an archival end-use remark was not carried over; left unsealed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up fully verified industrial machining article 051 (PDF 121–123), corrected the byline, restored two figures and checked all printed values. The single historical end-use reference was a general list with no additional operating instructions."
   ]
 }

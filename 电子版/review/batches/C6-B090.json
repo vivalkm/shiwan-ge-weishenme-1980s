@@ -47,7 +47,19 @@
     "assets/restored/化学_2/025-p066-ocr-02.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B090-footers.svg",
+    "review/evidence/pilot/C6-B090-化学_2-021-p0057-heading.png",
+    "review/evidence/pilot/C6-B090-化学_2-021-p0060-credit.png",
+    "review/evidence/pilot/C6-B090-化学_2-021-p0060-heading.png",
+    "review/evidence/pilot/C6-B090-化学_2-022-p0060-heading.png",
+    "review/evidence/pilot/C6-B090-化学_2-022-p0062-credit.png",
+    "review/evidence/pilot/C6-B090-化学_2-022-p0062-heading.png",
+    "review/evidence/pilot/C6-B090-化学_2-024-p0064-heading.png",
+    "review/evidence/pilot/C6-B090-化学_2-024-p0065-credit.png",
+    "review/evidence/pilot/C6-B090-化学_2-024-p0066-heading.png",
+    "review/records/article-C6-B090-化学_2-021-followup.json",
+    "review/records/article-C6-B090-化学_2-022-followup.json",
     "review/records/article-C6-B090-化学_2-023-07efa109a8.json",
+    "review/records/article-C6-B090-化学_2-024-followup.json",
     "review/records/article-C6-B090-化学_2-025-22fffa1b0c.json",
     "review/records/mapping-C6-B090.json",
     "review/whole-pages/化学_2-0058.json",
@@ -59,7 +71,10 @@
     "review/whole-pages/化学_2-0064.json",
     "review/whole-pages/化学_2-0065.json",
     "review/whole-pages/化学_2-0067.json",
+    "source/articles/化学_2/021.json",
+    "source/articles/化学_2/022.json",
     "source/articles/化学_2/023.json",
+    "source/articles/化学_2/024.json",
     "source/articles/化学_2/025.json",
     "source/context/illus.json"
   ],
@@ -71,13 +86,16 @@
   "record_ids": [
     "mapping-C6-B090",
     "article-C6-B090-化学_2-023-07efa109a8",
-    "article-C6-B090-化学_2-025-22fffa1b0c"
+    "article-C6-B090-化学_2-025-22fffa1b0c",
+    "article-C6-B090-化学_2-021-followup",
+    "article-C6-B090-化学_2-022-followup",
+    "article-C6-B090-化学_2-024-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_2:021": "dc8cdaff83c203955eb0345a6fa413ef067a5507a51f7f60d4f2abf26daa0f62",
-    "化学_2:022": "36e90c42d32d11d1352a7b4a9beb449e7f118a10893d8f482de2a19215f7f36c",
+    "化学_2:021": "c59829eabddfda0312cc6ab9510801a497f95796b5401b31564d21cab0fcf78b",
+    "化学_2:022": "05a7c991f63d229dec5f9247dd02132cc5ce9db8809150d38316ad627317540a",
     "化学_2:023": "5a3d11ce719f5e7ca142ae5e441a106a0fd638a9e3ee4666407b542b78f77581",
-    "化学_2:024": "aeba82c3ccd1ca41eb9b2627dc108e0a0cd1d30b7e7a91eedb315ff6ecde40b6",
+    "化学_2:024": "09a47143342c61b459c7c78f0031ab455026eb32670a936396d6e9ae02c1fbba",
     "化学_2:025": "24adacea2b20dd4298af66d38e1dbdfe3d78b1c496472b34ac7dcbda2e2c0850"
   },
   "reviewed_pdf_pages": [
@@ -94,10 +112,13 @@
     67
   ],
   "finished_at": "2026-12-16T06:23:31.559189+00:00",
-  "updated_at": "2026-12-16T06:23:31.559189+00:00",
+  "updated_at": "2026-12-17T19:05:56.725661+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "021,022,024: held hazardous process or historical solvent handling. PDF66 starts 025 exclusively, but held 024 keeps its legacy candidate association.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "021 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 57–60. Historical industrial rubber processing details remain on editorial hold.",
+    "022 follow-up. Confirmed the printed heading and 叶树滋 credit, with the article occupying PDF 60–62. Historical chemical explanations involving processing and solvent handling remain on editorial hold.",
+    "024 follow-up. Confirmed the printed heading and 叶永烈 credit, with the article occupying PDF 64–65. Historical practice involving direct kerosene handling remains on editorial hold."
   ]
 }

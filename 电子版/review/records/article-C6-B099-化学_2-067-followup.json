@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B099-化学_2-067-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:067",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "7cc34b45224ec6d9fb922c03003cc073148e483c03114416a54ec12647ef9c52",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:21.011974+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "135",
+      "after": "134",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 147 p003 has diagram OCR mixed into its prose, and p004 recounts historical weaponized toxic gas. Preserve the original held passages and figure pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-067-p0147-heading.png",
+      "sha256": "859ee88a932df7a5b71920b4323b770b7be7fba5c86dfa0006b9de67589e3515",
+      "pdf_pages": [
+        147
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-067-p0147-byline.png",
+      "sha256": "3302c3f403ad5f9a989ba9e64855326bac06439ed1791038214d57c8fe347bfc",
+      "pdf_pages": [
+        147
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B099-化学_2-067-p0148-following-heading.png",
+      "sha256": "72e6c61b477c23e98ee4d3732928c2ab1d65eec26278fbb854cbeab4f88d6c9c",
+      "pdf_pages": [
+        148
+      ]
+    }
+  ],
+  "evidence": []
+}

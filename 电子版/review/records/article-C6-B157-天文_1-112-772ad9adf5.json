@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B157-天文_1-112-772ad9adf5",
+  "kind": "article_transcription",
+  "article_id": "天文_1:112",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "772ad9adf53ec07ba3319af54f7a9c8a8b0a38cbc0bbf6db1e15de33322c3b86",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:21:39.222583+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    263,
+    264,
+    265
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "张翼轸",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p001",
+      "before": "在晴朗无月的夜晚，银河象一条淡淡发光的白练，跨越繁星密布的天空，看上去好象一条流过天空的大河，有的地方宽，有的地方窄，还有的地方分成两股支流，换一个地方支流又汇合起来。过去人们不知道银河究竟是什么东西还以为它真正是天上的一条河。无怪乎古代神话里，编了不少有关天河的故事，牛郎、织女每年七月初七鹊桥相会，就是我国家喻户晓的有关天河的神话。",
+      "after": "在晴朗无月的夜晚，银河象一条淡淡发光的白练，跨越繁星密布的天空，看上去好象一条流过天空的大河，有的地方宽，有的地方窄，还有的地方分成两股支流，换一个地方支流又汇合起来。过去人们不知道银河究竟是什么东西，还以为它真正是天上的一条河。无怪乎古代神话里，编了不少有关天河的故事，牛郎、织女每年七月初七鹊桥相会，就是我国家喻户晓的有关天河的神话。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "用巨大的天文望远镜观测银河，可以清楚地看到里面一颗颗的恒星。其中每一颗星都是一个遥远“太阳”，它们的温度高达几千度甚至几万度，比起炼钢炉里的温度来真不知要高多少倍哩！",
+      "after": "用巨大的天文望远镜观测银河，可以清楚地看到里面一颗颗的恒星。其中每一颗星都是一个遥远的“太阳”，它们的温度高达几千度甚至几万度，比起炼钢炉里的温度来，真不知要高多少倍哩！",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "值得注意的是，这条天空中的银河，既不与天空中赤道的位置相符合，又不通过地球的南北极上空，而是斜躺在天上的。因此随着地球的自转和公转，看起来银河就时时改变它在天空的位置。例如，夏天的傍晚，银河是朝向南北方向；而到了冬天的夜里，银河又横过来变成接近于东西方向",
+      "after": "值得注意的是，这条天空中的银河，既不与天空中赤道的位置相符合，又不通过地球的南北极上空，而是斜躺在天上的。因此随着地球的自转和公转，看起来银河就时时改变它在天空的位置。例如，夏天的傍晚，银河是朝向南北方向；而到了冬天的夜里，银河又横过来变成接近于东西方向了。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/天文_1/p250_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-milky-way-views",
+      "before": "",
+      "after": "assets/restored/天文_1/112-milky-way-views.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-seasonal-star-maps",
+      "before": "",
+      "after": "assets/restored/天文_1/112-seasonal-star-maps.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 263,
+      "view": "full_page",
+      "note": "Full PDF page 263, printed 249, including the part of article 112 and its figures."
+    },
+    {
+      "pdf_page": 264,
+      "view": "full_page",
+      "note": "Full PDF page 264, printed 250, including the part of article 112 and its figures."
+    },
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "Full PDF page 265, printed 251, including the part of article 112 and its figures."
+    }
+  ],
+  "images": []
+}

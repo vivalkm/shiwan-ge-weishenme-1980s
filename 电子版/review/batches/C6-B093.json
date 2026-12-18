@@ -43,8 +43,16 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_2/037-cotton-buoyancy.png",
+    "assets/restored/化学_2/038-enamelled-wire.png",
+    "assets/restored/化学_2/039-biofouling-taxa.png",
+    "assets/restored/化学_2/039-fouled-ship.png",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B093-footers.svg",
+    "review/records/article-C6-B093-化学_2-036-followup.json",
+    "review/records/article-C6-B093-化学_2-037-followup.json",
+    "review/records/article-C6-B093-化学_2-038-followup.json",
+    "review/records/article-C6-B093-化学_2-039-followup.json",
     "review/records/article-C6-B093-化学_2-040-42e9d8706a.json",
     "review/records/mapping-C6-B093.json",
     "review/whole-pages/化学_2-0090.json",
@@ -56,6 +64,10 @@
     "review/whole-pages/化学_2-0097.json",
     "review/whole-pages/化学_2-0098.json",
     "review/whole-pages/化学_2-0099.json",
+    "source/articles/化学_2/036.json",
+    "source/articles/化学_2/037.json",
+    "source/articles/化学_2/038.json",
+    "source/articles/化学_2/039.json",
     "source/articles/化学_2/040.json",
     "source/context/illus.json"
   ],
@@ -65,13 +77,17 @@
   },
   "record_ids": [
     "mapping-C6-B093",
-    "article-C6-B093-化学_2-040-42e9d8706a"
+    "article-C6-B093-化学_2-040-42e9d8706a",
+    "article-C6-B093-化学_2-036-followup",
+    "article-C6-B093-化学_2-037-followup",
+    "article-C6-B093-化学_2-038-followup",
+    "article-C6-B093-化学_2-039-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_2:036": "a25ff5d50b20992791689e6cff4f0d8074327bc0faac0e95be3ca6a1c5bb0aba",
-    "化学_2:037": "be17df3cf5668323647636a9634a8fcde497b447ce0cde236279ac5437d75f88",
-    "化学_2:038": "b628db54b83c995390643d1901cf1846535ed131ab87a80cc85e281f8752da73",
-    "化学_2:039": "8d17c4822d0dc1e1334316fecb7569a5c84c2e20fd392520e3a13d870f5dd81f",
+    "化学_2:036": "9a647d7dc565540d938fb40c1c961940c0ddc20e1c9a9f968359d6b18740b566",
+    "化学_2:037": "f0e768af176f3ddd93a0585eff62304d0bef2d18e1215f33925ba0cca873ca84",
+    "化学_2:038": "7a68ec3673ec6e727f68d0ea76db8cc418b5f2b5381ffa3b1f47e9f5e1b2c40f",
+    "化学_2:039": "a3ddde36a679103f736c9f6884246e8b67e1512ea4b9807d3ca49edae19de065",
     "化学_2:040": "f148cc7f371579edeb56271dd951ae1dc871571219fd4128c78af6c81fda9f25"
   },
   "reviewed_pdf_pages": [
@@ -87,10 +103,14 @@
     99
   ],
   "finished_at": "2026-12-16T06:24:32.681298+00:00",
-  "updated_at": "2026-12-16T06:24:32.681298+00:00",
+  "updated_at": "2026-12-17T19:04:31.344392+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "036 heading, byline, and boundaries only; no access to explosive operation text or graphics. 037–039 original strong caustic/toxic treatment text unchanged. PDF96 starts 039 alone despite held 038 legacy extent.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "036: completed a partial scan follow-up. Scope limited to the heading, credit and boundaries. The explosive procedure and diagrams remain on editorial hold.",
+    "037: completed a partial scan follow-up. The historical caustic-processing text in p006 and p008–009 and lower procedural diagram remain on editorial hold.",
+    "038: completed a partial scan follow-up. The poison-containing historic anti-mould coating recommendations in p007 remain on editorial hold.",
+    "039: completed a partial scan follow-up. The hazardous historic antifouling additives in p013 remain on editorial hold."
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B097-化学_2-057-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:057",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "1b6bc1d0503af4a873c2d3d6f5708625e9939fae1d18943bb09d8f2f8a9eb983",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:18.327430+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王缉民",
+      "after": "叶树滋",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 132 contains the archived corrosive treatment and production diagram. Hold the process material for editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B097-化学_2-057-p0131-heading.png",
+      "sha256": "72dfd0d096b349cba509586019cda15bc9e28068f41276f0faa68d132cf39b8e",
+      "pdf_pages": [
+        131
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B097-化学_2-057-p0132-byline.png",
+      "sha256": "b107adcfe1c825e0a6e6230d775ad2fb6c80bc65d6862faf7a6e3a368269b4d3",
+      "pdf_pages": [
+        132
+      ]
+    }
+  ],
+  "evidence": []
+}

@@ -45,6 +45,10 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/064-silver-element.png",
+    "assets/restored/化学_1/064-silver-ions.png",
+    "assets/restored/化学_1/065-mirror-factory.png",
+    "assets/restored/化学_1/065-mirror-history.png",
     "assets/restored/化学_1/066-p149-ocr-01.svg",
     "assets/restored/化学_1/066-p149-ocr-02.svg",
     "assets/restored/化学_1/067-p150-ocr-03.svg",
@@ -52,6 +56,8 @@
     "assets/restored/化学_1/068-p153-ocr-05.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B071-footers.svg",
+    "review/records/article-C6-B071-化学_1-064-followup.json",
+    "review/records/article-C6-B071-化学_1-065-followup.json",
     "review/records/article-C6-B071-化学_1-066-f20f244c1b.json",
     "review/records/article-C6-B071-化学_1-067-f25cea1700.json",
     "review/records/article-C6-B071-化学_1-068-6b42cee616.json",
@@ -67,6 +73,8 @@
     "review/whole-pages/化学_1-0152.json",
     "review/whole-pages/化学_1-0153.json",
     "review/whole-pages/化学_1-0154.json",
+    "source/articles/化学_1/064.json",
+    "source/articles/化学_1/065.json",
     "source/articles/化学_1/066.json",
     "source/articles/化学_1/067.json",
     "source/articles/化学_1/068.json",
@@ -82,11 +90,13 @@
     "mapping-C6-B071",
     "article-C6-B071-化学_1-066-f20f244c1b",
     "article-C6-B071-化学_1-067-f25cea1700",
-    "article-C6-B071-化学_1-068-6b42cee616"
+    "article-C6-B071-化学_1-068-6b42cee616",
+    "article-C6-B071-化学_1-064-followup",
+    "article-C6-B071-化学_1-065-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:064": "d8360e95f9c0b669e1cc24ecd7a4c656cb87235633c641ea92e8d865b352de8f",
-    "化学_1:065": "3115cd952dd64c6c7ac3170b781cec028e61d818aed6e61a47e5570176356ffb",
+    "化学_1:064": "fc1e4da360332c5726c2b0a6a96e41769bdcb8b0831b4205cc24db28b2c00abf",
+    "化学_1:065": "9f6fb07edc1d06355e6c3a66a06fdfe6ba7248b8494e35761bd661fb1392e288",
     "化学_1:066": "266cbbb90bba9f66de070ed5aa4c7f2c37ae4c198adab034e3e59af61c91ebec",
     "化学_1:067": "cedb1337d0f9081461761e8f3f63bf8e1ad4bb51720c3e414079ffaab901e7c2",
     "化学_1:068": "0855a9985fa0db2dfa45fa2f1fd9fce21e954ea6314b34e7db96063ebdb8b339"
@@ -106,10 +116,12 @@
     154
   ],
   "finished_at": "2026-12-16T06:01:50.095437+00:00",
-  "updated_at": "2026-12-16T06:01:50.095437+00:00",
+  "updated_at": "2026-12-17T05:40:35.403371+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "064–065: obsolete medical or mirror-making procedures remain unchanged and unverified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "064: completed a partial scan follow-up. The historical food-storage assertion in p002 and medical/eye-care passages in p006–008 remain on editorial hold.",
+    "065: completed a partial scan follow-up. The mercury and highly reactive silvering procedures in p005, p008–009, p014 and p017 remain on editorial hold."
   ]
 }

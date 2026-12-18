@@ -49,6 +49,21 @@
     "assets/restored/化学_1/038-p100-ocr-04.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B065-footers.svg",
+    "review/evidence/pilot/C6-B065-化学_1-034-credit.png",
+    "review/evidence/pilot/C6-B065-化学_1-034-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-034-next-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-035-credit.png",
+    "review/evidence/pilot/C6-B065-化学_1-035-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-035-next-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-035-opening.png",
+    "review/evidence/pilot/C6-B065-化学_1-036-credit.png",
+    "review/evidence/pilot/C6-B065-化学_1-036-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-036-next-heading.png",
+    "review/evidence/pilot/C6-B065-化学_1-036-opening.png",
+    "review/evidence/pilot/C6-B065-化学_1-036-solution-description.png",
+    "review/records/article-C6-B065-化学_1-034-followup.json",
+    "review/records/article-C6-B065-化学_1-035-followup.json",
+    "review/records/article-C6-B065-化学_1-036-followup.json",
     "review/records/article-C6-B065-化学_1-037-be8c96004d.json",
     "review/records/article-C6-B065-化学_1-038-8b0c70c20a.json",
     "review/records/mapping-C6-B065.json",
@@ -61,6 +76,9 @@
     "review/whole-pages/化学_1-0099.json",
     "review/whole-pages/化学_1-0100.json",
     "review/whole-pages/化学_1-0101.json",
+    "source/articles/化学_1/034.json",
+    "source/articles/化学_1/035.json",
+    "source/articles/化学_1/036.json",
     "source/articles/化学_1/037.json",
     "source/articles/化学_1/038.json",
     "source/context/illus.json"
@@ -73,12 +91,15 @@
   "record_ids": [
     "mapping-C6-B065",
     "article-C6-B065-化学_1-037-be8c96004d",
-    "article-C6-B065-化学_1-038-8b0c70c20a"
+    "article-C6-B065-化学_1-038-8b0c70c20a",
+    "article-C6-B065-化学_1-034-followup",
+    "article-C6-B065-化学_1-035-followup",
+    "article-C6-B065-化学_1-036-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:034": "3bc1b55a8f2b5ebc8212646f8517502a58b68a42f9f97110945802460b724d1b",
-    "化学_1:035": "7772d932910d03bd29f962466d1a3a4f442dcd388f360f78ea8dc98af78eb126",
-    "化学_1:036": "7f87fdd221a32175f4ad329a4d32f50a113b45400852ff4a27a21f8f5b848d76",
+    "化学_1:034": "d3c37520363c9468472cf863e9c946a781e4b5811719e1f03c003ed1a41675e1",
+    "化学_1:035": "9c6b43924a2bf8d356701b93fca401e5d1fd15a241122a10a89f78228d14215f",
+    "化学_1:036": "290652aac45e725724bd6a0f3da6bf7fcef55edd207f68890f3eb75b10a1d92d",
     "化学_1:037": "e9d5ef8d781489f88c0b667b728c12fb40597ef990b62ee03f62dd31956f91e2",
     "化学_1:038": "b04e2aa09d8e6a6c5b3db058d8186b5f569f0b22a17af070e33ffc693d042725"
   },
@@ -95,10 +116,13 @@
     101
   ],
   "finished_at": "2026-12-16T05:55:51.467465+00:00",
-  "updated_at": "2026-12-16T05:55:51.467465+00:00",
+  "updated_at": "2026-12-17T05:37:42.442072+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "034–036: legacy gas-leak/poisoning advice and corrosive handling were not re-reviewed as safe procedures. Sources unchanged.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "034, PDF 92–94. Compared the heading, closing 朱功泽 credit and following heading. Historical chemical handling and gas-leak material requires editorial review.",
+    "035, PDF 94–95. Compared the heading, two introductory paragraphs, closing 叶永烈 credit and following heading. Historical poisoning and household recommendations require editorial review.",
+    "036, PDF 95–97. Compared the heading, opening dissolution example and definition, closing 王缉民 credit and following heading. Historical corrosive-handling material and legacy figure placement require editorial review."
   ]
 }

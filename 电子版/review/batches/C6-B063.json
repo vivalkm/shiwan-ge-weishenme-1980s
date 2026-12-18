@@ -51,8 +51,18 @@
     "assets/restored/化学_1/028-p079-ocr-09.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B063-footers.svg",
+    "review/evidence/pilot/C6-B063-化学_1-024-credit.png",
+    "review/evidence/pilot/C6-B063-化学_1-024-heading.png",
+    "review/evidence/pilot/C6-B063-化学_1-024-next-heading.png",
+    "review/evidence/pilot/C6-B063-化学_1-024-opening.png",
+    "review/evidence/pilot/C6-B063-化学_1-027-closing-prose.png",
+    "review/evidence/pilot/C6-B063-化学_1-027-heading.png",
+    "review/evidence/pilot/C6-B063-化学_1-027-next-heading.png",
+    "review/evidence/pilot/C6-B063-化学_1-027-opening.png",
+    "review/records/article-C6-B063-化学_1-024-followup.json",
     "review/records/article-C6-B063-化学_1-025-b1582fd891.json",
     "review/records/article-C6-B063-化学_1-026-035cad4fae.json",
+    "review/records/article-C6-B063-化学_1-027-followup.json",
     "review/records/article-C6-B063-化学_1-028-b188ce584c.json",
     "review/records/mapping-C6-B063.json",
     "review/whole-pages/化学_1-0071.json",
@@ -65,8 +75,10 @@
     "review/whole-pages/化学_1-0078.json",
     "review/whole-pages/化学_1-0079.json",
     "review/whole-pages/化学_1-0080.json",
+    "source/articles/化学_1/024.json",
     "source/articles/化学_1/025.json",
     "source/articles/化学_1/026.json",
+    "source/articles/化学_1/027.json",
     "source/articles/化学_1/028.json",
     "source/context/illus.json"
   ],
@@ -80,13 +92,15 @@
     "mapping-C6-B063",
     "article-C6-B063-化学_1-025-b1582fd891",
     "article-C6-B063-化学_1-026-035cad4fae",
-    "article-C6-B063-化学_1-028-b188ce584c"
+    "article-C6-B063-化学_1-028-b188ce584c",
+    "article-C6-B063-化学_1-024-followup",
+    "article-C6-B063-化学_1-027-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:024": "189a4932b92d5d97880e52c21d2e1060e39abe3c6a1cf16caccae968567c041f",
+    "化学_1:024": "d76d87fe685a5400454ed5871e41a0713a84ec08f51e6f738362a586d214a3a0",
     "化学_1:025": "49b16b61055aedf7a2e5032218ba94b455c8876c5cdae708b89ef847ef44ad07",
     "化学_1:026": "91eeacfbb1c7c256d89de19e70d739a84580c2cc1662a9177353b5840a50d0da",
-    "化学_1:027": "a3ae6187e957c4119d8bcd4cd6b7eb62633848725107e4616a6054eec5cb6606",
+    "化学_1:027": "1b3aafe8fdf842b0a2ee15b23beef4dcdda8894e1b8d39311235eff2a3348d62",
     "化学_1:028": "29199cf6bac4156184e013787f2ddec1d55ba3f6e2af51d117d3183428579fea"
   },
   "reviewed_pdf_pages": [
@@ -102,10 +116,12 @@
     80
   ],
   "finished_at": "2026-12-16T05:54:15.014459+00:00",
-  "updated_at": "2026-12-16T05:54:15.014459+00:00",
+  "updated_at": "2026-12-17T05:37:40.013005+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "024 and 027: unsafe legacy confined-space advice or historical experiments left unchanged and unsealed.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "024, PDF 71–73. Compared the heading, opening anecdote, closing 叶永烈 credit and following heading. Historical confined-space advice at the close requires editorial review.",
+    "027, PDF 77–79. Compared the heading, opening rhetorical question, closing conservation discussion and 徐青山 credit, and following heading. Historical flame and chemical experiment directions on PDF 77–78 require editorial review."
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B066-化学_1-043-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:043",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "0e8e081e1b1bf673a5ab0d3e71719435991ad2cd624109dd7f9684e2ae451c9d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:39:06.696677+00:00",
+  "method": "Compared the heading, closing credit, and adjacent heading on the original PDF 108–110. Compared non-procedural wording where specified.",
+  "pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么敞口瓶装滚碗酸会越来越多？",
+      "after": "为什么敞口瓶装浓硫酸会越来越多？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "浓的硫酸象一片干旱尚纱漠，它极易吸水。它用无形的手捕捉着空气中的水汽。这样，重量自然增加了。",
+      "after": "浓的硫酸象一片干旱的沙漠，它极易吸水。它用无形的手捕捉着空气中的水汽。这样，重量自然增加了。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 108 / p001 depicts unsuitable historical transport of concentrated acid. PDF 109–110 / p004–p005 contain a concentrated-acid demonstration and handling directions. The wraparound figure remains pending editorial and layout review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-043-heading.png",
+      "sha256": "4f2f66f05f7e9a8233cdf09639bdb8f097e0c344d9cf1c1f6b96b005e0da5979",
+      "pdf_pages": [
+        108
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-043-byline.png",
+      "sha256": "1cf6f88817bdacb68b375e66cba96ef4cfafcef329c3d01548267ad2aacc213f",
+      "pdf_pages": [
+        110
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B066-化学_1-043-next-heading.png",
+      "sha256": "59fdbc346e128a7b75ffb7d8b3bda292ad70a4eaaaca55c639c728cddc96bca8",
+      "pdf_pages": [
+        110
+      ]
+    }
+  ],
+  "evidence": []
+}

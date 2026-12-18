@@ -45,9 +45,18 @@
   "changed_files": [
     "assets/restored/化学_1/059-p135-ocr-11.svg",
     "assets/restored/化学_1/059-p135-ocr-12.svg",
+    "assets/restored/化学_1/061-gas-cartoon.png",
+    "assets/restored/化学_1/061-palladium-cartoon.png",
+    "assets/restored/化学_1/062-mercury-element.png",
+    "assets/restored/化学_1/063-gold-element.png",
+    "assets/restored/化学_1/063-metals-cartoon.png",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B070-footers.svg",
     "review/records/article-C6-B070-化学_1-059-ae0674bbd9.json",
+    "review/records/article-C6-B070-化学_1-060-followup.json",
+    "review/records/article-C6-B070-化学_1-061-followup.json",
+    "review/records/article-C6-B070-化学_1-062-followup.json",
+    "review/records/article-C6-B070-化学_1-063-followup.json",
     "review/records/mapping-C6-B070.json",
     "review/whole-pages/化学_1-0134.json",
     "review/whole-pages/化学_1-0135.json",
@@ -58,6 +67,10 @@
     "review/whole-pages/化学_1-0142.json",
     "review/whole-pages/化学_1-0143.json",
     "source/articles/化学_1/059.json",
+    "source/articles/化学_1/060.json",
+    "source/articles/化学_1/061.json",
+    "source/articles/化学_1/062.json",
+    "source/articles/化学_1/063.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B071.",
@@ -66,14 +79,18 @@
   },
   "record_ids": [
     "mapping-C6-B070",
-    "article-C6-B070-化学_1-059-ae0674bbd9"
+    "article-C6-B070-化学_1-059-ae0674bbd9",
+    "article-C6-B070-化学_1-060-followup",
+    "article-C6-B070-化学_1-061-followup",
+    "article-C6-B070-化学_1-062-followup",
+    "article-C6-B070-化学_1-063-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_1:059": "f448408aad421a4068dd801b96e4446620979e42bbb94a4a6fc913fdc8d4e32d",
-    "化学_1:060": "492c8451f2dc0c8d0801085532188df792424fb28e7e8fb34ad5ef319d937bd2",
-    "化学_1:061": "d1677f4a9c61f07a7fd947e248714bf0eb7ece2902f1657c7244672e33410f4b",
-    "化学_1:062": "7b209981177c9a12588f1a1db86d5f42ff3f943fe0b28ec2da96751da44c21a9",
-    "化学_1:063": "a28c212c811f09a4aaf4b276f8766bfc9c7851d7fe9c971fc0f791cf050eaaf1"
+    "化学_1:060": "41104169e441873299508673bc2382c7bcbc6a05ee79b3acc70872edaa43c672",
+    "化学_1:061": "0a41f39d8a8eb40c6e0475f820e8f3381fdf192c799c671e737aa789ff4d1053",
+    "化学_1:062": "bc365fe9bab9530216a94baaf61f2d5699b2f4efe46a4b6fdd783462d78515ee",
+    "化学_1:063": "e068ab82561df966ab951029f7639efd55f220a6a42c0fc977d4ffd6e6cc892d"
   },
   "reviewed_pdf_pages": [
     134,
@@ -88,10 +105,14 @@
     143
   ],
   "finished_at": "2026-12-16T05:58:54.477523+00:00",
-  "updated_at": "2026-12-16T05:58:54.477523+00:00",
+  "updated_at": "2026-12-17T05:40:34.521477+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "060–063: historical hazardous treatments, gas experiments and mercury handling left unchanged and unsealed. Page 138/140 candidate extents of held articles have not been rewritten.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "060: completed a partial scan follow-up. The historic hot chemical treatment in p003 and procedure illustrations remain on editorial hold.",
+    "061: completed a partial scan follow-up. The reactive gas experiment example in p005 remains on editorial hold.",
+    "062: completed a partial scan follow-up. The historic mercury demonstrations and handling passages in p003–005 and p008–009, and the PDF 141 process drawing, remain on editorial hold.",
+    "063: completed a partial scan follow-up. The corrosive mixture and obsolete chemical-cleaning prose in p004 remains on editorial hold."
   ]
 }

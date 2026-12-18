@@ -48,8 +48,17 @@
     "assets/restored/化学_2/058-p133-ocr-09.svg",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B097-footers.svg",
+    "review/evidence/pilot/C6-B097-化学_2-057-p0131-heading.png",
+    "review/evidence/pilot/C6-B097-化学_2-057-p0132-byline.png",
+    "review/evidence/pilot/C6-B097-化学_2-059-p0134-heading.png",
+    "review/evidence/pilot/C6-B097-化学_2-059-p0136-byline.png",
+    "review/evidence/pilot/C6-B097-化学_2-060-p0136-heading.png",
+    "review/evidence/pilot/C6-B097-化学_2-060-p0137-byline.png",
     "review/records/article-C6-B097-化学_2-056-c0639873b9.json",
+    "review/records/article-C6-B097-化学_2-057-followup.json",
     "review/records/article-C6-B097-化学_2-058-b1e20a5696.json",
+    "review/records/article-C6-B097-化学_2-059-followup.json",
+    "review/records/article-C6-B097-化学_2-060-followup.json",
     "review/records/mapping-C6-B097.json",
     "review/whole-pages/化学_2-0128.json",
     "review/whole-pages/化学_2-0129.json",
@@ -62,7 +71,10 @@
     "review/whole-pages/化学_2-0136.json",
     "review/whole-pages/化学_2-0137.json",
     "source/articles/化学_2/056.json",
+    "source/articles/化学_2/057.json",
     "source/articles/化学_2/058.json",
+    "source/articles/化学_2/059.json",
+    "source/articles/化学_2/060.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B098.",
@@ -73,14 +85,17 @@
   "record_ids": [
     "mapping-C6-B097",
     "article-C6-B097-化学_2-056-c0639873b9",
-    "article-C6-B097-化学_2-058-b1e20a5696"
+    "article-C6-B097-化学_2-058-b1e20a5696",
+    "article-C6-B097-化学_2-057-followup",
+    "article-C6-B097-化学_2-059-followup",
+    "article-C6-B097-化学_2-060-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:056": "cedfeda6c758a015e0ff7f41114a080f27bc1cb97d2989bb7c8d29a9858afa01",
-    "化学_2:057": "df1a867e5c47ea3f403b6ec43d6c54a0b881c3b03ef4fc85d2a8add31be30ff8",
+    "化学_2:057": "f7dd337164cf9df915f291d6c8aff6918bcf01380cd6869dbb5a9740a60caf8b",
     "化学_2:058": "e3712c034446540941b9b80a489434098e2da83b82b362c6bfff275601787e42",
-    "化学_2:059": "1248a0c0af2293613e10f4a18223935e88df0e159683a21e0823b35d556c4a94",
-    "化学_2:060": "7fa4a0f45755dd4c22b1e713b055cd7e6f32f3128d5bbde40cf8be6d3ec5ff22"
+    "化学_2:059": "eb02135f36a042db483ea013335d0d91792a787371e8c78d165d1a7e0a8d481b",
+    "化学_2:060": "5bf5b2abbd8a2b509c57c45d2933c417608bd070588fe9a505b7d3e18dc8e200"
   },
   "reviewed_pdf_pages": [
     128,
@@ -95,10 +110,13 @@
     137
   ],
   "finished_at": "2026-12-16T06:26:42.058917+00:00",
-  "updated_at": "2026-12-16T06:26:42.058917+00:00",
+  "updated_at": "2026-12-17T19:07:18.817967+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "057,059,060: historical corrosive treatment, ignition illustrations, and obsolete medical claims excluded from this transcription review; legacy source remains intact and unverified.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the printed heading and 叶树滋 credit at PDF 131–132. PDF 132 contains the archived corrosive treatment and production diagram. Hold the process material for editorial review.",
+    "Follow-up confirmed the printed heading and 叶永烈 credit at PDF 134–136. PDF 135–136 include alcohol ignition examples and historical laboratory handling in p002–p004. Keep those passages and the related ignition illustrations on editorial hold.",
+    "Follow-up confirmed the printed heading and 叶永烈 credit at PDF 136–137. The historical medical disinfection discussion following the opening in p001 remains on editorial hold."
   ]
 }

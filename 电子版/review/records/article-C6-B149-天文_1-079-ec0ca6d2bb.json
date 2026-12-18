@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B149-天文_1-079-ec0ca6d2bb",
+  "kind": "article_transcription",
+  "article_id": "天文_1:079",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ec0ca6d2bb853b98f50a31030bc907b939fcf906019a13b816cf0ef7c669a303",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:28:14.282010+00:00",
+  "method": "Compared full scan pages and reread edits in place.\ntitle_author: Read the printed heading and closing credit.\nbody: Compared every paragraph in print order.\nformulas_tables: Checked printed numerical values, units and dates. No equation or table.\nfigures_captions: Checked illustration ownership, labels and captions.\nomissions_duplicates: Checked every line beside figures and across page transitions.\narticle_boundaries: Checked the opening heading, closing credit, and adjacent article heading.",
+  "pdf_pages": [
+    185,
+    186,
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "175",
+      "after": "174",
+      "why": "Closing author credit and next heading establish the end."
+    },
+    {
+      "target": "p001",
+      "before": "美国发射行星探测",
+      "after": "美国发射的行星探测器",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p003",
+      "before": "看到最大极光",
+      "after": "看到的最大极光",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p003",
+      "before": "引起，因此",
+      "after": "引起的，因此",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p004",
+      "before": "橙红色大圆斑",
+      "after": "橙红色的大圆斑",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p005",
+      "before": "木星大红斑它",
+      "after": "它",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p005",
+      "before": "转动着的云层组成",
+      "after": "转动着的云层组成的",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p006",
+      "before": "约420米速度",
+      "after": "约420米的速度",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p006",
+      "before": "是-130°。",
+      "after": "是-130°C。",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p007",
+      "before": "挡箭牌提供",
+      "after": "挡箭牌，提供",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p008",
+      "before": "拍摄到照片",
+      "after": "拍摄到的照片",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p008",
+      "before": "很有趣，它",
+      "after": "很有趣的，它",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p008",
+      "before": "形状最长一个",
+      "after": "形状最长的一个",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p010",
+      "before": "航天器发展",
+      "after": "航天器的发展",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/079-ring.png",
+      "why": "Original illustration and printed caption or labels checked."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/079-aurora.png",
+      "why": "Original illustration and printed caption or labels checked."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/079-great-red-spot.png",
+      "why": "Original illustration and printed caption or labels checked."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/079-jupiter-from-io.png",
+      "why": "Original illustration and printed caption or labels checked."
+    },
+    {
+      "target": "p005",
+      "before": "Separate ebook paragraph",
+      "after": "Joined to p004",
+      "why": "The print source continues the same paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Shared page with 078. The 079 heading and first paragraph start below the preceding credit."
+    },
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Ring dimensions, aurora and two captioned images. Red Spot paragraph begins at bottom."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Red Spot discussion and image. Volcanism measurements and the start of the next paragraph."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Jupiter from Io illustration, remaining observations and the final 文天 credit. The next heading is on PDF 189."
+    }
+  ],
+  "images": []
+}

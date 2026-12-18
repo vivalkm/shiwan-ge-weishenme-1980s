@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B089-化学_2-019-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:019",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "86c46f9a0a12007d2789a5ef49747be577524dcf1206ccb29c6c9d6d262aaf90",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:05:54.503298+00:00",
+  "method": "Confirmed the printed heading and 鲁正国、湜介 credit, with the article occupying PDF 53–55. Checked the adjacent heading and the article boundary against the original scan.",
+  "pdf_pages": [
+    53,
+    54,
+    55
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "鲁正国、湜介",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical advice and safety assertions about storing food in unidentified plastic remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0053-heading.png",
+      "sha256": "874152258f8cf2151a0885f37210b0f10873fbf17e0f4c440091098d7064ed01",
+      "pdf_pages": [
+        53
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0055-credit.png",
+      "sha256": "8ef0eda4f4d9e045c47b27a2cdd2cc1728b36695b5334fc2e914c05bacb227ac",
+      "pdf_pages": [
+        55
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-019-p0055-heading.png",
+      "sha256": "e230003800fe7b00e8298beb3c378a12f94f4744e4f67dd822ab14a0e60d0d48",
+      "pdf_pages": [
+        55
+      ]
+    }
+  ],
+  "evidence": []
+}

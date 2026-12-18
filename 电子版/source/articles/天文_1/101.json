@@ -4,49 +4,83 @@
   "volume_id": "天文_1",
   "legacy_n": 101,
   "title": "为什么恒星看上去有光芒？",
-  "author": "钱伯辰",
+  "author": "张翼轸",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "天上恒星都是自己发光的。每一颗恒星，就是一个遥远的“太阳”，有比太阳还大得多。只因它们距离我们太远了，看上去才成为一个个小小的星星。",
-      "pdf_pages": null
+      "text": "天上的恒星都是自己发光的。每一颗恒星，就是一个遥远的“太阳”，有的比太阳还大得多。只因它们距离我们太远了，看上去才成为一个个小小的星星。",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "id": "fig-star-field",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        241
+      ],
+      "asset": "assets/restored/天文_1/101-star-field.png",
+      "asset_sha256": "3090a2db482310b00cdd08c2c667ebf03cc2d213542ca085c5ed4247482c0b3b"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "不论什么恒星，在我们看来，它的周围都有光芒。",
-      "pdf_pages": null
+      "pdf_pages": [
+        241
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "但是，天文学家用望远镜观测星星时，每一颗星都只是一个小小光点，没有“芒”。如果采用更精确的方法-用照相机来拍摄照片，底片上星象，也都是圆圆亮点没有“芒”。",
-      "pdf_pages": null
+      "text": "但是，天文学家用望远镜观测星星时，每一颗星都只是一个小小的光点，没有“芒”。如果采用更精确的方法——用照相机来拍摄照片，底片上的星象，也都是圆圆的亮点，没有“芒”。",
+      "pdf_pages": [
+        241
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "为什么我们看到的星星却都有光芒呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        241
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "其实，这是人眼睛的一种毛病。因为人们的眼珠不是十分透明的，而是一种纤维组织，这种纤维是依六个方向排列成辐射状的。以致在人们看遥远的恒星时，眼珠的辐射构造就造成了一种错觉——星星有辐射状光芒。",
-      "pdf_pages": null
+      "text": "其实，这是人眼睛的一种毛病。因为人们的眼珠不是十分透明的，而是一种纤维组织，这种纤维是依六个方向排列成辐射状的。以致在人们看遥远的恒星时，眼珠的辐射构造就造成了一种错觉——星星有辐射状的光芒。",
+      "pdf_pages": [
+        241
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "平时，我们不仅看恒星有光芒，就是在夜晚看远处灯光，也会产生光芒的感觉。",
-      "pdf_pages": null
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "id": "fig-lamp-and-pinhole",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        242
+      ],
+      "asset": "assets/restored/天文_1/101-lamp-and-pinhole.png",
+      "asset_sha256": "1ac852629268fddc3e051dce23ef9cf9e97b37897ccab4de846b5eaa8f14cf91"
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "如果用一张纸片，在上面用针扎个小孔，把纸片放在眼前，从小孔里观看远处的灯光，就不会看到灯光周围有什么“芒”了。这是因为小孔缩小了眼睛瞳孔的受光面积，消除了眼珠的这种毛病。",
-      "pdf_pages": null
+      "pdf_pages": [
+        242
+      ]
     }
   ],
   "source": {
@@ -84,8 +118,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B154-天文_1-101-971772d7ef"
+    ]
   },
   "publication": {
     "cids": [

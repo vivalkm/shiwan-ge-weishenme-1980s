@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B106-化学_2-105-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:105",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "0e9e8a09da3b8ddd708ae13552727cbe7e2694e870451119cb74a5cb76c97a0f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:06:24.534689+00:00",
+  "method": "Compared both printed boundaries, the heading, and the closing credit directly against the original scan.",
+  "pdf_pages": [
+    213,
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [],
+  "unresolved": [
+    "The historical preparation and health-related claims in p003–p005 remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B106-化学_2-105-p0213-heading.png",
+      "sha256": "597f706b0cf482ba696171aa49f0ac47e775236e5c4e221dff8db4744454f619",
+      "pdf_pages": [
+        213
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B106-化学_2-105-p0215-byline.png",
+      "sha256": "217e58d0f4d9860c70b79d7d0a8739d74c11d1b32d174a58378f22d4a4cd681a",
+      "pdf_pages": [
+        215
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Confirmed the original heading on PDF 213."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Identified the final paragraph and printed 叶永烈 credit on PDF 215."
+    }
+  ]
+}

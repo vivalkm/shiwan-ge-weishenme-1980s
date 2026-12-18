@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B154-天文_1-102-e92fea6d63",
+  "kind": "article_transcription",
+  "article_id": "天文_1:102",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "e92fea6d63e060782d64e652b52d2fbece4a28fab29c2c733663804826ac6935",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:07:50.583368+00:00",
+  "method": "Compared the full prose and transcribed the temperature table cell by cell from printed folio 229.\ntitle_author: Confirmed the heading and 周志强 closing credit.\nbody: Compared the four prose paragraphs and removed OCR fragments now represented by their table.\nformulas_tables: Confirmed both column labels and all seven rows of printed temperature ranges. No separate formula.\nfigures_captions: The table is the only non-prose material belonging to this article.\nomissions_duplicates: Restored all seven table rows and checked the page break and boundary with the next article.\narticle_boundaries: Opens on PDF 242 below 101 and closes before 103 on PDF 243.",
+  "pdf_pages": [
+    242,
+    243
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张翼珍",
+      "after": "周志强",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "星星有不同的颜色，这不是画家的随意描绘，星星确实是“五颜六色”。",
+      "after": "星星有不同的颜色，这不是画家的随意描绘，星星确实是“五颜六色”的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "星星颜色的不同，说明它的表面温度的不同。“光”看上去是白色的，实际上是由红、橙、黄、绿、蓝、靛、紫七色组成的。星星的温度越高，它发出的光线中蓝色的成分就越多，看上去这颗星就越蓝；如果这颗星的温度很低，那它发出来的光线中红色的成分就多，看上去就成为红颜色星了。",
+      "after": "星星颜色的不同，说明它的表面温度的不同。“光”看上去是白色的，实际上是由红、橙、黄、绿、蓝、靛、紫七色组成的。星星的温度越高，它发出的光线中蓝色的成分就越多，看上去这颗星就越蓝；如果这颗星的温度很低，那它发出来的光线中红色的成分就多，看上去就成为红颜色的星了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "因此恒星颜色是由它的表面温度所决定的，不同的颜色，代表着它们有着不同的表面温度。下面的表就是它们之间的关系表面温度（°C）",
+      "after": "因此恒星的颜色是由它的表面温度所决定的，不同的颜色，代表着它们有着不同的表面温度。下面的表就是它们之间的关系：",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "星色黄白这样，我们就可以从星星的颜色上，来估计一颗恒星的表面温度大约是多少了。太阳看上去是黄颜色的，它表面温度是6000；织女星发出白色光，那它的温度就比太阳高，差不多有10000；天蝎座那颗亮亮的心宿二，从它的火红色就可知道它的表面温度不会超过3600。",
+      "after": "这样，我们就可以从星星的颜色上，来估计一颗恒星的表面温度大约是多少了。太阳看上去是黄颜色的，它的表面温度是6000；织女星发出白色光，那它的温度就比太阳高，差不多有10000；天蝎座那颗亮亮的心宿二，从它的火红色就可知道它的表面温度不会超过3600。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "table001",
+      "before": "",
+      "after": "星色　│　表面温度（°C）\n蓝　│　40000～25000\n蓝白　│　25000～12000\n白　│　11500～7700\n黄白　│　7600～6100\n黄　│　6000～5000\n橙　│　4900～3700\n红　│　3600～2600",
+      "why": "Restored original material omitted by the OCR."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Printed 228 contains the heading, opening prose and first part of the table introduction."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Printed 229 contains the two-column seven-row table and the ending prose above 周志强. 103 follows."
+    }
+  ],
+  "images": []
+}

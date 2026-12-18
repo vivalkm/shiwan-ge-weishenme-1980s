@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B152-天文_1-093-1e38abd7f2",
+  "kind": "article_transcription",
+  "article_id": "天文_1:093",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "1e38abd7f2c2daa3661c5e7fa6d800c556a4ba4edc46936c8bf8ad7080cb8a82",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:37:48.317958+00:00",
+  "method": "Full scan comparison of headings, bylines, prose, printed values and illustration ownership.\ntitle_author: Confirmed the heading and printed 全和钧 credit.\nbody: Compared every printed paragraph and restored source wording and paragraph boundaries.\nformulas_tables: No tables or displayed formulas. Checked the printed orbital speed and the timing language.\nfigures_captions: Restored the labeled orbital diagram and the uncaptioned runner cartoon.\nomissions_duplicates: Compared lines around all artwork and at every page transition.\narticle_boundaries: Confirmed starting and closing lines against the neighboring headings.",
+  "pdf_pages": [
+    222,
+    223
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "210",
+      "after": "209",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "在一般情况下，流星体在地球周围空间的分布是均勻的。假如地球没有公转和自转静止在天空，那么，从各个方向闯进来的流星数目应该相等。",
+      "after": "在一般情况下，流星体在地球周围空间的分布是均匀的。假如地球没有公转和自转，静止在天空，那么，从各个方向闯进来的流星数目应该相等。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "同样的理由，因为从半夜到早晨到中午，这半个地球在公转方向的前进，在这些时间中，遇到的流星比较多。尤其是黎明的时候，遇到的流星最多。从黎明到中午这段时间中，流星同样很多，但因为是白天，阳光比较强，天空很亮，所以用肉眼和光学望远镜看不到流星。而从中午到黄昏到半夜，这半个地球在公转方向的后面，就象在人背部一样，遇到的流星比较少所以上半夜看到的流星比下半夜看到的",
+      "after": "同样的理由，因为从半夜到早晨到中午，这半个地球在公转方向的前进，在这些时间中，遇到的流星比较多。尤其是黎明的时候，遇到的流星最多。从黎明到中午这段时间中，流星同样很多，但因为是白天，阳光比较强，天空很亮，所以用肉眼和光学望远镜看不到流星。而从中午到黄昏到半夜，这半个地球在公转方向的后面，就象在人背部一样，遇到的流星比较少，所以上半夜看到的流星比下半夜看到的少。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-earth-and-meteor-directions",
+      "before": "",
+      "after": "assets/restored/天文_1/093-earth-and-meteor-directions.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-runner-in-rain",
+      "before": "",
+      "after": "assets/restored/天文_1/093-runner-in-rain.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed 208. 093 starts under the prior article’s 南天 credit and its first paragraph ends on this folio."
+    },
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed 209. The explanation and illustrations conclude at 全和钧. PDF 224 begins 094."
+    }
+  ],
+  "images": []
+}

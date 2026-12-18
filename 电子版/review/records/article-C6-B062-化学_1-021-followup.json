@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B062-化学_1-021-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:021",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "10012cc4539ea370ece95a3d4bdbf21571f6957faacdc5f177a8a36c7f90386f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:34:57.007639+00:00",
+  "method": "Compared PDF 65–67, preserving the original safe prose and the plaster illustration. Recorded a separate editorial hold for the historical hazardous chemical handling activity.",
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "你可能见过胆矾吧？这是一种蓝色半透明的石头一样东西，化学名字叫做硫酸铜。用手摸一摸胆矾，一点湿的感觉也没有，把它打碎成粉末，也看不到里面有半点水的影子，可是事实上胆矾里面含的水可多着呢，如果按分子个数计算，水竟是硫酸铜的5倍！原来这些水就是以结晶水状态存在的。不过这种晶体中的每一个水分子都有自己一定的岗位，彼此牵制着，当你用手去摸它时，水分子决不会擅自移动半步，跑出来把你的手弄湿。",
+      "after": "你可能见过胆矾吧？这是一种蓝色半透明的石头一样的东西，化学名字叫做硫酸铜。用手摸一摸胆矾，一点湿的感觉也没有，把它打碎成粉末，也看不到里面有半点水的影子，可是事实上胆矾里面含的水可多着呢，如果按分子个数计算，水竟是硫酸铜的5倍！原来这些水就是以结晶水的状态存在的。不过这种晶体中的每一个水分子都有自己一定的岗位，彼此牵制着，当你用手去摸它时，水分子决不会擅自移动半步，跑出来把你的手弄湿。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-plaster-mold",
+      "before": "",
+      "after": "assets/restored/化学_1/021-plaster-mold.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical cobalt-salt activity in p006 and adjacent handling advice remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B062-化学_1-021-heading.png",
+      "sha256": "250cab8a6f7a8f95f6c54543abe44ddac207017b77850990ab40960dc6cec11c",
+      "pdf_pages": [
+        65
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B062-化学_1-021-byline.png",
+      "sha256": "defaaa23629211c3bf10c9154137d48d23d2a0a0b4f11c62e1fbdfb4a5f50027",
+      "pdf_pages": [
+        67
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "The title follows the preceding article’s byline and begins the explanation of bound water."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "The first paragraph continues. Compared the hydrate description and restored the illustrated plaster molding example."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "The account ends at 刘有常, above the dry-ice heading. The chemical handling example in p006 is held."
+    }
+  ]
+}

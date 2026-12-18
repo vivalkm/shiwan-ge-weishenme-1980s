@@ -47,9 +47,18 @@
   "changed_files": [
     "assets/restored/化学_2/046-p109-ocr-01.svg",
     "assets/restored/化学_2/046-p109-ocr-02.svg",
+    "assets/restored/化学_2/047-camphor-tree.png",
+    "assets/restored/化学_2/047-mothballs.png",
+    "assets/restored/化学_2/047-sublimation.png",
+    "assets/restored/化学_2/048-molds.png",
+    "assets/restored/化学_2/049-sharpening-pencil.png",
     "review/coverage/化学_2.json",
     "review/evidence/pilot/C6-B095-footers.svg",
     "review/records/article-C6-B095-化学_2-046-ec1ffc0e56.json",
+    "review/records/article-C6-B095-化学_2-047-followup.json",
+    "review/records/article-C6-B095-化学_2-048-followup.json",
+    "review/records/article-C6-B095-化学_2-049-followup.json",
+    "review/records/article-C6-B095-化学_2-050-followup.json",
     "review/records/mapping-C6-B095.json",
     "review/whole-pages/化学_2-0109.json",
     "review/whole-pages/化学_2-0110.json",
@@ -60,6 +69,10 @@
     "review/whole-pages/化学_2-0116.json",
     "review/whole-pages/化学_2-0118.json",
     "source/articles/化学_2/046.json",
+    "source/articles/化学_2/047.json",
+    "source/articles/化学_2/048.json",
+    "source/articles/化学_2/049.json",
+    "source/articles/化学_2/050.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B096.",
@@ -68,14 +81,18 @@
   },
   "record_ids": [
     "mapping-C6-B095",
-    "article-C6-B095-化学_2-046-ec1ffc0e56"
+    "article-C6-B095-化学_2-046-ec1ffc0e56",
+    "article-C6-B095-化学_2-047-followup",
+    "article-C6-B095-化学_2-048-followup",
+    "article-C6-B095-化学_2-049-followup",
+    "article-C6-B095-化学_2-050-followup"
   ],
   "checkpoint_article_sha256": {
     "化学_2:046": "2f286e40d96f44093b2b4eef1bee5723133904a9c98e415c9ed93d48f14f57bb",
-    "化学_2:047": "a1d9274920af83bb12fff96c9554488c451aaaa1bcd0f16fc344d4e6b03cde0c",
-    "化学_2:048": "3e658e9a7c81b8a4d87767c805a5deb9ddd133c3c5e396dcb53ab023d94b07c0",
-    "化学_2:049": "8841a951eeb291f2bb369d81884238f880c9cce53a77754b523db8def086795c",
-    "化学_2:050": "7f867d709ebf1fecceec3b677d011ab75cd3a7d588bf0ec1dce6b831e2fd20a4"
+    "化学_2:047": "a538fbccaf81905d32fd678e4a56388dbfbc210e9d99939e04efd19e7f35fb4e",
+    "化学_2:048": "9ec985db56da7aaf005a90e41a6c78ddea8ff4ac78e29bbc934b673072d0f289",
+    "化学_2:049": "536ba5e1d1d24b1a0098514a52a28f61374a882488b5a8d8dcc746cdf23b0c7a",
+    "化学_2:050": "022ea5fcfe9c787560a9469367fbd858ac0e90405081f09abea60117bda8367f"
   },
   "reviewed_pdf_pages": [
     108,
@@ -92,10 +109,14 @@
     119
   ],
   "finished_at": "2026-12-16T06:26:42.058917+00:00",
-  "updated_at": "2026-12-16T06:26:42.058917+00:00",
+  "updated_at": "2026-12-17T19:04:35.596800+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "047–050: historical pesticide, preservative, and hazardous processing passages retained unchanged. PDFs 115,117,119 had legacy overlaps from held preceding entries.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "047: completed a partial scan follow-up. Historical pesticide handling in the later article remains on editorial hold.",
+    "048: completed a partial scan follow-up. Historic organomercury preservative directions and associated illustration remain on editorial hold.",
+    "049: completed a partial scan follow-up. Historical pressurized and heated industrial treatments and their accompanying diagrams remain on editorial hold.",
+    "050: completed a partial scan follow-up. The historic chemical wood preservation, fire-retardant and treatment instructions from p005 onward remain on editorial hold."
   ]
 }

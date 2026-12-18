@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B153-天文_1-097-da290d6892",
+  "kind": "article_transcription",
+  "article_id": "天文_1:097",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "da290d6892dda03fa00554213fae6e1adb5d1c277c975db00cf8eed1e1b33d36",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:39:51.613140+00:00",
+  "method": "Compared the headings, bylines, prose and illustrations directly against the original pages.\ntitle_author: Confirmed the heading and 卞德培 credit.\nbody: Compared all paragraphs, split the combined paragraph and restored the missing particle.\nformulas_tables: No tables or displayed formulas. Compared the printed geological age.\nfigures_captions: Both uncaptioned illustrations were checked and restored, including the crosses in the handling sequence.\nomissions_duplicates: Compared all page transitions and every line beside the drawings.\narticle_boundaries: Confirmed start on PDF 231 and close on PDF 234. PDF 235 begins 098.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "221",
+      "after": "220",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "此外，流星体（流星体的残余部分落到地面来就是陨石）长期在太阳系空间遨游时，好多宇宙间的核反应、宇宙射线等都在它身上留下了不可磨灭的烙印。它会忠实地记录下它经历的那部分空间的详细情况，它将帮助我们对周围空间的认识和了解。研究陨石对于化学元素起源，月亮上的环形山是怎么形成的，以及航天飞行领域中的一些问题，都可以提供有价值的材料和重要线索。",
+      "after": "此外，流星体（流星体的残余部分落到地面来就是陨石）长期在太阳系空间遨游时，好多宇宙间的核反应、宇宙射线等都在它身上留下了不可磨灭的烙印。它会忠实地记录下它经历的那部分空间的详细情况，它将帮助我们对周围空间的认识和了解。研究陨石对于化学元素的起源，月亮上的环形山是怎么形成的，以及航天飞行领域中的一些问题，都可以提供有价值的材料和重要线索。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "说陨石难得，因为每年落到地上来的陨石不多，被搜集到的就更少了。说它珍贵，因为它是我们能够接触到的、数量非常有限的天体实物标本，它可以为我们带来许多宝贵的情报和信息，而这些往往是用其他手段难以得到的。因此，尽管地上的实验室里已经有了从月亮上取来的岩石，科学家们仍然十分重视研究这些自己“送上门来”的陨石标本。研究陨石有多方面的意义。直到现在，科学家对于我们自己所在的太阳系是怎么形成的、是怎么演化来的，很不清楚。地球的情况也是这样。而陨石研究有助于这些问题的解决。",
+      "after": "说陨石难得，因为每年落到地上来的陨石不多，被搜集到的就更少了。说它珍贵，因为它是我们能够接触到的、数量非常有限的天体实物标本，它可以为我们带来许多宝贵的情报和信息，而这些往往是用其他手段难以得到的。因此，尽管地上的实验室里已经有了从月亮上取来的岩石，科学家们仍然十分重视研究这些自己“送上门来”的陨石标本。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "研究陨石有多方面的意义。直到现在，科学家对于我们自己所在的太阳系是怎么形成的、是怎么演化来的，很不清楚。地球的情况也是这样。而陨石研究有助于这些问题的解决。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-meteorite-care-sequence",
+      "before": "",
+      "after": "assets/restored/天文_1/097-meteorite-care-sequence.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-reporting-a-meteorite",
+      "before": "",
+      "after": "assets/restored/天文_1/097-reporting-a-meteorite.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed 217. 097 starts below the preceding 牛灵江 credit."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed 218. Compared discussion of what meteorites tell us about early Earth and the solar system."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed 219. Compared the origin-of-life and space discussion, with the image sequence on preserving specimens."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed 220. Checked the remaining prose and closing credit through 卞德培."
+    }
+  ],
+  "images": []
+}

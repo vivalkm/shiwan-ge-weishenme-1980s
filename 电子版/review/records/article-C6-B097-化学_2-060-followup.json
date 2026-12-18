@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B097-化学_2-060-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:060",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "77010f5232fb88e6858f24d06384d1dad5a6dc3926a80dbc5256fadfa362f657",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:18.817967+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "打针时，护士常常先往你的手臂上擦些酒精。风一吹凉快极了。擦酒精，是为了进行消毒。",
+      "after": "打针时，护士常常先往你的手臂上擦些酒精。风一吹，凉快极了。擦酒精，是为了进行消毒。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical medical disinfection discussion following the opening in p001 remains on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B097-化学_2-060-p0136-heading.png",
+      "sha256": "694f4401f2ae4ea1a08d3645a4a7ba3f05985694159eb2881a6792cbc016fe70",
+      "pdf_pages": [
+        136
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B097-化学_2-060-p0137-byline.png",
+      "sha256": "1da9b3ff90165f75b67047568b292b0f9cf76607fa6ad2646b4f83dcebd5e686",
+      "pdf_pages": [
+        137
+      ]
+    }
+  ],
+  "evidence": []
+}

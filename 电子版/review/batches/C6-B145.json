@@ -48,6 +48,7 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/天文_1/056-sunspot-pair.png",
     "assets/restored/天文_1/057-p132-ocr-19.svg",
     "assets/restored/天文_1/057-p133-ocr-20.svg",
     "assets/restored/天文_1/057-p133-ocr-21.svg",
@@ -57,6 +58,11 @@
     "assets/restored/天文_1/060-p142-ocr-24.svg",
     "review/coverage/天文_1.json",
     "review/evidence/pilot/C6-B145-footers.svg",
+    "review/evidence/pilot/C6-B145-天文_1-056-byline.png",
+    "review/evidence/pilot/C6-B145-天文_1-056-heading.png",
+    "review/evidence/pilot/C6-B145-天文_1-056-next-heading.png",
+    "review/records/article-C6-B145-天文_1-056-followup.json",
+    "review/records/article-C6-B145-天文_1-056-opening-followup.json",
     "review/records/article-C6-B145-天文_1-057-6cdf00e257.json",
     "review/records/article-C6-B145-天文_1-058-e2837f348f.json",
     "review/records/article-C6-B145-天文_1-059-06ed4a93f7.json",
@@ -76,6 +82,7 @@
     "review/whole-pages/天文_1-0141.json",
     "review/whole-pages/天文_1-0142.json",
     "review/whole-pages/天文_1-0143.json",
+    "source/articles/天文_1/056.json",
     "source/articles/天文_1/057.json",
     "source/articles/天文_1/058.json",
     "source/articles/天文_1/059.json",
@@ -94,10 +101,12 @@
     "article-C6-B145-天文_1-057-6cdf00e257",
     "article-C6-B145-天文_1-058-e2837f348f",
     "article-C6-B145-天文_1-059-06ed4a93f7",
-    "article-C6-B145-天文_1-060-e84b1852ec"
+    "article-C6-B145-天文_1-060-e84b1852ec",
+    "article-C6-B145-天文_1-056-followup",
+    "article-C6-B145-天文_1-056-opening-followup"
   ],
   "checkpoint_article_sha256": {
-    "天文_1:056": "32746ae9b1872c433a34cbc141355636b1baa833d44187cefe8b0c987c4961a1",
+    "天文_1:056": "5c15a302bada0b53af1740643c028ec386593ddf54c28994da7adea4d81baf5f",
     "天文_1:057": "20b0f67d73b0384476f0f9e0cccb4bc89bdc7096a0cf9e15dbcb45d0a7c49706",
     "天文_1:058": "ffa428af0f49f2b1033b65765c90f7d2f50f4a7c0de6be00ff5c39108ff74603",
     "天文_1:059": "bbef7a6755d1b87e209c7d516407521179e42295919912a279bfc979821240cc",
@@ -121,10 +130,12 @@
     143
   ],
   "finished_at": "2026-12-16T07:07:20.822367+00:00",
-  "updated_at": "2026-12-16T07:07:20.822367+00:00",
+  "updated_at": "2026-12-17T19:07:06.068226+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "Article 056 remains unverified; historical unsafe viewing instructions are unchanged. The two eclipse tables in 058 were transcribed and checked against all 46 original rows.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the heading, 石工 byline and true end at PDF 131. Restored paired sunspot artwork. Missing opening material and historical direct-view guidance remain on editorial hold.",
+    "Restored four omitted historical and introductory paragraphs from PDF 129. The first paragraph and archived direct-viewing guidance remain held."
   ]
 }

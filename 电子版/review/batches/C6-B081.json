@@ -34,24 +34,30 @@
   "created_at": "2026-12-16T06:10:58.340066+00:00",
   "completed": [
     "化学_1:115",
-    "化学_1:116"
+    "化学_1:116",
+    "化学_1:117"
   ],
   "remaining": [
     "化学_1:114",
-    "化学_1:117",
     "化学_1:118"
   ],
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/114-mineral-photo.png",
     "assets/restored/化学_1/115-p245-ocr-08.svg",
     "assets/restored/化学_1/115-p245-ocr-09.svg",
     "assets/restored/化学_1/116-p247-ocr-10.svg",
     "assets/restored/化学_1/116-p247-ocr-11.svg",
+    "assets/restored/化学_1/117-sodium-lamp.png",
+    "assets/restored/化学_1/118-cermet-cartoon.png",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B081-footers.svg",
+    "review/records/article-C6-B081-化学_1-114-followup.json",
     "review/records/article-C6-B081-化学_1-115-668849cdde.json",
     "review/records/article-C6-B081-化学_1-116-2539cd2bcd.json",
+    "review/records/article-C6-B081-化学_1-117-fdd7d58b95.json",
+    "review/records/article-C6-B081-化学_1-118-followup.json",
     "review/records/mapping-C6-B081.json",
     "review/whole-pages/化学_1-0242.json",
     "review/whole-pages/化学_1-0243.json",
@@ -62,26 +68,33 @@
     "review/whole-pages/化学_1-0248.json",
     "review/whole-pages/化学_1-0249.json",
     "review/whole-pages/化学_1-0251.json",
+    "source/articles/化学_1/114.json",
     "source/articles/化学_1/115.json",
     "source/articles/化学_1/116.json",
+    "source/articles/化学_1/117.json",
+    "source/articles/化学_1/118.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B082.",
   "sealed_articles": {
     "化学_1:115": "article-C6-B081-化学_1-115-668849cdde",
-    "化学_1:116": "article-C6-B081-化学_1-116-2539cd2bcd"
+    "化学_1:116": "article-C6-B081-化学_1-116-2539cd2bcd",
+    "化学_1:117": "article-C6-B081-化学_1-117-fdd7d58b95"
   },
   "record_ids": [
     "mapping-C6-B081",
     "article-C6-B081-化学_1-115-668849cdde",
-    "article-C6-B081-化学_1-116-2539cd2bcd"
+    "article-C6-B081-化学_1-116-2539cd2bcd",
+    "article-C6-B081-化学_1-114-followup",
+    "article-C6-B081-化学_1-117-fdd7d58b95",
+    "article-C6-B081-化学_1-118-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:114": "67af231611c32f4db94e1d5c85eba71e7d521ce3875f6106eacf09f54c72e5e3",
+    "化学_1:114": "46ac0b253b6012f4d685713c1586ea94ed832ab5e221119a44a5a71317e6fb61",
     "化学_1:115": "37b00c202908d86b0d1f737bd1ee566efea0256f53da297e5fc8640d8bdbdf68",
     "化学_1:116": "0a860a11551251cd826e814cbfdcc4fc3d2b5a0077823b5c0a1345c1244c8293",
-    "化学_1:117": "b67e67584ba3bf675bd4f3c40ff01e47245ae1aed6298dc5947a827e58c434d6",
-    "化学_1:118": "2ef9adb2aaac7669d0203f868cf1b22ae0335e0642c891518a111fd7e4c63da4"
+    "化学_1:117": "57a9d9beb2ee2d06135c257557768a2abe4c4fe7172029ab7e015714cbb37072",
+    "化学_1:118": "f6de9f6d637e8e6faeccaea7897656d50b4111b8af9db7173744048461281d59"
   },
   "reviewed_pdf_pages": [
     242,
@@ -97,10 +110,13 @@
     252
   ],
   "finished_at": "2026-12-16T06:10:58.340066+00:00",
-  "updated_at": "2026-12-16T06:10:58.340066+00:00",
+  "updated_at": "2026-12-17T05:43:59.740521+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "114 asbestos handling and 117–118 specialized historical application/design remain unchanged and unverified, without exporting procedural illustrations. PDF250 and PDF252 legacy candidates include held preceding entries.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "114: completed a partial scan follow-up. The historic asbestos handling and end-use claims in p007–012 and associated application figures remain on editorial hold.",
+    "117: completed a partial scan follow-up. ",
+    "118: completed a partial scan follow-up. Specialized high-temperature applications and rocket figure remain on editorial hold."
   ]
 }

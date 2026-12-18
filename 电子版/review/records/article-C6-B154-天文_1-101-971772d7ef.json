@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B154-天文_1-101-971772d7ef",
+  "kind": "article_transcription",
+  "article_id": "天文_1:101",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "971772d7ef446db1e497f6c9a66b51fd062e86fd8a39052e7ca5354384e7e328",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:07:22.840919+00:00",
+  "method": "Compared the complete printed prose and illustration labels and verified both shared boundaries.\ntitle_author: Confirmed heading and printed 张翼轸 credit.\nbody: Compared every paragraph and restored missing particles and punctuation.\nformulas_tables: Confirmed there are no tables or displayed formulas.\nfigures_captions: Restored the original uncaptioned star field and lamp drawings.\nomissions_duplicates: Checked the prose around the illustrations and the page transition.\narticle_boundaries: Starts beneath 100 on PDF 241 and ends above 102 on PDF 242.",
+  "pdf_pages": [
+    241,
+    242
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "钱伯辰",
+      "after": "张翼轸",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "天上恒星都是自己发光的。每一颗恒星，就是一个遥远的“太阳”，有比太阳还大得多。只因它们距离我们太远了，看上去才成为一个个小小的星星。",
+      "after": "天上的恒星都是自己发光的。每一颗恒星，就是一个遥远的“太阳”，有的比太阳还大得多。只因它们距离我们太远了，看上去才成为一个个小小的星星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "但是，天文学家用望远镜观测星星时，每一颗星都只是一个小小光点，没有“芒”。如果采用更精确的方法-用照相机来拍摄照片，底片上星象，也都是圆圆亮点没有“芒”。",
+      "after": "但是，天文学家用望远镜观测星星时，每一颗星都只是一个小小的光点，没有“芒”。如果采用更精确的方法——用照相机来拍摄照片，底片上的星象，也都是圆圆的亮点，没有“芒”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "其实，这是人眼睛的一种毛病。因为人们的眼珠不是十分透明的，而是一种纤维组织，这种纤维是依六个方向排列成辐射状的。以致在人们看遥远的恒星时，眼珠的辐射构造就造成了一种错觉——星星有辐射状光芒。",
+      "after": "其实，这是人眼睛的一种毛病。因为人们的眼珠不是十分透明的，而是一种纤维组织，这种纤维是依六个方向排列成辐射状的。以致在人们看遥远的恒星时，眼珠的辐射构造就造成了一种错觉——星星有辐射状的光芒。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-star-field",
+      "before": "",
+      "after": "assets/restored/天文_1/101-star-field.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-lamp-and-pinhole",
+      "before": "",
+      "after": "assets/restored/天文_1/101-lamp-and-pinhole.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Printed 227, shared with 100. Verified the heading, opening paragraphs and star field."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Printed 228, includes the lamp drawing and closing credit, then the heading of 102."
+    }
+  ],
+  "images": []
+}

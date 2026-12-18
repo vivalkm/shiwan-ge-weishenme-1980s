@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B062-化学_1-023-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:023",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "470f81fd7a96f181e31a0f1127fe333513029dbe236a89ffd12091855134888e",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:35:19.119136+00:00",
+  "method": "Compared heading, byline, boundaries and ordinary refrigeration prose; retained the specific historical ozone hold.",
+  "pdf_pages": [
+    69,
+    70,
+    71
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "吸气",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "冷气，来自那格哒格哒歌唱着的冷气机。冷气机里主角，是“化学致冷剂”——氨（俗称“阿摩尼亚”）、氟代烷（俗称“氟里昂”）等。",
+      "after": "冷气，来自那格哒格哒歌唱着的冷气机。冷气机里的主角，是“化学致冷剂”——氨（俗称“阿摩尼亚”）、氟代烷（俗称“氟里昂”）等。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "化学致冷剂通常都是一些很易挥发，但稍一受压又很易凝成液体的东西。在压缩机里，它们受到压缩，经过液化管，很快变成了液体，送到贮液器里贮藏起来。然后流到冷冻管里。由于冷冻管里的压力很低，它们顿时挥发了，变成气体，象汗水蒸发时一样，要吸收大量的热量。冷冻管外面是一些水，化学致冷剂从水里夺走热量，使水温度大大下降，一般下降到4°C。“冷”就是从这儿来的。然后用水泵使冷水从喷水头里喷出来，用鼓风机使空气流经喷水头，冷水又从空气那里夺走热量。于是，空气温度也下降了，变成了潮润宜人的“冷气”。",
+      "after": "化学致冷剂通常都是一些很易挥发，但稍一受压又很易凝成液体的东西。在压缩机里，它们受到压缩，经过液化管，很快变成了液体，送到贮液器里贮藏起来。然后流到冷冻管里。由于冷冻管里的压力很低，它们顿时挥发了，变成气体，象汗水蒸发时一样，要吸收大量的热量。冷冻管外面是一些水，化学致冷剂从水里夺走热量，使水的温度大大下降，一般下降到4°C。“冷”就是从这儿来的。然后用水泵使冷水从喷水头里喷出来，用鼓风机使空气流经喷水头，冷水又从空气那里夺走热量。于是，空气的温度也下降了，变成了潮润宜人的“冷气”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "在冷气机里，化学致冷剂是循环使用——它们从冷陈管里出来，又被送到压缩机里去压缩。就这样，冷气机不断地工作着，给电影院送来了大量的冷气。",
+      "after": "在冷气机里，化学致冷剂是循环使用的——它们从冷冻管里出来，又被送到压缩机里去压缩。就这样，冷气机不断地工作着，给电影院送来了大量的冷气。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-cooling-system",
+      "before": "",
+      "after": "assets/restored/化学_1/023-cooling-system.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-cinema",
+      "before": "",
+      "after": "assets/restored/化学_1/023-cinema.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical occupied-room ozone passage in p009 remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Heading and first four paragraphs below the preceding article credit."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Compared the refrigeration explanation and restored the labeled diagram."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Confirmed the 叶永烈 closing credit and restored the cinema artwork."
+    }
+  ]
+}

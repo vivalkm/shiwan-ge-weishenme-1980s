@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B076-化学_1-093-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:093",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "0da40f5d023e75276f0a841d46308a64cc581599628d1f25455655c031a4ffba",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:41:40.928479+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "然而，可以另找办法：一沾上墨迹后，你应该立刻把衣服脱下来浸在水里，用饭粒搓洗，这样可以洗去墨迹。如果墨迹沾上很久了，那就不容易洗干净。",
+      "after": "然而，可以另找办法：一沾上墨迹后，你应该立刻把衣服脱下来浸在水里，用饭粒搓洗，这样可以洗去墨迹。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p008a",
+      "before": "",
+      "after": "如果墨迹沾上很久了，那就不容易洗干净。",
+      "why": "Restored the printed paragraph boundary."
+    }
+  ],
+  "unresolved": [
+    "PDF 198–200 / p003–p006 and part of p009 contain obsolete solvent-treatment directions. The corresponding PDF 199 drawings remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-093-heading.png",
+      "sha256": "7a9605e162a0d19b314576076213b33d36235064e2ab7c051bb3dc2fbf48188b",
+      "pdf_pages": [
+        198
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-093-byline.png",
+      "sha256": "9ae1ec63c9a6433d921f5773a4b0db0388137e27d6b8f6360f9034f45fa84c86",
+      "pdf_pages": [
+        200
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B076-化学_1-093-next-heading.png",
+      "sha256": "46e81a819e0cf27b88ea27457d9d25739d956d14e7d30e111929f77d228435fb",
+      "pdf_pages": [
+        200
+      ]
+    }
+  ],
+  "evidence": []
+}

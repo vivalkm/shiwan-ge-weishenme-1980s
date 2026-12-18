@@ -29,21 +29,33 @@
   "changed_files": [
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B085-footers.svg",
+    "review/evidence/pilot/C6-B085-化学_1-134-p0281-heading.png",
+    "review/evidence/pilot/C6-B085-化学_1-134-p0282-byline.png",
+    "review/evidence/pilot/C6-B085-化学_1-134-p0282-next-heading.png",
+    "review/evidence/pilot/C6-B085-化学_1-135-p0282-heading.png",
+    "review/evidence/pilot/C6-B085-化学_1-135-p0284-byline.png",
+    "review/evidence/pilot/C6-B085-化学_1-135-p0284-last-folio.png",
+    "review/records/article-C6-B085-化学_1-134-followup.json",
+    "review/records/article-C6-B085-化学_1-135-followup.json",
     "review/records/mapping-C6-B085.json",
     "review/whole-pages/化学_1-0281.json",
     "review/whole-pages/化学_1-0282.json",
     "review/whole-pages/化学_1-0283.json",
     "review/whole-pages/化学_1-0284.json",
+    "source/articles/化学_1/134.json",
+    "source/articles/化学_1/135.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B086.",
   "sealed_articles": {},
   "record_ids": [
-    "mapping-C6-B085"
+    "mapping-C6-B085",
+    "article-C6-B085-化学_1-134-followup",
+    "article-C6-B085-化学_1-135-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:134": "8c6bf570c50fcf1d22ad16e4ae6bbd4dd4d181b63560b7ebea49cfa9cd9c03be",
-    "化学_1:135": "50745168169145fb3f83e6e5febab20502b5de5b675a67944025d6d9d0689ab8"
+    "化学_1:134": "47f03978ce8ed2291ddf9110c31ec1df6919b076be9a891cecbaf1118bd82722",
+    "化学_1:135": "bdfcc2f3996b6fb2358ad341d49b88a377b6856598105ba5f98e901b172d5041"
   },
   "reviewed_pdf_pages": [
     281,
@@ -52,10 +64,12 @@
     284
   ],
   "finished_at": "2026-12-16T06:13:59.786589+00:00",
-  "updated_at": "2026-12-16T06:13:59.786589+00:00",
+  "updated_at": "2026-12-17T05:44:28.023082+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "134–135: hazardous radioactive compound handling and a historical isotope-specific numeric discrepancy remain in the unchanged legacy sources. PDF 284 is the final original page. No operational or nuclear-specific text extracted.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 281–282. PDF 281–282 / p004–p006: legacy radioactive luminous-compound handling and exposure claims. These passages remain unverified.",
+    "Follow-up checked printed heading, 刘有常 credit, and PDF 282–284. PDF 283–284 / p005–p006: isotope-specific example and numerical discrepancy in the laser separation discussion. These details remain archived and unverified."
   ]
 }

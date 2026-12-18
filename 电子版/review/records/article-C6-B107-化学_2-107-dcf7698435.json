@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B107-化学_2-107-dcf7698435",
+  "kind": "article_transcription",
+  "article_id": "化学_2:107",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "dcf7698435eb4db7e43e0e792775d86d527826b46eb5bca32526744b761386ca",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:48:42.478896+00:00",
+  "method": "Independent full scan comparison of printed prose and layout, followed by source correction and evidence checks.\ntitle_author: Confirmed printed heading and 叶永烈 credit, distinct from the preceding credit.\nbody: Compared all paragraphs, correcting punctuation and preserving the historical prose.\nformulas_tables: No formulas or tables. Compared numerical text as printed.\nfigures_captions: Restored the uncaptioned broken-egg cartoon with its own label.\nomissions_duplicates: Compared lines at the page transition and beside the artwork.\narticle_boundaries: Confirmed heading after 106 and the credit before 108.",
+  "pdf_pages": [
+    217,
+    218
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "鸡蛋发臭的秘密全在于蛋黄。蛋黄里有一些含硫的有机物，腐烂时，就产生了难闻的臭气一—硫化氢。",
+      "after": "鸡蛋发臭的秘密全在于蛋黄。蛋黄里有一些含硫的有机物，腐烂时，就产生了难闻的臭气——硫化氢。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "硫化氢不但很臭，而且是一种可以燃烧的气体。它一烧起来，就冒着淡蓝色的火焰，产生出一种刺鼻的气体—-二氧化硫，叫你眼泪纵横。",
+      "after": "硫化氢不但很臭，而且是一种可以燃烧的气体。它一烧起来，就冒着淡蓝色的火焰，产生出一种刺鼻的气体——二氧化硫，叫你眼泪纵横。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "在化学定性分析上，硫化氢很有用，因为它能与各种各样金属离子，形成五光十色的硫化物：硫化锌—一白色硫化锰一一肉色，硫化镉——黄色，硫化铁——黑色，硫化铅——黑色。化学分析工作者就常常利用这些颜色，来鉴别矿物里含有哪些金属。",
+      "after": "在化学定性分析上，硫化氢很有用，因为它能与各种各样金属离子，形成五光十色的硫化物：硫化锌——白色，硫化锰——肉色，硫化镉——黄色，硫化铁——黑色，硫化铅——黑色。化学分析工作者就常常利用这些颜色，来鉴别矿物里含有哪些金属。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-eggshell-cartoon",
+      "before": "",
+      "after": "assets/restored/化学_2/107-eggshell-cartoon.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 217,
+      "view": "full_page",
+      "note": "Printed folio 204 contains the 107 heading and first paragraphs plus its cartoon."
+    },
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Printed folio 205 concludes the article at 叶永烈 above 108."
+    }
+  ],
+  "images": []
+}

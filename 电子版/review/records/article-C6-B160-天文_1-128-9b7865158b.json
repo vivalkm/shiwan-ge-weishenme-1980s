@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B160-天文_1-128-9b7865158b",
+  "kind": "article_transcription",
+  "article_id": "天文_1:128",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9b7865158b8110a792da61ecb31c541293f09f60d1ec6ba88ce5f5bd6f331a8c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:23:13.992801+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    302,
+    303,
+    304
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谈祥柏",
+      "after": "王国忠",
+      "why": "Restored from printed heading or closing byline."
+    },
+    {
+      "target": "p006",
+      "before": "那时候，按照罗马习俗，许多判处死刑的犯人，都是在2月里执行的，所以人们认为这是一个不吉利月份。既然1年里要扣去1天，那么在2月份里扣去1天，让这个不吉利的月份短少1天好了。因此，2月份就成了29天。",
+      "after": "那时候，按照罗马习俗，许多判处死刑的犯人，都是在2月里执行的，所以人们认为这是一个不吉利的月份。既然1年里要扣去1天，那么在2月份里扣去1天，让这个不吉利的月份短少1天好了。因此，2月份就成了29天。",
+      "why": "Direct full-page comparison with the original scan."
+    },
+    {
+      "target": "fig-february-calendar",
+      "before": "",
+      "after": "assets/restored/天文_1/128-february-calendar.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 302,
+      "view": "full_page",
+      "note": "Full PDF page 302, printed 288, including the part of article 128 and its figures."
+    },
+    {
+      "pdf_page": 303,
+      "view": "full_page",
+      "note": "Full PDF page 303, printed 289, including the part of article 128 and its figures."
+    },
+    {
+      "pdf_page": 304,
+      "view": "full_page",
+      "note": "Full PDF page 304, printed 290, including the part of article 128 and its figures."
+    }
+  ],
+  "images": []
+}

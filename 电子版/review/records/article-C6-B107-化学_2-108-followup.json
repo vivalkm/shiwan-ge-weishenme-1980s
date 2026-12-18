@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B107-化学_2-108-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:108",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "c2e7721ef82cf76a780368c77d209fd5f20dec7ccc8546fce5b07132e348c2b6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:41.511718+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected prose directly against the scanned edition.",
+  "pdf_pages": [
+    218,
+    219,
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "王缉民",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "“酿造酱油”是我国独创的、具有民族特色发酵食品一种，早在公元前十二世纪，在我国《周礼》一书中就有制酱油的记载。",
+      "after": "“酿造酱油”是我国独创的、具有民族特色的发酵食品的一种，早在公元前十二世纪，在我国《周礼》一书中就有制酱油的记载。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p008",
+      "before": "酿造酱油是利用发酵微生物把蛋白质、淀粉经过复杂的发酵作用变成，里面含有鲜味的氨基酸和芳香的酯类，还有少量有机酸、酒※醬油精、戊糖和甲基成糖。成糖、甲基成糖和氨基酸一结合，就变成鲜艳红褐色了，酱油的颜色就是这样得来的。",
+      "after": "酿造酱油是利用发酵微生物，把蛋白质、淀粉经过复杂的发酵作用变成的，里面含有鲜味的氨基酸和芳香的酯类，还有少量有机酸、酒精、戊糖和甲基戊糖。戊糖、甲基戊糖和氨基酸一结合，就变成鲜艳红褐色了，酱油的颜色就是这样得来的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "酱油既是有营养价值的调味品，它对在空气中浮游浪涉的微生物就有吸引力。最喜欢“吃”酱油的微生物是“日本接合酵母”、“圆形酵母”和“酵母”等几种野生酵母，它们一旦闯进酱油中来，就欢天喜地地“落地生根”，生子生孙。这样一来，几天工夫，酱油表面就长出一层“白浮”。“白浮”实际上就是一层菌膜。",
+      "after": "酱油既是有营养价值的调味品，它对在空气中浮游浪荡的微生物就有吸引力。最喜欢“吃”酱油的微生物是“日本接合酵母”、“圆形酵母”和“醭酵母”等几种野生酵母，它们一旦闯进酱油中来，就欢天喜地地“落地生根”，生子生孙。这样一来，几天工夫，酱油表面就长出一层“白浮”。“白浮”实际上就是一层菌膜。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-soy-sauce-bottle",
+      "before": "",
+      "after": "assets/restored/化学_2/108-soy-sauce-bottle.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-yeast-and-film",
+      "before": "",
+      "after": "assets/restored/化学_2/108-yeast-and-film.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical home-preservation advice in p012–015 and p020–022 remains an editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "The new heading starts below the earlier byline. Verified the bottle drawing and opening prose."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Verified introductory and explanatory prose and the soy sauce diagram."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Verified explanatory opening, then isolated the historical preservation advice."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "The article ends at the verified 王缉民 credit above article 109."
+    }
+  ]
+}

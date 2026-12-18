@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B152-天文_1-095-52049afdf3",
+  "kind": "article_transcription",
+  "article_id": "天文_1:095",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "52049afdf30d01416543a2a722f52dd67ba9446f20f5a198ec05201dd30ea5a8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:38:35.065964+00:00",
+  "method": "Compared complete printed text, diagrams, labels, heading and final credit directly with the original PDF.\ntitle_author: Confirmed opening on PDF 226 and the 南天 credit on 229.\nbody: Compared every paragraph and corrected dropped prose and embedded diagram OCR.\nformulas_tables: Checked all printed dates, times, counts and period statements. No displayed formula or table.\nfigures_captions: Restored the forest meteor artwork and paired orbit comparison with original labels.\nomissions_duplicates: Checked prose beside both figures and each of the page breaks.\narticle_boundaries: Starts below the preceding credit on 226 and closes above 096 on 229.",
+  "pdf_pages": [
+    226,
+    227,
+    228,
+    229
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "高树",
+      "after": "南天",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "有的流星群和彗星很有关系。彗星在运行时，由于内部气体爆炸，由于太阳压力的作用，或由于和流星体碰撞而逐渐瓦解。瓦解过程中抛出的尘粒逐渐脱离彗星，形成了流星群。例如比拉彗星，根据计算，它在1872年很接近地球，最适合于观测。可是虽经天文工作者用心探寻，都没有发现。但在那一年11月27日的夜里，当地球穿过比拉彗星轨道时，在欧洲和北美洲的许多地方，都看到了一阵极大的流星雨。这说明比拉彗星已经瓦解了，这一流星群就是由比拉彗星的残骸形成的。",
+      "after": "有的流星群和彗星很有关系。彗星在运行时，由于内部气体爆炸，由于太阳压力的作用，或由于和流星体碰撞而逐渐瓦解。瓦解过程中抛出的尘粒逐渐脱离彗星，形成了流星群。例如比拉彗星，根据计算，它在1872年很接近地球，最适合于观测。可是虽经天文工作者用心探寻，都没有发现。但在那一年11月27日的夜里，当地球穿过比拉彗星的轨道时，在欧洲和北美洲的许多地方，都看到了一阵极大的流星雨。这说明比拉彗星已经瓦解了，这一流星群就是由比拉彗星的残骸形成的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "另一类流星群，它的尘粒物质大量集中在一起，这一团流星尘粒只有每公转了一周以后，才会重新和地球相遇。例如狮子座流星群，它的公转周期是33年。虽然每年11月14日到20日会出现狮子座流星雨，但在一般年份里，流星雨中出现的流星数很少。只有每过33年才出现一次浓密灿烂的流星雨，象1833年和1866年出现过的那样，有些地（地球緔子座流星群英仙座流星群方一小时内可以看到几十万颗流星。",
+      "after": "另一类流星群，它的尘粒物质大量集中在一起，这一团流星尘粒只有每公转了一周以后，才会重新和地球相遇。例如狮子座流星群，它的公转周期是33年。虽然每年11月14日到20日会出现狮子座流星雨，但在一般年份里，流星雨中出现的流星数很少。只有每过33年才出现一次浓密灿烂的流星雨，象1833年和1866年出现过的那样，有些地方一小时内可以看到几十万颗流星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-meteors-in-night-sky",
+      "before": "",
+      "after": "assets/restored/天文_1/095-meteors-in-night-sky.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-meteor-stream-orbits",
+      "before": "",
+      "after": "assets/restored/天文_1/095-meteor-stream-orbits.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Printed 212. Starts near the bottom beneath the 094 byline."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Printed 213. 095 only; completes the introduction and discusses meteor-stream origin."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Printed 214. 095 only; the illustrations and annual/periodic shower descriptions."
+    },
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Printed 215. Closes above the heading of 096 at the printed 南天 credit."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B105-化学_2-098-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:098",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ec4b651482495559a7290acdea8d25900459b2ee948a1f1ecc3e09f22da1d2b2",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:06:22.565000+00:00",
+  "method": "Compared both printed boundaries, the heading, and the closing credit directly against the original scan.",
+  "pdf_pages": [
+    204,
+    205,
+    206
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "193",
+      "after": "192",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical ripening procedure involving flammable gas in p007–p009 remains on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B105-化学_2-098-p0204-heading.png",
+      "sha256": "602895acee6e3236af9cfc3e98bb4d671420363d500ed6c6952110c9f6912486",
+      "pdf_pages": [
+        204
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B105-化学_2-098-p0205-byline.png",
+      "sha256": "7b2ebc2c190b6ede6d6fd2931b8d9dd0d19ee566a78a573f5a48974f2660e09c",
+      "pdf_pages": [
+        205
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B105-化学_2-098-p0206-next-heading.png",
+      "sha256": "b17d282e3c93ed0aca0066efcce01c9b8e8c22c8561dc92480644a096c2e7a08",
+      "pdf_pages": [
+        206
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "Confirmed the original heading on PDF 204."
+    },
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Identified the final paragraph and printed 叶永烈 credit on PDF 205."
+    }
+  ]
+}

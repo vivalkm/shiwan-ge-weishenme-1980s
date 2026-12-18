@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B070-化学_1-060-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:060",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "f641cf17852e6de9d3ce97daae7f15643184915856dc7f333a05dee997866e13",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:28.221394+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶树滋",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "124",
+      "after": "123",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "你瞧瞧钟表上那蓝黑色的指针是蓝闪闪的，发条也都是蓝黑色，都因为穿上了这件蓝衣服缘故。（叶永烈）",
+      "after": "你瞧瞧钟表上那蓝黑色的指针是蓝闪闪的，发条也都是蓝黑色，都因为穿上了这件蓝衣服的缘故。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "The historic hot chemical treatment in p003 and procedure illustrations remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Verified heading and opening after the previous 叶树滋 credit."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Confirmed the actual 叶永烈 credit and isolated the industrial treatment account. Article 061 begins on PDF 138."
+    }
+  ]
+}

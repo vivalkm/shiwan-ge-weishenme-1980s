@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B093-化学_2-039-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:039",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "a6e36a300def7d635bcdc7a3caf896983395a935ef5ae34bf56558b92bc07cb9",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:31.344392+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "过了半年，轮船的速度只及刚下水时一半。",
+      "after": "过了半年，轮船的速度只及刚下水时的一半。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "是轮船的发动机出了毛病？不，经过检查，发动机好好的，是船壳钢板被腐蚀了？不，轮船浑身涂着油漆，海水不能浸蚀船壳钢板。",
+      "after": "是轮船的发动机出了毛病？不，经过检查，发动机好好的。是船壳钢板被腐蚀了？不，轮船浑身涂着油漆，海水不能浸蚀船壳钢板。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "在浮船坞里，当人们把整条船托出水面时，一下子就明白了：原来，轮船浑身长了长长的“胡子”。这“胡子”阻碍着轮船前进，降低了轮船的速度。",
+      "after": "在浮船坞里，当人们把整条船托出水面时，一下子就明白了：原来，轮船浑身长了长长的“胡子”，这“胡子”阻碍着轮船前进，降低了轮船的速度。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p011",
+      "before": "这些海洋附着生物，刚生下来的幼体通常是在海水中漂游的。一旦碰上了轮船就吸附在船底，逐渐变为成体，不再到处“流浪”，终生过着附着生活。特别是在热带海洋中，这种附着生物更多，生长又快。",
+      "after": "这些海洋附着生物，刚生下来的幼体，通常是在海水中漂游的。一旦碰上了轮船就吸附在船底，逐渐变为成体，不再到处“流浪”，终生过着附着生活。特别是在热带海洋中，这种附着生物更多，生长又快。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p012",
+      "before": "轮船外壳自从被这许多不买票的“旅客”搭乘之后，速度当然慢了下来。据人们调查，如果水下部分的船壳有46%的面积长了平均厚度为4毫米的附着生物，就需要增加50%的动力，才能维持原来速度。看来，人们不能不想办法赶走这些不买票的“旅客”！",
+      "after": "轮船外壳自从被这许多不买票的“旅客”搭乘之后，速度当然慢了下来。据人们调查，如果水下部分的船壳有46%的面积长了平均厚度为4毫米的附着生物，就需要增加50%的动力，才能维持原来的速度。看来，人们不能不想办法赶走这些不买票的“旅客”！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "是轮船的发动机出了毛病？不，经过检查，发动机好好的。是船壳钢板被腐蚀了？不，轮船浑身涂着油漆，海水不能浸蚀船壳钢板。",
+      "after": "是轮船的发动机出了毛病？不，经过检查，发动机好好的。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007b",
+      "before": "",
+      "after": "是船壳钢板被腐蚀了？不，轮船浑身涂着油漆，海水不能浸蚀船壳钢板。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-fouled-ship",
+      "before": "",
+      "after": "assets/restored/化学_2/039-fouled-ship.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-biofouling-taxa",
+      "before": "",
+      "after": "assets/restored/化学_2/039-biofouling-taxa.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The hazardous historic antifouling additives in p013 remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Verified clean start, opening claims and ship illustration."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Verified the biofouling text and labeled taxa; isolated historic toxic additives."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Verified closing credit above article 040."
+    }
+  ]
+}

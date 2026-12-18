@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B083-化学_1-126-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:126",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "21b79a09f455c68426325b86539f053221305eca3ebbebf2e8125fe27ee7d85f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:44:22.528682+00:00",
+  "method": "Compared the original heading, closing credit, and adjacent heading or final original folio. Kept the identified historical passage on editorial hold.",
+  "pdf_pages": [
+    264,
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶承烈",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 264–266 / p002–p004 and p007–p010: historical match chemistry, ignition examples, and associated handling images."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B083-化学_1-126-p0264-heading.png",
+      "sha256": "bf059f7659cd045a22981eab127c7f1f74b067bb2581f66282f4b5b1b77ea91f",
+      "pdf_pages": [
+        264
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B083-化学_1-126-p0266-byline.png",
+      "sha256": "90a2f08f1b358f59b80e0f4a9ddddf1871e18cc7dd5dd0e1c40088e13acf030b",
+      "pdf_pages": [
+        266
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B083-化学_1-126-p0266-next-heading.png",
+      "sha256": "f4d3aa595ad1a1885412b0d0fbf3ce09b06b45495cd1afed972ed8b5e8790658",
+      "pdf_pages": [
+        266
+      ]
+    }
+  ],
+  "evidence": []
+}

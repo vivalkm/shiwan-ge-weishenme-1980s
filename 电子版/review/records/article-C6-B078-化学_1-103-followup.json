@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B078-化学_1-103-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:103",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "a04b1669faf94efa83ef9e2367597f5671b97c0d120891ff7c027080d4ced1b2",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:42:52.855396+00:00",
+  "method": "Compared the printed heading, closing credit, and adjacent heading. Compared safe prose on its original folios.",
+  "pdf_pages": [
+    218,
+    219
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "邵秀峰",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "人们常常爱用“与钢铁一样坚强”这样的语句。古今中外文章，从来没有谁这样写过：“与玻璃一样坚强！”",
+      "after": "人们常常爱用“与钢铁一样坚强”这样的语句。古今中外的文章，从来没有谁这样写过：“与玻璃一样坚强！”",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "在钢筋水泥里，钢是“臂头”，水泥是“肉”。而玻璃钢也有点与钢筋水泥差不多：人们把玻璃熔化，拉成细丝。玻璃丝很有弹性，可以纺成纱，织成布。人们把一层层的玻璃有压在一起，放在热烧塑料里加热处理。这样，就制成了以塑料为肉、玻璃丝为胃的玻璃钢（学名叫玻璃增强塑料）。",
+      "after": "在钢筋水泥里，钢是“骨头”，水泥是“肉”。而玻璃钢也有点与钢筋水泥差不多：人们把玻璃熔化，拉成细丝。玻璃丝很有弹性，可以纺成纱，织成布。人们把一层层的玻璃布压在一起，放在热熔的塑料里加热处理。这样，就制成了以塑料为肉、玻璃丝为骨的玻璃钢（学名叫玻璃增强塑料）。",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 218 / p002 and the end of p005 on PDF 219 have historical ballistic and military end-use remarks. Those paragraphs were not rewritten."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-103-p0218-heading.png",
+      "sha256": "dd2c34d4d2745776d19eded67ba8ae97cb4761a0292f196830bde3c2fe1d33fb",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-103-p0219-byline.png",
+      "sha256": "e5de1bf34f7a4df5a5f5652f108f023a570ece553af284edf1fa76798a81790c",
+      "pdf_pages": [
+        219
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B078-化学_1-103-p0219-next-heading.png",
+      "sha256": "69518ba55a5d585fadce273c19e126f9029a9f2267062e4cc05364452da1bfab",
+      "pdf_pages": [
+        219
+      ]
+    }
+  ],
+  "evidence": []
+}

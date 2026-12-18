@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B108-化学_2-115-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:115",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "220735f0a5aca03ac70ed5ff6e4b93fbe4fe7f01ffea77225057dbd1c26765ef",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:47.064651+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected prose directly against the scanned edition.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "王缉民",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "桃、杏等水果，放不了几天就会烂掉。把桃、杏制成蜜饯桃脯〔f］和蜜钱杏脯，就可以保存很长时间不坏，这是什么道理呢？",
+      "after": "桃、杏等水果，放不了几天就会烂掉。把桃、杏制成蜜饯桃脯和蜜饯杏脯，就可以保存很长时间不坏，这是什么道理呢？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "桃、杏会腐烂，是腐败性微生物猖狂捣蛋的结果。桃、杏用浓厚糖浆饯渍以后，腐败性微生物就不能在里面兴风作浪，所以蜜饯桃脯、杏脯就可以长时间保存不坏了。",
+      "after": "桃、杏会腐烂，是腐败性微生物猖狂捣蛋的结果。桃、杏用浓厚糖浆饯渍以后，腐败性微生物就不能在里面兴风作浪，所以蜜饯的桃脯、杏脯就可以长时间保存不坏了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-candied-fruit",
+      "before": "",
+      "after": "assets/restored/化学_2/115-candied-fruit.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historic sanitation example in p013 remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Confirmed heading and opening paragraphs below article 114. The milk illustration belongs to 114."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Confirmed the candied-fruit drawing and explanatory paragraphs."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Confirmed article extent and 王缉民 credit above the next heading."
+    }
+  ]
+}

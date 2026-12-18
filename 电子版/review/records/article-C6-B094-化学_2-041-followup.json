@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B094-化学_2-041-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:041",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "a62e00b3fdb623f83e03b939d9ac9546b86cb11e2e95006be4823d71fa053f7c",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:31.626153+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    99,
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [],
+  "unresolved": [
+    "Specialized rocketry coating details remain on editorial hold. Two readings confirm 鲍荣 in the closing credit. The last glyph resembles 辉, but the scan cannot support an exact reading. Compare with a clearer printing before changing the author."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B094-化学_2-041-p0101-closing-credit.png",
+      "sha256": "bce52d9e0b139bb9ce75051e1004a8791d424b53c3f91bee79a97e88d1b89d2d",
+      "pdf_pages": [
+        101
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Verified exact heading and start after article 040."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Verified the closing position immediately before article 042 and isolated a scan crop of the printed credit."
+    }
+  ]
+}

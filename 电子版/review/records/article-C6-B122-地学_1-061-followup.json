@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B122-地学_1-061-followup",
+  "kind": "article_transcription",
+  "article_id": "地学_1:061",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "028c57c2b2f3dc6aebdfa921800ddc3829d33e0785f86be9f1a65e4b63ec44bb",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:37.419438+00:00",
+  "method": "Compared the original heading and closing credit, both article boundaries, and the safe geology and salinity prose in p002–p004.",
+  "pdf_pages": [
+    163,
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "肖建亨",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "死海这个特点的确非常有趣。可是，喜欢提“为什么”的读者，一定又会产生这样的问题：为什么世界大洋表层海水含盐量平均只有千分之三十五左右，而死海的含盐量却这么高呢？这真是一个值得讨论的问题。",
+      "after": "死海这个特点的确非常有趣。可是，喜欢提“为什么”的读者，一定又会产生这样的问题：为什么世界大洋表层海水的含盐量平均只有千分之三十五左右，而死海的含盐量却这么高呢？这真是一个值得讨论的问题。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "我们都知道，水，是一种本领强大的溶剂。而流入死海的河流的四周，却大半都是一些沙漠和石灰岩岩石。在这些荒漠和岩层里，含有大量矿物盐。因此，流入死海的河水，都含有很高的盐分。由于死海是没有出口的，这些矿物盐就全部留在死海里了。同时，又加上约旦是一个炎热、干旱而又少雨的地区。死海就象一个沉在山凹里的、没有任何漏洞的“锅”一样，而烈日又不断地使这口“锅”里水大量蒸发。天长日久，海水里的盐分就越积越多，越来越浓了！结果，在这样浓的咸水里，除掉细菌之外，什么生物都不能存在，因而得了一个不很光彩的名字——死海！",
+      "after": "我们都知道，水，是一种本领强大的溶剂。而流入死海的河流的四周，却大半都是一些沙漠和石灰岩岩石。在这些荒漠和岩层里，含有大量的矿物盐。因此，流入死海的河水，都含有很高的盐分。由于死海是没有出口的，这些矿物盐就全部留在死海里了。同时，又加上约旦是一个炎热、干旱而又少雨的地区。死海就象一个沉在山凹里的、没有任何漏洞的“锅”一样，而烈日又不断地使这口“锅”里的水大量蒸发。天长日久，海水里的盐分就越积越多，越来越浓了！结果，在这样浓的咸水里，除掉细菌之外，什么生物都不能存在，因而得了一个不很光彩的名字——死海！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-basin",
+      "before": "",
+      "after": "assets/restored/地学_1/061-basin.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-evaporation",
+      "before": "",
+      "after": "assets/restored/地学_1/061-evaporation.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 163 / p001 contains unsafe historical swimming reassurance. The adjoining swimmer illustration is held with that passage for editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B122-地学_1-061-heading.png",
+      "sha256": "f16d9aa63b5076f45e760337c30c8f3702ad74a4dff203ed004c3f66baeb857b",
+      "pdf_pages": [
+        163
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B122-地学_1-061-byline.png",
+      "sha256": "eab6fabbce1c1f768ac9ea0bbf17aaf1dab030ac09f2da7fd316ebf82b4594af",
+      "pdf_pages": [
+        164
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B122-地学_1-061-next-heading.png",
+      "sha256": "888926cf9847441daef8fbe588d9d7e9ccbbac17a071ed6ef5ec15d09375084a",
+      "pdf_pages": [
+        164
+      ]
+    }
+  ],
+  "evidence": []
+}

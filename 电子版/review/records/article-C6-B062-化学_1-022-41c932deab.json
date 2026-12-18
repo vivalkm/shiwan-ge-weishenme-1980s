@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B062-化学_1-022-41c932deab",
+  "kind": "article_transcription",
+  "article_id": "化学_1:022",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "41c932deabafdfa5ed03848bf9d9094edb728b764a1fa66cd6ed8ac13bb9179f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:34:57.621814+00:00",
+  "method": "Independent full scan comparison, followed by source and illustration recheck.\ntitle_author: Confirmed opening quotation mark and 叶永烈 credit.\nbody: Checked all seven paragraphs against the three scan pages.\nformulas_tables: No tables or equations; compared printed temperature and pressure values.\nfigures_captions: Restored the margin illustration with its internal labels.\nomissions_duplicates: Checked transitions and the prose wrapping around the illustration.\narticle_boundaries: Confirmed PDF 67 heading and PDF 69 credit before 023.",
+  "pdf_pages": [
+    67,
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "干冰”是冰吗？",
+      "after": "“干冰”是冰吗？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "叶永烈",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "在美国南部的德克萨斯地方，曾经发生过一件奇怪事：有一次，几个美国的地质勘探队员去勘探油矿。他们用钻探机往地下打孔，钻到很深地方。",
+      "after": "在美国南部的德克萨斯地方，曾经发生过一件奇怪的事：有一次，几个美国的地质勘探队员去勘探油矿。他们用钻探机往地下打孔，钻到很深的地方。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "如果把二氧化碳装在一个钢筒里，再一加压力，就变成水一样的液体了。如果温度更低一些，那它就变成白色的东西，宛如冬天的雪花，这就是干冰。不过，它比雪更细一些，并且，千万不能直接用手去拿，因为它的温度低到-78.5°C，会把手你伤的。冻伤后，皮肤上出现黑色的斑点，过几天就开始遗烂。",
+      "after": "如果把二氧化碳装在一个钢筒里，再一加压力，就变成水一样的液体了。如果温度更低一些，那它就变成白色的东西，宛如冬天的雪花，这就是干冰。不过，它比雪更细一些，并且，千万不能直接用手去拿，因为它的温度低到-78.5°C，会把手冻伤的。冻伤后，皮肤上出现黑色的斑点，过几天就开始溃烂。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "有趣的是，由于干冰温度很低，它急剧升华的时候，会使周围空气温度迅速降低，空气里的水蒸汽就凝结成雾。在电影制片厂摄影棚里撒点干冰，就可以造成云雾缭绕的景象。如《孙悟空三打白骨精》《宝莲灯》等影片中那些云雾缭绕的镜头，就是请干冰“帮忙”拍摄而成。",
+      "after": "有趣的是，由于干冰温度很低，它急剧升华的时候，会使周围的空气温度迅速降低，空气里的水蒸汽就凝结成雾。在电影制片厂摄影棚里撒点干冰，就可以造成云雾缭绕的景象。如《孙悟空三打白骨精》、《宝莲灯》等影片中那些云雾缭绕的镜头，就是请干冰“帮忙”拍摄而成。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "在合适情况下，从飞机上往云朵里撒干冰，还可以进行人工降雨哩。",
+      "after": "在合适的情况下，从飞机上往云朵里撒干冰，还可以进行人工降雨哩。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-dry-ice-industry",
+      "before": "",
+      "after": "assets/restored/化学_1/022-dry-ice-industry.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Heading and opening account on printed folio 53."
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Continuation and margin artwork on printed folio 54."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "The account closes at 叶永烈 before 023 on printed folio 55."
+    }
+  ],
+  "images": []
+}

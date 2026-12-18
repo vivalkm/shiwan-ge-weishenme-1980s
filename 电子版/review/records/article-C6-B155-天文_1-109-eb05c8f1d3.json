@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B155-天文_1-109-eb05c8f1d3",
+  "kind": "article_transcription",
+  "article_id": "天文_1:109",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "eb05c8f1d337a53cdc1cf900d04e0906577d456a2157d0eb6114cae603c4347f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:11:51.760197+00:00",
+  "method": "Compared all prose and the original neighboring headings with the full scan.\ntitle_author: Confirmed title and 陈祥、张翼轸 closing credit.\nbody: Compared every paragraph, including two original paragraph boundaries and the listed stars.\nformulas_tables: No tables or displayed formulas. Compared the printed speeds and times.\nfigures_captions: Restored all three Big Dipper diagram panels with their original labels.\nomissions_duplicates: Compared all prose beside the figure and at the page transition.\narticle_boundaries: Starts at the top of PDF 256 and ends on PDF 257. A different article begins on PDF 258.",
+  "pdf_pages": [
+    256,
+    257
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陈祥张翼珍",
+      "after": "陈祥、张翼轸",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "244",
+      "after": "243",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "猎户星座的参宿七这颗星，以每秒钟21公里的速度飞离地球；御夫星座里面的五车二星更要快一些，每秒钟是30公里；金牛星座毕宿五星更快了，每秒钟就有54公里。它们离地球一天比一天远了。",
+      "after": "猎户星座的参宿七这颗星，以每秒钟21公里的速度，飞离地球；御夫星座里面的五车二星更要快一些，每秒钟是30公里；金牛星座的毕宿五星更快了，每秒钟就有54公里。它们离地球一天比一天远了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "此外还有好些速度更快的恒星，它们的速度高达每秒二三百公里，又如天鸽星座里面的一颗星，运动的速度竟然高达每秒583公里，这真是星星中的快跑能手了1恒星动的那么快，为什么我们看不出？",
+      "after": "此外还有好些速度更快的恒星，它们的速度高达每秒二、三百公里，又如天鸽星座里面的一颗星，运动的速度竟然高达每秒583公里，这真是星星中的快跑能手了！恒星动的那么快，为什么我们看不出？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "事实上它们不但不是静止不动，而是大动特动。还有些恒星的速度，就连人造卫星、宇宙火箭也难能赶上。更奇怪的是恒星在天上运动，各有各的方向，有的向地球方向奔来，有的离地球飞去；而且快慢也不相同。真象运动场上的健将，你赶我追，此争彼夺，热闹极了。你知道天狼星吗？它就以每秒8公里的速度朝地球方向奔来；织女星呢，又要快一些，每秒钟14公里；牛郎星更快了，每秒钟就有26公里。这不是比人造卫星、宇宙火箭快好几倍吗。",
+      "after": "事实上它们不但不是静止不动，而是大动特动。还有些恒星的速度，就连人造卫星、宇宙火箭也难能赶上。更奇怪的是恒星在天上运动，各有各的方向，有的向地球方向奔来，有的离地球飞去；而且快慢也不相同。真象运动场上的健将，你赶我追，此争彼夺，热闹极了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "你知道天狼星吗？它就以每秒8公里的速度朝地球方向奔来；织女星呢，又要快一些，每秒钟14公里；牛郎星更快了，每秒钟就有26公里。这不是比人造卫星、宇宙火箭快好几倍吗。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "此外还有好些速度更快的恒星，它们的速度高达每秒二、三百公里，又如天鸽星座里面的一颗星，运动的速度竟然高达每秒583公里，这真是星星中的快跑能手了！恒星动的那么快，为什么我们看不出？",
+      "after": "此外还有好些速度更快的恒星，它们的速度高达每秒二、三百公里，又如天鸽星座里面的一颗星，运动的速度竟然高达每秒583公里，这真是星星中的快跑能手了！",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "恒星动的那么快，为什么我们看不出？",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-big-dipper-past-and-future",
+      "before": "",
+      "after": "assets/restored/天文_1/109-big-dipper-past-and-future.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Printed 242. Heading, stellar motion and examples, ending mid-paragraph."
+    },
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Printed 243. Big Dipper diagram, remaining prose and two-author credit."
+    }
+  ],
+  "images": []
+}

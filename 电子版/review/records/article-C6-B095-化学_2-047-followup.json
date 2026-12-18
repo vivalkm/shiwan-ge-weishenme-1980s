@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B095-化学_2-047-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:047",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "01efcecdd918b0b6896b5b5f6b692a0eec29b5eedf6c78d02a0669cf4d1ff9c4",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:04:32.311961+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    110,
+    111,
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "你看见过碘的晶体吗？它是灰黑色的结晶。在晶体四周，总是罩着一层紫色的“云”—碘的蒸气。原来，碘虽然是固体，但与酒精、水等一样，很易挥发，变成蒸气。所不同的只是：碘可以不经液态直接变为蒸气，这在化学上叫做“升华”。",
+      "after": "你看见过碘的晶体吗？它是灰黑色的结晶。在晶体四周，总是罩着一层紫色的“云”——碘的蒸气。原来，碘虽然是固体，但与酒精、水等一样，很易挥发，变成蒸气。所不同的只是：碘可以不经液态直接变为蒸气，这在化学上叫做“升华”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p006",
+      "before": "在衣柜、衣稍里，常常暗藏着敌人蠹［du］鱼，它专爱吃羊毛衣物。一件好端端的羊毛衣，收藏得不好，往往会被它咬成许多小洞洞。人闻了樟脑蒸气感到很香，蠹鱼闻了就受不了。因为樟脑是很强烈的驱虫剂。这样，在衣橱、衣維里放了樟脑丸，蠹鱼就不敢来了。",
+      "after": "在衣柜、衣箱里，常常暗藏着敌人蠹鱼，它专爱吃羊毛衣物。一件好端端的羊毛衣，收藏得不好，往往会被它咬成许多小洞洞。人闻了樟脑蒸气感到很香，蠹鱼闻了就受不了。因为樟脑是很强烈的驱虫剂。这样，在衣橱、衣箱里放了樟脑丸，蠹鱼就不敢来了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p011",
+      "before": "手表不能放在搁了萘球的箱子里，因为萘蒸气进入手表以后，会与机油起化学作用而使它凝固，失去润滑作用损害手表精确度。",
+      "after": "手表不能放在搁了萘球的箱子里，因为萘蒸气进入手表以后，会与机油起化学作用而使它凝固，失去润滑作用，损害手表精确度。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-camphor-tree",
+      "before": "",
+      "after": "assets/restored/化学_2/047-camphor-tree.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-sublimation",
+      "before": "",
+      "after": "assets/restored/化学_2/047-sublimation.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-mothballs",
+      "before": "",
+      "after": "assets/restored/化学_2/047-mothballs.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "Historical pesticide handling in the later article remains on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Verified heading and opening after article 046."
+    },
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Verified natural-history prose and the tree and sublimation illustrations."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Compared benign prose and isolated dated pesticide and chemical processes."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Verified closing 叶永烈 credit above article 048."
+    }
+  ]
+}

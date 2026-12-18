@@ -46,6 +46,26 @@
   "changed_files": [
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B084-footers.svg",
+    "review/evidence/pilot/C6-B084-化学_1-129-p0270-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-129-p0273-byline.png",
+    "review/evidence/pilot/C6-B084-化学_1-129-p0273-next-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-130-p0273-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-130-p0275-byline.png",
+    "review/evidence/pilot/C6-B084-化学_1-130-p0275-next-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-131-p0275-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-131-p0277-byline.png",
+    "review/evidence/pilot/C6-B084-化学_1-131-p0277-next-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-132-p0277-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-132-p0278-byline.png",
+    "review/evidence/pilot/C6-B084-化学_1-132-p0279-next-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-133-p0279-heading.png",
+    "review/evidence/pilot/C6-B084-化学_1-133-p0281-byline.png",
+    "review/evidence/pilot/C6-B084-化学_1-133-p0281-next-heading.png",
+    "review/records/article-C6-B084-化学_1-129-followup.json",
+    "review/records/article-C6-B084-化学_1-130-followup.json",
+    "review/records/article-C6-B084-化学_1-131-followup.json",
+    "review/records/article-C6-B084-化学_1-132-followup.json",
+    "review/records/article-C6-B084-化学_1-133-followup.json",
     "review/records/mapping-C6-B084.json",
     "review/whole-pages/化学_1-0270.json",
     "review/whole-pages/化学_1-0271.json",
@@ -58,19 +78,29 @@
     "review/whole-pages/化学_1-0278.json",
     "review/whole-pages/化学_1-0280.json",
     "review/whole-pages/化学_1-0281.json",
+    "source/articles/化学_1/129.json",
+    "source/articles/化学_1/130.json",
+    "source/articles/化学_1/131.json",
+    "source/articles/化学_1/132.json",
+    "source/articles/化学_1/133.json",
     "source/context/illus.json"
   ],
   "next_action": "Resume C6-B085.",
   "sealed_articles": {},
   "record_ids": [
-    "mapping-C6-B084"
+    "mapping-C6-B084",
+    "article-C6-B084-化学_1-129-followup",
+    "article-C6-B084-化学_1-130-followup",
+    "article-C6-B084-化学_1-131-followup",
+    "article-C6-B084-化学_1-132-followup",
+    "article-C6-B084-化学_1-133-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:129": "7a6627329b30480f3e23e95d2096fac9759722c9663ea991528d85d7de5c9fac",
-    "化学_1:130": "d590e72fc7bd87ee1152b22470d1e7c8dda4cba60c96b0ae919a475e17fa1e22",
-    "化学_1:131": "73e54df47c377f33478dd93f082936609a1bc6f08f33a0c1dfbb1efe93e0a1fe",
-    "化学_1:132": "7e2e8f195f8856c55b3b2b67faeac9f411a2d77c06e8ffc2d0531bde20dc7d0d",
-    "化学_1:133": "ebcac7f6344c8b90eb411695ea8931ed8f5a9aefdc9cf93eda371deaa65ccf81"
+    "化学_1:129": "203f7af840ef9dcfff392f34d5b819e96fd78bed2870d0fd90a13746760ae14f",
+    "化学_1:130": "24238766c0579bf1b044ca79b45492473054a8cd34d5ce2261dd08d5d65830aa",
+    "化学_1:131": "001d6045e8b4fd6c6bd66398c1b9e3976f8bb28c58d8634b7bc916372e9e2cfb",
+    "化学_1:132": "957fcfd68168fc98cf13b7ed0f5ed9e98b3200c99358ff7f2ddd451b39fbf8ac",
+    "化学_1:133": "ecf2c1955733dd74ca77046fbd36a1a5350b5dd42f1a32d0436c752f2b30fd8a"
   },
   "reviewed_pdf_pages": [
     270,
@@ -87,10 +117,15 @@
     281
   ],
   "finished_at": "2026-12-16T06:13:59.786589+00:00",
-  "updated_at": "2026-12-16T06:13:59.786589+00:00",
+  "updated_at": "2026-12-17T05:44:27.179378+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "129–133: pyrotechnic, obsolete medical or self-exposure passages left unchanged and unverified. PDF 279 starts 133 only despite the held legacy 132 range.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 270–273. PDF 270–273 / p003–p010: historical pyrotechnic structure, formulations, and military signaling applications. Associated graphics remain on hold.",
+    "Follow-up checked printed heading, 王缉民 credit, and PDF 273–275. PDF 274–275 / p006–p007 and p009–p010: historical disinfectant handling and health-related advice. Associated images remain on hold.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 275–277. PDF 276–277 / p006–p008: historical toxicity and topical treatment recommendations. Treatment guidance remains unverified.",
+    "Follow-up checked printed heading, 王缉民 credit, and PDF 277–278. PDF 277–278 / p001 and p007 contain historical topical treatment claims. Medical imagery and claims remain on hold. Corrected the end folio to PDF 278; 279 starts 133.",
+    "Follow-up checked printed heading, 叶永烈 credit, and PDF 279–281. PDF 280–281 / p005–p009: historical radioactive-material handling, a self-exposure episode and related shielding advice. Associated illustrations remain on hold."
   ]
 }

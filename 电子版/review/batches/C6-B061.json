@@ -51,6 +51,18 @@
     "assets/restored/化学_1/018-p060-ocr-15.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B061-footers.svg",
+    "review/evidence/pilot/C6-B061-化学_1-014-byline.png",
+    "review/evidence/pilot/C6-B061-化学_1-014-heading.png",
+    "review/evidence/pilot/C6-B061-化学_1-015-byline.png",
+    "review/evidence/pilot/C6-B061-化学_1-015-heading.png",
+    "review/evidence/pilot/C6-B061-化学_1-016-byline.png",
+    "review/evidence/pilot/C6-B061-化学_1-016-heading.png",
+    "review/evidence/pilot/C6-B061-化学_1-017-byline.png",
+    "review/evidence/pilot/C6-B061-化学_1-017-heading.png",
+    "review/records/article-C6-B061-化学_1-014-followup.json",
+    "review/records/article-C6-B061-化学_1-015-followup.json",
+    "review/records/article-C6-B061-化学_1-016-followup.json",
+    "review/records/article-C6-B061-化学_1-017-followup.json",
     "review/records/article-C6-B061-化学_1-018-83951fc73e.json",
     "review/records/mapping-C6-B061.json",
     "review/whole-pages/化学_1-0049.json",
@@ -65,22 +77,30 @@
     "review/whole-pages/化学_1-0059.json",
     "review/whole-pages/化学_1-0061.json",
     "review/whole-pages/化学_1-0062.json",
+    "source/articles/化学_1/014.json",
+    "source/articles/化学_1/015.json",
+    "source/articles/化学_1/016.json",
+    "source/articles/化学_1/017.json",
     "source/articles/化学_1/018.json",
     "source/context/illus.json"
   ],
-  "next_action": "Resume C6-B062.",
+  "next_action": "Continue the earlier-batch queue in C6-B062 at 化学_1:021, PDF 65–67. Retain the specific historical holds on 014–017.",
   "sealed_articles": {
     "化学_1:018": "article-C6-B061-化学_1-018-83951fc73e"
   },
   "record_ids": [
     "mapping-C6-B061",
-    "article-C6-B061-化学_1-018-83951fc73e"
+    "article-C6-B061-化学_1-018-83951fc73e",
+    "article-C6-B061-化学_1-014-followup",
+    "article-C6-B061-化学_1-015-followup",
+    "article-C6-B061-化学_1-016-followup",
+    "article-C6-B061-化学_1-017-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:014": "693e178edc2e2ce8d441b71110b06c330ab7625087d020aeb483f385872179f1",
-    "化学_1:015": "de81ca87644789888ce45c0013ab6bf59f5081a0a0165d3f25ca0c9639c24a7d",
-    "化学_1:016": "500fe10eefc5f3c0d2abc749d60cbfaeb70fb9efa33891fd046a388234d66503",
-    "化学_1:017": "e3d5dfc656f941b98a996624964f8743ca5c05bc16a56c80b5af9b9f2b7ad408",
+    "化学_1:014": "cb9735de42131b05aa46bb226ef4601ad61f3eb38d6692967241144e665ec846",
+    "化学_1:015": "7d094bf87526cfbf446fb7f27121b06b2e9f6eb91e8f9577f46f1b200e3fd225",
+    "化学_1:016": "bfc04b77c0f6878f7d9183f9b6e0b95ff02da95c7d9b524ce7e04d3188158801",
+    "化学_1:017": "5c84ed68d487811d8a51c6864047b92ac262cd1aeec4bb150a5ebde217e03270",
     "化学_1:018": "38e923c4197a25174fe68c1a033dd8fb96468be10c6b89e6aef4b6964022f65f"
   },
   "reviewed_pdf_pages": [
@@ -100,10 +120,14 @@
     62
   ],
   "finished_at": "2026-12-16T05:52:47.792012+00:00",
-  "updated_at": "2026-12-16T05:52:47.792012+00:00",
+  "updated_at": "2026-12-16T07:48:15.069716+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "014–017: whole-article comparison remains pending for the experimental and nuclear-process passages. Legacy sources and figures unchanged. PDF 55 and 60 source extents overstate held neighboring article ranges.",
-    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch."
+    "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
+    "Follow-up confirmed the 014 title, 王缉民 byline and PDF 49–52 boundaries.",
+    "Follow-up confirmed the 015 title and 叶永烈 credit, and shortened its range to PDF 52–54.",
+    "Follow-up confirmed the 016 title, 刘有常 credit and PDF 55–57 boundaries.",
+    "Follow-up confirmed the printed 017 title and 刘有常 credit, and shortened its range to PDF 57–59."
   ]
 }

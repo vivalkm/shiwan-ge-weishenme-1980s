@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B098-化学_2-062-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:062",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "e191bc2d143d23b609d9e9cd0b73d4468c2f44ab082251785469a70a3be530a0",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:07:19.278320+00:00",
+  "method": "Compared the original heading, closing credit, and neighboring article boundaries directly against the scan.",
+  "pdf_pages": [
+    139,
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "刘有常",
+      "why": "Direct comparison with the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 140–141 include historical handling and health claims, with a cleaning substitute near the end. Preserve those passages pending editorial review."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B098-化学_2-062-p0139-heading.png",
+      "sha256": "99afd4699a4a4db32d28c4db8663af44538acc932a2c4a41fe6a0a72d01e4437",
+      "pdf_pages": [
+        139
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B098-化学_2-062-p0141-byline.png",
+      "sha256": "3279e0ba19186863272ef1cd0531706c607b778fa17b07a7444aa14a7a66e03b",
+      "pdf_pages": [
+        141
+      ]
+    }
+  ],
+  "evidence": []
+}

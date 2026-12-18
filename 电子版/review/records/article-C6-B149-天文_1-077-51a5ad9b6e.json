@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B149-天文_1-077-51a5ad9b6e",
+  "kind": "article_transcription",
+  "article_id": "天文_1:077",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "51a5ad9b6ec047e177b7bee7b1536da943846451f0653ea8dd59a600dfb2ef4b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T07:15:36.312264+00:00",
+  "method": "Compared full scan pages and reread edits in place.\ntitle_author: Read the printed heading and closing credit.\nbody: Compared every paragraph in print order.\nformulas_tables: Checked printed numerical values, units and dates. No equation or table.\nfigures_captions: Checked illustration ownership, labels and captions.\nomissions_duplicates: Checked every line beside figures and across page transitions.\narticle_boundaries: Checked both heading and closing credit, and the next heading on a fresh page.",
+  "pdf_pages": [
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么观测火星机会要两年多才有一次？",
+      "after": "为什么观测火星的机会要两年多才有一次？",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "printed_last",
+      "before": "168",
+      "after": "167",
+      "why": "Closing author credit and next heading establish the end."
+    },
+    {
+      "target": "p003",
+      "before": "2年零50天时间",
+      "after": "2年零50天的时间",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p003",
+      "before": "同时起跑后甲",
+      "after": "同时起跑后，甲",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p003",
+      "before": "跑地球轨道第二圈",
+      "after": "跑第二圈",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p003",
+      "before": "而每780天",
+      "after": "而每隔780天",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p004",
+      "before": "在轨道上位置",
+      "after": "在轨道上的位置",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "p005",
+      "before": "它是最必的",
+      "after": "它是最亮的",
+      "why": "Direct comparison with the printed scan."
+    },
+    {
+      "target": "figure",
+      "before": "",
+      "after": "assets/restored/天文_1/077-mars-opposition-orbits.png",
+      "why": "Original illustration and printed caption or labels checked."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Independent heading at top. The orbital diagram retains the month, year and orbit labels."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Runner comparison concludes. Opposition dates and distance figures checked through 卞德培."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B154-天文_1-103-20a7c8f7b5",
+  "kind": "article_transcription",
+  "article_id": "天文_1:103",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "20a7c8f7b5c70ba92ac23116f319b8a99890264267066529452ce4b4824e07d3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:08:03.803378+00:00",
+  "method": "Compared all prose and labeled diagrams across PDF 243–247 and matched the printed closing credits.\ntitle_author: Confirmed opening heading and closing credits 金建敏、钱伯辰.\nbody: Compared all paragraphs and restored the printed Cepheid paragraph break.\nformulas_tables: Checked the printed distances, dates, counts and subscript points. No separate formula or table.\nfigures_captions: Restored both original uncaptioned diagrams retaining labels.\nomissions_duplicates: Compared every line near the figures and across the four page breaks.\narticle_boundaries: Begins beneath 102’s credit on 243 and ends immediately before the 104 heading on 247.",
+  "pdf_pages": [
+    243,
+    244,
+    245,
+    246,
+    247
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "周志强",
+      "after": "金建敏、钱伯辰",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "上面所说的方法，也正是测量恒星距离的一种基本方法。不过，恒星离我们都十分遥远，要用这方法测量它们的距离，需要有一条非常长的基线，怎样得到这样的基线呢？天文学家巧妙地利用了地球绕太阳作周年运动的自然规律，当地球位于A的位置时，恒星C好象在遥远的星空背景上的Pi处，用望远镜观测这颗星，记录这颗星在星空背景上的位置；过了半年，由于地球的公转运动已把人们带到了地球运动轨道的另一端B处，这颗星又好象在“天幕”上的P2处，再一次测定该星的位置。日地平均距离约1.5亿公里，地球上的人们在半年内移动约等于地球轨道直径的距离，约3亿公里，把这个距离作为一条基线，这样再用上面所说的方法，就能算出这颗星的距离。这种方法早在四百多年前哥白尼就曾经作了尝试，他在相隔6个月时间内两次测定过同一颗恒星的方位，企图定出这颗恒星的距离。然而由于哥白尼用的仪器不够精密，没有得到成功。到了1833年人们首次观测到恒星一年间在天空背景中兜了一个很小的圈子，这个圈子就象在二十公里以外地方来看一枚5分硬币。但是，后来人们终于成功地用三角测量法定出了恒星距离。到目前为止，已经用这种方法测定了约10000颗恒星的距离。对于那些距离更远的恒星，即使地球的公转运动所提供的最长的基线也显得太短了，所以我们还必须寻找其他方法。",
+      "after": "上面所说的方法，也正是测量恒星距离的一种基本方法。不过，恒星离我们都十分遥远，要用这方法测量它们的距离，需要有一条非常长的基线，怎样得到这样的基线呢？天文学家巧妙地利用了地球绕太阳作周年运动的自然规律，当地球位于A的位置时，恒星C好象在遥远的星空背景上的P₁处，用望远镜观测这颗星，记录这颗星在星空背景上的位置；过了半年，由于地球的公转运动已把人们带到了地球运动轨道的另一端B处，这颗星又好象在“天幕”上的P₂处，再一次测定该星的位置。日地平均距离约1.5亿公里，地球上的人们在半年内移动约等于地球轨道直径的距离，约3亿公里，把这个距离作为一条基线，这样再用上面所说的方法，就能算出这颗星的距离。这种方法早在四百多年前哥白尼就曾经作了尝试，他在相隔6个月的时间内两次测定过同一颗恒星的方位，企图定出这颗恒星的距离。然而由于哥白尼用的仪器不够精密，没有得到成功。到了1833年人们首次观测到恒星一年间在天空背景中兜了一个很小的圈子，这个圈子就象在二十公里以外地方来看一枚5分硬币。但是，后来人们终于成功地用三角测量法定出了恒星的距离。到目前为止，已经用这种方法测定了约10000颗恒星的距离。对于那些距离更远的恒星，即使地球的公转运动所提供的最长的基线也显得太短了，所以我们还必须寻找其他方法。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "在日常生活中，大家都有这样的体会：一盏明亮的灯放得离我们近一些，看起来就更亮些，放得离我们远一些看起来就暗一些。对恒星也是这样，离我们近的恒星看起来亮，远的看起来就暗，所以说，平时所看到的星星的亮度并不是星星的真亮度，我们称之为“视亮度”，它决定于星星的真亮度和它们离我们的距离。测出了恒星的视亮度以后，如果能设法知道恒星的真亮度，就可以计算出恒星的距离了。",
+      "after": "在日常生活中，大家都有这样的体会：一盏明亮的灯放得离我们近一些，看起来就更亮些，放得离我们远一些，看起来就暗一些。对恒星也是这样，离我们近的恒星看起来亮，远的看起来就暗，所以说，平时所看到的星星的亮度并不是星星的真亮度，我们称之为“视亮度”，它决定于星星的真亮度和它们离我们的距离。测出了恒星的视亮度以后，如果能设法知道恒星的真亮度，就可以计算出恒星的距离了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "怎样才能知道恒星的真亮度呢？这就要利用恒星光谱了。恒星的光谱好比是“无字天书”。天文学家们发现在恒星的光谱中，两根不同谱线的相对强度同恒星的真亮度之间有一定的关系，因此只要测量出恒星光谱中不同谱线的相对强度，就可推算出恒星的真亮度，从而推算出恒星的距离来。利用这种方法，现已测量了几万颗恒星的距离。在天空中还有一种特别的星星，它们的亮度准确地发生着周期变化，这种星称为造父变星。天文学家们发现，造父变星的亮度变化周期和它的真亮度之间有一种奇妙关系，造父变星的真亮度越大，变化周期就越长，这样我们就可以通过观测造父变星的亮度变化周期来求得它的真亮度，然后也就可以求出它的距离了。对于河外星系内的造父变星也能观测到，它们好象是太空中孤岛上特殊的灯塔以变幻着的光芒为信号向天文工作者暗示孤岛的距离，由于造父变星对天文测距的贡献，被誉为“量天尺”。",
+      "after": "怎样才能知道恒星的真亮度呢？这就要利用恒星光谱了。恒星的光谱好比是“无字天书”。天文学家们发现，在恒星的光谱中，两根不同谱线的相对强度同恒星的真亮度之间有一定的关系，因此只要测量出恒星光谱中不同谱线的相对强度，就可推算出恒星的真亮度，从而推算出恒星的距离来。利用这种方法，现已测量了几万颗恒星的距离。在天空中还有一种特别的星星，它们的亮度准确地发生着周期变化，这种星称为造父变星。天文学家们发现，造父变星的亮度变化周期和它的真亮度之间有一种奇妙的关系，造父变星的真亮度越大，变化周期就越长，这样我们就可以通过观测造父变星的亮度变化周期来求得它的真亮度，然后也就可以求出它的距离了。对于河外星系内的造父变星也能观测到，它们好象是太空中孤岛上特殊的灯塔，以变幻着的光芒为信号向天文工作者暗示孤岛的距离，由于造父变星对天文测距的贡献，被誉为“量天尺”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005",
+      "before": "怎样才能知道恒星的真亮度呢？这就要利用恒星光谱了。恒星的光谱好比是“无字天书”。天文学家们发现，在恒星的光谱中，两根不同谱线的相对强度同恒星的真亮度之间有一定的关系，因此只要测量出恒星光谱中不同谱线的相对强度，就可推算出恒星的真亮度，从而推算出恒星的距离来。利用这种方法，现已测量了几万颗恒星的距离。在天空中还有一种特别的星星，它们的亮度准确地发生着周期变化，这种星称为造父变星。天文学家们发现，造父变星的亮度变化周期和它的真亮度之间有一种奇妙的关系，造父变星的真亮度越大，变化周期就越长，这样我们就可以通过观测造父变星的亮度变化周期来求得它的真亮度，然后也就可以求出它的距离了。对于河外星系内的造父变星也能观测到，它们好象是太空中孤岛上特殊的灯塔，以变幻着的光芒为信号向天文工作者暗示孤岛的距离，由于造父变星对天文测距的贡献，被誉为“量天尺”。",
+      "after": "怎样才能知道恒星的真亮度呢？这就要利用恒星光谱了。恒星的光谱好比是“无字天书”。天文学家们发现，在恒星的光谱中，两根不同谱线的相对强度同恒星的真亮度之间有一定的关系，因此只要测量出恒星光谱中不同谱线的相对强度，就可推算出恒星的真亮度，从而推算出恒星的距离来。利用这种方法，现已测量了几万颗恒星的距离。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "在天空中还有一种特别的星星，它们的亮度准确地发生着周期变化，这种星称为造父变星。天文学家们发现，造父变星的亮度变化周期和它的真亮度之间有一种奇妙的关系，造父变星的真亮度越大，变化周期就越长，这样我们就可以通过观测造父变星的亮度变化周期来求得它的真亮度，然后也就可以求出它的距离了。对于河外星系内的造父变星也能观测到，它们好象是太空中孤岛上特殊的灯塔，以变幻着的光芒为信号向天文工作者暗示孤岛的距离，由于造父变星对天文测距的贡献，被誉为“量天尺”。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-surveying-triangle",
+      "before": "",
+      "after": "assets/restored/天文_1/103-surveying-triangle.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-stellar-parallax",
+      "before": "",
+      "after": "assets/restored/天文_1/103-stellar-parallax.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Printed 229. 102 ends above the 103 heading."
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Printed 230. Only 103, with labeled ground triangulation diagram."
+    },
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "Printed 231. Only 103, with labeled parallax diagram."
+    },
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Printed 232. Only 103, with the two independently printed paragraphs about spectrum and Cepheids."
+    },
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Printed 233. 103 closes at its two-author credit before 104."
+    }
+  ],
+  "images": []
+}

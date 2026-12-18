@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B070-化学_1-062-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:062",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "7b7c23af10944fae93542ff5b5c6a74d50f22670c3a019b546098c3585e3c875",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:40:34.118802+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+  "pdf_pages": [
+    140,
+    141,
+    142
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么水银被称为“金属韵溶剂？",
+      "after": "为什么水银被称为“金属的溶剂”？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶树滋",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "一般金属在常温下都是硬梆梆固体，可是有一种金属在常温下，象银子一样地发光又象水一样地流动，这就是水银，它还有一个名字叫“”。",
+      "after": "一般金属在常温下都是硬梆梆的固体，可是有一种金属在常温下，象银子一样地发光，又象水一样地流动，这就是水银，它还有一个名字叫“汞”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "水银在-39.3°C才会凝绪成淡蓝色的固体。因此它是一种低熔点的金属，它在常温下液态应看成是熔融状态，正象铅块在328°C时能熔成会流动的液体一样。",
+      "after": "水银在-39.3°C才会凝结成淡蓝色的固体。因此它是一种低熔点的金属，它在常温下的液态应看成是熔融状态，正象铅块在328°C时能熔成会流动的液体一样。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "在那长长的日光灯光管里，也充满着水银蒸气，通电时候，水银蒸气受到电场激发而产生紫外线，再照射到管壁上的白色涂料——荧光物质上，就发出了白光。",
+      "after": "在那长长的日光灯光管里，也充满着水银蒸气，通电的时候，水银蒸气受到电场激发而产生紫外线，再照射到管壁上的白色涂料——荧光物质上，就发出了白光。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-mercury-element",
+      "before": "",
+      "after": "assets/restored/化学_1/062-mercury-element.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historic mercury demonstrations and handling passages in p003–005 and p008–009, and the PDF 141 process drawing, remain on editorial hold."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Verified corrected heading, physical properties and the conceptual element illustration."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Verified fluorescent-light and descriptive text while isolating historical handling advice."
+    },
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Verified 叶树滋 credit above article 063."
+    }
+  ]
+}

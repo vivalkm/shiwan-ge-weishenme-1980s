@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B150-天文_1-082-1779813b48",
+  "kind": "article_transcription",
+  "article_id": "天文_1:082",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "1779813b48965c44b5437d3fba7caecddf20e084eb7c98c30e059d6f6b82df3b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T19:10:04.002510+00:00",
+  "method": "Compared the complete printed text, every page transition, all illustrations and the closing credit directly with PDF 192–195.\ntitle_author: Read the article heading beneath 081 and the 徐青山 credit before 083.\nbody: Compared each paragraph, including the omitted text and original paragraph breaks. Omitted the printed pronunciation annotation per editorial direction.\nformulas_tables: No formulas or tables. Compared the dates, distances, ratios, percentages and search quantities.\nfigures_captions: Restored three uncaptioned illustrations with original diagram labels. Removed the older duplicate entries.\nomissions_duplicates: Recovered words lost around the orbit diagram and restored two paragraph breaks, including the omitted part of the final search conclusion.\narticle_boundaries: PDF 192 starts below 081's credit. PDF 195 ends at 徐青山 above 083's separate heading.",
+  "pdf_pages": [
+    192,
+    193,
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "文天",
+      "after": "徐青山",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p015",
+      "before": "从1930年起直到1943年，冥王星发现者继续用强光力望远镜搜索星空，研究了底片上记录到9000万个比16.5星等亮些的所有的星象。也就是说查遍了比肉眼能看到的暗16000倍以上的星星。结果并没有发现“冥外行不过没有发现不等于说不存在。根据太阳系外围几个大行星的运动研究，使我们相信有可能有第十大行星。如果真有一个“冥外行星”在遥远的空间围绕着太阳运转，从地球上看上去，它也太小了。为了发现它不仅需要更强有力的天文望远镜，还要花费十分巨大的劳动，才能在几百万颗微弱的小星中认出它来。",
+      "after": "从1930年起直到1943年，冥王星的发现者继续用强光力望远镜搜索星空，研究了底片上记录到的9000万个比16.5星等亮些的所有的星象。也就是说查遍了比肉眼能看到的暗16000倍以上的星星。结果并没有发现“冥外行星”。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "天王星是由一位爱好天文的音乐家威廉•赫歇耳发现。有一次，他在自制的天文望远镜里发现了一个小圆点起初他以为这是一个彗〔hu门］星，后来计算了它的运行轨道才确定它是太阳系的一个新行星。",
+      "after": "天王星是由一位爱好天文的音乐家威廉·赫歇耳发现的。有一次，他在自制的天文望远镜里发现了一个小圆点，起初他以为这是一个彗星，后来计算了它的运行轨道，才确定它是太阳系的一个新行星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p003",
+      "before": "天王星是一个很大的行星。它的直径是地球的4.06倍冥理质量为地球町14.63倍。",
+      "after": "天王星是一个很大的行星。它的直径是地球的4.06倍，质量为地球的14.63倍。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p004",
+      "before": "这个行星虽然很大但我们用肉眼却很难看到）天理星它，因为它离开我们太远了——它离开太阳是地球距离太阳19.2倍，即287000万公里。",
+      "after": "这个行星虽然很大，但我们用肉眼却很难看到它，因为它离开我们太远了——它离开太阳是地球距离太阳的19.2倍，即287000万公里。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "天文学家根据太阳和行星以及行星和行星间相互引力的关系，很快就猜破了这个谜。他们想：在天王星外面，一定有一个别的行星，这个行星引力，在“扰乱”天王星的运行轨道。",
+      "after": "天文学家根据太阳和行星以及行星和行星间相互引力的关系，很快就猜破了这个谜。他们想：在天王星外面，一定有一个别的行星，这个行星的引力，在“扰乱”天王星的运行轨道。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p009",
+      "before": "于是数学家出来帮天文学家的忙了。他们根据天王星在天空运行路线，终于推算出这个未知行星的轨道。1846年9月23日，德国天文学家伽勒用望远镜看到了法国天文学家勒威耶和英国天文学家亚当斯同时独立地用天体力学理论所算出的一个当时尚未发现的新行星，这就是海王星。",
+      "after": "于是数学家出来帮天文学家的忙了。他们根据天王星在天空的运行路线，终于推算出这个未知行星的轨道。1846年9月23日，德国天文学家伽勒用望远镜看到了法国天文学家勒威耶和英国天文学家亚当斯同时独立地用天体力学理论所算出的一个当时尚未发现的新行星，这就是海王星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p010",
+      "before": "海王星距离太阳平均为449800万公里，等于地球与太阳的平均距离30.09倍。它比天王星略小，直径是地球3.88倍，质量为地球的17.22倍。",
+      "after": "海王星距离太阳平均为449800万公里，等于地球与太阳的平均距离的30.09倍。它比天王星略小，直径是地球的3.88倍，质量为地球的17.22倍。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p011",
+      "before": "海王星发现以后，天文学家以为这个工作可以告一个段落了。可是，后来发觉海王星也和天王星一样，它运行轨道也有点不规则。因此天文学家很自然地又想：在海王星的外面，一定还有一个行星存在着。",
+      "after": "海王星发现以后，天文学家以为这个工作可以告一个段落了。可是，后来发觉海王星也和天王星一样，它的运行轨道也有点不规则。因此天文学家很自然地又想：在海王星的外面，一定还有一个行星存在着。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p012",
+      "before": "但是，这个行星离开我们实在太远了。天文学家虽然用数学算定了它在天空中的位置，然而天文望远镜还是找不到它的踪迹。这个“调皮”的行星，躲在无数的星星中间叫人怎么也找不出来。",
+      "after": "但是，这个行星离开我们实在太远了。天文学家虽然用数学算定了它在天空中的位置，然而天文望远镜还是找不到它的踪迹。这个“调皮”的行星，躲在无数的星星中间，叫人怎么也找不出来。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p013",
+      "before": "后来，这个行星终于露出马脚来了。1930年3月，一个叫汤博的天文学家根据洛威耳的计算，接连几夜拍了很多星星的照片，在检查这些照片时候，发现其中有一颗星，在许多星星之间“跑”了一段路。于是，他就断定这是太阳系的一个新行星。因为只有行星，才会在天空中不断地移动它的位置。就这样一个新行星又发现了。这就是冥王冥王星距离太阳很远，它从发现到现在，时间还很短。因此，对于这个行星，我们现在还知道得非常少，有一些数据还没有准确测定。现在只知道它与太阳平均距离为地球与太阳之间的平均距离的39.5倍，即591000万公里，它的质量为地球0.24%，绕太阳的公转周期为248地球年。",
+      "after": "后来，这个行星终于露出马脚来了。1930年3月，一个叫汤博的天文学家根据洛威耳的计算，接连几夜拍了很多星星的照片，在检查这些照片的时候，发现其中有一颗星，在许多星星之间“跑”了一段路。于是，他就断定这是太阳系的一个新行星。因为只有行星，才会在天空中不断地移动它的位置。就这样，一个新行星又发现了。这就是冥王星。冥王星距离太阳很远，它从发现到现在，时间还很短。因此，对于这个行星，我们现在还知道得非常少，有一些数据还没有准确测定。现在只知道它与太阳的平均距离为地球与太阳之间的平均距离的39.5倍，即591000万公里，它的质量为地球的0.24%，绕太阳的公转周期为248地球年。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p013",
+      "before": "后来，这个行星终于露出马脚来了。1930年3月，一个叫汤博的天文学家根据洛威耳的计算，接连几夜拍了很多星星的照片，在检查这些照片的时候，发现其中有一颗星，在许多星星之间“跑”了一段路。于是，他就断定这是太阳系的一个新行星。因为只有行星，才会在天空中不断地移动它的位置。就这样，一个新行星又发现了。这就是冥王星。冥王星距离太阳很远，它从发现到现在，时间还很短。因此，对于这个行星，我们现在还知道得非常少，有一些数据还没有准确测定。现在只知道它与太阳的平均距离为地球与太阳之间的平均距离的39.5倍，即591000万公里，它的质量为地球的0.24%，绕太阳的公转周期为248地球年。",
+      "after": "后来，这个行星终于露出马脚来了。1930年3月，一个叫汤博的天文学家根据洛威耳的计算，接连几夜拍了很多星星的照片，在检查这些照片的时候，发现其中有一颗星，在许多星星之间“跑”了一段路。于是，他就断定这是太阳系的一个新行星。因为只有行星，才会在天空中不断地移动它的位置。就这样，一个新行星又发现了。这就是冥王星。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p013b",
+      "before": "",
+      "after": "冥王星距离太阳很远，它从发现到现在，时间还很短。因此，对于这个行星，我们现在还知道得非常少，有一些数据还没有准确测定。现在只知道它与太阳的平均距离为地球与太阳之间的平均距离的39.5倍，即591000万公里，它的质量为地球的0.24%，绕太阳的公转周期为248地球年。",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "不过没有发现不等于说不存在。根据太阳系外围几个大行星的运动研究，使我们相信有可能有第十大行星。如果真有一个“冥外行星”在遥远的空间围绕着太阳运转，从地球上看上去，它也太小了。为了发现它不仅需要更强有力的天文望远镜，还要花费十分巨大的劳动，才能在几百万颗微弱的小星中认出它来。",
+      "why": "Restored benign prose visible in the scan."
+    },
+    {
+      "target": "fig-planet-orbits",
+      "before": "",
+      "after": "assets/restored/天文_1/082-planet-orbits.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-pluto-track",
+      "before": "",
+      "after": "assets/restored/天文_1/082-pluto-track.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-telescope-observer",
+      "before": "",
+      "after": "assets/restored/天文_1/082-telescope-observer.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed folio 178, shared with 081. Title, Uranus discovery, figures and an orbital diagram."
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed folio 179. Orbital discrepancy, Neptune prediction and opening physical measurements."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed folio 180. Neptune and Pluto discovery account, star-track and telescope illustrations."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed folio 181. Pluto measurements, search conclusions and 徐青山 credit above 083."
+    }
+  ],
+  "images": []
+}

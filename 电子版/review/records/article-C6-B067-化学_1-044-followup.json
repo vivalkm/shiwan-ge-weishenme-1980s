@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B067-化学_1-044-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_1:044",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "cac2b59b0d0def30e551548fe784f2ba3cfebba7e0e1f375d6a460ae4f932f4a",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:39:07.594378+00:00",
+  "method": "Compared the heading, closing credit, and adjacent heading on the original PDF 110–112. Compared non-procedural wording where specified.",
+  "pdf_pages": [
+    110,
+    111,
+    112
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "叶永烈",
+      "after": "刘有常",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "和酸打交道，可得十分小心呀。衣服上沾了浓酸，常常当场就被烂个洞；即使碰上的酸不浓，表面看来似乎没有什么，但衣服一干或者一洗以后，破洞也就显出来了。",
+      "after": "和酸打交道，可得十分小心呀。衣服上沾了浓酸，常常当场就被烂个洞；即使碰上的酸不浓，表面看来似乎没有什么，但衣服一干或者一洗以后，破洞也就显出来了。酸液为什么会烂破衣服呢？",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p007",
+      "before": "也许你不知道，纤维素和葡萄糖的外貌虽然丝毫没有相似地方，但实际上它们都是“一家人”。纤维素的分子是由成千上万个葡萄糖分子脱水连接而成的。在较高的温度下，稀的酸液能叫纤维素分子“瓦解”，变成葡萄糖。",
+      "after": "也许你不知道，纤维素和葡萄糖的外貌虽然丝毫没有相似的地方，但实际上它们都是“一家人”。纤维素的分子是由成千上万个葡萄糖分子脱水连接而成的。在较高的温度下，稀的酸液能叫纤维素分子“瓦解”，变成葡萄糖。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p011",
+      "before": "用尼给、锦纶、涤纶等合成纤维做的衣服，对酸碱有较大的抵抗能力，只要酸液或碱液不是太浓，往往是奈何它们不得的。所以，化工厂的工人常常穿着用合成纤维织成工作服。",
+      "after": "用尼纶、锦纶、涤纶等合成纤维做的衣服，对酸碱有较大的抵抗能力，只要酸液或碱液不是太浓，往往是奈何它们不得的。所以，化工厂的工人常常穿着用合成纤维织成的工作服。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002",
+      "before": "和酸打交道，可得十分小心呀。衣服上沾了浓酸，常常当场就被烂个洞；即使碰上的酸不浓，表面看来似乎没有什么，但衣服一干或者一洗以后，破洞也就显出来了。酸液为什么会烂破衣服呢？",
+      "after": "和酸打交道，可得十分小心呀。衣服上沾了浓酸，常常当场就被烂个洞；即使碰上的酸不浓，表面看来似乎没有什么，但衣服一干或者一洗以后，破洞也就显出来了。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "酸液为什么会烂破衣服呢？",
+      "why": "Restored the printed paragraph boundary."
+    },
+    {
+      "target": "fig-glucose-cellulose",
+      "before": "",
+      "after": "assets/restored/化学_1/044-glucose-cellulose.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 111–112 / p005 and p009–p010 illustrate handling or treatment involving corrosives. The historical prose and figures remain on editorial hold."
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B067-化学_1-044-heading.png",
+      "sha256": "59fdbc346e128a7b75ffb7d8b3bda292ad70a4eaaaca55c639c728cddc96bca8",
+      "pdf_pages": [
+        110
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B067-化学_1-044-byline.png",
+      "sha256": "da32172178291b3aa3ce1938da1083a6a81ee11f8301cc7df47200a1da62b2b0",
+      "pdf_pages": [
+        112
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B067-化学_1-044-next-heading.png",
+      "sha256": "442f54f98eaed1a59bbf4da5db90ecee404536e4845e16ce075bf62f9f392012",
+      "pdf_pages": [
+        112
+      ]
+    }
+  ],
+  "evidence": []
+}

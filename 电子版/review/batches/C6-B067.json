@@ -42,6 +42,7 @@
   "findings": [],
   "unresolved": [],
   "changed_files": [
+    "assets/restored/化学_1/044-glucose-cellulose.png",
     "assets/restored/化学_1/045-p113-ocr-07.svg",
     "assets/restored/化学_1/045-p113-ocr-08.svg",
     "assets/restored/化学_1/046-p114-ocr-09.svg",
@@ -51,6 +52,10 @@
     "assets/restored/化学_1/048-p117-ocr-12.svg",
     "review/coverage/化学_1.json",
     "review/evidence/pilot/C6-B067-footers.svg",
+    "review/evidence/pilot/C6-B067-化学_1-044-byline.png",
+    "review/evidence/pilot/C6-B067-化学_1-044-heading.png",
+    "review/evidence/pilot/C6-B067-化学_1-044-next-heading.png",
+    "review/records/article-C6-B067-化学_1-044-followup.json",
     "review/records/article-C6-B067-化学_1-045-d44d62f8bd.json",
     "review/records/article-C6-B067-化学_1-046-984c823763.json",
     "review/records/article-C6-B067-化学_1-046-c6b750b653.json",
@@ -67,6 +72,7 @@
     "review/whole-pages/化学_1-0116.json",
     "review/whole-pages/化学_1-0117.json",
     "review/whole-pages/化学_1-0118.json",
+    "source/articles/化学_1/044.json",
     "source/articles/化学_1/045.json",
     "source/articles/化学_1/046.json",
     "source/articles/化学_1/047.json",
@@ -87,10 +93,11 @@
     "article-C6-B067-化学_1-047-e3bf112306",
     "article-C6-B067-化学_1-048-0791c716be",
     "article-C6-B067-化学_1-046-c6b750b653",
-    "article-C6-B067-化学_1-047-893a82310c"
+    "article-C6-B067-化学_1-047-893a82310c",
+    "article-C6-B067-化学_1-044-followup"
   ],
   "checkpoint_article_sha256": {
-    "化学_1:044": "129553fc41a42fd239cb16f49382e9f0b4dcd1eb10d8a0a180aa2c67fab4883c",
+    "化学_1:044": "087657e4c75396f94b1b0b31bc845672e636110c75faf8390ba661f6adb8cfa0",
     "化学_1:045": "f69b37d2798ea426453ef543788b3e2cc8d26dc778eb2ea9cebd49511d6cf8d1",
     "化学_1:046": "cd1d0aa8f3c6eabc97d4e971e96832afacd56b83b073dea8d8310e97906aa6f0",
     "化学_1:047": "f53170cdfa0567913e136e9b873dbf3ae99de310a272163cf48052a66e19f397",
@@ -108,11 +115,12 @@
     118
   ],
   "finished_at": "2026-12-16T05:55:51.467465+00:00",
-  "updated_at": "2026-12-16T05:56:58.678965+00:00",
+  "updated_at": "2026-12-17T05:39:07.594378+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "044: historical strong-corrosive handling remains unchanged; no whole-article verification.",
     "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
-    "Corrected the zoom-confirmed 047 glyph 浓 and trimmed surrounding body text from 046 figure evidence. Older review records and crop retained as history."
+    "Corrected the zoom-confirmed 047 glyph 浓 and trimmed surrounding body text from 046 figure evidence. Older review records and crop retained as history.",
+    "Follow-up corrected 044 to the printed 刘有常 byline, repaired safe prose, and restored the paired molecular drawings with original labels. Corrosive handling paragraphs and visuals remain unverified."
   ]
 }

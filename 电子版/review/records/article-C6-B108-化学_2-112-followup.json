@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B108-化学_2-112-followup",
+  "kind": "article_transcription",
+  "article_id": "化学_2:112",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "a888d25c3859ff7ce1797a116219308f6a2ec1680204e7263028b6683af1bad4",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T05:36:44.631259+00:00",
+  "method": "Compared article boundaries, headings, credits, figures and selected prose directly against the scanned edition.",
+  "pdf_pages": [
+    229,
+    230
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "printed_last",
+      "before": "218",
+      "after": "217",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "p001",
+      "before": "早餐时，你不是常常吃到红乳腐、玫瑰乳腐吗？它们那鲜艳的红表，浓郁芳香的味儿，的确促进了你的食欲。你可知道，玫瑰乳腐上的红色外衣是什么？是玫瑰汁吗？是染料吗？都不是。",
+      "after": "早餐时，你不是常常吃到红乳腐、玫瑰乳腐吗？它们那鲜艳的红外表，浓郁芳香的味儿，的确促进了你的食欲。你可知道，玫瑰乳腐上的红色外衣是什么？是玫瑰汁吗？是染料吗？都不是。",
+      "why": "Direct comparison with the original scan."
+    },
+    {
+      "target": "fig-diner",
+      "before": "",
+      "after": "assets/restored/化学_2/112-diner.png",
+      "why": "Restored the benign illustration from its original scan."
+    },
+    {
+      "target": "fig-red-curd",
+      "before": "",
+      "after": "assets/restored/化学_2/112-red-curd.png",
+      "why": "Restored the benign illustration from its original scan."
+    }
+  ],
+  "unresolved": [
+    "The historical fermentation directions in p004–005 await editorial review."
+  ],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Verified heading, opening paragraphs and owner of the two illustrations."
+    },
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Verified preceding section and the 胡学智 credit. The following heading is on PDF 231."
+    }
+  ]
+}
