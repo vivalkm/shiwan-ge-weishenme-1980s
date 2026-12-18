@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B311",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:056",
+    "物理_1:057",
+    "物理_1:058",
+    "物理_1:059"
+  ],
+  "pdf_pages": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+  ],
+  "input_article_sha256": {
+    "物理_1:056": "6f59c978de8d036dd92fa35fb471f7dda05f66e5db286d52d4ba07b9a2893b71",
+    "物理_1:057": "e73131f1eb593d6c4db24c8b4520864f81cd3c1f55400c1c41b635db3782e782",
+    "物理_1:058": "cfc5c45f3e9f9a650b60583be2094f0c0f2157a186d29cecbf4fbe3aa81a840f",
+    "物理_1:059": "fa2de1feb7bccaf5976a02c237466e31cd257f9b5e84f9b642c4b038755554cc"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:55:53.495537+00:00",
+  "updated_at": "2026-12-18T00:55:53.495546+00:00",
+  "finished_at": "2026-12-18T00:55:53.495548+00:00",
+  "completed": [
+    "物理_1:056",
+    "物理_1:057",
+    "物理_1:058"
+  ],
+  "remaining": [
+    "物理_1:059"
+  ],
+  "findings": [
+    "F074"
+  ],
+  "unresolved": [
+    "物理_1:059: Unsafe historical demonstration involving a live animal; existing archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_1:056": "article-C6-B311-物理_1-056-cb510929f0",
+    "物理_1:057": "article-C6-B311-物理_1-057-ae3895d4e0",
+    "物理_1:058": "article-C6-B311-物理_1-058-d243068a5f"
+  },
+  "record_ids": [
+    "mapping-C6-B311",
+    "mapping-C6-B311-115-folio",
+    "article-C6-B311-物理_1-056-cb510929f0",
+    "article-C6-B311-物理_1-057-ae3895d4e0",
+    "article-C6-B311-物理_1-058-d243068a5f"
+  ],
+  "reviewed_pdf_pages": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:056": "be223703b35fb07ca432f971d14ac76ab115c985f0f6069250f5d277fe0df6e6",
+    "物理_1:057": "236d7f56939404265505065207f818f5f62287c73224beb8551d6c383dbbc4ea",
+    "物理_1:058": "4b6ee6586fb838619191187be3d9fb049e34df52d0204ea652a82610b59719ee",
+    "物理_1:059": "fa2de1feb7bccaf5976a02c237466e31cd257f9b5e84f9b642c4b038755554cc"
+  },
+  "next_action": "Continue C6-B312 at Physics I 060 on PDF 117.",
+  "changed_files": [
+    "assets/restored/物理_1/056-high-river-bridge-and-approach.png",
+    "assets/restored/物理_1/056-two-movable-bridge-types.png",
+    "assets/restored/物理_1/057-arched-and-straight-bridge-decks.png",
+    "assets/restored/物理_1/057-voussoir-stones-form-an-arch.png",
+    "assets/restored/物理_1/057-zhaozhou-bridge.png",
+    "assets/restored/物理_1/058-building-supported-by-piles-to-hard-ground.png",
+    "assets/restored/物理_1/058-pile-driving-rig.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B311-115-folio-only.png",
+    "review/evidence/pilot/C6-B311-footers.png",
+    "review/findings/F074.json",
+    "review/records/article-C6-B311-物理_1-056-cb510929f0.json",
+    "review/records/article-C6-B311-物理_1-057-ae3895d4e0.json",
+    "review/records/article-C6-B311-物理_1-058-d243068a5f.json",
+    "review/records/mapping-C6-B311-115-folio.json",
+    "review/records/mapping-C6-B311.json",
+    "review/whole-pages/物理_1-0110.json",
+    "review/whole-pages/物理_1-0111.json",
+    "review/whole-pages/物理_1-0112.json",
+    "review/whole-pages/物理_1-0113.json",
+    "review/whole-pages/物理_1-0114.json",
+    "review/whole-pages/物理_1-0115.json",
+    "source/articles/物理_1/056.json",
+    "source/articles/物理_1/057.json",
+    "source/articles/物理_1/058.json",
+    "source/context/illus.json",
+    "source/volumes/物理_1.json"
+  ]
+}

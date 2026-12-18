@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B308-物理_1-044-eeb05f06c3",
+  "kind": "article_transcription",
+  "article_id": "物理_1:044",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "eeb05f06c31cbd37c482ff37b931628334836cd536b85c76c9757e3268e89271",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:52:12.905527+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    90,
+    91
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "曹富津",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "在回答这个问题之前，先来做两个简单的小实验。把一个图钉用大拇指和食指用力扭着它的尖一转，并乘势把旋转着的图钉抛在桌面上，图钉就能用它的针尖直立在桌面上转，直到它停止转动时才倒下来。再拿一个壹分硬币用两手扳住它的边缘用力一转，硬币也能在桌子上旋转，直到快要停止转动的时候它才倒下。",
+      "after": "在回答这个问题之前，先来做两个简单的小实验。把一个图钉用大拇指和食指用力扭着它的尖一转，并乘势把旋转着的图钉抛在桌面上，图钉就能用它的针尖直立在桌面上转，直到它停止转动时才倒下来。再拿一个壹分的硬币，用两手扳住它的边缘用力一转，硬币也能在桌子上旋转，直到快要停止转动的时候它才倒下。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "这两个事实向我们说明了一条科学原理：凡是高速转动着的物体都有一种能竭力保持转动轴方向不变的能力。",
+      "after": "这两个事实向我们说明了一条科学原理：凡是高速转动着的物体，都有一种能竭力保持转动轴方向不变的能力。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/物理_1/p076_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-spinning-thumbtack-and-coin",
+      "before": "",
+      "after": "assets/restored/物理_1/044-spinning-thumbtack-and-coin.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-bicyclist-riding",
+      "before": "",
+      "after": "assets/restored/物理_1/044-bicyclist-riding.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Full PDF page 90, printed 76, including the part of article 044 and its figures."
+    },
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Full PDF page 91, printed 77, including the part of article 044 and its figures."
+    }
+  ],
+  "images": []
+}

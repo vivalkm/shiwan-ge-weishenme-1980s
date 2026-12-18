@@ -4,55 +4,110 @@
   "volume_id": "物理_1",
   "legacy_n": 8,
   "title": "为什么针容易刺进别的物体里去？",
-  "author": "",
+  "author": "徐青山",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "为什么针容易刺进别的物体里去，而钝头的钉子却不容易刺进别的物体里去？",
-      "pdf_pages": null
+      "pdf_pages": [
+        31
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
       "kind": "paragraph",
       "text": "这是因为物体所受压强大小不同的缘故。",
-      "pdf_pages": null
+      "pdf_pages": [
+        31
+      ],
+      "id": "p002"
     },
     {
-      "id": "p003",
       "kind": "paragraph",
-      "text": "当我们用针或钝头钉子刺布块或厚纸板时候，虽然用的力相同但是它们所受压强却不一样。用针刺的时候，我们所用的力都集中在针尖上；而用钝头钉子刺的时候它的力却分散在面积比针尖大得多的钝头上。这样，物体受到针尖所加的压强，当然要比钝头钉子大得多。因此，针能很容易刺进别的物体里去。",
-      "pdf_pages": null
+      "text": "当我们用针或钝头钉子刺布块或厚纸板的时候，虽然用的力相同，但是它们所受的压强却不一样。用针刺的时候，我们所用的力都集中在针尖上；而用钝头钉子刺的时候，它的力却分散在面积比针尖大得多的钝头上。这样，物体受到针尖所加的压强，当然要比钝头钉子大得多。因此，针能很容易刺进别的物体里去。",
+      "pdf_pages": [
+        31
+      ],
+      "id": "p003"
     },
     {
-      "id": "p004",
+      "id": "fig-blunt-nail-and-area",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        31
+      ],
+      "asset": "assets/restored/物理_1/008-blunt-nail-and-area.png",
+      "asset_sha256": "ac341c5bc424e72288e74342fda04dba0ed44df6b74fd9b32b09cc3eb3fc7a39"
+    },
+    {
+      "id": "fig-needle-and-smaller-area",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        31
+      ],
+      "asset": "assets/restored/物理_1/008-needle-and-smaller-area.png",
+      "asset_sha256": "db7c58f0b02b58f0b93d82e259ace12b458be03e2f92e963fe42491a179b8a9a"
+    },
+    {
       "kind": "paragraph",
-      "text": "锐利的刀子要比钝刀容易切割东西，也是由于力量集中在比较小面积上。",
-      "pdf_pages": null
+      "text": "锐利的刀子要比钝刀容易切割东西，也是由于力量集中在比较小的面积上。",
+      "pdf_pages": [
+        31
+      ],
+      "id": "p004"
     },
     {
-      "id": "p005",
       "kind": "paragraph",
       "text": "可是，压强过大也常常找人麻烦。",
-      "pdf_pages": null
+      "pdf_pages": [
+        31
+      ],
+      "id": "p005"
     },
     {
-      "id": "p006",
       "kind": "paragraph",
-      "text": "比如，当你在疏松的雪地上行走的时候，雪地常常会因负担不了体重而使两脚陷下去。然而，我们有办法对付。你只要穿上一副滑雪板，就能在雪地上行走如飞，而不会陷下去了。",
-      "pdf_pages": null
+      "text": "比如，当你在疏松的雪地上行走的时候，雪地常常会因负担不了体重而使两脚陷下去。",
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "id": "p006"
     },
     {
-      "id": "p007",
+      "kind": "paragraph",
+      "text": "然而，我们有办法对付。你只要穿上一副滑雪板，就能在雪地上行走如飞，而不会陷下去了。",
+      "pdf_pages": [
+        32
+      ],
+      "id": "p007"
+    },
+    {
+      "id": "fig-skis-spread-weight",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        32
+      ],
+      "asset": "assets/restored/物理_1/008-skis-spread-weight.png",
+      "asset_sha256": "8b91438ed57036d9802dc5a27737ab0a862b2e0b8c69c0244aabaedb4d7a7377"
+    },
+    {
       "kind": "paragraph",
       "text": "这是为什么呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        32
+      ],
+      "id": "p008"
     },
     {
-      "id": "p008",
       "kind": "paragraph",
-      "text": "因为滑雪板的面积比你的脚大得多——它几乎有脚20倍大，它把你身体压在脚上的力分散了。这正跟钝头钉子不容易刺进物体的情形一样。",
-      "pdf_pages": null
+      "text": "因为滑雪板的面积比你的脚大得多——它几乎有脚的20倍大，它把你身体压在脚上的力分散了。这正跟钝头钉子不容易刺进物体的情形一样。",
+      "pdf_pages": [
+        32
+      ],
+      "id": "p009"
     }
   ],
   "source": {
@@ -90,8 +145,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B299-物理_1-008-5012b244e3"
+    ]
   },
   "publication": {
     "cids": [

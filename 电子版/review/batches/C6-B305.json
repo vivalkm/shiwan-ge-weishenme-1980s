@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "C6-B305",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:032",
+    "物理_1:033",
+    "物理_1:034",
+    "物理_1:035"
+  ],
+  "pdf_pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "input_article_sha256": {
+    "物理_1:032": "c7e7a5e115682b6917d4c64258c3a5bd8cf118e28407b1cf06e75217c0511f68",
+    "物理_1:033": "20f0970faec202e2a85b77eb3d70268dd3618acf0ecacc43f0a3b0557b95b8c0",
+    "物理_1:034": "6f25a7f4decb9bdc77d7120756bd87a9621b752cdb169be8927251676a07608a",
+    "物理_1:035": "8514a2fb9ee84ead918fe4a0989228e6a8c4a7b57c50d91011b787c79f4f35fc"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:51:12.679633+00:00",
+  "findings": [
+    "F068",
+    "F072"
+  ],
+  "unresolved": [
+    "物理_1:035: Historical high-risk diving guidance is on editorial hold. Original archive unchanged.",
+    "物理_1:034: Unsafe historical storm-safety guidance is on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "物理_1:032",
+    "物理_1:033"
+  ],
+  "remaining": [
+    "物理_1:035",
+    "物理_1:034"
+  ],
+  "sealed_articles": {
+    "物理_1:032": "article-C6-B305-物理_1-032-44c6cb6f56",
+    "物理_1:033": "article-C6-B305-物理_1-033-7a24ed2535"
+  },
+  "record_ids": [
+    "mapping-C6-B305",
+    "mapping-C6-B305-71-folio",
+    "article-C6-B305-物理_1-032-44c6cb6f56",
+    "article-C6-B305-物理_1-033-7a24ed2535"
+  ],
+  "reviewed_pdf_pages": [
+    69,
+    70,
+    71
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:032": "869e28cec0d7d713c300105b3290dd3eae1348c211fceb9f0e3ab2480b77787a",
+    "物理_1:033": "a69377296a7038b6823e9d155636d1dbbc15307d3d87f6ba9515c59bca6b82ac",
+    "物理_1:034": "6f25a7f4decb9bdc77d7120756bd87a9621b752cdb169be8927251676a07608a",
+    "物理_1:035": "8514a2fb9ee84ead918fe4a0989228e6a8c4a7b57c50d91011b787c79f4f35fc"
+  },
+  "updated_at": "2026-12-18T00:51:19.804358+00:00",
+  "finished_at": "2026-12-18T00:51:19.804368+00:00",
+  "next_action": "Continue C6-B306 at Physics I 036 on PDF 75.",
+  "changed_files": [
+    "assets/restored/物理_1/032-fish-buoyancy.png",
+    "assets/restored/物理_1/032-submarine-buoyancy.png",
+    "assets/restored/物理_1/033-fish-depth.png",
+    "assets/restored/物理_1/033-submarine-depth.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B305-71-folio-only.png",
+    "review/evidence/pilot/C6-B305-footers.png",
+    "review/findings/F068.json",
+    "review/findings/F072.json",
+    "review/records/article-C6-B305-物理_1-032-44c6cb6f56.json",
+    "review/records/article-C6-B305-物理_1-033-7a24ed2535.json",
+    "review/records/mapping-C6-B305-71-folio.json",
+    "review/records/mapping-C6-B305.json",
+    "review/whole-pages/物理_1-0069.json",
+    "review/whole-pages/物理_1-0070.json",
+    "review/whole-pages/物理_1-0071.json",
+    "source/articles/物理_1/032.json",
+    "source/articles/物理_1/033.json",
+    "source/context/illus.json"
+  ]
+}

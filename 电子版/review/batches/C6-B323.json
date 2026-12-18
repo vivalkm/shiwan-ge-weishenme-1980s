@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "C6-B323",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:104",
+    "物理_1:105",
+    "物理_1:106",
+    "物理_1:107"
+  ],
+  "pdf_pages": [
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216
+  ],
+  "input_article_sha256": {
+    "物理_1:104": "fd473a17dd6b122c52891d95ff9e1300c4926955db21e03f8fb43d8445a11495",
+    "物理_1:105": "38541f2ce2166fb8d44a5264da457932509590723ad62c5c4201888484bb3455",
+    "物理_1:106": "69d588097cb99bd62ebb66c6c8ae594845c7603ab540c03d34d685f6a5567aa2",
+    "物理_1:107": "19cb94c8b8b4e63d4cd9a9e52da82997ce439277e5a27ae4a12b4a16f98a70a4"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:59:33.677894+00:00",
+  "updated_at": "2026-12-18T00:59:33.677905+00:00",
+  "finished_at": "2026-12-18T00:59:33.677907+00:00",
+  "completed": [
+    "物理_1:104",
+    "物理_1:105",
+    "物理_1:106"
+  ],
+  "remaining": [
+    "物理_1:107"
+  ],
+  "findings": [
+    "F081"
+  ],
+  "unresolved": [
+    "物理_1:107: Unsafe historical storm-detection procedure; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_1:104": "article-C6-B323-物理_1-104-c39cac2d9c",
+    "物理_1:105": "article-C6-B323-物理_1-105-7476d777d7",
+    "物理_1:106": "article-C6-B323-物理_1-106-f546a03624"
+  },
+  "record_ids": [
+    "mapping-C6-B323",
+    "mapping-C6-B323-209-folio",
+    "mapping-C6-B323-215-folio",
+    "article-C6-B323-物理_1-104-c39cac2d9c",
+    "article-C6-B323-物理_1-105-7476d777d7",
+    "article-C6-B323-物理_1-106-f546a03624"
+  ],
+  "reviewed_pdf_pages": [
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:104": "c0d68777045ea9bb98ca2d93d3f1b64e8eccaedad2a67005787ef285151c3fed",
+    "物理_1:105": "857ba3f74953e22ec43907a0b79ed230c00dbd5206b3d47b62d2e1e5901f9147",
+    "物理_1:106": "4e2932f72aa29146508c8c434067340fd80dfd6d0b19155db71b52ff5f59b919",
+    "物理_1:107": "19cb94c8b8b4e63d4cd9a9e52da82997ce439277e5a27ae4a12b4a16f98a70a4"
+  },
+  "next_action": "Continue C6-B324 at Physics I 108 on PDF 217.",
+  "changed_files": [
+    "assets/restored/物理_1/104-ultrasound-seed-before-after.png",
+    "assets/restored/物理_1/105-sonar-echo-principle.png",
+    "assets/restored/物理_1/105-ultrasound-metal-test.png",
+    "assets/restored/物理_1/106-aircraft-dual-shockwave.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B323-209-folio-only.png",
+    "review/evidence/pilot/C6-B323-215-folio-only.png",
+    "review/evidence/pilot/C6-B323-footers.png",
+    "review/findings/F081.json",
+    "review/records/article-C6-B323-物理_1-104-c39cac2d9c.json",
+    "review/records/article-C6-B323-物理_1-105-7476d777d7.json",
+    "review/records/article-C6-B323-物理_1-106-f546a03624.json",
+    "review/records/mapping-C6-B323-209-folio.json",
+    "review/records/mapping-C6-B323-215-folio.json",
+    "review/records/mapping-C6-B323.json",
+    "review/whole-pages/物理_1-0209.json",
+    "review/whole-pages/物理_1-0210.json",
+    "review/whole-pages/物理_1-0211.json",
+    "review/whole-pages/物理_1-0212.json",
+    "review/whole-pages/物理_1-0213.json",
+    "review/whole-pages/物理_1-0214.json",
+    "review/whole-pages/物理_1-0215.json",
+    "source/articles/物理_1/104.json",
+    "source/articles/物理_1/105.json",
+    "source/articles/物理_1/106.json",
+    "source/context/illus.json",
+    "source/volumes/物理_1.json"
+  ]
+}

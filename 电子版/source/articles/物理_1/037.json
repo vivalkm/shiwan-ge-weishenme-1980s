@@ -4,37 +4,50 @@
   "volume_id": "物理_1",
   "legacy_n": 37,
   "title": "为什么用麦秆可以把水吸上来？",
-  "author": "沈新生",
+  "author": "吴麟初",
   "blocks": [
-    {
-      "id": "p001",
-      "kind": "paragraph",
-      "text": "在船中部沿着两舷设置了摇摆水舱，这水舱一方面可储藏锅炉用水和食用淡水，一方面在舷部受了损伤时，可以保护船体不致漏水（即保证不沉性）。而第三个作用就是帮助破冰船解脱困境。当破冰船给冰夹住以后，只要很快将一舷的水舱充满，船就侧向一边，相反的又抽入另一舷的水舱，船又侧向相反的一边。这样来回抽水，破冰船就左右摇摆，再开足马力，船就不难退出冰面了。",
-      "pdf_pages": null
-    },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "当你用一根麦秆（或蜡纸管）喝汽水的时候，你有没有想过：为什么用嘴一吸，水就能沿着麦秆上升到我们嘴里来呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
+    },
+    {
+      "id": "fig-straw-drinking-and-air-pressure",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        77
+      ],
+      "asset": "assets/restored/物理_1/037-straw-drinking-and-air-pressure.png",
+      "asset_sha256": "4a0d31dd5fc39192e28aeaefff58475da3b6015fb23ac14765e73bef42886a7d"
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "这主要是靠了大气压力的帮助。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "大气到处存在。哪里有空气，哪里就受到大气的压力。大气重重地包在地球的表面，每一个平方厘米面积上所受到的大气压力，大约有一公斤重。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "麦秆插在汽水瓶（或杯子）里，麦秆的里面和外面都跟空气接触；也就是说，麦秆的里外都受着同样大小的大气压强，这时麦秆内外水都在同一个水平面上。我们含着麦秆一吸，首先是麦秆里的空气被我们吸掉了。麦秆里面空气没有了，作用在麦秆里面水面上的压强就比管外水面上压强小，这样大气压力就会把汽水（或杯子里的水）压进麦秆，使管内的水面上升。我们不停地吸，水就源源不断地跑到嘴里来了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77,
+        78
+      ]
     }
   ],
   "source": {
@@ -72,8 +85,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B306-物理_1-037-e8c82bb0e6"
+    ]
   },
   "publication": {
     "cids": [

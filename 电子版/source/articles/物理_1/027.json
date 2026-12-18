@@ -4,37 +4,79 @@
   "volume_id": "物理_1",
   "legacy_n": 27,
   "title": "河流中为什么有的地方会出现旋涡？",
-  "author": "山边石",
+  "author": "王燮山",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "你到桥边去玩过吗？当流得很急的河水，被桥桩挡住以后，它不能前进了，只能退回来，但是后面接着流来水流，却仍然往前冲，带着它前进。这样，它进不得，退不了，就只好在桥桩附近打起转来，于是在这里出现了旋涡。",
-      "pdf_pages": null
+      "text": "你到桥边去玩过吗？当流得很急的河水，被桥桩挡住以后，它不能前进了，只能退回来，但是后面接着流来的水流，却仍然往前冲，带着它前进。这样，它进不得，退不了，就只好在桥桩附近打起转来，于是在这里出现了旋涡。",
+      "pdf_pages": [
+        60,
+        61
+      ]
+    },
+    {
+      "id": "fig-river-bend-eddy-landscape",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        61
+      ],
+      "asset": "assets/restored/物理_1/027-river-bend-eddy-landscape.png",
+      "asset_sha256": "fa91905ded39f7531c4fde777ef0732ee29ca076b4c99a048e3e862719f987bc"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "在河流当中冒出水面的木桩和大石块的附近，也会出现旋涡。因为水流被这些障碍物挡住以后，它只好绕过障碍物流过去，但当它绕到障碍物的背后时，由于这里河水流动缓慢，影响到水流的畅通，于是它就冲击这些妨碍它畅流的河水，使它们产生旋转。",
-      "pdf_pages": null
+      "text": "在河流当中冒出水面的木桩和大石块的附近，也会出现旋涡。因为水流被这些障碍物挡住以后，它只好绕过障碍物流过去，但当它绕到障碍物的背后时，由于这里河水的流动缓慢，影响到水流的畅通，于是它就冲击这些妨碍它畅流的河水，使它们产生旋转。",
+      "pdf_pages": [
+        61
+      ]
+    },
+    {
+      "id": "fig-bridge-pier-eddy",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        61
+      ],
+      "asset": "assets/restored/物理_1/027-bridge-pier-eddy.png",
+      "asset_sha256": "368695a764fc7573bac19778a3ddcc3f0fdf174e077895a412b762cf14a61ef1"
+    },
+    {
+      "id": "fig-river-bend-streamlines",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        61
+      ],
+      "asset": "assets/restored/物理_1/027-river-bend-streamlines.png",
+      "asset_sha256": "4f5b1ed7d9207c91ae87e7b63cc247c65843bb8c6839978819fa23de4282eb8c"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "在河流急转弯的地方，也容易出现旋涡。由于水流要继续沿着直线流动，因此在靠近弯道内侧水流就“脱离”了河岸要笔直跑。可是外侧一边的河岸却强迫水流弯过来；当内侧水流受到外侧的压力，被挤回的时候，一部分水流回来填补脱水地方，这样也就形成了旋涡。",
-      "pdf_pages": null
+      "text": "在河流急转弯的地方，也容易出现旋涡。由于水流要继续沿着直线流动，因此在靠近弯道内侧的水流就“脱离”了河岸要笔直跑。可是外侧一边的河岸却强迫水流弯过来；当内侧的水流受到外侧的压力，被挤回的时候，一部分水流回来填补脱水的地方，这样也就形成了旋涡。",
+      "pdf_pages": [
+        61,
+        62
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "只要你注意一下，就可以看出，河流里面出现旋涡，都是在水流的速度和方向突然变化的地方。",
-      "pdf_pages": null
+      "pdf_pages": [
+        62
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "当空气急速地前进的时候，碰上了屋角、墙边，也会打起转来，形成旋风。这跟河流中出现旋涡的道理是相同的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        62
+      ]
     }
   ],
   "source": {
@@ -72,8 +114,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B303-物理_1-027-5a8190c2cb"
+    ]
   },
   "publication": {
     "cids": [

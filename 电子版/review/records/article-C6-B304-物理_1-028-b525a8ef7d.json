@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B304-物理_1-028-b525a8ef7d",
+  "kind": "article_transcription",
+  "article_id": "物理_1:028",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "b525a8ef7d0098ce32884b476eb9963bb9c109dcf6baab2e19bfb2457f043cc6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:50:52.138700+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王變山",
+      "after": "湜介",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "如果你乘轮船，就会发现一个很有趣的现象：每当轮船要靠岸时候，总是要把船头顶着流水，慢慢地向码头斜渡，然后再平稳地靠岸。江水越急，这现象越明显。你可以注意一下：在长江或其他大河里顺流而下的船只，当它们到岸时，却不立刻靠岸，都要绕一个大圈子，使船逆着水流方向行驶以后，才慢慢地靠岸。",
+      "after": "如果你乘轮船，就会发现一个很有趣的现象：每当轮船要靠岸的时候，总是要把船头顶着流水，慢慢地向码头斜渡，然后再平稳地靠岸。江水越急，这现象越明显。你可以注意一下：在长江或其他大河里顺流而下的船只，当它们到岸时，却不立刻靠岸，都要绕一个大圈子，使船逆着水流方向行驶以后，才慢慢地靠岸。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "这里有个简单的算术题，你不妨做一做：假若水流速度每小时是3公里，船要靠岸时，发动机已经停了，它的速度是每小时4公里，这时候要是顺水，这只船每小时走几公里？要是逆水呢？",
+      "after": "这里有个简单的算术题，你不妨做一做：假若水流的速度每小时是3公里，船要靠岸时，发动机已经停了，它的速度是每小时4公里，这时候要是顺水，这只船每小时走几公里？要是逆水呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "这样看来，使轮船逆水靠近码头，就可以利用水流对船身的阻力，而起一部分“刹车”作用；另外，轮船还装有“刹车”设备和动力，例如：当轮船靠码头或运行途中发生紧急情况，急需要停止前进时，就可以抛锚，同时轮船的主机还可以利用开倒车来起“刹车”作用。",
+      "after": "这样看来，使轮船逆水靠近码头，就可以利用水流对船身的阻力，而起一部分“刹车”作用；另外，轮船还装有“刹车”的设备和动力，例如：当轮船靠码头或运行途中发生紧急情况，急需要停止前进时，就可以抛锚，同时轮船的主机还可以利用开倒车来起“刹车”作用。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/物理_1/p048_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-fig01-pdf0062.webp",
+      "before": "",
+      "after": "assets/restored/物理_1/028-fig01-pdf0062.webp.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fig02-pdf0063.webp",
+      "before": "",
+      "after": "assets/restored/物理_1/028-fig02-pdf0063.webp.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Full PDF page 62, printed 48, including the part of article 028 and its figures."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Full PDF page 63, printed 49, including the part of article 028 and its figures."
+    }
+  ],
+  "images": []
+}

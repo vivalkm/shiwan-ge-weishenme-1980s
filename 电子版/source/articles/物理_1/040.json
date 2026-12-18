@@ -4,49 +4,94 @@
   "volume_id": "物理_1",
   "legacy_n": 40,
   "title": "为什么自来水塔要造得很高？",
-  "author": "",
+  "author": "湜介",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "扭开龙头，自来水就哗哗地流出来了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        82
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "自来水是从哪里来呢？你一定会想到深埋在地下的水管。不错，水是从那里来的，但是水管还只不过是起个输送作用罢了。要追寻水源，得循着自来水管，到水厂里去看看，原来那些埋在地下的水管，都是和水厂里一座座高高的水塔连接在一起的。",
-      "pdf_pages": null
+      "text": "自来水是从哪里来的呢？你一定会想到深埋在地下的水管。不错，水是从那里来的，但是水管还只不过是起个输送作用罢了。要追寻水源，得循着自来水管，到水厂里去看看，原来那些埋在地下的水管，都是和水厂里一座座高高的水塔连接在一起的。",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "fig-child-watering-illustration",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        82
+      ],
+      "asset": "assets/restored/物理_1/040-child-watering-illustration.png",
+      "asset_sha256": "759684d639af6824c0e5e8415e0d0645564ff625328f3d76abd42d9f79bf0c2e"
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "那么，这些水塔又有什么用呢？我们不妨举一个小小的例子来作个比方。",
-      "pdf_pages": null
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "fig-water-column-pressure-comparison",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        82
+      ],
+      "asset": "assets/restored/物理_1/040-water-column-pressure-comparison.png",
+      "asset_sha256": "c36ed099dee4d4bd1e51dac68b4fd7e6bc900b9386b88ca9c9ed4f98830f37fe"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "浇花的时候，如果你把水壶稍微侧一点，流出来水，一定比较少而慢；要是你侧得厉害，让水面比喷嘴高许多，水就喷得又粗又急。",
-      "pdf_pages": null
+      "text": "浇花的时候，如果你把水壶稍微侧一点，流出来的水，一定比较少而慢；要是你侧得厉害，让水面比喷嘴高许多，水就喷得又粗又急。",
+      "pdf_pages": [
+        82
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "什么原因呢？是水的压力增大了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "fig-water-tower-and-pipes",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        83
+      ],
+      "asset": "assets/restored/物理_1/040-water-tower-and-pipes.png",
+      "asset_sha256": "270922086388a69b8e02c3b92d27b8ad823b0e4512f903f1b58c8eb8b330584c"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "原来水有很大的压力：水深每增加10米，就增加一个大气压力；水越深，压力越大。比如有两个容器，容量一样，不过一个高10米，一个高5米，都装满水，这时高10米那个容器，底部就受到两个大气压的压力（包括大气原有的气压），而另一个只受到一个半大气压的压力。倘两个容器底部出水口大小一样，它们同时开放，压力大自然比压力小出水急。",
-      "pdf_pages": null
+      "text": "原来水有很大的压力：水深每增加10米，就增加一个大气压力；水越深，压力越大。比如有两个容器，容量一样，不过一个高10米，一个高5米，都装满水，这时高10米的那个容器，底部就受到两个大气压的压力（包括大气原有的气压），而另一个只受到一个半大气压的压力。倘两个容器底部的出水口大小一样，它们同时开放，压力大的自然比压力小的出水急。",
+      "pdf_pages": [
+        82,
+        83
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "在现代大、中城市，由于水网范围宽，管路阻力大，光靠水塔来产生压力是不够的，还得借助于很多加压水泵。但在小城市和工厂，一般就单靠水塔本身产生的压力。因为自来水要供应地势高低不等各处用户，如果没有足够的压力，地势高处用户就会得不到水，所以水塔一般都造得很高。",
-      "pdf_pages": null
+      "text": "在现代的大、中城市，由于水网范围宽，管路阻力大，光靠水塔来产生压力是不够的，还得借助于很多加压水泵。但在小城市和工厂，一般就单靠水塔本身产生的压力。因为自来水要供应地势高低不等的各处用户，如果没有足够的压力，地势高处的用户就会得不到水，所以水塔一般都造得很高。",
+      "pdf_pages": [
+        83
+      ]
     }
   ],
   "source": {
@@ -84,8 +129,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B307-物理_1-040-33c9bb31b8"
+    ]
   },
   "publication": {
     "cids": [

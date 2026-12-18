@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B318-物理_1-085-a124e29c0c",
+  "kind": "article_transcription",
+  "article_id": "物理_1:085",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "a124e29c0c385cc7540ad51a25a6e777a7c0eea1901a0c02ffbc8719a954c4ba",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:57:53.123120+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    177,
+    178
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "全和钧",
+      "after": "张国栋",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "但是，抛出去东西为什么总会掉下来呢？这有两个原因，一是受地球的引力，二是受空气的阻力。",
+      "after": "但是，抛出去的东西为什么总会掉下来呢？这有两个原因，一是受地球的引力，二是受空气的阻力。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "现在回到原来的问题上来，星际飞船到后来所以不需速度7.9千米／秒400千米要燃料，就是依靠了惯性在飞行。它的速度很快，已经摆脱了地球对它引力和空气的阻力，使它不停地在太空中飞行。实际上，在发射星际飞船和人造卫星时，都不是在地面上一下子就把它加到非常快的速度的，因为这样大的速度不但在技术上做不到，就是做到了，人造卫星也要因为和空气摩擦而烧坏。所以应该逐渐地增加速度，开始时较小，以后随着空气越来越稀薄，速度也越来越大。到没有空气时，速度已经加到非常快，就不再给燃料了。在发射人造卫星时，用于克服空气阻力所需要的燃料，要比克服地球引力所需要燃料大几十倍之多。",
+      "after": "现在回到原来的问题上来，星际飞船到后来所以不需要燃料，就是依靠了惯性在飞行。它的速度很快，已经摆脱了地球对它的引力和空气的阻力，使它不停地在太空中飞行。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "实际上，在发射星际飞船和人造卫星时，都不是在地面上一下子就把它加到非常快的速度的，因为这样大的速度不但在技术上做不到，就是做到了，人造卫星也要因为和空气摩擦而烧坏。所以应该逐渐地增加速度，开始时较小，以后随着空气越来越稀薄，速度也越来越大。到没有空气时，速度已经加到非常快，就不再给燃料了。在发射人造卫星时，用于克服空气阻力所需要的燃料，要比克服地球引力所需要的燃料大几十倍之多。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0177",
+      "before": "",
+      "after": "assets/restored/物理_1/085-fig01-pdf0177.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Original PDF page 177, printed 163; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF page 178, printed 164; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B307",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:040",
+    "物理_1:041",
+    "物理_1:042",
+    "物理_1:043"
+  ],
+  "pdf_pages": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "input_article_sha256": {
+    "物理_1:040": "d554ecaff2c175e54b7d1527cbe5694013fc4e80db8fc3fb8d513b3025126290",
+    "物理_1:041": "2f815429637104125db23e0954d75c1713c9a8e66450aee25061d858d0845d69",
+    "物理_1:042": "8e531f46a56eade19927a58ec70937df2a6c68c195c1c4aabad0b82b97107747",
+    "物理_1:043": "1a859f9af1aa9cc2c03759591513a511cef9c4828570484db85fa5d2bb18da83"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:51:52.268056+00:00",
+  "findings": [
+    "F069"
+  ],
+  "unresolved": [
+    "物理_1:043: The original sports mechanics article contains actionable weapon-use material. Archive unchanged on editorial hold."
+  ],
+  "completed": [
+    "物理_1:040",
+    "物理_1:041",
+    "物理_1:042"
+  ],
+  "remaining": [
+    "物理_1:043"
+  ],
+  "sealed_articles": {
+    "物理_1:040": "article-C6-B307-物理_1-040-33c9bb31b8",
+    "物理_1:041": "article-C6-B307-物理_1-041-09cea3222c",
+    "物理_1:042": "article-C6-B307-物理_1-042-547706fa8f"
+  },
+  "record_ids": [
+    "mapping-C6-B307",
+    "mapping-C6-B307-88-folio",
+    "article-C6-B307-物理_1-040-33c9bb31b8",
+    "article-C6-B307-物理_1-041-09cea3222c",
+    "article-C6-B307-物理_1-042-547706fa8f"
+  ],
+  "reviewed_pdf_pages": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:040": "4373b8e7b92853a2f682511b9eedd75ad79d647a0e53b8e2f01b5a0a6422943b",
+    "物理_1:041": "97780188aa2a831430c99ad80959493d15fdb89377727e09141234e1381016ea",
+    "物理_1:042": "9e171202b483dd0758290e5f3ae5fa273a99342587319e3333f33795a9830726",
+    "物理_1:043": "1a859f9af1aa9cc2c03759591513a511cef9c4828570484db85fa5d2bb18da83"
+  },
+  "updated_at": "2026-12-18T00:52:02.169694+00:00",
+  "finished_at": "2026-12-18T00:52:02.169703+00:00",
+  "next_action": "Continue C6-B308 at Physics I 044 on PDF 90.",
+  "changed_files": [
+    "assets/restored/物理_1/040-child-watering-illustration.png",
+    "assets/restored/物理_1/040-water-column-pressure-comparison.png",
+    "assets/restored/物理_1/040-water-tower-and-pipes.png",
+    "assets/restored/物理_1/041-industrial-hydraulic-forging-press.png",
+    "assets/restored/物理_1/042-racket-surface-history-and-impact.png",
+    "assets/restored/物理_1/042-table-tennis-player.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B307-88-folio-only.png",
+    "review/evidence/pilot/C6-B307-footers.png",
+    "review/findings/F069.json",
+    "review/records/article-C6-B307-物理_1-040-33c9bb31b8.json",
+    "review/records/article-C6-B307-物理_1-041-09cea3222c.json",
+    "review/records/article-C6-B307-物理_1-042-547706fa8f.json",
+    "review/records/mapping-C6-B307-88-folio.json",
+    "review/records/mapping-C6-B307.json",
+    "review/whole-pages/物理_1-0082.json",
+    "review/whole-pages/物理_1-0083.json",
+    "review/whole-pages/物理_1-0084.json",
+    "review/whole-pages/物理_1-0085.json",
+    "review/whole-pages/物理_1-0086.json",
+    "review/whole-pages/物理_1-0087.json",
+    "review/whole-pages/物理_1-0088.json",
+    "source/articles/物理_1/040.json",
+    "source/articles/物理_1/041.json",
+    "source/articles/物理_1/042.json",
+    "source/context/illus.json"
+  ]
+}

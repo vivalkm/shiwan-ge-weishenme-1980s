@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "物理_1:127",
+  "volume_id": "物理_1",
+  "legacy_n": 127,
+  "title": "为什么火车站的钟，每隔半分钟才跳动一格？",
+  "author": "周扁",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "走进火车站的候车室，你抬头就可以看到一只大钟，在售票处、站台上到处都能见到这种大钟。旅客进了车站，特别注意时间，因为谁也不愿意误点脱班。",
+      "pdf_pages": [
+        151
+      ],
+      "id": "p001"
+    },
+    {
+      "id": "fig-station-clock-tower",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        151
+      ],
+      "asset": "assets/restored/物理_1/127-station-clock-tower.png",
+      "asset_sha256": "4e637054aaab8b593db7e256ff5460bc4b6d6c7b15b46398a5a32365e5d3d327"
+    },
+    {
+      "kind": "paragraph",
+      "text": "要是你盯住大钟看一分钟，会发现它们同一般的挂钟和电钟不一样。第一，它不象电钟有一根转个不停的长秒针。第二，分针也不是慢慢地爬行，而是每隔半分钟跳动一格。",
+      "pdf_pages": [
+        151
+      ],
+      "id": "p002"
+    },
+    {
+      "kind": "paragraph",
+      "text": "如果你有眼观四方的本领，就能够看到候车室里、售票处、站台上……所有大钟的分针都同时跳动了一格，而且一丝不差地指示着相同的时间。是什么东西在统一指挥全车站的大钟呢？",
+      "pdf_pages": [
+        151
+      ],
+      "id": "p003"
+    },
+    {
+      "id": "fig-station-clock-master",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        151
+      ],
+      "asset": "assets/restored/物理_1/127-station-clock-master.png",
+      "asset_sha256": "2e9a3361df588cd1a339c46cd066bf62a906c87bf783b09d8f833196a6ad013b"
+    },
+    {
+      "kind": "paragraph",
+      "text": "原来在车站候车室、售票处、站台上看到的那些大钟，叫子钟，它们是统一接受一只精密的摆钟或石英钟（称为母钟）指挥的。母钟的钟摆有节奏地来回摆动，每隔半分钟输送一次电脉冲。在子钟“肚子”里装有一只步进电机，当绕着定子的线圈中通过一个脉冲电流，定子就推动转子旋转180°，转子的旋转运动通过齿轮传给了指针，分针就跳动一格。",
+      "pdf_pages": [
+        151,
+        152
+      ],
+      "id": "p004"
+    },
+    {
+      "kind": "paragraph",
+      "text": "母钟的钟摆接通一次电路，子钟就可靠地跳动一格，火车的运行时刻是以分计算的，所以只要走时精确，母钟每半分钟送出一次电脉冲，就能够保持车站上所有的钟都准确地指示出同一的时间。而时间的准确和协调一致，正是铁路运输安全、准点的可靠保证。",
+      "pdf_pages": [
+        152
+      ],
+      "id": "p005"
+    },
+    {
+      "kind": "paragraph",
+      "text": "这种子钟，如果你留意的话，在飞机场、大型展览馆及大会堂里也能看到。",
+      "pdf_pages": [
+        152
+      ],
+      "id": "p006"
+    },
+    {
+      "kind": "paragraph",
+      "text": "也许是受了子母钟工作原理的启发，最近国外电子钟表设计师，正在试制一种“电波手表”。这种手表是接收通讯卫星里精密母钟——原子钟发出的无线电标准时间讯号而运行计时的。不久的将来，当大家普遍戴上电波手表时，我们再也不必担心因手表走时不准而误事了。",
+      "pdf_pages": [
+        152
+      ],
+      "id": "p007"
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》物理_1.pdf",
+    "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "printed_start": 137,
+    "printed_last": 138,
+    "legacy_end_exclusive": 139,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B315-物理_1-127-8e4268a874"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

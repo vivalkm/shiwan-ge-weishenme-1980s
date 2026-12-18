@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B305-物理_1-032-44c6cb6f56",
+  "kind": "article_transcription",
+  "article_id": "物理_1:032",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "44c6cb6f56cf2776cd782bf38441df2ad17a95d88dcf189405cb18817973ee05",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:51:14.722455+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 55; observed fragments: 物理_1:032. Printed 56; observed fragments: 物理_1:032, 物理_1:033.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    69,
+    70
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "奚根勇",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "普通船舰，只能在海面上航行。可是，潜水艇却能象鱼儿一样，既可以在水面上航行，也能够沉到海洋深处，在水里潜伏前进。",
+      "after": "普通的船舰，只能在海面上航行。可是，潜水艇却能象鱼儿一样，既可以在水面上航行，也能够沉到海洋深处，在水里潜伏前进。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "鱼儿一会儿游到水面，一会儿潜入水里，它肌肉是在时收时张，与此同时，体内鱼鳔也一起收缩或膨胀。鱼鳔收缩的时候，鳔里的气体被挤出来，鱼体会略略缩小，水对鱼的浮力也减小了，鱼就沉入水的深处；鱼鳔膨胀的时候，里面充满气体，鱼体略略扩大，水对鱼浮力增大了，鱼也就向上浮起来。",
+      "after": "鱼儿一会儿游到水面，一会儿潜入水里，它的肌肉是在时收时张，与此同时，体内的鱼鳔也一起收缩或膨胀。鱼鳔收缩的时候，鳔里的气体被挤出来，鱼体会略略缩小，水对鱼的浮力也减小了，鱼就沉入水的深处；鱼鳔膨胀的时候，里面充满气体，鱼体略略扩大，水对鱼的浮力增大了，鱼也就向上浮起来。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005",
+      "before": "当潜水艇需要下沉的时候，只要打开进水阀门，让海水灌满水柜，艇的重量增加了，潜水艇就会沉下去。当潜水艇需要上浮的时候，只要用机器把大量的压缩空气压进水柜，把柜里的水赶到海里，潜水艇逐渐变轻，就可以浮出水面。你看，潜水艇依靠了这些水柜，就可以沉下去、浮上来了。（奚根勇）",
+      "after": "当潜水艇需要下沉的时候，只要打开进水阀门，让海水灌满水柜，艇的重量增加了，潜水艇就会沉下去。当潜水艇需要上浮的时候，只要用机器把大量的压缩空气压进水柜，把柜里的水赶到海里，潜水艇逐渐变轻，就可以浮出水面。你看，潜水艇依靠了这些水柜，就可以沉下去、浮上来了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/物理_1/p055_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-fish-buoyancy",
+      "before": "",
+      "after": "assets/restored/物理_1/032-fish-buoyancy.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-submarine-buoyancy",
+      "before": "",
+      "after": "assets/restored/物理_1/032-submarine-buoyancy.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Full PDF page 69, printed 55, including the part of article 032 and its figures."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Full PDF page 70, printed 56, including the part of article 032 and its figures."
+    }
+  ],
+  "images": []
+}

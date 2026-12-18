@@ -4,25 +4,52 @@
   "volume_id": "物理_1",
   "legacy_n": 7,
   "title": "为什么河堤要筑得下宽上窄？",
-  "author": "不错，浪潮",
+  "author": "杨谋",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "浪潮日日夜夜不停地冲击着河堤，但是它依旧屹立着。",
-      "pdf_pages": null
+      "text": "汹涌澎湃的浪潮日日夜夜不停地冲击着河堤，但是它依旧屹立着。",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "id": "fig-river-embankment-landscape",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        30
+      ],
+      "asset": "assets/restored/物理_1/007-river-embankment-landscape.png",
+      "asset_sha256": "9afc3461180e4a3ef2a65c6e54b36867679afb60a7128d504991a24ebd411f25"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "老是用力推呀推呀，一心要把河堤推倒，让它自由自在地泛滥。这种河水横向的压力，是与河水的深度成正比的；也就是说，河堤底部受到河水压力，要比上部大得多；由于河堤的重力是竖直向下的，它与浪潮横向的推力会产生出斜向的合力。如果合力越出河堤的底部，河堤就要倾倒；把河堤筑得下宽上窄，正是适应河水压力的变化，节约了材料，并且使合力不致越出河堤的底部，因此，可以使河堤站得更稳。",
-      "pdf_pages": null
+      "text": "不错，浪潮老是用力推呀推呀，一心要把河堤推倒，让它自由自在地泛滥。这种河水横向的压力，是与河水的深度成正比的；也就是说，河堤底部受到河水的压力，要比上部大得多；由于河堤的重力是竖直向下的，它与浪潮横向的推力会产生出斜向的合力。如果合力越出河堤的底部，河堤就要倾倒；把河堤筑得下宽上窄，正是适应河水压力的变化，节约了材料，并且使合力不致越出河堤的底部，因此，可以使河堤站得更稳。",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "id": "fig-embankment-force-comparison",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        30
+      ],
+      "asset": "assets/restored/物理_1/007-embankment-force-comparison.png",
+      "asset_sha256": "02178aeb2b72a9108b6b3bd448300c8655df2eaaca1e6bcfea9a25fffccd1ba3"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "另外，把堤筑成坡度，也能防止泥土倒坍下来。做得下宽上窄，还有一个好处，使堤底地基单位面积承载重量比较小，减轻了堤底的负担，使堤坝能站得更牢固。（杨谋）",
-      "pdf_pages": null
+      "text": "另外，把堤筑成坡度，也能防止泥土倒坍下来。做得下宽上窄，还有一个好处，使堤底地基单位面积承载的重量比较小，减轻了堤底的负担，使堤坝能站得更牢固。",
+      "pdf_pages": [
+        30,
+        31
+      ]
     }
   ],
   "source": {
@@ -60,8 +87,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B298-物理_1-007-05183e02e0"
+    ]
   },
   "publication": {
     "cids": [],

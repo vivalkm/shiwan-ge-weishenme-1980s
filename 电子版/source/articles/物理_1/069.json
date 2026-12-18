@@ -9,27 +9,54 @@
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "胶合板是日常生活中常用材料，是由几块非常薄木板胶合而成的。奇怪是，只有三夹板、五夹板、七夹板，甚至十一夹板，为什么都是单数层的呢？",
-      "pdf_pages": null
+      "text": "胶合板是日常生活中常用的材料，是由几块非常薄的木板胶合而成的。奇怪的是，只有三夹板、五夹板、七夹板，甚至十一夹板，为什么都是单数层的呢？",
+      "pdf_pages": [
+        136,
+        137
+      ]
+    },
+    {
+      "id": "fig-plywood-alternating-layers",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        137
+      ],
+      "asset": "assets/restored/物理_1/069-plywood-alternating-layers.png",
+      "asset_sha256": "dfa0c6a4b841e78bc9a1a6eccb8aabcf8e9b6b46bd80605afe73c90c85b78382"
+    },
+    {
+      "id": "fig-person-with-plywood-panel",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        137
+      ],
+      "asset": "assets/restored/物理_1/069-person-with-plywood-panel.png",
+      "asset_sha256": "68104254c5cdd81e252920f8c27c1a8f91edefb51e202989baeebf8c7215050d"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "原来，木材干燥的时候要收缩，而且总是横纹理比直纹理的收缩大。我们平常看到翘曲的木板，不都是朝横纹理方向翘起来的吗？越薄的木板，也越容易翘曲。胶合板就是利用它们不同的收缩性，把横纹理的薄木板和直纹理的薄木板交互排列粘合在一起，以避免木材的这种缺点和扭曲现象。",
-      "pdf_pages": null
+      "pdf_pages": [
+        137
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "胶合板采用单数层的目的，是为了使胶合板有一个中间核心层，一方面使两面的薄板受到核心层的牵制；另一方面使中间层也受到外面两层的制约。因此，总是按木板的纹理一块横、一块直地交错重迭胶合起来，使薄板互相牵制，不容易发生翘曲或折断的毛病。如果采用双数层，虽然是一横一直地排置，可是，最外面两层薄板的纹理的方向就不相同，其中一面的木板朝直里收缩，另一面的木板朝横里收缩，结果胶合板两个表面的大小就不一样了；而且，由于外面两层木板的纹理方向不同，对中间层的制约作用也会失去，因此胶合板都是单数层的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        137
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》物理_1.pdf",
     "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
     "printed_start": 122,
-    "printed_last": 124,
+    "printed_last": 123,
     "legacy_end_exclusive": 124,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -60,8 +87,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B314-物理_1-069-d934c4b7f0"
+    ]
   },
   "publication": {
     "cids": [

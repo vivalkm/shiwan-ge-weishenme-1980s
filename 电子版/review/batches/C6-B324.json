@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B324",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:108",
+    "物理_1:109",
+    "物理_1:111",
+    "物理_1:110"
+  ],
+  "pdf_pages": [
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+  ],
+  "input_article_sha256": {
+    "物理_1:108": "2034b10484cd2d180a66a81e0693c51605c3dc6cf62efa2d9b3ad4580ca0e9cb",
+    "物理_1:109": "f0a9888ee3db0f71231e16ff6c454429d1c96bcdeb359c59d424cfc50eaa3e18",
+    "物理_1:111": "89e4f92460f8d765bbf55f751b5a6290a65a3db079f3b785e1b728d36e54c596",
+    "物理_1:110": "aa7ccc8a2e90bb1e795371538909536acf550f84d1b1b094b59674979299b3a8"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:59:49.994932+00:00",
+  "updated_at": "2026-12-18T00:59:49.994953+00:00",
+  "finished_at": "2026-12-18T00:59:49.994957+00:00",
+  "completed": [
+    "物理_1:108",
+    "物理_1:109",
+    "物理_1:111"
+  ],
+  "remaining": [
+    "物理_1:110"
+  ],
+  "findings": [
+    "F082"
+  ],
+  "unresolved": [
+    "物理_1:110: Weapon-specific projectile information; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_1:108": "article-C6-B324-物理_1-108-2c511d5f47",
+    "物理_1:109": "article-C6-B324-物理_1-109-ec2251e113",
+    "物理_1:111": "article-C6-B324-物理_1-111-6a31ef6ffd"
+  },
+  "record_ids": [
+    "mapping-C6-B324",
+    "mapping-C6-B324-221-folio",
+    "mapping-C6-B324-222-folio",
+    "article-C6-B324-物理_1-108-2c511d5f47",
+    "article-C6-B324-物理_1-109-ec2251e113",
+    "article-C6-B324-物理_1-111-6a31ef6ffd"
+  ],
+  "reviewed_pdf_pages": [
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:108": "cbbda09381b1b3b36d2057d7cc77d63a237217b4041c70785b4aabb6faf86cd4",
+    "物理_1:109": "dcc0edd717dfd6798e5555c98dc9c313b300e1a157eca2819a115502ac0f7ce9",
+    "物理_1:111": "a207b364eb1f3995919a7b9c7c22a0fbdadd7ce7c91f959800a407ce5e159fb8",
+    "物理_1:110": "aa7ccc8a2e90bb1e795371538909536acf550f84d1b1b094b59674979299b3a8"
+  },
+  "next_action": "Continue C6-B325 at Physics I 112 on PDF 224.",
+  "changed_files": [
+    "assets/restored/物理_1/108-moving-train-and-doppler-wavefronts.png",
+    "assets/restored/物理_1/109-bell-sound-heard-from-afar.png",
+    "assets/restored/物理_1/109-day-and-night-refraction-of-sound.png",
+    "assets/restored/物理_1/111-ground-vibration-and-medium-molecules.png",
+    "assets/restored/物理_1/111-tuning-fork-in-air-and-water.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B324-221-folio-only.png",
+    "review/evidence/pilot/C6-B324-222-folio-only.png",
+    "review/evidence/pilot/C6-B324-footers.png",
+    "review/findings/F082.json",
+    "review/history/coverage/物理_1-9f7e2914510394839f27842283d14b3b0a6bccf6f1f30945c9a90f1eeb31a43d.json",
+    "review/records/article-C6-B324-物理_1-108-2c511d5f47.json",
+    "review/records/article-C6-B324-物理_1-109-ec2251e113.json",
+    "review/records/article-C6-B324-物理_1-111-6a31ef6ffd.json",
+    "review/records/mapping-C6-B324-221-folio.json",
+    "review/records/mapping-C6-B324-222-folio.json",
+    "review/records/mapping-C6-B324.json",
+    "review/whole-pages/物理_1-0217.json",
+    "review/whole-pages/物理_1-0218.json",
+    "review/whole-pages/物理_1-0219.json",
+    "review/whole-pages/物理_1-0220.json",
+    "review/whole-pages/物理_1-0221.json",
+    "review/whole-pages/物理_1-0222.json",
+    "review/whole-pages/物理_1-0223.json",
+    "review/whole-pages/物理_1-0224.json",
+    "source/articles/物理_1/108.json",
+    "source/articles/物理_1/109.json",
+    "source/articles/物理_1/111.json",
+    "source/context/illus.json",
+    "source/volumes/物理_1.json"
+  ]
+}

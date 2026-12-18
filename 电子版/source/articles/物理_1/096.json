@@ -4,19 +4,34 @@
   "volume_id": "物理_1",
   "legacy_n": 96,
   "title": "水很快地从瓶子里倒出来，为什么会噗噗噗地响？",
-  "author": "混介",
+  "author": "程伟民",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "让你看一只空瓶，问你里面有没有东西？你说不定会脱口回答：“空瓶，当然里面什么也没有。”这样回答只能说一半对一半不对。说到这里，你又会抢着说：“噢，瓶里有空气，是吗？”对了，瓶里装满了空气。",
-      "pdf_pages": null
+      "pdf_pages": [
+        198
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "瓶子，不是装东西，就是装空气，瓶子永远不会是空的。要是瓶里装满了水，空气就不好进去了。把水从瓶里倒出来，空气就会进去填补空档。如果把瓶口朝下，当水倒出来的时候，空气就从瓶口急速地流进去，并且在逸出水面时迅速膨胀，这样相互发生了冲击，就产生出噗噗噗的声响。如果把瓶子侧过来，让水慢慢地流出，这样下面流出水，上面流进空气，互相不发生冲击，空气也不膨胀，就不会有噗噗噗的声音了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        198,
+        199
+      ]
+    },
+    {
+      "id": "fig-bottle-air-and-water-paths",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        198
+      ],
+      "asset": "assets/restored/物理_1/096-bottle-air-and-water-paths.png",
+      "asset_sha256": "ccb4ca396f368c186545f660b8b71ca0d4a15f52cf4270376279f4894696d42b"
     }
   ],
   "source": {
@@ -54,8 +69,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B321-物理_1-096-2d6c5cd8bc"
+    ]
   },
   "publication": {
     "cids": [

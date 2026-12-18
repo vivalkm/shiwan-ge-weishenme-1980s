@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B319-物理_1-090-5c16977cbc",
+  "kind": "article_transcription",
+  "article_id": "物理_1:090",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "5c16977cbc761c0fd5419971b911798f5dd0a3af2c1f62e67e7eff512459f7f2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:58:14.252503+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    187
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "174",
+      "after": "173",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "没挑过水的人，挑起一担水，开头走几步还好，多走几步就不行了，桶里的水摇来晃去泼天泼地的，挑到目的地恐怕一桶水只剩下大半桶了。如果我们在水面上浮一块木板或一张荷叶，挑起来就平稳得多，桶里水也不是那么容易泼出来了。这是什么道理呢？",
+      "after": "没挑过水的人，挑起一担水，开头走几步还好，多走几步就不行了，桶里的水摇来晃去泼天泼地的，挑到目的地，恐怕一桶水只剩下大半桶了。如果我们在水面上浮一块木板或一张荷叶，挑起来就平稳得多，桶里的水也不是那么容易泼出来了。这是什么道理呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "原来，挑着担子走路，人和扁担都要振动，桶里的水也要随着振动。最初水的振动幅度不大，只是水面有些摇晃；等到后来，桶里的水振动得与人步伐合拍了，水就振动得非常厉害，以致溅出桶外，这也是共振现象。在水桶上放一块木板或一张荷叶，水在振动时，就必须带着木板或荷叶一起振动，破坏了原来的共振现象，这样就大大地减小了振动幅度，水就不会溅出来了。",
+      "after": "原来，挑着担子走路，人和扁担都要振动，桶里的水也要随着振动。最初水的振动幅度不大，只是水面有些摇晃；等到后来，桶里的水振荡得与人的步伐合拍了，水就振动得非常厉害，以致溅出桶外，这也是共振现象。在水桶上放一块木板或一张荷叶，水在振动时，就必须带着木板或荷叶一起振动，破坏了原来的共振现象，这样就大大地减小了振动幅度，水就不会溅出来了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-bucket-float-comparison-and-carrier",
+      "before": "",
+      "after": "assets/restored/物理_1/090-bucket-float-comparison-and-carrier.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_1/p173_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF page 187, printed 173; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

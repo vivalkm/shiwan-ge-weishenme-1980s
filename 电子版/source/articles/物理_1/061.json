@@ -4,37 +4,86 @@
   "volume_id": "物理_1",
   "legacy_n": 61,
   "title": "为什么有些混凝土建筑材料中要加钢筋？",
-  "author": "",
+  "author": "林秀",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "如果说钢铁是机械工业的命根子，那么，混凝土在建筑业中的地位，就好比钢铁对于机械了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        120
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
+      "id": "fig-concrete-beam-and-reinforced-beam",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        120
+      ],
+      "asset": "assets/restored/物理_1/061-concrete-beam-and-reinforced-beam.png",
+      "asset_sha256": "781b161f7233ff8e8d7de5252f94f82635caded122c801462843c6be52da7824"
+    },
+    {
       "kind": "paragraph",
       "text": "你看，那中流砥柱的拦河坝、巍然屹立的大厦、日新月异的工厂厂房、变天堑为通途的大跨度桥梁、平坦而坚硬的水泥大道，哪处离得开混凝土呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        120
+      ],
+      "id": "p002"
     },
     {
-      "id": "p003",
       "kind": "paragraph",
       "text": "混凝土所以成了现代基本建设的宠儿，是因为它有许多优点——耐火性、耐久性、整体性、可塑性以及维修费用的经济性。而其中最突出的要算它的牢固性，所以钢骨水泥有“人造石”之称。可是混凝土如果没有钢筋帮忙，它的强度就要大大减少了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        120
+      ],
+      "id": "p003"
     },
     {
-      "id": "p004",
       "kind": "paragraph",
-      "text": "原来，水泥有个怪性格：它与黄砂、石子加水拌和凝固后就象石头一样，怕拉不怕压。一个指甲大小的水泥块，约能吃30～600公斤压力；然而，拉力顶多只能吃5～30公斤，两者相差近15倍。钢筋的拉力和压力都很好，它拉力强度比混凝土大180倍。这两种看来似乎是矛盾的材料，聪明的人把它们结合起来，让它们发挥各自的特长。这么一来，它们的承载能力一下子提高20倍。",
-      "pdf_pages": null
+      "text": "原来，水泥有个怪性格：它与黄砂、石子加水拌和凝固后就象石头一样，怕拉不怕压。一个指甲大小的水泥块，约能吃30～600公斤压力；然而，拉力顶多只能吃5～30公斤，两者相差近15倍。钢筋的拉力和压力都很好，它的拉力强度比混凝土大180倍。",
+      "pdf_pages": [
+        120,
+        121
+      ],
+      "id": "p004"
     },
     {
-      "id": "p005",
+      "id": "fig-concrete-block-compression",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        120
+      ],
+      "asset": "assets/restored/物理_1/061-concrete-block-compression.png",
+      "asset_sha256": "2d464324220edac825bbbf905a9067adfb0452660f8c291710fdfb7e35642492"
+    },
+    {
+      "kind": "paragraph",
+      "text": "这两种看来似乎是矛盾的材料，聪明的人把它们结合起来，让它们发挥各自的特长。这么一来，它们的承载能力一下子提高20倍。",
+      "pdf_pages": [
+        121
+      ],
+      "id": "p005"
+    },
+    {
       "kind": "paragraph",
       "text": "混凝土在凝固时，能与钢筋十分牢固地粘结在一起。纽扣般大小的接触面上，粘结力竟达60多斤。钢筋与混凝土碰到一起，就有很好的粘结力，这种特性正是建筑物经得起风雨、吃得起重压所必需的哩。",
-      "pdf_pages": null
+      "pdf_pages": [
+        121
+      ],
+      "id": "p006"
+    },
+    {
+      "id": "fig-reinforced-concrete-construction",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        121
+      ],
+      "asset": "assets/restored/物理_1/061-reinforced-concrete-construction.png",
+      "asset_sha256": "0b1038e47b7ec18e538e969268e92f75b24603eb9b8e9615b1b1168f67aec2d8"
     }
   ],
   "source": {
@@ -72,8 +121,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B312-物理_1-061-6310665d77"
+    ]
   },
   "publication": {
     "cids": [

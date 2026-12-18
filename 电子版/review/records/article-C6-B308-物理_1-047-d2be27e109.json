@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B308-物理_1-047-d2be27e109",
+  "kind": "article_transcription",
+  "article_id": "物理_1:047",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "d2be27e109fb160e71e330ced9e3b362f0b841ab9166eebdebf99fa1919e62b3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:52:15.351579+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨達廷",
+      "after": "徐青山",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "当你坐直时候，如果你的上身不向前倾，或者两脚不向椅子底下移动，你能从坐着的椅子上站起来吗？",
+      "after": "当你坐直的时候，如果你的上身不向前倾，或者两脚不向椅子底下移动，你能从坐着的椅子上站起来吗？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-sitting-standing-center-of-gravity",
+      "before": "",
+      "after": "assets/restored/物理_1/047-sitting-standing-center-of-gravity.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Full PDF page 94, printed 80, including the part of article 047 and its figures."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Full PDF page 95, printed 81, including the part of article 047 and its figures."
+    }
+  ],
+  "images": []
+}

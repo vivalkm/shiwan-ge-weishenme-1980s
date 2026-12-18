@@ -4,43 +4,76 @@
   "volume_id": "物理_1",
   "legacy_n": 44,
   "title": "为什么自行车只有在行驶时不跌倒？",
-  "author": "",
+  "author": "曹富津",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "很多人都会骑自行车，而且骑得很好。不过自行车行驶时为什么不会倒下，这个问题却并不是每一个会骑车的人都能回答得出来的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        90
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
       "kind": "paragraph",
-      "text": "在回答这个问题之前，先来做两个简单的小实验。把一个图钉用大拇指和食指用力扭着它的尖一转，并乘势把旋转着的图钉抛在桌面上，图钉就能用它的针尖直立在桌面上转，直到它停止转动时才倒下来。再拿一个壹分硬币用两手扳住它的边缘用力一转，硬币也能在桌子上旋转，直到快要停止转动的时候它才倒下。",
-      "pdf_pages": null
+      "text": "在回答这个问题之前，先来做两个简单的小实验。把一个图钉用大拇指和食指用力扭着它的尖一转，并乘势把旋转着的图钉抛在桌面上，图钉就能用它的针尖直立在桌面上转，直到它停止转动时才倒下来。再拿一个壹分的硬币，用两手扳住它的边缘用力一转，硬币也能在桌子上旋转，直到快要停止转动的时候它才倒下。",
+      "pdf_pages": [
+        90
+      ],
+      "id": "p002"
     },
     {
-      "id": "p003",
+      "id": "fig-spinning-thumbtack-and-coin",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        90
+      ],
+      "asset": "assets/restored/物理_1/044-spinning-thumbtack-and-coin.png",
+      "asset_sha256": "11b974efd43a0ca6985a534acc4e6a8d1e6884d7f974479862be64527e60296f"
+    },
+    {
       "kind": "paragraph",
-      "text": "这两个事实向我们说明了一条科学原理：凡是高速转动着的物体都有一种能竭力保持转动轴方向不变的能力。",
-      "pdf_pages": null
+      "text": "这两个事实向我们说明了一条科学原理：凡是高速转动着的物体，都有一种能竭力保持转动轴方向不变的能力。",
+      "pdf_pages": [
+        90
+      ],
+      "id": "p003"
     },
     {
-      "id": "p004",
       "kind": "paragraph",
       "text": "自行车的前轮和后轮在行驶的时候，就是两个迅速转动的物体，它也有保持转动轴方向不变的能力，这个能力就使自行车不会倒下。",
-      "pdf_pages": null
+      "pdf_pages": [
+        90
+      ],
+      "id": "p004"
     },
     {
-      "id": "p005",
+      "id": "fig-bicyclist-riding",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        90
+      ],
+      "asset": "assets/restored/物理_1/044-bicyclist-riding.png",
+      "asset_sha256": "64733ec0ba8eb1d85165f6f0dfb09425f9eb22e7f345a67da93b8be865283528"
+    },
+    {
       "kind": "paragraph",
       "text": "人骑在车上，有时候也会使车向一边倾侧而失去平衡，这时只要挡正车把，就可以调整前轮的位置；而且骑车人的上身也是不断地在改变位置，使车子保持平衡，这些调整位置的动作，是骑车人习惯了的，不必经过思考。",
-      "pdf_pages": null
+      "pdf_pages": [
+        90,
+        91
+      ],
+      "id": "p005"
     },
     {
-      "id": "p006",
       "kind": "paragraph",
       "text": "自行车停下来的时候，轮子不转动了，那种自动维持轮轴方向不变的能力消失了，车子就容易倒下来。如果一定要使车子不倒，那只能依靠身体的平衡动作来做到这一点。杂技演员能够在一辆不动的自行车上表演各种精彩节目，是因为演员们熟练地掌握了保持平衡的技巧。",
-      "pdf_pages": null
+      "pdf_pages": [
+        91
+      ],
+      "id": "p006"
     }
   ],
   "source": {
@@ -78,8 +111,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B308-物理_1-044-eeb05f06c3"
+    ]
   },
   "publication": {
     "cids": [

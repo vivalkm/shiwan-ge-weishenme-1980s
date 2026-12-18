@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B304-物理_1-029-6ee194635c",
+  "kind": "article_transcription",
+  "article_id": "物理_1:029",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "6ee194635c4945e23d0e4eaa3270d5371e696dcd995376376b66e62997ef1d06",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:50:55.023378+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    63,
+    64,
+    65
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨橋",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "现代的大轮船都是用钢造成的，钢比水重7倍多；船里所载的货物如粮食、机器、建筑器材等也都比水重得多，为什么船载了这么重的东西还能漂浮在水上呢？",
+      "after": "现代的大轮船都是用钢造成的，钢比水重7倍多；船里所装的货物如粮食、机器、建筑器材等也都比水重得多，为什么船载了这么重的东西还能漂浮在水上呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "要说明这个问题，我们可以做个试验：把一张薄铁皮放在水里，它立刻就沉下去了；如果把这张铁皮做成一个盒子，重量没有改变，它却能漂浮在水上；不仅如此，在盒子里再装一些东西，盒子也仅仅下沉一些，仍能漂浮在水面上。这是因为盒子的底面上要受到水压力，这种压力就是竖直向上的浮力，只要浮力大于铁皮的重量，就托住了铁盒使它不会下沉。当然铁盒四周同时也受到水的压力，不过它前后两面所受的压力大小相等，方向相反，相互抵消了；左右两面的压力也同样相互抵消了。浮力是随着水的深度而增加，随着物体浸没在水里部分的体积增大而增大的。因为铁盒子的体积比铁皮大得多，排开水的重量也大得多，所得的浮力也大多了，所以盒子里装了东西还能浮在水面上。大轮船能浮在水上道理也是一样的。",
+      "after": "要说明这个问题，我们可以做个试验：把一张薄铁皮放在水里，它立刻就沉下去了；如果把这张铁皮做成一个盒子，重量没有改变，它却能漂浮在水上；不仅如此，在盒子里再装一些东西，盒子也仅仅下沉一些，仍能漂浮在水面上。这是因为盒子的底面上要受到水的压力，这种压力就是竖直向上的浮力，只要浮力大于铁皮的重量，就托住了铁盒使它不会下沉。当然铁盒的四周同时也受到水的压力，不过它前后两面所受的压力大小相等，方向相反，相互抵消了；左右两面的压力也同样相互抵消了。浮力是随着水的深度而增加，随着物体浸没在水里部分的体积增大而增大的。因为铁盒子的体积比铁皮大得多，排开水的重量也大得多，所得的浮力也大多了，所以盒子里装了东西还能浮在水面上。大轮船能浮在水上的道理也是一样的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "前些年我国广大农村出现了许多用钢丝网和水泥建造小农船。这些船看来很笨重，好象运载不了多少东西。其实这种船装了不少河泥，船舱积满了水，也仍然漂浮在水上。它为什么会有这样大的浮力呢？原来这种船的两端各有一个封闭的空舱，给船提供了足够的浮力。",
+      "after": "前些年我国广大农村出现了许多用钢丝网和水泥建造的小农船。这些船看来很笨重，好象运载不了多少东西。其实这种船装了不少河泥，船舱积满了水，也仍然漂浮在水上。它为什么会有这样大的浮力呢？原来这种船的两端各有一个封闭的空舱，给船提供了足够的浮力。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/物理_1/p049_0.jpg, assets/illus/物理_1/p050_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-fig01-pdf0064.webp",
+      "before": "",
+      "after": "assets/restored/物理_1/029-fig01-pdf0064.webp.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fig02-pdf0065.webp",
+      "before": "",
+      "after": "assets/restored/物理_1/029-fig02-pdf0065.webp.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Full PDF page 63, printed 49, including the part of article 029 and its figures."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Full PDF page 64, printed 50, including the part of article 029 and its figures."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Full PDF page 65, printed 51, including the part of article 029 and its figures."
+    }
+  ],
+  "images": []
+}

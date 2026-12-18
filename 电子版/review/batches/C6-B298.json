@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "C6-B298",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:004",
+    "物理_1:006",
+    "物理_1:007",
+    "物理_1:005"
+  ],
+  "pdf_pages": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "input_article_sha256": {
+    "物理_1:004": "ca47bbaf15f8ba785edeba2e09adadefc6c9e7380f1447adbf74a0c4c58d8dbb",
+    "物理_1:006": "11f5f8e90231ad2d019d95fedf90f5067f2b1c8b7f82655cf962959e2ca91acf",
+    "物理_1:007": "1e89ee8ff37f5cae679b2775181835682a1ec3da653c2c583a570cb730c51ed0",
+    "物理_1:005": "7e39b90649e28bc2d4b6da6f01c370c45875e601b20854130e463f7d7cfa7a5d"
+  },
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "created_at": "2026-12-18T00:48:36.059453+00:00",
+  "findings": [
+    "F066"
+  ],
+  "unresolved": [
+    "物理_1:005: Historical article includes diagnostic guidance specific to improving weapon performance. Archived original stays unchanged; no procedure or diagram was reproduced."
+  ],
+  "completed": [
+    "物理_1:004",
+    "物理_1:006",
+    "物理_1:007"
+  ],
+  "remaining": [
+    "物理_1:005"
+  ],
+  "sealed_articles": {
+    "物理_1:004": "article-C6-B298-物理_1-004-d3fd0cd0d0",
+    "物理_1:006": "article-C6-B298-物理_1-006-f76bbe9758",
+    "物理_1:007": "article-C6-B298-物理_1-007-05183e02e0"
+  },
+  "record_ids": [
+    "mapping-C6-B298",
+    "mapping-C6-B298-26-folio",
+    "mapping-C6-B298-28-folio",
+    "article-C6-B298-物理_1-004-d3fd0cd0d0",
+    "article-C6-B298-物理_1-006-f76bbe9758",
+    "article-C6-B298-物理_1-007-05183e02e0"
+  ],
+  "reviewed_pdf_pages": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31
+  ],
+  "checkpoint_article_sha256": {
+    "物理_1:004": "dc65e01cdf900b97391aa7a2ff7c8f9123ce87da793fee35750919db0027f8ce",
+    "物理_1:006": "4088d22a344b62177c5b4ebb3468b3b520dd05c32aaa8debba5cbf3f1729c82f",
+    "物理_1:007": "98a1e501e6535e8e5b813e56893fe111875a339940d3ca2b617123ccdb0bd034",
+    "物理_1:005": "7e39b90649e28bc2d4b6da6f01c370c45875e601b20854130e463f7d7cfa7a5d"
+  },
+  "updated_at": "2026-12-18T00:48:46.246159+00:00",
+  "finished_at": "2026-12-18T00:48:46.246171+00:00",
+  "next_action": "Continue C6-B299 at Physics I 008 on PDF 31.",
+  "changed_files": [
+    "assets/restored/物理_1/004-platinum-iridium-metre-bar.png",
+    "assets/restored/物理_1/006-record-stylus-versus-train-wheel.png",
+    "assets/restored/物理_1/007-embankment-force-comparison.png",
+    "assets/restored/物理_1/007-river-embankment-landscape.png",
+    "review/coverage/物理_1.json",
+    "review/evidence/pilot/C6-B298-26-folio-only.png",
+    "review/evidence/pilot/C6-B298-28-folio-only.png",
+    "review/evidence/pilot/C6-B298-footers.png",
+    "review/findings/F066.json",
+    "review/history/coverage/物理_1-65bc061813036d4301d26afdb3cb9cf6fb994e29cbffe8a86db89a5ca30c0343.json",
+    "review/records/article-C6-B298-物理_1-004-d3fd0cd0d0.json",
+    "review/records/article-C6-B298-物理_1-006-f76bbe9758.json",
+    "review/records/article-C6-B298-物理_1-007-05183e02e0.json",
+    "review/records/mapping-C6-B298-26-folio.json",
+    "review/records/mapping-C6-B298-28-folio.json",
+    "review/records/mapping-C6-B298.json",
+    "review/whole-pages/物理_1-0024.json",
+    "review/whole-pages/物理_1-0025.json",
+    "review/whole-pages/物理_1-0026.json",
+    "review/whole-pages/物理_1-0028.json",
+    "review/whole-pages/物理_1-0029.json",
+    "review/whole-pages/物理_1-0030.json",
+    "review/whole-pages/物理_1-0031.json",
+    "source/articles/物理_1/004.json",
+    "source/articles/物理_1/006.json",
+    "source/articles/物理_1/007.json",
+    "source/context/illus.json"
+  ]
+}
