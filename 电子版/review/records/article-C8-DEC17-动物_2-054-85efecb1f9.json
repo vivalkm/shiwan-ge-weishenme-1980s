@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-054-85efecb1f9",
+  "kind": "article_transcription",
+  "article_id": "动物_2:054",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "85efecb1f984fac74a632450d31d6451ad00ef9c21256aa03c35160818ced088",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:35:17.814312+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王敬东.\nbody: Complete original benign zoology, conserved printed wording, byline and page seam compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: The bottom of the bird and the original circular border were recovered from the scan; the other two figures are unchanged.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "就会大量落入它口中",
+      "after": "就会大量落入它的口中",
+      "why": "Original PDF107 includes 的 before 口中."
+    },
+    {
+      "target": "fig008",
+      "before": "assets/restored/动物_2/054-p107-8.svg",
+      "after": "assets/restored/动物_2/054-p107-8-full.png",
+      "why": "Original complete figure PDF 107, normalized box (0.185, 0.675, 0.416, 0.833)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Original PDF 106 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Original PDF 107 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Original PDF 108 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
