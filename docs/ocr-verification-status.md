@@ -36,8 +36,27 @@ Browser baseline (2026-12-17): the existing app entry point passed five verified
 cases in Edge with fresh in-memory data and an isolated test profile. Chemistry I
 001/136 opened separately, Physics I 121 opened first, Animals I 001 rendered
 its image, and the four Math I 116 equation crops each rendered once. This
-tests the legacy positional route only. Stable-ID links and search-result
-routing remain the first reader-integration change.
+tests the legacy positional route only.
+
+**Full-corpus local reader proof** (source commit `03723be2`): 17 Edge checks
+passed on an isolated copy of the existing reader against all 1,611 verified
+articles across 14 volumes. Tested cold stable-ID links, legacy bookmarks,
+split entries, search, complete original artwork, formulas and tables. The
+remaining 291 entries have no article body in the preview; the test requested
+no original PDFs. The normal reader, existing generated files and deployment
+were not changed. The earlier standalone offline preview below is separate.
+
+From the repository root, launch the private reader on this Windows computer:
+
+```powershell
+python -B "电子版/.work/reader-route-proof-03723be2/corpus-edge-smoke.py" --serve 8769
+```
+
+Open http://127.0.0.1:8769/index.html and use Ctrl+C to stop. The launcher and
+saved test result are local proof artifacts, not tracked production code.
+Moving the tested routing and verified-data build into the existing app
+is a separate integration step. Leave uncertain links and archival material
+outside the verified output.
 
 ## C8 recheck: PDF-to-ebook accuracy
 
@@ -546,7 +565,7 @@ page coverage rather than treating a whole volume as one indivisible task.
 | 气象_1 | 142 | in_progress | Main-text review to PDF 281: 133 verified, nine on editorial hold. |
 | 物理_1 | 128 | in_progress | Main text checked through the terminal leaf: 110 verified, 18 archived on editorial hold. |
 | 物理_2 | 133 | in_progress | Main text checked through PDF 241. 116 verified, 17 held or unresolved; recovered the separately headed terminal energy article. |
-| Total | 1,902 | in_progress | 1617 articles verified. Remaining 285 pending. |
+| Total | 1,902 | C7 complete with exceptions | Current evidence: 1,611 verified and 291 excluded (173 editorial holds, 117 earlier-batch exceptions and one omitted historical passage). Individual rows above describe earlier checkpoints, not live counts. |
 
 ## Checkpoint template
 
