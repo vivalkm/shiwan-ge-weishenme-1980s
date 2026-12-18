@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r39`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r40`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -406,6 +406,13 @@ this run validated against the live source with zero mismatches. This
 validates the evidence links, not unread or held scan text. Continue with
 the remaining independently safe ranges. The reader’s first verified browser
 examples and stable-ID handoff described above remain the webapp baseline.
+
+Physics I 029–033 original prose and signatures matched the scan. The
+five complete original conceptual illustrations in 031–033 were restored
+without changing text. Independently safe Animals I 070 and 072 matched;
+the earlier 067 pronunciation evidence remains partial, with handling
+passages untouched. Continue the remaining independent safe ranges and
+keep the existing app rendering baseline as the handoff.
 
 ## Offline release preflight
 
