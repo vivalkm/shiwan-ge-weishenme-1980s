@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-100-58d754b543",
+  "kind": "article_transcription",
+  "article_id": "气象_1:100",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "58d754b5435041a51607377e43e3938433d697a882af8528fb2637e0ef72a72d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:11.218089+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈世训.\nbody: Compared all target prose, numbers, paragraph order and byline.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Expanded crop to retain foreground buildings, streamlines, and diagram baseline.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wind-flow-above-rough-ground",
+      "before": "assets/restored/气象_1/100-wind-flow-above-rough-ground.png",
+      "after": "assets/restored/气象_1/100-wind-flow-above-rough-ground-full.png",
+      "why": "Original complete figure PDF 210, normalized box (0.457, 0.138, 0.87, 0.288)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 194 begins the article and initial text."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Printed 195 continuation, complete foreground buildings/streamlines figure and 陈世训."
+    }
+  ],
+  "images": []
+}

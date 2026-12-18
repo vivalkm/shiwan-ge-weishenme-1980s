@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-084-d9a3591fd2",
+  "kind": "article_transcription",
+  "article_id": "植物_2:084",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d9a3591fd286351e4bbd7d33562b9c334129733c6745709a7bea93fdfde708bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:35.557023+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严德庆.\nbody: Independently compared original orchard prose in this safe descriptive entry.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recropped the three original diagrams to include all labels and remove adjacent text and unrelated art.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    176,
+    177,
+    178
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-pear-rust-host-alternation",
+      "before": "assets/restored/植物_2/084-pear-rust-host-alternation.png",
+      "after": "assets/restored/植物_2/084-pear-rust-host-alternation-full.png",
+      "why": "Original complete figure PDF 177, normalized box (0.122075, 0.132895, 0.825025, 0.353947)."
+    },
+    {
+      "target": "fig-juniper-rust-signs",
+      "before": "assets/restored/植物_2/084-juniper-rust-signs.png",
+      "after": "assets/restored/植物_2/084-juniper-rust-signs-full.png",
+      "why": "Original complete figure PDF 177, normalized box (0.130214, 0.419079, 0.321465, 0.624342)."
+    },
+    {
+      "target": "fig-pear-leaf-rust-signs",
+      "before": "assets/restored/植物_2/084-pear-leaf-rust-signs.png",
+      "after": "assets/restored/植物_2/084-pear-leaf-rust-signs-full.png",
+      "why": "Original complete figure PDF 177, normalized box (0.084435, 0.626316, 0.326551, 0.846053)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "Printed 161: title and beginning of orchard rust discussion."
+    },
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Printed 162: complete explanatory drawings, restored labels and lower artwork."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Printed 163: concluding prose and 严德庆 credit."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-024-3caf6bb8b0",
+  "kind": "article_transcription",
+  "article_id": "数学_1:024",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3caf6bb8b039a54262cf6dd8b2b92cd272c5b089c4f154940cce18b585241d0b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:08.405005+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王元.\nbody: Full literal comparison found no text or equation changes.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the clipped tip of the quill while excluding adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    69,
+    70,
+    71
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-goldbach-letter",
+      "before": "assets/restored/数学_1/024-goldbach-letter.png",
+      "after": "assets/restored/数学_1/024-goldbach-letter-full.png",
+      "why": "Original complete figure PDF 69, normalized box (0.235, 0.493, 0.821, 0.755)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Printed 55 title, introductory text and the complete quill/letter illustration."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Printed 56 continues article and historical exposition."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Printed 57 closes at 王元."
+    }
+  ],
+  "images": []
+}

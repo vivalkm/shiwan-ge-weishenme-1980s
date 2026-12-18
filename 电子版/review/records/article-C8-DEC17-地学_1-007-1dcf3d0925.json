@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-007-1dcf3d0925",
+  "kind": "article_transcription",
+  "article_id": "地学_1:007",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "1dcf3d09255b7a77512e1e213105952d623205cea857d2b96489d245f05326b9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:05.537130+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄永砥.\nbody: Compared all paragraphs and exact historical wording and numerals.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Compared intact embedded original SVG and labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    28,
+    29
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "亚历山大港正午太阳",
+      "after": "亚历山大港正午的太阳",
+      "why": "PDF28 / printed 15 shows 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Printed 15 title and opening prose with restored 的."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed 16 final text, complete figure and 黄永砥 credit."
+    }
+  ],
+  "images": []
+}

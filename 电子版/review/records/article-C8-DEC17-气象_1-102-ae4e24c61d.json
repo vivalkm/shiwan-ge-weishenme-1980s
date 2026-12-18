@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-102-ae4e24c61d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:102",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "ae4e24c61d4652ed57363ea2bc9a5de2c9af855f5c3a5c3578b7623f232468de",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:14.022120+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 李叔廷.\nbody: Compared all target paragraphs and seam.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Expanded crop to retain both ground baselines, no adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    212,
+    213
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-day-and-night-air-exchange",
+      "before": "assets/restored/气象_1/102-day-and-night-air-exchange.png",
+      "after": "assets/restored/气象_1/102-day-and-night-air-exchange-full.png",
+      "why": "Original complete figure PDF 213, normalized box (0.158, 0.135, 0.771, 0.32)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Printed 197 begins the article after 101."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Printed 198 closes at 李叔廷 and contains the complete pair of diagrams."
+    }
+  ],
+  "images": []
+}

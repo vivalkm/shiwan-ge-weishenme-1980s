@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-008-224bbd2fd6",
+  "kind": "article_transcription",
+  "article_id": "植物_1:008",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "224bbd2fd67e189094e7895819c47e378477a8bf7203f20f0d344e8ab58856b9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:02.814866+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陆时万.\nbody: Compared all target text, restored the single missing character.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Verified the complete garden-label drawing already stored in the structured block.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    30,
+    31,
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "在应用、学习和研究上是非常必要。",
+      "after": "在应用、学习和研究上是非常必要的。",
+      "why": "PDF33 / printed 18 shows 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed 15 begins title and prose after article 007."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Printed 16 continues text alongside complete garden-label illustration."
+    },
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed 17 continuation."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Printed 18 final paragraph and 陆时万 credit."
+    }
+  ],
+  "images": []
+}

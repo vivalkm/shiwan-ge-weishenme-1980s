@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-083-750af2a728",
+  "kind": "article_transcription",
+  "article_id": "植物_2:083",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "750af2a728d3606d93c6a1b489a46c8bd22107b59e940177fb16912073ab3756",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:05:32.757474+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 卞咏梅.\nbody: Independently compared each safe original paragraph and page seam.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored lower row of three apples in the original illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-apple-cross-pollination",
+      "before": "assets/restored/植物_2/083-apple-cross-pollination.png",
+      "after": "assets/restored/植物_2/083-apple-cross-pollination-full.png",
+      "why": "Original complete figure PDF 176, normalized box (0.575788, 0.127632, 0.929807, 0.415789)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Printed 160: opening heading and text."
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "Printed 161: continuation, full apple pollination drawing and 卞咏梅 ending."
+    }
+  ],
+  "images": []
+}
