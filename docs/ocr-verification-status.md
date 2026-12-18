@@ -42,6 +42,20 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Legacy single-folio evidence audit complete
+
+- Checked all 139 references in the scoped legacy single-folio crop family
+  across seven volumes. Replaced or retired 105 inadequately framed active
+  proofs, keeping all old images and review records. The 34 legible original
+  proofs in Plant I, Plant II and Meteorology I remain active.
+- Two damaged folios are inferred from directly seen neighboring folios:
+  Physics II printed 70 and Medicine II printed 4. The scope is the identified
+  legacy crop family, not every evidence image or a new verification of every
+  article. No reading order, article status, or hold changed.
+- Restored complete original artwork in 物理_1:099 and 医学_2:071 without
+  changing original prose. The reader remains at 1,634 fully verified articles
+  plus two contextual Astronomy entries.
+
 ## Source illustrations: additional bounded repairs
 
 - 气象_1:098 now includes both complete sea/land breeze panels and the printed
