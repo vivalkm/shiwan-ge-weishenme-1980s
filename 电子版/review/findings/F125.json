@@ -1,6 +1,6 @@
 {
   "id": "F125",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -18,8 +18,15 @@
     "医学_2:008"
   ],
   "summary": "Unsafe historical substitution for industrial eye protection; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-risk-context-医学_2-008-2026-12-18"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:30:13.090475+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information.",
+  "resolved_at": "2026-12-18T19:13:02.165359+00:00",
+  "resolved_article_ids": [
+    "医学_2:008"
+  ],
+  "resolution": "Full source independently verified against PDF pages 27–29. The old statement that contact lenses can serve as industrial eye protection is incorrect, but the article does not teach a hazardous procedure. Preserve the complete historical original as a transcription, not current safety guidance. A separate NIOSH-sourced correction, cryptographically bound to the verified content and attached to p003, states that contact lenses do not replace required eye and face protection. The original editorial summary and provenance remain unchanged."
 }

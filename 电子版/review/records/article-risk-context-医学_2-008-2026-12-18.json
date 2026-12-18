@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-医学_2-008-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_2:008",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "1d9b54e59b89725906e74e5635187ce772a7455c1d4799d27c0a328341b09c72",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:10:59.984034+00:00",
+  "method": "Compared exact text, title, printed folios, continuation and closure, signature, and all original illustrations directly with bounded source images. Verification attests source fidelity; the historical industrial eye-protection claim is corrected in a separate contextual annotation.",
+  "pdf_pages": [
+    27,
+    28,
+    29
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的眼镜能戴在眼晴里？",
+      "after": "为什么有的眼镜能戴在眼睛里？",
+      "why": "Exact printed title."
+    },
+    {
+      "target": "p001",
+      "before": "依靠它架子",
+      "after": "依靠它的架子",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p002",
+      "before": "最大也只有12毫米",
+      "after": "最大的也只有12毫米",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p002",
+      "before": "它厚薄",
+      "after": "它的厚薄",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p002",
+      "before": "它光洁度",
+      "after": "它的光洁度",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p002",
+      "before": "与角膜弯曲度",
+      "after": "与角膜的弯曲度",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p003",
+      "before": "2000度高度近视眼",
+      "after": "2000度的高度近视眼",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "p003",
+      "before": "使角膜生理",
+      "after": "使角膜的生理",
+      "why": "Exact printed reading."
+    },
+    {
+      "target": "illustration",
+      "before": "assets/illus/医学_2/p014_0.jpg",
+      "after": "assets/restored/医学_2/008-contact-lenses.png",
+      "why": "Full original pair of drawings without incorrect OCR-derived caption; preserve the original legacy file as archival provenance."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Printed 13: article starts after the separate preceding article; p001 and p002 opening through 无. Only article 008 text included."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Printed 14: p002 continues; complete two-drawing group restored without caption; p003 begins and continues to next page."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed 15: p003 closes at 杨敬文 before the distinct next heading. No adjacent held article included."
+    }
+  ],
+  "images": []
+}

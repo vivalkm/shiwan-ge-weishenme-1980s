@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-factual-context-med2-008-2026-12-18",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:10:59.984034+00:00",
+  "method": "Read visible printed folio in tight original footer crops only. PDF27 already has an existing folio record.",
+  "observations": [
+    {
+      "pdf_page": 28,
+      "printed_page": 14,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 14 verified visually. Independent complete body portions and drawings verified."
+    },
+    {
+      "pdf_page": 29,
+      "printed_page": 15,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 15 verified visually. Shared source page; only article 008 seals here."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/medII008-folio14.png",
+      "sha256": "33bbc0ea20e7a280abacd1e7e07004188d455129fbc6195f5f451072d3b379d4",
+      "pdf_pages": [
+        28
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/medII008-folio15.png",
+      "sha256": "7603cbf059c48529e0cb055266bf933ea82e4c652e99a08d353ac84b4a5bdf0e",
+      "pdf_pages": [
+        29
+      ]
+    }
+  ]
+}

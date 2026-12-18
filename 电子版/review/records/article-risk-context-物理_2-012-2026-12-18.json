@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-risk-context-物理_2-012-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "物理_2:012",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ba46ec1eeadbe911574b459ff97ee272d8008332eb8a71b0c4bb1b8eeaeaa748",
+  "result": "verified",
+  "reviewer": "Independent full original scan recheck and dot integration",
+  "reviewed_at": "2026-12-18T19:14:40.453072+00:00",
+  "method": "Compared the full original heading, signed credit, paragraph structure and punctuation, shared-page boundary and both complete existing illustrations. Corrected one OCR punctuation mark only. Historical claim stays in original; modern food-safety context is separate.",
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "也一定收缩得快，当水冷下来以后",
+      "after": "也一定收缩得快。当水冷下来以后",
+      "why": "A printed full stop, not a comma, is visible on PDF33."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed folio 18. Exact article prose, labels, illustration, and shared boundary checked against the source scan."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Printed folio 19. Exact article prose, labels, illustration, and shared boundary checked against the source scan."
+    }
+  ],
+  "images": []
+}

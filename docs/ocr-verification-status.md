@@ -22,6 +22,22 @@ The separate modern science explanation and sources now appear below the
 article in 当代科学进展 · 按主题补注, even when legacy notes are turned off.
 The duplicate top callout is hidden only for this article.
 
+## Scan continuation: eucommia, mangoes, contact lenses, and dumplings
+
+- Restored the independently headed 杜仲 article as 植物_1:150, including two
+  original drawings, while keeping the old merged entry and its hold intact.
+- Restored 植物_2:100 and 医学_2:008 after checking the complete originals.
+  Mango source bytes stayed unchanged. Corrected the contact-lens OCR and
+  replaced its cropped gallery duplicate with the complete original figure.
+- Attached separately sourced inline contextual notes to all three: the older
+  remedy claims are not medical guidance, and contact lenses are not protective
+  equipment. Preserved the original finding records and added resolutions for
+  F125 and F179 without clearing any neighboring material.
+- Restored 物理_2:012 with the original illustrations and a separate USDA
+  correction: floating does not establish that the filling is safely cooked.
+- Latest total: 1,632 fully verified articles, plus two contextual Astronomy
+  entries; 279 legacy entries remain outside the reader.
+
 ## Scan continuation: capsule return and breathing
 
 - Restored verified standalone 物理_1:129 and 医学_1:137, including their signed

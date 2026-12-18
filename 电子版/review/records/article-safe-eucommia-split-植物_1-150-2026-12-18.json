@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-eucommia-split-植物_1-150-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_1:150",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "08cd81cbc9e8b5417e2a807b437caf70f2abd8ba6743ea08a78f7ebdd727eb84",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:12:42.013788+00:00",
+  "method": "Compared the complete independently headed original against native scans: title, all four paragraphs and their seam, both entire uncaptioned illustrations, and the signed close. Stopped at the following standalone heading and excluded its body.",
+  "pdf_pages": [
+    245,
+    246
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source identity and original art",
+      "before": "Independent original heading absorbed in held legacy source",
+      "after": "植物_1:150",
+      "why": "Restore the complete separately signed original without editing or publishing the archived merged neighbor."
+    },
+    {
+      "target": "p002",
+      "before": "有乳管植物很多",
+      "after": "有乳管的植物很多",
+      "why": "Original printed glyph visible at PDF 245–246 paragraph seam."
+    },
+    {
+      "target": "p003",
+      "before": "乳管中含有状淀粉",
+      "after": "乳管中含有骨状淀粉",
+      "why": "Original PDF 246."
+    },
+    {
+      "target": "p004",
+      "before": "是电养里优良的绝缘体",
+      "after": "是电器上优良的绝缘体",
+      "why": "Original PDF 246."
+    },
+    {
+      "target": "p004",
+      "before": "烈佳葯品",
+      "after": "烈性药品",
+      "why": "Original PDF 246."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "Printed 230; the bounded title, first paragraph and opening of the second paragraph follow the signed close of an independent article."
+    },
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Printed 231; continuation of the second paragraph, remaining two paragraphs, both uncaptioned drawings, and the signed 顺庆生 close. Next heading establishes the source boundary; no next body included."
+    }
+  ],
+  "images": []
+}
