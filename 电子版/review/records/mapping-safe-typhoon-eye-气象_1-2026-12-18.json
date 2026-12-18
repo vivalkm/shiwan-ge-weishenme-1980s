@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-safe-typhoon-eye-气象_1-2026-12-18",
+  "kind": "page_mapping",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "reviewer": "Independent visual scan comparison",
+  "reviewed_at": "2026-12-18T19:06:44.686048+00:00",
+  "method": "Read the printed folios directly on both original PDF pages without reclassifying neighboring archival material.",
+  "observations": [
+    {
+      "pdf_page": 192,
+      "printed_page": 177,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Verified printed folio visible in original scan."
+    },
+    {
+      "pdf_page": 193,
+      "printed_page": 178,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Verified printed folio visible in original scan."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/typhoon-eye-192-folio.png",
+      "sha256": "edf8d86eb011fadefd443f2108feb5028fb444615b613cf74e08960b774104a6",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/typhoon-eye-193-folio.png",
+      "sha256": "211054d48a881335987a407fd80c47fa2fef79dff610957750df6aaca9eb3829",
+      "pdf_pages": [
+        193
+      ]
+    }
+  ]
+}

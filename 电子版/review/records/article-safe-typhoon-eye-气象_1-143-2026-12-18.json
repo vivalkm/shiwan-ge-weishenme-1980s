@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-typhoon-eye-气象_1-143-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "气象_1:143",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "da7f2921216c31def5fd3c16ee07f80dce267f146141698e0c5a835122284a05",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison and dot integration",
+  "reviewed_at": "2026-12-18T19:06:44.686048+00:00",
+  "method": "Full bounded standalone original compared to the printed scan; confirmed heading, byline, page seam, all original paragraphs and both complete illustrations. The adjacent held heading and archived combined source were not changed.",
+  "pdf_pages": [
+    192,
+    193
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source identity and figures",
+      "before": "Standalone original absorbed in legacy combined archive 气象_1:091",
+      "after": "气象_1:143",
+      "why": "Restore the independently titled and signed article while retaining the held archive."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Full page layout inspected; content and artwork checked only within the standalone article boundary. Neighboring text was not adopted."
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Full page layout inspected; content and artwork checked only within the standalone article boundary. Neighboring text was not adopted."
+    }
+  ],
+  "images": []
+}

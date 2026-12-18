@@ -15,6 +15,17 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+## Scan continuation: typhoon eye, sweet-potato ridges, and primary teeth
+
+- Restored the full independently headed originals 气象_1:143 and 植物_2:152
+  plus 医学_2:126, with four original illustrations and directly read folios. The
+  three merged archives and their findings are unchanged. The review index
+  links each new article from its older merged entry.
+- Added a separately sourced note correcting the typhoon article’s account of
+  storm surge. No original wording was changed for modern context.
+- Latest total: 1,626 fully verified articles, plus two contextual Astronomy
+  entries; 282 legacy entries are still outside the local reader.
+
 ## Latest local reader checkpoint: three restored plant articles
 
 - Recovered three independently headed and signed originals from merged entries:

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-safe-dental-split-医学_2-126-2026-12-18",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:08:11.449603+00:00",
+  "method": "Read the visible printed number directly on each source scan; retained narrow printed-number-only evidence crops.",
+  "observations": [
+    {
+      "pdf_page": 68,
+      "printed_page": 54,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 54 verified visually. Shared source page; only independently headed article 126 is sealed."
+    },
+    {
+      "pdf_page": 69,
+      "printed_page": 55,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 55 verified visually. Article 126 continues to signed close."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/medII126-folio54.png",
+      "sha256": "d6b514890571a390a49501fe86eb4d70ba4cfe9deea92997dea77ef51cda73d4",
+      "pdf_pages": [
+        68
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/medII126-folio55.png",
+      "sha256": "c6e428830184a06ff486f264ec96a35b4ca4663d6bdadb5d9a26b8aef2d043c6",
+      "pdf_pages": [
+        69
+      ]
+    }
+  ]
+}

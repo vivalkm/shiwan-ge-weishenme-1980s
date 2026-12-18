@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-plant-split-植物_2-152-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:152",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "662e32781d8de2a09c3ac2fa338dfa7fd509c77b616676ffe6bbc1a2c0541af6",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:03:55.040846+00:00",
+  "method": "Compared the complete bounded source title, credit, six paragraphs, page transition, and full uncaptioned field illustration. The separately titled neighboring archive was not transcribed.",
+  "pdf_pages": [
+    95,
+    96
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source identity and figure",
+      "before": "Independent heading absorbed into a legacy combined archive",
+      "after": "植物_2:152",
+      "why": "Restore the separate benign article without modifying its held parent."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Confirmed distinct source heading, first complete paragraph, second paragraph opening, and folio 80."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Confirmed second paragraph continuation, complete art and remaining paragraphs, author credit, and folio 81."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/plant-ridge-95.png",
+      "sha256": "75cebdd9ee9dd6e56541fb6be6d56e4b40c2bce00ba95bc3b2ea7b54e3584761",
+      "pdf_pages": [
+        95
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/plant-ridge-96.png",
+      "sha256": "02a69fadb8fb6e7da042821f6138cabd93ad8ef86c27d03b57b991504426cc44",
+      "pdf_pages": [
+        96
+      ]
+    }
+  ]
+}
