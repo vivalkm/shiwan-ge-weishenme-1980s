@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-075-0e95dc3198",
+  "kind": "article_transcription",
+  "article_id": "植物_1:075",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "0e95dc31983b93c44dad2832822b96d844505cfc88e0b8550708a4e0ebc0ae2a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:16:29.903781+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Complete original prose checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the lower bases and foliage in both original figures.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    178,
+    179,
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sunward-slope-tree",
+      "before": "assets/restored/植物_1/075-sunward-slope-tree.png",
+      "after": "assets/restored/植物_1/075-sunward-slope-tree-full.png",
+      "why": "Original complete figure PDF 179, normalized box (0.058, 0.077, 0.441, 0.36)."
+    },
+    {
+      "target": "fig-shaded-slope-conifers",
+      "before": "assets/restored/植物_1/075-shaded-slope-conifers.png",
+      "after": "assets/restored/植物_1/075-shaded-slope-conifers-full.png",
+      "why": "Original complete figure PDF 180, normalized box (0.644, 0.116, 0.942, 0.365)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF 178 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF 179 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Original PDF 180 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Original PDF 181 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

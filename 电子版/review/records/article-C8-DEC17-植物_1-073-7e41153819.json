@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-073-7e41153819",
+  "kind": "article_transcription",
+  "article_id": "植物_1:073",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7e4115381943bef320e7d5fab7bfda8ef23d091917ff4867dc7261944bccf40e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:16:23.602481+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈曾逸.\nbody: Complete original prose checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered full aerial roots, bases and embedded captions.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-banyan-aerial-roots",
+      "before": "assets/restored/植物_1/073-banyan-aerial-roots.png",
+      "after": "assets/restored/植物_1/073-banyan-aerial-roots-full.png",
+      "why": "Original complete figure PDF 176, normalized box (0.193, 0.115, 0.827, 0.338)."
+    },
+    {
+      "target": "fig-dendrobium-aerial-roots",
+      "before": "assets/restored/植物_1/073-dendrobium-aerial-roots.png",
+      "after": "assets/restored/植物_1/073-dendrobium-aerial-roots-full.png",
+      "why": "Original complete figure PDF 176, normalized box (0.619, 0.58, 0.875, 0.864)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Original PDF 175 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "Original PDF 176 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

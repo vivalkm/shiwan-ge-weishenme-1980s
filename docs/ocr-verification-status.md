@@ -17,6 +17,12 @@ pages meeting the stricter whole-page completeness rule.
 Read the [C7 validation report](migration/c7-validation-report.md) and [C7 exception snapshot](migration/c7-unresolved-articles.csv).
 Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. The Mathematics I and Physics II unreadable-folio findings were resolved separately below.
 
+Compared the r4 and r18 rendered catalogues: 1,620 → 1,616 entries. The only
+four removals are the open F175 (Plant II 065), F176 (Physics II 012), F177
+(Physics II 038), and F178 (Plant I 059) editorial holds. Their archived text
+remains unchanged. No previously verified entry was lost for a numbering-only
+reason, and no replacement entries account for the change.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification
@@ -38,7 +44,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r18`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r19`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -215,7 +221,13 @@ and previously corrected entries.
 
 Continue consecutive non-overlapping batches: Math I 117–121, Earth I 079–083,
 Plant I 078 onward, Plant II 065 onward (preserve F175), and Physics II 056 onward.
-Older entries on hold remain outside the verified reading copy.
+Older entries on hold remain outside the verified reading copy. Plant I
+073–075/077 and Physics II 056–060 now have sixteen complete original crops;
+rewritten captions were not introduced. The app data generator already exposes
+stable IDs for the separated Chemistry I 001/136 and restored Physics I 121;
+all three are scan-verified. The search row still uses printed page plus display
+index as its locator. Keep the existing webapp as the rendering target and
+carry stable IDs into reader navigation and search before relying on those links.
 Use the fallback only if the active review session is interrupted.
 
 

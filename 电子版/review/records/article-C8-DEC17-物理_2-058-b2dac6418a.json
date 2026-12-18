@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-058-b2dac6418a",
+  "kind": "article_transcription",
+  "article_id": "物理_2:058",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "b2dac6418a15c6afb8a65c15f75e5ea015f8c10c28a407cca754ead2be31f75f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:16:42.754908+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 吴惟龙.\nbody: Complete original optical explanation and source placement checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored distribution section and road illumination diagram.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-headlamp-distribution-section",
+      "before": "assets/restored/物理_2/058-headlamp-distribution-section.png",
+      "after": "assets/restored/物理_2/058-headlamp-distribution-section-full.png",
+      "why": "Original complete figure PDF 103, normalized box (0.704, 0.362, 0.895, 0.544)."
+    },
+    {
+      "target": "fig-illumination-road",
+      "before": "assets/restored/物理_2/058-illumination-road.png",
+      "after": "assets/restored/物理_2/058-illumination-road-full.png",
+      "why": "Original complete figure PDF 103, normalized box (0.246, 0.724, 0.905, 0.865)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Original PDF 102 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Original PDF 103 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Original PDF 104 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

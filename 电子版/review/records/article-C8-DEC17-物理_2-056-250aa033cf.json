@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-056-250aa033cf",
+  "kind": "article_transcription",
+  "article_id": "物理_2:056",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "250aa033cfe3da7e08a137d106a0e8bb880480982ec179d60d2645a4f8cb7982",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:16:36.420339+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨谋.\nbody: Complete original lighting explanation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete building and roof figures.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-factory-and-residence-solar-orientation",
+      "before": "assets/restored/物理_2/056-factory-and-residence-solar-orientation.png",
+      "after": "assets/restored/物理_2/056-factory-and-residence-solar-orientation-full.png",
+      "why": "Original complete figure PDF 100, normalized box (0.501, 0.572, 0.788, 0.829)."
+    },
+    {
+      "target": "fig-sawtooth-roof-factory-cross-section",
+      "before": "assets/restored/物理_2/056-sawtooth-roof-factory-cross-section.png",
+      "after": "assets/restored/物理_2/056-sawtooth-roof-factory-cross-section-full.png",
+      "why": "Original complete figure PDF 100, normalized box (0.089, 0.606, 0.433, 0.796)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Original PDF 100 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Original PDF 101 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
