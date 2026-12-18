@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B392-医学_2-002-0d0e886cc4",
+  "kind": "article_transcription",
+  "article_id": "医学_2:002",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "0d0e886cc4f10c983569d95b0cf06e97b14252b5895f94d48e687db5a3c0ebdb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:29:50.221416+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨敬文",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "大家都有这样的体会，两只手拿东西拿久了，或者两只脚走路走得多了，就会感到有些酸，甚至有些发麻。眼睛也一样，看书或写字时间久了，眼睛也会发酸，甚至流眼泪，这是疲劳的信号。手脚发酸发麻，只要休息一下，疲劳就可消除。眼睛就不同，如果疲劳过度，就会发生近视眼，使视力减退。可是有些青少年并不理会这些，看起小说书来，就不肯放手，想一口气把它看完，看得连饭也不想吃，走路看乘车看，躺在床上也看，看的时候既不注意光线强弱，也不注意书本与眼睛的距离。除此以外，还有些青少年，在学习做作业时，往往不注意坐的姿势，头东倒西歪，又不注意适当休息。这样时间一长，不仅使眼球发生充血，同时使眼睛的“调节作用”长时间处在紧张状态。由于过度疲劳，使负责调节的组织发生麻痹，就逐渐发生近视眼，使视力减退。",
+      "after": "大家都有这样的体会，两只手拿东西拿久了，或者两只脚走路走得多了，就会感到有些酸，甚至有些发麻。眼睛也一样，看书或写字时间久了，眼睛也会发酸，甚至流眼泪，这是疲劳的信号。手脚发酸发麻，只要休息一下，疲劳就可消除。眼睛就不同，如果疲劳过度，就会发生近视眼，使视力减退。可是有些青少年并不理会这些，看起小说书来，就不肯放手；想一口气把它看完，看得连饭也不想吃，走路看，乘车看，躺在床上也看，看的时候既不注意光线强弱，也不注意书本与眼睛的距离。除此以外，还有些青少年，在学习做作业时，往往不注意坐的姿势，头东倒西歪，又不注意适当的休息。这样时间一长，不仅使眼球发生充血，同时使眼睛的“调节作用”长时间处在紧张状态。由于过度疲劳，使负责调节的组织发生麻痹，就逐渐发生近视眼，使视力减退。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "为了保护视力，我们提倡“二要二不要”的用眼卫生措施。“二要”是：读书、写字的姿势要端正，眼睛和书本距离要保持一市尺，连续看书或写字一小时左右要休息片刻或者向远处眺望一会。“二不要”是：不要在光线暗弱和直射的阳光下看书或写字，不要躺在床上和走路或者在动摇车厢里看书。",
+      "after": "为了保护视力，我们提倡“二要二不要”的用眼卫生措施。“二要”是：读书、写字的姿势要端正，眼睛和书本的距离要保持一市尺，连续看书或写字一小时左右要休息片刻，或者向远处眺望一会。“二不要”是：不要在光线暗弱和直射的阳光下看书或写字，不要躺在床上和走路或者在动摇的车厢里看书。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-four-reading-posture-panels",
+      "before": "",
+      "after": "assets/restored/医学_2/002-four-reading-posture-panels.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p003_0.jpg, assets/illus/医学_2/p003_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF page 17, printed 3; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original PDF page 18, printed 4; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

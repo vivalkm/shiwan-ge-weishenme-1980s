@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B401-医学_2-039-a9b7e75b5e",
+  "kind": "article_transcription",
+  "article_id": "医学_2:039",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "a9b7e75b5eab3f9e00fbeb54227ad36fa31ac1f601f653a326a706258e415456",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:32:07.931183+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    76,
+    77
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "赵明森",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "有些人由于使用的牙刷头过大、牙刷毛过硬或刷牙方法不正确，可以使牙龈遭受创伤。尤其是采用横刷法人，刷牙时将牙龈刷破了，通红的鲜血就从牙龈里流出来了。当然，如果用保健牙刷代替过大、过硬的牙刷，用顺着牙缝上下刷的方法来代替横刷法，牙龈就可能不出血了。",
+      "after": "有些人由于使用的牙刷头过大、牙刷毛过硬或刷牙方法不正确，可以使牙龈遭受创伤。尤其是采用横刷法的人，刷牙时将牙龈刷破了，通红的鲜血就从牙龈里流出来了。当然，如果用保健牙刷代替过大、过硬的牙刷，用顺着牙缝上下刷的方法来代替横刷法，牙龈就可能不出血了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "当然，每个人刷牙时牙龈出血的原因不全相同，有的是由于这个原因，有的是由于那个原因，也有的是由于几个原因巧合所致。所以，刷牙时牙龈经常出血人，可以请口腔科医生检查一下，详细地分析原因。",
+      "after": "当然，每个人刷牙时牙龈出血的原因不全相同，有的是由于这个原因，有的是由于那个原因，也有的是由于几个原因巧合所致。所以，刷牙时牙龈经常出血的人，可以请口腔科医生检查一下，详细地分析原因。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0076",
+      "before": "",
+      "after": "assets/restored/医学_2/039-fig01-pdf0076.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Original PDF page 76, printed 62; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF page 77, printed 63; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

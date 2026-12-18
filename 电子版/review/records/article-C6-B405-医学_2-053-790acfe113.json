@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B405-医学_2-053-790acfe113",
+  "kind": "article_transcription",
+  "article_id": "医学_2:053",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "790acfe11368000b442c62a4fefc4cd4352614f0e00c3f48639afcbede7f2920",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:32:59.720484+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么人跌倒后会有乌肯典？",
+      "after": "为什么人跌倒后会有乌青块？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "盛丹菁",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "86",
+      "after": "85",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "走路不当心摔一跤是常有的事。有时候摔一跤一点也没什么，爬起来就能走。有时候却会摔得站也站不起来，除了感到疼痛以外，摔伤地方还会出现乌青块。",
+      "after": "走路不当心摔一跤是常有的事。有时候摔一跤一点也没什么，爬起来就能走。有时候却会摔得站也站不起来，除了感到疼痛以外，摔伤的地方还会出现乌青块。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "皮肤里血管非常多。皮肤里不但血管多，并且这些血管都具有共同的特点——管腔细小而管壁薄。这些小血管是经不起外界压力的。如果我们跌一跤只是臀部着地，一般不会发生乌青块，因为臀部皮下脂肪多，缓冲作用大。如果我们小腿前面或者手臂外侧等皮下脂肪少而骨头与皮肤紧贴之处受到碰击的话，那就必然会出现乌青块。因为皮肤受外力的突然袭击而它后面又是硬梆梆的骨头，缺少厚软的皮下脂肪作缓冲，皮下组织内血管就要破裂。血管破裂，血管里的血液当然要流出来，这时红细胞里的血红蛋白分解，与酸性物质发生化学变化，所以从皮外看起来就是一块青紫。（盛丹菁）",
+      "after": "皮肤里血管非常多。皮肤里不但血管多，并且这些血管都具有共同的特点——管腔细小而管壁薄。这些小血管是经不起外界压力的。如果我们跌一跤只是臀部着地，一般不会发生乌青块，因为臀部皮下脂肪多，缓冲作用大。如果我们小腿前面或者手臂外侧等皮下脂肪少而骨头与皮肤紧贴之处受到碰击的话，那就必然会出现乌青块。因为皮肤受外力的突然袭击而它后面又是硬梆梆的骨头，缺少厚软的皮下脂肪作缓冲，皮下组织内的血管就要破裂。血管破裂，血管里的血液当然要流出来，这时红细胞里的血红蛋白分解，与酸性物质发生化学变化，所以从皮外看起来就是一块青紫。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-bruise-after-a-fall",
+      "before": "",
+      "after": "assets/restored/医学_2/053-bruise-after-a-fall.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p085_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Original PDF page 99, printed 85; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

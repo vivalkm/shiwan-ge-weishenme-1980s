@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B403-医学_2-046-d938a14c31",
+  "kind": "article_transcription",
+  "article_id": "医学_2:046",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "d938a14c31cd9ef3bad2e940d7aa6c9269320abde81626472ee9b483ff273d52",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:32:35.229699+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    87,
+    88
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "倪连",
+      "after": "倪達",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "75",
+      "after": "74",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p004",
+      "before": "是不是出汗多的人都要生上一身一脸痱子呢？也不是，事实上即使在最热的天气里，也有很多人从不生痱子。譬如运动员经常在大太阳下进行体育锻炼，他们并不个个都生痱子。出汗，只是生痱子的一个起因，全身健康状况皮肤抵抗力的强弱，才是决定出痱子的主要因素。",
+      "after": "是不是出汗多的人都要生上一身一脸的痱子呢？也不是，事实上即使在最热的天气里，也有很多人从不生痱子。譬如运动员经常在大太阳下进行体育锻炼，他们并不个个都生痱子。出汗，只是生痱子的一个起因，全身健康状况，皮肤抵抗力的强弱，才是决定出痱子的主要因素。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-adult-drying-child-next-to-wash-basin",
+      "before": "",
+      "after": "assets/restored/医学_2/046-adult-drying-child-next-to-wash-basin.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p074_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF page 87, printed 73; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF page 88, printed 74; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

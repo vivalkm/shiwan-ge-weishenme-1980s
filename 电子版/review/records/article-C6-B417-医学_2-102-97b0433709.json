@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B417-医学_2-102-97b0433709",
+  "kind": "article_transcription",
+  "article_id": "医学_2:102",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "97b04337096a231996b6b928ab0b7446ee0c3e2b5d370fdfacb0829914a75d33",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:36:50.230357+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p006",
+      "before": "消化不良，该服帮助消化的药，要消化，得有可消化的东西，这种药多数要在饭后服，如果把帮助消化药放在空肚子时候服，就毫无作用。",
+      "after": "消化不良，该服帮助消化的药，要消化，得有可消化的东西，这种药多数要在饭后服，如果把帮助消化的药放在空肚子时候服，就毫无作用。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-medicine-and-germs-allegorical-cartoon",
+      "before": "",
+      "after": "assets/restored/医学_2/102-medicine-and-germs-allegorical-cartoon.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p164_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF page 178, printed 164; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF page 179, printed 165; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "C6-B400",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:033",
+    "医学_2:035",
+    "医学_2:036",
+    "医学_2:034"
+  ],
+  "pdf_pages": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "input_article_sha256": {
+    "医学_2:033": "02d737ccc4524d4f02203ac0e60bddd00432950fbce3445c30d1e8f2a493fb2c",
+    "医学_2:035": "6e090b9f454bbb3b9021af81456790d6545e5823e74df551607361d53d7a16f1",
+    "医学_2:036": "4964670d25205db4f7dc23776281677fc75ae072e9f92290f55e87dd012eca36",
+    "医学_2:034": "31444008b93c4b7aa9a378c6b076b66f0ff7a8f641e5931871d2ecf19b15d07f"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:31:54.039857+00:00",
+  "updated_at": "2026-12-18T01:31:54.039865+00:00",
+  "finished_at": "2026-12-18T01:31:54.039867+00:00",
+  "completed": [
+    "医学_2:033",
+    "医学_2:035",
+    "医学_2:036"
+  ],
+  "remaining": [
+    "医学_2:034"
+  ],
+  "findings": [
+    "F138"
+  ],
+  "unresolved": [
+    "医学_2:034: A merged archive contains a dental intervention and a separately signed child-tooth piece. Dangerous historical procedure remains on hold; the independent safe heading was documented without duplicating the archive."
+  ],
+  "sealed_articles": {
+    "医学_2:033": "article-C6-B400-医学_2-033-a29a687f50",
+    "医学_2:035": "article-C6-B400-医学_2-035-6ac590bc2a",
+    "医学_2:036": "article-C6-B400-医学_2-036-113e61ecb2"
+  },
+  "record_ids": [
+    "mapping-C6-B400",
+    "article-C6-B400-医学_2-033-a29a687f50",
+    "article-C6-B400-医学_2-035-6ac590bc2a",
+    "article-C6-B400-医学_2-036-113e61ecb2"
+  ],
+  "reviewed_pdf_pages": [
+    64,
+    65,
+    70,
+    71,
+    72
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:033": "fb4c5a2042d960b65e2adb569d3430ecfb034f94c7731f46bd9fa8d2b04e16a7",
+    "医学_2:035": "6239ce9d3db62a5767706c3f42e6c2bb3cb0efe81bc06f9f973312cc372b29e1",
+    "医学_2:036": "7ebcb89f89e56373c07f5bc0e4f837dfe0a76e7a4d62c14bc61f4ff64b33ad0a",
+    "医学_2:034": "31444008b93c4b7aa9a378c6b076b66f0ff7a8f641e5931871d2ecf19b15d07f"
+  },
+  "next_action": "Continue C6-B401 at Medicine II 037 on PDF 72.",
+  "changed_files": [
+    "assets/restored/医学_2/033-orthodontic-model-comparison.png",
+    "assets/restored/医学_2/035-assorted-sweets.png",
+    "assets/restored/医学_2/035-child-eating-sweets-before-bed.png",
+    "assets/restored/医学_2/035-tooth-cross-section-with-bacteria.png",
+    "assets/restored/医学_2/036-manual-toothbrushes.png",
+    "assets/restored/医学_2/036-toothbrush-motion-panels.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B400-footers.png",
+    "review/findings/F138.json",
+    "review/history/coverage/医学_2-7d27c90b97cbc2ecf57662a009463769cade78588ea5a9a3b87518a0b3513e80.json",
+    "review/records/article-C6-B400-医学_2-033-a29a687f50.json",
+    "review/records/article-C6-B400-医学_2-035-6ac590bc2a.json",
+    "review/records/article-C6-B400-医学_2-036-113e61ecb2.json",
+    "review/records/mapping-C6-B400.json",
+    "review/whole-pages/医学_2-0065.json",
+    "review/whole-pages/医学_2-0070.json",
+    "review/whole-pages/医学_2-0071.json",
+    "review/whole-pages/医学_2-0072.json",
+    "source/articles/医学_2/033.json",
+    "source/articles/医学_2/035.json",
+    "source/articles/医学_2/036.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

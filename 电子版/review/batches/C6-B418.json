@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B418",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:106",
+    "医学_2:108",
+    "医学_2:105",
+    "医学_2:107"
+  ],
+  "pdf_pages": [
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+  ],
+  "input_article_sha256": {
+    "医学_2:106": "b850303af6f21f14b5dcb3fa0cb55d1152b0682878ea6a4bda3fe42062a4b951",
+    "医学_2:108": "0e4d473385cd16bf87a3580e810633c1c26a18cbfe657bc40ca0adc27bd46a58",
+    "医学_2:105": "7dfb5a71617b984dcfa912a38143c79ddf73886bba4851b7e67306d4e41e4c91",
+    "医学_2:107": "b36d2f6bf08e91228c5618ffdda0ad71ee84df0b2085976559d5c2c5952534bc"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:37:09.806230+00:00",
+  "updated_at": "2026-12-18T01:37:09.806240+00:00",
+  "finished_at": "2026-12-18T01:37:09.806242+00:00",
+  "completed": [
+    "医学_2:106",
+    "医学_2:108"
+  ],
+  "remaining": [
+    "医学_2:105",
+    "医学_2:107"
+  ],
+  "findings": [
+    "F164",
+    "F165"
+  ],
+  "unresolved": [
+    "医学_2:105: Potentially harmful historical clinical reassurance; archive unchanged.",
+    "医学_2:107: Unsafe historical radiation exposure guidance; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:106": "article-C6-B418-医学_2-106-610c769034",
+    "医学_2:108": "article-C6-B418-医学_2-108-d89912b2c2"
+  },
+  "record_ids": [
+    "mapping-C6-B418",
+    "mapping-C6-B418-185-folio",
+    "mapping-C6-B418-190-folio",
+    "article-C6-B418-医学_2-106-610c769034",
+    "article-C6-B418-医学_2-108-d89912b2c2"
+  ],
+  "reviewed_pdf_pages": [
+    185,
+    186,
+    187,
+    188,
+    190,
+    191
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:106": "afee856f35acd53229a60332c9f0c43255ee97eb92a3d4a7f836a4679612cf46",
+    "医学_2:108": "5d58d2b8f61b0f8b715e37ca919fe8ef6faacff5d025f0b6a59bc4372f92c22d",
+    "医学_2:105": "7dfb5a71617b984dcfa912a38143c79ddf73886bba4851b7e67306d4e41e4c91",
+    "医学_2:107": "b36d2f6bf08e91228c5618ffdda0ad71ee84df0b2085976559d5c2c5952534bc"
+  },
+  "next_action": "Continue C6-B419 at Medicine II 109 on PDF 192.",
+  "changed_files": [
+    "assets/restored/医学_2/106-anti-smoking-illustration-person.png",
+    "assets/restored/医学_2/106-tobacco-smoke-and-ashtray.png",
+    "assets/restored/医学_2/108-historical-radial-pulse-examination.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B418-185-folio-only.png",
+    "review/evidence/pilot/C6-B418-190-folio-only.png",
+    "review/evidence/pilot/C6-B418-footers.png",
+    "review/findings/F164.json",
+    "review/findings/F165.json",
+    "review/history/coverage/医学_2-5a11bbd4f4a0d1f0b32e9fbce54bb1514793ac381e585ae15e111b3dea6c7d95.json",
+    "review/records/article-C6-B418-医学_2-106-610c769034.json",
+    "review/records/article-C6-B418-医学_2-108-d89912b2c2.json",
+    "review/records/mapping-C6-B418-185-folio.json",
+    "review/records/mapping-C6-B418-190-folio.json",
+    "review/records/mapping-C6-B418.json",
+    "review/whole-pages/医学_2-0185.json",
+    "review/whole-pages/医学_2-0186.json",
+    "review/whole-pages/医学_2-0187.json",
+    "review/whole-pages/医学_2-0188.json",
+    "review/whole-pages/医学_2-0190.json",
+    "review/whole-pages/医学_2-0191.json",
+    "source/articles/医学_2/106.json",
+    "source/articles/医学_2/108.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B409-医学_2-072-52440cc684",
+  "kind": "article_transcription",
+  "article_id": "医学_2:072",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "52440cc684f85ba2ee7edd91d1170d21b523de3b555780482dafb563c17dfac4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:34:53.205108+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "一般说来，每个人每一昼夜大约需要2500毫升的水。不过，人体所需的水量并非恒定不变的。拿健康的人来讲，在炎热的夏天，需要水量就多些；剧烈运动以后，需要的水量也多些。发高烧的人，他们所需的水量也比平常要多些。为什么我们发高烧时所需的水量会比平时多呢？道理很简单，因为，发高烧时候，体内大量水分从呼吸道和皮肤渗出而蒸发掉。所以，发烧的时候必须多喝开水以补充不足，否则就会发生脱水现象而病上加病。除此之外，水有调节体温功能，多喝水就能通过汗水蒸发或小便的排泄散热而降低体温。另外，有的病是因为有致病细菌侵入造成的。多喝开水，水被胃肠吸收后进入血液，能把血里细菌所产生的毒素冲淡，并且，当水变成尿而排出时就能把它们一起带走，不让它们在身体内蓄积起来。还有发高烧的时候，体内新陈代谢多半发生紊乱而有很多危害人体的中间产物在血里出现，同一道理，水喝得多，就能把这些有害物质稀释、带走，不让它们有为非作歹的机会。",
+      "after": "一般说来，每个人每一昼夜大约需要2500毫升的水。不过，人体所需的水量并非恒定不变的。拿健康的人来讲，在炎热的夏天，需要的水量就多些；剧烈运动以后，需要的水量也多些。发高烧的人，他们所需的水量也比平常要多些。为什么我们发高烧时所需的水量会比平时多呢？道理很简单，因为，发高烧的时候，体内大量水分从呼吸道和皮肤渗出而蒸发掉。所以，发烧的时候必须多喝开水以补充不足，否则就会发生脱水现象而病上加病。除此之外，水有调节体温的功能，多喝水就能通过汗水的蒸发或小便的排泄散热而降低体温。另外，有的病是因为有致病细菌侵入造成的。多喝开水，水被胃肠吸收后进入血液，能把血里细菌所产生的毒素冲淡，并且，当水变成尿而排出时就能把它们一起带走，不让它们在身体内蓄积起来。还有发高烧的时候，体内新陈代谢多半发生紊乱而有很多危害人体的中间产物在血里出现，同一道理，水喝得多，就能把这些有害物质稀释、带走，不让它们有为非作歹的机会。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-caregiver-giving-water-at-bedside",
+      "before": "",
+      "after": "assets/restored/医学_2/072-caregiver-giving-water-at-bedside.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p117_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Original PDF page 131, printed 117; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Original PDF page 132, printed 118; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

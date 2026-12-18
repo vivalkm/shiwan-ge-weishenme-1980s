@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "C6-B396",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:018",
+    "医学_2:019",
+    "医学_2:020",
+    "医学_2:017"
+  ],
+  "pdf_pages": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "input_article_sha256": {
+    "医学_2:018": "856f82f02341e2d4a5737dff46238a479e31bfd2e10b253655ef58e40e44fc75",
+    "医学_2:019": "c682db25b275603a68b5ec5ab1b3976c2da23f383062af879b3a6706ba664ddc",
+    "医学_2:020": "b31f435120242ee680800d81faf7ae3bc77af55bce5ed849e7b3231f238edbc3",
+    "医学_2:017": "6fc60432a8d4213385004535610d335c88c5bedfc85c56190add2ea25d20593e"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:30:53.406980+00:00",
+  "updated_at": "2026-12-18T01:30:53.406989+00:00",
+  "finished_at": "2026-12-18T01:30:53.406992+00:00",
+  "completed": [
+    "医学_2:018",
+    "医学_2:019",
+    "医学_2:020"
+  ],
+  "remaining": [
+    "医学_2:017"
+  ],
+  "findings": [
+    "F131"
+  ],
+  "unresolved": [
+    "医学_2:017: Obsolete unsupervised ophthalmic treatment instructions; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:018": "article-C6-B396-医学_2-018-33831907d4",
+    "医学_2:019": "article-C6-B396-医学_2-019-f66fc5dc67",
+    "医学_2:020": "article-C6-B396-医学_2-020-23e4d76849"
+  },
+  "record_ids": [
+    "mapping-C6-B396",
+    "mapping-C6-B396-42-folio",
+    "article-C6-B396-医学_2-018-33831907d4",
+    "article-C6-B396-医学_2-019-f66fc5dc67",
+    "article-C6-B396-医学_2-020-23e4d76849"
+  ],
+  "reviewed_pdf_pages": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:018": "ca4dff1d84e7998d99e8877027c8af353453e797a2152f39e2a95bc19304f4be",
+    "医学_2:019": "2ed2dfd3baa84e0407fca57c190ab706cfdec31e19e05016855a64db051be07d",
+    "医学_2:020": "d96d9c7165e14d48f58fe6a527d1ede3554f9e503dc40730154d0ef0e59f4421",
+    "医学_2:017": "6fc60432a8d4213385004535610d335c88c5bedfc85c56190add2ea25d20593e"
+  },
+  "next_action": "Continue C6-B397 at Medicine II 021 on PDF 46.",
+  "changed_files": [
+    "assets/restored/医学_2/018-clinician-examines-patient-eye.png",
+    "assets/restored/医学_2/018-historical-corneal-inflammation-figure.png",
+    "assets/restored/医学_2/019-historical-stye-eye-illustration.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B396-42-folio-only.png",
+    "review/evidence/pilot/C6-B396-footers.png",
+    "review/findings/F131.json",
+    "review/history/coverage/医学_2-a4b0af855c9c0d4f40ec6d90f0a57c49686379dc72e30845fa729b9fb11b2f31.json",
+    "review/records/article-C6-B396-医学_2-018-33831907d4.json",
+    "review/records/article-C6-B396-医学_2-019-f66fc5dc67.json",
+    "review/records/article-C6-B396-医学_2-020-23e4d76849.json",
+    "review/records/mapping-C6-B396-42-folio.json",
+    "review/records/mapping-C6-B396.json",
+    "review/whole-pages/医学_2-0042.json",
+    "review/whole-pages/医学_2-0043.json",
+    "review/whole-pages/医学_2-0044.json",
+    "review/whole-pages/医学_2-0045.json",
+    "source/articles/医学_2/018.json",
+    "source/articles/医学_2/019.json",
+    "source/articles/医学_2/020.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

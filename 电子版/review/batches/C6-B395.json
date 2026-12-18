@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "C6-B395",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:013",
+    "医学_2:014",
+    "医学_2:015",
+    "医学_2:016"
+  ],
+  "pdf_pages": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "input_article_sha256": {
+    "医学_2:013": "1a95e154d2bbd4b64af4922ad1c76444fe80bf0c8f118061f5c518c38deaae10",
+    "医学_2:014": "c885444842eee6fc8ca3b171a4072ee3ff53f0b460f6122fe1fb6bd4c539847d",
+    "医学_2:015": "347c56eb20e22907436bbe5e5e6c78ac5b2a98145cd94c3451ad00d52cf01a47",
+    "医学_2:016": "15fe55015403f6a307a4f8672a80aa6b0dded0ff4f9920d635f432819e9c6f07"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:30:36.915346+00:00",
+  "updated_at": "2026-12-18T01:30:36.915356+00:00",
+  "finished_at": "2026-12-18T01:30:36.915359+00:00",
+  "completed": [
+    "医学_2:013",
+    "医学_2:014"
+  ],
+  "remaining": [
+    "医学_2:015",
+    "医学_2:016"
+  ],
+  "findings": [
+    "F129",
+    "F130"
+  ],
+  "unresolved": [
+    "医学_2:015: Unsafe self-removal of ocular foreign material; archive unchanged.",
+    "医学_2:016: Unsafe historical eye-injury response procedure; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:013": "article-C6-B395-医学_2-013-5422f1b8cd",
+    "医学_2:014": "article-C6-B395-医学_2-014-26d3ab48ac"
+  },
+  "record_ids": [
+    "mapping-C6-B395",
+    "mapping-C6-B395-37-folio",
+    "article-C6-B395-医学_2-013-5422f1b8cd",
+    "article-C6-B395-医学_2-014-26d3ab48ac"
+  ],
+  "reviewed_pdf_pages": [
+    35,
+    36,
+    37
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:013": "204c3ab9605f9ecbfdf83dcccba2b521373df40068299d8dde97476b6718654d",
+    "医学_2:014": "a187d1cf45a15b473a3e84c3452b21294036a0c1c1c0741f9714e4d10bb356a8",
+    "医学_2:015": "347c56eb20e22907436bbe5e5e6c78ac5b2a98145cd94c3451ad00d52cf01a47",
+    "医学_2:016": "15fe55015403f6a307a4f8672a80aa6b0dded0ff4f9920d635f432819e9c6f07"
+  },
+  "next_action": "Continue C6-B396 at Medicine II 017 on PDF 40.",
+  "changed_files": [
+    "assets/restored/医学_2/013-fig01-pdf0035.png",
+    "assets/restored/医学_2/013-fig02-pdf0035.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B395-37-folio-only.png",
+    "review/evidence/pilot/C6-B395-footers.png",
+    "review/findings/F129.json",
+    "review/findings/F130.json",
+    "review/records/article-C6-B395-医学_2-013-5422f1b8cd.json",
+    "review/records/article-C6-B395-医学_2-014-26d3ab48ac.json",
+    "review/records/mapping-C6-B395-37-folio.json",
+    "review/records/mapping-C6-B395.json",
+    "review/whole-pages/医学_2-0035.json",
+    "review/whole-pages/医学_2-0036.json",
+    "review/whole-pages/医学_2-0037.json",
+    "source/articles/医学_2/013.json",
+    "source/articles/医学_2/014.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

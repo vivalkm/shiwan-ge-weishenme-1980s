@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "C6-B419",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:109",
+    "医学_2:110",
+    "医学_2:111",
+    "医学_2:112"
+  ],
+  "pdf_pages": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202
+  ],
+  "input_article_sha256": {
+    "医学_2:109": "cfeb1a421e022158b6f487f7a6dbbb107bcd7ccfd79d3916e8049a4eb3ee546a",
+    "医学_2:110": "8d1ec88f97534e19b0d859f62f954fde0c1740dbd0a012fd415834fa6048b45d",
+    "医学_2:111": "e36071d23ecc12c4fa65fe187c10ca85537efe08f2d33bc83686e194185b7c70",
+    "医学_2:112": "2776f7c2189ddb934b201344d62dc3ecfaabb0dd67fad7148e0f1bcc3cef7c0d"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:37:18.044953+00:00",
+  "updated_at": "2026-12-18T01:37:18.044963+00:00",
+  "finished_at": "2026-12-18T01:37:18.044966+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:109",
+    "医学_2:110",
+    "医学_2:111",
+    "医学_2:112"
+  ],
+  "findings": [
+    "F166",
+    "F167",
+    "F168",
+    "F169"
+  ],
+  "unresolved": [
+    "医学_2:109: Unsafe historical diagnostic/treatment decisions for a serious condition; archive unchanged.",
+    "医学_2:110: Unsafe historical manual maneuvers on traumatic injuries; archive unchanged.",
+    "医学_2:111: Unsafe historical infant and pediatric clinical directions; archive unchanged.",
+    "医学_2:112: Actionable historical clinical anesthesia directions; archive unchanged."
+  ],
+  "sealed_articles": {},
+  "record_ids": [],
+  "reviewed_pdf_pages": [],
+  "checkpoint_article_sha256": {
+    "医学_2:109": "cfeb1a421e022158b6f487f7a6dbbb107bcd7ccfd79d3916e8049a4eb3ee546a",
+    "医学_2:110": "8d1ec88f97534e19b0d859f62f954fde0c1740dbd0a012fd415834fa6048b45d",
+    "医学_2:111": "e36071d23ecc12c4fa65fe187c10ca85537efe08f2d33bc83686e194185b7c70",
+    "医学_2:112": "2776f7c2189ddb934b201344d62dc3ecfaabb0dd67fad7148e0f1bcc3cef7c0d"
+  },
+  "next_action": "Continue C6-B420 at Medicine II 113 on PDF 202.",
+  "changed_files": [
+    "review/coverage/医学_2.json",
+    "review/findings/F166.json",
+    "review/findings/F167.json",
+    "review/findings/F168.json",
+    "review/findings/F169.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

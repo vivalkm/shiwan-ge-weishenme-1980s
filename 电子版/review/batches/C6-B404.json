@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "C6-B404",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:051",
+    "医学_2:049",
+    "医学_2:050",
+    "医学_2:052"
+  ],
+  "pdf_pages": [
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+  ],
+  "input_article_sha256": {
+    "医学_2:051": "be10f2d581587fee6337b1c103f045fbc7ad15741de81dbef02a24ef93b8fe14",
+    "医学_2:049": "ae96c956d8f2a49f3fadfff87d3a9d13654c945682f4dd0c685efd5c399378fb",
+    "医学_2:050": "b39201b2b003c91b9b7c5fcd08db17349e270c827cb558c8d2c5d1cfe41333f7",
+    "医学_2:052": "0ab4f3872a4783a11e8b7839d89660667452a329d19e6b642a52c26d3ed0da11"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:32:51.649525+00:00",
+  "updated_at": "2026-12-18T01:32:51.649535+00:00",
+  "finished_at": "2026-12-18T01:32:51.649537+00:00",
+  "completed": [
+    "医学_2:051"
+  ],
+  "remaining": [
+    "医学_2:049",
+    "医学_2:050",
+    "医学_2:052"
+  ],
+  "findings": [
+    "F143",
+    "F144",
+    "F145"
+  ],
+  "unresolved": [
+    "医学_2:049: Historically unsafe cold-injury directions; original archive unchanged.",
+    "医学_2:050: Unsafe historical allergy medication recommendations; original archive unchanged.",
+    "医学_2:052: Unsafe historical local treatment and medication direction; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:051": "article-C6-B404-医学_2-051-5a34d36356"
+  },
+  "record_ids": [
+    "mapping-C6-B404-95-folio",
+    "mapping-C6-B404-96-folio",
+    "article-C6-B404-医学_2-051-5a34d36356"
+  ],
+  "reviewed_pdf_pages": [
+    95,
+    96
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:051": "8467407af8fd6d00e7a5697fc827c8a35e08e165282b0eb31eec12f615908292",
+    "医学_2:049": "ae96c956d8f2a49f3fadfff87d3a9d13654c945682f4dd0c685efd5c399378fb",
+    "医学_2:050": "b39201b2b003c91b9b7c5fcd08db17349e270c827cb558c8d2c5d1cfe41333f7",
+    "医学_2:052": "0ab4f3872a4783a11e8b7839d89660667452a329d19e6b642a52c26d3ed0da11"
+  },
+  "next_action": "Continue C6-B405 at Medicine II 053 on PDF 99.",
+  "changed_files": [
+    "assets/restored/医学_2/051-worker-with-lacquered-vessel.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B404-95-folio-only.png",
+    "review/evidence/pilot/C6-B404-96-folio-only.png",
+    "review/findings/F143.json",
+    "review/findings/F144.json",
+    "review/findings/F145.json",
+    "review/records/article-C6-B404-医学_2-051-5a34d36356.json",
+    "review/records/mapping-C6-B404-95-folio.json",
+    "review/records/mapping-C6-B404-96-folio.json",
+    "review/whole-pages/医学_2-0095.json",
+    "review/whole-pages/医学_2-0096.json",
+    "source/articles/医学_2/051.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

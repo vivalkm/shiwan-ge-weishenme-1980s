@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B409",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:069",
+    "医学_2:071",
+    "医学_2:072",
+    "医学_2:070"
+  ],
+  "pdf_pages": [
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "input_article_sha256": {
+    "医学_2:069": "b216899aeb90dfa7dc1ddef870255272fe01be1131597ebf4f7df876baf68ec8",
+    "医学_2:071": "b221678cc89f55001c0b7edb8b8654e3d5caab6630bdc1a744ffe2d7a76b4930",
+    "医学_2:072": "23ff1547e1a7eb1bb32a73cf367219b1b9b875ef0b7d3f379fa394f629db6f50",
+    "医学_2:070": "969d75e76cfd091f4e3b1a33683f0027d05ea129dd352c34a413f125dffae040"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:34:55.998764+00:00",
+  "updated_at": "2026-12-18T01:34:55.998774+00:00",
+  "finished_at": "2026-12-18T01:34:55.998776+00:00",
+  "completed": [
+    "医学_2:069",
+    "医学_2:071",
+    "医学_2:072"
+  ],
+  "remaining": [
+    "医学_2:070"
+  ],
+  "findings": [
+    "F150"
+  ],
+  "unresolved": [
+    "医学_2:070: Unsafe historical infant bedding guidance; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:069": "article-C6-B409-医学_2-069-0320ab4ea1",
+    "医学_2:071": "article-C6-B409-医学_2-071-49110e5d1f",
+    "医学_2:072": "article-C6-B409-医学_2-072-52440cc684"
+  },
+  "record_ids": [
+    "mapping-C6-B409",
+    "mapping-C6-B409-129-folio",
+    "mapping-C6-B409-130-folio",
+    "article-C6-B409-医学_2-069-0320ab4ea1",
+    "article-C6-B409-医学_2-071-49110e5d1f",
+    "article-C6-B409-医学_2-072-52440cc684"
+  ],
+  "reviewed_pdf_pages": [
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:069": "8e5c3c3e7685a61f802682f4725322c8994ff1740e8b0965b2d5daff8a290654",
+    "医学_2:071": "34a094870278aba05b1ee6c9d497cedf84441158376b6d8db8abd7edf3afb51d",
+    "医学_2:072": "8f92d153cbde31400b5e102afeae9e7413b3656d32e9020d11acce81d114f93b",
+    "医学_2:070": "969d75e76cfd091f4e3b1a33683f0027d05ea129dd352c34a413f125dffae040"
+  },
+  "next_action": "Continue C6-B410 at Medicine II 073 on PDF 132.",
+  "changed_files": [
+    "assets/restored/医学_2/069-two-microscopic-bacteria-sketches.png",
+    "assets/restored/医学_2/071-person-shivering-in-bed.png",
+    "assets/restored/医学_2/072-caregiver-giving-water-at-bedside.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B409-129-folio-only.png",
+    "review/evidence/pilot/C6-B409-130-folio-only.png",
+    "review/evidence/pilot/C6-B409-footers.png",
+    "review/findings/F150.json",
+    "review/records/article-C6-B409-医学_2-069-0320ab4ea1.json",
+    "review/records/article-C6-B409-医学_2-071-49110e5d1f.json",
+    "review/records/article-C6-B409-医学_2-072-52440cc684.json",
+    "review/records/mapping-C6-B409-129-folio.json",
+    "review/records/mapping-C6-B409-130-folio.json",
+    "review/records/mapping-C6-B409.json",
+    "review/whole-pages/医学_2-0128.json",
+    "review/whole-pages/医学_2-0129.json",
+    "review/whole-pages/医学_2-0130.json",
+    "review/whole-pages/医学_2-0131.json",
+    "review/whole-pages/医学_2-0132.json",
+    "source/articles/医学_2/069.json",
+    "source/articles/医学_2/071.json",
+    "source/articles/医学_2/072.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "C6-B399",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:029",
+    "医学_2:030",
+    "医学_2:032",
+    "医学_2:122",
+    "医学_2:031"
+  ],
+  "pdf_pages": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "input_article_sha256": {
+    "医学_2:029": "fc7e60afb71a0ad7cd9170cbc465c3b5f1bd1889a16f46816ebb761ed24690a8",
+    "医学_2:030": "8d1a1c8db5bfc7e06e386cd65e6797a300c1de2773f609aed5779fb3a4b7ec7d",
+    "医学_2:032": "26a085179d55737eef7c6c46c977f291f910251eb23d3a3d1601fb3a73847cba",
+    "医学_2:031": "a15a9bf3f5c7f6ab87404602aa0e19431e188519646e10b2412b58395789a5f0",
+    "医学_2:122": "4fe16b96b032eebe7cf3db99c5fae313a60e227961d775f1eb9a06479e36130b"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:31:37.431460+00:00",
+  "updated_at": "2026-12-18T01:31:37.431472+00:00",
+  "finished_at": "2026-12-18T01:31:37.431475+00:00",
+  "completed": [
+    "医学_2:029",
+    "医学_2:030",
+    "医学_2:032",
+    "医学_2:122"
+  ],
+  "remaining": [
+    "医学_2:031"
+  ],
+  "findings": [
+    "F137"
+  ],
+  "unresolved": [
+    "医学_2:031: Unsafe historical self-treatment and removal techniques; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:029": "article-C6-B399-医学_2-029-d0cf9c6d95",
+    "医学_2:030": "article-C6-B399-医学_2-030-addbd20cde",
+    "医学_2:032": "article-C6-B399-医学_2-032-3c019337bc",
+    "医学_2:122": "article-C6-B399-医学_2-122-2b3a824822"
+  },
+  "record_ids": [
+    "mapping-C6-B399",
+    "mapping-C6-B399-61-folio",
+    "article-C6-B399-医学_2-029-d0cf9c6d95",
+    "article-C6-B399-医学_2-030-addbd20cde",
+    "article-C6-B399-医学_2-032-3c019337bc",
+    "article-C6-B399-医学_2-122-2b3a824822"
+  ],
+  "reviewed_pdf_pages": [
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63,
+    64
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:029": "91acfa1649876d8b7eca9dd526d061c75531ab4d3a2276d09ffb43c0e8e17e8c",
+    "医学_2:030": "e05e2a99d4a82b46f0cee63330029a4fc78029f52b74aabbb14acaa1bae934a1",
+    "医学_2:032": "7f34a490c419a3d8c0473365d89e5afdac6920e7c5d7f1a743ab805760517fd9",
+    "医学_2:122": "e0f0a54e3f7b73c289bb45001a0d9cbad59f0b608167f64e5942be4ab1037d8d",
+    "医学_2:031": "a15a9bf3f5c7f6ab87404602aa0e19431e188519646e10b2412b58395789a5f0"
+  },
+  "next_action": "Continue C6-B400 at Medicine II 033 on PDF 64.",
+  "changed_files": [
+    "assets/restored/医学_2/029-stack-of-nosebleed-cause-cards.png",
+    "assets/restored/医学_2/032-child-and-dental-habits-display.png",
+    "assets/restored/医学_2/122-two-airway-and-esophagus-section-drawings.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B399-61-folio-only.png",
+    "review/evidence/pilot/C6-B399-footers.png",
+    "review/findings/F137.json",
+    "review/history/coverage/医学_2-a881e01e8da8a244b380299f5383419e18050028a83463fbed507f2404588600.json",
+    "review/records/article-C6-B399-医学_2-029-d0cf9c6d95.json",
+    "review/records/article-C6-B399-医学_2-030-addbd20cde.json",
+    "review/records/article-C6-B399-医学_2-032-3c019337bc.json",
+    "review/records/article-C6-B399-医学_2-122-2b3a824822.json",
+    "review/records/mapping-C6-B399-61-folio.json",
+    "review/records/mapping-C6-B399.json",
+    "review/whole-pages/医学_2-0056.json",
+    "review/whole-pages/医学_2-0057.json",
+    "review/whole-pages/医学_2-0058.json",
+    "review/whole-pages/医学_2-0059.json",
+    "review/whole-pages/医学_2-0061.json",
+    "review/whole-pages/医学_2-0062.json",
+    "review/whole-pages/医学_2-0063.json",
+    "review/whole-pages/医学_2-0064.json",
+    "source/articles/医学_2/029.json",
+    "source/articles/医学_2/030.json",
+    "source/articles/医学_2/032.json",
+    "source/articles/医学_2/122.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

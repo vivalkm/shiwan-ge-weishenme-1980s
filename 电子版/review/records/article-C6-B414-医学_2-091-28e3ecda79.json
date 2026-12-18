@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B414-医学_2-091-28e3ecda79",
+  "kind": "article_transcription",
+  "article_id": "医学_2:091",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "28e3ecda794ca61dae99e7b22daa96c9c09cb765660a21090d54a2083d31f039",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:36:14.202007+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "朱福耀",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "疟疾，是被疟蚊叮咬感染上疟原虫之后发生一种疾病。疟原虫是一种生活在红细胞内的寄生虫，它吞食红细胞里的物质作为养料，经过一定时间生长发育，通过分裂繁殖，一个疟原虫可以分裂成20多个小疟原虫。疟原虫成熟之后，包藏着它们的红细胞外膜被钻破，于是小疟原虫和它新陈代谢废物，就从红细胞中散布到血液里面。因为疟原虫从生长到成熟的时间是比较一致的，所以差不多在同一个时间，会有几千万个红细胞受到破坏。由于这些虫子和废物都不是人体内正常情况下存在的物质，所以对身体来说是有毒的。这些物质随血液循环而到脑部，刺激了脑部的体温调节中枢，于是病人的体温就开始上升，但在体温上升初期，全身皮肤血管收缩，此时皮肤苍白，颜色发青存在于皮肤上感觉冷热的神经得不到血液带来的温暖，虽然盖三床棉被，也还是冷得发抖。这种收缩大约持续半小时其后血管扩张，带来大量高热的血液，使病人脸色潮红，全身滚烫，这时病人热得难受。其后，小疟原虫重新钻进正常红细胞中，那些毒素也被人体解毒机能所解除，汗腺开始分泌汗液，热被汗水蒸发所带走，病人体温就下降。",
+      "after": "疟疾，是被疟蚊叮咬感染上疟原虫之后发生的一种疾病。疟原虫是一种生活在红细胞内的寄生虫，它吞食红细胞里的物质作为养料，经过一定时间的生长发育，通过分裂繁殖，一个疟原虫可以分裂成20多个小疟原虫。疟原虫成熟之后，包藏着它们的红细胞外膜被钻破，于是小疟原虫和它的新陈代谢废物，就从红细胞中散布到血液里面。因为疟原虫从生长到成熟的时间是比较一致的，所以差不多在同一个时间，会有几千万个红细胞受到破坏。由于这些虫子和废物都不是人体内正常情况下存在的物质，所以对身体来说是有毒的。这些物质随血液循环而到脑部，刺激了脑部的体温调节中枢，于是病人的体温就开始上升，但在体温上升初期，全身的皮肤血管收缩，此时皮肤苍白，颜色发青，存在于皮肤上感觉冷热的神经得不到血液带来的温暖，虽然盖三床棉被，也还是冷得发抖。这种收缩大约持续半小时，其后血管扩张，带来大量高热的血液，使病人脸色潮红，全身滚烫，这时病人热得难受。其后，小疟原虫重新钻进正常的红细胞中，那些毒素也被人体解毒机能所解除，汗腺开始分泌汗液，热被汗水蒸发所带走，病人的体温就下降。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-chilled-person-despite-sunshine",
+      "before": "",
+      "after": "assets/restored/医学_2/091-chilled-person-despite-sunshine.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-feverish-person-in-bed",
+      "before": "",
+      "after": "assets/restored/医学_2/091-feverish-person-in-bed.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p146_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Original PDF page 160, printed 146; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Original PDF page 161, printed 147; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

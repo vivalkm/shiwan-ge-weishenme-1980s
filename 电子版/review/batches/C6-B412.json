@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "C6-B412",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:081",
+    "医学_2:083",
+    "医学_2:082",
+    "医学_2:084"
+  ],
+  "pdf_pages": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151
+  ],
+  "input_article_sha256": {
+    "医学_2:081": "a2ee5e6d4bb2e74ef4efa7b317493ae6c2345a41dccc35c77e6c6129cfe64546",
+    "医学_2:083": "32aa7555f7a9a2be91693f536126bd7a3d1c309489835bb4e3ee1785e25d8eff",
+    "医学_2:082": "1fa37bd31e97d8a1ef49c0d7b8659a50f70f794de6fea78bffd5bb11d48c9489",
+    "医学_2:084": "05a378b814ad327c217ccc15c43c90c3292831fe9443fef4d91a59a8672e352c"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:35:43.645192+00:00",
+  "updated_at": "2026-12-18T01:35:43.645205+00:00",
+  "finished_at": "2026-12-18T01:35:43.645208+00:00",
+  "completed": [
+    "医学_2:081",
+    "医学_2:083"
+  ],
+  "remaining": [
+    "医学_2:082",
+    "医学_2:084"
+  ],
+  "findings": [
+    "F153",
+    "F154"
+  ],
+  "unresolved": [
+    "医学_2:082: Clinically unreliable historical home testing direction; original archive unchanged.",
+    "医学_2:084: Actionable biological propagation or dissemination-related details; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:081": "article-C6-B412-医学_2-081-a4d6a9e48e",
+    "医学_2:083": "article-C6-B412-医学_2-083-3876141e40"
+  },
+  "record_ids": [
+    "mapping-C6-B412",
+    "mapping-C6-B412-146-folio",
+    "mapping-C6-B412-148-folio",
+    "article-C6-B412-医学_2-081-a4d6a9e48e",
+    "article-C6-B412-医学_2-083-3876141e40"
+  ],
+  "reviewed_pdf_pages": [
+    144,
+    145,
+    146,
+    148,
+    149
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:081": "cccfd3cc0f41218ebe60561d75e1a7eb2e1ee0eb0a853b993d8a4a793b33d80a",
+    "医学_2:083": "b022a4f5e52b030a842cc93bf4493e920aa22897d9c568370f3ce2c9b296790b",
+    "医学_2:082": "1fa37bd31e97d8a1ef49c0d7b8659a50f70f794de6fea78bffd5bb11d48c9489",
+    "医学_2:084": "05a378b814ad327c217ccc15c43c90c3292831fe9443fef4d91a59a8672e352c"
+  },
+  "next_action": "Continue C6-B413 at Medicine II 085 on PDF 151.",
+  "changed_files": [
+    "assets/restored/医学_2/081-fig01-pdf0145.png",
+    "assets/restored/医学_2/083-fig01-pdf0148.png",
+    "assets/restored/医学_2/083-fig02-pdf0149.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B412-146-folio-only.png",
+    "review/evidence/pilot/C6-B412-148-folio-only.png",
+    "review/evidence/pilot/C6-B412-footers.png",
+    "review/findings/F153.json",
+    "review/findings/F154.json",
+    "review/history/coverage/医学_2-3e45b968d72b2bf4781d143dc52cfc22ded8c3ffc52b2ea06b430c6edc94f28f.json",
+    "review/records/article-C6-B412-医学_2-081-a4d6a9e48e.json",
+    "review/records/article-C6-B412-医学_2-083-3876141e40.json",
+    "review/records/mapping-C6-B412-146-folio.json",
+    "review/records/mapping-C6-B412-148-folio.json",
+    "review/records/mapping-C6-B412.json",
+    "review/whole-pages/医学_2-0145.json",
+    "review/whole-pages/医学_2-0146.json",
+    "review/whole-pages/医学_2-0148.json",
+    "review/whole-pages/医学_2-0149.json",
+    "source/articles/医学_2/081.json",
+    "source/articles/医学_2/083.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

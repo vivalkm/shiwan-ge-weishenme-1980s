@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "C6-B414",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:089",
+    "医学_2:091",
+    "医学_2:092",
+    "医学_2:090"
+  ],
+  "pdf_pages": [
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163
+  ],
+  "input_article_sha256": {
+    "医学_2:089": "9e9a59e1bf5f180f3b97b20d9e36f4f232d80605b7a46a51a3cb449cd304ad82",
+    "医学_2:091": "fbd54de2e411c7f60aaed0b53562c45b0c4524a973bc01135e91e3618c6851bf",
+    "医学_2:092": "71cf006ce75a4a106b036a9038dd07f492067da5f8d9d0dc594d8a0404583444",
+    "医学_2:090": "7ed094461452f99d393030c13a2cb9d600699d5e6381e1facfcc4ef76293726f"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:36:19.756917+00:00",
+  "updated_at": "2026-12-18T01:36:19.756931+00:00",
+  "finished_at": "2026-12-18T01:36:19.756934+00:00",
+  "completed": [
+    "医学_2:089",
+    "医学_2:091",
+    "医学_2:092"
+  ],
+  "remaining": [
+    "医学_2:090"
+  ],
+  "findings": [
+    "F155"
+  ],
+  "unresolved": [
+    "医学_2:090: Historical quantitative transmission/exposure details that could enable harmful biological action; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:089": "article-C6-B414-医学_2-089-c71be2897c",
+    "医学_2:091": "article-C6-B414-医学_2-091-28e3ecda79",
+    "医学_2:092": "article-C6-B414-医学_2-092-c8298e5425"
+  },
+  "record_ids": [
+    "mapping-C6-B414",
+    "mapping-C6-B414-163-folio",
+    "article-C6-B414-医学_2-089-c71be2897c",
+    "article-C6-B414-医学_2-091-28e3ecda79",
+    "article-C6-B414-医学_2-092-c8298e5425"
+  ],
+  "reviewed_pdf_pages": [
+    157,
+    160,
+    161,
+    162,
+    163
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:089": "f12949e93c5e0aaa873fda27a9711a7c2c40511479e529dbab27044998c476ce",
+    "医学_2:091": "465ce013e8c96f0c24990f621635ab3209d3040054664ffec8ede4bca186386b",
+    "医学_2:092": "f7702c1971fb84b5cf1e953c61ed0e0abedaa3fa2283db6a0e6f0df5e66c294b",
+    "医学_2:090": "7ed094461452f99d393030c13a2cb9d600699d5e6381e1facfcc4ef76293726f"
+  },
+  "next_action": "Continue C6-B415 at Medicine II 093 on PDF 163.",
+  "changed_files": [
+    "assets/restored/医学_2/089-larval-filarial-worm-drawing.png",
+    "assets/restored/医学_2/091-chilled-person-despite-sunshine.png",
+    "assets/restored/医学_2/091-feverish-person-in-bed.png",
+    "assets/restored/医学_2/092-conceptual-malarial-parasite-red-cell-drawings.png",
+    "assets/restored/医学_2/092-numbered-red-cell-stage-illustration.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B414-163-folio-only.png",
+    "review/evidence/pilot/C6-B414-footers.png",
+    "review/findings/F155.json",
+    "review/history/coverage/医学_2-f6252fb81e15f877918fa7d455de4e6cd6d05ac4f9b582b993ab76951459ffbe.json",
+    "review/records/article-C6-B414-医学_2-089-c71be2897c.json",
+    "review/records/article-C6-B414-医学_2-091-28e3ecda79.json",
+    "review/records/article-C6-B414-医学_2-092-c8298e5425.json",
+    "review/records/mapping-C6-B414-163-folio.json",
+    "review/records/mapping-C6-B414.json",
+    "review/whole-pages/医学_2-0157.json",
+    "review/whole-pages/医学_2-0160.json",
+    "review/whole-pages/医学_2-0161.json",
+    "review/whole-pages/医学_2-0162.json",
+    "review/whole-pages/医学_2-0163.json",
+    "source/articles/医学_2/089.json",
+    "source/articles/医学_2/091.json",
+    "source/articles/医学_2/092.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "C6-B402",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:041",
+    "医学_2:042",
+    "医学_2:043",
+    "医学_2:044"
+  ],
+  "pdf_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "input_article_sha256": {
+    "医学_2:041": "ef8985ec9abdb6e72e6d5853f566e338268ef92e1a5e8e619fa2e62e7fd4b62a",
+    "医学_2:042": "de252c7720cc3c8e8ddad268488800a16fb07c3ed624528feebe187bd17710c0",
+    "医学_2:043": "83c2659bc1fc3637af02a02b27c7f6e2c50872e5a101370d916104d3b37df89d",
+    "医学_2:044": "7f368e79a1ebc5db33e886cfef20df49ccb782ed9df185ac4aa38fa7a8972358"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:32:27.286649+00:00",
+  "updated_at": "2026-12-18T01:32:27.286662+00:00",
+  "finished_at": "2026-12-18T01:32:27.286664+00:00",
+  "completed": [
+    "医学_2:041",
+    "医学_2:042"
+  ],
+  "remaining": [
+    "医学_2:043",
+    "医学_2:044"
+  ],
+  "findings": [
+    "F139",
+    "F140"
+  ],
+  "unresolved": [
+    "医学_2:043: Unsafe historical dental self-treatment instructions; original archive unchanged.",
+    "医学_2:044: Unsafe obsolete pediatric chemical treatment; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:041": "article-C6-B402-医学_2-041-6940336409",
+    "医学_2:042": "article-C6-B402-医学_2-042-574d89a428"
+  },
+  "record_ids": [
+    "mapping-C6-B402",
+    "mapping-C6-B402-82-folio",
+    "article-C6-B402-医学_2-041-6940336409",
+    "article-C6-B402-医学_2-042-574d89a428"
+  ],
+  "reviewed_pdf_pages": [
+    79,
+    80,
+    81,
+    82
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:041": "b6a936bcf31d3e2d50ecfc00bf34a1842f348c462c7b9f5f0b9b459a943242d6",
+    "医学_2:042": "a5353d329fab325acf1bcb0a3aa30dffbee3db59fb03a5860018666d582d9586",
+    "医学_2:043": "83c2659bc1fc3637af02a02b27c7f6e2c50872e5a101370d916104d3b37df89d",
+    "医学_2:044": "7f368e79a1ebc5db33e886cfef20df49ccb782ed9df185ac4aa38fa7a8972358"
+  },
+  "next_action": "Continue C6-B403 at Medicine II 045 on PDF 85.",
+  "changed_files": [
+    "assets/restored/医学_2/042-periodontal-support-comparison.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B402-82-folio-only.png",
+    "review/evidence/pilot/C6-B402-footers.png",
+    "review/findings/F139.json",
+    "review/findings/F140.json",
+    "review/history/coverage/医学_2-6b53b545139b8cb80e75b71c58526eb53f479e1c5c28a67412c7f19cb67ab057.json",
+    "review/records/article-C6-B402-医学_2-041-6940336409.json",
+    "review/records/article-C6-B402-医学_2-042-574d89a428.json",
+    "review/records/mapping-C6-B402-82-folio.json",
+    "review/records/mapping-C6-B402.json",
+    "review/whole-pages/医学_2-0080.json",
+    "review/whole-pages/医学_2-0081.json",
+    "review/whole-pages/医学_2-0082.json",
+    "source/articles/医学_2/041.json",
+    "source/articles/医学_2/042.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

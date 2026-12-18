@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B407-医学_2-061-1f616e7d15",
+  "kind": "article_transcription",
+  "article_id": "医学_2:061",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "1f616e7d15c4839dd620a8aab26981b3e939150508eb9f6847551bad9df95988",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:34:14.346509+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有些青少年头发会早白？",
+      "after": "为什么有些青少年的头发会早白？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "盛丹菁",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "年纪老了，头发应该由黑变灰，由灰变白。年纪愈老头发愈白，这是理所当然的事，谁也不会奇怪。但是，年纪轻轻小伙子或小姑娘要是满头油亮乌黑的头发变得花白，别说他自己犯愁，就是别人见了也会多看上几眼哪！人未老，头发却白了，这是怎么回事呢？",
+      "after": "年纪老了，头发应该由黑变灰，由灰变白。年纪愈老，头发愈白，这是理所当然的事，谁也不会奇怪。但是，年纪轻轻的小伙子或小姑娘要是满头油亮乌黑的头发变得花白，别说他自己犯愁，就是别人见了也会多看上几眼哪！人未老，头发却白了，这是怎么回事呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0112",
+      "before": "",
+      "after": "assets/restored/医学_2/061-fig01-pdf0112.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p098_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Original PDF page 112, printed 98; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Original PDF page 113, printed 99; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

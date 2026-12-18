@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B393-医学_2-006-a91dc5a43b",
+  "kind": "article_transcription",
+  "article_id": "医学_2:006",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "a91dc5a43b4232c89c9ab0bdba99f16db471fc21e8e7a9d8625c54a029683ae9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:30:04.916998+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    23,
+    24
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "11",
+      "after": "10",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "但是晶状体变厚变薄弹性，不是永远不变。在初生儿的时候，晶状体和眼球的其他部分比较，它要大一些同时它象有些水果一样内部有核，但是比较小，而且也比较软。当然这种核绝对不象水果里面的核那样，晶状体内部的核是完全透明的，以后随着年龄的逐渐增加，晶状体也逐渐变得既硬又大，它的弹性也逐渐消失，这样“调节”也就受到影响。所以人们到了40岁以后，就会发生不同程度的老光，看近要依靠一副老光眼镜来帮助。（杨敬文）",
+      "after": "但是晶状体的变厚变薄的弹性，不是永远不变的。在初生儿的时候，晶状体和眼球的其他部分比较，它要大一些，同时它象有些水果一样内部有核，但是比较小，而且也比较软。当然这种核绝对不象水果里面的核那样，晶状体内部的核是完全透明的，以后随着年龄的逐渐增加，晶状体也逐渐变得既硬又大，它的弹性也逐渐消失，这样“调节”也就受到影响。所以人们到了40岁以后，就会发生不同程度的老光，看近要依靠一副老光眼镜来帮助。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-older-person-reading",
+      "before": "",
+      "after": "assets/restored/医学_2/006-older-person-reading.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-lens-accommodation-diagram",
+      "before": "",
+      "after": "assets/restored/医学_2/006-lens-accommodation-diagram.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF page 23, printed 9; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Original PDF page 24, printed 10; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

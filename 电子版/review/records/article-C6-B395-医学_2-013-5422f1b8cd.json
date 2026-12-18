@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B395-医学_2-013-5422f1b8cd",
+  "kind": "article_transcription",
+  "article_id": "医学_2:013",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "5422f1b8cd49961e950b8bcb684a131d72e48e2d271a06fa3338af954f18f9ea",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:30:31.383835+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    35,
+    36
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨敬文",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "人的眼皮突然发生浮肿，是常有事。实际上眼皮浮肿并不是一种单独的疾病，而是局部或者全身某种疾病一种症状。因为人们的眼皮下组织特别疏松，空隙也比较多，所以很容易积留液体，发生所谓“水肿”，使眼皮肿胀。眼皮浮肿有一定的范围，向上不超过眼眉毛，向下不超过颊面。",
+      "after": "人的眼皮突然发生浮肿，是常有的事。实际上眼皮浮肿并不是一种单独的疾病，而是局部或者全身某种疾病的一种症状。因为人们的眼皮下组织特别疏松，空隙也比较多，所以很容易积留液体，发生所谓“水肿”，使眼皮肿胀。眼皮浮肿有一定的范围，向上不超过眼眉毛，向下不超过颊面。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "眼皮浮肿，有发炎引起的和非发炎引起。由发炎引起的，如眼部的麦粒肿（偷针眼）、丹毒、眼睑急性湿疹、结膜炎、角膜炎、急性青光眼、眼眶内的组织和眼球发炎、脑膜炎、副鼻窦炎以及眼部受到创伤和被昆虫所咬等，都可以使眼皮发生浮肿。",
+      "after": "眼皮浮肿，有发炎引起的和非发炎引起的。由发炎引起的，如眼部的麦粒肿（偷针眼）、丹毒、眼睑急性湿疹、结膜炎、角膜炎、急性青光眼、眼眶内的组织和眼球发炎、脑膜炎、副鼻窦炎以及眼部受到创伤和被昆虫所咬等，都可以使眼皮发生浮肿。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "如果发现眼皮浮肿，除了自己可以用热毛巾热敷外，应及时请医生检查，以便针对原因进行治疗，只要把病治好眼皮浮肿也就很快消退。如果时间久了，往往由于水肿部分的组织，因营养不良，而发生一种叫做结缔组织的增生，使浮肿永远不能消退。",
+      "after": "如果发现眼皮浮肿，除了自己可以用热毛巾热敷外，应及时请医生检查，以便针对原因进行治疗，只要把病治好，眼皮浮肿也就很快消退。如果时间久了，往往由于水肿部分的组织，因营养不良，而发生一种叫做结缔组织的增生，使浮肿永远不能消退。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0035",
+      "before": "",
+      "after": "assets/restored/医学_2/013-fig01-pdf0035.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0035",
+      "before": "",
+      "after": "assets/restored/医学_2/013-fig02-pdf0035.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p021_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Original PDF page 35, printed 21; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Original PDF page 36, printed 22; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

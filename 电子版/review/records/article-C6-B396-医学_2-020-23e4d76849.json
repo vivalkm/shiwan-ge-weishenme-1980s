@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B396-医学_2-020-23e4d76849",
+  "kind": "article_transcription",
+  "article_id": "医学_2:020",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "23e4d768499e9c047ad8d08bc0c7fcb341f274095a19d55d998de809ff3b5786",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:30:50.624500+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "32",
+      "after": "31",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "我们知道，在眼球内的后半部，有一个很大的空隙，在里面充满了一种半胶质的透明体，叫做“玻璃体”，有了它才使眼球能经常保持球形，如果在这种玻璃体内有细微不透明体，这就会随着它的波动，而使眼睛出现黑影飞舞。那么，这种现象是怎样产生的呢？一种是由于胎儿时期，在眼睛发育过程中，残留了一些不透明的细胞或者血球，它是极其微小的，小得连显微镜也往往看不见，可是它能随着玻璃体的浮动，在眼底的视网膜上产生阴影，而使人感到在眼前有黑影飞舞，这种飞舞在注视蓝白色背景时更为显著。这是一种生理现象，所以，它不仅不会发展，而且不去注意它，会逐渐消失。",
+      "after": "我们知道，在眼球内的后半部，有一个很大的空隙，在里面充满了一种半胶质的透明体，叫做“玻璃体”，有了它才使眼球能经常保持球形，如果在这种玻璃体内有细微的不透明体，这就会随着它的波动，而使眼睛出现黑影飞舞。那么，这种现象是怎样产生的呢？一种是由于胎儿时期，在眼睛发育过程中，残留了一些不透明的细胞或者血球，它是极其微小的，小得连显微镜也往往看不见，可是它能随着玻璃体的浮动，在眼底的视网膜上产生阴影，而使人感到在眼前有黑影飞舞，这种飞舞在注视蓝白色背景时更为显著。这是一种生理现象，所以，它不仅不会发展，而且不去注意它，会逐渐消失。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p030_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Original PDF page 44, printed 30; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Original PDF page 45, printed 31; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

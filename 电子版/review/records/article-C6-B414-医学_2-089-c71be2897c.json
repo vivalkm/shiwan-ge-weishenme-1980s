@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B414-医学_2-089-c71be2897c",
+  "kind": "article_transcription",
+  "article_id": "医学_2:089",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "c71be2897c5bb3df36b9ceef70038b14f25d4e38921fd57d181229794f9c40b3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:36:11.276148+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "大脚疯”是怎样引起的？",
+      "after": "“大脚疯”是怎样引起的？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "144",
+      "after": "143",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "发生象皮腿是因为病人得了一种丝虫感染寄生虫病所引起的。丝虫病在热带及温带地方流行，它是由一种白色细长象丝线一样的寄生虫引起，这种虫叫丝虫，它需要以蚊子作为传染媒介。丝虫寄生在病人的淋巴系统内，可以使淋巴管和淋巴结发炎，大多发生在四肢，尤以下肢为多见。发作时会发高热，皮肤上可见到红线，肢体会粗肿，如果时常发作，腿就会逐渐增粗而变成象皮腿。由于丝虫种类不一样和它寄生的部位不同，所以有的病人发生象皮腿，有的病人不发生象皮腿而发生阴囊积水，阴囊象皮肿有些病人的小便会混有白色牛奶一样的东西，这些症状都是丝虫病引起的，不过象皮腿比较常见。",
+      "after": "发生象皮腿是因为病人得了一种丝虫感染的寄生虫病所引起的。丝虫病在热带及温带地方流行，它是由一种白色细长象丝线一样的寄生虫引起的，这种虫叫丝虫，它需要以蚊子作为传染媒介。丝虫寄生在病人的淋巴系统内，可以使淋巴管和淋巴结发炎，大多发生在四肢，尤以下肢为多见。发作时会发高热，皮肤上可见到红线，肢体会粗肿，如果时常发作，腿就会逐渐增粗而变成象皮腿。由于丝虫的种类不一样和它寄生的部位不同，所以有的病人发生象皮腿，有的病人不发生象皮腿而发生阴囊积水，阴囊象皮肿，有些病人的小便会混有白色牛奶一样的东西，这些症状都是丝虫病引起的，不过象皮腿比较常见。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-larval-filarial-worm-drawing",
+      "before": "",
+      "after": "assets/restored/医学_2/089-larval-filarial-worm-drawing.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Original PDF page 157, printed 143; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

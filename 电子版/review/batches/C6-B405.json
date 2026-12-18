@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "C6-B405",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:053",
+    "医学_2:055",
+    "医学_2:056",
+    "医学_2:123",
+    "医学_2:054"
+  ],
+  "pdf_pages": [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "input_article_sha256": {
+    "医学_2:053": "a295431b4254541a54cae9a09a7a77a1a84837234c0fd7c694a73147610caf99",
+    "医学_2:055": "0640f5d323a89286f9207f08d2ec7cf2ba23c9c2ee88c4e76aa060fa83da67f9",
+    "医学_2:056": "72e3a50d60a0fc3a3355a8589732606282fb5a772c87bf2f1f3a12a4bef99a14",
+    "医学_2:054": "f9f93a6f499f4937eb9484c580ee865139d9e049e8c607c9abb2311e65e73bf6",
+    "医学_2:123": "4b3ca6036dc13c9a9ac69de989062095f14a7cbcb6eb914baf6be6fe29b972a5"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:33:11.039850+00:00",
+  "updated_at": "2026-12-18T01:33:11.039860+00:00",
+  "finished_at": "2026-12-18T01:33:11.039863+00:00",
+  "completed": [
+    "医学_2:053",
+    "医学_2:055",
+    "医学_2:056",
+    "医学_2:123"
+  ],
+  "remaining": [
+    "医学_2:054"
+  ],
+  "findings": [
+    "F146"
+  ],
+  "unresolved": [
+    "医学_2:054: Byline partially illegible; safe text compared but original remains unsealed pending corroboration."
+  ],
+  "sealed_articles": {
+    "医学_2:053": "article-C6-B405-医学_2-053-790acfe113",
+    "医学_2:055": "article-C6-B405-医学_2-055-63efea0d25",
+    "医学_2:056": "article-C6-B405-医学_2-056-8081435d1b",
+    "医学_2:123": "article-C6-B405-医学_2-123-53f9de8c15"
+  },
+  "record_ids": [
+    "mapping-C6-B405",
+    "mapping-C6-B405-106-folio",
+    "article-C6-B405-医学_2-053-790acfe113",
+    "article-C6-B405-医学_2-055-63efea0d25",
+    "article-C6-B405-医学_2-056-8081435d1b",
+    "article-C6-B405-医学_2-123-53f9de8c15"
+  ],
+  "reviewed_pdf_pages": [
+    99,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:053": "dfcd1382dbd94394a710763ac42984485d9d3cd123d0dbabc872efba93057824",
+    "医学_2:055": "0ca195e3fc0b6b19c10d2248549cbb1a9a507f7bd7ea0e6dae0fb2745f41a817",
+    "医学_2:056": "3352800b4179eb2b5902c6cc360b49d7710befb43e09d5dc12e5d65ff0d56c4a",
+    "医学_2:123": "0e6ebbbdf47b6858e5fc2c3081355938b2174b1615f1e6cfe4e75f47594e8358",
+    "医学_2:054": "f9f93a6f499f4937eb9484c580ee865139d9e049e8c607c9abb2311e65e73bf6"
+  },
+  "next_action": "Continue C6-B406 at Medicine II 057 on PDF 106.",
+  "changed_files": [
+    "assets/restored/医学_2/053-bruise-after-a-fall.png",
+    "assets/restored/医学_2/055-itchy-healing-knee.png",
+    "assets/restored/医学_2/056-scar-tissue-cross-section.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B405-106-folio-only.png",
+    "review/evidence/pilot/C6-B405-footers.png",
+    "review/findings/F146.json",
+    "review/history/coverage/医学_2-b063c749fb4f9ec94e3f04e181896648b1425dc1ecb1e9a2a9865120a2e9e06c.json",
+    "review/records/article-C6-B405-医学_2-053-790acfe113.json",
+    "review/records/article-C6-B405-医学_2-055-63efea0d25.json",
+    "review/records/article-C6-B405-医学_2-056-8081435d1b.json",
+    "review/records/article-C6-B405-医学_2-123-53f9de8c15.json",
+    "review/records/mapping-C6-B405-106-folio.json",
+    "review/records/mapping-C6-B405.json",
+    "review/whole-pages/医学_2-0099.json",
+    "review/whole-pages/医学_2-0101.json",
+    "review/whole-pages/医学_2-0102.json",
+    "review/whole-pages/医学_2-0103.json",
+    "review/whole-pages/医学_2-0104.json",
+    "review/whole-pages/医学_2-0105.json",
+    "review/whole-pages/医学_2-0106.json",
+    "source/articles/医学_2/053.json",
+    "source/articles/医学_2/055.json",
+    "source/articles/医学_2/056.json",
+    "source/articles/医学_2/123.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "C6-B392",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:001",
+    "医学_2:002",
+    "医学_2:003",
+    "医学_2:004"
+  ],
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "input_article_sha256": {
+    "医学_2:001": "dfcdb44fab027e9e0a5cbf951ae58185c88d7f58e834359b1fa0eeb7da580bee",
+    "医学_2:002": "15be96052806df41f099dd24f3d17b0f1d5ab2fafafadfa91d88725f68d0588c",
+    "医学_2:003": "85fd446086b4ac4cb22988c0c6811cc06b40a5672e3f9463305058a8bfa497cb",
+    "医学_2:004": "88ea269bd59743ccfa40110085ffdad62860d44f9f6f0bf118ee1d545f749cfa"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:29:52.895165+00:00",
+  "updated_at": "2026-12-18T01:29:52.895171+00:00",
+  "finished_at": "2026-12-18T01:29:52.895174+00:00",
+  "completed": [
+    "医学_2:001",
+    "医学_2:002"
+  ],
+  "remaining": [
+    "医学_2:003",
+    "医学_2:004"
+  ],
+  "findings": [
+    "F123",
+    "F124"
+  ],
+  "unresolved": [
+    "医学_2:003: Unsafe historical prescription eye treatment advice; original archive unchanged.",
+    "医学_2:004: Unsafe historical intervention near the eyes; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:001": "article-C6-B392-医学_2-001-036c440928",
+    "医学_2:002": "article-C6-B392-医学_2-002-0d0e886cc4"
+  },
+  "record_ids": [
+    "mapping-C6-B392",
+    "mapping-C6-B392-18-folio",
+    "article-C6-B392-医学_2-001-036c440928",
+    "article-C6-B392-医学_2-002-0d0e886cc4"
+  ],
+  "reviewed_pdf_pages": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:001": "1d4a3685825206f25a981b40d7cbe315f0a261918aaf0bacffe98a7544f0198c",
+    "医学_2:002": "163f267aa49465fd8302dbdbdccb2630d000db83cf657b566ef887761c714060",
+    "医学_2:003": "85fd446086b4ac4cb22988c0c6811cc06b40a5672e3f9463305058a8bfa497cb",
+    "医学_2:004": "88ea269bd59743ccfa40110085ffdad62860d44f9f6f0bf118ee1d545f749cfa"
+  },
+  "next_action": "Continue C6-B393 at Medicine II 005 on PDF 22.",
+  "changed_files": [
+    "assets/restored/医学_2/001-child-color-discrimination-reading-illustration.png",
+    "assets/restored/医学_2/002-four-reading-posture-panels.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B392-18-folio-only.png",
+    "review/evidence/pilot/C6-B392-footers.png",
+    "review/findings/F123.json",
+    "review/findings/F124.json",
+    "review/history/coverage/医学_2-9dff2eeb786e12d124ca7a8dad435191607630e5374fde133df05dd5d5d32f4f.json",
+    "review/records/article-C6-B392-医学_2-001-036c440928.json",
+    "review/records/article-C6-B392-医学_2-002-0d0e886cc4.json",
+    "review/records/mapping-C6-B392-18-folio.json",
+    "review/records/mapping-C6-B392.json",
+    "review/whole-pages/医学_2-0015.json",
+    "review/whole-pages/医学_2-0016.json",
+    "review/whole-pages/医学_2-0017.json",
+    "review/whole-pages/医学_2-0018.json",
+    "source/articles/医学_2/001.json",
+    "source/articles/医学_2/002.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

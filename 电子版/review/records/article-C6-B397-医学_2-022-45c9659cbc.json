@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B397-医学_2-022-45c9659cbc",
+  "kind": "article_transcription",
+  "article_id": "医学_2:022",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "45c9659cbccd878185bed7819a4e6b03ed933987c858c9fe86ccab58534b5eef",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:31:01.706856+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨敬文",
+      "after": "王文吉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "34",
+      "after": "33",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "调换整个眼睛，目前的科学技术条件还不能办到，但调换眼睛的一部分结构，如角膜（即黑眼珠）是完全可以的。这种手术叫“角膜移植”。如果一个人的角膜，因疾病或外伤，长了一个白斑，特别是位于角膜中央较大的白斑挡住了光线的进路，影响视力，而眼部其他组织都是正常的，就可以考虑这种手术。角膜移植手术是将病人的有白斑的角膜去掉，而换上一片刚从死后不久的尸体眼球上取下来透明角膜，如果移植上去的角膜生长很好，并保持透明的话，病人就能恢复视力，重见光明。",
+      "after": "调换整个眼睛，目前的科学技术条件还不能办到，但调换眼睛的一部分结构，如角膜（即黑眼珠）是完全可以的。这种手术叫“角膜移植”。如果一个人的角膜，因疾病或外伤，长了一个白斑，特别是位于角膜中央的较大的白斑挡住了光线的进路，影响视力，而眼部其他组织都是正常的，就可以考虑这种手术。角膜移植手术是将病人的有白斑的角膜去掉，而换上一片刚从死后不久的尸体眼球上取下来的透明角膜，如果移植上去的角膜生长很好，并保持透明的话，病人就能恢复视力，重见光明。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Original PDF page 47, printed 33; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

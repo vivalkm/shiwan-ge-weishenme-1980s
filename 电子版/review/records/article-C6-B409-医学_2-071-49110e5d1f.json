@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B409-医学_2-071-49110e5d1f",
+  "kind": "article_transcription",
+  "article_id": "医学_2:071",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "49110e5d1f3b01180bd214f6cdf572353348d6f8b142c9ed532c66bdbf635240",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:34:50.405067+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    130,
+    131
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "正常人的体温曲线是：清晨低、黄昏高、睡眠时最低。正常人的体温如果用口腔温度（舌下测定）来代表，通常在35.8～37.4°C之间。",
+      "after": "正常人的体温曲线是：清晨低、黄昏高、睡眠时最低。正常人的体温如果用口腔温度（舌下测定）来代表，通常在35.8～37.4℃之间。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "变化开始是散热减少，产热增加。发高热之前，总先觉得冷，这就是散热减少的结果。由于皮肤小血管收缩，皮肤血液流量减少、不出汗，皮肤温度降低，所以我们就觉得冷。感到冷的同时，常常发抖，那是增加肌肉活动以增加产热和竖毛肌收缩的结果。热量产生多，发散少，过些时候，体内热量积蓄超过平时，体温就升高，一直要等到产热和散热逐渐平衡，体内积蓄热量通过皮肤血管扩张，全身肌肉松弛和大量出汗发散，热度才退而体温恢复正常。如果我们好端端的突然觉得发冷，那就要当心，因为它预告高烧的来临。",
+      "after": "变化的开始是散热减少，产热增加。发高热之前，总先觉得冷，这就是散热减少的结果。由于皮肤小血管收缩，皮肤血液流量减少、不出汗，皮肤温度降低，所以我们就觉得冷。感到冷的同时，常常发抖，那是增加肌肉活动以增加产热和竖毛肌收缩的结果。热量产生多，发散少，过些时候，体内热量积蓄超过平时，体温就升高，一直要等到产热和散热逐渐平衡，体内积蓄的热量通过皮肤血管扩张，全身肌肉松弛和大量出汗发散，热度才退而体温恢复正常。如果我们好端端的突然觉得发冷，那就要当心，因为它预告高烧的来临。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-person-shivering-in-bed",
+      "before": "",
+      "after": "assets/restored/医学_2/071-person-shivering-in-bed.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p116_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Original PDF page 130, printed 116; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Original PDF page 131, printed 117; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

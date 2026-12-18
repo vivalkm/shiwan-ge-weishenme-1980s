@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "C6-B417",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:102",
+    "医学_2:104",
+    "医学_2:101",
+    "医学_2:103"
+  ],
+  "pdf_pages": [
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182
+  ],
+  "input_article_sha256": {
+    "医学_2:102": "3ad7cab946af203cb3c759d3ce146793fb38111dfa7717eae36d8dde39915ed6",
+    "医学_2:104": "c07a698cf9290495a0296df4a0965689f9175cc64be03595323cdc94c7b14e68",
+    "医学_2:101": "d5ea15638fc2f7ffd534fbe06275f0ce9c610564acaa3831906accad7d4be854",
+    "医学_2:103": "ab7b342305ed7a14034530a5274c8072619975be9173891142ee04854540971e"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:36:55.807034+00:00",
+  "updated_at": "2026-12-18T01:36:55.807041+00:00",
+  "finished_at": "2026-12-18T01:36:55.807043+00:00",
+  "completed": [
+    "医学_2:102",
+    "医学_2:104"
+  ],
+  "remaining": [
+    "医学_2:101",
+    "医学_2:103"
+  ],
+  "findings": [
+    "F162",
+    "F163"
+  ],
+  "unresolved": [
+    "医学_2:101: Actionable historic orthopox exposure procedure; archive unchanged.",
+    "医学_2:103: Unsafe historical home chemistry demonstration; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:102": "article-C6-B417-医学_2-102-97b0433709",
+    "医学_2:104": "article-C6-B417-医学_2-104-41e3475705"
+  },
+  "record_ids": [
+    "mapping-C6-B417",
+    "mapping-C6-B417-179-folio",
+    "mapping-C6-B417-181-folio",
+    "article-C6-B417-医学_2-102-97b0433709",
+    "article-C6-B417-医学_2-104-41e3475705"
+  ],
+  "reviewed_pdf_pages": [
+    178,
+    179,
+    181,
+    182
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:102": "0ae97290fb1da0f3627e6b957feb2f56d4ab580730ddf9fdb2d39e483b944b1a",
+    "医学_2:104": "10239cb5020993f6f4c0a0e0a44c97f73774cfaab482a5b607453f4a652951ac",
+    "医学_2:101": "d5ea15638fc2f7ffd534fbe06275f0ce9c610564acaa3831906accad7d4be854",
+    "医学_2:103": "ab7b342305ed7a14034530a5274c8072619975be9173891142ee04854540971e"
+  },
+  "next_action": "Continue C6-B418 at Medicine II 105 on PDF 183.",
+  "changed_files": [
+    "assets/restored/医学_2/102-medicine-and-germs-allegorical-cartoon.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B417-179-folio-only.png",
+    "review/evidence/pilot/C6-B417-181-folio-only.png",
+    "review/evidence/pilot/C6-B417-footers.png",
+    "review/findings/F162.json",
+    "review/findings/F163.json",
+    "review/history/coverage/医学_2-937037c2b34c6b1577b9c36bb0074ed538506d416bd35fd1e5426568b6a3dfda.json",
+    "review/records/article-C6-B417-医学_2-102-97b0433709.json",
+    "review/records/article-C6-B417-医学_2-104-41e3475705.json",
+    "review/records/mapping-C6-B417-179-folio.json",
+    "review/records/mapping-C6-B417-181-folio.json",
+    "review/records/mapping-C6-B417.json",
+    "review/whole-pages/医学_2-0178.json",
+    "review/whole-pages/医学_2-0179.json",
+    "review/whole-pages/医学_2-0181.json",
+    "review/whole-pages/医学_2-0182.json",
+    "source/articles/医学_2/102.json",
+    "source/articles/医学_2/104.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

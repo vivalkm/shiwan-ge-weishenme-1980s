@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B398-医学_2-028-6d9f8203f2",
+  "kind": "article_transcription",
+  "article_id": "医学_2:028",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6d9f8203f2cfd2bdfab6c34824d0064598d0834e808a27127e65721fefd7da9f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:31:15.303384+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    55
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "42",
+      "after": "41",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "鼻炎，就是鼻子里的粘膜发炎。嗅神经是分布在鼻腔上部的粘膜里，当粘膜发炎的时候，嗅神经就要受到一定影响。",
+      "after": "鼻炎，就是鼻子里的粘膜发炎。嗅神经是分布在鼻腔上部的粘膜里，当粘膜发炎的时候，嗅神经就要受到一定的影响。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "其次，患鼻炎的人有一个很主要的症状，那就是由于粘膜的肿胀而产生的鼻塞。鼻塞就是鼻子不通气，空气既然不能进去，那么空气中的气味，当然也就不能进到鼻子里去，因而不能被闻到。而且，由于鼻腔呈一个上窄下宽的锥体形，鼻粘膜较轻度肿胀时，鼻腔上部就已经闭塞了。前面已经提到，嗅神经是分布在鼻腔上部的粘膜里，鼻腔上部闭塞时，空气就无法与嗅神经末梢接触。所以，即使鼻子只有部分阻塞时，也会有嗅觉减退或嗅觉丧失可能。",
+      "after": "其次，患鼻炎的人有一个很主要的症状，那就是由于粘膜的肿胀而产生的鼻塞。鼻塞就是鼻子不通气，空气既然不能进去，那么空气中的气味，当然也就不能进到鼻子里去，因而不能被闻到。而且，由于鼻腔呈一个上窄下宽的锥体形，鼻粘膜较轻度的肿胀时，鼻腔上部就已经闭塞了。前面已经提到，嗅神经是分布在鼻腔上部的粘膜里，鼻腔上部闭塞时，空气就无法与嗅神经末梢接触。所以，即使鼻子只有部分阻塞时，也会有嗅觉减退或嗅觉丧失的可能。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Original PDF page 55, printed 41; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B407",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:061",
+    "医学_2:063",
+    "医学_2:064",
+    "医学_2:062"
+  ],
+  "pdf_pages": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "input_article_sha256": {
+    "医学_2:061": "348417950dcc4b2411c801d350c9fc1c9c3dd660741bd69f4aeb75cfc6e05b0c",
+    "医学_2:063": "e3ef77c83f8ecdc311808df7650cc3445bb13df3a3d42fbcead866446c812235",
+    "医学_2:064": "8579fcc6efad3a2f0c38a2b0ea7979b2bb51bdda933977d02dbf16574d63bd2f",
+    "医学_2:062": "5c826fcc472e139da4a2e9370d6d1ba372ae4575bfbb9e93dc55419ab615296c"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:34:22.737565+00:00",
+  "updated_at": "2026-12-18T01:34:22.737578+00:00",
+  "finished_at": "2026-12-18T01:34:22.737580+00:00",
+  "completed": [
+    "医学_2:061",
+    "医学_2:063",
+    "医学_2:064"
+  ],
+  "remaining": [
+    "医学_2:062"
+  ],
+  "findings": [
+    "F148"
+  ],
+  "unresolved": [
+    "医学_2:062: Obsolete hazardous historical scalp treatments; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:061": "article-C6-B407-医学_2-061-1f616e7d15",
+    "医学_2:063": "article-C6-B407-医学_2-063-bfbe5d3769",
+    "医学_2:064": "article-C6-B407-医学_2-064-92c2918f7f"
+  },
+  "record_ids": [
+    "mapping-C6-B407",
+    "mapping-C6-B407-113-folio",
+    "mapping-C6-B407-116-folio",
+    "article-C6-B407-医学_2-061-1f616e7d15",
+    "article-C6-B407-医学_2-063-bfbe5d3769",
+    "article-C6-B407-医学_2-064-92c2918f7f"
+  ],
+  "reviewed_pdf_pages": [
+    112,
+    113,
+    116,
+    117,
+    118,
+    119
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:061": "11cc59db301446606110a408e3d744db7072ed8b2bf51097971005d2f59165e8",
+    "医学_2:063": "e47805b07fd7a2d700e9b0d8e656c666a0bb07905a7d1238d850d99fb6b8ebc2",
+    "医学_2:064": "5cd6e9514cdd3a56d8db2f588095bec4bd737ef52ff9c7f8024814fe9b8d0eec",
+    "医学_2:062": "5c826fcc472e139da4a2e9370d6d1ba372ae4575bfbb9e93dc55419ab615296c"
+  },
+  "next_action": "Continue C6-B408 at Medicine II 065 on PDF 119.",
+  "changed_files": [
+    "assets/restored/医学_2/061-fig01-pdf0112.png",
+    "assets/restored/医学_2/064-fig01-pdf0118.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B407-113-folio-only.png",
+    "review/evidence/pilot/C6-B407-116-folio-only.png",
+    "review/evidence/pilot/C6-B407-footers.png",
+    "review/findings/F148.json",
+    "review/records/article-C6-B407-医学_2-061-1f616e7d15.json",
+    "review/records/article-C6-B407-医学_2-063-bfbe5d3769.json",
+    "review/records/article-C6-B407-医学_2-064-92c2918f7f.json",
+    "review/records/mapping-C6-B407-113-folio.json",
+    "review/records/mapping-C6-B407-116-folio.json",
+    "review/records/mapping-C6-B407.json",
+    "review/whole-pages/医学_2-0112.json",
+    "review/whole-pages/医学_2-0113.json",
+    "review/whole-pages/医学_2-0116.json",
+    "review/whole-pages/医学_2-0117.json",
+    "review/whole-pages/医学_2-0118.json",
+    "review/whole-pages/医学_2-0119.json",
+    "source/articles/医学_2/061.json",
+    "source/articles/医学_2/063.json",
+    "source/articles/医学_2/064.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

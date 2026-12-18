@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "C6-B421",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:117",
+    "医学_2:118",
+    "医学_2:119",
+    "医学_2:120"
+  ],
+  "pdf_pages": [
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223
+  ],
+  "input_article_sha256": {
+    "医学_2:117": "2952b8aba542e99a18e8d3c319dc8726a19b08bc6f2d839d857a3b6e7198e9ef",
+    "医学_2:118": "45cbee74976fe34936934dcf43f0aef49ba51f974666f64987d27df94291664d",
+    "医学_2:119": "63340116f54ea738605630d0e60760e67ee77c2c1437b1aad2a875b66d70f81f",
+    "医学_2:120": "a59a41d20493a5d6eb09913674bfb7af9b20748a21a102edd22c08ee0bd3c4ea"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:37:51.815849+00:00",
+  "updated_at": "2026-12-18T01:37:51.815856+00:00",
+  "finished_at": "2026-12-18T01:37:51.815858+00:00",
+  "completed": [
+    "医学_2:117"
+  ],
+  "remaining": [
+    "医学_2:118",
+    "医学_2:119",
+    "医学_2:120"
+  ],
+  "findings": [
+    "F171",
+    "F172",
+    "F173"
+  ],
+  "unresolved": [
+    "医学_2:118: Actionable historical surgical procedures; archive unchanged.",
+    "医学_2:119: Actionable harmful historic animal experiment; archive unchanged.",
+    "医学_2:120: Merged archive includes separate historical burn-treatment articles. Original unchanged and unsealed; distinct original headings documented without reconstructing procedures."
+  ],
+  "sealed_articles": {
+    "医学_2:117": "article-C6-B421-医学_2-117-0eacdc8af1"
+  },
+  "record_ids": [
+    "mapping-C6-B421",
+    "mapping-C6-B421-213-folio",
+    "article-C6-B421-医学_2-117-0eacdc8af1"
+  ],
+  "reviewed_pdf_pages": [
+    211,
+    212,
+    213
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:117": "37943a921072dfda1d3e29fb01b27626f28d49525457ed02b6798a043d310def",
+    "医学_2:118": "45cbee74976fe34936934dcf43f0aef49ba51f974666f64987d27df94291664d",
+    "医学_2:119": "63340116f54ea738605630d0e60760e67ee77c2c1437b1aad2a875b66d70f81f",
+    "医学_2:120": "a59a41d20493a5d6eb09913674bfb7af9b20748a21a102edd22c08ee0bd3c4ea"
+  },
+  "next_action": "Continue C6-B422 at Medicine II 001 on PDF 15.",
+  "changed_files": [
+    "assets/restored/医学_2/117-bone-layers-and-injured-leg-resting-in-support.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B421-213-folio-only.png",
+    "review/evidence/pilot/C6-B421-footers.png",
+    "review/findings/F171.json",
+    "review/findings/F172.json",
+    "review/findings/F173.json",
+    "review/records/article-C6-B421-医学_2-117-0eacdc8af1.json",
+    "review/records/mapping-C6-B421-213-folio.json",
+    "review/records/mapping-C6-B421.json",
+    "review/whole-pages/医学_2-0212.json",
+    "review/whole-pages/医学_2-0213.json",
+    "source/articles/医学_2/117.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

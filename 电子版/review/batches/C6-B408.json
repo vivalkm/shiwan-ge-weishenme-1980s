@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "C6-B408",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:065",
+    "医学_2:066",
+    "医学_2:068",
+    "医学_2:067"
+  ],
+  "pdf_pages": [
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "input_article_sha256": {
+    "医学_2:065": "ec914b2889c364148664b0eb80e9deaa0057388011d030bcf2ae753bc0de557e",
+    "医学_2:066": "2c5761f088a04c9f2a4b4afceab58330d48a699be125a7f24b53cda745c93942",
+    "医学_2:068": "ce371cef2f1e3161b0e9822cb121330b0438b7f07d79f42055230d29b3ddb516",
+    "医学_2:067": "bf28b63047662e8e047caf47fe7f32d1e7d66957552b0ef77bc1a8fcc67cc15f"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:34:39.558915+00:00",
+  "updated_at": "2026-12-18T01:34:39.558925+00:00",
+  "finished_at": "2026-12-18T01:34:39.558927+00:00",
+  "completed": [
+    "医学_2:065",
+    "医学_2:066",
+    "医学_2:068"
+  ],
+  "remaining": [
+    "医学_2:067"
+  ],
+  "findings": [
+    "F149"
+  ],
+  "unresolved": [
+    "医学_2:067: Unsafe historical decontamination or treatment advice; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:065": "article-C6-B408-医学_2-065-d9bb4f47a7",
+    "医学_2:066": "article-C6-B408-医学_2-066-7ccd60b635",
+    "医学_2:068": "article-C6-B408-医学_2-068-defdc4841d"
+  },
+  "record_ids": [
+    "mapping-C6-B408",
+    "mapping-C6-B408-123-folio",
+    "mapping-C6-B408-126-folio",
+    "article-C6-B408-医学_2-065-d9bb4f47a7",
+    "article-C6-B408-医学_2-066-7ccd60b635",
+    "article-C6-B408-医学_2-068-defdc4841d"
+  ],
+  "reviewed_pdf_pages": [
+    119,
+    120,
+    121,
+    122,
+    123,
+    126,
+    127
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:065": "2c28e8b01a273cf32d1da1ba6961286952b3f98c6ddf212c34d0619f61b8825a",
+    "医学_2:066": "3f44c91dd1006640259599f860edeff061126e6e23e7f88e5429dac03654da4c",
+    "医学_2:068": "211ab0c17a8514455d2a95c5660f0337fb06a6d5bbc93c977164d62cfd340f05",
+    "医学_2:067": "bf28b63047662e8e047caf47fe7f32d1e7d66957552b0ef77bc1a8fcc67cc15f"
+  },
+  "next_action": "Continue C6-B409 at Medicine II 069 on PDF 128.",
+  "changed_files": [
+    "assets/restored/医学_2/066-historical-stool-microscopy-illustration.png",
+    "assets/restored/医学_2/066-intestinal-parasite-morphology-left.png",
+    "assets/restored/医学_2/066-intestinal-parasite-morphology-right.png",
+    "assets/restored/医学_2/068-respiratory-bacteria-morphology-illustrations.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B408-123-folio-only.png",
+    "review/evidence/pilot/C6-B408-126-folio-only.png",
+    "review/evidence/pilot/C6-B408-footers.png",
+    "review/findings/F149.json",
+    "review/history/coverage/医学_2-dba0bdd79b9b211f5db4116c9fd88ccddbce8872bbd86d284d0143ebde7209f0.json",
+    "review/records/article-C6-B408-医学_2-065-d9bb4f47a7.json",
+    "review/records/article-C6-B408-医学_2-066-7ccd60b635.json",
+    "review/records/article-C6-B408-医学_2-068-defdc4841d.json",
+    "review/records/mapping-C6-B408-123-folio.json",
+    "review/records/mapping-C6-B408-126-folio.json",
+    "review/records/mapping-C6-B408.json",
+    "review/whole-pages/医学_2-0120.json",
+    "review/whole-pages/医学_2-0121.json",
+    "review/whole-pages/医学_2-0122.json",
+    "review/whole-pages/医学_2-0123.json",
+    "review/whole-pages/医学_2-0126.json",
+    "review/whole-pages/医学_2-0127.json",
+    "source/articles/医学_2/065.json",
+    "source/articles/医学_2/066.json",
+    "source/articles/医学_2/068.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

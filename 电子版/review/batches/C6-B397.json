@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "C6-B397",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:022",
+    "医学_2:024",
+    "医学_2:021",
+    "医学_2:023"
+  ],
+  "pdf_pages": [
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "input_article_sha256": {
+    "医学_2:022": "51ffa2ad1acbd0eae88f23f3e43b814717a10df7a565c46596e1854ab690b753",
+    "医学_2:024": "d562e00e81201a73bb03b5c50237f833058157ac69ebf493936eb8c65e2c2f2e",
+    "医学_2:021": "5ea9a39def6d51612d269d07bc7a8c872bed3c7d2b6356136ef8f29fef04500a",
+    "医学_2:023": "d4f9ec6b79011519531e9efc903c24e80b0b857882ad11923341d12c6667769e"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:31:07.213921+00:00",
+  "updated_at": "2026-12-18T01:31:07.213930+00:00",
+  "finished_at": "2026-12-18T01:31:07.213932+00:00",
+  "completed": [
+    "医学_2:022",
+    "医学_2:024"
+  ],
+  "remaining": [
+    "医学_2:021",
+    "医学_2:023"
+  ],
+  "findings": [
+    "F132",
+    "F133"
+  ],
+  "unresolved": [
+    "医学_2:021: Unsafe historical medication direction after eye injury; archive unchanged.",
+    "医学_2:023: Unsafe historical ear-canal handling procedure; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:022": "article-C6-B397-医学_2-022-45c9659cbc",
+    "医学_2:024": "article-C6-B397-医学_2-024-e27e0cba6f"
+  },
+  "record_ids": [
+    "mapping-C6-B397",
+    "mapping-C6-B397-47-folio",
+    "mapping-C6-B397-49-folio",
+    "article-C6-B397-医学_2-022-45c9659cbc",
+    "article-C6-B397-医学_2-024-e27e0cba6f"
+  ],
+  "reviewed_pdf_pages": [
+    47,
+    49,
+    50
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:022": "2235dc6e8c49c60ad30293a0c6fc7889230b0593bb7158b0ed59722d93ef3360",
+    "医学_2:024": "63ae75a6305ca39022c92b89d59752e50979cd6f5a2799c793a5678d0d37b6ac",
+    "医学_2:021": "5ea9a39def6d51612d269d07bc7a8c872bed3c7d2b6356136ef8f29fef04500a",
+    "医学_2:023": "d4f9ec6b79011519531e9efc903c24e80b0b857882ad11923341d12c6667769e"
+  },
+  "next_action": "Continue C6-B398 at Medicine II 025 on PDF 50.",
+  "changed_files": [
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B397-47-folio-only.png",
+    "review/evidence/pilot/C6-B397-49-folio-only.png",
+    "review/evidence/pilot/C6-B397-footers.png",
+    "review/findings/F132.json",
+    "review/findings/F133.json",
+    "review/history/coverage/医学_2-b43b584de6493eb65a554978f594a5925f017a37285fc86280b27d5debc0548e.json",
+    "review/records/article-C6-B397-医学_2-022-45c9659cbc.json",
+    "review/records/article-C6-B397-医学_2-024-e27e0cba6f.json",
+    "review/records/mapping-C6-B397-47-folio.json",
+    "review/records/mapping-C6-B397-49-folio.json",
+    "review/records/mapping-C6-B397.json",
+    "review/whole-pages/医学_2-0047.json",
+    "review/whole-pages/医学_2-0049.json",
+    "review/whole-pages/医学_2-0050.json",
+    "source/articles/医学_2/022.json",
+    "source/articles/医学_2/024.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

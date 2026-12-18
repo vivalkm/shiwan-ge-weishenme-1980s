@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B404-医学_2-051-5a34d36356",
+  "kind": "article_transcription",
+  "article_id": "医学_2:051",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "5a34d36356b827eb4fe4dd5c11617dfa5ba17396b3b698d98afbeba372e28cfb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:32:48.768086+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    95,
+    96
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "李长恒",
+      "after": "秦立模",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "漆是一种树汁，是我国的一种特产，用途很广，几乎每个家庭都有用漆涂过的用具，如每天用桌子、椅子和马桶等都是用漆涂过。由此可见，漆和我们日常生活有着密切的关系。",
+      "after": "漆是一种树汁，是我国的一种特产，用途很广，几乎每个家庭都有用漆涂过的用具，如每天用的桌子、椅子和马桶等都是用漆涂过的。由此可见，漆和我们日常生活有着密切的关系。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "但是，也有少数人沾上了油漆，或清嗅到它的气味，甚至走路经过漆店门口，皮肤就会红肿起来，有时还会起皱、出水；如果在脸部，眼睛不能张开既胀又痒，这种情况俗称“漆风”。",
+      "after": "但是，也有少数人沾上了油漆，或者嗅到它的气味，甚至走路经过漆店门口，皮肤就会红肿起来，有时还会起皱、出水；如果在脸部，眼睛不能张开，既胀又痒，这种情况俗称“漆风”。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "有些人搽用一些药膏如青霉素药膏，三磺软膏，清凉油等，或吃了一些药片，皮肤也会发痒。就是说，这些人对漆对这些药膏或药片不适应，医学上说有过敏现象。有些人吃了鱼虾海鲜，皮肤也要发痒。我们也可以说：这些人对鱼虾海鲜有过敏现象。",
+      "after": "有些人搽用一些药膏如青霉素药膏，三磺软膏，清凉油等，或吃了一些药片，皮肤也会发痒。就是说，这些人对漆、对这些药膏或药片不适应，医学上说有过敏现象。有些人吃了鱼虾海鲜，皮肤也要发痒。我们也可以说：这些人对鱼虾海鲜有过敏现象。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-worker-with-lacquered-vessel",
+      "before": "",
+      "after": "assets/restored/医学_2/051-worker-with-lacquered-vessel.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p081_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF page 95, printed 81; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Original PDF page 96, printed 82; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

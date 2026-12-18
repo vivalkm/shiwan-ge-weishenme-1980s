@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "C6-B415",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:094",
+    "医学_2:096",
+    "医学_2:093",
+    "医学_2:095"
+  ],
+  "pdf_pages": [
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+  ],
+  "input_article_sha256": {
+    "医学_2:094": "2842d6d4911e4f4d3c1bf966ac3e8024dc20e82845f4b18427172dbaf245c479",
+    "医学_2:096": "961ab9c07786e1ae4d489238755a80e6419c0cd1444c504926bb7b3069cb0389",
+    "医学_2:093": "16eabbd24e95325e1bc936c916f268b7ff5b3426703eebe8130e8a1c03ebefa6",
+    "医学_2:095": "fc2d380ad1b8e79c6554a003eaa97f215aca429c765b32beb5c67affaf965b70"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:36:33.632740+00:00",
+  "updated_at": "2026-12-18T01:36:33.632749+00:00",
+  "finished_at": "2026-12-18T01:36:33.632751+00:00",
+  "completed": [
+    "医学_2:094",
+    "医学_2:096"
+  ],
+  "remaining": [
+    "医学_2:093",
+    "医学_2:095"
+  ],
+  "findings": [
+    "F156",
+    "F157"
+  ],
+  "unresolved": [
+    "医学_2:093: Unsafe historical preparation and treatment instructions; archive unchanged.",
+    "医学_2:095: Prescriptive historical kidney-disease regimen; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:094": "article-C6-B415-医学_2-094-1967b6321f",
+    "医学_2:096": "article-C6-B415-医学_2-096-e216f03acf"
+  },
+  "record_ids": [
+    "mapping-C6-B415",
+    "mapping-C6-B415-169-folio",
+    "mapping-C6-B415-170-folio",
+    "article-C6-B415-医学_2-094-1967b6321f",
+    "article-C6-B415-医学_2-096-e216f03acf"
+  ],
+  "reviewed_pdf_pages": [
+    165,
+    166,
+    169,
+    170
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:094": "058954a396f760e2f188cf3e0d5bdf4b5630d86917edeee39680a320796e0f32",
+    "医学_2:096": "04184d0d4f5b5bedf7ce21210e866f8f82900c11f79e7ac25b96f50f799132bf",
+    "医学_2:093": "16eabbd24e95325e1bc936c916f268b7ff5b3426703eebe8130e8a1c03ebefa6",
+    "医学_2:095": "fc2d380ad1b8e79c6554a003eaa97f215aca429c765b32beb5c67affaf965b70"
+  },
+  "next_action": "Continue C6-B416 at Medicine II 097 on PDF 170.",
+  "changed_files": [
+    "assets/restored/医学_2/096-lower-limb-edema-cartoon.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B415-169-folio-only.png",
+    "review/evidence/pilot/C6-B415-170-folio-only.png",
+    "review/evidence/pilot/C6-B415-footers.png",
+    "review/findings/F156.json",
+    "review/findings/F157.json",
+    "review/history/coverage/医学_2-e1a66df3755ae65bc22394130c69747aaa617cb8b0f4681046fde3d1aa7a5b06.json",
+    "review/records/article-C6-B415-医学_2-094-1967b6321f.json",
+    "review/records/article-C6-B415-医学_2-096-e216f03acf.json",
+    "review/records/mapping-C6-B415-169-folio.json",
+    "review/records/mapping-C6-B415-170-folio.json",
+    "review/records/mapping-C6-B415.json",
+    "review/whole-pages/医学_2-0165.json",
+    "review/whole-pages/医学_2-0166.json",
+    "review/whole-pages/医学_2-0169.json",
+    "review/whole-pages/医学_2-0170.json",
+    "source/articles/医学_2/094.json",
+    "source/articles/医学_2/096.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

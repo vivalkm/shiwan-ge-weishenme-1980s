@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "C6-B394",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:011",
+    "医学_2:009",
+    "医学_2:010",
+    "医学_2:012"
+  ],
+  "pdf_pages": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "input_article_sha256": {
+    "医学_2:011": "1376fab6a15159e5bfcaea884d42fc77516062aa26157ff5f0c22e3bf40b5c5e",
+    "医学_2:009": "c35b97bdb0143e7a39c9f6a5fc403562aaf9412ad89147b797dc78368fbe3505",
+    "医学_2:010": "7309d6fb3f1d75741291cd1c11aa7a4de7f16bc77c1c8c66fe67b5ad325b46f0",
+    "医学_2:012": "1d8370337ea1ce7be2e9eddd382324c3474c72321503ab078cd455d377de937f"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:30:23.688816+00:00",
+  "updated_at": "2026-12-18T01:30:23.688831+00:00",
+  "finished_at": "2026-12-18T01:30:23.688834+00:00",
+  "completed": [
+    "医学_2:011"
+  ],
+  "remaining": [
+    "医学_2:009",
+    "医学_2:010",
+    "医学_2:012"
+  ],
+  "findings": [
+    "F126",
+    "F127",
+    "F128"
+  ],
+  "unresolved": [
+    "医学_2:009: Unsafe historical pediatric eye treatment advice; original archive unchanged.",
+    "医学_2:010: Unsafe historical self-medication advice for eye symptoms; original archive unchanged.",
+    "医学_2:012: Obsolete self-medication advice; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:011": "article-C6-B394-医学_2-011-846fad9007"
+  },
+  "record_ids": [
+    "mapping-C6-B394",
+    "mapping-C6-B394-32-folio",
+    "article-C6-B394-医学_2-011-846fad9007"
+  ],
+  "reviewed_pdf_pages": [
+    32,
+    33
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:011": "c60ae7477650cfeb6a99a5315448f2eb945c6356b9c4529a467dcca42bc8456f",
+    "医学_2:009": "c35b97bdb0143e7a39c9f6a5fc403562aaf9412ad89147b797dc78368fbe3505",
+    "医学_2:010": "7309d6fb3f1d75741291cd1c11aa7a4de7f16bc77c1c8c66fe67b5ad325b46f0",
+    "医学_2:012": "1d8370337ea1ce7be2e9eddd382324c3474c72321503ab078cd455d377de937f"
+  },
+  "next_action": "Continue C6-B395 at Medicine II 013 on PDF 35.",
+  "changed_files": [
+    "assets/restored/医学_2/011-inward-turning-eyelashes.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B394-32-folio-only.png",
+    "review/evidence/pilot/C6-B394-footers.png",
+    "review/findings/F126.json",
+    "review/findings/F127.json",
+    "review/findings/F128.json",
+    "review/history/coverage/医学_2-98f42e2f3ae5143526fee58cb52a7f5d6f1d8a4d9e54067ab82dbc7ddcadad26.json",
+    "review/records/article-C6-B394-医学_2-011-846fad9007.json",
+    "review/records/mapping-C6-B394-32-folio.json",
+    "review/records/mapping-C6-B394.json",
+    "review/whole-pages/医学_2-0032.json",
+    "review/whole-pages/医学_2-0033.json",
+    "source/articles/医学_2/011.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

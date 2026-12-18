@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B400-医学_2-036-113e61ecb2",
+  "kind": "article_transcription",
+  "article_id": "医学_2:036",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "113e61ecb22734065b1ae7f44fe418def6fbe968f70e7c2613a82a511f5a0623",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:31:51.076806+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "有些人在起床以后，往往会感到嘴里发腻、发臭，这是什么道理呢？原来前一天吃了不少东西，有甜、咸的、酸的、辣，在牙缝里和牙面上存留不少食物碎屑。口腔里的细菌可以使食物碎屑腐败、发酵，这样，当你一觉睡醒，嘴里就发腻、发臭了。不仅如此，当你睡着时候，口腔活动几乎停止了，唾液的分泌也减少了，口腔失去了自洁作用，细菌也乘机繁殖。久而久之，即可发生蛀牙、牙龈炎。这样一说，为什么晚上也要刷牙，就不难理解了。",
+      "after": "有些人在起床以后，往往会感到嘴里发腻、发臭，这是什么道理呢？原来，前一天吃了不少东西，有甜的、咸的、酸的、辣的，在牙缝里和牙面上存留不少食物碎屑。口腔里的细菌可以使食物碎屑腐败、发酵，这样，当你一觉睡醒，嘴里就发腻、发臭了。不仅如此，当你睡着的时候，口腔活动几乎停止了，唾液的分泌也减少了，口腔失去了自洁作用，细菌也乘机繁殖。久而久之，即可发生蛀牙、牙龈炎。这样一说，为什么晚上也要刷牙，就不难理解了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "正确的刷牙方法是顺着牙缝上下刷，刷上牙时从上往下刷，刷下牙时从下往上刷，里外都要仔细刷干净。另有一种刷牙法，叫短横刷法，与上面说的一般横刷法有所不同。一般横刷法牙刷毛在牙面上刷的动幅度较大（约几厘米）而短横刷法则幅度很小（约3毫米以内）。刷牙时好象颤动一般，不仅能刷净牙面，而且又不损伤牙齿和牙龈。使用牙刷以牙刷头小、牙刷毛稍软且有韧性为最佳。（赵明森）",
+      "after": "正确的刷牙方法是顺着牙缝上下刷，刷上牙时从上往下刷，刷下牙时从下往上刷，里外都要仔细刷干净。另有一种刷牙法，叫短横刷法，与上面说的一般横刷法有所不同。一般横刷法牙刷毛在牙面上刷的动幅度较大（约几厘米），而短横刷法则幅度很小（约3毫米以内）。刷牙时好象颤动一般，不仅能刷净牙面，而且又不损伤牙齿和牙龈。使用的牙刷以牙刷头小、牙刷毛稍软且有韧性为最佳。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-manual-toothbrushes",
+      "before": "",
+      "after": "assets/restored/医学_2/036-manual-toothbrushes.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-toothbrush-motion-panels",
+      "before": "",
+      "after": "assets/restored/医学_2/036-toothbrush-motion-panels.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p057_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Original PDF page 71, printed 57; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Original PDF page 72, printed 58; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

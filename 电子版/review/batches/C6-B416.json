@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "C6-B416",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:097",
+    "医学_2:098",
+    "医学_2:099",
+    "医学_2:100"
+  ],
+  "pdf_pages": [
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176
+  ],
+  "input_article_sha256": {
+    "医学_2:097": "aa5b071c037fe57028e7dab09dfc5e41f1ccf0c9794d069e3520e2546fa50314",
+    "医学_2:098": "df91f84f9c30f446e60cfc3fe04471dba1997623e1ecd6f4419bcbdc4dc4fbf8",
+    "医学_2:099": "6b33bb338727092cd9034ea22adef3b0b95d30bca9a188f0969afd08692a64b0",
+    "医学_2:100": "83c1f9ab1a66b931c497256a29f1c0afc68c4ab7563499c5a4f3dc78c8e86f5d"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:36:41.814726+00:00",
+  "updated_at": "2026-12-18T01:36:41.814733+00:00",
+  "finished_at": "2026-12-18T01:36:41.814735+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:097",
+    "医学_2:098",
+    "医学_2:099",
+    "医学_2:100"
+  ],
+  "findings": [
+    "F158",
+    "F159",
+    "F160",
+    "F161"
+  ],
+  "unresolved": [
+    "医学_2:097: Hazardous historical injection handling advice; archive unchanged.",
+    "医学_2:098: Obsolete acute-treatment and diagnostic regimen; archive unchanged.",
+    "医学_2:099: Actionable historic pathogen experiment; archive unchanged.",
+    "医学_2:100: Obsolete live-vaccine administration schedule; archive unchanged."
+  ],
+  "sealed_articles": {},
+  "record_ids": [],
+  "reviewed_pdf_pages": [],
+  "checkpoint_article_sha256": {
+    "医学_2:097": "aa5b071c037fe57028e7dab09dfc5e41f1ccf0c9794d069e3520e2546fa50314",
+    "医学_2:098": "df91f84f9c30f446e60cfc3fe04471dba1997623e1ecd6f4419bcbdc4dc4fbf8",
+    "医学_2:099": "6b33bb338727092cd9034ea22adef3b0b95d30bca9a188f0969afd08692a64b0",
+    "医学_2:100": "83c1f9ab1a66b931c497256a29f1c0afc68c4ab7563499c5a4f3dc78c8e86f5d"
+  },
+  "next_action": "Continue C6-B417 at Medicine II 101 on PDF 176.",
+  "changed_files": [
+    "review/coverage/医学_2.json",
+    "review/findings/F158.json",
+    "review/findings/F159.json",
+    "review/findings/F160.json",
+    "review/findings/F161.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

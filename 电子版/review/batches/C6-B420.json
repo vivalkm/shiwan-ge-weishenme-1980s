@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "C6-B420",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:114",
+    "医学_2:115",
+    "医学_2:116",
+    "医学_2:124",
+    "医学_2:125",
+    "医学_2:113"
+  ],
+  "pdf_pages": [
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211
+  ],
+  "input_article_sha256": {
+    "医学_2:114": "a126f2927d8f5154d5bef798237dcca6b1315d83dc711d3903552b04aef1e91f",
+    "医学_2:115": "5039e196b85ff8ab588bc3fd532dd531155ba3f54596f75e43c25532b8c277f5",
+    "医学_2:116": "775fcfb8380ac23cb20b990c9ac3ec9ba52590d513a6811640a3c061b0486152",
+    "医学_2:113": "939411991e4448b4b005134d93240100257585fdc36949377c91140eebe23bde",
+    "医学_2:124": "6f2694782cd0e30c128c179e7451d6ed47613eb64e3b8e1ea1928dac4a2e5c07",
+    "医学_2:125": "5ecfc9a22ccaeea9f0367aae3f17e1edf389f39dddc672a3ee2c4e77564f834c"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:37:40.731432+00:00",
+  "updated_at": "2026-12-18T01:37:40.731443+00:00",
+  "finished_at": "2026-12-18T01:37:40.731445+00:00",
+  "completed": [
+    "医学_2:114",
+    "医学_2:115",
+    "医学_2:116",
+    "医学_2:124",
+    "医学_2:125"
+  ],
+  "remaining": [
+    "医学_2:113"
+  ],
+  "findings": [
+    "F170"
+  ],
+  "unresolved": [
+    "医学_2:113: Unsafe historical treatment claims for a time-sensitive condition; archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:114": "article-C6-B420-医学_2-114-d8e8338087",
+    "医学_2:115": "article-C6-B420-医学_2-115-128a2f2fa0",
+    "医学_2:116": "article-C6-B420-医学_2-116-d9a9b8d476",
+    "医学_2:124": "article-C6-B420-医学_2-124-fc5dbb58ac",
+    "医学_2:125": "article-C6-B420-医学_2-125-023d88a891"
+  },
+  "record_ids": [
+    "mapping-C6-B420",
+    "mapping-C6-B420-203-folio",
+    "article-C6-B420-医学_2-114-d8e8338087",
+    "article-C6-B420-医学_2-115-128a2f2fa0",
+    "article-C6-B420-医学_2-116-d9a9b8d476",
+    "article-C6-B420-医学_2-124-fc5dbb58ac",
+    "article-C6-B420-医学_2-125-023d88a891"
+  ],
+  "reviewed_pdf_pages": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:114": "778da4c89110544fbf1f86ac6791d7e397be31f353d3c9ef71c2d5559c2bce2a",
+    "医学_2:115": "84df4f1269c905a2aab3d52862af42af20703f671f8402f2a6a19baa05c872a9",
+    "医学_2:116": "c82aa6fe9389d7a752403d7292a93ee18f3cfc729b2793acf1f976cf2dba0058",
+    "医学_2:124": "1a3acde244561811bb902e42be607fcf483acad40e26e7882cd4da5d8e01ec70",
+    "医学_2:125": "9759d32ac47cdf299c55329ded74b9683324e96f56d8951cce09a905e4039e96",
+    "医学_2:113": "939411991e4448b4b005134d93240100257585fdc36949377c91140eebe23bde"
+  },
+  "next_action": "Continue C6-B421 at Medicine II 117 on PDF 211.",
+  "changed_files": [
+    "assets/restored/医学_2/114-historical-diet-illustration-drink-smoking.png",
+    "assets/restored/医学_2/114-historical-diet-illustration-vegetables-fruit.png",
+    "assets/restored/医学_2/115-illustrated-neck-discomfort-in-bed.png",
+    "assets/restored/医学_2/115-neck-muscle-anatomy.png",
+    "assets/restored/医学_2/124-flat-and-normal-footprints.png",
+    "assets/restored/医学_2/125-historical-seated-posture-illustration.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B420-203-folio-only.png",
+    "review/evidence/pilot/C6-B420-footers.png",
+    "review/findings/F170.json",
+    "review/history/coverage/医学_2-e3d66af20cd5e001342a1011ce512a4dbf478c6d533bcd53c6b9571f1219d6ba.json",
+    "review/records/article-C6-B420-医学_2-114-d8e8338087.json",
+    "review/records/article-C6-B420-医学_2-115-128a2f2fa0.json",
+    "review/records/article-C6-B420-医学_2-116-d9a9b8d476.json",
+    "review/records/article-C6-B420-医学_2-124-fc5dbb58ac.json",
+    "review/records/article-C6-B420-医学_2-125-023d88a891.json",
+    "review/records/mapping-C6-B420-203-folio.json",
+    "review/records/mapping-C6-B420.json",
+    "review/whole-pages/医学_2-0203.json",
+    "review/whole-pages/医学_2-0204.json",
+    "review/whole-pages/医学_2-0205.json",
+    "review/whole-pages/医学_2-0206.json",
+    "review/whole-pages/医学_2-0207.json",
+    "review/whole-pages/医学_2-0208.json",
+    "review/whole-pages/医学_2-0209.json",
+    "review/whole-pages/医学_2-0210.json",
+    "review/whole-pages/医学_2-0211.json",
+    "source/articles/医学_2/114.json",
+    "source/articles/医学_2/115.json",
+    "source/articles/医学_2/116.json",
+    "source/articles/医学_2/124.json",
+    "source/articles/医学_2/125.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

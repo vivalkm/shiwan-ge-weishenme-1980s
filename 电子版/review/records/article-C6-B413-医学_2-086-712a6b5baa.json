@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B413-医学_2-086-712a6b5baa",
+  "kind": "article_transcription",
+  "article_id": "医学_2:086",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "712a6b5baa47125c6c7748f1ab02aabd22bad8f9210c32247833d4424bb6ebbd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:35:54.844178+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    152,
+    153,
+    154
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王立德",
+      "after": "陶加泳",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "人体内蛔虫多了，虫体扰动，就可能患蛔虫钻胆这种病。这是一种很痛苦的病，只见病人大汗淋漓，手捧上腹，辗转反侧，大声呼痛，甚至有时因剧烈腹痛而晕厥过去。有时这一阵子发作过后，疼痛渐缓；可是，不久类似剧痛又会重演。这是怎么回事呢？",
+      "after": "人体内蛔虫多了，虫体扰动，就可能患蛔虫钻胆这种病。这是一种很痛苦的病，只见病人大汗淋漓，手捧上腹，辗转反侧，大声呼痛，甚至有时因剧烈腹痛而晕厥过去。有时这一阵子发作过后，疼痛渐缓；可是，不久类似的剧痛又会重演。这是怎么回事呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "因此，千万别小看一条小小的蛔虫，它有时却可以造成非常严重后果。",
+      "after": "因此，千万别小看一条小小的蛔虫，它有时却可以造成非常严重的后果。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-anatomical-bile-duct-and-roundworm",
+      "before": "",
+      "after": "assets/restored/医学_2/086-anatomical-bile-duct-and-roundworm.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p139_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Original PDF page 152, printed 138; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF page 153, printed 139; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Original PDF page 154, printed 140; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

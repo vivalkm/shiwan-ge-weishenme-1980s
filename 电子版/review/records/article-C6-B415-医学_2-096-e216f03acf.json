@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B415-医学_2-096-e216f03acf",
+  "kind": "article_transcription",
+  "article_id": "医学_2:096",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "e216f03acf323d00a2784ec668f4f5e558b0387759c19bdab9f4cf230a9b5976",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:36:30.853495+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    169,
+    170
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘胜泉",
+      "after": "盛丹菁",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "人身体里水，大约占体重十分之七。这么多水分布在哪儿呢？除了细胞里、血液里，余下来都在细胞间的组织液里。组织液和血浆的成分大同小异，但是组织液中的蛋白质很少。",
+      "after": "人身体里的水，大约占体重的十分之七。这么多的水分布在哪儿呢？除了细胞里、血液里，余下来都在细胞间的组织液里。组织液和血浆的成分大同小异，但是组织液中的蛋白质很少。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "人体细胞所需的物质取自组织液，组织液的物质来自血液。细胞所产生的废料、多余水和热，也都排入组织液中，由组织液再转入血液。",
+      "after": "人体细胞所需的物质取自组织液，组织液的物质来自血液。细胞所产生的废料、多余的水和热，也都排入组织液中，由组织液再转入血液。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "血液和组织液的分界线是毛细血管壁。水和电解质可以自由穿过毛细血管壁，因此，组织液来自血液，也可透回血液，两者相互交流。呢？水肿就是全身或局部的组织液蓄积过多的病态。水肿的发生，除了由于血浆中的水分渗出血管，进入组织间积存起来之外，组织液中电解质浓度的增高，特别是钠离子浓度的增高也是个重要因素，因为，钠离子有潴留水分的作用。因此，不论是肾脏病、心脏病或营养不良症，只要患者出现水肿就应当限制食物中的盐。因为，盐就是氯化钠。盐吃多了，钠离子都留在组织液中，增高了组织液的电解质浓度，就会吸引大量水分蓄积于组织间，从而使水肿更加严重。",
+      "after": "血液和组织液的分界线是毛细血管壁。水和电解质可以自由穿过毛细血管壁，因此，组织液来自血液，也可透回血液，两者相互交流。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "患水肿病的人为什么不能多吃盐呢？水肿就是全身或局部的组织液蓄积过多的病态。水肿的发生，除了由于血浆中的水分渗出血管，进入组织间积存起来之外，组织液中电解质浓度的增高，特别是钠离子浓度的增高也是个重要因素，因为，钠离子有潴留水分的作用。因此，不论是肾脏病、心脏病或营养不良症，只要患者出现水肿就应当限制食物中的盐。因为，盐就是氯化钠。盐吃多了，钠离子都留在组织液中，增高了组织液的电解质浓度，就会吸引大量水分蓄积于组织间，从而使水肿更加严重。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-lower-limb-edema-cartoon",
+      "before": "",
+      "after": "assets/restored/医学_2/096-lower-limb-edema-cartoon.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p155_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Original PDF page 169, printed 155; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Original PDF page 170, printed 156; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

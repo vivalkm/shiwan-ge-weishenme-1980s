@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "C6-B398",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:028",
+    "医学_2:025",
+    "医学_2:026",
+    "医学_2:027"
+  ],
+  "pdf_pages": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "input_article_sha256": {
+    "医学_2:028": "8280bdfeff6de80f18ac7cb4e1a212ba53cea13c3ba5b9ad0319f18775b7bb60",
+    "医学_2:025": "27f9a67cf810ea11f34dc9d6efbaf89d2ac8cff255f74920cc9b277f745db206",
+    "医学_2:026": "8d087642edb4861c25f50b4cef6aa467a7199a65e971df97354f4abc08cf94c0",
+    "医学_2:027": "f78ca4a30fd970058bca212d715ea6d4ce4c60348e87f75a542e13766d5a3c02"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:31:18.169131+00:00",
+  "updated_at": "2026-12-18T01:31:18.169140+00:00",
+  "finished_at": "2026-12-18T01:31:18.169142+00:00",
+  "completed": [
+    "医学_2:028"
+  ],
+  "remaining": [
+    "医学_2:025",
+    "医学_2:026",
+    "医学_2:027"
+  ],
+  "findings": [
+    "F134",
+    "F135",
+    "F136"
+  ],
+  "unresolved": [
+    "医学_2:025: Obsolete unsafe ear-discharge procedure; archive unchanged.",
+    "医学_2:026: Unsafe historical assurance about protection from strong sound; archive unchanged.",
+    "医学_2:027: One character of the signed byline is unresolved; body examined but no full seal."
+  ],
+  "sealed_articles": {
+    "医学_2:028": "article-C6-B398-医学_2-028-6d9f8203f2"
+  },
+  "record_ids": [
+    "mapping-C6-B398",
+    "article-C6-B398-医学_2-028-6d9f8203f2"
+  ],
+  "reviewed_pdf_pages": [
+    55
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:028": "76bd8c8c80d972348e1a65a649f0a9df1a4cb9bc493088d1d41e06a579a79f4a",
+    "医学_2:025": "27f9a67cf810ea11f34dc9d6efbaf89d2ac8cff255f74920cc9b277f745db206",
+    "医学_2:026": "8d087642edb4861c25f50b4cef6aa467a7199a65e971df97354f4abc08cf94c0",
+    "医学_2:027": "f78ca4a30fd970058bca212d715ea6d4ce4c60348e87f75a542e13766d5a3c02"
+  },
+  "next_action": "Continue C6-B399 at Medicine II 029 on PDF 56.",
+  "changed_files": [
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B398-footers.png",
+    "review/findings/F134.json",
+    "review/findings/F135.json",
+    "review/findings/F136.json",
+    "review/history/coverage/医学_2-516d252882ef939705d9313f5c6d984e2104190e5747a6439f30f501456c6d71.json",
+    "review/records/article-C6-B398-医学_2-028-6d9f8203f2.json",
+    "review/records/mapping-C6-B398.json",
+    "review/whole-pages/医学_2-0055.json",
+    "source/articles/医学_2/028.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

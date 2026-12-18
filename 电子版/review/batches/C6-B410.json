@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B410",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:073",
+    "医学_2:075",
+    "医学_2:074",
+    "医学_2:076"
+  ],
+  "pdf_pages": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "input_article_sha256": {
+    "医学_2:073": "fc805d99396fba6a746cbe70f5ef8652ed78911398e20db01f4486c66b06ac0e",
+    "医学_2:075": "c2fc9bbd9d8defbc8e289df8dc265841e0850824fa9aa4283f5828225e567844",
+    "医学_2:074": "431cb51774766b1ccd692afaa5e20e3bcd5bae16ef60fa82674c1d81eac57c23",
+    "医学_2:076": "715c93d2261bbfcbc5ceee7dab6ea20d523bcad6acd7ef730c5d941e1276d3f9"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:35:09.811515+00:00",
+  "updated_at": "2026-12-18T01:35:09.811524+00:00",
+  "finished_at": "2026-12-18T01:35:09.811526+00:00",
+  "completed": [
+    "医学_2:073",
+    "医学_2:075"
+  ],
+  "remaining": [
+    "医学_2:074",
+    "医学_2:076"
+  ],
+  "findings": [
+    "F151",
+    "F152"
+  ],
+  "unresolved": [
+    "医学_2:074: Unsafe historical cold exposure instructions; original archive unchanged.",
+    "医学_2:076: Unsafe historical acute heat-illness guidance; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:073": "article-C6-B410-医学_2-073-537a0fc3b8",
+    "医学_2:075": "article-C6-B410-医学_2-075-c40c853c03"
+  },
+  "record_ids": [
+    "mapping-C6-B410",
+    "mapping-C6-B410-134-folio",
+    "mapping-C6-B410-135-folio",
+    "mapping-C6-B410-137-folio",
+    "article-C6-B410-医学_2-073-537a0fc3b8",
+    "article-C6-B410-医学_2-075-c40c853c03"
+  ],
+  "reviewed_pdf_pages": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:073": "6a8b44e343dd0de226738ea616975bf643eb8f7ce15ff97e6ec4671470158a26",
+    "医学_2:075": "27c18aece9d4f05c0f174db1aa30c60735ec187ae73b50d5d653ed827f9fb358",
+    "医学_2:074": "431cb51774766b1ccd692afaa5e20e3bcd5bae16ef60fa82674c1d81eac57c23",
+    "医学_2:076": "715c93d2261bbfcbc5ceee7dab6ea20d523bcad6acd7ef730c5d941e1276d3f9"
+  },
+  "next_action": "Continue C6-B411 at Medicine II 077 on PDF 139.",
+  "changed_files": [
+    "assets/restored/医学_2/075-respiratory-hygiene-scene.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B410-134-folio-only.png",
+    "review/evidence/pilot/C6-B410-135-folio-only.png",
+    "review/evidence/pilot/C6-B410-137-folio-only.png",
+    "review/evidence/pilot/C6-B410-footers.png",
+    "review/findings/F151.json",
+    "review/findings/F152.json",
+    "review/records/article-C6-B410-医学_2-073-537a0fc3b8.json",
+    "review/records/article-C6-B410-医学_2-075-c40c853c03.json",
+    "review/records/mapping-C6-B410-134-folio.json",
+    "review/records/mapping-C6-B410-135-folio.json",
+    "review/records/mapping-C6-B410-137-folio.json",
+    "review/records/mapping-C6-B410.json",
+    "review/whole-pages/医学_2-0133.json",
+    "review/whole-pages/医学_2-0134.json",
+    "review/whole-pages/医学_2-0135.json",
+    "review/whole-pages/医学_2-0136.json",
+    "review/whole-pages/医学_2-0137.json",
+    "source/articles/医学_2/073.json",
+    "source/articles/医学_2/075.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

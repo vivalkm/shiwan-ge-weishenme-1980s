@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B412-医学_2-083-3876141e40",
+  "kind": "article_transcription",
+  "article_id": "医学_2:083",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "3876141e4021419bec64c74c16a6f8ae17f5ef0ca232228a377b0d7f38464d8d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:35:40.781949+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    148,
+    149
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杜敏联史锁洪",
+      "after": "史锁洪",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "136",
+      "after": "135",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "引起遗尿的部分原因是由于泌尿生殖器局部刺激，如包茎或包皮过长、外阴炎、先天性尿道畸形、膀胱炎及尿路感染、蛲虫症等，医学上把这类遗尿叫做器质性遗尿症；另一部分原因是由于神经中枢的病理改变，以致排尿调节能力失调所致，医学上把这类遗尿叫做功能性遗尿症。造成遗尿症大部分原因是功能性，这些孩子并无引起遗尿的器质性疾病。根据统计，这类遗尿占60%以上，尤其多见于过分宠爱的神经质的小孩。还有的小孩在白天过度兴奋、玩耍疲劳、惊吓恐惧等，也会引起夜里遗尿。",
+      "after": "引起遗尿的部分原因是由于泌尿生殖器的局部刺激，如包茎或包皮过长、外阴炎、先天性尿道畸形、膀胱炎及尿路感染、蛲虫症等，医学上把这类遗尿叫做器质性遗尿症；另一部分原因是由于神经中枢的病理改变，以致排尿调节能力失调所致，医学上把这类遗尿叫做功能性遗尿症。造成遗尿症大部分原因是功能性，这些孩子并无引起遗尿的器质性疾病。根据统计，这类遗尿占60%以上，尤其多见于过分宠爱的神经质的小孩。还有的小孩在白天过度兴奋、玩耍疲劳、惊吓恐惧等，也会引起夜里遗尿。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "如果孩子发生遗尿，不妨先去医院检查一下，找找遗尿的病因。如没有疾病，就要靠父母来训练和耐心的教育，并给以适当药物治疗。对儿童要进行鼓励，增加其信心。如果大孩子或成人夜遗尿，也切忌责难或讽刺奚落，以免精神紧张，造成恶性循环。如遇顽固遗尿症，中医针灸有着独特的疗效，只要树立信心，遗尿肯定是可以治好的。",
+      "after": "如果孩子发生遗尿，不妨先去医院检查一下，找找遗尿的病因。如没有疾病，就要靠父母来训练和耐心的教育，并给以适当的药物治疗。对儿童要进行鼓励，增加其信心。如果大孩子或成人夜遗尿，也切忌责难或讽刺奚落，以免精神紧张，造成恶性循环。如遇顽固遗尿症，中医针灸有着独特的疗效，只要树立信心，遗尿肯定是可以治好的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0148",
+      "before": "",
+      "after": "assets/restored/医学_2/083-fig01-pdf0148.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0149",
+      "before": "",
+      "after": "assets/restored/医学_2/083-fig02-pdf0149.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p134_0.jpg, assets/illus/医学_2/p135_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Original PDF page 148, printed 134; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Original PDF page 149, printed 135; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "C6-B406",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:058",
+    "医学_2:059",
+    "医学_2:060",
+    "医学_2:057"
+  ],
+  "pdf_pages": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "input_article_sha256": {
+    "医学_2:058": "8df208235b3370fa6a4cb12cc7b519d79258ef6c90d7764ee416cb0a66f42ea0",
+    "医学_2:059": "581d476c9abfc5dda93ce2cb048b262bc6645e071393b0d0d4dcc1e2608891e7",
+    "医学_2:060": "32bacfbe9c6fcd5b0a7462fee2c7aeaa3b8dff31f2c7db8f990011f4d3c6b6a9",
+    "医学_2:057": "8ccd6b2fab02b69f91e26bec8e7881f9b8de962cde9a81118c54a1ee8e1601c1"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:34:06.340094+00:00",
+  "updated_at": "2026-12-18T01:34:06.340102+00:00",
+  "finished_at": "2026-12-18T01:34:06.340104+00:00",
+  "completed": [
+    "医学_2:058",
+    "医学_2:059",
+    "医学_2:060"
+  ],
+  "remaining": [
+    "医学_2:057"
+  ],
+  "findings": [
+    "F147"
+  ],
+  "unresolved": [
+    "医学_2:057: Unsafe historical nail-removal and treatment directions; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:058": "article-C6-B406-医学_2-058-7898eca4df",
+    "医学_2:059": "article-C6-B406-医学_2-059-023cf242ab",
+    "医学_2:060": "article-C6-B406-医学_2-060-cb232ff2d2"
+  },
+  "record_ids": [
+    "mapping-C6-B406",
+    "article-C6-B406-医学_2-058-7898eca4df",
+    "article-C6-B406-医学_2-059-023cf242ab",
+    "article-C6-B406-医学_2-060-cb232ff2d2"
+  ],
+  "reviewed_pdf_pages": [
+    108,
+    109,
+    110,
+    111
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:058": "c44ed57753bbe26a9b50d4bbbf695820c733caa75781bd284cb67c1caee2c1e5",
+    "医学_2:059": "0e2dcccead82d9453202406f487471564dfe546738872a72a359bdd76f39fc44",
+    "医学_2:060": "3c75b6283cbfc928acdebdf7cf9137a218882462324ba6bea855bec984d7b836",
+    "医学_2:057": "8ccd6b2fab02b69f91e26bec8e7881f9b8de962cde9a81118c54a1ee8e1601c1"
+  },
+  "next_action": "Continue C6-B407 at Medicine II 061 on PDF 112.",
+  "changed_files": [
+    "assets/restored/医学_2/058-child-washing-foot-at-basin.png",
+    "assets/restored/医学_2/059-shoe-fitting-and-foot-pain-three-scene-comic.png",
+    "assets/restored/医学_2/060-underarm-hygiene-illustration.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B406-footers.png",
+    "review/findings/F147.json",
+    "review/history/coverage/医学_2-62d3a5dbbc8bf19f7dc365343e95cd3a96ba0999a41e47d5bdacb7ba9340b999.json",
+    "review/records/article-C6-B406-医学_2-058-7898eca4df.json",
+    "review/records/article-C6-B406-医学_2-059-023cf242ab.json",
+    "review/records/article-C6-B406-医学_2-060-cb232ff2d2.json",
+    "review/records/mapping-C6-B406.json",
+    "review/whole-pages/医学_2-0108.json",
+    "review/whole-pages/医学_2-0109.json",
+    "review/whole-pages/医学_2-0110.json",
+    "review/whole-pages/医学_2-0111.json",
+    "source/articles/医学_2/058.json",
+    "source/articles/医学_2/059.json",
+    "source/articles/医学_2/060.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

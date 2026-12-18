@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B393",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:005",
+    "医学_2:006",
+    "医学_2:007",
+    "医学_2:121",
+    "医学_2:008"
+  ],
+  "pdf_pages": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "input_article_sha256": {
+    "医学_2:005": "55616c09edc5650ff65bf426748711b9a9f3f091d0376fa29c8952eba5e57bfd",
+    "医学_2:006": "2c930ac0ed2414c6ebcca28a0a249867fc064017d3e12e54e724057bcc09591f",
+    "医学_2:007": "184799128770a576eee1c07990b9599fdfeaf61ecd683640a1a4a6f57148099f",
+    "医学_2:008": "a5aa1b6fccd22aab85b15ab97c4ae5f8d55291083d45d3dc1002cc68b2b656a5",
+    "医学_2:121": "bd7bc74a5466afe1d9a1d2f08b65759244e85829a626d7040c946d23188a3f8d"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:30:13.131868+00:00",
+  "updated_at": "2026-12-18T01:30:13.131877+00:00",
+  "finished_at": "2026-12-18T01:30:13.131879+00:00",
+  "completed": [
+    "医学_2:005",
+    "医学_2:006",
+    "医学_2:007",
+    "医学_2:121"
+  ],
+  "remaining": [
+    "医学_2:008"
+  ],
+  "findings": [
+    "F125"
+  ],
+  "unresolved": [
+    "医学_2:008: Unsafe historical substitution for industrial eye protection; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:005": "article-C6-B393-医学_2-005-9c47324c88",
+    "医学_2:006": "article-C6-B393-医学_2-006-a91dc5a43b",
+    "医学_2:007": "article-C6-B393-医学_2-007-bd0c057c3f",
+    "医学_2:121": "article-C6-B393-医学_2-121-26fd142810"
+  },
+  "record_ids": [
+    "mapping-C6-B393",
+    "mapping-C6-B393-27-folio",
+    "article-C6-B393-医学_2-005-9c47324c88",
+    "article-C6-B393-医学_2-006-a91dc5a43b",
+    "article-C6-B393-医学_2-007-bd0c057c3f",
+    "article-C6-B393-医学_2-121-26fd142810"
+  ],
+  "reviewed_pdf_pages": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:005": "a8ab3f74e773e8be005e3f1cc2452e7468720e6a5a950177260fe6d56fccecaa",
+    "医学_2:006": "1f723f46d5808e68e7f2901f22c822adf338bf7f6812defa1de3490a7a78665d",
+    "医学_2:007": "1547f31b5689d0e8fed06cfca47d1c4f982288ae540410a25efa117a74bf4ae6",
+    "医学_2:121": "9bf1b735f68aea32d5da387705245e1b282923c863791cc0d8b4689b79619d6c",
+    "医学_2:008": "a5aa1b6fccd22aab85b15ab97c4ae5f8d55291083d45d3dc1002cc68b2b656a5"
+  },
+  "next_action": "Continue C6-B394 at Medicine II 009 on PDF 29.",
+  "changed_files": [
+    "assets/restored/医学_2/005-astigmatism-fan-examples.png",
+    "assets/restored/医学_2/006-lens-accommodation-diagram.png",
+    "assets/restored/医学_2/006-older-person-reading.png",
+    "assets/restored/医学_2/121-professional-eye-exam.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B393-27-folio-only.png",
+    "review/evidence/pilot/C6-B393-footers.png",
+    "review/findings/F125.json",
+    "review/history/coverage/医学_2-ba5f34191270986c2b1af75d80248e9f038c9361dd35b72a62a6a180c714b179.json",
+    "review/records/article-C6-B393-医学_2-005-9c47324c88.json",
+    "review/records/article-C6-B393-医学_2-006-a91dc5a43b.json",
+    "review/records/article-C6-B393-医学_2-007-bd0c057c3f.json",
+    "review/records/article-C6-B393-医学_2-121-26fd142810.json",
+    "review/records/mapping-C6-B393-27-folio.json",
+    "review/records/mapping-C6-B393.json",
+    "review/whole-pages/医学_2-0022.json",
+    "review/whole-pages/医学_2-0023.json",
+    "review/whole-pages/医学_2-0024.json",
+    "review/whole-pages/医学_2-0025.json",
+    "review/whole-pages/医学_2-0026.json",
+    "review/whole-pages/医学_2-0027.json",
+    "source/articles/医学_2/005.json",
+    "source/articles/医学_2/006.json",
+    "source/articles/医学_2/007.json",
+    "source/articles/医学_2/121.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

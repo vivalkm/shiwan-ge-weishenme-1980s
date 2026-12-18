@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "C6-B403",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:046",
+    "医学_2:047",
+    "医学_2:045",
+    "医学_2:048"
+  ],
+  "pdf_pages": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "input_article_sha256": {
+    "医学_2:046": "12b07337c683182932a4d9d7c36f411ac1843c59c5659fd0993ee39c30d1bc3c",
+    "医学_2:047": "b5b3f0e5c9a8615fa20af4bde9c817bc76e87e1afd00b5768fa40fcf09c8faab",
+    "医学_2:045": "f04e8bfc5fd9232bda2940b8f0a35bd2741960e90b5530d4fc547c310c326790",
+    "医学_2:048": "c5d9c2ea38a0c565dafefa318ccc10e50b967e0b540df062454515813f6222c4"
+  },
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "created_at": "2026-12-18T01:32:40.769235+00:00",
+  "updated_at": "2026-12-18T01:32:40.769245+00:00",
+  "finished_at": "2026-12-18T01:32:40.769247+00:00",
+  "completed": [
+    "医学_2:046",
+    "医学_2:047"
+  ],
+  "remaining": [
+    "医学_2:045",
+    "医学_2:048"
+  ],
+  "findings": [
+    "F141",
+    "F142"
+  ],
+  "unresolved": [
+    "医学_2:045: Unsafe blanket historical infant dietary and clinical guidance; original archive unchanged.",
+    "医学_2:048: Unsafe historical medication recommendation; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "医学_2:046": "article-C6-B403-医学_2-046-d938a14c31",
+    "医学_2:047": "article-C6-B403-医学_2-047-13f661cd19"
+  },
+  "record_ids": [
+    "mapping-C6-B403",
+    "mapping-C6-B403-87-folio",
+    "mapping-C6-B403-90-folio",
+    "article-C6-B403-医学_2-046-d938a14c31",
+    "article-C6-B403-医学_2-047-13f661cd19"
+  ],
+  "reviewed_pdf_pages": [
+    87,
+    88,
+    89,
+    90
+  ],
+  "checkpoint_article_sha256": {
+    "医学_2:046": "729e93a4e545a79f8737ba4a7ce71918eb32e6aa43a51d420e17ba3e68b26ebd",
+    "医学_2:047": "8790a62e9d15df17c759541af2a5f59dffa71fbcad81aeaa47c9930762d16383",
+    "医学_2:045": "f04e8bfc5fd9232bda2940b8f0a35bd2741960e90b5530d4fc547c310c326790",
+    "医学_2:048": "c5d9c2ea38a0c565dafefa318ccc10e50b967e0b540df062454515813f6222c4"
+  },
+  "next_action": "Continue C6-B404 at Medicine II 049 on PDF 92.",
+  "changed_files": [
+    "assets/restored/医学_2/046-adult-drying-child-next-to-wash-basin.png",
+    "assets/restored/医学_2/047-caregiver-and-child-skin-care-illustration.png",
+    "review/coverage/医学_2.json",
+    "review/evidence/pilot/C6-B403-87-folio-only.png",
+    "review/evidence/pilot/C6-B403-90-folio-only.png",
+    "review/evidence/pilot/C6-B403-footers.png",
+    "review/findings/F141.json",
+    "review/findings/F142.json",
+    "review/history/coverage/医学_2-6b7de91673779d358fb2b961ac1468269665c6695399365a426d982e9f802cc7.json",
+    "review/records/article-C6-B403-医学_2-046-d938a14c31.json",
+    "review/records/article-C6-B403-医学_2-047-13f661cd19.json",
+    "review/records/mapping-C6-B403-87-folio.json",
+    "review/records/mapping-C6-B403-90-folio.json",
+    "review/records/mapping-C6-B403.json",
+    "review/whole-pages/医学_2-0087.json",
+    "review/whole-pages/医学_2-0088.json",
+    "review/whole-pages/医学_2-0089.json",
+    "review/whole-pages/医学_2-0090.json",
+    "source/articles/医学_2/046.json",
+    "source/articles/医学_2/047.json",
+    "source/context/illus.json",
+    "source/volumes/医学_2.json"
+  ]
+}

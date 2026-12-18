@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B396-医学_2-019-f66fc5dc67",
+  "kind": "article_transcription",
+  "article_id": "医学_2:019",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f66fc5dc674e6ee23278d058b6b216bee308ed304df92391544d4a4c5434b7f6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:30:47.863989+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "偷针眼”是怎样引起的？",
+      "after": "“偷针眼”是怎样引起的？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "“偷针眼”在初起时，首先在眼睫毛根部的眼皮处发生一个小红块，它的形状很象麦子，所以医学上叫它“麦粒肿”。它分两种：生在眼皮外面的叫“外麦粒肿”；生在眼皮里面叫“内麦粒肿”。这种小红块有些发胀，摸着就痛，不到几天肿的范围扩大，会使整个眼皮（眼睑）红肿得连眼睛也睁不开，严重的还会发生高热。几天后逐渐化脓，穿破眼皮的皮肤，脓流出来后也就慢慢地好了。",
+      "after": "“偷针眼”在初起时，首先在眼睫毛根部的眼皮处发生一个小红块，它的形状很象麦子，所以医学上叫它“麦粒肿”。它分两种：生在眼皮外面的叫“外麦粒肿”；生在眼皮里面的叫“内麦粒肿”。这种小红块有些发胀，摸着就痛，不到几天肿的范围扩大，会使整个眼皮（眼睑）红肿得连眼睛也睁不开，严重的还会发生高热。几天后逐渐化脓，穿破眼皮的皮肤，脓流出来后也就慢慢地好了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "得了这种病，在开始时可以用热毛巾敷，每天4～5次每次10～15分钟，红肿往往会消退。如果红肿不退或有黄色脓疱出现的话，就应请医生医治，切不可自作主张，随意用没有消毒的针或其它东西乱挑，更不能用力挤压，因为这样会把脓液中的细菌或毒素挤入血管，通过血液的流通会引起败血症而发生意外。",
+      "after": "得了这种病，在开始时可以用热毛巾敷，每天4～5次，每次10～15分钟，红肿往往会消退。如果红肿不退或有黄色脓疱出现的话，就应请医生医治，切不可自作主张，随意用没有消毒的针或其它东西乱挑，更不能用力挤压，因为这样会把脓液中的细菌或毒素挤入血管，通过血液的流通会引起败血症而发生意外。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-historical-stye-eye-illustration",
+      "before": "",
+      "after": "assets/restored/医学_2/019-historical-stye-eye-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/医学_2/p029_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Original PDF page 43, printed 29; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Original PDF page 44, printed 30; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}
