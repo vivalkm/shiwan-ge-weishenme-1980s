@@ -15,6 +15,18 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+## Scan continuation: capsule return and breathing
+
+- Restored verified standalone 物理_1:129 and 医学_1:137, including their signed
+  endings, original illustrations and directly observed folios. The merged
+  archives and their findings are unchanged.
+- Added NASA-sourced modern context about heat shields and NIH-sourced context
+  explaining pulmonary gas exchange. Both notes are separate from the originals.
+- Added three scan-pinned links: typhoon imagery to radar, sweet-potato ridges
+  to rice roots under flooding, and primary teeth to room for permanent teeth.
+- Latest total: 1,628 fully verified articles, plus two contextual Astronomy
+  entries; 282 legacy entries are still outside the reader.
+
 ## Scan continuation: typhoon eye, sweet-potato ridges, and primary teeth
 
 - Restored the full independently headed originals 气象_1:143 and 植物_2:152

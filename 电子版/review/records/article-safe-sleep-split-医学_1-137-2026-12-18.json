@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-sleep-split-医学_1-137-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_1:137",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "2b89cd81fedea96d726d86d30f358b90a3185e146b728a29d21bfcc9b2614a96",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:09:54.434455+00:00",
+  "method": "Visually compared the complete independent original, including all paragraphs, signed boundary, visible folios, and full source drawing. Nothing from the held neighboring article copied.",
+  "pdf_pages": [
+    60,
+    61
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source identity and original drawing",
+      "before": "Independent opening heading absorbed into held archive 029",
+      "after": "医学_1:137",
+      "why": "Restore the complete distinct signed original, while leaving the old combined entry and separate neighboring article unchanged."
+    },
+    {
+      "target": "p002",
+      "before": "十二万分恐怖",
+      "after": "十二万分的恐怖",
+      "why": "Exact original printed reading."
+    },
+    {
+      "target": "p005",
+      "before": "血液里二氧化碳交换",
+      "after": "血液里的二氧化碳交换",
+      "why": "Exact original printed reading."
+    },
+    {
+      "target": "p006",
+      "before": "使身体各部分的器官失去了",
+      "after": "使身体各部分的器官，失去了",
+      "why": "Exact original printed reading."
+    },
+    {
+      "target": "p011",
+      "before": "这点寒冷；",
+      "after": "这点寒冷的；",
+      "why": "Exact original printed reading."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Independent heading, paragraphs 1–5, beginning of p006, original illustration and folio."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Continues p006 at 氧化碳; p007–011; closing signature 湜介 and folio. No other heading before page end."
+    }
+  ],
+  "images": []
+}

@@ -11,6 +11,7 @@ from verified_reader_scope import PREFIX, require, sha
 REGISTRY = PREFIX + 'knowledge/pilot.json'
 VERSION = 1
 LIMIT = 32768
+MAX_TOPICS = 14
 EDGE_TYPES = {'same_topic_different_angle', 'background_for'}
 PROVENANCE = {
     'origin': 'assistant',
@@ -66,7 +67,7 @@ def validated_payload(raw, verified, is_ancestor):
 
     topics = set()
     labels = set()
-    for concept in items(payload['concepts'], 'concept', 1, 12):
+    for concept in items(payload['concepts'], 'concept', 1, MAX_TOPICS):
         shape(concept, 'id type label aliases', 'concept')
         cid = concept['id']
         require(isinstance(cid, str) and len(cid) <= 64 and re.fullmatch(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*', cid)

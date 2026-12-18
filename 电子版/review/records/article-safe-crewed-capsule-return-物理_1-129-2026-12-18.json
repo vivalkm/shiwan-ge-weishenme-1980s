@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-crewed-capsule-return-物理_1-129-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "物理_1:129",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "75e3d6fa51798fc54a54421b082dae45bc0051a6efc75b2b642f6ead56e50d3b",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison and dot integration",
+  "reviewed_at": "2026-12-18T19:09:46.119547+00:00",
+  "method": "Full bounded standalone original compared to the printed scan; confirmed heading, byline, page seam, all original paragraphs and complete original illustration. The adjacent held heading and archived combined source were not changed.",
+  "pdf_pages": [
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source identity and figures",
+      "before": "Standalone original absorbed in legacy combined archive 物理_1:086",
+      "after": "物理_1:129",
+      "why": "Restore the independently titled and signed article while retaining the held archive."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Full page layout inspected; content and artwork checked only within the standalone article boundary. Neighboring text was not adopted."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Full page layout inspected; content and artwork checked only within the standalone article boundary. Neighboring text was not adopted."
+    }
+  ],
+  "images": []
+}

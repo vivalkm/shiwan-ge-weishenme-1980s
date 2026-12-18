@@ -25,6 +25,18 @@ class PilotTest(unittest.TestCase):
     def test_good(self):
         self.assertEqual(validate(GOOD),GOOD)
 
+    def test_topic_cap_keeps_the_pilot_small(self):
+        def with_topics(count):
+            p=copy.deepcopy(GOOD)
+            for i in range(1,count):
+                cid=f'topic-extra-{i}'
+                p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
+                p['articleTags'].append(dict(A,conceptId=cid))
+            return p
+        self.assertEqual(len(validate(with_topics(14))['concepts']),14)
+        with self.assertRaisesRegex(ValueError,'concept count'):
+            validate(with_topics(15))
+
     def test_tag_edits(self):
         for field, value in [('title','wrong'),('printedPage',True),('printedPage',2),('contentSha256','d'*64),
                              ('decision','candidate'),('evidence','ocr'),('articleId','held')]:
