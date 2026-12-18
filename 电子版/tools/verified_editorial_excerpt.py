@@ -81,6 +81,8 @@ def validate_entry(frozen,db,entry):
         safe_text(block['text'],'excerpt block',700)
     require(context == expected_context and figures == ASSETS[aid], 'Historical passages or figures require adjacent context')
     citations = {SAFETY,science}
+    if aid == "天文_1:056":
+        citations.add("https://eclipse.aas.org/eye-safety/projection")
     require(isinstance(entry['sources'],list) and len(entry['sources']) == len(citations),'Missing excerpt references')
     for source in entry['sources']:
         shape(source,'label url','excerpt reference')

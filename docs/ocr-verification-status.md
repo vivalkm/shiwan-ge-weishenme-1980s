@@ -167,7 +167,15 @@ eye protection, clarifies that any visible bright face is unsafe to view
 without proper protection, and explains why optical instruments magnify the
 hazard. The historical text is not the instruction. No archived article blob
 was added to the verified corpus. Current local reader:
-`电子版/.work/verified-reader-solar-context/index.html`.
+`电子版/.work/verified-reader-solar-explained/index.html`.
+
+Each in-place callout now explains the specific mechanism, not just a
+prohibition: apparent dimness is not reliable protection; darkened glass
+is not validated filtration; projected images are different from looking
+through an eyepiece, but instrument heating and accidental direct viewing
+remain hazards; and the telescope drawing does not show protective equipment.
+The projection clarification cites the American Astronomical Society.
+Original wording and artwork are unchanged in this refinement.
 
 ## Product handoff: verified content feeds the existing webapp
 
