@@ -167,8 +167,9 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
       if(window.SWHY_SEARCH_FIELDS || performance.getEntriesByType('resource')
            .some(x=>new URL(x.name).pathname.endsWith('/data/search-fields.js'))) throw Error('focused fields loaded eagerly');
     }
-    await run('seven-column search returns actual restored Astronomy ID',()=>{
-      search.value=a2.title;search.dispatchEvent(new Event('input',{bubbles:true}));
+    await run('plain input without Enter returns the restored Astronomy ID',()=>{
+      search.value=a2.title;
+      search.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:a2.title}));
     },()=>Array.from(document.querySelectorAll('a.global-item')).some(
       e=>e.firstChild?.textContent.trim()===a2.title&&e.getAttribute('href').includes(id(a2.id))));
     await run('real result click restores Astronomy exact stable ID and approved text',()=>{
@@ -182,6 +183,22 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
         .some(e=>e.getAttribute('href').includes(id(a2.id))));
     document.getElementById('btn-pinyin').click();
     await run('clearing search restores the current volume contents',()=>{
+      search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));
+    },()=>!document.querySelector('#toc-list .global-item')&&!!document.querySelector('#toc-list .toc-item'));
+    search.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true}));
+    search.value=a2.title;
+    search.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertCompositionText',data:a2.title,isComposing:true}));
+    // An IME Enter can arrive without KeyboardEvent.isComposing; the field must still wait for commit.
+    search.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));
+    await new Promise(r=>setTimeout(r,260));
+    if(document.querySelector('#toc-list .global-head, #toc-list .global-item') || !document.querySelector('#toc-list .toc-item'))
+      throw Error('sidebar search changed before the IME committed');
+    checks.push('provisional IME text and Enter do not run global search');
+    await run('compositionend alone runs global search with the committed text',()=>{
+      search.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:a2.title}));
+    },()=>Array.from(document.querySelectorAll('a.global-item')).some(
+      e=>e.firstChild?.textContent.trim()===a2.title&&e.getAttribute('href').includes(id(a2.id))));
+    await run('clearing the committed query restores the volume contents',()=>{
       search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));
     },()=>!document.querySelector('#toc-list .global-item')&&!!document.querySelector('#toc-list .toc-item'));
     await run('reviewed stable-only exact-title suggestion renders without adding an unresolved editorial edge',()=>select(stable.source),

@@ -118,6 +118,12 @@ def focused_fields(article, approved_gallery):
 def pinyins(text):
     return ' '.join(x[0] for r in RUNS.findall(text) for x in pinyin(r,style=Style.TONE,heteronym=False))
 
+def warning_pinyins(text):
+    syllables=pinyins(text)
+    require(len(CJK.findall(text))==len(syllables.split()),'Warning pinyin alignment failed')
+    return syllables
+
+
 def common_characters():
     result=set()
     for x in range(0xB0,0xD8):
@@ -273,6 +279,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                               format='plain',text=b['text'],pdf_pages=[b['pdfPage']])
                     if 'notice' in b:
                         item['notice']=b['notice']
+                        item['noticePy']=warning_pinyins(b['notice'])
                     if 'asset' in b:
                         item['asset']=b['asset']
                         dst=work/b['asset']
@@ -289,7 +296,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                         'core':[],'cids':[],'progress':[],'notes':[],'easy':False,'rare':[],'ratio':0,
                         'links':[],'stableLinkCandidates':[],'pendingLinks':[],
                         'verification':{'status':'editorial_excerpt'},
-                        'editorialModernNote':{'warning':e['warning'],'text':e['modernNote'],'sources':e['sources']}}
+                        'editorialModernNote':{'warning':e['warning'],'warningPy':warning_pinyins(e['warning']),
+                                               'text':e['modernNote'],'sources':e['sources']}}
                 by_id[aid]=rowout
                 vdata[vid]['articles'].append(rowout)
                 search.append([stem,p,rowout['title'],original,n,aid,historical])
@@ -351,8 +359,11 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                       'SELECT record_id FROM article_evidence WHERE article_id=? ORDER BY ordinal',(aid,))],
                       'inferred_folios':json.loads(row['inferred_folios_json']),'issues':[]}}
             if correction:
+                warning_py=warning_pinyins(correction['warning'])
                 rowout['editorialModernNote']={k:correction[k] for k in ('warning','text','sources')}
-                rowout['blocks']=[dict(b,notice=correction['warning']) if b['id'] in affected else b for b in blocks]
+                rowout['editorialModernNote']['warningPy']=warning_py
+                rowout['blocks']=[dict(b,notice=correction['warning'],noticePy=warning_py)
+                                  if b['id'] in affected else b for b in blocks]
             by_id[aid]=rowout
             vdata[vid]['articles'].append(rowout)
             search.append([stem,p,rowout['title'],''.join(b['text'] for b in searchable),n,aid,historical])

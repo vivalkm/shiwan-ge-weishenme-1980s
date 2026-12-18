@@ -2,6 +2,19 @@
 
 Last checkpoint: 2026-12-18 (America/Los_Angeles).
 
+## Working offline reader
+
+Open `电子版/.work/verified-reader-current/index.html`; the review index is next
+to it. Use Git commits for previous versions. After committing a content or
+reader update, run this from the repository root:
+
+```powershell
+python -B 电子版/tools/update_verified_reader.py --revision HEAD
+```
+
+The updater validates a temporary build before replacing the single managed
+reader. It does not change older offline copies or publish anything.
+
 ## Latest local reader checkpoint: three restored plant articles
 
 - Recovered three independently headed and signed originals from merged entries:
@@ -15,8 +28,7 @@ Last checkpoint: 2026-12-18 (America/Los_Angeles).
 - 1,623 fully verified articles; 1,625 local reader entries including two
   contextual Astronomy entries. 282 legacy entries remain out of the reader
   pending disposition; the scan re-audit is not complete.
-- Open `电子版/.work/verified-reader-plant-splits-r2/index.html` locally.
-  `review-index.html` next to it lists the previously excluded entries.
+- The local review index links the restored pieces from the two older merged entries.
 
 ## Resume here
 

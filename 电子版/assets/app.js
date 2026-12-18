@@ -299,10 +299,12 @@
   function bodyBlockHtml(a, txt, i, py, readerView) {
     var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
     if (b && b.notice) {
+      var warningPyOn = readerView && readerView.pronunciationOn;
       var original = b.asset ? '<img src="' + esc(b.asset) + '" alt="' + esc(txt) + '">' :
         '<blockquote>' + rich(txt, py) + '</blockquote>';
       return '<div class="historical-context"><aside class="modern-note-safety" role="note">' +
-        '<strong>安全提示 · 非原书内容</strong><p>' + esc(b.notice) +
+        '<strong>' + rich('安全提示 · 非原书内容', warningPyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
+        '</strong><p>' + rich(b.notice, warningPyOn ? b.noticePy : null) +
         '</p></aside>' + original + '</div>';
     }
     if (b && b.asset) {
@@ -437,6 +439,7 @@
       anchor.parentNode.insertBefore(box, anchor);
     }
     if (note) {
+      var warningPyOn = state.py || state.kids;
       var refs = note.sources.map(function (source) {
         return '<li><a class="modern-note-source" href="' + esc(source.url) +
           '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>';
@@ -444,7 +447,8 @@
       box.hidden = false;
       box.innerHTML = '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
         '<aside class="modern-note-safety" role="note" aria-label="安全提示">' +
-        '<h3>安全提示</h3><p>' + esc(note.warning) + '</p></aside>' +
+        '<h3>' + rich('安全提示', warningPyOn ? 'ān quán tí shì' : null) +
+        '</h3><p>' + rich(note.warning, warningPyOn ? note.warningPy : null) + '</p></aside>' +
         '<p class="modern-note-text">' + esc(note.text) + '</p><h4>参考来源</h4><ul>' + refs + '</ul>';
       status.textContent = '';
       return;
@@ -1053,17 +1057,20 @@
       if (now) runSidebarSearch(q, parsed, revision);
       else timer = setTimeout(function () { runSidebarSearch(q, parsed, revision); }, 180);
     }
-    input.oncompositionstart = function () {
+    input.addEventListener('compositionstart', function () {
       composing = true;
       clearTimeout(timer); searchRevision++;
-    };
-    input.oncompositionend = function () { composing = false; scheduleSearch(false); };
+    });
+    input.addEventListener('compositionend', function () {
+      composing = false;
+      scheduleSearch(false);
+    });
     input.oninput = function (event) {
       if (!composing && !(event && event.isComposing)) scheduleSearch(false);
     };
     input.onsearch = function () { if (!composing) scheduleSearch(true); };
     input.onkeydown = function (e) {
-      if (composing || e.isComposing) return;
+      if (composing || e.isComposing || e.keyCode === 229) return;
       if (e.key === 'Enter') { e.preventDefault(); scheduleSearch(true); return; }
       if (e.key !== 'Escape') return;
       clearTimeout(timer); ++searchRevision;

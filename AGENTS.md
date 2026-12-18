@@ -13,6 +13,12 @@ Update the status file after each chunk and before pausing. Record partial work,
 validation, blockers, and an exact next action. Do not mark text as scan-verified
 merely because it was imported or passed automated checks.
 
+Keep source, code, and review checkpoints in Git. Keep one working offline
+reader at `电子版/.work/verified-reader-current/index.html`; update that location
+from the selected committed revision, not a sequence of permanent build folders.
+A build may use temporary staging for validation. Do not delete older reader
+copies as part of an ordinary update.
+
 Editable article sources were initialized from the published text (C2). Publishing
 now consumes those sources without reapplying legacy OCR cleanup or correction
 patches (C3). Edit `电子版/source/articles/`, then use `swhy.py build`, `export`,
