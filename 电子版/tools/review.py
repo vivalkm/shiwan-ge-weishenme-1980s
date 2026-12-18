@@ -70,6 +70,26 @@ def content_hash(article, figures):
     })
 
 
+def valid_inferred_mapping(page, by_page):
+    """Exactly one unreadable folio bracketed by two visibly numbered body pages."""
+    proof = page.get('inference')
+    if (not isinstance(proof, dict) or set(proof) != {'printed_page', 'anchors', 'note'}
+            or not isinstance(proof['note'], str) or not proof['note'].strip()
+            or page['observed_printed_page'] is not None or page['mapping_record_ids']
+            or page['inclusion'] != 'included' or page['classification'] != 'body'):
+        return False
+    n, printed = page['pdf_page'], proof['printed_page']
+    if (type(printed) is not int or printed < 2 or printed != page['candidate_printed_page']
+            or proof['anchors'] != [n - 1, n + 1]):
+        return False
+    return all(
+        a and a['mapping_status'] == 'verified' and a['inclusion'] == 'included'
+        and a['classification'] == 'body' and a['observed_printed_page'] == printed + delta
+        and a['candidate_printed_page'] == printed + delta and a['mapping_record_ids']
+        for delta in (-1, 1) for a in (by_page.get(n + delta),)
+    )
+
+
 def complete_page(page, decision, states, open_finding=False):
     """Require a scan-first inventory as well as verified associated articles."""
     ids = page['candidate_article_ids']
@@ -97,6 +117,14 @@ def reconcile_coverage(old, new):
         raise ValueError('Cannot refresh malformed/incomplete page inventories')
     merged = json.loads(json.dumps(new))
     for before, after in zip(old['pages'], merged['pages']):
+        if before['mapping_status'] == 'inferred':
+            for key in ('classification', 'inclusion', 'inclusion_basis'):
+                after[key] = before[key]
+            if before['inference']['printed_page'] == after['candidate_printed_page']:
+                after['mapping_status'] = 'inferred'
+                after['inference'] = before['inference']
+            else:
+                after['mapping_status'] = 'needs_review'
         if before['mapping_record_ids']:
             for key in ('classification', 'inclusion', 'inclusion_basis', 'observed_printed_page', 'mapping_status', 'mapping_record_ids'):
                 after[key] = before[key]
@@ -203,7 +231,7 @@ def load_index(app=APP):
         if c['source_extent_sha256'] != extent_hash(selected):
             raise ValueError(f'{vid}: article page extents changed; reconcile coverage without discarding decisions')
         for p in c['pages']:
-            if p['inclusion'] not in ('included', 'excluded', 'unknown') or p['mapping_status'] not in ('unverified', 'verified', 'needs_review'):
+            if p['inclusion'] not in ('included', 'excluded', 'unknown') or p['mapping_status'] not in ('unverified', 'verified', 'needs_review', 'inferred'):
                 raise ValueError(f'{vid}: invalid page state')
             if p['classification'] not in ('body_candidate', 'body', 'front_matter', 'blank', 'back_matter', 'unknown'):
                 raise ValueError(f'{vid}: invalid classification')
@@ -259,7 +287,13 @@ def load_index(app=APP):
             raise ValueError(f'{rid}: mapping observations require a durable evidence image')
         index['records'][rid] = record
     for vid, c in index['coverage'].items():
+        by_page = {p['pdf_page']: p for p in c['pages']}
         for page in c['pages']:
+            if page['mapping_status'] == 'inferred':
+                if not valid_inferred_mapping(page, by_page):
+                    raise ValueError(f'{vid}/{page["pdf_page"]}: invalid inferred folio evidence')
+            elif 'inference' in page:
+                raise ValueError(f'{vid}/{page["pdf_page"]}: inference attached to wrong mapping state')
             if page['mapping_status'] == 'verified' and not page['mapping_record_ids']:
                 raise ValueError(f'{vid}/{page["pdf_page"]}: verified mapping lacks evidence')
             for rid in page['mapping_record_ids']:
@@ -316,6 +350,7 @@ def effective_state(article, figures, index):
         if finding['status'] == 'open' and article['id'] in finding['related_article_ids']:
             issues.append('Open finding: ' + finding['id'])
     c = index['coverage'].get(article['volume_id'])
+    inferred = []
     required_pages = set(page_candidates(article))
     if not c or c['pdf_sha256'] != article['source']['pdf_sha256']:
         issues.append('Missing or stale PDF inventory')
@@ -323,7 +358,11 @@ def effective_state(article, figures, index):
         page_index = {p['pdf_page']: p for p in c['pages']}
         for n in required_pages:
             page = page_index.get(n)
-            if not page or page['mapping_status'] != 'verified' or page['inclusion'] != 'included':
+            if not page or page['inclusion'] != 'included':
+                issues.append(f'PDF page {n} lacks confirmed mapping/inclusion')
+            elif page['mapping_status'] == 'inferred' and valid_inferred_mapping(page, page_index):
+                inferred.append({'pdf_page': n, 'printed_page': page['inference']['printed_page']})
+            elif page['mapping_status'] != 'verified':
                 issues.append(f'PDF page {n} lacks confirmed mapping/inclusion')
     good = []
     for rid in article['verification']['record_ids']:
@@ -346,8 +385,11 @@ def effective_state(article, figures, index):
             issues.append(f'{rid}: stale/incomplete transcription evidence')
     if not good:
         issues.append('No complete current transcription review')
-    return {'status': 'verified' if good and not issues else 'needs_review',
-            'record_ids': good, 'issues': issues}
+    state = {'status': 'verified' if good and not issues else 'needs_review',
+             'record_ids': good, 'issues': issues}
+    if inferred:
+        state['inferred_folios'] = sorted(inferred, key=lambda p: p['pdf_page'])
+    return state
 
 
 def draft(aid, app=APP):
@@ -371,7 +413,7 @@ def draft(aid, app=APP):
 def status(app=APP):
     index = load_index(app)
     figures = read_json(app / 'source/context/illus.json')
-    counts = {'pdf_pages': 0, 'mapping_verified_pages': 0, 'included': 0, 'excluded': 0, 'unknown': 0,
+    counts = {'pdf_pages': 0, 'mapping_verified_pages': 0, 'mapping_inferred_pages': 0, 'included': 0, 'excluded': 0, 'unknown': 0,
               'verified_articles': 0, 'needs_review_articles': 0, 'transcription_verified_pages': 0,
               'known_article_covered_pages': 0}
     counts['open_findings'] = sum(f['status'] == 'open' for f in index['findings'].values())
@@ -379,6 +421,7 @@ def status(app=APP):
         for page in coverage['pages']:
             counts['pdf_pages'] += 1
             counts['mapping_verified_pages'] += page['mapping_status'] == 'verified'
+            counts['mapping_inferred_pages'] += page['mapping_status'] == 'inferred'
             counts[page['inclusion']] += 1
     states = {}
     for aid, article in articles(app).items():

@@ -26,6 +26,30 @@ class WholePageTests(unittest.TestCase):
         self.assertTrue(R.complete_page(page, observed, states))
 
 
+class InferredFolioTests(unittest.TestCase):
+    def test_folio_requires_immediate_visible_anchors_and_never_counts_as_observed(self):
+        def anchor(n, printed):
+            return {'pdf_page': n, 'mapping_status': 'verified', 'inclusion': 'included',
+                    'classification': 'body', 'observed_printed_page': printed,
+                    'candidate_printed_page': printed, 'mapping_record_ids': [f'mapping-{n}']}
+        left, right = anchor(77, 63), anchor(79, 65)
+        page = {'pdf_page': 78, 'mapping_status': 'inferred', 'candidate_printed_page': 64,
+                'observed_printed_page': None, 'mapping_record_ids': [], 'inclusion': 'included',
+                'classification': 'body', 'candidate_article_ids': ['V:001'],
+                'inference': {'printed_page': 64, 'anchors': [77, 79], 'note': 'Single page gap'}}
+        self.assertTrue(R.valid_inferred_mapping(page, {77: left, 79: right}))
+        self.assertFalse(R.complete_page(page, {'observed_article_ids': ['V:001']}, {'V:001': 'verified'}))
+        for bad in (
+            {77: left},
+            {77: left, 79: dict(right, mapping_status='inferred')},
+            {77: left, 79: dict(right, observed_printed_page=66)},
+            {77: left, 79: dict(right, mapping_record_ids=[])},
+        ):
+            self.assertFalse(R.valid_inferred_mapping(page, bad))
+        self.assertFalse(R.valid_inferred_mapping(dict(page, observed_printed_page=64), {77: left, 79: right}))
+        self.assertFalse(R.valid_inferred_mapping(dict(page, candidate_printed_page=65), {77: left, 79: right}))
+
+
 class ReviewTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

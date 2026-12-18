@@ -86,6 +86,21 @@ Offset disagreements become explicit `needs_review` exceptions. A changed PDF
 identity/count is not automatically migrated, because its old evidence may no
 longer apply. Ordinary wording corrections do not invalidate the page inventory.
 
+## Unreadable folios between visible page numbers
+
+A single unreadable folio may be recorded as `inferred` only when the
+immediately preceding and following PDF pages have independent visible
+folio evidence, both match the same offset, and the original article and
+page sequence has been checked. Record the exact anchor pages and the human
+continuity rationale. Leave `observed_printed_page` null and do not add a
+visual mapping record for the missing digit. Inferences cannot support
+another inference.
+
+An accepted inferred location can support a fully scan-compared article.
+The local reader labels the inferred number. The visual mapping count
+and the whole-page transcription completeness rule still require a
+directly observed location.
+
 ## Completing an article review
 
 1. Resolve relevant open findings and confirm mappings for every page in the

@@ -27,19 +27,18 @@
   },
   "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "created_at": "2026-12-18T01:03:51.639792+00:00",
-  "updated_at": "2026-12-18T02:11:38.895410+00:00",
+  "updated_at": "2026-12-18T02:23:04.301650+00:00",
   "finished_at": "2026-12-18T01:03:51.639804+00:00",
   "completed": [
     "物理_2:007",
     "物理_2:008",
-    "物理_2:129"
+    "物理_2:129",
+    "物理_2:005"
   ],
   "remaining": [
-    "物理_2:005",
     "物理_2:006"
   ],
   "findings": [
-    "F085",
     "F086"
   ],
   "unresolved": [
@@ -49,7 +48,8 @@
   "sealed_articles": {
     "物理_2:007": "article-C6-B328-物理_2-007-1c4d07be42",
     "物理_2:008": "article-C6-B328-物理_2-008-9a119c6d17",
-    "物理_2:129": "article-C6-B328-物理_2-129-e4395818ef"
+    "物理_2:129": "article-C6-B328-物理_2-129-e4395818ef",
+    "物理_2:005": "article-C8-FOLIO-物理_2-005-9ccbde8c51"
   },
   "record_ids": [
     "mapping-C6-B328",
@@ -57,7 +57,8 @@
     "article-C6-B328-物理_2-007-1c4d07be42",
     "article-C6-B328-物理_2-008-9a119c6d17",
     "article-C6-B328-物理_2-129-e4395818ef",
-    "article-C8-DEC17-物理_2-005-9ccbde8c51"
+    "article-C8-DEC17-物理_2-005-9ccbde8c51",
+    "article-C8-FOLIO-物理_2-005-9ccbde8c51"
   ],
   "reviewed_pdf_pages": [
     22,
@@ -69,7 +70,7 @@
     "物理_2:007": "d96c8b0bad816caf6ec350bc6ad33acca4edc41374adca881e3a6d38ab729ffe",
     "物理_2:008": "2868af805e49f6d499f228d36cc369d4c104f3e7d2d3b220313508aec37c10bc",
     "物理_2:129": "d448ff803bdbb17d8207de3bf817a677d4704eba4c1dfb9f46bc09182a126b70",
-    "物理_2:005": "ffab489108bb4dc92219136d996084640f8eece2c6f04ca45159675cf60f2f3e",
+    "物理_2:005": "8d9487bc54b85c4712995488be8ba202513991ae6444db131d46c6aa65e7535c",
     "物理_2:006": "a2226687748cf2141e1d048a60b01a44da104fe78b18e891a58b40d1accc939f"
   },
   "next_action": "Continue C6-B329 at Physics II 009 on PDF 26.",
@@ -106,6 +107,7 @@
     "review/records/article-C8-DEC17-物理_2-005-9ccbde8c51.json"
   ],
   "observations": [
-    "005 corrected from PDF20 only; restored original illustration. F085 remains open on the unreadable folio."
+    "005 corrected from PDF20 only; restored original illustration. F085 remains open on the unreadable folio.",
+    "物理_2:005: rechecked transcription; validated inferred folio, not a visible numeral. F085 resolved for article use."
   ]
 }

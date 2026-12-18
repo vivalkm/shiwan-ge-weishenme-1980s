@@ -1,6 +1,6 @@
 {
   "id": "F007",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "folio_not_visible",
   "volume_id": "数学_1",
@@ -17,9 +17,11 @@
   "summary": "The folio is not visible on Mathematics I PDF 78. Printed 64 is an inference from the surrounding folios and uninterrupted text.",
   "evidence_record_ids": [
     "article-C6-B169-数学_1-028-partial",
-    "article-C6-B169-数学_1-029-partial"
+    "article-C6-B169-数学_1-029-partial",
+    "mapping-C6-B169"
   ],
   "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
   "recorded_at": "2026-12-17T23:29:57.133026+00:00",
-  "next_action": "Check a clearer copy for the folio or record an explicitly supported alternative mapping decision. Do not count as observed."
+  "next_action": "No action needed to read the article. If a clearer same-edition scan is found, record a separate visual observation.",
+  "resolution": "Use printed 64 as inferred from visible 63 and 65 on the immediately neighboring PDF pages. Original target folio stays unreadable and observed_printed_page stays null."
 }

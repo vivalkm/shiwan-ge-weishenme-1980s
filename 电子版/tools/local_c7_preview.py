@@ -130,14 +130,15 @@ def build(out, illustrated=False):
     with (APP.parent / 'docs/migration/c7-unresolved-articles.csv').open(
         encoding='utf-8-sig', newline=''
     ) as fh:
-        excluded = {row['stable_article_id'] for row in csv.DictReader(fh)}
+        historical_exceptions = {row['stable_article_id'] for row in csv.DictReader(fh)}
     article_ids = {a['sourceId'] for v in volumes for a in v['articles']}
     verified = {a['sourceId'] for v in volumes for a in v['articles']
                 if a['verification']['status'] == 'verified'}
-    if (len(volumes), len(article_ids), len(verified), len(excluded)) != (14, 1902, 1617, 285):
-        raise ValueError('The source no longer matches the reviewed C7 totals')
-    if article_ids - verified != excluded:
-        raise ValueError('Effective review states do not match the C7 exception list')
+    excluded = article_ids - verified
+    if (len(volumes), len(article_ids), len(historical_exceptions)) != (14, 1902, 285):
+        raise ValueError('The source no longer matches the C7 catalog baseline')
+    if not historical_exceptions <= article_ids or not excluded <= historical_exceptions:
+        raise ValueError('Unexpected regression in the effective verified article set')
 
     pages, expected, assets = {}, {}, {}
     context = outputs["illus.js"][1]
@@ -167,7 +168,11 @@ def build(out, illustrated=False):
                                   for tag, value, _ in blocks if tag]
             body = '<nav aria-label="文章导航">' + ' '.join(nav) + '</nav>'
             body += f'<main><article><h1>{e(title)}</h1>'
+            inferred = a['verification'].get('inferred_folios', [])
             body += f'<p class="note">{e(author)} · 原书第 {a["page"]} 页</p>'
+            if inferred:
+                labels = '、'.join(str(p['printed_page']) for p in inferred)
+                body += f'<p class="note">第 {e(labels)} 页的页码根据相邻页推定。</p>'
             for tag, value, asset in blocks:
                 value = value.replace('\r\n', '\n').replace('\r', '\n')
                 if tag:

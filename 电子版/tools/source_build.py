@@ -222,6 +222,7 @@ def generate(app=APP):
     coverage_pages = [p for c in review_index['coverage'].values() for p in c['pages']]
     manifest['verification'] = {'verifiedArticles': verified, 'totalArticles': len(all_ids),
                                 'mappingVerifiedPages': sum(p['mapping_status'] == 'verified' for p in coverage_pages),
+                                'mappingInferredPages': sum(p['mapping_status'] == 'inferred' for p in coverage_pages),
                                 'inventoriedPdfPages': len(coverage_pages),
                                 'unknownInclusionPages': sum(p['inclusion'] == 'unknown' for p in coverage_pages),
                                 'openFindings': sum(f['status'] == 'open' for f in review_index['findings'].values()),

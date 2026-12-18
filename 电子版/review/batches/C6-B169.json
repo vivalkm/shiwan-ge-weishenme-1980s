@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B169",
-  "status": "blocked",
+  "status": "done",
   "volume_id": "数学_1",
   "article_ids": [
     "数学_1:027",
@@ -25,30 +25,31 @@
   },
   "input_pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
   "created_at": "2026-12-17T23:29:50.793316+00:00",
-  "findings": [
-    "F007"
-  ],
+  "findings": [],
   "unresolved": [
     "PDF 78: visible printed folio missing; articles 028–029 on mapping hold."
   ],
   "completed": [
     "数学_1:027",
-    "数学_1:030"
-  ],
-  "remaining": [
+    "数学_1:030",
     "数学_1:028",
     "数学_1:029"
   ],
+  "remaining": [],
   "sealed_articles": {
     "数学_1:027": "article-C6-B169-数学_1-027-15d5cebeb8",
-    "数学_1:030": "article-C6-B169-数学_1-030-9f87bbee97"
+    "数学_1:030": "article-C6-B169-数学_1-030-9f87bbee97",
+    "数学_1:028": "article-C8-FOLIO-数学_1-028-3990722d67",
+    "数学_1:029": "article-C8-FOLIO-数学_1-029-49a6d5bdac"
   },
   "record_ids": [
     "mapping-C6-B169",
     "article-C6-B169-数学_1-027-15d5cebeb8",
     "article-C6-B169-数学_1-030-9f87bbee97",
     "article-C6-B169-数学_1-028-partial",
-    "article-C6-B169-数学_1-029-partial"
+    "article-C6-B169-数学_1-029-partial",
+    "article-C8-FOLIO-数学_1-028-3990722d67",
+    "article-C8-FOLIO-数学_1-029-49a6d5bdac"
   ],
   "reviewed_pdf_pages": [
     75,
@@ -60,13 +61,13 @@
   ],
   "checkpoint_article_sha256": {
     "数学_1:027": "226da50a8d389522f68cb51f6cde1f52e13ddaa58922e13fba8d3d77e0223387",
-    "数学_1:028": "2e989703c35af90807e9368bdd27bcfc49d5846fe81289d24e900444b1b91433",
-    "数学_1:029": "695e8ba2b21cc779c5b2b4cd4ce7ce0b87773989e6d7b02b856ff37f783abdf0",
+    "数学_1:028": "563358588cba2f4c5122e71a2cea75e966955f73313a4aaad21ee8f2c1a76905",
+    "数学_1:029": "859cf0d7050636b5a619dc8995a12e3c3fb19c59af07375cc9ac17f27705cd83",
     "数学_1:030": "9fc9b76f7dea1ba8d9e3372904855649a5a76ac96e234b2fd47f789948efe5ff"
   },
-  "updated_at": "2026-12-17T23:29:57.147670+00:00",
+  "updated_at": "2026-12-18T02:23:01.488665+00:00",
   "finished_at": "2026-12-17T23:29:57.147682+00:00",
-  "next_action": "Continue C6-B170 at Mathematics I 031 on PDF 81.",
+  "next_action": "All target articles have current scan transcription evidence. See the folio finding for the inference.",
   "changed_files": [
     "assets/restored/数学_1/028-exponents-board.png",
     "assets/restored/数学_1/029-negative-root-crossed.png",
@@ -90,5 +91,9 @@
     "source/articles/数学_1/029.json",
     "source/articles/数学_1/030.json",
     "source/context/illus.json"
+  ],
+  "observations": [
+    "数学_1:028: rechecked transcription; validated inferred folio, not a visible numeral. F007 resolved for article use.",
+    "数学_1:029: rechecked transcription; validated inferred folio, not a visible numeral. F007 resolved for article use."
   ]
 }

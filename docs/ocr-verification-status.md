@@ -9,13 +9,13 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1617 verified articles, 3,370 mappings with visual
-evidence, 2,886 pages covered by known verified articles and 2,843 pages meeting
-the whole-page completeness rule.
+totals are 1,902 sources, 1,620 verified articles, 3,372 visually observed folios,
+2 inferred folios, 2,889 pages covered by known verified articles and 2,845
+pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
-Read the [C7 validation report](migration/c7-validation-report.md) and [unresolved article list](migration/c7-unresolved-articles.csv).
-Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. Mathematics I 028–029 remain on a folio hold at PDF 78 (F007).
+Read the [C7 validation report](migration/c7-validation-report.md) and [C7 exception snapshot](migration/c7-unresolved-articles.csv).
+Astronomy I articles 087 and 096 and the 117 earlier-batch partial reviews retain their holds. The Mathematics I and Physics II unreadable-folio findings were resolved separately below.
 
 ## C8 recheck: PDF-to-ebook accuracy
 
@@ -29,7 +29,7 @@ hold is unchanged. F007 remains open: Math I 028/029 text and figures
 matched, but the printed folio on PDF 78 is still not visible.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r3`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r4`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -46,9 +46,16 @@ Math I 031–032 retain two print anomalies in the original material, with
 distinct reader notes so readers can distinguish them from OCR errors.
 Math I 030/033–035 match the source. Physics II 005 now has corrected text,
 its original drawing, and the observed PDF20-only article boundary. The
-page-6 folio is inferred, not visible, so F085 remains open and 005 is not
-included in the verified reading copy. Coverage was reconciled without
-changing the folio observation.
+page-6 folio was initially left open pending a distinct inference rule.
+Coverage was reconciled without changing the folio observation.
+
+The owner confirmed that the two page numbers can be inferred. Mathematics I
+PDF78 is printed 64, bracketed by visible 63 and 65; Physics II PDF20 is
+printed 6, bracketed by visible 5 and 7. Both missing digits remain unobserved
+in evidence. F007/F085 are resolved for article use, and the three articles
+(Math I 028/029, Physics II 005) now have current scan transcription evidence
+and explicit inferred-page labels in the local ebook. The older C7 exception
+CSV remains a snapshot; the local build evaluates the live evidence.
 
 Next audit: Math I 036–038, Earth Science I 013–015, and Plant I 014–016,
 after excluding any holds or unsafe procedures; correct source text and
