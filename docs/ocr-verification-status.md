@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r38`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r39`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -398,6 +398,14 @@ rendered catalogues r4 and r37 confirms that the nine count differences are
 exactly F175–F183 editorial holds, with no replacement or lost entry IDs.
 Proceed with the next safe independent ranges; keep the actual webapp as the
 deliverable and verify before any reader or publication transition.
+
+Meteorology I 072 now has its complete original hail diagram; text/byline
+matched and existing safety exclusions for unrelated neighbors were not reopened.
+On commit e148547e, all 121 review batch files changed since the start of
+this run validated against the live source with zero mismatches. This
+validates the evidence links, not unread or held scan text. Continue with
+the remaining independently safe ranges. The reader’s first verified browser
+examples and stable-ID handoff described above remain the webapp baseline.
 
 ## Offline release preflight
 

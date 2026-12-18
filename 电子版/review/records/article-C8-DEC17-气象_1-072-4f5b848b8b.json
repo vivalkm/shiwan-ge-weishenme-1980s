@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-072-4f5b848b8b",
+  "kind": "article_transcription",
+  "article_id": "气象_1:072",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "4f5b848b8b636110a846e0d2efb8c980272be93dac5504d184cce46d13bfd5b8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:51:23.916275+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 钱自强.\nbody: Complete original descriptive hail development text and signed byline checked; no practical safety advice treated as modern guidance.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered complete landscape and original embedded labels of the hail diagram.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    157,
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hail-updraft-and-downdraft",
+      "before": "assets/restored/气象_1/072-hail-updraft-and-downdraft.png",
+      "after": "assets/restored/气象_1/072-hail-updraft-and-downdraft-full.png",
+      "why": "Original complete figure PDF 158, normalized box (0.457, 0.173, 0.902, 0.404)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Original PDF 157 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Original PDF 158 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Original PDF 159 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
