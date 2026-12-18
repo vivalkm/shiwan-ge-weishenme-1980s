@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-017-4afce8257f",
+  "kind": "article_transcription",
+  "article_id": "地学_1:017",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "4afce8257fd9a44218c4924f815888b1121bc97d11572bcd59b8dc65953fe11a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:08.145795+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 冷兆和.\nbody: Compared all five paragraphs and restored two omitted 的.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both SVGs decoded and compared directly with full native original images.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    50,
+    51
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "是在海底建造吗？",
+      "after": "是在海底建造的吗？",
+      "why": "PDF50 prints 的 before 吗."
+    },
+    {
+      "target": "p004",
+      "before": "一幢幢房屋哩",
+      "after": "一幢幢的房屋哩",
+      "why": "PDF51 prints 的 before 房屋."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Printed 37: title, intact column drawing, p002 source wording, continues on PDF51."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Scan footer says 33; sequential page 38 inferred from visible 37 and 39. Complete flood drawing, continuation, and 冷兆和 credit."
+    }
+  ],
+  "images": []
+}

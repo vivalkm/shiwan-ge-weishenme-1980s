@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-014-3bde639351",
+  "kind": "article_transcription",
+  "article_id": "地学_1:014",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "3bde639351cd997549120570bf72687e66b1eefccb540e1c5af39dc3b935cd95",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:02.813445+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 张庆麟.\nbody: Compared complete original paragraphs and historical references.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original magnetic-declination illustration intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    43,
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "我国北宋时代著名科学家沈括",
+      "after": "我国北宋时代的著名科学家沈括",
+      "why": "PDF43 / folio30 prints 的 at the first physical line end."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Printed 30 heading, exact p002 wording."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Printed 31 complete original diagram and long paragraph."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Printed 32 concluding body and 张庆麟."
+    }
+  ],
+  "images": []
+}

@@ -173,6 +173,11 @@ def build(out, illustrated=False):
             if inferred:
                 labels = '、'.join(str(p['printed_page']) for p in inferred)
                 body += f'<p class="note">第 {e(labels)} 页的页码根据相邻页推定。</p>'
+                for folio in inferred:
+                    if 'conflicting_observed_folio' in folio:
+                        observed = e(folio['conflicting_observed_folio'])
+                        logical = e(folio['printed_page'])
+                        body += f'<p class="note">扫描页角可见 {observed}，本版按前后页顺序记为 {logical}。</p>'
             for tag, value, asset in blocks:
                 value = value.replace('\r\n', '\n').replace('\r', '\n')
                 if tag:

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-013-06f4a05b69",
+  "kind": "article_transcription",
+  "article_id": "地学_1:013",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "06f4a05b697e0671f44349e7ee95033ff76cd8a095e584b8ef5f9e7b427251c6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:00.242774+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 正文无署名.\nbody: Compared complete original prose and the page seam.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original SVG artworks are intact; corrected mismatched reader-added descriptions.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig019",
+      "before": "司南插图",
+      "after": "地球磁极与磁场示意",
+      "why": "PDF41 actual globe/field drawing; editorial alt description, no original caption."
+    },
+    {
+      "target": "fig020",
+      "before": "指南针与地磁示意",
+      "after": "司南和指南针",
+      "why": "PDF42 upper 司南 and lower compass; editorial alt description, no original caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed 28 heading, text, Earth diagram without a printed caption."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed 29 compass pair, text closes without a credit."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-016-1c56a1ea16",
+  "kind": "article_transcription",
+  "article_id": "植物_1:016",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1c56a1ea1630dcfb69d64bcbf8f3641bc6beeee68d035064b73ffbdd69bbdfdf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:16.279399+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Compared full prose and original folios.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored all original stems, roots and embedded plant labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    49,
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-stem-structure-reed-and-wheat",
+      "before": "assets/restored/植物_1/016-stem-structure-reed-and-wheat.png",
+      "after": "assets/restored/植物_1/016-stem-structure-reed-and-wheat-full.png",
+      "why": "Original complete figure PDF 49, normalized box (0.086, 0.296, 0.36, 0.865)."
+    },
+    {
+      "target": "fig-bamboo-stems-and-cutaway",
+      "before": "assets/restored/植物_1/016-bamboo-stems-and-cutaway.png",
+      "after": "assets/restored/植物_1/016-bamboo-stems-and-cutaway-full.png",
+      "why": "Original complete figure PDF 50, normalized box (0.624, 0.133, 0.875, 0.617)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Printed 34 heading and labeled reed/wheat diagram."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Printed 35 full bamboo cutaway and signed 汪嘉熙 ending."
+    }
+  ],
+  "images": []
+}

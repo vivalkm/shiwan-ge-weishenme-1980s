@@ -48,6 +48,11 @@ class InferredFolioTests(unittest.TestCase):
             self.assertFalse(R.valid_inferred_mapping(page, bad))
         self.assertFalse(R.valid_inferred_mapping(dict(page, observed_printed_page=64), {77: left, 79: right}))
         self.assertFalse(R.valid_inferred_mapping(dict(page, candidate_printed_page=65), {77: left, 79: right}))
+        self.assertFalse(R.valid_inferred_mapping(dict(page, observed_printed_page=33), {77: left, 79: right}))
+        conflict = dict(page, observed_printed_page=33, mapping_record_ids=['mapping-conflict'])
+        self.assertTrue(R.valid_inferred_mapping(conflict, {77: left, 79: right}))
+        conflict['observed_printed_page'] = 64
+        self.assertFalse(R.valid_inferred_mapping(conflict, {77: left, 79: right}))
 
 
 class ReviewTests(unittest.TestCase):

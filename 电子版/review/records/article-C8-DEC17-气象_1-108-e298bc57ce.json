@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-108-e298bc57ce",
+  "kind": "article_transcription",
+  "article_id": "气象_1:108",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "e298bc57ce600d95b7b5cbfe46f6699b90b9378219a8a1bc900b11e77d2a2f7b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:22.001754+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 钱自强.\nbody: Original numerical values and text match after restoring one punctuation mark.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original rain/base lines, ground and bystanders without adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    220,
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p010",
+      "before": "如在1971年5月26日入梅",
+      "after": "如在1971年，5月26日入梅",
+      "why": "PDF222 visibly prints the comma at the physical line end."
+    },
+    {
+      "target": "fig-meiyu-warm-air-over-cold-front",
+      "before": "assets/restored/气象_1/108-meiyu-warm-air-over-cold-front.png",
+      "after": "assets/restored/气象_1/108-meiyu-warm-air-over-cold-front-full.png",
+      "why": "Original complete figure PDF 221, normalized box (0.088, 0.143, 0.51, 0.323)."
+    },
+    {
+      "target": "fig-meiyu-late-season-front",
+      "before": "assets/restored/气象_1/108-meiyu-late-season-front.png",
+      "after": "assets/restored/气象_1/108-meiyu-late-season-front-full.png",
+      "why": "Original complete figure PDF 221, normalized box (0.419, 0.682, 0.875, 0.836)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed 205 heading and opening before the two weather diagrams."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Printed 206 first and second rain/front illustrations and continuation."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed 207 exact p010 dating and 钱自强 credit."
+    }
+  ],
+  "images": []
+}

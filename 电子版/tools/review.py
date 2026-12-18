@@ -71,14 +71,20 @@ def content_hash(article, figures):
 
 
 def valid_inferred_mapping(page, by_page):
-    """Exactly one unreadable folio bracketed by two visibly numbered body pages."""
+    """One unreadable or contradictory folio bracketed by two visible body folios."""
     proof = page.get('inference')
     if (not isinstance(proof, dict) or set(proof) != {'printed_page', 'anchors', 'note'}
             or not isinstance(proof['note'], str) or not proof['note'].strip()
-            or page['observed_printed_page'] is not None or page['mapping_record_ids']
             or page['inclusion'] != 'included' or page['classification'] != 'body'):
         return False
     n, printed = page['pdf_page'], proof['printed_page']
+    observed = page['observed_printed_page']
+    if observed is None:
+        if page['mapping_record_ids']:
+            return False
+    elif (type(observed) is not int or observed <= 0 or observed == printed
+          or not page['mapping_record_ids']):
+        return False
     if (type(printed) is not int or printed < 2 or printed != page['candidate_printed_page']
             or proof['anchors'] != [n - 1, n + 1]):
         return False
@@ -118,14 +124,15 @@ def reconcile_coverage(old, new):
     merged = json.loads(json.dumps(new))
     for before, after in zip(old['pages'], merged['pages']):
         if before['mapping_status'] == 'inferred':
-            for key in ('classification', 'inclusion', 'inclusion_basis'):
+            for key in ('classification', 'inclusion', 'inclusion_basis',
+                        'observed_printed_page', 'mapping_record_ids'):
                 after[key] = before[key]
             if before['inference']['printed_page'] == after['candidate_printed_page']:
                 after['mapping_status'] = 'inferred'
                 after['inference'] = before['inference']
             else:
                 after['mapping_status'] = 'needs_review'
-        if before['mapping_record_ids']:
+        elif before['mapping_record_ids']:
             for key in ('classification', 'inclusion', 'inclusion_basis', 'observed_printed_page', 'mapping_status', 'mapping_record_ids'):
                 after[key] = before[key]
             if after['observed_printed_page'] != after['candidate_printed_page']:
@@ -361,7 +368,10 @@ def effective_state(article, figures, index):
             if not page or page['inclusion'] != 'included':
                 issues.append(f'PDF page {n} lacks confirmed mapping/inclusion')
             elif page['mapping_status'] == 'inferred' and valid_inferred_mapping(page, page_index):
-                inferred.append({'pdf_page': n, 'printed_page': page['inference']['printed_page']})
+                folio = {'pdf_page': n, 'printed_page': page['inference']['printed_page']}
+                if page['observed_printed_page'] is not None:
+                    folio['conflicting_observed_folio'] = page['observed_printed_page']
+                inferred.append(folio)
             elif page['mapping_status'] != 'verified':
                 issues.append(f'PDF page {n} lacks confirmed mapping/inclusion')
     good = []

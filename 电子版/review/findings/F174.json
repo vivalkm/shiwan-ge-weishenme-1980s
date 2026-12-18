@@ -1,0 +1,25 @@
+{
+  "id": "F174",
+  "status": "resolved",
+  "severity": "normal",
+  "kind": "folio_conflict",
+  "volume_id": "地学_1",
+  "pdf_pages": [
+    51
+  ],
+  "printed_pages": [
+    38
+  ],
+  "related_article_ids": [
+    "地学_1:017"
+  ],
+  "summary": "Original scan visibly reads 33 at the footer of PDF51; the established sequential position is 38.",
+  "evidence_record_ids": [
+    "mapping-C8-EARTH51-AS-SCANNED",
+    "mapping-C6-B113"
+  ],
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "recorded_at": "2026-12-18T02:27:31.428766+00:00",
+  "next_action": "Keep the printed-looking mark and sequential location separate. Another same-edition scan could establish whether the conflicting digit is in the original printing.",
+  "resolution": "Use and label logical page 38 as inferred from visible 37 and 39. Preserve observed 33 and the alternate historical mapping record without rewriting either."
+}

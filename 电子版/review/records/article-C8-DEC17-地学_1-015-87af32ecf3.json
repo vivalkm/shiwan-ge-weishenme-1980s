@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-015-87af32ecf3",
+  "kind": "article_transcription",
+  "article_id": "地学_1:015",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "87af32ecf3fbb300f49bfdf34f8d56030d20c52489cf28f430ec7b7bc6a31992",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:05.461961+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 石凡.\nbody: Compared full target article and its paragraph sequence.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original illustrations intact, descriptions corrected.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    45,
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig022",
+      "before": "地壳断裂运动",
+      "after": "带自转方向箭头的地球示意图",
+      "why": "PDF46 original illustrates the rotating Earth, not fractures."
+    },
+    {
+      "target": "fig023",
+      "before": "地幔物质运动",
+      "after": "公共汽车急刹车时的惯性示意图",
+      "why": "PDF47 image depicts passengers in a braking bus. These descriptions are editorial, not source captions."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Printed 32 begins below preceding article credit."
+    },
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Printed 33 complete Earth shape/rotation art."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed 34 complete bus drawing and 石凡 credit."
+    }
+  ],
+  "images": []
+}

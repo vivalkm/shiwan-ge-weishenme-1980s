@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-015-107b325660",
+  "kind": "article_transcription",
+  "article_id": "植物_1:015",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "107b32566083e39a30d3aa32e2d01a5978be9bc8d5e872422c95beb6d6c92e5f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:13.584811+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 孙鸿乔.\nbody: Complete prose and paragraph flow match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete four-panel illustration; second existing figure intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    46,
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-gravity-orientation-comparison",
+      "before": "assets/restored/植物_1/015-gravity-orientation-comparison.png",
+      "after": "assets/restored/植物_1/015-gravity-orientation-comparison-full.png",
+      "why": "Original complete figure PDF 47, normalized box (0.196, 0.683, 0.744, 0.855)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Printed 31 title and opening."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed 32 complete four-panel orientation figure."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed 33 second intact diagram and 孙鸿乔."
+    }
+  ],
+  "images": []
+}

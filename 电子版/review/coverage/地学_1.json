@@ -1088,12 +1088,20 @@
       "classification": "body",
       "inclusion": "included",
       "inclusion_basis": "visual_mapping_observation",
-      "observed_printed_page": 38,
-      "mapping_status": "verified",
+      "observed_printed_page": 33,
+      "mapping_status": "inferred",
       "mapping_record_ids": [
-        "mapping-C6-B113"
+        "mapping-C8-EARTH51-AS-SCANNED"
       ],
-      "transcription_status": "unreviewed"
+      "transcription_status": "unreviewed",
+      "inference": {
+        "printed_page": 38,
+        "anchors": [
+          50,
+          52
+        ],
+        "note": "Two readers see 33 on the scan. Consecutive physical pages visibly read 37 and 39, and the full article continues directly from PDF50 onto PDF51. Use inferred sequential position 38 in the reader. No claim whether this is a printed misnumbering or a scan alteration."
+      }
     },
     {
       "pdf_page": 52,

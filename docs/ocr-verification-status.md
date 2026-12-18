@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,620 verified articles, 3,372 visually observed folios,
-2 inferred folios, 2,889 pages covered by known verified articles and 2,845
+totals are 1,902 sources, 1,620 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,889 pages covered by known verified articles and 2,844
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -25,11 +25,11 @@ Corrected Mathematics I 020/021/026, Earth Science I 001/006, Plant I
 contaminated figure crops were replaced with complete source crops. Math I
 026 preserves the originally printed superscript with a separate source
 note. Math I 067 received only two safe-partial OCR corrections; its F008
-hold is unchanged. F007 remains open: Math I 028/029 text and figures
-matched, but the printed folio on PDF 78 is still not visible.
+hold is unchanged. This pass found no text or figure discrepancies in Math I
+028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r4`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r5`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -57,9 +57,18 @@ in evidence. F007/F085 are resolved for article use, and the three articles
 and explicit inferred-page labels in the local ebook. The older C7 exception
 CSV remains a snapshot; the local build evaluates the live evidence.
 
-Next audit: Math I 036–038, Earth Science I 013–015, and Plant I 014–016,
-after excluding any holds or unsafe procedures; correct source text and
-figures before regenerating the verified reading copy.
+The next five-batch recheck corrected 12 articles across Earth Science I,
+Plant I/II, and Meteorology I, including 13 complete replacement figure
+crops. Math I 036–038 matched their scans; two genuine source math
+imprecisions are explained in separate reader notes, not changed in the text.
+Earth Science I PDF51 visibly shows 33 while adjacent folios are 37 and 39.
+Preserve the visible 33 in evidence and label the consecutive reader
+position 38 as inferred (F174). Earth Science I 017 remains text-verified.
+The visual/whole-page counts therefore each fall by one, without removing
+any verified articles.
+
+Next audit: Math I 039–041, Earth Science I 016/018/019, and Plant I
+017–019 after checking the findings queue; do not reopen held procedures.
 
 ## Offline release preflight
 

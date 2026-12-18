@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-014-bb2f90997f",
+  "kind": "article_transcription",
+  "article_id": "植物_1:014",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "bb2f90997fb6b5534285d3528a117bc0f518ab2d9d3d76bc415842516dab5c1a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:28:10.943164+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 许定发.\nbody: Text and exact captions match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both complete root figures without body text; kept printed captions as separate text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    44,
+    45,
+    46
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wheat-fibrous-root-system",
+      "before": "assets/restored/植物_1/014-wheat-fibrous-root-system.png",
+      "after": "assets/restored/植物_1/014-wheat-fibrous-root-system-full.png",
+      "why": "Original complete figure PDF 45, normalized box (0.122, 0.287, 0.268, 0.607)."
+    },
+    {
+      "target": "fig-root-cross-section",
+      "before": "assets/restored/植物_1/014-root-cross-section.png",
+      "after": "assets/restored/植物_1/014-root-cross-section-full.png",
+      "why": "Original complete figure PDF 45, normalized box (0.109, 0.631, 0.284, 0.839)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Printed 29 opening and title."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Printed 30 both original root drawings and captions."
+    },
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Printed 31 final paragraphs, 许定发 credit."
+    }
+  ],
+  "images": []
+}
