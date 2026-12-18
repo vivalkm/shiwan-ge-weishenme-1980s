@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-094-1f60772074",
+  "kind": "article_transcription",
+  "article_id": "物理_2:094",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "1f60772074869c26238e97d6d9bde5e1169b9e443b66a24fa90be4e4244db65d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:35:12.787908+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 朱章.\nbody: Complete original conceptual prose and printed terms compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original illustrations already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    169,
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "转向激磁线圈里电流所产生的磁场方向",
+      "after": "转向激发线圈里电流所产生的磁场方向",
+      "why": "PDF 171 prints 发 in this phrase; the earlier correctly printed 磁 is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Original PDF 169 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Original PDF 170 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Original PDF 171 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r29`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r30`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -316,6 +316,21 @@ electrical material was not rechecked.
 For safe new spans continue Earth I 114–118, Meteorology I 031 onward, Plant I
 098–102, Physics II 091–095, and the next safe Astronomy I spans after the
 Plant II restored-entry review; skip existing editorial holds.
+
+Continuing scan check: Meteorology I 031–035 and Physics II 091–095 were
+checked within their safe scope. Corrected the historical place-name glyph in
+Meteorology I 032 and one printed character in Physics II 094; restored both
+original vehicle drawings in 092. Meteorology I 036–040 matches without changes. Existing Physics II 095 hold
+was not opened.
+Five separate read-only batches continue; integrate into the versioned source
+and validate the existing reader, without building a separate landing page.
+
+Additional safe no-change checks: Earth I 114–115/117 and Animals I 007–008
+match the original; Earth I 116 has an outstanding crop correction only.
+Neighboring historical holds and unsafe scopes were not reopened. For reader
+integration, stable-ID URLs/search remain the first change. Verify visible scan
+captions as well: the structured-image renderer currently places standalone
+caption text in a screen-reader-only span.
 
 ## Offline release preflight
 

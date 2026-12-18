@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-092-387db2c2cf",
+  "kind": "article_transcription",
+  "article_id": "物理_2:092",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "387db2c2cfe30d466185b8b659917183770c2ae485d9d0045a8538ef329dfcc2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:35:09.743170+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 张世经.\nbody: Original conceptual transport prose and signature match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both complete vehicle drawings, including wheels and original embedded label.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-two-pole-trolleybus",
+      "before": "assets/restored/物理_2/092-two-pole-trolleybus.png",
+      "after": "assets/restored/物理_2/092-two-pole-trolleybus-full.png",
+      "why": "Original complete figure PDF 167, normalized box (0.268, 0.632, 0.834, 0.774)."
+    },
+    {
+      "target": "fig-single-pole-tram-and-motor-return",
+      "before": "assets/restored/物理_2/092-single-pole-tram-and-motor-return.png",
+      "after": "assets/restored/物理_2/092-single-pole-tram-and-motor-return-full.png",
+      "why": "Original complete figure PDF 168, normalized box (0.102, 0.426, 0.368, 0.504)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Original PDF 167 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Original PDF 168 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

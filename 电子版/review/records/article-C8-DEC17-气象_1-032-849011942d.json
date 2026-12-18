@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-032-849011942d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:032",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "849011942d6d53a4d3a88d32f689bd4ce1dfbf5b0bf726a5e0910af13be3798d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:35:06.243610+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 林之光.\nbody: Complete original text and physical folios checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original figures complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    84,
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "内丘县獐狕公社",
+      "after": "内丘县獐狐公社",
+      "why": "Original PDF 87 has the printed 狐 glyph; keep the historical spelling."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Original PDF 84 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Original PDF 85 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
