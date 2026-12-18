@@ -54,9 +54,37 @@ python -B "电子版/.work/reader-route-proof-03723be2/corpus-edge-smoke.py" --s
 
 Open http://127.0.0.1:8769/index.html and use Ctrl+C to stop. The launcher and
 saved test result are local proof artifacts, not tracked production code.
-Moving the tested routing and verified-data build into the existing app
-is a separate integration step. Leave uncertain links and archival material
-outside the verified output.
+**Main-reader integration (2026-12-17):** Stable-ID navigation is now in
+the existing app source, with legacy page and ordinal compatibility.
+Search results and approved recommendations carry stable links. The
+new verified-only build uses a committed revision of the existing app,
+and skips unresolved articles before reading any body. It never updates
+the normal checkout's generated data/exports or the old open preview.
+
+From the repository root, generate a new local copy:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --output 电子版/.work/verified-main-reader
+```
+
+Open the new directory's `index.html` directly in Edge. There is no server
+requirement. The output directory must not already exist; use a fresh name
+when rebuilding. Add `--revision COMMIT` to pin a different integrated source
+revision. The build does not share or publish the directory.
+
+Validation at source revision `83b2d659`: 1,611 verified articles and
+2,544 referenced original figures; 291 entries held out. Passed 40 Node
+route checks, 19 existing Python regression tests, and 19 desktop plus 20
+narrow-width Edge checks using a rebuilt copy of the main reader.
+original-PDF and legacy export controls are disabled in the verified
+build. Uncertain links remain unpinned. To rerun the browser check, use:
+
+```powershell
+python -B 电子版/tools/smoke_verified_reader.py --reader-dir 电子版/.work/verified-main-reader
+```
+
+Add `--mobile` to test narrow layout. `check_verified_reader.py --help`
+shows the exact data and repeat-build checks.
 
 ## C8 recheck: PDF-to-ebook accuracy
 
@@ -520,9 +548,8 @@ their records are partial or have documented exclusions. No archived
 bodies were reopened for this reconciliation. The 173 editorial holds
 and one omitted historical passage remain excluded as before. The
 current scan audit stops at 1,611 verified of 1,902, not at full-book
-verification. The separate next app step is to integrate the tested
-verified-only build and stable links into the tracked reader without
-replacing the existing generated files or publishing.
+verification. The app integration described above is a separate local
+step and neither changes these verification states nor republishes the book.
 
 ## Offline release preflight
 
