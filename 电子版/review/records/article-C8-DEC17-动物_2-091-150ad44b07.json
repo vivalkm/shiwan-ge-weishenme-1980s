@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-091-150ad44b07",
+  "kind": "article_transcription",
+  "article_id": "动物_2:091",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "150ad44b07fa99610d8d9d4d55b68d93af6e7dc9aee3419da60fdd839fa05649",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:37:19.772792+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪松.\nbody: Complete benign original article and 29 speed values independently checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No original figure; table position and numbers unchanged while restoring glosses.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    161,
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "data001",
+      "before": "鼩鼱",
+      "after": "鼩鼱〔qújīng〕",
+      "why": "PDF161 prints qújīng."
+    },
+    {
+      "target": "data001",
+      "before": "红背䶄",
+      "after": "红背䶄〔píng〕",
+      "why": "PDF161 prints píng."
+    },
+    {
+      "target": "data001",
+      "before": "鬣狗",
+      "after": "鬣〔liè〕狗",
+      "why": "PDF162 prints liè between the two characters."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Original PDF 161 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Original PDF 162 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Original PDF 163 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

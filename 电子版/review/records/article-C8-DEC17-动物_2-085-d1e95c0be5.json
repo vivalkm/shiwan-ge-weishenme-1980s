@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-085-d1e95c0be5",
+  "kind": "article_transcription",
+  "article_id": "动物_2:085",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "d1e95c0be5c3a80b2707535665325a9324f21d40c414878786581883559d0f5c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:37:26.514559+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 盛和林.\nbody: Complete benign original digestive anatomy article and signed source matched except one legacy transcription insertion.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both scan-complete figures are already intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "一般动物只有一个胃室",
+      "after": "一般动物只有一个室",
+      "why": "PDF152 starts the next prose line with 室; the nearby 胃 belongs solely to the illustration label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Original PDF 151 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Original PDF 152 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF 153 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

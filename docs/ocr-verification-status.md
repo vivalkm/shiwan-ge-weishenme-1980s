@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r58`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r59-rebuilt`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -479,6 +479,8 @@ Animals II 013 restores the original pronunciation on PDF 37; Animals II 033 res
 Animals II 036/041/046 restore the printed glosses 兀鹫〔jiù〕, 隼〔sǔn〕, 鹭鸶〔lùsī〕 and 纸鹞〔yào〕. Animals II 043 restores the printed 的 after the quotation. The source-complete figures and stable IDs are unchanged.
 
 Animals II 051 now carries the original byline 沈弁君, confirmed against the PDF 101 signature and the same author’s signature on PDF 36. Animals II 054 restores the original 的 in PDF 107. Its complete original bird figure and round border are now present. Both article IDs are unchanged.
+
+Animals II 088 and 091 restore the missing original pronunciation glosses, preserving the original quote and table placement. Animals II 092 retains all 32 printed lifespan values, including 熊 84, and restores the original 年 units. Animals II 085 restores the source wording 一个室, without the nearby illustration label’s 胃 incorrectly inserted into prose. Both original figures remain unchanged. The canonical reader builds from editable source and does not reapply the historical correction snapshot.
 
 ## Offline release preflight
 
