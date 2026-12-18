@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r12`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r13`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -148,8 +148,8 @@ live review evidence: 1,618 articles included, 284 excluded.
 The subsequent pass corrected Math I 080/082 and Plant I 048, restored the
 complete Physics II 025 figure, and confirmed unchanged companions in these
 ranges. Math I 082 follows the printed exponent and explains the correct algebra
-in a separate note. Plant I 052 remains unverified; the inherited figure is part
-of the next distinctly titled article and is not shown in the verified ebook.
+in a separate note. Plant I 052 remains scan-verified under the earlier pass, but a legacy figure
+was found assigned to it incorrectly; see the follow-up below.
 
 The next pass restored a missing phonetic gloss in Math I 083, fixed Earth I 047
 and Plant II 031–033, restored Math I 084's full ray and six Physics II figures
@@ -160,8 +160,17 @@ on its prior hold. Plant I 053 comprises two independently signed headings on
 PDF 126–129; the second historical practical passage remains unverified, and
 neither article has been changed in this checkpoint.
 
-Continue without an approval checkpoint: Math I 087–091, Earth Science I
-049–053, Plant I 053–057 safe scope, Plant II 026–029, and Physics II 031–035.
+Math I 087–091 and Earth Science I 049–053 matched the scans; the neighboring
+Earth Science splits were also verified as separate headings. Plant II 023/024/027
+and Physics II 031–033 now match the checked source text and figure bounds.
+Plant II 021/022/025/026/028/029 and Physics II 035 needed no changes; Physics II
+034 remains on its previous hold. Plant I 052's legacy figure belongs to the
+next titled article, not 052. Restore that missing first essay separately and
+remove the misplaced duplicate without changing 052's original wording.
+
+Continue without an approval checkpoint: Math I 092–096, Earth Science I
+054–058, Plant I 053 restoration and 054/056/057 safe scope, Plant II 016–020,
+and Physics II 036–040. Continue consecutive non-overlapping reviews.
 Use the fallback only if the active review session is interrupted.
 
 

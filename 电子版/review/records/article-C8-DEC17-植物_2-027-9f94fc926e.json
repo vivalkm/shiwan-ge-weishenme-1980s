@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-027-9f94fc926e",
+  "kind": "article_transcription",
+  "article_id": "植物_2:027",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "9f94fc926e27bb08b0e3ec6367352567598f6b4038b278ceec529bc15016626f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:03:12.120607+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 俞宏溉、刘清.\nbody: Complete original prose, punctuation, and numbers checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original artwork checked.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "0～3°C低温条件，经过35天",
+      "after": "0～3°C低温条件经过35天",
+      "why": "The enlarged original on PDF 68 omits the comma."
+    },
+    {
+      "target": "p004",
+      "before": "播种在大田里，同样",
+      "after": "播种在大田里；同样",
+      "why": "PDF 69 prints a semicolon."
+    },
+    {
+      "target": "p006",
+      "before": "加速世代、缩短育种年限",
+      "after": "加速世代、缩短育种的年限",
+      "why": "PDF 69 prints 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Original PDF 68 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Original PDF 69 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

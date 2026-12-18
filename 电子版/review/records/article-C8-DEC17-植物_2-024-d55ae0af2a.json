@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-024-d55ae0af2a",
+  "kind": "article_transcription",
+  "article_id": "植物_2:024",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d55ae0af2a1fa7f0f91fcd479d44faefee89ad15c20a163343d2313287c55a74",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:03:08.839274+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄智明.\nbody: Full original text is unchanged.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the complete leaves and roots, without nearby prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    63,
+    64
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-young-and-grown-wheat-flooding",
+      "before": "assets/restored/植物_2/024-young-and-grown-wheat-flooding.png",
+      "after": "assets/restored/植物_2/024-young-and-grown-wheat-flooding-full.png",
+      "why": "Original complete figure PDF 63, normalized box (0.051882, 0.415132, 0.254323, 0.828289)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Original PDF 63 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
