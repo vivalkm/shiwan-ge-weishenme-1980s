@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-114-6d939e4b06",
+  "kind": "article_transcription",
+  "article_id": "植物_2:114",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "6d939e4b063ebbedc463cb4006a90a20c967d895a38c19bbf6d88170f92be93c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:22:02.296757+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 熊助功.\nbody: Complete original descriptive nutritional and botanical prose compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full original crop without stray neighboring text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    226,
+    227,
+    228
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-carrot-leaves-and-root",
+      "before": "assets/restored/植物_2/114-carrot-leaves-and-root.png",
+      "after": "assets/restored/植物_2/114-carrot-leaves-and-root-full.png",
+      "why": "Original complete figure PDF 227, normalized box (0.077314, 0.127632, 0.296033, 0.384211)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Original PDF 226 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Original PDF 227 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Original PDF 228 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-067-c673e66a08",
+  "kind": "article_transcription",
+  "article_id": "物理_2:067",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "c673e66a08bbea2e488a6604da21e4c4dd37f8fcda5264468162406c00f8407b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:22:05.695335+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杜嘉珍.\nbody: Full original fiber-optics exposition checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete optical inset and external cord without adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    118,
+    119,
+    120
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fiber-optic-communication-and-layers",
+      "before": "assets/restored/物理_2/067-fiber-optic-communication-and-layers.png",
+      "after": "assets/restored/物理_2/067-fiber-optic-communication-and-layers-full.png",
+      "why": "Original complete figure PDF 118, normalized box ((0.067, 0.412, 0.477, 0.719), (0.067, 0.412, 0.248, 0.62), (0.067, 0.607, 0.477, 0.719))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 118,
+      "view": "full_page",
+      "note": "Original PDF 118 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Original PDF 119 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Original PDF 120 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-127-851203ce84",
+  "kind": "article_transcription",
+  "article_id": "数学_1:127",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "851203ce84fd8347c64e7b4b3994b47f12cc4401316bd2ccadaa7e585e20c50b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:21:46.229673+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 姚人杰.\nbody: Complete original wording, examples and numeric notation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the open box’s lower edge and complete lid.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    125,
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-numbered-boxes",
+      "before": "assets/restored/数学_1/127-numbered-boxes.png",
+      "after": "assets/restored/数学_1/127-numbered-boxes-full.png",
+      "why": "Original complete figure PDF 125, normalized box (0.233, 0.706, 0.801, 0.895)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Original PDF 125 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Original PDF 127 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

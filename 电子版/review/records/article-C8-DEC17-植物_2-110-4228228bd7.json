@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-110-4228228bd7",
+  "kind": "article_transcription",
+  "article_id": "植物_2:110",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "4228228bd76fb19cf3c00f14f84dc09e6b7186327890ccbb034d9bc1ba502bc9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:21:52.536220+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Complete original prose and printed seam checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both bulbs and all numbered labels without nearby prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-onion-section-and-bulb",
+      "before": "assets/restored/植物_2/110-onion-section-and-bulb.png",
+      "after": "assets/restored/植物_2/110-onion-section-and-bulb-full.png",
+      "why": "Original complete figure PDF 221, normalized box (0.08647, 0.648026, 0.429298, 0.829605)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Original PDF 221 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Original PDF 222 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

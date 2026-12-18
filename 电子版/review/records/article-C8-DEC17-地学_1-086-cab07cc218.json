@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-086-cab07cc218",
+  "kind": "article_transcription",
+  "article_id": "地学_1:086",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "cab07cc21878bb69a95363df6af4973099deebb4947a999265d21fe0db5d9064",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:21:49.428598+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 冷兆和.\nbody: Unchanged archival text retains its prior source evidence; only the benign natural tidal diagram is corrected, not the historical demonstration.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both original panels and labels without text bleed.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    215,
+    216
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig002",
+      "before": "assets/restored/地学_1/086-p216-ocr-02.svg",
+      "after": "assets/restored/地学_1/086-p216-ocr-02-full.png",
+      "why": "Original complete figure PDF 216, normalized box (0.644, 0.132, 0.849, 0.427)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Original PDF 215 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Original PDF 216 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

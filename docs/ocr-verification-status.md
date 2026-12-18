@@ -32,6 +32,13 @@ reader against verified Chemistry I 001/136, verified Physics I 121 (the restore
 opening), and Animals I 001, whose complete illustration accompanies its verified text. Use the current source revision for coverage, not the planning
 snapshot. Hold review and broader search/enrichment remain separate from scan accuracy.
 
+Browser baseline (2026-12-17): the existing app entry point passed five verified
+cases in Edge with fresh in-memory data and an isolated test profile. Chemistry I
+001/136 opened separately, Physics I 121 opened first, Animals I 001 rendered
+its image, and the four Math I 116 equation crops each rendered once. This
+tests the legacy positional route only. Stable-ID links and search-result
+routing remain the first reader-integration change.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
@@ -44,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r20`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r21`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -238,6 +245,14 @@ and corrected Physics II 061 and Plant II 094/096–098/102 from the scans.
 Plant II 100 is now outside the verified reader under F179; archived text is
 unchanged. Earth I 079–083 needed no corrections. Next ranges: Math I 122–127,
 Earth I 084–088, Plant I 083–087, Plant II 105–109, Physics II 066–070.
+
+Rechecked Math I 122–127 (restored the clipped box drawing in 127), Earth
+I 084–087 (cleaned 086's tidal diagram), Plant II 110–114 (four complete
+scan crops) and Physics II 067 (clean fiber-optic diagram). Plant I 083 now
+has the original title and signature, but no verified body claim and F017
+continues unchanged. Held historical safety passages were not rechecked.
+Continue Math I 128–133, Earth I 089–093, Plant I 084 onward, Plant II 115–119,
+and Physics II 071–075 in separate consecutive ranges.
 
 ## Offline release preflight
 
