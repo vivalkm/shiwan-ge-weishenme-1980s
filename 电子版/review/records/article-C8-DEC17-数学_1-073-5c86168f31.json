@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-073-5c86168f31",
+  "kind": "article_transcription",
+  "article_id": "数学_1:073",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5c86168f3115134c2997efde74b364f7f0c87ea805f784593bee0692ea2f4632",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:07.331795+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈恕行.\nbody: Compared all equations and geometric label references.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete A–G construction without two unrelated lines of prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    212,
+    213
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-trapezoid-centroid-extension",
+      "before": "assets/restored/数学_1/073-trapezoid-centroid-extension.png",
+      "after": "assets/restored/数学_1/073-trapezoid-centroid-extension-full.png",
+      "why": "Original complete figure PDF 213, normalized box (0.252, 0.216, 0.872, 0.427)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Original PDF 212 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Original PDF 213 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

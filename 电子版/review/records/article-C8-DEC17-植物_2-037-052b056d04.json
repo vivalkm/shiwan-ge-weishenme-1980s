@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-037-052b056d04",
+  "kind": "article_transcription",
+  "article_id": "植物_2:037",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "052b056d04fcefb160c196e5649f5c1ecd4ed2ad406a208566d62f8242c62f37",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:17.323846+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄智明.\nbody: Whole safe target prose and byline match.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original roots and printed 根瘤菌 label, and entire field companion diagram.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-soybean-root-nodules",
+      "before": "assets/restored/植物_2/037-soybean-root-nodules.png",
+      "after": "assets/restored/植物_2/037-soybean-root-nodules-full.png",
+      "why": "Original complete figure PDF 89, normalized box (0.582909, 0.208553, 0.828077, 0.459211)."
+    },
+    {
+      "target": "fig-soybean-corn-interplanting",
+      "before": "assets/restored/植物_2/037-soybean-corn-interplanting.png",
+      "after": "assets/restored/植物_2/037-soybean-corn-interplanting-full.png",
+      "why": "Original complete figure PDF 89, normalized box (0.087487, 0.107237, 0.555443, 0.457237)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF 88 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

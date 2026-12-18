@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-046-ad9a3bd165",
+  "kind": "article_transcription",
+  "article_id": "植物_1:046",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ad9a3bd1658c66c7a19cb1eec9bd90844153d09e9c311c96749c53eda671a058",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:42.827266+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Full source compared and one printed pronunciation restored.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing sapling illustration checked and complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    110,
+    111,
+    112
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "在惊蛰和春分前后",
+      "after": "在惊蛰〔zhé〕和春分前后",
+      "why": "PDF110 original explicitly prints the pronunciation zhé."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Original PDF 110 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Original PDF 111 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Original PDF 112 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

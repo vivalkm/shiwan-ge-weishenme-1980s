@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,619 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,888 pages covered by known verified articles and 2,843
+totals are 1,902 sources, 1,618 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,886 pages covered by known verified articles and 2,841
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r9`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r10`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -132,6 +132,25 @@ Physics II 011–015 safe text/figures only, with the 012 source caution to
 resolve separately. Continue at Earth Science I 041–044 and Plant I 039–043
 after screening. No confirmation is needed for ordinary corrections; the
 recovery check does not gate consecutive batches.
+
+### Latest rolling checkpoint
+
+Corrected thirteen additional articles: Math I 072/073, Earth Science I
+044, Plant I 040/046/047, Plant II 037/039, and Physics II 013/014/016/017/020.
+Restored sixteen illustration crops. Math I 071 keeps the printed wording
+with a separate note about the rational number; 075–078 matched the scans.
+Physics II 012 is now the second new reader hold (F176) because a generalized
+historical food-doneness claim should not be presented as dependable advice.
+Original archived text and art are unchanged. Keep old holds, including
+Physics II 015/019, untouched. The local illustrated edition reflects the
+live review evidence: 1,618 articles included, 284 excluded.
+
+Continue without an approval checkpoint: Math I 079–082, Earth Science I
+045 onward (041–044 complete), Plant I 048–050/052, Plant II 035–036/038
+complete without changes then 031–034 after screening, and Physics II
+021–025. Follow up any safe findings returned during this checkpoint before
+starting a competing writer. The recovery check is enabled solely to
+resume the live tracker if this active session is interrupted.
 
 ## Offline release preflight
 

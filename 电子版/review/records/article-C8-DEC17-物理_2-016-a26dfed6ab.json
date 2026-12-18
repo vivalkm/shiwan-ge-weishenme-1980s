@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-016-a26dfed6ab",
+  "kind": "article_transcription",
+  "article_id": "物理_2:016",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "a26dfed6ab4ede7e63af8d514f3aa89120eee37321667104b7009379dfc61ce2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:49.506764+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王燮山.\nbody: Checked whole safe original physics text and numeric values.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full kettle and boiling-point illustrations without prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    36,
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-kettle-at-standard-boiling-point",
+      "before": "assets/restored/物理_2/016-kettle-at-standard-boiling-point.png",
+      "after": "assets/restored/物理_2/016-kettle-at-standard-boiling-point-full.png",
+      "why": "Original complete figure PDF 36, normalized box ((0.615, 0.63, 0.829, 0.864), (0.615, 0.63, 0.829, 0.743), (0.657, 0.739, 0.829, 0.864))."
+    },
+    {
+      "target": "fig-altitude-and-mine-boiling-points",
+      "before": "assets/restored/物理_2/016-altitude-and-mine-boiling-points.png",
+      "after": "assets/restored/物理_2/016-altitude-and-mine-boiling-points-full.png",
+      "why": "Original complete figure PDF 37, normalized box (0.581, 0.512, 0.869, 0.839)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Original PDF 36 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Original PDF 37 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Original PDF 38 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

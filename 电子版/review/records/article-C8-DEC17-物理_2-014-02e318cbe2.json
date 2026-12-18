@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-014-02e318cbe2",
+  "kind": "article_transcription",
+  "article_id": "物理_2:014",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "02e318cbe22a9f89ed48095650224abbca2441d570bb16b785b9943d2d5f9d70",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:27.082829+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Complete original heat-distribution discussion and folio seams matched.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored whole pots and both original lower flames.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-convection-versus-bubbling-pots",
+      "before": "assets/restored/物理_2/014-convection-versus-bubbling-pots.png",
+      "after": "assets/restored/物理_2/014-convection-versus-bubbling-pots-full.png",
+      "why": "Original complete figure PDF 34, normalized box (0.102, 0.729, 0.526, 0.858)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Original PDF 34 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Original PDF 35 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

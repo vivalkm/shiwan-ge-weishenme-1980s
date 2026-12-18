@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-039-83d10e29b9",
+  "kind": "article_transcription",
+  "article_id": "植物_2:039",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "83d10e29b95872153e4ef32f2d5fd9da0d39cb60ae17c41455fbd7a935b90f1e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:20.611791+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 吴国芳.\nbody: All safe original maize prose and boundaries matched.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored entire ears and hand-pollination illustrations, excluding neighboring title and body fragments.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    91,
+    92
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-corn-ears-missing-kernels",
+      "before": "assets/restored/植物_2/039-corn-ears-missing-kernels.png",
+      "after": "assets/restored/植物_2/039-corn-ears-missing-kernels-full.png",
+      "why": "Original complete figure PDF 91, normalized box (0.113937, 0.186184, 0.28586, 0.503947)."
+    },
+    {
+      "target": "fig-hand-pollinating-corn",
+      "before": "assets/restored/植物_2/039-hand-pollinating-corn.png",
+      "after": "assets/restored/植物_2/039-hand-pollinating-corn-full.png",
+      "why": "Original complete figure PDF 91, normalized box (0.201424, 0.615132, 0.773143, 0.8)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Original PDF 91 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Original PDF 92 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

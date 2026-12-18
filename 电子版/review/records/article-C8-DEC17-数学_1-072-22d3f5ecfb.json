@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-072-22d3f5ecfb",
+  "kind": "article_transcription",
+  "article_id": "数学_1:072",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "22d3f5ecfb4344df61315da523243f3b81ca1f5f9698c4b7b0b5ae9c9c2cda40",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:04.057649+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵宪初.\nbody: Exact mathematical exposition and folios matched the source.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete lowest curve, its A label, chalkboard frame and the child figure.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    209,
+    210,
+    211
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-semicircle-limit-chalkboard",
+      "before": "assets/restored/数学_1/072-semicircle-limit-chalkboard.png",
+      "after": "assets/restored/数学_1/072-semicircle-limit-chalkboard-full.png",
+      "why": "Original complete figure PDF 210, normalized box (0.291, 0.224, 0.653, 0.455)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Original PDF 209 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Original PDF 210 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "Original PDF 211 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

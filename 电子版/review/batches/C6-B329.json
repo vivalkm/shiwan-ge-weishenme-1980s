@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B329",
-  "status": "done",
+  "status": "blocked",
   "volume_id": "物理_2",
   "article_ids": [
     "物理_2:009",
@@ -27,22 +27,24 @@
   },
   "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "created_at": "2026-12-18T01:04:10.833706+00:00",
-  "updated_at": "2026-12-18T02:52:41.417049+00:00",
+  "updated_at": "2026-12-18T02:56:00.513875+00:00",
   "finished_at": "2026-12-18T01:04:10.833724+00:00",
   "completed": [
     "物理_2:009",
     "物理_2:010",
-    "物理_2:011",
+    "物理_2:011"
+  ],
+  "remaining": [
     "物理_2:012"
   ],
-  "remaining": [],
-  "findings": [],
+  "findings": [
+    "F176"
+  ],
   "unresolved": [],
   "sealed_articles": {
     "物理_2:009": "article-C8-DEC17-物理_2-009-77f5d16641",
     "物理_2:010": "article-C6-B329-物理_2-010-a995866778",
-    "物理_2:011": "article-C6-B329-物理_2-011-ebbd0132f2",
-    "物理_2:012": "article-C6-B329-物理_2-012-32320e4732"
+    "物理_2:011": "article-C6-B329-物理_2-011-ebbd0132f2"
   },
   "record_ids": [
     "mapping-C6-B329",
@@ -68,7 +70,7 @@
     "物理_2:011": "b9c9bd2e126500a53e13f33faf2037700f88c4e348f859b043ddf956c7946869",
     "物理_2:012": "3afd201a56ecd721a98541fc6dc7be41317beb1eee69c1902688aee29ebcde89"
   },
-  "next_action": "Continue C6-B330 at Physics II 013 on PDF 33.",
+  "next_action": "Keep the food-safety wording on hold while continuing independent safe articles.",
   "changed_files": [
     "assets/restored/物理_2/009-rail-fastener-and-anti-creep-fastener.png",
     "assets/restored/物理_2/009-rail-gaps-under-different-temperatures.png",
@@ -103,6 +105,7 @@
     "assets/restored/物理_2/009-rail-fastener-and-anti-creep-fastener-full.png"
   ],
   "observations": [
-    "Follow-up: 物理_2:009: 2 scan-confirmed correction(s). Complete verification renewed."
+    "Follow-up: 物理_2:009: 2 scan-confirmed correction(s). Complete verification renewed.",
+    "012 excluded by new editorial hold F176 for a generalized unreliable food-safety assurance; source and historical review record remain unchanged."
   ]
 }

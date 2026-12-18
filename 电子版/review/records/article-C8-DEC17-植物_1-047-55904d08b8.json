@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-047-55904d08b8",
+  "kind": "article_transcription",
+  "article_id": "植物_1:047",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "55904d08b80d93fe0151bac0ee19d465879fe7394cdc88990cbaddbcce2522be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:56:46.248792+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Literal historical wording, exact title and byline totally compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Full tropical trees, village and foreground restored; three adjacent illustrations intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    112,
+    113,
+    114,
+    115
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-tropical-trees",
+      "before": "assets/restored/植物_1/047-tropical-trees.png",
+      "after": "assets/restored/植物_1/047-tropical-trees-full.png",
+      "why": "Original complete figure PDF 114, normalized box (0.506, 0.109, 0.874, 0.461)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Original PDF 112 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Original PDF 113 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Original PDF 114 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Original PDF 115 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
