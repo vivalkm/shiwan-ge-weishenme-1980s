@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-004-1d8a64cd10",
+  "kind": "article_transcription",
+  "article_id": "植物_2:004",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "1d8a64cd103d92c75c1deaf01d71985941d77f74368d85489bf88c3329c642b1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:54.082229+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵庆华.\nbody: Complete original agriculture text checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Preserved the original clean and complete figure.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    21,
+    22,
+    23
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-seeds-in-cold-storage",
+      "before": "assets/restored/植物_2/004-seeds-in-cold-storage.png",
+      "after": "assets/restored/植物_2/004-seeds-in-cold-storage-full.png",
+      "why": "Original complete figure PDF 22, normalized box (0.546287, 0.348684, 0.881994, 0.503947)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Original PDF 21 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Original PDF 22 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF 23 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

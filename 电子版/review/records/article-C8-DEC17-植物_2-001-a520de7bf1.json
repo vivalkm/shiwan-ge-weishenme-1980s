@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-001-a520de7bf1",
+  "kind": "article_transcription",
+  "article_id": "植物_2:001",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a520de7bf1592e2fe69b0c09051a563972a706eec636bdfc2c8defde553a87c8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:44.548773+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Complete original prose and corrected byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full artwork without adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    16,
+    17
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "混介",
+      "after": "湜介",
+      "why": "PDF 17 shows 是 in the second component, identical to the confirmed signature of the same author on PDF 101."
+    },
+    {
+      "target": "fig-timely-rice-farming",
+      "before": "assets/restored/植物_2/001-timely-rice-farming.png",
+      "after": "assets/restored/植物_2/001-timely-rice-farming-full.png",
+      "why": "Original complete figure PDF 16, normalized box (0.201424, 0.582895, 0.866734, 0.827632)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original PDF 16 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF 17 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

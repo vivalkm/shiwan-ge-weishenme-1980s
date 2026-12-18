@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-003-483d9a09b9",
+  "kind": "article_transcription",
+  "article_id": "植物_2:003",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "483d9a09b902712119577db025817c9d17e35b28c81b5d3ea31aa7fea892ec49",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:50.787384+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Complete original wording and copied terms checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered two complete figures.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "使幼苗茁壮地成长",
+      "after": "使幼苗苗壮地成长",
+      "why": "Enlarged native PDF 21 clearly shows 苗 as printed."
+    },
+    {
+      "target": "fig-seed-embryo-and-seedling-anatomy",
+      "before": "assets/restored/植物_2/003-seed-embryo-and-seedling-anatomy.png",
+      "after": "assets/restored/植物_2/003-seed-embryo-and-seedling-anatomy-full.png",
+      "why": "Original complete figure PDF 20, normalized box (0.710071, 0.4875, 0.897253, 0.830263)."
+    },
+    {
+      "target": "fig-sorting-plump-seed",
+      "before": "assets/restored/植物_2/003-sorting-plump-seed.png",
+      "after": "assets/restored/植物_2/003-sorting-plump-seed-full.png",
+      "why": "Original complete figure PDF 21, normalized box (0.095626, 0.114474, 0.461851, 0.289474)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Original PDF 20 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Original PDF 21 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

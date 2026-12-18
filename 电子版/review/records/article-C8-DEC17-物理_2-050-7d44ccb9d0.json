@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-050-7d44ccb9d0",
+  "kind": "article_transcription",
+  "article_id": "物理_2:050",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "7d44ccb9d07eaff0d2f86f55c08e8feeffee8995aa9e974e9536d685568b6800",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:12:04.277269+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 曹富津.\nbody: Full original original explanatory text and article boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete left and right original artwork.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bamboo-blind-view-from-inside",
+      "before": "assets/restored/物理_2/050-bamboo-blind-view-from-inside.png",
+      "after": "assets/restored/物理_2/050-bamboo-blind-view-from-inside-full.png",
+      "why": "Original complete figure PDF 89, normalized box (0.497, 0.384, 0.937, 0.591)."
+    },
+    {
+      "target": "fig-bamboo-blind-view-from-outside",
+      "before": "assets/restored/物理_2/050-bamboo-blind-view-from-outside.png",
+      "after": "assets/restored/物理_2/050-bamboo-blind-view-from-outside-full.png",
+      "why": "Original complete figure PDF 89, normalized box (0.18, 0.664, 0.474, 0.873)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Original PDF 90 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

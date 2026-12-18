@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-048-562fe3cbbf",
+  "kind": "article_transcription",
+  "article_id": "物理_2:048",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "562fe3cbbf294b2300c266f83cd7443b1be99f2d0cf432200ca72ce732a9b134",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:12:00.892718+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 山边石.\nbody: Complete original optics and punctuation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both print samples without surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-camera-without-colour-filter",
+      "before": "assets/restored/物理_2/048-camera-without-colour-filter.png",
+      "after": "assets/restored/物理_2/048-camera-without-colour-filter-full.png",
+      "why": "Original complete figure PDF 86, normalized box (0.006, 0.666, 0.414, 0.855)."
+    },
+    {
+      "target": "fig-camera-with-colour-filter",
+      "before": "assets/restored/物理_2/048-camera-with-colour-filter.png",
+      "after": "assets/restored/物理_2/048-camera-with-colour-filter-full.png",
+      "why": "Original complete figure PDF 86, normalized box (0.438, 0.672, 0.817, 0.866)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

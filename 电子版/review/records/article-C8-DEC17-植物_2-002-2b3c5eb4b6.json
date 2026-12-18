@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-002-2b3c5eb4b6",
+  "kind": "article_transcription",
+  "article_id": "植物_2:002",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "2b3c5eb4b6c420b3fef9e5473cbc224eaeda6fb6e52eaeef8b47b74475269b26",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:47.452932+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王天铎.\nbody: Complete original wording, quantities, and seams checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered both complete original figures.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-planting-density-extremes",
+      "before": "assets/restored/植物_2/002-planting-density-extremes.png",
+      "after": "assets/restored/植物_2/002-planting-density-extremes-full.png",
+      "why": "Original complete figure PDF 18, normalized box (0.652085, 0.345395, 0.931841, 0.840132)."
+    },
+    {
+      "target": "fig-balanced-planting-density",
+      "before": "assets/restored/植物_2/002-balanced-planting-density.png",
+      "after": "assets/restored/植物_2/002-balanced-planting-density-full.png",
+      "why": "Original complete figure PDF 19, normalized box (0.06002, 0.109868, 0.338759, 0.348684)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original PDF 18 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Original PDF 19 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -10,7 +10,7 @@ PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
 totals are 1,902 sources, 1,616 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,882 pages covered by known verified articles and 2,837
+3 inferred locations, 2,883 pages covered by known verified articles and 2,838
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r15`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r16`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -183,10 +183,16 @@ crops plus four figure placement corrections. Newly opened holds F177 and
 F178 preserve the original archive for Physics II 038 and Plant I 059 while
 excluding the unsafe historical material from the verified reading copy.
 
-Continue with Math I 107 onward, Earth Science I 064 onward, Plant I 063 onward
-and prior art-only candidates, Plant II 001–005 and next uncovered range, and
-Physics II 046 onward. Keep working in independent batches; no confirmation is
-needed for ordinary scan corrections.
+Next completed scan-proof corrections: Math I 107–111 (including the printed
+matrix notation retained and explained), Earth Science I 066, Plant I 065,
+Plant II 001–004, and Physics II 047/048/050. Plant I 063 now has its original
+heading and PDF 153–155 extent but remains unverified under F014; its source
+body was not changed. Physics II 046 and 049 and Plant II 005 were left
+unchanged rather than marking their flagged material verified again.
+
+Continue with Math I 112–116, Earth Science I 069–073, Plant I 068 and later
+safe entries, Plant II 045–049 (skip earlier completed ranges and holds),
+and Physics II 051–055. Continue consecutive non-overlapping review batches.
 Use the fallback only if the active review session is interrupted.
 
 

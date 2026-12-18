@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-066-3778e7c728",
+  "kind": "article_transcription",
+  "article_id": "地学_1:066",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "3778e7c728f35f495493cb8e6c6f7a567bbcef2a811292e7d3bbc4e1cd065199",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:38.481364+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 史美汀.\nbody: Complete original explanation, formulas where applicable, and folio seams checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the missing instrument lead without surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    172,
+    173,
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig007",
+      "before": "assets/restored/地学_1/066-p173-ocr-07.svg",
+      "after": "assets/restored/地学_1/066-p173-ocr-07-full.png",
+      "why": "Original complete figure PDF 173, normalized box ((0.102, 0.231, 0.861, 0.903), (0.102, 0.231, 0.248, 0.891), (0.212, 0.646, 0.861, 0.903))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Original PDF 172 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Original PDF 173 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Original PDF 174 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Original PDF 175 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-109-54ae372993",
+  "kind": "article_transcription",
+  "article_id": "数学_1:109",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "54ae3729936742949b750d88b69991907402c99315e78be77d6a70f4611dade5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:28.360966+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 张莫宙.\nbody: Complete text and original matrix glyphs checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete route map and exercises and placed exercises above their referencing paragraph.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    293,
+    294,
+    295,
+    296,
+    297,
+    298
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "eq004",
+      "before": "(C₁₁  C₁₂; C₂₁  C₂₂)",
+      "after": "(c₁₁  c₁₂; c₂₁  c₂₂)",
+      "why": "Original PDF 295 uses lowercase entries; retain uppercase standalone matrix symbol."
+    },
+    {
+      "target": "eq007",
+      "before": "(C₁₁ C₁₂ C₁₃ C₁₄; C₂₁ C₂₂ C₂₃ C₂₄; C₃₁ C₃₂ C₃₃ C₃₄; C₄₁ C₄₂ C₄₃ C₄₄)",
+      "after": "(c₁₁ c₁₂ c₁₃ c₁₄; c₂₁ c₂₂ c₂₃ c₂₄; c₃₁ c₈₂ c₃₃ c₃₄; c₄₁ c₄₂ c₄₃ c₄₄)",
+      "why": "The original PDF 296 uses lowercase and prints subscript 82 in the third row, second column. Preserve, with a separate correction note."
+    },
+    {
+      "target": "fig-intercity-route-map",
+      "before": "assets/restored/数学_1/109-intercity-route-map.png",
+      "after": "assets/restored/数学_1/109-intercity-route-map-full.png",
+      "why": "Original complete figure PDF 293, normalized box ((0.51, 0.457, 0.833, 0.763), (0.51, 0.457, 0.833, 0.47), (0.615, 0.47, 0.833, 0.545), (0.51, 0.545, 0.833, 0.763))."
+    },
+    {
+      "target": "fig-graph-exercises",
+      "before": "assets/restored/数学_1/109-graph-exercises.png",
+      "after": "assets/restored/数学_1/109-graph-exercises-full.png",
+      "why": "Original complete figure PDF 297, normalized box (0.519, 0.755, 0.893, 0.889)."
+    },
+    {
+      "target": "fig-graph-exercises",
+      "before": "position 28",
+      "after": "before p012",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 293,
+      "view": "full_page",
+      "note": "Original PDF 293 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 294,
+      "view": "full_page",
+      "note": "Original PDF 294 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 295,
+      "view": "full_page",
+      "note": "Original PDF 295 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 296,
+      "view": "full_page",
+      "note": "Original PDF 296 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 297,
+      "view": "full_page",
+      "note": "Original PDF 297 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 298,
+      "view": "full_page",
+      "note": "Original PDF 298 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

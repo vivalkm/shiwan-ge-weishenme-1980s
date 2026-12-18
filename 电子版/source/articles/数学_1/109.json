@@ -29,8 +29,8 @@
       "pdf_pages": [
         293
       ],
-      "asset": "assets/restored/数学_1/109-intercity-route-map.png",
-      "asset_sha256": "a48406470f16988f68d82e15aa1ebb6069b4b02e3afdae2ce49bc526c80c2881"
+      "asset": "assets/restored/数学_1/109-intercity-route-map-full.png",
+      "asset_sha256": "78558e7a1dd7431244bd7f7fa67daf467bce163ac57605f181dfda6fa976a7b9"
     },
     {
       "id": "p003",
@@ -140,7 +140,7 @@
       "pdf_pages": [
         295
       ],
-      "text": "C = A·B = (a₁₁b₁₁+a₁₂b₂₁    a₁₁b₁₂+a₁₂b₂₂; a₂₁b₁₁+a₂₂b₂₁    a₂₁b₁₂+a₂₂b₂₂) = (C₁₁  C₁₂; C₂₁  C₂₂)。",
+      "text": "C = A·B = (a₁₁b₁₁+a₁₂b₂₁    a₁₁b₁₂+a₁₂b₂₂; a₂₁b₁₁+a₂₂b₂₁    a₂₁b₁₂+a₂₂b₂₂) = (c₁₁  c₁₂; c₂₁  c₂₂)。",
       "format": "plain"
     },
     {
@@ -184,7 +184,7 @@
       "pdf_pages": [
         296
       ],
-      "text": "A·B = (a₁₁ a₁₂ a₁₃ a₁₄; a₂₁ a₂₂ a₂₃ a₂₄; a₃₁ a₃₂ a₃₃ a₃₄; a₄₁ a₄₂ a₄₃ a₄₄) (b₁₁ b₁₂ b₁₃ b₁₄; b₂₁ b₂₂ b₂₃ b₂₄; b₃₁ b₃₂ b₃₃ b₃₄; b₄₁ b₄₂ b₄₃ b₄₄) = (C₁₁ C₁₂ C₁₃ C₁₄; C₂₁ C₂₂ C₂₃ C₂₄; C₃₁ C₃₂ C₃₃ C₃₄; C₄₁ C₄₂ C₄₃ C₄₄) = C，",
+      "text": "A·B = (a₁₁ a₁₂ a₁₃ a₁₄; a₂₁ a₂₂ a₂₃ a₂₄; a₃₁ a₃₂ a₃₃ a₃₄; a₄₁ a₄₂ a₄₃ a₄₄) (b₁₁ b₁₂ b₁₃ b₁₄; b₂₁ b₂₂ b₂₃ b₂₄; b₃₁ b₃₂ b₃₃ b₃₄; b₄₁ b₄₂ b₄₃ b₄₄) = (c₁₁ c₁₂ c₁₃ c₁₄; c₂₁ c₂₂ c₂₃ c₂₄; c₃₁ c₈₂ c₃₃ c₃₄; c₄₁ c₄₂ c₄₃ c₄₄) = C，",
       "format": "plain"
     },
     {
@@ -239,6 +239,16 @@
       "text": "矩阵是数学中十分有用的计算工具。计算游览路线的数目只是其中很小的应用。但仅从这个例子中可以看到，它能有效地帮助我们进行计算。如果有电子计算机帮助，当游览点多，路的级数高，靠观察简直无法算得清时，矩阵计算可以大大减轻人们的劳动。"
     },
     {
+      "id": "fig-graph-exercises",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        297
+      ],
+      "asset": "assets/restored/数学_1/109-graph-exercises-full.png",
+      "asset_sha256": "5d98d8c2ea2f5425dd3c26d12722112391a65f193dcce60aaf12b0edee0a0ce1"
+    },
+    {
       "id": "p012",
       "kind": "paragraph",
       "pdf_pages": [
@@ -246,16 +256,6 @@
         298
       ],
       "text": "细心的读者可能注意到，我们的路线矩阵从左上角到右下角的对角线都是对称的：即Cᵢⱼ=Cⱼᵢ。这是因为从上海到南京和从南京到上海的路线数目一样的缘故。可是，路线的情况可以各种各样，如何求前页下面两个交通图的路线矩阵？你不妨试试看。"
-    },
-    {
-      "id": "fig-graph-exercises",
-      "kind": "illustration",
-      "text": "",
-      "pdf_pages": [
-        297
-      ],
-      "asset": "assets/restored/数学_1/109-graph-exercises.png",
-      "asset_sha256": "e48b5c8cb36f137a84da6f6d4aa084bb01892bd0963364f3c7047fc151041c4e"
     }
   ],
   "source": {
@@ -295,7 +295,7 @@
   "verification": {
     "status": "verified",
     "record_ids": [
-      "article-C6-B190-数学_1-109-6ebf171f38"
+      "article-C8-DEC17-数学_1-109-54ae372993"
     ]
   },
   "publication": {
@@ -308,7 +308,17 @@
       "几何",
       "逻辑"
     ],
-    "notes": [],
+    "notes": [
+      {
+        "title": "原书矩阵下标",
+        "text": "原书结果矩阵第三行第二列印作 c₈₂；按矩阵下标规则应为 c₃₂。正文照录印本。",
+        "kind": "source_note",
+        "status": "approved",
+        "sources": [
+          "原书第 282 页（PDF 第 296 页）"
+        ]
+      }
+    ],
     "links": [
       {
         "v": "《十万个为什么》物理_1",

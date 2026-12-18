@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-110-10fd3d5ae1",
+  "kind": "article_transcription",
+  "article_id": "数学_1:110",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "10fd3d5ae1efc335bb0a944f5bc9212f075eea2d1d8face3cc740319efceca41",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:31.623912+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 张莫宙.\nbody: Complete original text, examples, and notation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both complete original illustrations.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    298,
+    299,
+    300,
+    301
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rotation-diagram",
+      "before": "assets/restored/数学_1/110-rotation-diagram.png",
+      "after": "assets/restored/数学_1/110-rotation-diagram-full.png",
+      "why": "Original complete figure PDF 299, normalized box (0.69, 0.299, 0.906, 0.411)."
+    },
+    {
+      "target": "fig-translation-chessboard",
+      "before": "assets/restored/数学_1/110-translation-chessboard.png",
+      "after": "assets/restored/数学_1/110-translation-chessboard-full.png",
+      "why": "Original complete figure PDF 299, normalized box (0.158, 0.555, 0.528, 0.806)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 298,
+      "view": "full_page",
+      "note": "Original PDF 298 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 299,
+      "view": "full_page",
+      "note": "Original PDF 299 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 300,
+      "view": "full_page",
+      "note": "Original PDF 300 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 301,
+      "view": "full_page",
+      "note": "Original PDF 301 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

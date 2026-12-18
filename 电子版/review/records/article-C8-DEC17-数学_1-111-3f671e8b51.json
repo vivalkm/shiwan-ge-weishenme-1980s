@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-111-3f671e8b51",
+  "kind": "article_transcription",
+  "article_id": "数学_1:111",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3f671e8b51de0adbe0f897f86cceffb8535d087d1fd83ca4c495160741612c93",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:35.065152+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谈祥柏.\nbody: Complete original text and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both full illustrations and aligned the cycloid figure with the paragraph that introduces it.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    301,
+    302
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-three-descent-tracks",
+      "before": "assets/restored/数学_1/111-three-descent-tracks.png",
+      "after": "assets/restored/数学_1/111-three-descent-tracks-full.png",
+      "why": "Original complete figure PDF 301, normalized box (0.209, 0.695, 0.844, 0.88)."
+    },
+    {
+      "target": "fig-cycloid-rolling-wheel",
+      "before": "assets/restored/数学_1/111-cycloid-rolling-wheel.png",
+      "after": "assets/restored/数学_1/111-cycloid-rolling-wheel-full.png",
+      "why": "Original complete figure PDF 302, normalized box (0.17, 0.621, 0.775, 0.72)."
+    },
+    {
+      "target": "fig-cycloid-rolling-wheel",
+      "before": "position 4",
+      "after": "after p004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 301,
+      "view": "full_page",
+      "note": "Original PDF 301 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 302,
+      "view": "full_page",
+      "note": "Original PDF 302 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

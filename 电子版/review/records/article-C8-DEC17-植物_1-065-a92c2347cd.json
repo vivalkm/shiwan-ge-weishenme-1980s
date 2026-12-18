@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-065-a92c2347cd",
+  "kind": "article_transcription",
+  "article_id": "植物_1:065",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "a92c2347cd07f8e32e3e2335561ceafc9b1a368bd998b2d494413327ffc5961e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:11:41.428340+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Complete original botany explanation and text checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original figures and embedded labels verified.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    157,
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "要算槲寄生了",
+      "after": "要算槲〔hú〕寄生了",
+      "why": "Original PDF 158 prints the pronunciation of 槲 in angled brackets."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Original PDF 157 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Original PDF 158 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Original PDF 159 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
