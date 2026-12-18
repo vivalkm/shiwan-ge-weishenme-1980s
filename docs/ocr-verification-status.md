@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r35`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r36`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -376,6 +376,12 @@ II 111/112 and Plant I 118 now have complete original images, and the printed
 particle in II 112 is restored. Animals I 049 remains archival only under
 F183; its unsafe historical procedure was not reproduced. Continue the
 separate safe ranges and keep the webapp handoff focused on verified content.
+
+Meteorology I 086/087 and Physics I 014/015 received eight complete
+original illustration crops, with Meteorology I 086’s later figure restored
+to its scan-relative location. Animals I 052 now includes its missing printed
+particle. Previously scoped unsafe passages were not reopened. Continue the
+five separate exact-source checks and keep the existing webapp as the target.
 
 ## Offline release preflight
 

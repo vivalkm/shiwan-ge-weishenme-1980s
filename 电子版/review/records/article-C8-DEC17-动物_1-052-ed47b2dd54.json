@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_1-052-ed47b2dd54",
+  "kind": "article_transcription",
+  "article_id": "动物_1:052",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "ed47b2dd54f71bb6a0886d39c8cc85ac3be3929caa7f88d3523aaa50da3dd66c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:46:39.854107+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 傅敦厚.\nbody: Complete original natural ecology comparison checked and omitted particle restored.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original reader overlays already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "幼蝻（蝗虫幼虫）",
+      "after": "幼蝻（蝗虫的幼虫）",
+      "why": "Original PDF107 visibly prints 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Original PDF 107 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Original PDF 108 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
