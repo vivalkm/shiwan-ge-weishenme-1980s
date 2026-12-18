@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-052-e4c2fabf3a",
+  "kind": "article_transcription",
+  "article_id": "物理_2:052",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "e4c2fabf3a5afc1abe355a4891ea94e8b129a2c4c89d39aa0f701f2a92cea68f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:22.531870+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 贾冰如.\nbody: Complete optical text checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the missing left hand in the original figure; companion figure was complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    91,
+    92,
+    93
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-frosted-glass-before-and-after-wetting",
+      "before": "assets/restored/物理_2/052-frosted-glass-before-and-after-wetting.png",
+      "after": "assets/restored/物理_2/052-frosted-glass-before-and-after-wetting-full.png",
+      "why": "Original complete figure PDF 92, normalized box (0.089, 0.135, 0.355, 0.41)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Original PDF 91 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Original PDF 92 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF 93 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

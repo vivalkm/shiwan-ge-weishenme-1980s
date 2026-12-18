@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-070-f3317cd5f5",
+  "kind": "article_transcription",
+  "article_id": "植物_1:070",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "f3317cd5f5738e0ec66a87b98bc4568891baf5528913af21f533b5564381fd16",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:12.264127+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪劲武.\nbody: Complete original descriptive botany checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the full original figure and retained the existing exact caption.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-desert-oleander",
+      "before": "assets/restored/植物_1/070-desert-oleander.png",
+      "after": "assets/restored/植物_1/070-desert-oleander-full.png",
+      "why": "Original complete figure PDF 168, normalized box (0.448, 0.674, 0.9, 0.861)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Original PDF 168 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Original PDF 169 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

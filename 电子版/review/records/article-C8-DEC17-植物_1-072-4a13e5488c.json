@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-072-4a13e5488c",
+  "kind": "article_transcription",
+  "article_id": "植物_1:072",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "4a13e5488c69b882a47691ec139e54dd6b9f68d55dac0e7f40b9e1ce959880e2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:19.143440+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄智明.\nbody: Complete original prose, with separately headed next article excluded.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the entire shoreline and foreground artwork.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    171,
+    172
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mangrove-shoreline-boat-and-stands",
+      "before": "assets/restored/植物_1/072-mangrove-shoreline-boat-and-stands.png",
+      "after": "assets/restored/植物_1/072-mangrove-shoreline-boat-and-stands-full.png",
+      "why": "Original complete figure PDF 171, normalized box (0.144, 0.563, 0.835, 0.875)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Original PDF 171 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Original PDF 172 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r16`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r17`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -190,9 +190,16 @@ heading and PDF 153–155 extent but remains unverified under F014; its source
 body was not changed. Physics II 046 and 049 and Plant II 005 were left
 unchanged rather than marking their flagged material verified again.
 
-Continue with Math I 112–116, Earth Science I 069–073, Plant I 068 and later
-safe entries, Plant II 045–049 (skip earlier completed ranges and holds),
-and Physics II 051–055. Continue consecutive non-overlapping review batches.
+Continued the scan proof: Earth I 069–073 and Plant II 045–049 (excluding
+existing hold 047) needed no changes. Plant I 068 punctuation is fixed;
+070–072 artwork is complete and 071 follows the scan encounter order.
+Physics II 051 needed no alteration; 052–055 figures now use complete
+original crops. In 053 both printed captions are retained and the reverse
+photo now precedes the projection photo as in the original scan.
+
+Continue consecutive non-overlapping review batches: Math I 112–116 in
+integration, Earth Science I 074–078, Plant I 073–077, Plant II 050–054
+and Physics II 056–060 subject to existing holds.
 Use the fallback only if the active review session is interrupted.
 
 

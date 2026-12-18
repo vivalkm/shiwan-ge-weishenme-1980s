@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-055-027bee034e",
+  "kind": "article_transcription",
+  "article_id": "物理_2:055",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "027bee034e38b318e672a0399ead6b4e1a408eb8db9a6b56a59762ddfa65295b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:32.867877+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 山边石.\nbody: Complete original optical explanation verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete ray arrows, frame and floor.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    98,
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-reflection-rays-at-interior-surface",
+      "before": "assets/restored/物理_2/055-reflection-rays-at-interior-surface.png",
+      "after": "assets/restored/物理_2/055-reflection-rays-at-interior-surface-full.png",
+      "why": "Original complete figure PDF 99, normalized box (0.592, 0.154, 0.889, 0.257)."
+    },
+    {
+      "target": "fig-room-with-light-ceiling-and-darker-walls",
+      "before": "assets/restored/物理_2/055-room-with-light-ceiling-and-darker-walls.png",
+      "after": "assets/restored/物理_2/055-room-with-light-ceiling-and-darker-walls-full.png",
+      "why": "Original complete figure PDF 99, normalized box (0.572, 0.292, 0.893, 0.466)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Original PDF 98 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Original PDF 99 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

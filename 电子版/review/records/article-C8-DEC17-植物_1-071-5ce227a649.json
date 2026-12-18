@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-071-5ce227a649",
+  "kind": "article_transcription",
+  "article_id": "植物_1:071",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "5ce227a649a69de72b2ea5e47ceb089c5e78b19bd77417573195703103aa94f1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:15.630452+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈定慧.\nbody: Complete original descriptive botany and source seam checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both complete figures and corrected their relative scan order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    169,
+    170
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mangrove-viviparous-propagule",
+      "before": "assets/restored/植物_1/071-mangrove-viviparous-propagule.png",
+      "after": "assets/restored/植物_1/071-mangrove-viviparous-propagule-full.png",
+      "why": "Original complete figure PDF 169, normalized box (0.139, 0.604, 0.373, 0.882)."
+    },
+    {
+      "target": "fig-mangrove-seedlings-mudflat",
+      "before": "assets/restored/植物_1/071-mangrove-seedlings-mudflat.png",
+      "after": "assets/restored/植物_1/071-mangrove-seedlings-mudflat-full.png",
+      "why": "Original complete figure PDF 170, normalized box (0.48, 0.12, 0.914, 0.287)."
+    },
+    {
+      "target": "fig-mangrove-seedlings-mudflat",
+      "before": "position 1",
+      "after": "after fig-mangrove-viviparous-propagule",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Original PDF 169 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Original PDF 170 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

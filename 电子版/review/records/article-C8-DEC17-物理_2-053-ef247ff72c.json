@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-053-ef247ff72c",
+  "kind": "article_transcription",
+  "article_id": "物理_2:053",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ef247ff72cf348db4ce1ee6b5285c0daa1391e86e17ebf6bc3eaaa2791e017e4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:25.859792+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈佩芬.\nbody: Complete non-procedural historical and descriptive optical prose checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both full original photographs, retained exact captions, and put them into original encounter order.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bronze-mirror-reverse-photo",
+      "before": "assets/restored/物理_2/053-bronze-mirror-reverse-photo.png",
+      "after": "assets/restored/物理_2/053-bronze-mirror-reverse-photo-full.png",
+      "why": "Original complete figure PDF 93, normalized box (0.577, 0.628, 0.886, 0.828)."
+    },
+    {
+      "target": "fig-bronze-mirror-reflected-projection-photo",
+      "before": "assets/restored/物理_2/053-bronze-mirror-reflected-projection-photo.png",
+      "after": "assets/restored/物理_2/053-bronze-mirror-reflected-projection-photo-full.png",
+      "why": "Original complete figure PDF 94, normalized box (0.089, 0.322, 0.44, 0.555)."
+    },
+    {
+      "target": "fig-bronze-mirror-reflected-projection-photo",
+      "before": "position 1",
+      "after": "after fig-bronze-mirror-reverse-photo",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF 93 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Original PDF 94 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF 95 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Original PDF 96 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Original PDF 97 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

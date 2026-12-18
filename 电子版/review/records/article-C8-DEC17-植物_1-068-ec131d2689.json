@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-068-ec131d2689",
+  "kind": "article_transcription",
+  "article_id": "植物_1:068",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ec131d26890c7239bce355a8568edf0d43aeb39f4bbff873a5aed365e8c66b56",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:13:08.782991+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Compared full original botanical prose and punctuation.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original figures already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    163,
+    164,
+    165
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "象金鱼藻、浮萍等水生植物不是大半段",
+      "after": "象金鱼藻、浮萍等水生植物，不是大半段",
+      "why": "Original PDF 163 shows a comma after 水生植物."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Original PDF 163 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Original PDF 164 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Original PDF 165 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
