@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r37`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r38`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -389,6 +389,15 @@ original words in its flattened diagonal table cell. Physics II 119 remains held
 120’s rocket-control-related archival segment was not reverified. Animals I
 056 and 059 have safe missing pronunciation evidence (黠〔xiá〕 and 蚁冢〔zhǒng〕)
 but were not newly sealed because the whole articles were outside the safe scope.
+
+Next local review pass: Physics I 024–027 and Physics II 130 retain their
+source text and now have eleven full original crops. Physics I 028 and Physics
+II 128/129 did not receive fresh proof of the practical historical passages.
+Meteorology I 076–078, 096/101/105/106 and Animals I 062–064 matched. Comparing
+rendered catalogues r4 and r37 confirms that the nine count differences are
+exactly F175–F183 editorial holds, with no replacement or lost entry IDs.
+Proceed with the next safe independent ranges; keep the actual webapp as the
+deliverable and verify before any reader or publication transition.
 
 ## Offline release preflight
 

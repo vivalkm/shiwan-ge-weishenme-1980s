@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_1-025-26f2d96149",
+  "kind": "article_transcription",
+  "article_id": "物理_1:025",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "26f2d961499a984a064a1322fab13906e34dd74a28c567870a8e6a67d5f7a9cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:49:48.739021+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 山边石.\nbody: Complete original conceptual airflow and illustrated context checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the complete printed flowline and bus wake figures.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    58,
+    59
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wake-streamlines-whale-and-bus",
+      "before": "assets/restored/物理_1/025-wake-streamlines-whale-and-bus.png",
+      "after": "assets/restored/物理_1/025-wake-streamlines-whale-and-bus-full.png",
+      "why": "Original complete figure PDF 58, normalized box (0.104, 0.412, 0.369, 0.614)."
+    },
+    {
+      "target": "fig-bus-dust-wake",
+      "before": "assets/restored/物理_1/025-bus-dust-wake.png",
+      "after": "assets/restored/物理_1/025-bus-dust-wake-full.png",
+      "why": "Original complete figure PDF 59, normalized box (0.258, 0.341, 0.802, 0.445)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 58,
+      "view": "full_page",
+      "note": "Original PDF 58 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 59,
+      "view": "full_page",
+      "note": "Original PDF 59 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

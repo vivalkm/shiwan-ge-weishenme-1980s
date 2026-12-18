@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-130-c70495b452",
+  "kind": "article_transcription",
+  "article_id": "物理_2:130",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "c70495b4523a734e2f924aa5adafc4b6384dd55bdfd1cd2f9dcbc0350d1ad42f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:49:59.363023+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Complete original safe explanation of frost and its signed page boundaries verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original window sill and both whole photograph borders.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    51,
+    52,
+    53
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-frozen-window-and-looking-child",
+      "before": "assets/restored/物理_2/130-frozen-window-and-looking-child.png",
+      "after": "assets/restored/物理_2/130-frozen-window-and-looking-child-full.png",
+      "why": "Original complete figure PDF 52, normalized box (0.094, 0.132, 0.419, 0.378)."
+    },
+    {
+      "target": "fig-two-photographs-of-window-frost",
+      "before": "assets/restored/物理_2/130-two-photographs-of-window-frost.png",
+      "after": "assets/restored/物理_2/130-two-photographs-of-window-frost-full.png",
+      "why": "Original complete figure PDF 52, normalized box (0.106, 0.687, 0.492, 0.849)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Original PDF 51 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Original PDF 52 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Original PDF 53 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
