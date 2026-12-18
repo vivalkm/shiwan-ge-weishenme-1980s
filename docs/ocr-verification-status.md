@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r63`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r64`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -489,6 +489,8 @@ Animals II 095–097 restores four complete original figures without stray neigh
 Animals II 106 restores the complete original bat and bird illustrations on PDF 187. Both artwork-only replacements exclude unrelated page type and preserve each separate reader caption once. Full source prose and signature matched the scan without changes.
 
 Animals II 124 restores the printed 的 and complete uncaptained hippo illustration. Animals II 134 restores the printed 扦. Animals II 136/137/139 restore four complete original illustrations and remove neighboring type without changing reader captions or original internal labels. All five complete benign articles retain their stable IDs.
+
+Animals II 131, 135 and 141 now retain four source-exact punctuation, phrase and character differences. The elephant illustration on PDF 240 has its complete tusks and neighboring water restored without nearby printed text. All original signatures, stable IDs and other art are unchanged.
 
 ## Offline release preflight
 

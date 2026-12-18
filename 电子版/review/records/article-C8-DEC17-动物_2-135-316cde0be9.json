@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-135-316cde0be9",
+  "kind": "article_transcription",
+  "article_id": "动物_2:135",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "316cde0be9dd92e1ebdd48180aa017988450b6eff16030a609d3dd56d7ac2cbb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:45:16.891800+00:00",
+  "method": "Independent complete original scan-to-source rereview of benign content.\ntitle_author: Original title and signature matched.\nbody: Full benign source wording and punctuation compared.\nformulas_tables: Any printed numbers/formulas preserved.\nfigures_captions: All existing original illustrations and labels compared.\nomissions_duplicates: Original text transitions matched with no lost or duplicated blocks.\narticle_boundaries: Source start and signed end matched.",
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001a",
+      "before": "雄象的上门齿发达突出口外",
+      "after": "雄象的上门齿发达，突出口外",
+      "why": "Original PDF240 includes a comma."
+    },
+    {
+      "target": "fig023",
+      "before": "assets/restored/动物_2/135-p240-ocr-23.svg",
+      "after": "assets/restored/动物_2/135-p240-ocr-23-full.png",
+      "why": "Native two-piece crop restores both original tusks and removes surrounding prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Original PDF 239: original safe article prose, figures and contextual boundaries checked."
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "Original PDF 240: original safe article prose, figures and contextual boundaries checked."
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Original PDF 241: original safe article prose, figures and contextual boundaries checked."
+    }
+  ],
+  "images": []
+}
