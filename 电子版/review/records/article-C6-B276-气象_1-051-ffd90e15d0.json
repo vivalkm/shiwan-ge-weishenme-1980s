@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B276-气象_1-051-ffd90e15d0",
+  "kind": "article_transcription",
+  "article_id": "气象_1:051",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "ffd90e15d0e6fb07c4599a93cfec669dd433af5f1ac774c15e403ffb43097f70",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:39:39.671186+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    123,
+    124
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说“天上钩钩云，地上雨淋淋？",
+      "after": "为什么说“天上钩钩云，地上雨淋淋”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”说法。",
+      "after": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”的说法。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”的说法。",
+      "after": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。\n\n天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”的说法。",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p109_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-warm-front-cloud-sequence",
+      "before": "",
+      "after": "assets/restored/气象_1/051-warm-front-cloud-sequence.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Full PDF page 123, printed 108, including the part of article 051 and its figures."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Full PDF page 124, printed 109, including the part of article 051 and its figures."
+    }
+  ],
+  "images": []
+}

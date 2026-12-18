@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B284-气象_1-081-eb48837a3b",
+  "kind": "article_transcription",
+  "article_id": "气象_1:081",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "eb48837a3ba6ab54d079e12994b8ed6ffe1a2fce0218b5cce3bc8aaf870c9bcc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:42:21.108640+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "束家欣",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "在寒潮来临前，一般是南方暖湿气流很活跃，因此天气会有些转暖。而水汽凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
+      "after": "在寒潮来临前，一般是南方暖湿气流很活跃，因此，天气会有些转暖。而水汽凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "在寒潮来临前，一般是南方暖湿气流很活跃，因此，天气会有些转暖。而水汽凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
+      "after": "在寒潮来临前，一般是南方暖湿气流很活跃，因此，天气会有些转暖。而水汽的凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "在寒潮中心过境后，接着就云消雪止，天气马上变得晴朗起来，由于天空失去了云层的屏障，地面上就向外放散大量的热量，这时温度降得很低。",
+      "after": "在寒潮中心过境后，接着就云消雪止，天气马上变得晴朗起来，由于天空失去了云层的屏障，地面上就向外放散大量的热量，这时温度降得很低。加以积雪在阳光照射下，发生融化，融化时要吸收大量的热量。根据实验，1克0°C的冰，融解成0°C的水，要吸收80卡的热量，所以大片积雪融化时，被吸收掉的热量是相当可观的。因此人们觉得天气反而冷一些了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "加以积雪在阳光照射下，发生融化，融化时要吸收大量热量。根据实验，1克0°C的冰，融解成0°C水，要吸收80卡的热量，所以大片积雪融化时，被吸收掉的热量是相当可观的。因此人们就觉得天气反而冷一些了。",
+      "after": "",
+      "why": "Replaced duplicated OCR table fragments with the complete structured table."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p155_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-timing-of-snowfall-temperature",
+      "before": "",
+      "after": "assets/restored/气象_1/081-timing-of-snowfall-temperature.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-sunlight-and-snowmelt",
+      "before": "",
+      "after": "assets/restored/气象_1/081-sunlight-and-snowmelt.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Full PDF page 170, printed 155, including the part of article 081 and its figures."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Full PDF page 171, printed 156, including the part of article 081 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B267-气象_1-014-8a43e6ba11",
+  "kind": "article_transcription",
+  "article_id": "气象_1:014",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "8a43e6ba11ac1a0ec1422c19bf5d803ef1f8594ceedc814ec16c77f57e3fd29d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:36:19.976247+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "余汝南",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "夏季，当我国有些地区受热带高气压系统控制时，这些地区由于空气多作下沉运动，在下沉过程中，空气由于气压逐渐增高，体积受到压缩，气温就会逐渐增高，空气的相对湿度也就逐渐减小，气层变得比较干燥，以致出现碧空无云的天气。入夜以后，太阳辐射热源中断，地温迅速减低，水汽蒸发作用减弱，下层空气温度下降，气层变得更加干燥和稳定，人们看到的星星就会较多。",
+      "after": "夏季，当我国有些地区受副热带高气压系统控制时，这些地区由于空气多作下沉运动，在下沉过程中，空气由于气压逐渐增高，体积受到压缩，气温就会逐渐增高，空气的相对湿度也就逐渐减小，气层变得比较干燥，以致出现碧空无云的天气。入夜以后，太阳辐射热源中断，地温迅速减低，水汽蒸发作用减弱，下层空气温度下降，气层变得更加干燥和稳定，人们看到的星星就会较多。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "因此，人们可以从夏夜星星较多，判断出当地正受副热带高气压所控制。由于在这种气压控制下，天气多晴好少云，白天太阳能充分照射到地面，使地面增热强烈，而且在这种高气压盘据时，天气常稳定少变，因此，可以进一步从夏夜星星多这一现象，判断第二天天气将较热。这就是“满天星，明天晴”，“夜里星光明，明朝依旧晴”说法的道理。但是，由于空气澄朗的程度，有一个最大限度。因此肉眼看到的星星稠密的程度，也有一个限度。然而，温度升高却不受这个限度的限制，而且副热带高压也不可能长期盘据，天气冷热变化的原因也很多。因此，“星星越多”，也并不一定“明日越热”。",
+      "after": "因此，人们可以从夏夜星星较多，判断出当地正受副热带高气压所控制。由于在这种气压控制下，天气多晴好少云，白天太阳能充分照射到地面，使地面增热强烈，而且在这种高气压盘据时，天气常稳定少变，因此，可以进一步从夏夜星星多这一现象，判断第二天天气将较热。这就是“满天星，明天晴”，“夜里星光明，明朝依旧晴”说法的道理。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "但是，由于空气澄朗的程度，有一个最大限度。因此，肉眼看到的星星稠密的程度，也有一个限度。然而，温度升高却不受这个限度的限制，而且副热带高压也不可能长期盘据，天气冷热变化的原因也很多。因此，“星星越多”，也并不一定“明日越热”。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p031_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-starry-night",
+      "before": "",
+      "after": "assets/restored/气象_1/014-starry-night.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-daytime-heat",
+      "before": "",
+      "after": "assets/restored/气象_1/014-daytime-heat.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Full PDF page 46, printed 31, including the part of article 014 and its figures."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Full PDF page 47, printed 32, including the part of article 014 and its figures."
+    }
+  ],
+  "images": []
+}

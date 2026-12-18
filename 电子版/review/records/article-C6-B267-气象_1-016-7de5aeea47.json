@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B267-气象_1-016-7de5aeea47",
+  "kind": "article_transcription",
+  "article_id": "气象_1:016",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "7de5aeea47572f1f72c70ff2a36b4f59ebd84530dd5302f6e69a38300a0685f6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:36:25.158864+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "严济远",
+      "after": "林春育",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "我国大部分地区位于温带，对季节的划分是很早的，例如，在距今3000多年前的殷代甲骨文字中，已经有“季”“春”、“秋”等字样；在《尚书•尧典》中也已明确按天文情况、鸟兽皮毛情况、人类农事活动等，订出了四季。在以后古书中，通常是以立春、立夏、立秋和立冬分别为春夏秋冬四季的开始期。",
+      "after": "我国大部分地区位于温带，对季节的划分是很早的，例如，在距今3000多年前的殷代甲骨文字中，已经有“季”、“春”、“秋”等字样；在《尚书·尧典》中也已明确按天文情况、鸟兽皮毛情况、人类农事活动等，订出了四季。在以后古书中，通常是以立春、立夏、立秋和立冬分别为春夏秋冬四季的开始期。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p034_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-four-seasons",
+      "before": "",
+      "after": "assets/restored/气象_1/016-four-seasons.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Full PDF page 48, printed 33, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Full PDF page 49, printed 34, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Full PDF page 50, printed 35, including the part of article 016 and its figures."
+    }
+  ],
+  "images": []
+}

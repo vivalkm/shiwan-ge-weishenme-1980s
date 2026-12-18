@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B282-气象_1-076-a253dd2f4b",
+  "kind": "article_transcription",
+  "article_id": "气象_1:076",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "a253dd2f4b98b0f4daad7f4c2ce493b2f92d9f5b86cbe6a1cbd939873942009d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:41:49.796534+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 149; observed fragments: 气象_1:076.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说“雾不散就是雨？",
+      "after": "为什么说“雾不散就是雨”？",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "150",
+      "after": "149",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "白天不散的雾，大多是与锋面过境有关的。在暖锋未过境前，往往出现锋前雾。在这种雾上空，有着浓厚的雨云，雨云底部下降的雨，在云底以下蒸发，并在近地面处又凝结，这就是锋前雾形成的原因。这种雾顶上既然有浓厚的雨云，太阳光无法大量地透进来，而产生雾的条件又继续存在，这样的雾当然不会散。不久，由于云底以下水汽充沛，雨滴不能在云底下空间蒸发，而直接落下来，这时就下雨了。",
+      "after": "白天不散的雾，大多是与锋面过境有关的。在暖锋未过境前，往往出现锋前雾。在这种雾的上空，有着浓厚的雨云，雨云底部下降的雨，在云底以下蒸发，并在近地面处又凝结，这就是锋前雾形成的原因。这种雾的顶上既然有浓厚的雨云，太阳光无法大量地透进来，而产生雾的条件又继续存在，这样的雾当然不会散。不久，由于云底以下水汽充沛，雨滴不能在云底下的空间蒸发，而直接落下来，这时就下雨了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004",
+      "before": "在暖锋过境时，如果有冷暖空气的混合作用出现，可以造成锋际雾。在暖锋过后的暖区中，由于暖湿空气流经冷地面，又会产生暖区雾，有风时可形成下毛毛雨的层云。如果暖锋锋际雾后面是出现毛毛雨的暖区，或者在暖区雾后出现冷锋的强烈降水，这也会出现“雾不散就是雨”现象。",
+      "after": "在暖锋过境时，如果有冷暖空气的混合作用出现，可以造成锋际雾。在暖锋过后的暖区中，由于暖湿空气流经冷地面，又会产生暖区雾，有风时可形成下毛毛雨的层云。如果暖锋锋际雾后面是出现毛毛雨的暖区，或者在暖区雾后出现冷锋的强烈降水，这也会出现“雾不散就是雨”的现象。",
+      "why": "Restored printed prose and mathematics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Full PDF page 164, printed 149, including the part of article 076 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B284-气象_1-084-8e389f753a",
+  "kind": "article_transcription",
+  "article_id": "气象_1:084",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "8e389f753aa08b516a01aaa463c8d72c51dd1c7e24cd751cf1510a2c99d1c97f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:42:27.813818+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "戴期",
+      "after": "束家欣",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "地面上盖上了一层雪，给土壤层积蓄了很多水，对春耕播种以及庄稼生长发育，都是很有好处的。这在北方春旱时期，更是十分重要。所以一般地讲，下雪对庄稼是有利的，这不论冬雪或春雪都是一样。",
+      "after": "地面上盖上了一层雪，给土壤层积蓄了很多水，对春耕播种以及庄稼的生长发育，都是很有好处的。这在北方春旱时期，更是十分重要。所以一般地讲，下雪对庄稼是有利的，这不论冬雪或春雪都是一样。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "所以一般地讲，初春时候的雪对庄稼影响比较小；仲春以后下雪，对庄稼影响比较大。春季一直比较暖和时候，如果突然有强大寒潮的侵袭而下了大雪，对庄稼危害就很大。",
+      "after": "所以一般地讲，初春时候的雪对庄稼影响比较小；仲春以后下的雪，对庄稼影响比较大。春季一直比较暖和时候，如果突然有强大寒潮的侵袭而下了大雪，对庄稼危害就很大。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "所以一般地讲，初春时候的雪对庄稼影响比较小；仲春以后下的雪，对庄稼影响比较大。春季一直比较暖和时候，如果突然有强大寒潮的侵袭而下了大雪，对庄稼危害就很大。",
+      "after": "所以一般地讲，初春时候的雪对庄稼影响比较小；仲春以后下的雪，对庄稼影响比较大。春季一直比较暖和的时候，如果突然有强大寒潮的侵袭而下了大雪，对庄稼危害就很大。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p159_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-spring-snow-on-young-crops",
+      "before": "",
+      "after": "assets/restored/气象_1/084-spring-snow-on-young-crops.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-snowy-cropland-landscape",
+      "before": "",
+      "after": "assets/restored/气象_1/084-snowy-cropland-landscape.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Full PDF page 174, printed 159, including the part of article 084 and its figures."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Full PDF page 175, printed 160, including the part of article 084 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B274-气象_1-042-7808c12c76",
+  "kind": "article_transcription",
+  "article_id": "气象_1:042",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "7808c12c769f77cb2ecab66c73f6ab2f3708908af407f02bdcf39b912a79edf4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:38:48.252500+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 90: heading, cross-mountain rainfall examples and original terrain drawing. Printed 91: concluding explanation and 严济远 credit before 043.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    105,
+    106
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "蒋德隆",
+      "after": "严济远",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "我们翻开世界雨量图，就会看到这样一个有趣的现象：高高的山脉往往是雨水的分界线。如喜马拉雅山南边的印度阿萨姆邦的乞拉朋齐，由于来自孟加拉湾的潮湿气流，受到喜马拉雅山逼升作用的影响，形成了世界雨量最多的中心，年雨量高达11640毫米，而喜马拉雅山北麓的我国拉萨，年雨量仅442毫米，差10000毫米以上。又如北美洲落基山脉西部年雨量在2540毫米以上，是世界多雨地区之一，而山脉的东部年雨量仅300～500毫米，雨水很稀少。再如我国秦岭以南的重庆，年平均雨量是1098毫米，秦岭以北的西安，年平均雨量只有518毫米。正是“一山之隔”，大有“天壤之别”。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "原因是高山象屏障一样阻碍了空气流动。当海洋上的湿空气源源不绝地流来的时候，一碰到高山就不能自由地通过，一部分潮湿气流被迫沿着向风山坡上升，在上升过程中，气温要降低，水汽就会凝结成云致雨，这样，在向风的山坡上，就有大量的雨水落下来，雨水显得多了。气流中大量的水汽既然都在向风的山坡上空变成雨水下降，越过山头的空气就很干燥了，所以背风的山坡，雨水显著的少了。这就是山脉是雨水分界线的道理。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "我们翻开世界雨量图，就会看到这样一个有趣的现象：高高的山脉往往是雨水的分界线。如喜马拉雅山南边的印度阿萨姆邦的乞拉朋齐，由于来自孟加拉湾的潮湿气流，受到喜马拉雅山逼升作用的影响，形成了世界雨量最多的中心，年雨量高达11640毫米，而喜马拉雅山北麓的我国拉萨，年雨量仅442毫米，差10000毫米以上。又如北美洲落基山脉的西部年雨量在2540毫米以上，是世界多雨地区之一；而山脉的东部年雨量仅300～500毫米，雨水很稀少。再如我国秦岭以南的重庆，年平均雨量是1098毫米，秦岭以北的西安，年平均雨量只有518毫米。正是“一山之隔”，大有“天壤之别”。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "原因是高山象屏障一样阻碍了空气的流动。当海洋上的湿空气源源不绝地流来的时候，一碰到高山就不能自由地通过，一部分潮湿气流被迫沿着向风的山坡上升，在上升过程中，气温要降低，水汽就会凝结成云致雨，这样，在向风的山坡上，就有大量的雨水落下来，雨水显得多了。气流中大量的水汽既然都在向风的山坡上空变成雨水下降，越过山头的空气就很干燥了，所以背风的山坡，雨水显著的少了。这就是山脉是雨水分界线的道理。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p090_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-orographic-precipitation",
+      "before": "",
+      "after": "assets/restored/气象_1/042-orographic-precipitation.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Full PDF page 105, printed 90, including the part of article 042 and its figures."
+    },
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Full PDF page 106, printed 91, including the part of article 042 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "C6-B296",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:129",
+    "气象_1:130",
+    "气象_1:131",
+    "气象_1:132"
+  ],
+  "pdf_pages": [
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270
+  ],
+  "input_article_sha256": {
+    "气象_1:129": "340c60dc6885613f35bd9da03c99f9c5c8139c3a5e9d9d0a5c575ad62464a67c",
+    "气象_1:130": "ad790db308ffac02e3cfa2fc9b7d88f78c0686b5fcbfa48ca280bdbd2d5973b0",
+    "气象_1:131": "962ab536a0ab771e482a0e2f5259ce29c66c2643502f9f2884fce885eac2d277",
+    "气象_1:132": "2c82918172292c3a98a0f9f313224d0fb3d3a23fc0fe762200054d99b00151d8"
+  },
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "created_at": "2026-12-18T00:46:33.816851+00:00",
+  "findings": [
+    "F060"
+  ],
+  "unresolved": [
+    "气象_1:132: Original historical article includes sensitive details of real-world violent attacks. It remains on editorial hold without copying those details."
+  ],
+  "completed": [
+    "气象_1:129",
+    "气象_1:130",
+    "气象_1:131"
+  ],
+  "remaining": [
+    "气象_1:132"
+  ],
+  "sealed_articles": {
+    "气象_1:129": "article-C6-B296-气象_1-129-613b3fd8ec",
+    "气象_1:130": "article-C6-B296-气象_1-130-fc605c9c13",
+    "气象_1:131": "article-C6-B296-气象_1-131-d8c70cc4f2"
+  },
+  "record_ids": [
+    "mapping-C6-B296",
+    "mapping-C6-B296-268-folio",
+    "article-C6-B296-气象_1-129-613b3fd8ec",
+    "article-C6-B296-气象_1-130-fc605c9c13",
+    "article-C6-B296-气象_1-131-d8c70cc4f2"
+  ],
+  "reviewed_pdf_pages": [
+    264,
+    265,
+    266,
+    267,
+    268
+  ],
+  "checkpoint_article_sha256": {
+    "气象_1:129": "5d49536540dfdd913672ddb5b3317f8e44c4f7b5a256682a0e1d6eabcf11e853",
+    "气象_1:130": "4deaead46db3bb03c0dff9631a29bd48bc92617e371deebd295f8ab7858113db",
+    "气象_1:131": "797f34b396800e83f34a379df1af0be028620a88410003ca8299478711bbb7c9",
+    "气象_1:132": "2c82918172292c3a98a0f9f313224d0fb3d3a23fc0fe762200054d99b00151d8"
+  },
+  "updated_at": "2026-12-18T00:46:45.306726+00:00",
+  "finished_at": "2026-12-18T00:46:45.306736+00:00",
+  "next_action": "Continue C6-B297 at Meteorology I 133 on PDF 271.",
+  "changed_files": [
+    "assets/restored/气象_1/130-high-pressure-subsidence.png",
+    "assets/restored/气象_1/130-low-pressure-rise.png",
+    "review/coverage/气象_1.json",
+    "review/evidence/pilot/C6-B296-268-folio-only.png",
+    "review/evidence/pilot/C6-B296-footers.png",
+    "review/findings/F060.json",
+    "review/history/coverage/气象_1-53ed6d7d157d57100fd25257d1f70288223e0daceb49823854f8ac0edef8aca6.json",
+    "review/records/article-C6-B296-气象_1-129-613b3fd8ec.json",
+    "review/records/article-C6-B296-气象_1-130-fc605c9c13.json",
+    "review/records/article-C6-B296-气象_1-131-d8c70cc4f2.json",
+    "review/records/mapping-C6-B296-268-folio.json",
+    "review/records/mapping-C6-B296.json",
+    "review/whole-pages/气象_1-0264.json",
+    "review/whole-pages/气象_1-0265.json",
+    "review/whole-pages/气象_1-0266.json",
+    "review/whole-pages/气象_1-0267.json",
+    "review/whole-pages/气象_1-0268.json",
+    "source/articles/气象_1/129.json",
+    "source/articles/气象_1/130.json",
+    "source/articles/气象_1/131.json",
+    "source/context/illus.json"
+  ]
+}

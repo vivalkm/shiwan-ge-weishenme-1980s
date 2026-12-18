@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "C6-B295",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:125",
+    "气象_1:126",
+    "气象_1:127",
+    "气象_1:128"
+  ],
+  "pdf_pages": [
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263
+  ],
+  "input_article_sha256": {
+    "气象_1:125": "2a6ea5cd741003b3b8e5c35d2a7713083e262c7acae96894ad66281cebacfbb4",
+    "气象_1:126": "831d3494d7370b3673f6600c3e45fdc1e4ffd11348606940e416df52e9aa3711",
+    "气象_1:127": "90fb858579c77977200b4ab244c2260391a59005e0a2c3e703094a49aeb6a3ca",
+    "气象_1:128": "73eccb572ac82b463f30ff9dc7535ba5e2740e6107a59707395ea8ce6fcc2678"
+  },
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "created_at": "2026-12-18T00:46:15.106830+00:00",
+  "findings": [
+    "F059"
+  ],
+  "unresolved": [
+    "气象_1:128: Hazardous historical handling of elemental mercury is on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "气象_1:125",
+    "气象_1:126",
+    "气象_1:127"
+  ],
+  "remaining": [
+    "气象_1:128"
+  ],
+  "sealed_articles": {
+    "气象_1:125": "article-C6-B295-气象_1-125-d6858dbce0",
+    "气象_1:126": "article-C6-B295-气象_1-126-32412e53cb",
+    "气象_1:127": "article-C6-B295-气象_1-127-aa70ed8148"
+  },
+  "record_ids": [
+    "mapping-C6-B295",
+    "article-C6-B295-气象_1-125-d6858dbce0",
+    "article-C6-B295-气象_1-126-32412e53cb",
+    "article-C6-B295-气象_1-127-aa70ed8148"
+  ],
+  "reviewed_pdf_pages": [
+    257,
+    258,
+    259,
+    260,
+    261
+  ],
+  "checkpoint_article_sha256": {
+    "气象_1:125": "57fa5ab66fd2b89c6b7dffce38a603a56944c2d719865ac572c530aa37b77df3",
+    "气象_1:126": "9ae86e08eb06052bf33adbb8518b31941c1a9a0e0dae761b5e957357ce96e774",
+    "气象_1:127": "973bed73745f35e9fea26d4967c717bb9e223f1690fc9df9227ec468370091e8",
+    "气象_1:128": "73eccb572ac82b463f30ff9dc7535ba5e2740e6107a59707395ea8ce6fcc2678"
+  },
+  "updated_at": "2026-12-18T00:46:25.670612+00:00",
+  "finished_at": "2026-12-18T00:46:25.670624+00:00",
+  "next_action": "Continue C6-B296 at Meteorology I 129 on PDF 264.",
+  "changed_files": [
+    "assets/restored/气象_1/126-barometer-pressure-response.png",
+    "assets/restored/气象_1/126-column-barometer.png",
+    "assets/restored/气象_1/126-dial-barometer.png",
+    "assets/restored/气象_1/127-cold-warm-and-stationary-fronts.png",
+    "review/coverage/气象_1.json",
+    "review/evidence/pilot/C6-B295-footers.png",
+    "review/findings/F059.json",
+    "review/history/coverage/气象_1-e5adfe38b9142212a8770552e9d8c2d95ccc3858ebc97b23dc6c4d79443a5031.json",
+    "review/records/article-C6-B295-气象_1-125-d6858dbce0.json",
+    "review/records/article-C6-B295-气象_1-126-32412e53cb.json",
+    "review/records/article-C6-B295-气象_1-127-aa70ed8148.json",
+    "review/records/mapping-C6-B295.json",
+    "review/whole-pages/气象_1-0257.json",
+    "review/whole-pages/气象_1-0258.json",
+    "review/whole-pages/气象_1-0259.json",
+    "review/whole-pages/气象_1-0260.json",
+    "review/whole-pages/气象_1-0261.json",
+    "source/articles/气象_1/125.json",
+    "source/articles/气象_1/126.json",
+    "source/articles/气象_1/127.json",
+    "source/context/illus.json"
+  ]
+}

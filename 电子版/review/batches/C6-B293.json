@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "C6-B293",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:117",
+    "气象_1:118",
+    "气象_1:120",
+    "气象_1:119"
+  ],
+  "pdf_pages": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243
+  ],
+  "input_article_sha256": {
+    "气象_1:117": "3a41c88121a80e3d72c873dc968c670d97b02f5afb7228a87afa76e228a4f6d2",
+    "气象_1:118": "39eafc58ec69862b02cf5266958c8a1507130260ee2dc9ea409d248245994c18",
+    "气象_1:120": "2b8c810658de5aa5ae5cf97cfa9cab9dfca1b44b2619a3e3b472efb7dd5f7eab",
+    "气象_1:119": "0aa6663439e66400deccff1698c50f5e9cf0542f1020c4506c037747aa85c8a7"
+  },
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "created_at": "2026-12-18T00:45:28.879115+00:00",
+  "findings": [
+    "F058"
+  ],
+  "unresolved": [
+    "气象_1:119: Historical explosive experiment and apparatus on editorial hold; original source unchanged."
+  ],
+  "completed": [
+    "气象_1:117",
+    "气象_1:118",
+    "气象_1:120"
+  ],
+  "remaining": [
+    "气象_1:119"
+  ],
+  "sealed_articles": {
+    "气象_1:117": "article-C6-B293-气象_1-117-5aa077f9e5",
+    "气象_1:118": "article-C6-B293-气象_1-118-3527e84765",
+    "气象_1:120": "article-C6-B293-气象_1-120-fae7866418"
+  },
+  "record_ids": [
+    "mapping-C6-B293",
+    "mapping-C6-B293-239-folio",
+    "mapping-C6-B293-241-folio",
+    "article-C6-B293-气象_1-117-5aa077f9e5",
+    "article-C6-B293-气象_1-118-3527e84765",
+    "article-C6-B293-气象_1-120-fae7866418"
+  ],
+  "reviewed_pdf_pages": [
+    236,
+    237,
+    238,
+    239,
+    241,
+    242,
+    243
+  ],
+  "checkpoint_article_sha256": {
+    "气象_1:117": "3585a211d8e68e6b8995039706c09e0d0254f636333f6b52b65d52d89e4c46ef",
+    "气象_1:118": "f4ed5b003631c65bc25298530d6f749ee9b4154bebe1ee91d0083bc415534186",
+    "气象_1:120": "6085d00cfa063aaea3d2a854bdc59be5db6e2ec29d8a2970e0312f20e3282bff",
+    "气象_1:119": "0aa6663439e66400deccff1698c50f5e9cf0542f1020c4506c037747aa85c8a7"
+  },
+  "updated_at": "2026-12-18T00:45:40.301894+00:00",
+  "finished_at": "2026-12-18T00:45:40.301902+00:00",
+  "next_action": "Continue C6-B294 at Meteorology I 121 on PDF 244.",
+  "changed_files": [
+    "assets/restored/气象_1/117-weather-radar-and-echo-screen.png",
+    "assets/restored/气象_1/118-winds-at-height-and-weather-systems.png",
+    "assets/restored/气象_1/120-cloud-ceiling-optical-method.png",
+    "assets/restored/气象_1/120-historical-cloud-ceilometer.png",
+    "assets/restored/气象_1/120-return-light-from-clouds.png",
+    "review/coverage/气象_1.json",
+    "review/evidence/pilot/C6-B293-239-folio-only.png",
+    "review/evidence/pilot/C6-B293-241-folio-only.png",
+    "review/evidence/pilot/C6-B293-footers.png",
+    "review/findings/F058.json",
+    "review/history/coverage/气象_1-afa406933b50a9ddcfab36fded3ccd1e5af827c3e355c55fcf01e6484b6dbfbd.json",
+    "review/records/article-C6-B293-气象_1-117-5aa077f9e5.json",
+    "review/records/article-C6-B293-气象_1-118-3527e84765.json",
+    "review/records/article-C6-B293-气象_1-120-fae7866418.json",
+    "review/records/mapping-C6-B293-239-folio.json",
+    "review/records/mapping-C6-B293-241-folio.json",
+    "review/records/mapping-C6-B293.json",
+    "review/whole-pages/气象_1-0237.json",
+    "review/whole-pages/气象_1-0238.json",
+    "review/whole-pages/气象_1-0239.json",
+    "review/whole-pages/气象_1-0241.json",
+    "review/whole-pages/气象_1-0242.json",
+    "review/whole-pages/气象_1-0243.json",
+    "source/articles/气象_1/117.json",
+    "source/articles/气象_1/118.json",
+    "source/articles/气象_1/120.json",
+    "source/context/illus.json"
+  ]
+}

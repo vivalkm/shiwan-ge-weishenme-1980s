@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B267-气象_1-013-5c104e757f",
+  "kind": "article_transcription",
+  "article_id": "气象_1:013",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "5c104e757fed647276d7de8d19c361905c3bc1953803a4840dd60fe291aafb13",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:36:17.557268+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "31",
+      "after": "30",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "原来，在晴朗的夜晚，近地面层空中没有厚云层掩盖，散热很快，近地面的空气温度也随着下降；而离地面稍远的高层空气冷却却较慢，这就使得空气变得稳定起来。夜愈深，稳定性愈强。到了清晨，正是稳定性最强的时候，空气下沉也最盛，于是云层就会下沉而消散，因此，产生了太阳提早露面的现象。但是，这种云层因冷却下沉而消散的现象是暂时的，当日出之后，热力作用加强，对流作用也加强了，云层又会合并而发展起来，天气就又会出现阴雨。日出早，其实是久阴后清晨云消，使太阳早些露面，并不表示天已转好，反而是继续下雨的先兆。因此有“日出时间早，天气不会好”的说法。",
+      "after": "原来，在晴朗的夜晚，近地面层的空中没有厚的云层掩盖，散热很快，近地面的空气温度也随着下降；而离地面稍远的高层空气冷却却较慢，这就使得空气变得稳定起来。夜愈深，稳定性愈强。到了清晨，正是稳定性最强的时候，空气下沉也最盛，于是云层就会下沉而消散，因此，产生了太阳提早露面的现象。但是，这种云层因冷却下沉而消散的现象是暂时的，当日出之后，热力作用加强，对流作用也加强了，云层又会合并而发展起来，天气就又会出现阴雨。日出早，其实是久阴后清晨云消，使太阳早些露面，并不表示天已转好，反而是继续下雨的先兆。因此有“日出时间早，天气不会好”的说法。",
+      "why": "Restored printed prose or equations."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Full PDF page 44, printed 29, including the part of article 013 and its figures."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Full PDF page 45, printed 30, including the part of article 013 and its figures."
+    }
+  ],
+  "images": []
+}

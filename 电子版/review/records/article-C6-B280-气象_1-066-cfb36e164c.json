@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B280-气象_1-066-cfb36e164c",
+  "kind": "article_transcription",
+  "article_id": "气象_1:066",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "cfb36e164cfb2eedbe6250eef95d1f7bf4b1e0824a9d08ded9df9ddb545b4396",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:41:10.079835+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    146,
+    147
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "133",
+      "after": "132",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "如果我们去观察一些被雷打中的树的伤痕，就会发现一些很有趣的现象，那就是枯树被雷打中后，往往会被闪电烧焦，而活树被雷打中，却往往发生了剥皮现象，而且凡是树皮越是细密，剥皮现象也越是明显。",
+      "after": "如果我们去观察一些被雷打中的树的伤痕，就会发现一些很有趣的现象，那就是枯树被雷打中后，往往会被闪电烧焦，而活树被雷打中，却往往发生了剥皮的现象，而且凡是树皮越是细密，剥皮现象也越是明显。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "枯树不会从土壤中主动地吸收大量水分，它有时虽然受到些雨露也会变潮，但是保存水分能力很差，太阳一晒，就会变干。即使雨水，也只能弄湿它的表面，它的细胞中，因缺水而十分干燥，所以着火点就比较低。闪电通过它时，由于温度很高，好象干柴碰到了烈火，一下子就燃烧起来，将树身烧焦、折断。",
+      "after": "枯树不会从土壤中主动地吸收大量水分，它有时虽然受到些雨露也会变潮，但是保存水分的能力很差，太阳一晒，就会变干，即使雨水，也只能弄湿它的表面，它的细胞中，因缺水而十分干燥，所以着火点就比较低。闪电通过它时，由于温度很高，好象干柴碰到了烈火，一下子就燃烧起来，将树身烧焦、折断。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "活树就不同了。它内部不断地有水分流过，“灌溉”了体内的细胞。当闪电打中活树时，首先，必然要使水分发生沸腾汽化。一旦树皮下面的液汁，因闪电的高温而化为水汽时，体积就要大大膨胀。水在一般情况下化为水蒸气，体积要膨胀20万倍以上，这样大的膨胀，事实上是在汽化一瞬间发生的，因此树皮就“爆炸”了开来，产生了“剥皮”现象。",
+      "after": "活树就不同了。它内部不断地有水分流过，“灌溉”了体内的细胞。当闪电打中活树时，首先，必然要使水分发生沸腾汽化。一旦树皮下面的液汁，因闪电的高温而化为水汽时，体积就要大大膨胀。水在一般情况下化为水蒸气，体积要膨胀20万倍以上，这样大的膨胀，事实上是在汽化的一瞬间发生的，因此树皮就“爆炸”了开来，产生了“剥皮”现象。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p132_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-lightning-dry-tree",
+      "before": "",
+      "after": "assets/restored/气象_1/066-lightning-dry-tree.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Full PDF page 146, printed 131, including the part of article 066 and its figures."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Full PDF page 147, printed 132, including the part of article 066 and its figures."
+    }
+  ],
+  "images": []
+}

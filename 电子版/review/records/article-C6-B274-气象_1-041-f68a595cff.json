@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B274-气象_1-041-f68a595cff",
+  "kind": "article_transcription",
+  "article_id": "气象_1:041",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "f68a595cff15c565a5308d9253f06465f0012f834dc480d15cb29d36b2b90f8b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:38:45.899694+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 88: true 贵如油 heading, under preceding 卫杰文 credit; first two lines. Printed 89: upper crop-rain artwork, continuing first paragraph and most of final paragraph. Printed 90: last lines and 蒋德隆 credit above 042 heading.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    103,
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "在我国北方为什么“春雨费如油？",
+      "after": "在我国北方为什么“春雨贵如油”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "卫杰文",
+      "after": "蒋德隆",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "我国黄河以北地区，冬春季在冷空气的控制下，雨量稀少，很干燥。地里的麦子，有些地方还有油菜和蚕豆，在严寒的冬天几乎是停止生长的。但当大地春回、燕语莺啼的时候，这些越冬农作物都好象是从睡梦中醒过来，又恢复了旺盛的生命力。譬如小麦，春天到来时，开始进入“返青”时期，茎和叶由黄逐渐变青，这时，就特别需要充足的水分。三、四月份，油菜正是准备抽薹［tái］开花的阶段，对水分的需要也十分迫切。再拿蚕豆来说，情况也一样，春天到来后如果没有足够的水分，蚕豆会枯死。这样看来，在春天，水分对农作物的生长发育显得特别重要了。这个时候，如果能多下几场雨，当然特别宝贵。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "可是，春季暖空气的势力还很弱，不能影响到黄河以北地区，主要的雨区还停留在长江以南，黄河以北地区雨量仍然很稀少，下雨机会不多，在那里，下一场春雨是非常可喜的，因为田里的庄稼这时非常需要雨水来滋润，所以那里有“春雨贵如油”的说法。至于南方，春天下雨的机会较多，这种说法就不适用了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "我国黄河以北地区，冬春季在冷空气的控制下，雨量稀少，很干燥。地里的麦子，有些地方还有油菜和蚕豆，在严寒的冬天几乎是停止生长的。但当大地春回、燕语莺啼的时候，这些越冬农作物都好象是从睡梦中醒过来，又恢复了旺盛的生命力。譬如小麦，春天到来时，开始进入“返青”时期，茎和叶由黄逐渐变青，这时，就特别需要充足的水分。三、四月份，油菜正是准备抽薹〔tái〕开花的阶段，对水分的需要也十分迫切。再拿蚕豆来说，情况也一样，春天到来后，如果没有足够的水分，蚕豆会枯死。这样看来，在春天，水分对农作物的生长发育显得特别重要了。这个时候，如果能多下几场雨，当然特别宝贵。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "可是，春季暖空气的势力还很弱，不能影响到黄河以北地区，主要的雨区还停留在长江以南，黄河以北地区雨量仍然很稀少，下雨机会不多，在那里，下一场春雨是非常可喜的，因为田里的庄稼这时非常需要雨水来滋润，所以那里有“春雨贵如油”的说法。至于南方，春天下雨的机会较多，这种说法就不适用了。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p088_0.jpg, assets/illus/气象_1/p089_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-spring-rain-on-crops",
+      "before": "",
+      "after": "assets/restored/气象_1/041-spring-rain-on-crops.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Full PDF page 103, printed 88, including the part of article 041 and its figures."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full PDF page 104, printed 89, including the part of article 041 and its figures."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Full PDF page 105, printed 90, including the part of article 041 and its figures."
+    }
+  ],
+  "images": []
+}

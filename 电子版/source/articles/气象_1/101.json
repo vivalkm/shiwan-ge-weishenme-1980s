@@ -4,37 +4,67 @@
   "volume_id": "气象_1",
   "legacy_n": 101,
   "title": "为什么水面的风比陆面大？",
-  "author": "",
+  "author": "李叔廷",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "炎热夏夜，人们总是喜欢到河边、湖边或桥上去乘凉，因为靠近河边、湖边的地方不但气温比较低，而且风也比陆地来得大些。",
-      "pdf_pages": null
+      "text": "炎热的夏夜，人们总是喜欢到河边、湖边或桥上去乘凉，因为靠近河边、湖边的地方不但气温比较低，而且风也比陆地来得大些。",
+      "pdf_pages": [
+        211
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "说起来似乎难以使人相信，居然在几十米内会有那么大的差别。",
-      "pdf_pages": null
+      "pdf_pages": [
+        211
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "这是因为河面和湖面上比陆地上少遮拦，对空气流动阻力（摩擦力）小。有的河谷地带，正对着风口，空气一流入河谷，受到约束，流动也会变快。这一切，都会使河边或湖边风速变大。",
-      "pdf_pages": null
+      "text": "这是因为河面和湖面上比陆地上少遮拦，对空气流动的阻力（摩擦力）小。有的河谷地带，正对着风口，空气一流入河谷，受到约束，流动也会变快。这一切，都会使河边或湖边风速变大。",
+      "pdf_pages": [
+        211
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "从这里可以看出，不论白天或者黑夜，河边、湖边的风总是比陆地来得大些。",
-      "pdf_pages": null
+      "pdf_pages": [
+        211
+      ]
+    },
+    {
+      "id": "fig-breeze-on-the-bank",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        211
+      ],
+      "asset": "assets/restored/气象_1/101-breeze-on-the-bank.png",
+      "asset_sha256": "2a36a2c1aa5ae2e5fa70695fe4c754f5fc59e6c3f68f00c2ce42295db5551ba2"
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "坐过海轮的人，都有一种感觉，当轮船一离开码头，风就大起来了。其实，这种风的加大，主要是轮船开动的关系，这时如果船停下来，风也就会小下来。可是当轮船一出江口进入海洋，即使轮船停下来，风还是要比离开码头时大得多。这是因为海洋里的风比陆地上大。这也是由于海面上很少屏障，对空气移动的摩擦力小，陆地上由于地面粗糙，地形起伏，有植被及建筑物阻碍，对空气移动的摩擦大的缘故。",
-      "pdf_pages": null
+      "pdf_pages": [
+        212
+      ]
+    },
+    {
+      "id": "fig-wind-over-water-and-rough-land",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        212
+      ],
+      "asset": "assets/restored/气象_1/101-wind-over-water-and-rough-land.png",
+      "asset_sha256": "9e37628253e0369fb0c23b0e534fcd8bd8bd6f593fa1fc74e9ab74f74dcfd1a7"
     }
   ],
   "source": {
@@ -72,8 +102,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B289-气象_1-101-4d826de33b"
+    ]
   },
   "publication": {
     "cids": [

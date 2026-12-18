@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B272-气象_1-033-6109c94747",
+  "kind": "article_transcription",
+  "article_id": "气象_1:033",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6109c94747ec376d44136e6eb95b353b2a9255574af596ccff03ec8883d06504",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:38:03.106047+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "林之光",
+      "after": "李天任",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p073_0.jpg, assets/illus/气象_1/p073_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-map-of-yangtze-river-heat-centers",
+      "before": "",
+      "after": "assets/restored/气象_1/033-map-of-yangtze-river-heat-centers.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-mountain-and-basin-heating",
+      "before": "",
+      "after": "assets/restored/气象_1/033-mountain-and-basin-heating.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Full PDF page 87, printed 72, including the part of article 033 and its figures."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Full PDF page 88, printed 73, including the part of article 033 and its figures."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Full PDF page 89, printed 74, including the part of article 033 and its figures."
+    }
+  ],
+  "images": []
+}

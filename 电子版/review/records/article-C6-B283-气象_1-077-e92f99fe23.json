@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B283-气象_1-077-e92f99fe23",
+  "kind": "article_transcription",
+  "article_id": "气象_1:077",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "e92f99fe234ca22a8896857c860a1541f8175071fcd451208ad0cc94a5a9ed50",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:42:01.403528+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed gloss recorded without body duplication: [{'page': 166, 'word': '翳', 'printed': 'yì'}]\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "重庆的零为什么特别多？",
+      "after": "重庆的雾为什么特别多？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "卫杰文",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "我国的重庆是著名的多雾城市之一，平均每年有100多天有雾，多雾的1月份，平均2天中就有1天雾日。有时大雾弥漫，几步之外，面目不辨，只见模糊身影。阳光象透过毛玻璃那样微弱，太阳如同朦胧的月亮。有时连日浓雾，不见太阳。",
+      "after": "我国的重庆是著名的多雾城市之一，平均每年有100多天有雾，多雾的1月份，平均2天中就有1天雾日。有时大雾弥漫，几步之外，面目不辨，只见模糊的身影。阳光象透过毛玻璃那样微弱，太阳如同朦胧的月亮。有时连日浓雾，不见太阳。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "重庆在长江和它支流嘉陵江的会合口，空气比较湿润，全年相对湿度达80%以上，周围有高山阻挡，地面又崎岖不平，风力不强，空气中的水蒸气不易吹散。每当天气晴朗，微风吹拂的夜晚，地面散发出来的热量急剧冷却，靠近地面的潮湿空气，由于温度迅速下降，空气里含水蒸气的能力变小，一部分水蒸气凝结成无数细小的水滴，飘浮在贴近地面的低空，形成了雾。特别是冬季，由于日照时间较短，太阳辐射微弱，白天虽能使雾变得薄些，却往往不能使雾翳〔y门］完全消散，到了日落以后，由于盆地地形影响，山坡上密度较大的冷空气会向盆地底部下沉，积聚在盆地底部，更有利于雾形成。",
+      "after": "重庆为什么雾特别多呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "重庆在长江和它的支流嘉陵江的会合口，空气比较湿润，全年相对湿度达80%以上，周围有高山阻挡，地面又崎岖不平，风力不强，空气中的水蒸气不易吹散。每当天气晴朗，微风吹拂的夜晚，地面散发出来的热量急剧冷却，靠近地面的潮湿空气，由于温度迅速下降，空气里含水蒸气的能力变小，一部分水蒸气凝结成无数细小的水滴，飘浮在贴近地面的低空，形成了雾。特别是冬季，由于日照时间较短，太阳辐射微弱，白天虽能使雾变得薄些，却往往不能使雾翳〔yì〕完全消散，到了日落以后，由于盆地地形的影响，山坡上密度较大的冷空气会向盆地底部下沉，积聚在盆地底部，更有利于雾的形成。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p150_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-fog-over-chongqing",
+      "before": "",
+      "after": "assets/restored/气象_1/077-fog-over-chongqing.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Full PDF page 165, printed 150, including the part of article 077 and its figures."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Full PDF page 166, printed 151, including the part of article 077 and its figures."
+    }
+  ],
+  "images": []
+}

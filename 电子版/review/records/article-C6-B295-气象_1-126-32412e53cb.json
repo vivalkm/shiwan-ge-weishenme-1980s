@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B295-气象_1-126-32412e53cb",
+  "kind": "article_transcription",
+  "article_id": "气象_1:126",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "32412e53cb1f181afc40b72b5c8e18967872b2464e5d998652ec6c693e971264",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:46:20.396944+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    259,
+    260
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "裁期",
+      "after": "束家欣",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "这是因为天气晴雨变化大多与气压系统有关，低气压系统控制时，天气多阴雨；高气压系统控制时，天气多晴好。因此，气压表的示度下降时，就表示本地将受到低气压控制，天气将会变坏，而气压表示度升高，就表示低气压系统将移走，高气压系统将来到，本地的天气即将转好。",
+      "after": "这是因为天气的晴雨变化大多与气压系统有关，低气压系统控制时，天气多阴雨；高气压系统控制时，天气多晴好。因此，气压表的示度下降时，就表示本地将受到低气压控制，天气将会变坏，而气压表示度升高，就表示低气压系统将移走，高气压系统将来到，本地的天气即将转好。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "有一种气压表称为空盒气压表，在刻度盘上写好了“晴好”“晴”、“转变”、“雨”、“暴风雨”等字样。我们只要看盒面上的指针指在什么地方，就可以大体知道将要产生怎样的天气状况。",
+      "after": "有一种气压表称为空盒气压表，在刻度盘上写好了“晴好”、“晴”、“转变”、“雨”、“暴风雨”等字样。我们只要看盒面上的指针指在什么地方，就可以大体知道将要产生怎样的天气状况。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-column-barometer",
+      "before": "",
+      "after": "assets/restored/气象_1/126-column-barometer.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-dial-barometer",
+      "before": "",
+      "after": "assets/restored/气象_1/126-dial-barometer.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-barometer-pressure-response",
+      "before": "",
+      "after": "assets/restored/气象_1/126-barometer-pressure-response.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Full PDF page 259, printed 244, including the part of article 126 and its figures."
+    },
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "Full PDF page 260, printed 245, including the part of article 126 and its figures."
+    }
+  ],
+  "images": []
+}

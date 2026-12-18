@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B282-气象_1-075-a414d8838d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:075",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "a414d8838d196792bb4968facef9757718f45ad1402e976b730df670d3107601",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:41:47.694550+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 147; observed fragments: 气象_1:074, 气象_1:075. Printed 148; observed fragments: 气象_1:075.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么秋冬昀早麗时常有雾？",
+      "after": "为什么秋冬的早晨时常有雾？",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "149",
+      "after": "148",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "空气中所能容纳水汽是有一定限度，达到最大限度时，就称为水汽饱和。气温愈高，空气中所能容纳的水汽也愈多。譬如，在1立方米空气中，气温在4°C时，最多能容纳水汽量是6.36克；而气温是20°C时，1立方米空气中最多可以含水汽量是17.30克。如果空气中所含水汽多于一定温度条件下的饱和水汽量时，多余的水汽就会凝结出来，变成小水滴或冰晶。假如在4°C时，1立方米空气中含有7.36克水汽，这时，多余的1克水汽就会凝结成水滴。所以空气中的水汽超过饱和量，就要凝结成水滴，这主要是随着气温的降低而造成的。",
+      "after": "空气中所能容纳的水汽是有一定限度的，达到最大限度时，就称为水汽饱和。气温愈高，空气中所能容纳的水汽也愈多。譬如，在1立方米的空气中，气温在4℃时，最多能容纳的水汽量是6.36克；而气温是20℃时，1立方米的空气中最多可以含水汽量是17.30克。如果空气中所含的水汽多于一定温度条件下的饱和水汽量时，多余的水汽就会凝结出来，变成小水滴或冰晶。假如在4℃时，1立方米的空气中含有7.36克水汽，这时，多余的1克水汽就会凝结成水滴。所以空气中的水汽超过饱和量，就要凝结成水滴，这主要是随着气温的降低而造成的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004",
+      "before": "白昼温度一般比较高，空气中可容纳较多水汽。但是到了夜间，温度下降了，空气中能容纳的水汽能力减少了，因此，一部分水汽会凝结成为雾。特别在秋冬季节，由于夜长，而且出现无云风小的机会较多，地面散热较夏天更迅速，以致使地面温度急剧下降，这样就使得近地面空气中的水汽，容易在后半夜到早晨达到饱和而凝结成小水珠，形成雾。所以，秋冬的早晨常常有雾。",
+      "after": "白昼温度一般比较高，空气中可容纳较多的水汽。但是到了夜间，温度下降了，空气中能容纳的水汽的能力减少了，因此，一部分水汽会凝结成为雾。特别在秋冬季节，由于夜长，而且出现无云风小的机会较多，地面散热较夏天更迅速，以致使地面温度急剧下降，这样就使得近地面空气中的水汽，容易在后半夜到早晨达到饱和而凝结成小水珠，形成雾。所以，秋冬的早晨常常有雾。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005",
+      "before": "既然雾多半是在夜间无云风小条件下形成的，因此当第二天白天太阳一出，地面温度升高，空气中容纳水汽的能力增大时，浓雾就会逐渐变薄，直至消散。所以有“十雾九晴”的说法。",
+      "after": "既然雾多半是在夜间无云风小的条件下形成的，因此，当第二天白天太阳一出，地面温度升高，空气中容纳水汽的能力增大时，浓雾就会逐渐变薄，直至消散。所以有“十雾九晴”的说法。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p148_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-day-night-dew-point",
+      "before": "",
+      "after": "assets/restored/气象_1/075-day-night-dew-point.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-morning-ground-fog-panels",
+      "before": "",
+      "after": "assets/restored/气象_1/075-morning-ground-fog-panels.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Full PDF page 162, printed 147, including the part of article 075 and its figures."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Full PDF page 163, printed 148, including the part of article 075 and its figures."
+    }
+  ],
+  "images": []
+}

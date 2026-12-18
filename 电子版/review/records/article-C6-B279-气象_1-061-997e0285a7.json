@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B279-气象_1-061-997e0285a7",
+  "kind": "article_transcription",
+  "article_id": "气象_1:061",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "997e0285a758e202ce75e5b4dbe292bf00d8085b36fbee579d26ee4205b7e0eb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:40:37.839152+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说“急雨易晴，慢雨不开？",
+      "after": "为什么说“急雨易晴，慢雨不开”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "余汝南",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "那么，为什么说“急雨易晴，慢雨不开”呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "这是因为下急雨的积雨云和浓积云，是呈块状，而水平范围一般不大，约十几公里到几十公里，而且在高空和地面的风速较大时，它的移动速度比较快，所以很快就会移过本地，移过后，本地就很快转晴。那些下慢雨的高层云和雨层云，它们的水平范围一般很大，约有几百公里，又因为这种云比较稳定，移动速度比较慢，所以下雨的时间较长，往往是阴雨连绵。",
+      "after": "这是因为下急雨的积雨云和浓积云，是呈块状的，而水平范围一般不大，约十几公里到几十公里，而且在高空和地面的风速较大时，它的移动速度比较快，所以很快就会移过本地，移过后，本地就很快转晴。那些下慢雨的高层云和雨层云，它们的水平范围一般很大，约有几百公里，又因为这种云比较稳定，移动速度比较慢，所以下雨的时间较长，往往是阴雨连绵。",
+      "why": "Restored printed prose or equations."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Full PDF page 138, printed 123, including the part of article 061 and its figures."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Full PDF page 139, printed 124, including the part of article 061 and its figures."
+    }
+  ],
+  "images": []
+}

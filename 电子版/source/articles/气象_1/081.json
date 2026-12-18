@@ -4,31 +4,51 @@
   "volume_id": "气象_1",
   "legacy_n": 81,
   "title": "为什么下雪不冷融雪冷？",
-  "author": "",
+  "author": "束家欣",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "在冬季，我国各地经常受到寒潮的侵袭。寒潮本身就是从北方向南流动的一股强烈的又冷又干的空气，当它的前缘和南方的暖湿空气一发生接触，因为冷空气比暖空气重，就会把暖湿空气抬升到高空去，使暖空气里的水汽迅速凝华成为冰晶，又逐渐增大成为雪花降落下来。",
-      "pdf_pages": null
+      "pdf_pages": [
+        170
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "在寒潮来临前，一般是南方暖湿气流很活跃，因此天气会有些转暖。而水汽凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
-      "pdf_pages": null
+      "text": "在寒潮来临前，一般是南方暖湿气流很活跃，因此，天气会有些转暖。而水汽的凝华为雪花，也要放出一定热量，这就使下雪前及下雪时的天气并不很冷。",
+      "pdf_pages": [
+        170
+      ]
+    },
+    {
+      "id": "fig-timing-of-snowfall-temperature",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        170
+      ],
+      "asset": "assets/restored/气象_1/081-timing-of-snowfall-temperature.png",
+      "asset_sha256": "6f97be615018b7e3bda432dbe6dfe9d7b238818a5dfe35db3b5572d8f2cfae8a"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "在寒潮中心过境后，接着就云消雪止，天气马上变得晴朗起来，由于天空失去了云层的屏障，地面上就向外放散大量的热量，这时温度降得很低。",
-      "pdf_pages": null
+      "text": "在寒潮中心过境后，接着就云消雪止，天气马上变得晴朗起来，由于天空失去了云层的屏障，地面上就向外放散大量的热量，这时温度降得很低。加以积雪在阳光照射下，发生融化，融化时要吸收大量的热量。根据实验，1克0°C的冰，融解成0°C的水，要吸收80卡的热量，所以大片积雪融化时，被吸收掉的热量是相当可观的。因此人们觉得天气反而冷一些了。",
+      "pdf_pages": [
+        171
+      ]
     },
     {
-      "id": "p004",
-      "kind": "paragraph",
-      "text": "加以积雪在阳光照射下，发生融化，融化时要吸收大量热量。根据实验，1克0°C的冰，融解成0°C水，要吸收80卡的热量，所以大片积雪融化时，被吸收掉的热量是相当可观的。因此人们就觉得天气反而冷一些了。",
-      "pdf_pages": null
+      "id": "fig-sunlight-and-snowmelt",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        171
+      ],
+      "asset": "assets/restored/气象_1/081-sunlight-and-snowmelt.png",
+      "asset_sha256": "b7c9413c59be14b30942cfb9aab8f2840e1b62cce5aedf9e1be7b842da1d100b"
     }
   ],
   "source": {
@@ -66,8 +86,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B284-气象_1-081-eb48837a3b"
+    ]
   },
   "publication": {
     "cids": [

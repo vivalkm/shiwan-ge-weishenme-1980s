@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B288-气象_1-100-6b2583b89e",
+  "kind": "article_transcription",
+  "article_id": "气象_1:100",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6b2583b89e8ef2fdf963c5fe0080643d47dd8a68e09f234a4302b40ce2dbcb09",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:43:46.876561+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 194; observed fragments: 气象_1:099, 气象_1:100. Printed 195; observed fragments: 气象_1:100.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "严济远",
+      "after": "陈世训",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "196",
+      "after": "195",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "站在高楼或高塔上，总会感觉到风比地面大，大家都有这个经验。所以在城市里，高楼上的阳台就成为夏夜一个乘凉场所。可见风速是随高度而增大的，山顶上的风就比山脚下的风刮得大得多，这也是我们常常感觉到的。拿在北京观测到的材料来看，当10米高度上的风速为每秒1.1米的时候，在50米高度上为每秒3.6米，在100米的高度上为每秒4.4米，在150米高度上为每秒4.9米。如果高度再增大，风也要继续加强，一直到某一个高度上为止，这个高度是随当时的天气条件来决定的。",
+      "after": "站在高楼或高塔上，总会感觉到风比地面大，大家都有这个经验。所以在城市里，高楼上的阳台就成为夏夜的一个乘凉场所。可见风速是随高度而增大的，山顶上的风就比山脚下的风刮得大得多，这也是我们常常感觉到的。拿在北京观测到的材料来看，当10米高度上的风速为每秒1.1米的时候，在50米的高度上为每秒3.6米，在100米的高度上为每秒4.4米，在150米的高度上为每秒4.9米。如果高度再增大，风也要继续加强，一直到某一个高度上为止，这个高度是随当时的天气条件来决定的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "为什么高处的风比低处的风大呢？因为空气运动费受到摩擦力的影响，在地面上的空气所受的摩擦作用最大，尤其是在起伏不平的山地，空气最容易形成涡旋运动。随着高度增加，摩擦作用减少，风速也就增大了。就是同一地区，近地面的空气温度也不一样，有的高些，有的低些。这样，在同一高度的水平面上，温度就不均匀，引起气压的不均勻（称气压样度），可使风速增大。",
+      "after": "为什么高处的风比低处的风大呢？因为空气运动要受到摩擦力的影响，在地面上的空气所受的摩擦作用最大，尤其是在起伏不平的山地，空气最容易形成涡旋运动。随着高度增加，摩擦作用减少，风速也就增大了。就是同一地区，近地面的空气温度也不一样，有的高些，有的低些。这样，在同一高度的水平面上，温度就不均匀，引起气压的不均匀（称气压梯度），可使风速增大。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p194_0.jpg, assets/illus/气象_1/p194_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-wind-flow-above-rough-ground",
+      "before": "",
+      "after": "assets/restored/气象_1/100-wind-flow-above-rough-ground.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Full PDF page 209, printed 194, including the part of article 100 and its figures."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Full PDF page 210, printed 195, including the part of article 100 and its figures."
+    }
+  ],
+  "images": []
+}

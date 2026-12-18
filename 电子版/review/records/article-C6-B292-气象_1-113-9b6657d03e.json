@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B292-气象_1-113-9b6657d03e",
+  "kind": "article_transcription",
+  "article_id": "气象_1:113",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "9b6657d03efe3a163453d2e00e8b9cd478c2213e993990e9db8713d8b8e07cd3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:45:08.465288+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 215: exact 器 title and opening below prior article signature. Printed 216: weather station layout labeled 南、北, hardware overview and shading discussion. Printed 217: final lines and original 李叔廷 credit before 114 heading.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    230,
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么气象站的仪嚣，高的放在北面，低的放在南面？",
+      "after": "为什么气象站的仪器，高的放在北面，低的放在南面？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "在气象站的观测场地上，设有多种多样的气象仪器，有高达10多米测风仪，有高近2米的百叶、雨量简，有接近地表面的地面温度表，还有深入地下的地温表。这些仪器安放地方是有一定顺序的，高的在北面，低的在南面。而在南半球的气象站，仪器的安放刚好与我们这里相反，高的在南面，低的在北面。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "为什么气象台、站的仪器要这样安放呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "这是因为在北半球，除了热带地区全年阳光接近直射外，温带和寒带地区，阳光都是从南方斜照过来，因此物体影子都出现在北面。如果把高的仪放在南面的话例如把地面温度表放在百叶箱北面，百叶箱影子会把地面温度表遮蔽住，这时测出来温度，就会失去真实性。同样，如果把测量光照时间的日照仪器安放在北面，它受到其它仪器影子的遮蔽，这样测量出来光照时间，就比实际情况短得多。所以，必须把高的仪器放在北面，低的放在南面，这样，观测场上任何仪器，都不会受南面仪器的遮荫，保证观测仪器所得资料可靠性。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "在气象站的观测场地上，设有多种多样的气象仪器，有高达10多米的测风仪，有高近2米的百叶箱、雨量筒，有接近地表面的地面温度表，还有深入地下的地温表。这些仪器安放的地方是有一定顺序的，高的在北面，低的在南面。而在南半球的气象站，仪器的安放刚好与我们这里相反，高的在南面，低的在北面。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "为什么气象台、站的仪器要这样安放呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "这是因为在北半球，除了热带地区全年阳光接近直射外，温带和寒带的地区，阳光都是从南方斜照过来，因此物体的影子都出现在北面。如果把高的仪器放在南面的话，例如把地面温度表放在百叶箱的北面，百叶箱的影子会把地面温度表遮蔽住，这时测出来的温度，就会失去真实性。同样，如果把测量光照时间的日照仪器安放在北面，它受到其它仪器影子的遮蔽，这样测量出来的光照时间，就比实际情况短得多。所以，必须把高的仪器放在北面，低的放在南面，这样，观测场上的任何仪器，都不会受南面仪器的遮荫，保证观测仪器所得资料的可靠性。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p216_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-weather-station-instrument-layout",
+      "before": "",
+      "after": "assets/restored/气象_1/113-weather-station-instrument-layout.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Full PDF page 230, printed 215, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Full PDF page 231, printed 216, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Full PDF page 232, printed 217, including the part of article 113 and its figures."
+    }
+  ],
+  "images": []
+}

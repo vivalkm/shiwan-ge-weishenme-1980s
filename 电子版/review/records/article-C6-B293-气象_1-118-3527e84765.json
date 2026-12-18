@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B293-气象_1-118-3527e84765",
+  "kind": "article_transcription",
+  "article_id": "气象_1:118",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "3527e84765d99683c13073e71ca922a6f36ebf247995b4b5fe31ff6b4627e098",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:45:34.482477+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 223; observed fragments: 气象_1:118. Printed 224; observed fragments: 气象_1:118, 气象_1:119.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "戴期",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "在中纬度，风与天气系统有一定关系。例如，在北半球人们背对着风向，就会发现左边气压低于右边。因此，人们可以从风的情况判断高、低气压。一个地区出现顺时针方向旋转的风，多半是高气压；出现逆时针方向旋转的风，多半是低气压。在有冷、暖锋处，风往往有顺时针方向转变，锋前、锋后的风力大小也不相等。而且有些天气系统移动的速度和它上下的结构，也可以从风的情况进行推断。但是在地面上，由于地形复杂，而且地面粗糙，地上又长有树木花草，还有一些建筑物，这些都使靠近地面的风变得混乱，无法由此推估天气系统，只有在距地面一定高度的上空中风与天气系统的关系才较有规律。",
+      "after": "在中纬度，风与天气系统有一定关系。例如，在北半球人们背对着风向，就会发现左边气压低于右边。因此，人们可以从风的情况判断高、低气压。一个地区出现顺时针方向旋转的风，多半是高气压；出现逆时针方向旋转的风，多半是低气压。在有冷、暖锋处，风往往有顺时针方向的转变，锋前、锋后的风力大小也不相等。而且有些天气系统移动的速度和它上下的结构，也可以从风的情况进行推断。但是在地面上，由于地形复杂，而且地面粗糙，地上又长有树木花草，还有一些建筑物，这些都使靠近地面的风变得混乱，无法由此推估天气系统，只有在距地面一定高度的上空中，风与天气系统的关系才较有规律。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002",
+      "before": "另一方面，空气中温度不同，也会造成高空风的不同。这种由温度不同所造成的高空风，称为热成风。人们可以根据热成风推断空中温度的分布。例如在北半球，人们背对着热成风向，就会发现左边的温度低于右边。一个地区出现顺时针方向旋转的热成风，多半是高温区；出现逆时针方向旋转的热成风，多半是低温区。这样我们根据不同高度的热成风的分布，可以判断上下空气的温度分布，从而断定气层是否很稳定，会不会出现雷雨等。",
+      "after": "另一方面，空气中温度不同，也会造成高空风的不同。这种由温度不同所造成的高空风，称为热成风。人们可以根据热成风推断空中温度的分布。例如，在北半球，人们背对着热成风向，就会发现左边的温度低于右边。一个地区出现顺时针方向旋转的热成风，多半是高温区；出现逆时针方向旋转的热成风，多半是低温区。这样，我们根据不同高度的热成风的分布，可以判断上下空气的温度分布，从而断定气层是否很稳定，会不会出现雷雨等。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "此外，高空某高度上风，有指示天气系统移动方向及速度的作用。这个高度称为引导层。找到引导层，对于预报天气的变化很有帮助。",
+      "after": "此外，高空某高度上的风，有指示天气系统移动方向及速度的作用。这个高度称为引导层。找到引导层，对于预报天气的变化很有帮助。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p223_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-winds-at-height-and-weather-systems",
+      "before": "",
+      "after": "assets/restored/气象_1/118-winds-at-height-and-weather-systems.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Full PDF page 238, printed 223, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Full PDF page 239, printed 224, including the part of article 118 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B291-气象_1-110-3c90cbbb83",
+  "kind": "article_transcription",
+  "article_id": "气象_1:110",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "3c90cbbb83fed3d616818519c7cefaa9588e172bd5eb0b11281cf3c6adb474df",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:44:49.585995+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    225,
+    226,
+    227
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "许以平",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "其次，冬天，我国大部分地区经常受到苏联西伯利亚和蒙古人民共和国的冷空气南下袭击，这种冷空气往往形成一个气压比周围要高的闭合高气压中心，它的前部盛行着偏北气流，而它的后部盛行偏南气流；这个高气压越强，为它开路的寒潮也越强。寒潮暴发南下，江南地区在两天内气温明显下降。以后，高气压东移入海，大约又需要一天的时间。当冷高压移到海上时，高压的后部盛行的东南风就控制了长江中下游以南的地区，东南风带来了南方暖而潮湿气流，使温度显著升高，天气变暖了。所以一般大冷三天后会转暖。",
+      "after": "其次，冬天，我国大部分地区经常受到苏联西伯利亚和蒙古人民共和国的冷空气南下袭击，这种冷空气往往形成一个气压比周围要高的闭合的高气压中心，它的前部盛行着偏北气流，而它的后部盛行偏南气流；这个高气压越强，为它开路的寒潮也越强。寒潮暴发南下，江南地区在两天内气温明显下降。以后，高气压东移入海，大约又需要一天的时间。当冷高压移到海上时，高压的后部盛行的东南风就控制了长江中下游以南的地区，东南风带来了南方暖而潮湿的气流，使温度显著升高，天气变暖了。所以一般大冷三天后会转暖。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "当然，特殊情况也有，如果北方冷空气很频繁，一次接一次南下，前一次冷空气下来，还未转暖时，后面又有冷空气跟着下来，那么大冷的天气就不止三天了，甚至能持续半月、一月。这种现象历史上曾有过，但很稀少。例如1963年的1月份就是如此。以上海为例，这一个月每天的最低气温几乎都在0°C以下。",
+      "after": "当然，特殊情况也有，如果北方冷空气很频繁，一次接一次南下，前一次冷空气下来，还未转暖时，后面又有冷空气跟着下来，那么大冷的天气就不止三天了，甚至能持续半月、一月。这种现象历史上曾有过，但很稀少。例如1963年的1月份就是如此。以上海为例，这一个月每天的最低气温几乎都在0℃以下。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p211_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-jiangnan-cold-and-warm-air",
+      "before": "",
+      "after": "assets/restored/气象_1/110-jiangnan-cold-and-warm-air.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Full PDF page 225, printed 210, including the part of article 110 and its figures."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Full PDF page 226, printed 211, including the part of article 110 and its figures."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Full PDF page 227, printed 212, including the part of article 110 and its figures."
+    }
+  ],
+  "images": []
+}

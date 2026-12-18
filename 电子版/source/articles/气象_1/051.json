@@ -3,33 +3,58 @@
   "id": "气象_1:051",
   "volume_id": "气象_1",
   "legacy_n": 51,
-  "title": "为什么说“天上钩钩云，地上雨淋淋？",
+  "title": "为什么说“天上钩钩云，地上雨淋淋”？",
   "author": "戴期",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "“钩钩云”往往出现在七、八千米的高空，它是一种丝缕状的高云，云层薄而透明，上端有小钩或小簇白色云丝，气象学上称它为“钩卷云”。“钩卷云”通常出现在冷暖空气交界区的云层前面。例如，在暖锋云系的最前方，就常出现钩卷云。当看到高空有“钩卷云”时，就知道要出现卷层云、高层云等暖层云系。一般当高层云、雨层云来临时，就将要下雨了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        123,
+        124
+      ]
+    },
+    {
+      "id": "fig-warm-front-cloud-sequence",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        124
+      ],
+      "asset": "assets/restored/气象_1/051-warm-front-cloud-sequence.png",
+      "asset_sha256": "182c03cc5cd8fa3738a3d9655f8d9cfcf1f3b4f25eb7debfb80e2a1d16157888"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”说法。",
-      "pdf_pages": null
+      "text": "有时在冷锋的积雨云前方和台风的前方也会出现钩卷云。",
+      "pdf_pages": [
+        124
+      ]
+    },
+    {
+      "id": "p002-proverb-timing",
+      "kind": "paragraph",
+      "text": "天上出现钩钩云，一般隔十几个小时就会下雨，但，有时隔一、两天才下雨，所以还有“天上钩钩云，三日雨淋淋”的说法。",
+      "pdf_pages": [
+        124
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "但是，由于暖锋上出现的暖锋云系，并不都总是全套出现的，以钩卷云为先锋的积雨云或台风也可能并不正面影响本地，所以有时出现钩钩云，并不接着会发生雨淋淋，具体情况，应进行具体分析。",
-      "pdf_pages": null
+      "pdf_pages": [
+        124
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》气象_1.pdf",
     "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
     "printed_start": 108,
-    "printed_last": 110,
+    "printed_last": 109,
     "legacy_end_exclusive": 110,
     "pdf_offset": 15,
     "mapping_status": "unverified"
@@ -60,8 +85,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B276-气象_1-051-ffd90e15d0"
+    ]
   },
   "publication": {
     "cids": [

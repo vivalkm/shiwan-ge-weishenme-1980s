@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B279-气象_1-064-5749ed74d1",
+  "kind": "article_transcription",
+  "article_id": "气象_1:064",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "5749ed74d19481119e769c61cb65be5bdef41674a6d74ac64ed2140918ac2aa5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:40:46.731393+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    142,
+    143,
+    144
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "许以平",
+      "after": "朱章、杨逢挺",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "闪电和雷声既然是同时发生的，为什么我们总是先看到闪电，后听到雷声呢？这是因为光的传播速度要比声音的传播速度快得多。光在空气里差不多每秒钟要走30万公里，用这样的速度，一秒钟可以围绕地球的赤道跑七圈半。声音在空气中每秒钟约走340米，差不多只有光速九十万分之一。光从闪电发生处传到地面的时间，一般不过几十万分之一秒；可是声音跑同样的距离就需要较长时间。根据这个常识，我们可以利用从看见闪电到听见雷声相隔的时间，算出放电的地方离开我们大概有多远。",
+      "after": "闪电和雷声既然是同时发生的，为什么我们总是先看到闪电，后听到雷声呢？这是因为光的传播速度要比声音的传播速度快得多。光在空气里差不多每秒钟要走30万公里，用这样的速度，一秒钟可以围绕地球的赤道跑七圈半。声音在空气中每秒钟约走340米，差不多只有光速的九十万分之一。光从闪电发生处传到地面的时间，一般不过几十万分之一秒；可是声音跑同样的距离就需要较长时间。根据这个常识，我们可以利用从看见闪电到听见雷声相隔的时间，算出放电的地方离开我们大概有多远。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "这是因为天空里的闪电，一般是很长的，有的线形闪电长达2～3公里，甚至10公里左右。由于闪电各部分跟我们的距离不同，所以雷声传到我们耳边的时间就有先有后了。另一方面，闪电往往不是发生一次就停下来，常常在一刹那间一连串地闪几次，那么当第一次放电的雷声还没有断绝，又传来了第二、第三次放电的雷声，先后的雷声混合在一起，就成了隆隆不断的雷声。",
+      "after": "这是因为天空里的闪电，一般是很长的，有的线形闪电长达2～3公里，甚至10公里左右。由于闪电各部分跟我们的距离不同，所以雷声传到我们耳边的时间就有先有后了。另一方面，闪电往往不是发生一次就停下来，常常在一刹那间连续一连串地闪几次，那么当第一次放电的雷声还没有断绝，又传来了第二、第三次放电的雷声，先后的雷声混合在一起，就成了隆隆不断的雷声。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p128_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-lightning-city",
+      "before": "",
+      "after": "assets/restored/气象_1/064-lightning-city.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-light-and-sound",
+      "before": "",
+      "after": "assets/restored/气象_1/064-light-and-sound.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Full PDF page 142, printed 127, including the part of article 064 and its figures."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Full PDF page 143, printed 128, including the part of article 064 and its figures."
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Full PDF page 144, printed 129, including the part of article 064 and its figures."
+    }
+  ],
+  "images": []
+}

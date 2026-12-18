@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B277-气象_1-054-2ae266c6ca",
+  "kind": "article_transcription",
+  "article_id": "气象_1:054",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "2ae266c6cabdd3692d6c01dbd10abdd04c94f966b5c5c208b004113dd61d3a0e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:39:58.936845+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    129,
+    130
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说“一块乌云在天顶，再大风雨也不惊？",
+      "after": "为什么说“一块乌云在天顶，再大风雨也不惊”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "单独出现的乌云多数是由当地热力对流作用发生的多为积雨云（雷雨云）。由于这种积雨云的四周盛行下沉气流，空气下沉时会使温度升高，相对湿度减小，即使有一些云雨，也要蒸发消散，因此这种云的四周，多数是青天，形成乌云孤悬天顶的现象。",
+      "after": "单独出现的乌云多数是由当地热力对流作用发生的，多为积雨云（雷雨云）。由于这种积雨云的四周盛行下沉气流，空气下沉时会使温度升高，相对湿度减小，即使有一些云雨，也要蒸发消散，因此这种云的四周，多数是青天，形成乌云孤悬天顶的现象。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "有时候也有这种情况：当孤立的积雨云移过大湖、大江时，由于江湖水面的温度比较低，空气对流现象大大减弱，这时，积雨云也很快减弱，因此，也就落不下雨来。",
+      "after": "有时候也有这种情况：当孤立的积雨云移过大湖、大江时，由于江湖水面的温度比较低，空气的对流现象大大减弱，这时，积雨云也很快减弱，因此，也就落不下雨来。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p114_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-isolated-cumulonimbus",
+      "before": "",
+      "after": "assets/restored/气象_1/054-isolated-cumulonimbus.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Full PDF page 129, printed 114, including the part of article 054 and its figures."
+    },
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Full PDF page 130, printed 115, including the part of article 054 and its figures."
+    }
+  ],
+  "images": []
+}

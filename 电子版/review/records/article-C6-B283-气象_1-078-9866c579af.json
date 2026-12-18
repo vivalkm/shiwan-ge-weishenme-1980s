@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B283-气象_1-078-9866c579af",
+  "kind": "article_transcription",
+  "article_id": "气象_1:078",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "9866c579afa6e0e453e74e16aed3c4d1800ce503f50314eb56843cc716a48365",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:42:04.006053+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卫杰文",
+      "after": "严济远",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "现代气象学家早已摸清了它们的底细，原来它们形成过程是不同的。",
+      "after": "现代气象学家早已摸清了它们的底细，原来它们的形成过程是不同的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "雪珠是云中温度低于0°C的许多小云滴在冰晶上碰撞冻结而成的。任意拿一颗雪珠来观察，可以看出它是许多白色细冰粒集结起来的。形成雪珠的条件，必须有强烈上升气流，那些碰撞冻结过程就是在云中上升气流强的地方进行的。雪花的形成过程不同，它是在上升气流不强地方，由云中的水汽直接在冰晶上凝华增大而成的。",
+      "after": "雪珠是云中温度低于0℃的许多小云滴在冰晶上碰撞冻结而成的。任意拿一颗雪珠来观察，可以看出它是许多白色细冰粒集结起来的。形成雪珠的条件，必须有强烈的上升气流，那些碰撞冻结过程就是在云中上升气流强的地方进行的。雪花的形成过程不同，它是在上升气流不强的地方，由云中的水汽直接在冰晶上凝华增大而成的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-graupel-and-snowfall",
+      "before": "",
+      "after": "assets/restored/气象_1/078-graupel-and-snowfall.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Full PDF page 166, printed 151, including the part of article 078 and its figures."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Full PDF page 167, printed 152, including the part of article 078 and its figures."
+    }
+  ],
+  "images": []
+}

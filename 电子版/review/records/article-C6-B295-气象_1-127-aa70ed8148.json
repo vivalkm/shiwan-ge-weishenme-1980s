@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B295-气象_1-127-aa70ed8148",
+  "kind": "article_transcription",
+  "article_id": "气象_1:127",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "aa70ed81481e5c4ccdfb00f694c8d9b258ba942388d6349e85a3dd4bd5102b0b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:46:23.082113+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    260,
+    261
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "什么是“冷锋”、“暖锋”和“静止锋？",
+      "after": "什么是“冷锋”、“暖锋”和“静止锋”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "247",
+      "after": "246",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "我们在听气象预报广播的时候，有时会听到“冷空气前锋已经到达德州、太原”，或是“长江流域有一条东西向的静止锋”。",
+      "after": "我们在听气象预报广播的时候，有时会听到“冷空气的前锋已经到达德州、太原”，或是“长江流域有一条东西向的静止锋”。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "要回答这个问题，首先要了解“锋”是什么意思。在气象学上把冷、暖两种气团之间的明显接触面，叫做“锋面”也叫“前锋”，笼统地称为“锋”。当冷空气推动锋面向暖空气方向前进，我们称它“冷锋”（或叫“冷空气前锋”）。当暖空气推动锋面向冷空气的方向前进，称“暖锋”（或叫“暖空气前锋”）。如果冷、暖空气势均力敌，锋面在某一地区来回摆动，我们就叫它“静止锋”（或叫“准静止锋”）。",
+      "after": "要回答这个问题，首先要了解“锋”是什么意思。在气象学上把冷、暖两种气团之间的明显接触面，叫做“锋面”，也叫“前锋”，笼统地称为“锋”。当冷空气推动锋面向暖空气方向前进，我们称它“冷锋”（或叫“冷空气前锋”）。当暖空气推动锋面向冷空气的方向前进，称“暖锋”（或叫“暖空气前锋”）。如果冷、暖空气势均力敌，锋面在某一地区来回摆动，我们就叫它“静止锋”（或叫“准静止锋”）。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p246_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-cold-warm-and-stationary-fronts",
+      "before": "",
+      "after": "assets/restored/气象_1/127-cold-warm-and-stationary-fronts.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "Full PDF page 260, printed 245, including the part of article 127 and its figures."
+    },
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Full PDF page 261, printed 246, including the part of article 127 and its figures."
+    }
+  ],
+  "images": []
+}

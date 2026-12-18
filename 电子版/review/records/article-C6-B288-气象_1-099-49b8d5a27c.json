@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B288-气象_1-099-49b8d5a27c",
+  "kind": "article_transcription",
+  "article_id": "气象_1:099",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "49b8d5a27c79cd21873168baa807594143483ce6b8139e9d6d2d68809f1ac21c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:43:54.805267+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 193; observed fragments: 气象_1:098, 气象_1:099. Printed 194; observed fragments: 气象_1:099, 气象_1:100.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "住在山区的人们，很熟悉那里的风的脾气，风向在昼夜间变化很显著：白天，风经常是从山谷吹向山腰、山顶的；这风叫做谷风；晚上，风经常是从山顶、山腰吹向山谷，这叫做山风。",
+      "after": "住在山区的人们，很熟悉那里的风的脾气，风向在昼夜间变化很显著：白天，风经常是从山谷吹向山腰、山顶的，这风叫做谷风；晚上，风经常是从山顶、山腰吹向山谷，这叫做山风。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "气象学家对山谷风也很感兴趣，他们研究了形成山谷风的道理：因为白天太阳出来后阳光照在山坡上，使那里的空气受热沿着山坡吹向山顶，造成了谷风。夜间，太阳下山，山顶和山腰冷却得非常快，因此靠近山顶和山腰的一薄层空气冷得也特别快，而积聚在山谷里的空气还是暖暖的。这时靠近山顶和山腰的冷空气，一批批地往谷底流，这种从山顶和山腰流向山谷的空气，就造成了山风。",
+      "after": "气象学家对山谷风也很感兴趣，他们研究了形成山谷风的道理：因为白天太阳出来后，阳光照在山坡上，使那里的空气受热沿着山坡吹向山顶，造成了谷风。夜间，太阳下山，山顶和山腰冷却得非常快，因此靠近山顶和山腰的一薄层空气冷得也特别快，而积聚在山谷里的空气还是暖暖的。这时，靠近山顶和山腰的冷空气，一批批地往谷底流，这种从山顶和山腰流向山谷的空气，就造成了山风。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p193_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-valley-and-mountain-breeze-comparison",
+      "before": "",
+      "after": "assets/restored/气象_1/099-valley-and-mountain-breeze-comparison.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Full PDF page 208, printed 193, including the part of article 099 and its figures."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Full PDF page 209, printed 194, including the part of article 099 and its figures."
+    }
+  ],
+  "images": []
+}

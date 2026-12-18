@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B273-气象_1-040-4654939284",
+  "kind": "article_transcription",
+  "article_id": "气象_1:040",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "465493928463bfacf9a579e9d7ecf706c5ab6ca57f9303f72c23c73193e6937c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:38:32.935709+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed gloss recorded without body duplication: [{'page': 102, 'word': '碚', 'printed': 'bèi'}]\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "林之光",
+      "after": "卫杰文",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "四川盆地多夜雨，所以有“巴山夜雨”的谚语。根据气象观测统计，四川盆地里的北碚〔bei〕（在重庆北面），平均一年中夜雨占全年降雨次数的61%，春季尤多，夜雨占70%；四川盆地西部的峨眉山，平均一年中夜雨占67%，春季夜雨占69%。我国其他地区，夜雨率没有四川盆地那样大，象南京，一年中夜雨平均只占38%，湖南衡阳一年中夜雨只占36%。",
+      "after": "四川盆地多夜雨，所以有“巴山夜雨”的谚语。根据气象观测统计，四川盆地里的北碚〔bèi〕（在重庆北面），平均一年中夜雨占全年降雨次数的61%，春季尤多，夜雨占70%；四川盆地西部的峨眉山，平均一年中夜雨占67%，春季夜雨占69%。我国其他地区，夜雨率没有四川盆地那样大，象南京，一年中夜雨平均只占38%，湖南衡阳一年中夜雨只占36%。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "四川盆地多夜雨，不影响农民白天在田野里工作，对农业生产是一个有利条件。",
+      "after": "四川盆地多夜雨，不影响农民白天在田野里工作，对农业生产是一个有利的条件。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-sichuan-basin-night-rain",
+      "before": "",
+      "after": "assets/restored/气象_1/040-sichuan-basin-night-rain.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Full PDF page 102, printed 87, including the part of article 040 and its figures."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Full PDF page 103, printed 88, including the part of article 040 and its figures."
+    }
+  ],
+  "images": []
+}

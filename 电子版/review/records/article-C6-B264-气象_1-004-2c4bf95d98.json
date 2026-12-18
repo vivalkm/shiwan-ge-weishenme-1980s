@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B264-气象_1-004-2c4bf95d98",
+  "kind": "article_transcription",
+  "article_id": "气象_1:004",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "2c4bf95d9821c410880f388ed54ca1156f07f008513d0c8bfa8a59e6b24616d0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:35:16.225570+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 7; observed fragments: 气象_1:003, 气象_1:004. Printed 8; observed fragments: 气象_1:004.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "9",
+      "after": "8",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "为了解答这个问题，我们不妨做一个小实验：用一只长方形玻璃缸，里面盛大约三分之二的水，水里撒少许泥沙粉末，使溶液浑浊。然后把它放在窗前，选择一个晴朗上午，大约七、八点钟，阳光基本上平行地射向长方形玻璃缸一端，光线通过浑浊水，在另一端射出来。",
+      "after": "为了解答这个问题，我们不妨做一个小实验：用一只长方形玻璃缸，里面盛大约三分之二的水，水里撒少许泥沙粉末，使溶液浑浊。然后把它放在窗前，选择一个晴朗的上午，大约七、八点钟，阳光基本上平行地射向长方形玻璃缸的一端，光线通过浑浊的水，在另一端射出来。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p006",
+      "before": "我们知道，地球表面包围着一层空气。空气中含有许多微小尘埃、冰晶、水滴等。当太阳光（看上去是束白光，实际上它是由红、橙、黄、绿、蓝、靛、紫等有色光线组成）通过空气时（就仿佛在小实验中太阳光线穿过浮有泥沙的玻璃水缸一样），波长较长的红色光透射力最大（其次是橙、黄色光），它能透过大气中的微粒射向地面；而波长较短的紫、蓝、靛等色光，很容易被悬浮在空气中的微粒向四面八方散射开来，使天空呈现蔚蓝色。",
+      "after": "我们知道，地球表面包围着一层空气。空气中含有许多微小的尘埃、冰晶、水滴等。当太阳光（看上去是束白光，实际上它是由红、橙、黄、绿、蓝、靛、紫等有色光线组成）通过空气时（就仿佛在小实验中太阳光线穿过浮有泥沙的玻璃水缸一样），波长较长的红色光透射力最大（其次是橙、黄色光），它能透过大气中的微粒射向地面；而波长较短的紫、蓝、靛等色光，很容易被悬浮在空气中的微粒向四面八方散射开来，使天空呈现蔚蓝色。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p007_0.jpg, assets/illus/气象_1/p008_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-viewing-light-through-cloudy-water",
+      "before": "",
+      "after": "assets/restored/气象_1/004-viewing-light-through-cloudy-water.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-skylight-scattering-paths",
+      "before": "",
+      "after": "assets/restored/气象_1/004-skylight-scattering-paths.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Full PDF page 22, printed 7, including the part of article 004 and its figures."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Full PDF page 23, printed 8, including the part of article 004 and its figures."
+    }
+  ],
+  "images": []
+}

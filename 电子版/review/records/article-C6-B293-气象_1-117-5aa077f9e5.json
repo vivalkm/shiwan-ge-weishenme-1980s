@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B293-气象_1-117-5aa077f9e5",
+  "kind": "article_transcription",
+  "article_id": "气象_1:117",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "5aa077f9e5bf0135135033cdd241302003956d6db8cb6154654952f9165ce4c4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:45:31.554092+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 221; observed fragments: 气象_1:116, 气象_1:117. Printed 222; observed fragments: 气象_1:117.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "223",
+      "after": "222",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "雷达能从天线发射出一种波长很短的无线电波，这种电波在远处大气中遇到台风、雷雨、暴雨等天气现象时，就能被反射回来，并在雷达的荧光屏上显示出来。因此我们在荧光屏上就能看到台风、雷雨和暴雨的整个面貌和内部结构。假使在甲地已经有了雷雨，离甲地几百公里地方设立的雷达仪器荧光屏上，就可以看到一块块边缘不规则的亮斑或亮条，这就是雷雨的象。荧光屏上划有一些线条指示出雷雨离雷达有多远。如雨区或雨量很大，荧光屏上的亮斑或亮条面积也大，并且更亮些。只要我们相隔一定的时间，多观察几次，就可计算出雷雨移动方向和移动速度。这样就能清清楚楚知道再过几小时，或者几十分钟，什么强度雷雨将要来临了。暴雨和一般雨的强度上相差很大，通过荧光屏的亮斑，是可以分辨出来。此外，一块雷雨云的水平结构和垂直结构，也可以从雷达的荧光屏上显示出来。",
+      "after": "雷达能从天线发射出一种波长很短的无线电波，这种电波在远处大气中遇到台风、雷雨、暴雨等天气现象时，就能被反射回来，并在雷达的荧光屏上显示出来。因此我们在荧光屏上就能看到台风、雷雨和暴雨的整个面貌和内部结构。假使在甲地已经有了雷雨，离甲地几百公里的地方设立的雷达仪器的荧光屏上，就可以看到一块块边缘不规则的亮斑或亮条，这就是雷雨的象。荧光屏上划有一些线条，指示出雷雨离雷达有多远。如雨区或雨量很大，荧光屏上的亮斑或亮条的面积也大，并且更亮些。只要我们相隔一定的时间，多观察几次，就可计算出雷雨移动方向和移动速度。这样就能清清楚楚知道，再过几小时，或者几十分钟，什么强度的雷雨将要来临了。暴雨和一般雨的强度上相差很大，通过荧光屏的亮斑，是可以分辨出来。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "此外，一块雷雨云的水平结构和垂直结构，也可以从雷达的荧光屏上显示出来。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "台风的中心，以及周围的云雨状态，同样能在雷达的荧光屏上显示出来。只要通过几次定时的观察，就能计算出台风移动的速度和方向。有了这些宝贵资料，就可以精确地知道台风的位置、强度、移动方向和移动速度，从而比较准确地作出台风的预报。",
+      "after": "台风的中心，以及周围的云雨状态，同样能在雷达的荧光屏上显示出来。只要通过几次定时的观察，就能计算出台风移动的速度和方向。有了这些宝贵的资料，就可以精确地知道台风的位置、强度、移动方向和移动速度，从而比较准确地作出台风的预报。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p222_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-weather-radar-and-echo-screen",
+      "before": "",
+      "after": "assets/restored/气象_1/117-weather-radar-and-echo-screen.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Full PDF page 236, printed 221, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "Full PDF page 237, printed 222, including the part of article 117 and its figures."
+    }
+  ],
+  "images": []
+}

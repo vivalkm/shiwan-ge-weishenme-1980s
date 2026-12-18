@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B272-气象_1-036-d9907f3617",
+  "kind": "article_transcription",
+  "article_id": "气象_1:036",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "d9907f361720f8f1758c34e5c3eb1b58ae9d658d018e14b6473a41040636671b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:38:11.471387+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    94,
+    95,
+    96
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卫杰文",
+      "after": "李叔廷",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "打开地图，我们就可以看到，在华北平原的西边，紧接着是黄土高原，它的西北方又是著名戈壁沙漠。黄土高原和沙漠的土质，都是质地疏松的沙土，这种沙土一旦被风吹刮，就会飞扬到空中。春天我国的北方经常刮着西北风，西北风来自西伯利亚，当它吹过戈壁沙漠和黄土高原后，就挟带着沙土南来，使华北平原沙尘满天。当然，由于春天正是华北雨少而风大的季节，也有一部分沙尘是当地或附近地区的松土被大风刮起而造成。",
+      "after": "打开地图，我们就可以看到，在华北平原的西边，紧接着是黄土高原，它的西北方又是著名的戈壁沙漠。黄土高原和沙漠的土质，都是质地疏松的沙土，这种沙土一旦被风吹刮，就会飞扬到空中。春天我国的北方经常刮着西北风，西北风来自西伯利亚，当它吹过戈壁沙漠和黄土高原后，就挟带着沙土南来，使华北平原沙尘满天。当然，由于春天正是华北雨少而风大的季节，也有一部分沙尘是当地或附近地区的松土被大风刮起而造成。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "其实不仅我国北方会刮风沙，在南方，有时候也会发生这样的天气，天色带着灰黄，太阳有些模糊，空中有一些黄沙落下来，使屋子里的桌子上和椅子上，蒙上一层薄薄的极细极细的。在这种天气里，如果你在外面走，回来看看衣帽，上面也蒙着一层细沙。",
+      "after": "其实不仅我国北方会刮风沙，在南方，有时候也会发生这样的天气，天色带着灰黄，太阳有些模糊，空中有一些黄沙落下来，使屋子里的桌子上和椅子上，蒙上一层薄薄的、极细极细的沙。在这种天气里，如果你在外面走，回来看看衣帽，上面也蒙着一层细沙。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "原来，这也同样来自北方的沙漠和黄土高原。西北风把一部分比较细的黄沙扰动后，带到了高空，使它随高空向南吹的风到了南方，由于到南方高空风势减弱了，黄沙缺少继续随风飞扬的能力，于是就降落了下来。",
+      "after": "原来，这沙也同样来自北方的沙漠和黄土高原。西北风把一部分比较细的黄沙扰动后，带到了高空，使它随高空向南吹的风到了南方，由于到南方高空风势减弱了，黄沙缺少继续随风飞扬的能力，于是就降落了下来。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p080_0.jpg, assets/illus/气象_1/p080_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-northwest-winds-carry-loess-and-desert-dust",
+      "before": "",
+      "after": "assets/restored/气象_1/036-northwest-winds-carry-loess-and-desert-dust.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Full PDF page 94, printed 79, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Full PDF page 95, printed 80, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Full PDF page 96, printed 81, including the part of article 036 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B279-气象_1-062-a176806e61",
+  "kind": "article_transcription",
+  "article_id": "气象_1:062",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "a176806e61316f288c0b72318900a1219684dff461ac26be71f4e94ded336128",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:40:40.820360+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    139,
+    140
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么说“有雨山戴帽，无雨山没腰？",
+      "after": "为什么说“有雨山戴帽，无雨山没腰”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "余改南",
+      "after": "李叔廷",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "当坏天气移来时，它的前哨云层很厚，云底较低，当它移过山脉的时候，往往掩没山顶。这种云系，往往预兆着降雨云层即将到来。有时，这种前哨云层在山脉的抬升下，也往往激发出降水来，所以有“有雨山戴帽”的说法。",
+      "after": "当坏天气移来时，它的前哨云层很厚，云底较低，当它移过山脉的时候，往往掩没山顶。这种云系，往往预兆着降雨云层即将到来。有时，这种前哨云层在山脉的抬升下，也往往激发出降水来，所以有有雨山戴帽的说法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "但是也要看山戴的是什么样帽子，如果山顶上的云是荚状层积云或是偶然飘到山顶上的积云，未来就不见得会下雨。另外，有时坏天气将要过去的时候，也会出现山戴帽的现象，但这不表示天气将变坏，相反是未来将转好。只有当成层低云掩没山顶，而且云底越来越低，最后甚至将山全部掩没，才是下雨的预兆。",
+      "after": "但是也要看山戴的是什么样的帽子，如果山顶上的云是荚状层积云或是偶然飘到山顶上的积云，未来就不见得会下雨。另外，有时坏天气将要过去的时候，也会出现山戴帽的现象，但这不表示天气将变坏，相反是未来将转好。只有当成层的低云掩蔽山顶，而且云底越来越低，最后甚至将山全部掩没，才是下雨的预兆。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "在山地，风速一大，往往在山的迎风面出现空气被抬升的云，这种云高度不高，厚度不大，只出现在山腰。此外，由于夜间冷却或山地空气乱流，也常可出现一些层云和层积云。这些云一般厚度也不大，云顶还不能掩没山顶，它们都是山区地方性的云，不大会降雨，因此有无雨山没腰说法。",
+      "after": "在山地，风速一大，往往在山的迎风面出现空气被抬升的云，这种云高度不高，厚度不大，只出现在山腰。此外，由于夜间冷却或山地空气乱流，也常可出现一些层云和层积云。这些云一般厚度也不大，云顶还不能掩没山顶，它们都是山区地方性的云，不大会降雨，因此有无雨山没腰的说法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p124_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-cap-cloud-mountain",
+      "before": "",
+      "after": "assets/restored/气象_1/062-cap-cloud-mountain.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-midlevel-mountain-cloud",
+      "before": "",
+      "after": "assets/restored/气象_1/062-midlevel-mountain-cloud.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Full PDF page 139, printed 124, including the part of article 062 and its figures."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Full PDF page 140, printed 125, including the part of article 062 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B289-气象_1-101-4d826de33b",
+  "kind": "article_transcription",
+  "article_id": "气象_1:101",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "4d826de33ba14ce7b03d70ec70bac1a7b407fe097af319d06bc1015be0132174",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:44:07.348258+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    211,
+    212
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "李叔廷",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "炎热夏夜，人们总是喜欢到河边、湖边或桥上去乘凉，因为靠近河边、湖边的地方不但气温比较低，而且风也比陆地来得大些。",
+      "after": "炎热的夏夜，人们总是喜欢到河边、湖边或桥上去乘凉，因为靠近河边、湖边的地方不但气温比较低，而且风也比陆地来得大些。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "这是因为河面和湖面上比陆地上少遮拦，对空气流动阻力（摩擦力）小。有的河谷地带，正对着风口，空气一流入河谷，受到约束，流动也会变快。这一切，都会使河边或湖边风速变大。",
+      "after": "这是因为河面和湖面上比陆地上少遮拦，对空气流动的阻力（摩擦力）小。有的河谷地带，正对着风口，空气一流入河谷，受到约束，流动也会变快。这一切，都会使河边或湖边风速变大。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p196_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-breeze-on-the-bank",
+      "before": "",
+      "after": "assets/restored/气象_1/101-breeze-on-the-bank.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-wind-over-water-and-rough-land",
+      "before": "",
+      "after": "assets/restored/气象_1/101-wind-over-water-and-rough-land.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "Full PDF page 211, printed 196, including the part of article 101 and its figures."
+    },
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Full PDF page 212, printed 197, including the part of article 101 and its figures."
+    }
+  ],
+  "images": []
+}

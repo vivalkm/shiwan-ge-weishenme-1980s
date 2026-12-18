@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B287-气象_1-093-6206b4d6ed",
+  "kind": "article_transcription",
+  "article_id": "气象_1:093",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6206b4d6ed90b229b4959f6d18f78987a1dfad2744e2c3e637362539a2da0579",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:43:28.411762+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "戴期",
+      "after": "王楷",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "大风有两种，一种是指由寒潮、低气压等造成的大风称地方性强风，用强风信号表示；另一种是台风，台风来时港口现在使用的强风和台风信号有以下几种本港在6小时内将有6～7级风力强风本港在6小时内将有8级及以上风力的大风本港在24小时内将有6～7级风力强风本港在12小时内将有8级以上风力的大风大风将继续增强，但不到12级本港及附近地区即将有12级及以上风力的飓风白色灯注：•绿色灯往往带来暴雨或龙卷风等更为猛烈灾害，用台风信号表示。台风比地方性强风的摧毁力大得多，更要加倍提高警惕，加强预防措施。",
+      "after": "大风有两种，一种是指由寒潮、低气压等造成的大风，俗称地方性强风，用强风信号表示；另一种是台风，台风来时往往带来暴雨或龙卷风等更为猛烈的灾害，用台风信号表示。台风比地方性强风的摧毁力大得多，更要加倍提高警惕，加强预防措施。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "港口现在使用的强风和台风信号有以下几种：\n\n强风信号\n本港在6小时内将有6～7级风力的强风\n本港在6小时内将有8级及以上风力的大风\n\n台风信号\n本港及附近地区在48小时内将有台风（或热带风暴）\n本港在24小时内将有6～7级风力的强风\n本港在12小时内将有8级以上风力的大风\n大风将继续增强，但不到12级\n本港及附近地区即将有12级及以上风力的飓风\n\n注：绿色灯　白色灯　红色灯",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p183_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-harbor-wind",
+      "before": "",
+      "after": "assets/restored/气象_1/093-harbor-wind.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-historical-port-warning-table-art",
+      "before": "",
+      "after": "assets/restored/气象_1/093-historical-port-warning-table-art.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Full PDF page 198, printed 183, including the part of article 093 and its figures."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Full PDF page 199, printed 184, including the part of article 093 and its figures."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Full PDF page 200, printed 185, including the part of article 093 and its figures."
+    }
+  ],
+  "images": []
+}

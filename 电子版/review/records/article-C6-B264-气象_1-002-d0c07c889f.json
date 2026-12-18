@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B264-气象_1-002-d0c07c889f",
+  "kind": "article_transcription",
+  "article_id": "气象_1:002",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "d0c07c889fc27b4448652d61cf3b89b393c7360b73e865af778748f79275414b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:35:11.464732+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 4; observed fragments: 气象_1:001, 气象_1:002. Printed 5; observed fragments: 气象_1:002. Printed 6; observed fragments: 气象_1:002, 气象_1:003.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    19,
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "大气层有多厚…？",
+      "after": "大气层有多厚？",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "author",
+      "before": "王鹏飞",
+      "after": "叶永烈",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p002",
+      "before": "人生活在空气的海洋里，但是与我们关系最密切的，是从地面到10~12公里以内的这一层空气，它是大气层最底下的一层，叫作对流层。在对流层里，下面的热空气不断上升，上部的冷空气不断地跑下来补充，它们来来往往，不停地对流着。对流层里的水汽最集中，尘埃也多，受地面的影响最大，主要的天气现象，如云、雨、雪、雹等都发生在这一层里。",
+      "after": "人生活在空气的海洋里，但是与我们关系最密切的，是从地面到10～12公里以内的这一层空气，它是大气层最底下的一层，叫作对流层。在对流层里，下面的热空气不断上升，上部的冷空气不断地跑下来补充，它们来来往往，不停地对流着。对流层里的水汽最集中，尘埃也多，受地面的影响最大，主要的天气现象，如云、雨、雪、雹等都发生在这一层里。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "在对流层的上面，直到大约50公里高这一层，叫作平流层。平流层里空气比对流层稀薄得多了，那里的水汽和尘埃的含量非常稀少，所以很少有天气现象了。在距地面约25公里处是臭氧较密集的区域。",
+      "after": "在对流层的上面，直到大约50公里高的这一层，叫作平流层。平流层里的空气比对流层稀薄得多了，那里的水汽和尘埃的含量非常稀少，所以很少有天气现象了。在距地面约25公里处是臭氧较密集的区域。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p007",
+      "before": "在离地面500公里以上的叫外大气层，也叫磁力层，它是大气的最外层，是大气层向星际空间过渡的区域，外面没有什么明显的边界。在通常情况下，上部界限在地磁极附近较低，近磁赤道上空在向太阳一侧，约有9～10个地球半径高，换句话说，大约有65000公里高。在这里，空气极其稀薄。大家知道，声音是靠空气来传播的。在外大气层里由于空气那样稀薄，即使在你耳朵旁边开大炮，也难听到什么声音了。",
+      "after": "在离地面500公里以上的叫外大气层，也叫磁力层，它是大气的最外层，是大气层向星际空间过渡的区域，外面没有什么明显的边界。在通常情况下，上部界限在地磁极附近较低，近磁赤道上空在向太阳一侧，约有9～10个地球半径高，换句话说，大约有65000公里高。在这里，空气极其稀薄。大家知道，声音是靠空气来传播的。在外大气层里，由于空气那样稀薄，即使在你耳朵旁边开大炮，也难听到什么声音了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p005_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-vertical-atmosphere-layers",
+      "before": "",
+      "after": "assets/restored/气象_1/002-vertical-atmosphere-layers.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Full PDF page 19, printed 4, including the part of article 002 and its figures."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Full PDF page 20, printed 5, including the part of article 002 and its figures."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Full PDF page 21, printed 6, including the part of article 002 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -4,55 +4,102 @@
   "volume_id": "气象_1",
   "legacy_n": 126,
   "title": "为什么气压表能测晴雨？",
-  "author": "裁期",
+  "author": "束家欣",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "由于气压表能大致地测定天气晴雨的变化，所以也有人叫它晴雨表。",
-      "pdf_pages": null
+      "pdf_pages": [
+        259
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
       "kind": "paragraph",
       "text": "气压表为什么能测晴雨呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        259
+      ],
+      "id": "p002"
     },
     {
-      "id": "p003",
       "kind": "paragraph",
-      "text": "这是因为天气晴雨变化大多与气压系统有关，低气压系统控制时，天气多阴雨；高气压系统控制时，天气多晴好。因此，气压表的示度下降时，就表示本地将受到低气压控制，天气将会变坏，而气压表示度升高，就表示低气压系统将移走，高气压系统将来到，本地的天气即将转好。",
-      "pdf_pages": null
+      "text": "这是因为天气的晴雨变化大多与气压系统有关，低气压系统控制时，天气多阴雨；高气压系统控制时，天气多晴好。因此，气压表的示度下降时，就表示本地将受到低气压控制，天气将会变坏，而气压表示度升高，就表示低气压系统将移走，高气压系统将来到，本地的天气即将转好。",
+      "pdf_pages": [
+        259
+      ],
+      "id": "p003"
     },
     {
-      "id": "p004",
+      "id": "fig-column-barometer",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        259
+      ],
+      "asset": "assets/restored/气象_1/126-column-barometer.png",
+      "asset_sha256": "31568154936429f912682902f0290c097859d9105e4e5c4263c5c0954cf4305c"
+    },
+    {
       "kind": "paragraph",
       "text": "气压突然上升或突然猛降，表示将有剧烈的天气变化。",
-      "pdf_pages": null
+      "pdf_pages": [
+        259
+      ],
+      "id": "p004"
     },
     {
-      "id": "p005",
       "kind": "paragraph",
       "text": "比如台风中心到来之前，气压就有猛降现象；而当台风中心快要离去时，气压就会有跳跃上升情况。",
-      "pdf_pages": null
+      "pdf_pages": [
+        259
+      ],
+      "id": "p005"
     },
     {
-      "id": "p006",
+      "id": "fig-dial-barometer",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        259
+      ],
+      "asset": "assets/restored/气象_1/126-dial-barometer.png",
+      "asset_sha256": "1cc896c45ee440e8c43ca3c1e9a5daf9b8988310662d15892b4167bafa729a78"
+    },
+    {
       "kind": "paragraph",
       "text": "我们只要把逐次观测到的气压数值记录下来，再把它们作一比较和分析，就可以大概地推断未来天气变化了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        259,
+        260
+      ],
+      "id": "p006"
     },
     {
-      "id": "p007",
       "kind": "paragraph",
-      "text": "有一种气压表称为空盒气压表，在刻度盘上写好了“晴好”“晴”、“转变”、“雨”、“暴风雨”等字样。我们只要看盒面上的指针指在什么地方，就可以大体知道将要产生怎样的天气状况。",
-      "pdf_pages": null
+      "text": "有一种气压表称为空盒气压表，在刻度盘上写好了“晴好”、“晴”、“转变”、“雨”、“暴风雨”等字样。我们只要看盒面上的指针指在什么地方，就可以大体知道将要产生怎样的天气状况。",
+      "pdf_pages": [
+        260
+      ],
+      "id": "p007"
     },
     {
-      "id": "p008",
+      "id": "fig-barometer-pressure-response",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        260
+      ],
+      "asset": "assets/restored/气象_1/126-barometer-pressure-response.png",
+      "asset_sha256": "f7562c41da59947cbda44addac0a0a1fdaa008bcbe1f101a2f9ac704e7ae2884"
+    },
+    {
       "kind": "paragraph",
       "text": "但是，天气的晴雨变化，不止是气压高低一个因素决定的，气压降低的时候，也可以不下雨；气压升高时，也可能出现阴雨天气。因此，要正确地预测晴雨，还要参考和分析其它各种因素，经过气象台、站更周密细致的分析，才能知道。",
-      "pdf_pages": null
+      "pdf_pages": [
+        260
+      ],
+      "id": "p008"
     }
   ],
   "source": {
@@ -90,8 +137,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B295-气象_1-126-32412e53cb"
+    ]
   },
   "publication": {
     "cids": [

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B292-气象_1-114-4525a95f82",
+  "kind": "article_transcription",
+  "article_id": "气象_1:114",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "4525a95f82ec60cb0272041c40fa3fa0baf608f444cafb2ab07b6e7aaa199468",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:45:11.522904+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 217: heading, opening and white screen artwork. Printed 218: last lines and 李叔廷 credit before distinct 115 title.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions. The tiny embedded mark in the scan is indistinct and is retained graphically, not guessed.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    232,
+    233
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "李叔廷",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "如果你看到过气象观测用的百叶箱的话，会看到百叶的外壁，甚至支持箱子的架子，都是漆成白色。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "为什么百叶箱的外壁要漆成白色呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "百叶箱是一只里面放有气象观测仪器，而空气能流通的箱子，箱子里面放有温度表湿度表、最高和最低温度表等多种仪器。这些仪器是用来测量遮荫处空气的温度和湿度的，因此希望箱子内的气温和湿度，不要因箱壁受到日光烤热而有所改变。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "由于颜色越深，吸收太阳光的热量越多。如果百叶籍外壁漆成黑色或深色，它在阳光下温度就会迅速上升，这样一来，稍内的空气温度就会提高，我们所测定的气温和湿度就不是遮荫处空气的温度和湿度，而是受太阳烤热后温度和湿度了，它没有代表性。把百叶外壁漆成白色，投射在百叶箱上的阳光会被白色表面反射掉，这样，稍内的空气不致因稍壁升温而烤得很热，所测出来气温和湿度就较有代表性。所以百叶稍外壁一定要漆成白色。（李叔廷）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "如果你看到过气象观测用的百叶箱的话，会看到百叶箱的外壁，甚至支持箱子的架子，都是漆成白色的。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "为什么百叶箱的外壁要漆成白色呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "百叶箱是一只里面放有气象观测仪器，而空气能流通的箱子，箱子里面放有温度表、湿度表、最高和最低温度表等多种仪器。这些仪器是用来测量遮荫处空气的温度和湿度的，因此希望箱子内的气温和湿度，不要因箱壁受到日光烤热而有所改变。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "由于颜色越深，吸收太阳光的热量越多。如果百叶箱外壁漆成黑色或深色，它在阳光下温度就会迅速上升，这样一来，箱内的空气温度就会提高，我们所测定的气温和湿度就不是遮荫处空气的温度和湿度，而是受太阳烤热后的温度和湿度了，它没有代表性。把百叶箱外壁漆成白色，投射在百叶箱上的阳光会被白色的表面反射掉，这样，箱内的空气不致因箱壁升温而烤得很热，所测出来的气温和湿度就较有代表性。所以百叶箱外壁一定要漆成白色。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p217_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-white-stevenson-screen",
+      "before": "",
+      "after": "assets/restored/气象_1/114-white-stevenson-screen.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Full PDF page 232, printed 217, including the part of article 114 and its figures."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Full PDF page 233, printed 218, including the part of article 114 and its figures."
+    }
+  ],
+  "images": []
+}
