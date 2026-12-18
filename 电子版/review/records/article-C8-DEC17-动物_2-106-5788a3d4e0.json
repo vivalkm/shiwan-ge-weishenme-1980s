@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-106-5788a3d4e0",
+  "kind": "article_transcription",
+  "article_id": "动物_2:106",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "5788a3d4e0d94d0b6bdb56425ce59d69c6509ee0c2ad4a9d896edff5b6601262",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:41:56.987872+00:00",
+  "method": "Independent full benign native scan-to-text and original-art comparison.\ntitle_author: Title and signed author checked against original.\nbody: Complete benign wording, punctuation and printed readings compared.\nformulas_tables: Original scanned table/formula content checked where present.\nfigures_captions: Original figure placement, labels and captions checked.\nomissions_duplicates: Source sequence checked for gaps and repetitions.\narticle_boundaries: Both original article boundaries checked.",
+  "pdf_pages": [
+    186,
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig001",
+      "before": "assets/restored/动物_2/106-p187-ocr-01.svg",
+      "after": "assets/restored/动物_2/106-p187-ocr-01-full.png",
+      "why": "Original scan page 187: source-confirmed complete figure."
+    },
+    {
+      "target": "fig002",
+      "before": "assets/restored/动物_2/106-p187-ocr-02.svg",
+      "after": "assets/restored/动物_2/106-p187-ocr-02-full.png",
+      "why": "Original scan page 187: source-confirmed complete figure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Native original PDF 186: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Native original PDF 187: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Native original PDF 188: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}
