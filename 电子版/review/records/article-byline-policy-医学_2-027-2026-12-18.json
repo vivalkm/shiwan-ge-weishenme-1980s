@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-byline-policy-医学_2-027-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_2:027",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "480f2086a24efd7aa3c96add7b88283acd3b46c8b4a44e99c5ef87cfa1bb070a",
+  "result": "verified",
+  "reviewer": "Independent scan pass with dot integration",
+  "reviewed_at": "2026-12-18T18:20:45.565512+00:00",
+  "method": "Compared complete included text, title, layout boundaries and any original figures to source scan. The author field is deliberately blank under the owner’s byline policy; no credit was inferred.",
+  "pdf_pages": [
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "又粗又长鼻毛",
+      "after": "又粗又长的鼻毛",
+      "why": "Restore missing 的 from printed page 40."
+    },
+    {
+      "target": "p003–p005",
+      "before": "OCR paragraph boundaries",
+      "after": "Join p004 to p003; start a paragraph before 鼻腔粘膜的血液供应非常丰富",
+      "why": "Matches indentation and line continuation in the scan."
+    },
+    {
+      "target": "figure and final folio",
+      "before": "Clipped historical crop; printed last 41",
+      "after": "assets/restored/医学_2/027-original-figure.png; printed last 40",
+      "why": "Restores complete original artwork; next titled text starts on printed 41."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed 39: title and opening prose begin after previous item."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Printed 40: complete prose, paragraph boundaries and full uncaptained artwork checked. Closing credit is unconfirmed; next title starts on PDF 55."
+    }
+  ],
+  "images": []
+}

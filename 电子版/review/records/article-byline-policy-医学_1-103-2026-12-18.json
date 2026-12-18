@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-byline-policy-医学_1-103-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_1:103",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "065a193120adccf4e0609506a8f5024350c8761f50ecb3e9457faf27f48ac66f",
+  "result": "verified",
+  "reviewer": "Independent scan pass with dot integration",
+  "reviewed_at": "2026-12-18T18:20:09.507757+00:00",
+  "method": "Compared complete included text, title, layout boundaries and any original figures to source scan. The author field is deliberately blank under the owner’s byline policy; no credit was inferred.",
+  "pdf_pages": [
+    182,
+    183
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "有恒心有毅力",
+      "after": "有恒心，有毅力",
+      "why": "Restore printed comma on PDF 182."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 182,
+      "view": "full_page",
+      "note": "Printed 168: confirmed title, all first-page prose, and p004 beginning."
+    },
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed 169: checked p004 continuation and closing paragraph before next titled question. Credit intentionally left unconfirmed. No art or tables."
+    }
+  ],
+  "images": []
+}

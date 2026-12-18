@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-byline-policy-医学_2-054-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_2:054",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "56c2f8cdab8b7f2fbadb1c20f6a36a6436b7e17ed7825b89b8b855c8a0ac69e0",
+  "result": "verified",
+  "reviewer": "Independent scan pass with dot integration",
+  "reviewed_at": "2026-12-18T18:20:45.565512+00:00",
+  "method": "Compared complete included text, title, layout boundaries and any original figures to source scan. The author field is deliberately blank under the owner’s byline policy; no credit was inferred.",
+  "pdf_pages": [
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "不过痛的时间很短",
+      "after": "不过，痛的时间很短",
+      "why": "Restore printed comma on PDF 100."
+    },
+    {
+      "target": "p007",
+      "before": "暴露在伤口内神经末梢",
+      "after": "暴露在伤口内的神经末梢",
+      "why": "Restore printed 的 on PDF 101."
+    },
+    {
+      "target": "figure",
+      "before": "No original figure associated",
+      "after": "assets/restored/医学_2/054-original-figure.png",
+      "why": "Restore the sole original uncaptioned illustration on PDF 100."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Printed 86: exact title, early paragraphs and complete uncaptioned original art checked."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed 87: remaining original prose and boundary before new title checked. Author intentionally unconfirmed."
+    }
+  ],
+  "images": []
+}

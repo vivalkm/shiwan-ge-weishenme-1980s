@@ -120,6 +120,28 @@ and the existing full-article gate was not broadened.
   onto the retina. The eclipse note explains optical concentration and why a
   partially covered Sun still poses a risk. Sources remain adjacent.
 
+## Full-original restoration queue (2026-12-18)
+
+Lincoln wants all eligible scan-verified text intact, with modern notes
+for outdated or unsafe claims. A missing author name is not a text
+verification blocker. When it is the only remaining uncertainty, leave the
+author field blank and verify the complete text and art; never infer a credit.
+
+- Medicine I 103 and Medicine II 027 and 054 were independently compared
+  with their PDFs (182–183, 53–54, and 100–101 respectively). Restored exact
+  OCR punctuation, a word and paragraph breaks, and two complete original
+  illustrations. Their credits remain blank. F115, F136 and F146 are resolved
+  as publication blockers; verified evidence does not assert the bylines.
+- The December 18 exclusion census (before this batch) covered 289 IDs.
+  Next: five non-overlapping reviews, starting with full-text options for
+  Astronomy I 056/062 and candidates 061/087, plus an evidence-based review
+  of the other held entries. Do not reproduce actionable weapon, violent
+  attack, or harmful biological material. Record any unresolved barriers in
+  the private review index, with stable reader links for entries that are
+  restored. No additional trimmed versions created. Keep earlier dated
+  checkpoints and offline copies intact.
+- New local reader entry point: `电子版/.work/verified-reader-byline/index.html`.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification
