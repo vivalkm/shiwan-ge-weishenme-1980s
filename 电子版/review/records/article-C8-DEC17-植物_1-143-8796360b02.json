@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-143-8796360b02",
+  "kind": "article_transcription",
+  "article_id": "植物_1:143",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "8796360b028c060a017cac5c45f2bcc24f88c404d917eafeb91e40d2e9b13da7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:01:49.416034+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严德庆.\nbody: Complete original non-procedural alpine botanical text and signed seams verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the three uncaptained complete pictures without adjacent copy.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    185,
+    186,
+    187
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mountain-pine-on-cliff",
+      "before": "assets/restored/植物_1/143-mountain-pine-on-cliff.png",
+      "after": "assets/restored/植物_1/143-mountain-pine-on-cliff-full.png",
+      "why": "Original complete figure PDF 185, normalized box (0.053, 0.578, 0.385, 0.872)."
+    },
+    {
+      "target": "fig-sunlit-alpine-pines",
+      "before": "assets/restored/植物_1/143-sunlit-alpine-pines.png",
+      "after": "assets/restored/植物_1/143-sunlit-alpine-pines-full.png",
+      "why": "Original complete figure PDF 186, normalized box (0.552, 0.088, 0.917, 0.466)."
+    },
+    {
+      "target": "fig-low-alpine-vegetation",
+      "before": "assets/restored/植物_1/143-low-alpine-vegetation.png",
+      "after": "assets/restored/植物_1/143-low-alpine-vegetation-full.png",
+      "why": "Original complete figure PDF 187, normalized box (0.153, 0.097, 0.843, 0.328)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Original PDF 185 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Original PDF 186 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF 187 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

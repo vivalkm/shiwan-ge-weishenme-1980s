@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r43`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r44`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -437,6 +437,13 @@ original roof-tile figure is now complete. Plant I 138’s independently
 checked original taste essay and existing illustration matched, as did
 Plant I 139; the frozen r42 source passed all 19 local regression tests; no duplicate restoration was made. Continue independently
 screened ranges and keep the existing webapp as the output target.
+
+Animals I 097 now shows the source’s continuous trail drawing once, rather
+than two disconnected legacy slices (figure 006 unchanged). Plant I 143
+has all three complete original alpine vegetation images. Both article texts
+were compared and matched. Physics I 069–071 now has complete original diagrams
+in scan-relative order, without changing its already matching text. Existing held propagation scopes remain outside
+fresh proof. Continue consecutive independent safe scan-check batches.
 
 ## Offline release preflight
 

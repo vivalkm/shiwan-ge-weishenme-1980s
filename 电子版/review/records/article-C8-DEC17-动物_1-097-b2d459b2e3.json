@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_1-097-b2d459b2e3",
+  "kind": "article_transcription",
+  "article_id": "动物_1:097",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "b2d459b2e310a9d31bde22f5476643c964bb92783087bd19f9e1ab8e265deab5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:01:45.939556+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈宁生.\nbody: Complete original safe ant-ecology explanation and signed heading checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored one continuous original trail drawing without duplicate cropped slices.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    179,
+    180
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig007",
+      "before": "assets/restored/动物_1/097-trail-upright.svg",
+      "after": "assets/restored/动物_1/097-trail-upright-full.png",
+      "why": "Original complete figure PDF 179, normalized box ((0.21770091556459817, 0.4146666666666667, 0.9003051881993896, 0.82), (0.7009155645981688, 0.4146666666666667, 0.9003051881993896, 0.82), (0.21770091556459817, 0.734, 0.9003051881993896, 0.82))."
+    },
+    {
+      "target": "fig007-caption",
+      "before": "蚂蚁循迹搬运食物：右部／下部",
+      "after": "蚂蚁循迹搬运食物",
+      "why": "The shared editorial caption is retained and the two fragment labels are removed when restoring the single original drawing."
+    },
+    {
+      "target": "fig008",
+      "before": "assets/restored/动物_1/097-trail-lower.svg",
+      "after": "assets/restored/动物_1/097-trail-upright-full.png",
+      "why": "Two legacy crops were parts of one continuous original picture; combine under the surviving first figure ID. No text removed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF 179 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Original PDF 180 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
