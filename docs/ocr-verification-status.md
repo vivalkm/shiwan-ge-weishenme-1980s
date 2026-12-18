@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r52`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r53`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -467,6 +467,8 @@ Animals I 139 restores the source punctuation and phrase on PDF 259. Animals I 1
 Chemistry II 053/054 restores three printed punctuation and wording details on PDF 123 and 125. All three original illustrations and both stable article IDs are unchanged. The r50 reader preserves every one of r44’s 1,611 article URLs and contains all 35 original crops restored after the reconnect. Seventeen changed review-batch files independently matched their source hashes and evidence.
 
 Animals II 006 now uses the original 孑孓 in all five occurrences on PDF 25, distinct from the character 子 in 蚊子. The complete original illustrations and stable ID were preserved. The outstanding queue is 291 items: 173 editorial holds, 117 earlier review exceptions and one omitted-passage finding. The missing passage concerns excluded historical material and was not reconstructed. Review any independently benign, source-complete older exceptions first; do not reopen editorial holds.
+
+Animals II 001 now preserves the complete original water-to-land illustration without neighboring type. All original prose, punctuation, author and stable ID matched the scan without changes. Animals II 002 and 004 also matched their safe source comparisons. Articles 003 and 005 did not receive new complete proof in this pass.
 
 ## Offline release preflight
 

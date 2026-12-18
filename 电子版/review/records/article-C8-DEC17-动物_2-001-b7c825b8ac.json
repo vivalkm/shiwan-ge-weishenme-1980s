@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-001-b7c825b8ac",
+  "kind": "article_transcription",
+  "article_id": "动物_2:001",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "b7c825b8ac7941e0c68b1de4d132a5732adf19698b001eb20ef7174c003a409c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:29:20.955727+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄正一.\nbody: Complete benign vertebrate origins article and original signature compared including the exact printed semicolon.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete native water-to-land art and original internal labels without neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    15,
+    16,
+    17
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig001",
+      "before": "assets/restored/动物_2/001-water-to-land.svg",
+      "after": "assets/restored/动物_2/001-water-to-land-full.png",
+      "why": "Original complete figure PDF 16, normalized box ((0.054, 0.403, 0.812, 0.841), (0.054, 0.403, 0.321, 0.681), (0.054, 0.681, 0.812, 0.841))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Original PDF 15 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original PDF 16 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF 17 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
