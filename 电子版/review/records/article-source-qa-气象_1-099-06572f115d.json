@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-气象_1-099-06572f115d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:099",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "06572f115d6a7f7a766855e68bbcbf098f3119211f2b4cd8426a05a6db74f94f",
+  "result": "verified",
+  "reviewer": "Independent complete figure and article-boundary recheck",
+  "reviewed_at": "2026-12-18T19:43:45.270015+00:00",
+  "method": "Compared the article and both figure panels directly with original PDF pages 208–209. The prior file cuts off the entire floor of the valley, its river bend and the frame bottom in the lower nighttime panel. A native-margin crop restores both panels without neighboring prose. The title, author, original paragraphs and figure placement are unchanged; the original picture has no separate printed caption.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-valley-and-mountain-breeze-comparison",
+      "before": "assets/restored/气象_1/099-valley-and-mountain-breeze-comparison-full.png",
+      "after": "assets/restored/气象_1/099-valley-and-mountain-breeze-comparison-native-full.png",
+      "why": "Original PDF 209, printed 194: 250 DPI native crop x=255, y=586, width=864, height=1186 retains complete daytime and nighttime panels, including their valley floors and borders."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 193 article begins after the previous article credit."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 194 continuation, two-panel illustration, and closing 严济远 credit."
+    }
+  ],
+  "images": []
+}

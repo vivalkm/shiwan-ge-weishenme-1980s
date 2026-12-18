@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-fidelity-crop-recheck-医学_1-021-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_1:021",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "06755c57a16b307c933ca7b5700ffd59461ef8b0024ca452fa86d7f4f2f91c43",
+  "result": "verified",
+  "reviewer": "Independent native scan and artwork recheck",
+  "reviewed_at": "2026-12-18T19:44:01.784495+00:00",
+  "method": "Art-only visual recheck against original PDF 47 (printed 33). Full-text evidence and article boundaries inherited unchanged from article-C6-B364-医学_1-021-aa6217173d.",
+  "pdf_pages": [
+    46,
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sleeping-child-and-elephant-in-dream",
+      "before": "assets/restored/医学_1/021-sleeping-child-and-elephant-in-dream.png",
+      "after": "assets/restored/医学_1/021-sleeping-child-and-elephant-in-dream-full-recheck.png",
+      "why": "Restore complete thought cloud, bed, draped blanket, and slippers. Remove surrounding article fragments from the figure, preserving original prose blocks and in-figure content."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Printed 32; original text and ownership unchanged from article-C6-B364-医学_1-021-aa6217173d."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed 33; original text and ownership unchanged from article-C6-B364-医学_1-021-aa6217173d. Original illustration visually checked as complete from thought cloud to both bedposts and slippers. Adjoining prose remains out of the artwork."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed 34; original text and ownership unchanged from article-C6-B364-医学_1-021-aa6217173d."
+    }
+  ],
+  "images": []
+}

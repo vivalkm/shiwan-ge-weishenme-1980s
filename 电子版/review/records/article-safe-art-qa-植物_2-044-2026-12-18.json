@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-044-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:044",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "89fef6f3c65983d2e6117536718953156fe27b1e48ef41d91905d579ae7fad3c",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:43:48.587197+00:00",
+  "method": "Compared the complete bounded article against native scans, including title, three paragraphs, exact page seam, signed close, visible folios, and original artwork. The native comparison required replacing only the two incomplete uncaptioned figure crops.",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-potato-plant-and-tuber-eyes",
+      "before": "assets/restored/植物_2/044-potato-plant-and-tuber-eyes-full.png",
+      "after": "assets/restored/植物_2/044-potato-plant-and-tuber-eyes-98383477fa1e.png",
+      "why": "Remove adjacent prose and restore the whole separate potato-eye inset in the existing composite."
+    },
+    {
+      "target": "fig-sweet-potato-storage-roots",
+      "before": "assets/restored/植物_2/044-sweet-potato-storage-roots-full.png",
+      "after": "assets/restored/植物_2/044-sweet-potato-storage-roots-e0a94a1f7579.png",
+      "why": "Restore the complete fine roots below the sweet potato storage roots."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Visible printed 84. Checked exact article title, p001 opening and p002 first-page portion; the full potato-and-eyes composite is clear and separated from nearby prose."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Visible printed 85. Checked p002 continuation, p003 and the signed close 汪劲武 before the next heading; the full sweet-potato storage root diagram includes the distal ends."
+    }
+  ]
+}

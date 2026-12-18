@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-source-fidelity-物理_2-042-42ba0a8e25",
+  "kind": "article_transcription",
+  "article_id": "物理_2:042",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "42ba0a8e25acf551bfe8ae6ff3537cdf8d24b86d8f82bda798a71e424d360fba",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:43:41.668798+00:00",
+  "method": "Rechecked the bounded original on PDF 76–77, the heading, five paragraphs, seam, closing byline, and both uncaptioned original figures. Replaced only the two clipped crops; no article prose, modern commentary or folio decisions changed.",
+  "pdf_pages": [
+    76,
+    77
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-pedestrian-and-rainy-streetlight",
+      "before": "assets/restored/物理_2/042-pedestrian-and-rainy-streetlight-full.png",
+      "after": "assets/restored/物理_2/042-pedestrian-and-rainy-streetlight-a6d970dfee5d.png",
+      "why": "Native original PDF 76 box [15, 450, 190, 703]: Recover both complete boots, rain strokes below, and the whole original scene without a sliver of running text."
+    },
+    {
+      "target": "fig-light-through-a-droplet-sketch",
+      "before": "assets/restored/物理_2/042-light-through-a-droplet-sketch-full.png",
+      "after": "assets/restored/物理_2/042-light-through-a-droplet-sketch-24e02ce6c683.png",
+      "why": "Native original PDF 76 box [44, 785, 163, 926]: Restore the missing bottom edge of the droplet and the entire exiting ray with its arrowhead; exclude adjacent prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Printed 62: heading, opening prose, two full art panels and first part of continuous seam paragraph."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Printed 63: heel of seam paragraph, final paragraphs and signature 王燮山 before the next heading."
+    }
+  ],
+  "images": []
+}

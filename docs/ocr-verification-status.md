@@ -42,6 +42,14 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Source illustration fidelity: next four articles
+
+Restored six complete, scan-matched figures in 植物_2:044 (tuber eyes and
+storage-root tips), 物理_2:042 (rain and droplet optics), 气象_1:099 (both
+valley-wind panels), and 医学_1:021 (dream cloud and bed). Removed only
+stray neighboring text included in earlier image crops. All original
+article prose and older review evidence remain unchanged.
+
 ## Modern notes: 24
 
 Added a source-bound note to 植物_1:054 on how petals make and release floral
