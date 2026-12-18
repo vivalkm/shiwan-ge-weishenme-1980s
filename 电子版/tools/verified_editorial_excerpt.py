@@ -5,37 +5,52 @@ from verified_reader_scope import PREFIX, require, sha
 from verified_knowledge_pilot import no_duplicate_keys, safe_text, shape
 
 REGISTRY = PREFIX + 'knowledge/editorial-excerpts.json'
-PAGE = 'editorial-sunspots.html'
-ARTICLE = '天文_1:056'
-RECORD = PREFIX + 'review/records/article-C6-B145-天文_1-056-opening-followup.json'
-CITATIONS = {
-    'https://eclipse.aas.org/eye-safety',
-    'https://science.nasa.gov/sun/sunspots/',
+PROFILES = {
+    '天文_1:056': ('editorial-sunspots.html','黑子｜编辑节选',[129,130,131],[115,116,117],
+        'article-C6-B145-天文_1-056-opening-followup.json',[129,130],
+        'https://science.nasa.gov/sun/sunspots/'),
+    '天文_1:062': ('editorial-eclipses.html','日食和月食｜编辑节选',[146,147,148],[132,133,134],
+        'article-C6-B146-天文_1-062-followup.json',[147],
+        'https://science.nasa.gov/helio-and-you-studying-eclipses-near-and-far/'),
 }
-LINK = ('<a class="tool" href="'+PAGE+'">黑子｜编辑节选</a>').encode()
+SAFETY = 'https://eclipse.aas.org/eye-safety'
 ANCHOR = b'<button class="tool" id="btn-print"'
 
 def read_excerpt(frozen, db):
     raw = frozen.read(REGISTRY)
-    require(len(raw) <= 18000, 'Editorial excerpt exceeds pilot size')
+    require(len(raw) <= 28000, 'Editorial excerpt exceeds pilot size')
     data = json.loads(raw.decode('utf-8'), object_pairs_hook=no_duplicate_keys)
     shape(data, 'schemaVersion entries', 'editorial excerpt registry')
     require(type(data['schemaVersion']) is int and data['schemaVersion'] == 1
-            and isinstance(data['entries'], list) and len(data['entries']) == 1,
-            'Editorial excerpt pilot permits exactly one reviewed article')
-    entry = data['entries'][0]
+            and isinstance(data['entries'], list) and len(data['entries']) == len(PROFILES),
+            'Editorial excerpt pilot permits only the reviewed articles')
+    pages = {}
+    reports = []
+    for entry in data['entries']:
+        page,report = validate_entry(frozen,db,entry)
+        require(page not in pages,'Duplicate editorial excerpt')
+        pages[page] = render(entry)
+        reports.append(report)
+    return pages, {'articles':reports,'scope':'editorial excerpts only',
+                   'registry_sha256':sha(raw),'archive_bodies_included':0}
+
+def validate_entry(frozen,db,entry):
     shape(entry, 'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources', 'editorial excerpt')
-    require(entry['articleId'] == ARTICLE and entry['pdfPages'] == [129,130,131]
-            and entry['printedPages'] == [115,116,117], 'Unexpected editorial excerpt identity or pages')
-    require(tuple(db.execute('SELECT eligible FROM identity WHERE id=?',(ARTICLE,)).fetchone() or ()) == (0,),
+    aid = entry['articleId']
+    require(isinstance(aid,str) and aid in PROFILES,'Unknown editorial excerpt identity')
+    path,_,expected_pdf,expected_print,record_path,expected_omissions,science = PROFILES[aid]
+    require(entry['pdfPages'] == expected_pdf and entry['printedPages'] == expected_print,
+            'Unexpected editorial excerpt pages')
+    require(tuple(db.execute('SELECT eligible FROM identity WHERE id=?',(aid,)).fetchone() or ()) == (0,),
             'Editorial preview must not override the verified article gate')
-    record = frozen.json(RECORD)
-    require(record['article_id'] == ARTICLE and record['checks']['title_author']
+    record = frozen.json(PREFIX + 'review/records/' + record_path)
+    require(record['article_id'] == aid and record['checks']['title_author']
             and record['checks']['article_boundaries'] and record['pdf_sha256'] == entry['pdfSha256'],
             'Editorial excerpt evidence is stale')
     pdf_hash = db.execute("SELECT pdf_sha256 FROM volume WHERE id='天文_1'").fetchone()
     require(tuple(pdf_hash or ()) == (entry['pdfSha256'],), 'Editorial excerpt PDF has changed')
-    folios = db.execute("SELECT pdf_page,observed_printed FROM scan_folio WHERE volume_id='天文_1' AND pdf_page BETWEEN 129 AND 131 ORDER BY pdf_page").fetchall()
+    folios = db.execute("SELECT pdf_page,observed_printed FROM scan_folio WHERE volume_id='天文_1' AND pdf_page BETWEEN ? AND ? ORDER BY pdf_page",
+                        (expected_pdf[0],expected_pdf[-1])).fetchall()
     require([tuple(row) for row in folios] == list(zip(entry['pdfPages'],entry['printedPages'])), 'Edited excerpt folios are no longer pinned')
     for key,limit in [('title',100),('author',40),('warning',400),('modernNote',500)]:
         safe_text(entry[key],key,limit)
@@ -51,18 +66,20 @@ def read_excerpt(frozen, db):
         if block['kind'] == 'omission':
             omissions.append(page)
         safe_text(block['text'],'excerpt block',700)
-    require(omissions == [129,130],'Both original omissions must be visible in the pilot')
-    require(isinstance(entry['sources'],list) and len(entry['sources']) == len(CITATIONS),'Missing excerpt references')
+    require(omissions == expected_omissions,'Original omissions must be visible in the pilot')
+    citations = {SAFETY,science}
+    require(isinstance(entry['sources'],list) and len(entry['sources']) == len(citations),'Missing excerpt references')
     for source in entry['sources']:
         shape(source,'label url','excerpt reference')
         safe_text(source['label'],'reference label',140)
-    require({s['url'] for s in entry['sources']} == CITATIONS,'Unapproved excerpt references')
-    return render(entry), {'article_id':ARTICLE, 'scope':'editorial excerpt only',
-                           'registry_sha256':sha(raw),'archive_bodies_included':0}
+    require({s['url'] for s in entry['sources']} == citations,'Unapproved excerpt references')
+    return path, {'article_id':aid,'output':path}
 
 def link_excerpt(index):
-    require(index.count(ANCHOR) == 1 and LINK not in index,'Cannot attach editorial excerpt to selected reader shell')
-    return index.replace(ANCHOR,LINK+b'\n      '+ANCHOR,1)
+    links = ''.join(f'<a class="tool" href="{path}">{label}</a>\n      '
+                    for path,label,*_ in PROFILES.values()).encode('utf-8')
+    require(index.count(ANCHOR) == 1 and links not in index,'Cannot attach editorial excerpts to reader shell')
+    return index.replace(ANCHOR,links+ANCHOR,1)
 
 def render(e):
     body = []
@@ -80,6 +97,8 @@ def render(e):
             body.append(f'<p>{text}</p>')
     safety,science = (f'<a href="{escape(s["url"],quote=True)}">{escape(s["label"])}</a>'
                       for s in e['sources'])
+    first,last = e['printedPages'][0],e['printedPages'][-1]
+    pdf1,pdf2 = e['pdfPages'][0],e['pdfPages'][-1]
     return f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(e['title'])}｜编辑节选</title>
@@ -95,7 +114,7 @@ body {{ margin:0; overflow:auto; }}
 <body><main class="excerpt">
 <nav><a href="index.html">返回阅读器</a></nav>
 <header><p>天文第一册 · 编辑节选（非全文）</p><h1>{escape(e['title'])}</h1>
-<p>{escape(e['author'])} · 原书第115–117页（PDF第129–131页）。原图未随本节选呈现。</p></header>
+<p>{escape(e['author'])} · 原书第{first}–{last}页（PDF第{pdf1}–{pdf2}页）。原图未随本节选呈现。</p></header>
 <aside class="warning" aria-labelledby="warning"><h2 id="warning">安全提示 · 非原书内容</h2>
 <p>{escape(e['warning'])}</p><p>{safety}</p></aside>
 <section aria-labelledby="original"><h2 id="original">原书节选</h2>{''.join(body)}</section>

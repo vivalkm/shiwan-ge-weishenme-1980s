@@ -189,12 +189,13 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
             notes,notes_report=read_modern_notes(g,d)
         excerpt_report=None
         if editorial_excerpt:
-            from verified_editorial_excerpt import PAGE, link_excerpt, read_excerpt
-            excerpt_html,excerpt_report=read_excerpt(g,d)
+            from verified_editorial_excerpt import link_excerpt, read_excerpt
+            excerpt_pages,excerpt_report=read_excerpt(g,d)
             shell_files['index.html']=link_excerpt(shell_files['index.html'])
         work.mkdir()
         if excerpt_report is not None:
-            (work/PAGE).write_bytes(excerpt_html)
+            for path,raw in excerpt_pages.items():
+                (work/path).write_bytes(raw)
         vdata={}; catalog={}; locations={}; ordered=[]; by_id={}
         volumes_meta=[]
         for vol in volumes:
@@ -330,7 +331,9 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
         for file in (Path(__file__),Path(__file__).with_name('verified_reader_scope.py'),SCHEMA_FILE):
             h.update(file.read_bytes())
         if excerpt_report is not None:
-            h.update(excerpt_html)
+            for path,raw in excerpt_pages.items():
+                h.update(path.encode())
+                h.update(raw)
         h.update(pinyin_version.encode('ascii'))
         manifest={'stamp':h.hexdigest()[:16],'sourceFingerprint':h.hexdigest(),'sourceMode':APPDATA,
                   'volumes':volumes_meta,'built':list(c['name'] for c in catalog.values()),'builtIds':list(catalog),

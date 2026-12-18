@@ -81,6 +81,23 @@ and the existing full-article gate was not broadened.
   excerpts. Keep primarily procedural material excluded rather than copying it
   with a warning. No general navigation redesign or publication.
 
+- Follow-up: Astronomy I 062, 《天文学家为什么要观测日食和月食？》 (南天),
+  was compared against PDF 146–148 (printed 132–134). The text on the solar
+  atmosphere and lunar eclipses is retained; the page 133 observation cartoon
+  is explicitly omitted. Its safety warning is always visible and the modern
+  note explains how scientists use coronagraphs between eclipses. Both excerpts
+  now open from the existing reader header, with no general navigation redesign.
+- Lincoln clarified that the goal is the broadest readable digitization, not
+  a perfect verification count. Outdated science stays with separately sourced
+  context; incomplete proofreading alone should not keep otherwise suitable
+  material out of the app. Keep scan confidence, editorial safety and notes
+  distinct. Next tranche: assess 087 (PDF 205–207) for a safe standalone
+  excerpt and identify benign excluded entries that can be made readable with a
+  specific scan-gap notice. Do not bulk-admit procedural holds.
+- Latest local build: `电子版/.work/verified-reader-editorial-two/index.html`,
+  with 1,611 full verified entries, two editorial companions, 11 modern
+  notes and nine candidate cross-links. No app script or existing copy replaced.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification
