@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B247-植物_2-079-40ae752498",
+  "kind": "article_transcription",
+  "article_id": "植物_2:079",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "40ae752498a3e0dfe080b1cafcbb1bca61928175dd377ebfbd093364dc3ee5dc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:27:41.596920+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    167,
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "到了近代，随着科学的发展，这个谜终于被揭开了。原来，果树和瓜类不同，它们自花结实率极低，多数需要异花传粉后才能结果，所以，在自然情况下，果实的种子本身就不是纯种，而是接受了另一品种花粉后的杂交种因而长成的果树当然不会和原来的一样了；至于品质变坏，那是由于母株受了野生树花粉影响的结果。嫁接法的情况不同了，它用的是老品种上的枝条或芽，是无性繁殖，没有经过杂交过程，因而后代不会发生变化。",
+      "after": "到了近代，随着科学的发展，这个谜终于被揭开了。原来，果树和瓜类不同，它们自花结实率极低，多数需要异花传粉后才能结果，所以，在自然情况下，果实的种子本身就不是纯种，而是接受了另一品种花粉后的杂交种，因而长成的果树当然不会和原来的一样了；至于品质变坏，那是由于母株受了野生树花粉影响的结果。嫁接法的情况不同了，它用的是老品种上的枝条或芽，是无性繁殖，没有经过杂交过程，因而后代不会发生变化。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "然而，嫁接法的好处还不止这一点，它还能使果树提早结果，加强适应性和抗性。例如，嫁接在矮化砧木上的苹果，1～2年就结果；同样的梨树，北方用秋子梨做砧木，抗寒力提高，南方用杜梨做砧木，耐湿抗涝能力加强；广东潮汕地区将蕉柑、栟（bing］柑接在耐涝性强的红柠檬砧木上，能在水稻田里栽培；我国西北将苹果接在兰州秋子上，可使日烧病减轻，等等。由于嫁接法繁殖果树优点多，所以现在已成为繁殖果树最普遍的一种方法了。",
+      "after": "然而，嫁接法的好处还不止这一点，它还能使果树提早结果，加强适应性和抗性。例如，嫁接在矮化砧木上的苹果，1～2年就结果；同样的梨树，北方用秋子梨做砧木，抗寒力提高，南方用杜梨做砧木，耐湿抗涝能力加强；广东潮汕地区将蕉柑、栟〔bīng〕柑接在耐涝性强的红柠檬砧木上，能在水稻田里栽培；我国西北将苹果接在兰州秋子上，可使日烧病减轻，等等。由于嫁接法繁殖果树优点多，所以现在已成为繁殖果树最普遍的一种方法了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p152_0.jpg, assets/illus/植物_2/p153_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-seed-cross-fruits",
+      "before": "",
+      "after": "assets/restored/植物_2/079-seed-cross-fruits.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-grafting-methods",
+      "before": "",
+      "after": "assets/restored/植物_2/079-grafting-methods.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Full PDF page 167, printed 152, including the part of article 079 and its figures."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Full PDF page 168, printed 153, including the part of article 079 and its figures."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Full PDF page 169, printed 154, including the part of article 079 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B249-植物_2-086-aae4147cf7",
+  "kind": "article_transcription",
+  "article_id": "植物_2:086",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "aae4147cf7dc33c6433fc94e03a14b39c39754cfab3eb139b640319d98f59ecc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:28:20.032761+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    179,
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "大枣",
+      "after": "朱文勇",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "为什么酸枣能接大枣呢？原来，酸枣和大枣，虽然它们之间的形态不同，但它们都属于鼠李科枣属植物，就是说它们之间的亲缘关系很近，只要亲缘关系近，接到一起，就能成活、生长，并开花结果。就象山桃可以嫁接大桃、杜梨可以嫁接梨一样。再说，酸枣野生土长，根系强大，适应性强，特别经得起干旱，接上大枣后，枣苗生长很快；同时，由于大枣品种的遗传性，结出的是香甜的大枣。",
+      "after": "为什么酸枣能接大枣呢？原来，酸枣和大枣，虽然它们之间的形态不同，但它们都属于鼠李科枣属植物，就是说，它们之间的亲缘关系很近，只要亲缘关系近，接到一起，就能成活、生长，并开花结果。就象山桃可以嫁接大桃、杜梨可以嫁接梨一样。再说，酸枣野生土长，根系强大，适应性强，特别经得起干旱，接上大枣后，枣苗生长很快；同时，由于大枣品种的遗传性，结出的是香甜的大枣。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p164_0.jpg, assets/illus/植物_2/p165_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-sour-jujube-and-common-jujube",
+      "before": "",
+      "after": "assets/restored/植物_2/086-sour-jujube-and-common-jujube.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-jujube-grafting-stages",
+      "before": "",
+      "after": "assets/restored/植物_2/086-jujube-grafting-stages.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Full PDF page 179, printed 164, including the part of article 086 and its figures."
+    },
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Full PDF page 180, printed 165, including the part of article 086 and its figures."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Full PDF page 181, printed 166, including the part of article 086 and its figures."
+    }
+  ],
+  "images": []
+}

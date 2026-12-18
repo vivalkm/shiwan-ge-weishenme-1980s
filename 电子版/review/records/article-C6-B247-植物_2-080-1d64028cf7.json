@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B247-植物_2-080-1d64028cf7",
+  "kind": "article_transcription",
+  "article_id": "植物_2:080",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "1d64028cf77285bb81ee724910d5b409aa0d63412009327875e8af57f79787cf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:27:43.851004+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    169,
+    170
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "156",
+      "after": "155",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p004",
+      "before": "为什么红颜色的花接在白颜色花的植株上仍然开出红颜色花；两株果树互相移接仍然结出两种果子来呢？这是因为每一种植物都有传种接代的本领，能够把本身的特点传给它的后代。在一般的情况下，植物的这一本性—-遗传性是很难改变的，只有用有性杂交的方法（即将一种植物的花粉传授到另一种植物雌花的柱头上并且能够完成受精作用），才有可能改变植物的本性，使白颜色的花变成粉红色，把小的、圆形的果子变成大的、长形的果子。而植物的嫁接在一般的情况下，嫁接双方只有物质的交流，不可能动摇隐藏在花的性器官中的十分保守的遗传物质的本性，因此，两株果树互相移接，能够结出象原来两种果子",
+      "after": "为什么红颜色的花接在白颜色花的植株上仍然开出红颜色的花；两株果树互相移接仍然结出两种果子来呢？这是因为每一种植物都有传种接代的本领，能够把本身的特点传给它的后代。在一般的情况下，植物的这一本性——遗传性是很难改变的，只有用有性杂交的方法（即将一种植物的花粉传授到另一种植物雌花的柱头上并且能够完成受精作用），才有可能改变植物的本性，使白颜色的花变成粉红色，把小的、圆形的果子变成大的、长形的果子。而植物的嫁接在一般的情况下，嫁接双方只有物质的交流，不可能动摇隐藏在花的性器官中的十分保守的遗传物质的本性，因此，两株果树互相移接，能够结出象原来的两种果子来。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p154_0.jpg, assets/illus/植物_2/p155_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-mixed-fruit-tree",
+      "before": "",
+      "after": "assets/restored/植物_2/080-mixed-fruit-tree.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-reciprocal-grafts",
+      "before": "",
+      "after": "assets/restored/植物_2/080-reciprocal-grafts.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Full PDF page 169, printed 154, including the part of article 080 and its figures."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Full PDF page 170, printed 155, including the part of article 080 and its figures."
+    }
+  ],
+  "images": []
+}

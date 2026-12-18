@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B252-植物_2-098-2aad77b686",
+  "kind": "article_transcription",
+  "article_id": "植物_2:098",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "2aad77b686e8720a76e6cde99af65486d4c5f28b5fc34143196056dfbd892863",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:29:19.053539+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "伍辉民",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p186_0.jpg, assets/illus/植物_2/p186_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-eating-pineapple",
+      "before": "",
+      "after": "assets/restored/植物_2/098-eating-pineapple.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-pineapple-plant",
+      "before": "",
+      "after": "assets/restored/植物_2/098-pineapple-plant.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Full PDF page 201, printed 186, including the part of article 098 and its figures."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Full PDF page 202, printed 187, including the part of article 098 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B250",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:089",
+    "植物_2:090",
+    "植物_2:091",
+    "植物_2:092"
+  ],
+  "pdf_pages": [
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+  ],
+  "input_article_sha256": {
+    "植物_2:089": "f2239724624b2e99c0cbb9fe409fbf1f503dccb11d32000bbca045b4483ddc97",
+    "植物_2:090": "c87fa5742dd24a1c914022360bd29e16eac92c643a940e0d08281b54dc56f8ec",
+    "植物_2:091": "5415fbb87fc455f072511125db83b6a728ded48e5a7d7f5e181151649028200b",
+    "植物_2:092": "98fa3fb32c655ef08bb5d99a319d6563edc6d29552c8fd7757978d5f71d8cde5"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:28:35.648096+00:00",
+  "findings": [
+    "F046"
+  ],
+  "unresolved": [
+    "植物_2:092: Historic actionable use of a caustic substance on food is on editorial hold; original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:089",
+    "植物_2:090",
+    "植物_2:091"
+  ],
+  "remaining": [
+    "植物_2:092"
+  ],
+  "sealed_articles": {
+    "植物_2:089": "article-C6-B250-植物_2-089-77ae08ceae",
+    "植物_2:090": "article-C6-B250-植物_2-090-bd2bef1d82",
+    "植物_2:091": "article-C6-B250-植物_2-091-c007853e3d"
+  },
+  "record_ids": [
+    "mapping-C6-B250",
+    "mapping-C6-B250-189-folio",
+    "article-C6-B250-植物_2-089-77ae08ceae",
+    "article-C6-B250-植物_2-090-bd2bef1d82",
+    "article-C6-B250-植物_2-091-c007853e3d"
+  ],
+  "reviewed_pdf_pages": [
+    184,
+    185,
+    186,
+    187,
+    188,
+    189
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:089": "82bad6fdba8864b6e7da213b0b54dce45b6793b0fe15b278ecbe9aecee765210",
+    "植物_2:090": "00bb544cf037580e70bf786fa906afcc23d3e357463549b2d5243dd745e1ae8e",
+    "植物_2:091": "8dba03fd82d2663672eeb2497e744420aa307d397e80e6d534440190fe062d3d",
+    "植物_2:092": "98fa3fb32c655ef08bb5d99a319d6563edc6d29552c8fd7757978d5f71d8cde5"
+  },
+  "updated_at": "2026-12-18T00:28:45.700074+00:00",
+  "finished_at": "2026-12-18T00:28:45.700082+00:00",
+  "next_action": "Continue C6-B251 at Plant II 093 on PDF 192.",
+  "changed_files": [
+    "assets/restored/植物_2/089-loose-skinned-mandarin.png",
+    "assets/restored/植物_2/089-sweet-orange-cross-section.png",
+    "assets/restored/植物_2/090-seedless-satsuma-grafting.png",
+    "assets/restored/植物_2/091-torreya-female-and-male-flowers.png",
+    "assets/restored/植物_2/091-torreya-seeds.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B250-189-folio-only.png",
+    "review/evidence/pilot/C6-B250-footers.png",
+    "review/findings/F046.json",
+    "review/history/coverage/植物_2-0329bec12226fb8fe80595639f480044aad34937eb64a06e3dbd094f7f9ce0a7.json",
+    "review/records/article-C6-B250-植物_2-089-77ae08ceae.json",
+    "review/records/article-C6-B250-植物_2-090-bd2bef1d82.json",
+    "review/records/article-C6-B250-植物_2-091-c007853e3d.json",
+    "review/records/mapping-C6-B250-189-folio.json",
+    "review/records/mapping-C6-B250.json",
+    "review/whole-pages/植物_2-0184.json",
+    "review/whole-pages/植物_2-0185.json",
+    "review/whole-pages/植物_2-0186.json",
+    "review/whole-pages/植物_2-0187.json",
+    "review/whole-pages/植物_2-0188.json",
+    "review/whole-pages/植物_2-0189.json",
+    "source/articles/植物_2/089.json",
+    "source/articles/植物_2/090.json",
+    "source/articles/植物_2/091.json",
+    "source/context/illus.json"
+  ]
+}

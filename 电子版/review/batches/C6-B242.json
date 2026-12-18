@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "C6-B242",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:147",
+    "植物_2:057",
+    "植物_2:058",
+    "植物_2:059",
+    "植物_2:060"
+  ],
+  "pdf_pages": [
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "input_article_sha256": {
+    "植物_2:057": "24d8b2f7718548c8d66b1fd9f0b366f434d42e1c50716e3225af83a4ffd50200",
+    "植物_2:058": "1c0d23645fe2e7075f6e6b01f09455919de698b8dc10d86f586e6283ad60894f",
+    "植物_2:059": "50cbff11890753b16963b5974f5e54735d342e1813c2478e4013dc424d406553",
+    "植物_2:060": "94788f0dee2cfe0d80d59e3eb0f8fdb503e4ea405b99448722d7b74015368049",
+    "植物_2:147": "3a35f76b0a4faede57bd758d0a1644b1b7d35f155c2b91e1fd02fc1727d88e47"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:24:58.950643+00:00",
+  "findings": [
+    "F039",
+    "F040"
+  ],
+  "unresolved": [
+    "植物_2:059: Actionable optimization of toxin-bearing seeds is on editorial hold. Original archive unchanged.",
+    "植物_2:060: Actionable instructions involving toxin-bearing seeds are on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:147",
+    "植物_2:057",
+    "植物_2:058"
+  ],
+  "remaining": [
+    "植物_2:059",
+    "植物_2:060"
+  ],
+  "sealed_articles": {
+    "植物_2:147": "article-C6-B242-植物_2-147-3fc2f6fca5",
+    "植物_2:057": "article-C6-B242-植物_2-057-5f11d1e15a",
+    "植物_2:058": "article-C6-B242-植物_2-058-48e103a361"
+  },
+  "record_ids": [
+    "mapping-C6-B242",
+    "mapping-C6-B242-129-folio",
+    "article-C6-B242-植物_2-147-3fc2f6fca5",
+    "article-C6-B242-植物_2-057-5f11d1e15a",
+    "article-C6-B242-植物_2-058-48e103a361"
+  ],
+  "reviewed_pdf_pages": [
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:147": "f634f4c9e810f695f0a9ca70070dd74d19f5f47c50b3deaf1dfe1daba145f6a3",
+    "植物_2:057": "db7483e2d69f506987c9aa98b96b6c7477875b7fe6a910376d803b099bbe1323",
+    "植物_2:058": "018f3bb3beda78f4dbe58cb5a294ddc8b4fe523ad0a17e9a40fe300405367cd5",
+    "植物_2:059": "50cbff11890753b16963b5974f5e54735d342e1813c2478e4013dc424d406553",
+    "植物_2:060": "94788f0dee2cfe0d80d59e3eb0f8fdb503e4ea405b99448722d7b74015368049"
+  },
+  "updated_at": "2026-12-18T00:25:08.428573+00:00",
+  "finished_at": "2026-12-18T00:25:08.428583+00:00",
+  "next_action": "Continue C6-B243 at Plant II 061 on PDF 132.",
+  "changed_files": [
+    "assets/restored/植物_2/057-oil-gourd-fruit-and-seeds.png",
+    "assets/restored/植物_2/057-oil-gourd-vine.png",
+    "assets/restored/植物_2/058-olive-branch-and-fruit.png",
+    "assets/restored/植物_2/147-oil-crop-yield-chart.png",
+    "assets/restored/植物_2/147-oil-palm-and-fruit-section.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B242-129-folio-only.png",
+    "review/evidence/pilot/C6-B242-footers.png",
+    "review/findings/F039.json",
+    "review/findings/F040.json",
+    "review/history/coverage/植物_2-b0b091a5ce87425dce4f01beb4d2fa54bd457b0646510363bb190d855dd7973d.json",
+    "review/records/article-C6-B242-植物_2-057-5f11d1e15a.json",
+    "review/records/article-C6-B242-植物_2-058-48e103a361.json",
+    "review/records/article-C6-B242-植物_2-147-3fc2f6fca5.json",
+    "review/records/mapping-C6-B242-129-folio.json",
+    "review/records/mapping-C6-B242.json",
+    "review/whole-pages/植物_2-0125.json",
+    "review/whole-pages/植物_2-0126.json",
+    "review/whole-pages/植物_2-0127.json",
+    "review/whole-pages/植物_2-0128.json",
+    "review/whole-pages/植物_2-0129.json",
+    "source/articles/植物_2/057.json",
+    "source/articles/植物_2/058.json",
+    "source/articles/植物_2/147.json",
+    "source/context/illus.json",
+    "source/volumes/植物_2.json"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B230-植物_2-010-a76a261bc8",
+  "kind": "article_transcription",
+  "article_id": "植物_2:010",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a76a261bc8008ae7bfea062694e26263fd3d8edc502714cd053c0403e9f3afb2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:21:13.606655+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    34,
+    35,
+    36
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "王光远",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p006",
+      "before": "当我们从辐射第二代中选出较为理想植株，如茎秆矮化、能抗倒伏，我们把这一株的种子全部收下，在第三代种下去。第三代的表现也是不一致的，这种表现不一致，我们称它为“分离现象”。在第三代中，大部分植株与第二代所选的那株一样矮秆；但是也有一部分植株仍然和照射前一样的高秆。这时把矮秆植株保留下来，再把高秤植株淘汰掉。把留下的矮秆种子种第四代，这时基本上一致，高秆很少了。到第四、五代后就很整齐，也就是说，遗传性状稳定了。",
+      "after": "当我们从辐射第二代中选出较为理想的植株，如茎秆矮化、能抗倒伏，我们把这一株的种子全部收下，在第三代种下去。第三代的表现也是不一致的，这种表现不一致，我们称它为“分离现象”。在第三代中，大部分植株与第二代所选的那株一样矮秆；但是也有一部分植株仍然和照射前一样的高秆。这时把矮秆植株保留下来，再把高秆植株淘汰掉。把留下的矮秆种子种第四代，这时基本上一致，高秆很少了。到第四、五代后就很整齐，也就是说，遗传性状稳定了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "辐射育种有许多特点，它的育种时间短、变异多、稳定快，在这些方面是杂交育种和系统选育法所不及；还能在较短时间内改良品种的某一不良性状，而使品种丰产性状保持不变；增加品种抗病性和改进作物品质等等，是一种多快好省的育种方法。",
+      "after": "辐射育种有许多特点，它的育种时间短、变异多、稳定快，在这些方面是杂交育种和系统选育法所不及；还能在较短时间内改良品种的某一不良性状，而使品种的丰产性状保持不变；增加品种抗病性和改进作物品质等等，是一种多快好省的育种方法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p020_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-post-selection-generations",
+      "before": "",
+      "after": "assets/restored/植物_2/010-post-selection-generations.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Full PDF page 34, printed 19, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Full PDF page 35, printed 20, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Full PDF page 36, printed 21, including the part of article 010 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "C6-B254",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:105",
+    "植物_2:106",
+    "植物_2:107",
+    "植物_2:108"
+  ],
+  "pdf_pages": [
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+  ],
+  "input_article_sha256": {
+    "植物_2:105": "0d115b93112f200ceeb8ee728e20b4aa123cc810c60ebfa6c0d49ed35137b6d6",
+    "植物_2:106": "006e0ad03ce7fbd27e20d495fc07ab0796dd4bd927c7793b0ec5338256fca102",
+    "植物_2:107": "8bf42261f2c4ac976891db740c5c29be6aa5a4958c5e858a43ad9f5f9f03b714",
+    "植物_2:108": "d0f4732a2aab3fb34a797b7e30b128619bfa0a032170b71cfa216ae911473845"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:29:51.072670+00:00",
+  "findings": [
+    "F049"
+  ],
+  "unresolved": [
+    "植物_2:108: Unsafe historical advice about bitter cucurbit fruit is on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:105",
+    "植物_2:106",
+    "植物_2:107"
+  ],
+  "remaining": [
+    "植物_2:108"
+  ],
+  "sealed_articles": {
+    "植物_2:105": "article-C6-B254-植物_2-105-197bf9d0c3",
+    "植物_2:106": "article-C6-B254-植物_2-106-a6f7d0e1f9",
+    "植物_2:107": "article-C6-B254-植物_2-107-221438433b"
+  },
+  "record_ids": [
+    "mapping-C6-B254",
+    "article-C6-B254-植物_2-105-197bf9d0c3",
+    "article-C6-B254-植物_2-106-a6f7d0e1f9",
+    "article-C6-B254-植物_2-107-221438433b"
+  ],
+  "reviewed_pdf_pages": [
+    214,
+    215,
+    216,
+    217
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:105": "355e235067b144577c9254455c595929a75003dd8dd72432971ba4634084c234",
+    "植物_2:106": "8fd42dac03a305bd537942c2d362558ec1174829bb7c129d5237a28ac64a4ddd",
+    "植物_2:107": "5fbdfe17066d0bbad58ed2a81c2dce2cc61edf589b7029502359bfc38af7913a",
+    "植物_2:108": "d0f4732a2aab3fb34a797b7e30b128619bfa0a032170b71cfa216ae911473845"
+  },
+  "updated_at": "2026-12-18T00:30:00.706328+00:00",
+  "finished_at": "2026-12-18T00:30:00.706339+00:00",
+  "next_action": "Continue C6-B255 at Plant II 109 on PDF 220.",
+  "changed_files": [
+    "assets/restored/植物_2/105-sugar-water-and-clear-water.png",
+    "assets/restored/植物_2/105-vegetables-in-winter.png",
+    "assets/restored/植物_2/106-radish-plant-and-hollow-root.png",
+    "assets/restored/植物_2/107-radish-mustard-oil.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B254-footers.png",
+    "review/findings/F049.json",
+    "review/history/coverage/植物_2-da70cee0dc85b8d42af55c504d8bf68cfe4b6c6965476e7d11d3d62316286838.json",
+    "review/records/article-C6-B254-植物_2-105-197bf9d0c3.json",
+    "review/records/article-C6-B254-植物_2-106-a6f7d0e1f9.json",
+    "review/records/article-C6-B254-植物_2-107-221438433b.json",
+    "review/records/mapping-C6-B254.json",
+    "review/whole-pages/植物_2-0214.json",
+    "review/whole-pages/植物_2-0215.json",
+    "review/whole-pages/植物_2-0216.json",
+    "review/whole-pages/植物_2-0217.json",
+    "source/articles/植物_2/105.json",
+    "source/articles/植物_2/106.json",
+    "source/articles/植物_2/107.json",
+    "source/context/illus.json"
+  ]
+}

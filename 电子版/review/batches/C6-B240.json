@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "C6-B240",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:049",
+    "植物_2:050",
+    "植物_2:052",
+    "植物_2:051"
+  ],
+  "pdf_pages": [
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+  ],
+  "input_article_sha256": {
+    "植物_2:049": "9dcbadac9ebb393f01ab5a0d52154e60e82eb0e1de02cdc777897070842a335f",
+    "植物_2:050": "356e6d6781ee9713e0874c02f4d04bcfc5d351c27e6e481ad8ba5e4ffb736fd4",
+    "植物_2:052": "de76bf3dd92335666fee01db18310b757de3264af90c3d4fcd314fe1eb44daaa",
+    "植物_2:051": "19b53c8bd81b8c0373daecd6a7b9c9357c0867a172745a957c632e25e218def9"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:24:17.970048+00:00",
+  "findings": [
+    "F037"
+  ],
+  "unresolved": [
+    "植物_2:051: Hazardous historical fumigation directions are on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:049",
+    "植物_2:050",
+    "植物_2:052"
+  ],
+  "remaining": [
+    "植物_2:051"
+  ],
+  "sealed_articles": {
+    "植物_2:049": "article-C6-B240-植物_2-049-8a6aaca29f",
+    "植物_2:050": "article-C6-B240-植物_2-050-6d32acbe51",
+    "植物_2:052": "article-C6-B240-植物_2-052-01190fdbf4"
+  },
+  "record_ids": [
+    "mapping-C6-B240",
+    "mapping-C6-B240-111-folio",
+    "mapping-C6-B240-113-folio",
+    "article-C6-B240-植物_2-049-8a6aaca29f",
+    "article-C6-B240-植物_2-050-6d32acbe51",
+    "article-C6-B240-植物_2-052-01190fdbf4"
+  ],
+  "reviewed_pdf_pages": [
+    108,
+    109,
+    110,
+    111,
+    113,
+    114
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:049": "ca6547d90e9012a16542ff89ae0b8e55b0f309b93392551adcf63bdf3a556190",
+    "植物_2:050": "878fd06182ec97e230603f9cf322b747e0e73f27d2216babd3282ab021515a2c",
+    "植物_2:052": "da7004a7ccdf2ad141651b469f1d6d041808054b6a304de62f32fef35f3a0b40",
+    "植物_2:051": "19b53c8bd81b8c0373daecd6a7b9c9357c0867a172745a957c632e25e218def9"
+  },
+  "updated_at": "2026-12-18T00:24:27.164312+00:00",
+  "finished_at": "2026-12-18T00:24:27.164324+00:00",
+  "next_action": "Continue C6-B241 at Plant II 053 on PDF 114.",
+  "changed_files": [
+    "assets/restored/植物_2/049-fava-field.png",
+    "assets/restored/植物_2/049-fava-planting-details.png",
+    "assets/restored/植物_2/049-fava-seedling.png",
+    "assets/restored/植物_2/050-broadbean-weevil.png",
+    "assets/restored/植物_2/050-mungbean-weevil.png",
+    "assets/restored/植物_2/050-weevil-lifecycle.png",
+    "assets/restored/植物_2/052-grain-bins.png",
+    "assets/restored/植物_2/052-grain-silos.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B240-111-folio-only.png",
+    "review/evidence/pilot/C6-B240-113-folio-only.png",
+    "review/evidence/pilot/C6-B240-footers.png",
+    "review/findings/F037.json",
+    "review/history/coverage/植物_2-d181c2ce6f05f2ac5f64f4f07133f58a63c4d317e2c80f5a4173b122b7697b49.json",
+    "review/records/article-C6-B240-植物_2-049-8a6aaca29f.json",
+    "review/records/article-C6-B240-植物_2-050-6d32acbe51.json",
+    "review/records/article-C6-B240-植物_2-052-01190fdbf4.json",
+    "review/records/mapping-C6-B240-111-folio.json",
+    "review/records/mapping-C6-B240-113-folio.json",
+    "review/records/mapping-C6-B240.json",
+    "review/whole-pages/植物_2-0108.json",
+    "review/whole-pages/植物_2-0109.json",
+    "review/whole-pages/植物_2-0110.json",
+    "review/whole-pages/植物_2-0111.json",
+    "review/whole-pages/植物_2-0113.json",
+    "review/whole-pages/植物_2-0114.json",
+    "source/articles/植物_2/049.json",
+    "source/articles/植物_2/050.json",
+    "source/articles/植物_2/052.json",
+    "source/context/illus.json"
+  ]
+}

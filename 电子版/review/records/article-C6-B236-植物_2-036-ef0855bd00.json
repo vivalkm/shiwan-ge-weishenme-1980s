@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B236-植物_2-036-ef0855bd00",
+  "kind": "article_transcription",
+  "article_id": "植物_2:036",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ef0855bd0054f62928f4600fbb8a1efc9127ef94b506af990b925896c9e7869e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:23:09.703439+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "L棉花舶根糸",
+      "after": "李琛",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p071_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-rice-root-system",
+      "before": "",
+      "after": "assets/restored/植物_2/036-rice-root-system.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-cotton-root-system",
+      "before": "",
+      "after": "assets/restored/植物_2/036-cotton-root-system.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-cotton-rice-rotation",
+      "before": "",
+      "after": "assets/restored/植物_2/036-cotton-rice-rotation.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Full PDF page 86, printed 71, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Full PDF page 87, printed 72, including the part of article 036 and its figures."
+    }
+  ],
+  "images": []
+}

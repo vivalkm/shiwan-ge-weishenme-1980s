@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B238-植物_2-041-98ac02ac10",
+  "kind": "article_transcription",
+  "article_id": "植物_2:041",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "98ac02ac100936e64df157e005180c8b020b9c60816f3e347bcd2690bbca0f12",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:23:41.843879+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 79; observed fragments: 植物_2:040, 植物_2:041. Printed 80; observed fragments: 植物_2:041, 植物_2:042.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么高粱既抗早又抗涝？",
+      "after": "为什么高粱既抗旱又抗涝？",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "孙鸿乔",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "高粱是一种抗旱本领很强的作物，所以人们称它为“植物界骆高粱能耐旱，是由于它对水分利用有开源节流的本领。它水分吸收得多，损耗得少。所以它能够在干旱的季节里保持体内的水分平植物吸收水分主要靠根。高粱的根系很发达，有初生根、次生根和支持根，而且分布广，在土壤中扎得深，使它能在较大的空间内接触到水分。高粱根细胞的吸水本领也很强，即使在干旱时土壤里水分比较缺乏的情况下，它也能顺利地吸收水分。",
+      "after": "高粱是一种抗旱本领很强的作物，所以人们称它为“植物界的骆驼”。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "高粱能耐旱，是由于它对水分的利用有开源节流的本领。它水分吸收得多，损耗得少。所以它能够在干旱的季节里保持体内的水分平衡。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "植物吸收水分主要靠根。高粱的根系很发达，有初生根、次生根和支持根，而且分布广，在土壤中扎得深，使它能在较大的空间内接触到水分。高粱根细胞的吸水本领也很强，即使在干旱时土壤里水分比较缺乏的情况下，它也能顺利地吸收水分。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004",
+      "before": "另外，高粱同时具有一定抗涝能力。一般地说，涝灾主要不是因为多水（植物的根系浸在水里也能很好地生长），问题在于缺氧。由于土壤积水过多，排除了土壤中的空气，使得根系得不到足够氧气而死亡。高粱的根系对缺氧所造成的危害具有一定的抵抗能力。此外，高粱茎秆高，又比较坚硬，水分不易透入体内，也是它能抗涝的原因之一。当然，高粱只具有一定的抗涝能力，浸水过深过久特别是混有泥沙的水，也是要受害。",
+      "after": "另外，高粱同时具有一定的抗涝能力。一般地说，涝灾主要不是因为多水（植物的根系浸在水里也能很好地生长），问题在于缺氧。由于土壤积水过多，排除了土壤中的空气，使得根系得不到足够的氧气而死亡。高粱的根系对缺氧所造成的危害具有一定的抵抗能力。此外，高粱茎秆高，又比较坚硬，水分不易透入体内，也是它能抗涝的原因之一。当然，高粱只具有一定的抗涝能力，浸水过深过久，特别是混有泥沙的水，也是要受害的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p079_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-sorghum-wax-and-roots",
+      "before": "",
+      "after": "assets/restored/植物_2/041-sorghum-wax-and-roots.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Full PDF page 94, printed 79, including the part of article 041 and its figures."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Full PDF page 95, printed 80, including the part of article 041 and its figures."
+    }
+  ],
+  "images": []
+}

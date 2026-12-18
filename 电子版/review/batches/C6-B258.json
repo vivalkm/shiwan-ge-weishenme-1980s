@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "C6-B258",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:124",
+    "植物_2:121",
+    "植物_2:122",
+    "植物_2:123"
+  ],
+  "pdf_pages": [
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247
+  ],
+  "input_article_sha256": {
+    "植物_2:124": "173f52fe11ae56d1907f5518f53f7b7a1cefa87db7d6f1fa3122acfe514e428b",
+    "植物_2:121": "dfd6385e043d64780ce9834bf91cb7cd5730a78fc5b681f4f74b17d005bca194",
+    "植物_2:122": "74c2083d91168c84fabc38c3aa20b263a498aff876b9bd4638c2ce9b0bbf72e8",
+    "植物_2:123": "2aa03b81536f8ec8a56471f07775f2cccd37a18bf5c4c64b1d66de2e6359914e"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:31:44.029966+00:00",
+  "findings": [
+    "F050",
+    "F051",
+    "F052"
+  ],
+  "unresolved": [
+    "植物_2:121: Historical unsafeguarded herbicide application is on editorial hold. Original archive unchanged.",
+    "植物_2:122: Hazardous historical enclosed storage chemical treatment is on editorial hold. Original archive unchanged.",
+    "植物_2:123: A separately titled garlic article in the existing combined archive gives unsafe practical directions. The heading was verified without duplicating the procedure; original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:124"
+  ],
+  "remaining": [
+    "植物_2:121",
+    "植物_2:122",
+    "植物_2:123"
+  ],
+  "sealed_articles": {
+    "植物_2:124": "article-C6-B258-植物_2-124-f9e723d312"
+  },
+  "record_ids": [
+    "mapping-C6-B258",
+    "article-C6-B258-植物_2-124-f9e723d312"
+  ],
+  "reviewed_pdf_pages": [
+    246,
+    247
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:124": "eb279f55aad1b5254964f88904442f3f1bb342693189349aa0e5d14ca24968a8",
+    "植物_2:121": "dfd6385e043d64780ce9834bf91cb7cd5730a78fc5b681f4f74b17d005bca194",
+    "植物_2:122": "74c2083d91168c84fabc38c3aa20b263a498aff876b9bd4638c2ce9b0bbf72e8",
+    "植物_2:123": "2aa03b81536f8ec8a56471f07775f2cccd37a18bf5c4c64b1d66de2e6359914e"
+  },
+  "updated_at": "2026-12-18T00:31:48.715974+00:00",
+  "finished_at": "2026-12-18T00:31:48.715986+00:00",
+  "next_action": "Continue C6-B259 at Plant II 125 on PDF 247.",
+  "changed_files": [
+    "assets/restored/植物_2/124-vegetable-viral-symptoms.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B258-footers.png",
+    "review/findings/F050.json",
+    "review/findings/F051.json",
+    "review/findings/F052.json",
+    "review/records/article-C6-B258-植物_2-124-f9e723d312.json",
+    "review/records/mapping-C6-B258.json",
+    "review/whole-pages/植物_2-0246.json",
+    "review/whole-pages/植物_2-0247.json",
+    "source/articles/植物_2/124.json",
+    "source/context/illus.json"
+  ]
+}

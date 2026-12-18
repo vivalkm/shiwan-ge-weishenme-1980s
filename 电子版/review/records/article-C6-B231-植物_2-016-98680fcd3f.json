@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B231-植物_2-016-98680fcd3f",
+  "kind": "article_transcription",
+  "article_id": "植物_2:016",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "98680fcd3fab935a1355134e3d660a3305ad4d41bfb8d8c6a5a3d8292a0d6502",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:21:34.360810+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    47,
+    48,
+    49
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "既然杂交水稻能获得高产，为什么不能象普通水稻那样自花传粉繁育后代，而要年年进行杂交制种呢？因为杂交水稻是由两个不同遗传特性的品种杂交产生的，由于它们之间遗传特性上的不同，通过杂交产生杂交水稻，在体内结合了两个品种的不同特性，一方面使不同特性在杂交水稻体内相互补充，取长补短，另一方面使杂交水稻体内产生一定矛盾，因此，杂交水稻能够表现出较优的性状和较强的生活力。例如，我们培育的不育系是温带地区的籼稻品种，它的特点是生育期短、穗型较大，而分蘖较差。找到的恢复系是国外的热带地区籼稻品种，它的特点是生育期长、分蘖较强、穗型较小。这两个具有不同遗传特性的品种杂交，得到的杂交水稻表现生育期比不育系长，比恢复系短，分蘖力强，穗型特别大，使原来两个品种的特点相互补充。此外，还表现生长特别旺盛，生长速度快，分蘖早等特点，人们把这些特点叫做杂种优势，利用这种优势来提高水稻产量。",
+      "after": "既然杂交水稻能获得高产，为什么不能象普通水稻那样自花传粉繁育后代，而要年年进行杂交制种呢？因为杂交水稻是由两个不同遗传特性的品种杂交产生的，由于它们之间遗传特性上的不同，通过杂交产生杂交水稻，在体内结合了两个品种的不同特性，一方面使不同特性在杂交水稻体内相互补充，取长补短，另一方面使杂交水稻体内产生一定矛盾，因此，杂交水稻能够表现出较优的性状和较强的生活力。例如，我们培育的不育系是温带地区的籼稻品种，它的特点生育期短、穗型较大，而分蘖较差。找到的恢复系是国外的热带地区籼稻品种，它的特点是生育期长、分蘖较强、穗型较小。这两个具有不同遗传特性的品种杂交，得到的杂交水稻表现生育期比不育系长，比恢复系短，分蘖力强，穗型特别大，使原来两个品种的特点相互补充。此外，还表现生长特别旺盛，生长速度快，分蘖早等特点，人们把这些特点叫做杂种优势，利用这种优势来提高水稻产量。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p033_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-rice-f1-hybrid-vigor",
+      "before": "",
+      "after": "assets/restored/植物_2/016-rice-f1-hybrid-vigor.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Full PDF page 47, printed 32, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Full PDF page 48, printed 33, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Full PDF page 49, printed 34, including the part of article 016 and its figures."
+    }
+  ],
+  "images": []
+}

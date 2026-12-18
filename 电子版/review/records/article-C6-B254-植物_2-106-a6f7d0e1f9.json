@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B254-植物_2-106-a6f7d0e1f9",
+  "kind": "article_transcription",
+  "article_id": "植物_2:106",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a6f7d0e1f98fefdc4ef1757dac89c029b7e7fc05e935e1dfba46577b9b651cc6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:29:55.605366+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    215,
+    216
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "有人试验过，萝卜生长的初期，叶子的重量比根大，甚至要重1～2倍；过了半个月以后，因为养分累积到根里，根的重量和茎叶重量就相等了；又过了半个月，根重量就大大增加，超过茎叶重量1～2倍，甚至萝卜根中贮藏大量养分，是留待春天抽薹开花时用的。因为抽薹开花需要许多养分，在春天里是来不及制造。到了春天，萝卜开始抽薹开花，根里贮藏的养分，就会迅速地消耗掉，纤维素反而增多。结果，根的肉质由致密的、透明的状态变成疏松、好象由棉絮构成的状态，也就是大家知道的空心现象，并且会变得干而无味。",
+      "after": "有人试验过，萝卜生长的初期，叶子的重量比根大，甚至要重1～2倍；过了半个月以后，因为养分累积到根里，根的重量和茎叶的重量就相等了；又过了半个月，根的重量就大大增加，超过茎叶重量的1～2倍，甚至3倍。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "所以，应该在抽薹以前就收获萝卜，以免变得空心。",
+      "after": "萝卜根中贮藏大量养分，是留待春天抽薹开花时用的，因为抽薹开花需要许多养分，在春天里是来不及制造的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "到了春天，萝卜开始抽薹开花，根里贮藏的养分，就会迅速地消耗掉，纤维素反而增多。结果，根的肉质由致密的、透明的状态变成疏松的、好象由棉絮构成的状态，也就是大家知道的空心现象，并且会变得干而无味。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "所以，应该在抽薹以前就收获萝卜，以免变得空心。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p200_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-radish-plant-and-hollow-root",
+      "before": "",
+      "after": "assets/restored/植物_2/106-radish-plant-and-hollow-root.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Full PDF page 215, printed 200, including the part of article 106 and its figures."
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Full PDF page 216, printed 201, including the part of article 106 and its figures."
+    }
+  ],
+  "images": []
+}

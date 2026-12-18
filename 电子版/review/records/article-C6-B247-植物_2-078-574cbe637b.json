@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B247-植物_2-078-574cbe637b",
+  "kind": "article_transcription",
+  "article_id": "植物_2:078",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "574cbe637b27d983d41e08eec219e9ffa1ebf6290c21182fabf44e33234ef8db",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:27:39.441203+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    165,
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "山沟里的野生果树是从来不修剪的。但是，生长在果园里的果树，不修剪不仅产量很低，而且树冠结构紊乱，管理也极不方便。所以在果园里，果树每年要进行修剪，有些管理精细的园子，甚至一年还剪好几次哩！果树所以要修剪，首先，是因为果树的发枝能力很强。象桃、苹果等果树的一个芽子，一年可以长几次枝条。因此，如果不进行修剪，让它自然生长，树冠很快会密不通风，连阳光也透不进去。果树得不到足够光照，就不能形成很多花芽，产量必然很低。修剪可以解决果树发枝和光照的矛盾。",
+      "after": "山沟里的野生果树是从来不修剪的。但是，生长在果园里的果树，不修剪不仅产量很低，而且树冠结构紊乱，管理也极不方便。所以在果园里，果树每年要进行修剪，有些管理精细的园子，甚至一年还剪好几次哩！",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "果树所以要修剪，首先，是因为果树的发枝能力很强。象桃、苹果等果树的一个芽子，一年可以长几次枝条。因此，如果不进行修剪，让它自然生长，树冠很快会密不通风，连阳光也透不进去。果树得不到足够光照，就不能形成很多花芽，产量必然很低。修剪可以解决果树发枝和光照的矛盾。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p151_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-peach-open-center",
+      "before": "",
+      "after": "assets/restored/植物_2/078-peach-open-center.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-apple-shaping",
+      "before": "",
+      "after": "assets/restored/植物_2/078-apple-shaping.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-pruning-diagrams",
+      "before": "",
+      "after": "assets/restored/植物_2/078-pruning-diagrams.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Full PDF page 165, printed 150, including the part of article 078 and its figures."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Full PDF page 166, printed 151, including the part of article 078 and its figures."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Full PDF page 167, printed 152, including the part of article 078 and its figures."
+    }
+  ],
+  "images": []
+}

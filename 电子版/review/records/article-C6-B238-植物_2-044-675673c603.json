@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B238-植物_2-044-675673c603",
+  "kind": "article_transcription",
+  "article_id": "植物_2:044",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "675673c60388e84f86063f26a87b2655b003685e4ce7bd6218438141080aaf91",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:23:46.569600+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 84; observed fragments: 植物_2:044. Printed 85; observed fragments: 植物_2:044, 植物_2:045.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "汪劲武",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p002",
+      "before": "怎么知道这种区别的呢？挖马铃薯的时候，你仔细地看看就明白了：马铃薯薯块是生在一种在地下横走的茎顶端。横走茎长到一定的时候，顶端就膨大起来，形成了薯块；因为样子变得粗厚了，往往容易骗过人的眼睛。不信的话，你拿一块马铃薯薯块仔细检查一下，就会发现它的表皮上有许多小孔，孔里有芽，孔边上有一道象眉毛般的痕迹，孔和这道痕迹很象眼睛，因此科学上称为芽眼。如果把各个芽眼用线条连起来，就会发现，芽眼在薯块上是按螺旋次序排列的。芽眼里的芽，可以抽出枝叶来。那眉毛般的痕迹又是叶子（鳞片形叶）留下的残痕。这些突出的特征，就是一般植物茎的特征。",
+      "after": "怎么知道这种区别的呢？挖马铃薯的时候，你仔细地看看就明白了：马铃薯薯块是生在一种在地下横走的茎的顶端的。横走茎长到一定的时候，顶端就膨大起来，形成了薯块；因为样子变得粗厚了，往往容易骗过人的眼睛。不信的话，你拿一块马铃薯薯块仔细检查一下，就会发现它的表皮上有许多小孔，孔里有芽，孔边上有一道象眉毛般的痕迹，孔和这道痕迹很象眼睛，因此科学上称为芽眼。如果把各个芽眼用线条连起来，就会发现，芽眼在薯块上是按螺旋次序排列的。芽眼里的芽，可以抽出枝叶来。那眉毛般的痕迹又是叶子（鳞片形叶）留下的残痕。这些突出的特征，就是一般植物茎的特征。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "我们再看一下甘薯，甘薯薯块虽也能长芽，但是芽的位置很乱，没有一定的排列顺序，又没有象马铃薯薯块那种叶子痕迹，这些都是根的特点。挖甘薯的时候你仔细看看，可以看出甘薯薯块是由主根上长出的侧根和不定根膨大而形成的，所以叫作块根。（汪劲式）",
+      "after": "我们再看一下甘薯，甘薯的薯块虽也能长芽，但是芽的位置很乱，没有一定的排列顺序，又没有象马铃薯薯块那种叶子的痕迹，这些都是根的特点。挖甘薯的时候你仔细看看，可以看出甘薯的薯块是由主根上长出的侧根和不定根膨大而形成的，所以叫作块根。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p084_0.jpg, assets/illus/植物_2/p084_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-potato-plant-and-tuber-eyes",
+      "before": "",
+      "after": "assets/restored/植物_2/044-potato-plant-and-tuber-eyes.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-sweet-potato-storage-roots",
+      "before": "",
+      "after": "assets/restored/植物_2/044-sweet-potato-storage-roots.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Full PDF page 99, printed 84, including the part of article 044 and its figures."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Full PDF page 100, printed 85, including the part of article 044 and its figures."
+    }
+  ],
+  "images": []
+}

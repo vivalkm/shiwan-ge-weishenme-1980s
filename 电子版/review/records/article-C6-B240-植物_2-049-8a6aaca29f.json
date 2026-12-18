@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B240-植物_2-049-8a6aaca29f",
+  "kind": "article_transcription",
+  "article_id": "植物_2:049",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "8a6aaca29fc51203b5b3a4ff7fa037a7525133ee4e84d7446ef933124bbdd619",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:24:20.050289+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    108,
+    109
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卞泳梅",
+      "after": "卞咏梅",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "95",
+      "after": "94",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p004",
+      "before": "当蚕豆死后，大部分根瘤菌被留在地里，它制造氮肥还可供以后播种的作物作养料，所以，在开发生荒地时，在贫瘠的地里先种上一两年豆类作物，对提高土地肥力大有好处。我们常看到在果园里夹种着豆类，在油菜地里间种着蚕豆，这些措施，既能达到果豆丰收，又能提高油菜的收成，还能充分利用土地，改造土地，真是一举数得。",
+      "after": "当蚕豆死后，大部分根瘤菌被留在地里，它制造的氮肥还可供以后播种的作物作养料，所以，在开发生荒地时，在贫瘠的地里先种上一两年豆类作物，对提高土地肥力大有好处。我们常看到在果园里夹种着豆类，在油菜地里间种着蚕豆，这些措施，既能达到果豆丰收，又能提高油菜的收成，还能充分利用土地，改造土地，真是一举数得。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p093_0.jpg, assets/illus/植物_2/p094_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-fava-planting-details",
+      "before": "",
+      "after": "assets/restored/植物_2/049-fava-planting-details.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fava-seedling",
+      "before": "",
+      "after": "assets/restored/植物_2/049-fava-seedling.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fava-field",
+      "before": "",
+      "after": "assets/restored/植物_2/049-fava-field.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Full PDF page 108, printed 93, including the part of article 049 and its figures."
+    },
+    {
+      "pdf_page": 109,
+      "view": "full_page",
+      "note": "Full PDF page 109, printed 94, including the part of article 049 and its figures."
+    }
+  ],
+  "images": []
+}

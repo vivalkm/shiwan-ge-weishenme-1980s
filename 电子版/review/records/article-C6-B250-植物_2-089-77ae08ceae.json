@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B250-植物_2-089-77ae08ceae",
+  "kind": "article_transcription",
+  "article_id": "植物_2:089",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "77ae08ceae5ea8ae4c355c7c2e6c38ba2bc2cfdea8b7054c074e3962db96071f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:28:38.100550+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    184,
+    185
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "庄恩及",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "每到秋冬，来自祖国各地的水果，汇集市场，真是丰富极啦！南方橘子、香蕉、柚子，北方苹果、梨、柿子，它们各具特色，香甜可口，逗人挑选。就拿橘子来说，看了也够叫人眼花缭乱。什么黄岩早橘、南丰蜜橘、四川锦橙、广东新会橙，还有蕉柑、雪柑、温州蜜柑⋯等。为什么都是橘子，却有的称橘，有的称橙，还有的称柑？它们究竟如何区分呢？",
+      "after": "每到秋冬，来自祖国各地的水果，汇集市场，真是丰富极啦！南方橘子、香蕉、柚子，北方苹果、梨、柿子……它们各具特色，香甜可口，逗人挑选。就拿橘子来说，看了也够叫人眼花缭乱。什么黄岩早橘、南丰蜜橘、四川锦橙、广东新会橙，还有蕉柑、雪柑、温州蜜柑……等。为什么都是橘子，却有的称橘，有的称橙，还有的称柑？它们究竟如何区分呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "橘子中有的皮很宽很松，极易剥去，有的皮较光，囊瓣包得也很紧，不好剥离，不易剥皮的橘子就是橙。橙又分酸甜两类，酸的称酸橙，不能吃多作砧木用；甜的称甜橙，风味优良，是橘中的上品，如脐橙、新会橙、锦橙等都属这一类。",
+      "after": "橘子中有的皮很宽很松，极易剥去，有的皮较光，囊瓣包得也很紧，不好剥离，不易剥皮的橘子就是橙。橙又分酸甜两类，酸的称酸橙，不能吃，多作砧木用；甜的称甜橙，风味优良，是橘中的上品，如脐橙、新会橙、锦橙等都属这一类。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p169_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-sweet-orange-cross-section",
+      "before": "",
+      "after": "assets/restored/植物_2/089-sweet-orange-cross-section.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-loose-skinned-mandarin",
+      "before": "",
+      "after": "assets/restored/植物_2/089-loose-skinned-mandarin.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Full PDF page 184, printed 169, including the part of article 089 and its figures."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Full PDF page 185, printed 170, including the part of article 089 and its figures."
+    }
+  ],
+  "images": []
+}

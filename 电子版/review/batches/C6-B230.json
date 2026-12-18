@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "C6-B230",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:010",
+    "植物_2:012",
+    "植物_2:009",
+    "植物_2:011"
+  ],
+  "pdf_pages": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "input_article_sha256": {
+    "植物_2:010": "9d5b6cceb921b1f6e3cf7bb80eb24994fb6f7e8941c099805004c08260cff5a1",
+    "植物_2:012": "b998d1633bbd14bc12e6f5b40f0ca64ab059989e1c0605747f93a4694edac932",
+    "植物_2:009": "c9640c5c835a4e6505c32938e844c35d98bcb2857866e26049f7307f4d61831e",
+    "植物_2:011": "e816caac7293b8f2a426a645f8f9a962a609e4160ee3a4ddeddcdea05b9cae22"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:21:11.483322+00:00",
+  "findings": [
+    "F032",
+    "F033"
+  ],
+  "unresolved": [
+    "植物_2:009: Historical quantitative radiation exposure methods are on editorial hold. Original source unchanged.",
+    "植物_2:011: Historical plant mutagen application is on editorial hold. Original source unchanged."
+  ],
+  "completed": [
+    "植物_2:010",
+    "植物_2:012"
+  ],
+  "remaining": [
+    "植物_2:009",
+    "植物_2:011"
+  ],
+  "sealed_articles": {
+    "植物_2:010": "article-C6-B230-植物_2-010-a76a261bc8",
+    "植物_2:012": "article-C6-B230-植物_2-012-485b56e0be"
+  },
+  "record_ids": [
+    "mapping-C6-B230",
+    "mapping-C6-B230-34-folio",
+    "mapping-C6-B230-36-folio",
+    "mapping-C6-B230-39-folio",
+    "article-C6-B230-植物_2-010-a76a261bc8",
+    "article-C6-B230-植物_2-012-485b56e0be"
+  ],
+  "reviewed_pdf_pages": [
+    34,
+    35,
+    36,
+    39,
+    40
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:010": "8a324a8b5adb0ceba89478cd81c4e851f84726290fb037b242c9ea72c5f633a6",
+    "植物_2:012": "92b681a1384f9dde69d2073363237ae509fe72aa21211bb0a5f4e078e61626f5",
+    "植物_2:009": "c9640c5c835a4e6505c32938e844c35d98bcb2857866e26049f7307f4d61831e",
+    "植物_2:011": "e816caac7293b8f2a426a645f8f9a962a609e4160ee3a4ddeddcdea05b9cae22"
+  },
+  "updated_at": "2026-12-18T00:21:17.820116+00:00",
+  "finished_at": "2026-12-18T00:21:17.820125+00:00",
+  "next_action": "Continue C6-B231 at Plant II 013 on PDF 41.",
+  "changed_files": [
+    "assets/restored/植物_2/010-post-selection-generations.png",
+    "assets/restored/植物_2/012-seed-flotation.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B230-34-folio-only.png",
+    "review/evidence/pilot/C6-B230-36-folio-only.png",
+    "review/evidence/pilot/C6-B230-39-folio-only.png",
+    "review/evidence/pilot/C6-B230-footers.png",
+    "review/findings/F032.json",
+    "review/findings/F033.json",
+    "review/history/coverage/植物_2-ad380af015c7ad0b353c3b5339ff93893f6db5cbac7a524b910318795459ae74.json",
+    "review/records/article-C6-B230-植物_2-010-a76a261bc8.json",
+    "review/records/article-C6-B230-植物_2-012-485b56e0be.json",
+    "review/records/mapping-C6-B230-34-folio.json",
+    "review/records/mapping-C6-B230-36-folio.json",
+    "review/records/mapping-C6-B230-39-folio.json",
+    "review/records/mapping-C6-B230.json",
+    "review/whole-pages/植物_2-0034.json",
+    "review/whole-pages/植物_2-0035.json",
+    "review/whole-pages/植物_2-0036.json",
+    "review/whole-pages/植物_2-0039.json",
+    "review/whole-pages/植物_2-0040.json",
+    "source/articles/植物_2/010.json",
+    "source/articles/植物_2/012.json",
+    "source/context/illus.json"
+  ]
+}

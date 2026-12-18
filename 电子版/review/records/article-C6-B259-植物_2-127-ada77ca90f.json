@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B259-植物_2-127-ada77ca90f",
+  "kind": "article_transcription",
+  "article_id": "植物_2:127",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ada77ca90f238b6c77918f96964ab6f2991f64181257f1ba5f06c89986a4cbcb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:32:04.642971+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 238; observed fragments: 植物_2:126, 植物_2:127. Printed 239; observed fragments: 植物_2:127. Printed 240; observed fragments: 植物_2:127, 植物_2:128.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    253,
+    254,
+    255
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "柳可久",
+      "after": "胡亚琴",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p003",
+      "before": "因为杂草繁殖力很强，种类也非常之多，已经知道杂草约有三万种，在地球上分布很广泛，到处都有。有些杂草一般都能产生大量的种子，而且有一年之间能繁殖二三代，数量是很惊人的。有些杂草根、根茎、鳞茎、块茎等等也是主要的繁殖器官，往往我们把地面的草除去了，不多久，地下的根茎上很快又长出了新草。我们连地下的根茎都挖掉除尽，来一个斩草除根吧，可是还有大量种子遗落在土地里，不久又会长出大量的杂草。你看，杂草繁殖力多么旺盛！",
+      "after": "因为杂草的繁殖力很强，种类也非常之多，已经知道的杂草约有三万种，在地球上分布很广泛，到处都有。有些杂草一般都能产生大量的种子，而且有的一年之间能繁殖二三代，数量是很惊人的。有些杂草的根、根茎、鳞茎、块茎等等也是主要的繁殖器官，往往我们把地面的草除去了，不多久，地下的根茎上很快又长出了新草。我们连地下的根茎都挖掉除尽，来一个斩草除根吧，可是还有大量的种子遗落在土地里，不久又会长出大量的杂草。你看，杂草的繁殖力多么旺盛！",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005",
+      "before": "杂草不但种子数量多，种子的生命力也特别强，而且传播的方式也多种多样，使得杂草无法除尽。有些杂草的种子在土中或水里能维持好几年的寿命，甚至有的几十年后还能发芽，例如，稗草种子在水田里可存活5～10年，马齿苋一一也叫猪草，它的种子在土里近百年还有发芽的能力。有很多杂草种子被鸟兽吃了，虽然通过鸟兽的消化系统随着粪便落到地上，但仍照样能发芽。很多杂草的种子都很小很轻，给风一晚，熟向四方，到处安家繁殖。有些种子有粘附的能力，能粘附在动物身上或人们的衣服上传播到别处去。",
+      "after": "杂草不但种子数量多，种子的生命力也特别强，而且传播的方式也多种多样，使得杂草无法除尽。有些杂草的种子在土中或水里能维持好几年的寿命，甚至有的几十年后还能发芽，例如，稗草种子在水田里可存活5～10年，马齿苋——也叫猪草，它的种子在土里近百年还有发芽的能力。有很多杂草的种子被鸟兽吃了，虽然通过鸟兽的消化系统随着粪便落到地上，但仍照样能发芽。很多杂草的种子都很小很轻，给风一吹，飘向四方，到处安家繁殖。有些种子有粘附的能力，能粘附在动物身上或人们的衣服上传播到别处去。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p006",
+      "before": "杂草有这样顽强生命力和惊人的繁殖力，所以，农田杂草尽管年年采取各种方式防治，但还是不能除尽，只能压低到一定的数量。所以，还要继续努力研究。",
+      "after": "杂草有这样顽强的生命力和惊人的繁殖力，所以，农田杂草尽管年年采取各种方式防治，但还是不能除尽，只能压低到一定的数量。所以，还要继续努力研究。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p238_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-weeds-and-windborne-seeds",
+      "before": "",
+      "after": "assets/restored/植物_2/127-weeds-and-windborne-seeds.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Full PDF page 253, printed 238, including the part of article 127 and its figures."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Full PDF page 254, printed 239, including the part of article 127 and its figures."
+    },
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Full PDF page 255, printed 240, including the part of article 127 and its figures."
+    }
+  ],
+  "images": []
+}

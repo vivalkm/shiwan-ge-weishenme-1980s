@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B240-植物_2-052-01190fdbf4",
+  "kind": "article_transcription",
+  "article_id": "植物_2:052",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "01190fdbf409b49c68b18d7884235067c6fbbba72621d56491166c222038545c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:24:24.685923+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    113,
+    114
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "贮藏中的粮食和种子，在一定时期内，是有生命的，象人一样，是会呼吸的。在呼吸活动进行时候，吸入空气中的氧，氧化分解粮粒内部的营养物质，产生二氧化碳、水和热能，积聚在粮粒的表面和粮粒的间隙中。由于粮粒本身的导热性能很差，热量很难传导到粮堆外面散发，慢慢地越积越多，到热量与水分达到微生物适宜繁殖阶段（一般是温度在摄氏20度以上，相对湿度达80%左右时），微生物就能开始活动，分解和吸收粮食的营养物质。这时候，粮食就会发生高温，以致变质霉烂。",
+      "after": "贮藏中的粮食和种子，在一定时期内，是有生命的，象人一样，是会呼吸的。在呼吸活动进行的时候，吸入空气中的氧，氧化分解粮粒内部的营养物质，产生二氧化碳、水和热能，积聚在粮粒的表面和粮粒的间隙中。由于粮粒本身的导热性能很差，热量很难传导到粮堆外面散发，慢慢地越积越多，到热量与水分达到微生物适宜繁殖阶段（一般是温度在摄氏20度以上，相对湿度达80%左右时），微生物就能开始活动，分解和吸收粮食的营养物质。这时候，粮食就会发生高温，以致变质霉烂。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "其次，粮食里的秕粒、破损粒、泥块皮壳等，含水量一般比完好粮粒高，附着的微生物也多，容易引起粮食的发霉变质。还有一些粮食的害虫，由于消化分解粮食和生理活动会增加粮粒间的水汽和热量，也是导致粮食发霉变质的一个因素。",
+      "after": "其次，粮食里的秕粒、破损粒、泥块、皮壳等，含水量一般比完好粮粒高，附着的微生物也多，容易引起粮食的发霉变质。还有一些粮食的害虫，由于消化分解粮食和生理活动会增加粮粒间的水汽和热量，也是导致粮食发霉变质的一个因素。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-grain-silos",
+      "before": "",
+      "after": "assets/restored/植物_2/052-grain-silos.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-grain-bins",
+      "before": "",
+      "after": "assets/restored/植物_2/052-grain-bins.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Full PDF page 113, printed 98, including the part of article 052 and its figures."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Full PDF page 114, printed 99, including the part of article 052 and its figures."
+    }
+  ],
+  "images": []
+}

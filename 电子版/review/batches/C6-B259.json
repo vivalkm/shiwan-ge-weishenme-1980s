@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B259",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:125",
+    "植物_2:127",
+    "植物_2:126",
+    "植物_2:128"
+  ],
+  "pdf_pages": [
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256
+  ],
+  "input_article_sha256": {
+    "植物_2:125": "2cccf191ea3a7cdf9437c3f6f6ce66faf515436e9667383d553531e09e79edd9",
+    "植物_2:127": "25b8848d0f8ec25fe4fe64c65a6ac8515f1db8de9e7ede6c04b20b96f93d5c98",
+    "植物_2:126": "0d570488ad5d6e1d2d81a2f181565ab472effcdfb12015da2e048bbb4b4bdc62",
+    "植物_2:128": "cd23fc6a57c42781e35b03623a3401264cf48cf24cbe5a034363d1ff49f41295"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:31:59.465455+00:00",
+  "findings": [
+    "F053",
+    "F054"
+  ],
+  "unresolved": [
+    "植物_2:126: Historical actionable hazardous herbicide use is on editorial hold; archive unchanged.",
+    "植物_2:128: Actionable collection and dissemination of an entomopathogenic agent is on editorial hold. Archive unchanged."
+  ],
+  "completed": [
+    "植物_2:125",
+    "植物_2:127"
+  ],
+  "remaining": [
+    "植物_2:126",
+    "植物_2:128"
+  ],
+  "sealed_articles": {
+    "植物_2:125": "article-C6-B259-植物_2-125-1dbed1f3b0",
+    "植物_2:127": "article-C6-B259-植物_2-127-ada77ca90f"
+  },
+  "record_ids": [
+    "mapping-C6-B259",
+    "mapping-C6-B259-253-folio",
+    "mapping-C6-B259-255-folio",
+    "article-C6-B259-植物_2-125-1dbed1f3b0",
+    "article-C6-B259-植物_2-127-ada77ca90f"
+  ],
+  "reviewed_pdf_pages": [
+    247,
+    248,
+    249,
+    253,
+    254,
+    255
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:125": "b33addfe479aee88a9dbb8881a8b019686fd105f8cc1aeb1d90d66b68d61bf72",
+    "植物_2:127": "1babdad0f8e2c0f376334a7ec04a7ff4f753a353871ccf35857a86f2666c65ce",
+    "植物_2:126": "0d570488ad5d6e1d2d81a2f181565ab472effcdfb12015da2e048bbb4b4bdc62",
+    "植物_2:128": "cd23fc6a57c42781e35b03623a3401264cf48cf24cbe5a034363d1ff49f41295"
+  },
+  "updated_at": "2026-12-18T00:32:06.969395+00:00",
+  "finished_at": "2026-12-18T00:32:06.969403+00:00",
+  "next_action": "Continue C6-B260 at Plant II 129 on PDF 257.",
+  "changed_files": [
+    "assets/restored/植物_2/125-hydroponic-tomato-plant.png",
+    "assets/restored/植物_2/127-weeds-and-windborne-seeds.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B259-253-folio-only.png",
+    "review/evidence/pilot/C6-B259-255-folio-only.png",
+    "review/evidence/pilot/C6-B259-footers.png",
+    "review/findings/F053.json",
+    "review/findings/F054.json",
+    "review/history/coverage/植物_2-a659ca699abdb0707d3d71b3b303f88a4e3ace0bc04163c80b919ae0c98f0841.json",
+    "review/records/article-C6-B259-植物_2-125-1dbed1f3b0.json",
+    "review/records/article-C6-B259-植物_2-127-ada77ca90f.json",
+    "review/records/mapping-C6-B259-253-folio.json",
+    "review/records/mapping-C6-B259-255-folio.json",
+    "review/records/mapping-C6-B259.json",
+    "review/whole-pages/植物_2-0248.json",
+    "review/whole-pages/植物_2-0249.json",
+    "review/whole-pages/植物_2-0253.json",
+    "review/whole-pages/植物_2-0254.json",
+    "review/whole-pages/植物_2-0255.json",
+    "source/articles/植物_2/125.json",
+    "source/articles/植物_2/127.json",
+    "source/context/illus.json"
+  ]
+}

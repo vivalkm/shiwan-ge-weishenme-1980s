@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "C6-B261",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:134",
+    "植物_2:135",
+    "植物_2:136",
+    "植物_2:133"
+  ],
+  "pdf_pages": [
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272
+  ],
+  "input_article_sha256": {
+    "植物_2:134": "6081243f054a4d1d31239acd6acd4859ea1534e75a7cf72e83127b4aa59c8fc9",
+    "植物_2:135": "57c27ca1bd7b32feaff435eb911819245d2c67069971ef46bef964a9db122732",
+    "植物_2:136": "2722e6bafbaf15bfb3703153cc725804f110e8e74a00170c97d2cf7dae0564a4",
+    "植物_2:133": "b0bd2a40c75c6b799ab67b083b49efe68d086198fe5cd7c15592561d9f8d4047"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:32:32.880535+00:00",
+  "findings": [
+    "F056"
+  ],
+  "unresolved": [
+    "植物_2:133: Historical poison-trap directions and diagrams are on editorial hold; existing archive unchanged."
+  ],
+  "completed": [
+    "植物_2:134",
+    "植物_2:135",
+    "植物_2:136"
+  ],
+  "remaining": [
+    "植物_2:133"
+  ],
+  "sealed_articles": {
+    "植物_2:134": "article-C6-B261-植物_2-134-4ba8f6c41f",
+    "植物_2:135": "article-C6-B261-植物_2-135-5a0211d5cc",
+    "植物_2:136": "article-C6-B261-植物_2-136-628aefb469"
+  },
+  "record_ids": [
+    "mapping-C6-B261",
+    "article-C6-B261-植物_2-134-4ba8f6c41f",
+    "article-C6-B261-植物_2-135-5a0211d5cc",
+    "article-C6-B261-植物_2-136-628aefb469"
+  ],
+  "reviewed_pdf_pages": [
+    267,
+    268,
+    269,
+    270,
+    271,
+    272
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:134": "144bde6c704b03ffbc8dea0e83f1ed4a78f55b6c75272d0ba5437d48ebdc6e81",
+    "植物_2:135": "6d345f04ef9813d8a395482cbe0277cb724314d188a7427fd59702959bd5367b",
+    "植物_2:136": "8d2c4a0d7a3e7904ceb9f189a6e20516efdf5e115db1c6dc47c957a9cdf6cdf5",
+    "植物_2:133": "b0bd2a40c75c6b799ab67b083b49efe68d086198fe5cd7c15592561d9f8d4047"
+  },
+  "updated_at": "2026-12-18T00:32:43.627414+00:00",
+  "finished_at": "2026-12-18T00:32:43.627425+00:00",
+  "next_action": "Continue C6-B262 at Plant II 137 on PDF 272.",
+  "changed_files": [
+    "assets/restored/植物_2/135-forest-evapotranspiration.png",
+    "assets/restored/植物_2/135-forest-rainfall-infiltration.png",
+    "assets/restored/植物_2/136-open-grown-tree-with-wide-canopy.png",
+    "assets/restored/植物_2/136-straight-pine-trunks-in-dense-stand.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B261-footers.png",
+    "review/findings/F056.json",
+    "review/records/article-C6-B261-植物_2-134-4ba8f6c41f.json",
+    "review/records/article-C6-B261-植物_2-135-5a0211d5cc.json",
+    "review/records/article-C6-B261-植物_2-136-628aefb469.json",
+    "review/records/mapping-C6-B261.json",
+    "review/whole-pages/植物_2-0267.json",
+    "review/whole-pages/植物_2-0268.json",
+    "review/whole-pages/植物_2-0269.json",
+    "review/whole-pages/植物_2-0270.json",
+    "review/whole-pages/植物_2-0271.json",
+    "review/whole-pages/植物_2-0272.json",
+    "source/articles/植物_2/134.json",
+    "source/articles/植物_2/135.json",
+    "source/articles/植物_2/136.json",
+    "source/context/illus.json"
+  ]
+}

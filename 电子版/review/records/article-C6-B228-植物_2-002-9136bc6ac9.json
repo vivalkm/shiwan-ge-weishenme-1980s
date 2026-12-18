@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B228-植物_2-002-9136bc6ac9",
+  "kind": "article_transcription",
+  "article_id": "植物_2:002",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "9136bc6ac9f84a46a5bdc682ee37213ee80edabf5c387e26e02953a4b76bb692",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:20:30.836076+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 3; observed fragments: 植物_2:002. Printed 4; observed fragments: 植物_2:002.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "5",
+      "after": "4",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "首先，密度增加以后，除了通风成问题外，许多枝叶挤在一起，彼此遮荫而受不到足够太阳光的叶子也增多了，尤其是下面的枝叶，几乎没有光照的机会，这样，就会有一部分有机物质花费在下层无用的叶子和枝条上，造成浪费。其次植物有一个特性，在密集遮光的时候，得不到充分的光照，体型变得瘦长、细弱，当有大风、大雨时就容易倒伏。",
+      "after": "首先，密度增加以后，除了通风成问题外，许多枝叶挤在一起，彼此遮荫而受不到足够太阳光的叶子也增多了，尤其是下面的枝叶，几乎没有光照的机会，这样，就会有一部分有机物质花费在下层无用的叶子和枝条上，造成浪费。其次，植物有一个特性，在密集遮光的时候，得不到充分的光照，体型变得瘦长、细弱，当有大风、大雨时就容易倒伏。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p003_0.jpg, assets/illus/植物_2/p003_1.jpg, assets/illus/植物_2/p004_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-planting-density-extremes",
+      "before": "",
+      "after": "assets/restored/植物_2/002-planting-density-extremes.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-balanced-planting-density",
+      "before": "",
+      "after": "assets/restored/植物_2/002-balanced-planting-density.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Full PDF page 18, printed 3, including the part of article 002 and its figures."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Full PDF page 19, printed 4, including the part of article 002 and its figures."
+    }
+  ],
+  "images": []
+}

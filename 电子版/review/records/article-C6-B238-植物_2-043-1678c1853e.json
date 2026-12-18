@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B238-植物_2-043-1678c1853e",
+  "kind": "article_transcription",
+  "article_id": "植物_2:043",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "1678c1853ec2d1b391829219d16dc59e4aac9000bd09598e1c706c8c652b9c32",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:23:44.315486+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 82; observed fragments: 植物_2:new:sweet-potato-sweetening, 植物_2:043. Printed 83; observed fragments: 植物_2:043.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "84",
+      "after": "83",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "前一种僵甘薯，是一种病菌在作怪。名字叫黑斑病，也有叫黑疤病，是从前由国外传入的。薯块受害后，初为黑色小斑，逐渐发展成圆形或不规则的大黑斑，蒸煮不烂，并有特殊的苦味，不能食用，牲畜吃了会中毒。严重时使整只甘薯全部烂掉。",
+      "after": "前一种僵甘薯，是一种病菌在作怪。名字叫黑斑病，也有叫黑疤病，是从前由国外传入的。薯块受害后，初为黑色的小斑，逐渐发展成圆形或不规则的大黑斑，蒸煮不烂，并有特殊的苦味，不能食用，牲畜吃了会中毒。严重时使整只甘薯全部烂掉。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "后一种僵甘薯，是由于受渍害或水浸后造成，也叫硬甘薯，或“硬心”。甘薯块根浸了水以后，为了不让水侵入，薯块组织中的不溶性原果胶质增加，细胞膜会加厚。一旦不浸水以后，这种不溶性果胶质并不因之减少，而且增厚的细胞膜也不变薄，终于成为一层挡水的“墙”，即使蒸煮，也产生拒水的现象，结果成了僵甘薯。",
+      "after": "后一种僵甘薯，是由于受渍害或水浸后造成的，也叫硬甘薯，或“硬心”。甘薯块根浸了水以后，为了不让水侵入，薯块组织中的不溶性原果胶质增加，细胞膜会加厚。一旦不浸水以后，这种不溶性果胶质并不因之减少，而且增厚的细胞膜也不变薄，终于成为一层挡水的“墙”，即使蒸煮，也产生拒水的现象，结果成了僵甘薯。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p082_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-black-spotted-sweet-potato-roots",
+      "before": "",
+      "after": "assets/restored/植物_2/043-black-spotted-sweet-potato-roots.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Full PDF page 97, printed 82, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Full PDF page 98, printed 83, including the part of article 043 and its figures."
+    }
+  ],
+  "images": []
+}

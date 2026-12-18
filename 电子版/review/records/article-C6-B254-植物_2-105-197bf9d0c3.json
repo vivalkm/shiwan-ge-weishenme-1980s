@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B254-植物_2-105-197bf9d0c3",
+  "kind": "article_transcription",
+  "article_id": "植物_2:105",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "197bf9d0c38a01f38f5ab7698c28e64527c5e328f24447c712038647db35b1a4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:29:53.118666+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "叶永烈",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "严冬降临大地，怕冷的燕子早就飞到南方去，兔子把身上毛长厚，蛇钻到地里躲起来，人穿上了绒衣、棉衣。",
+      "after": "严冬降临大地，怕冷的燕子早就飞到南方去，兔子把身上的毛长厚，蛇钻到地里躲起来，人穿上了绒衣、棉衣。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "原来，水里一旦溶解了一些别的东西后，就不太容易冻结成冰了。要证明这事儿并不难：严寒冬天，你在一个盘子里装了水，在另一个盘子里装些糖水，放到院子里去。没一会儿你可以看到那个没放糖的盘子里出现冰块了，而有糖的盘子照样还是一盘清水，不会结冰。",
+      "after": "原来，水里一旦溶解了一些别的东西后，就不太容易冻结成冰了。要证明这事儿并不难：严寒的冬天，你在一个盘子里装了水，在另一个盘子里装些糖水，放到院子里去。没一会儿，你可以看到那个没放糖的盘子里出现冰块了，而有糖的盘子照样还是一盘清水，不会结冰。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "所以，当淀粉变成葡萄糖，溶解在水中后，水就不易冻结。这样，青菜、萝卜的细胞就不致冻坏，而可以安度严",
+      "after": "所以，当淀粉变成葡萄糖，溶解在水中后，水就不易冻结。这样，青菜、萝卜的细胞就不致冻坏，而可以安度严冬。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p199_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-vegetables-in-winter",
+      "before": "",
+      "after": "assets/restored/植物_2/105-vegetables-in-winter.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-sugar-water-and-clear-water",
+      "before": "",
+      "after": "assets/restored/植物_2/105-sugar-water-and-clear-water.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Full PDF page 214, printed 199, including the part of article 105 and its figures."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Full PDF page 215, printed 200, including the part of article 105 and its figures."
+    }
+  ],
+  "images": []
+}

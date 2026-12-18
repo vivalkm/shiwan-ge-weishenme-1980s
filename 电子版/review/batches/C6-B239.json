@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "C6-B239",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:045",
+    "植物_2:046",
+    "植物_2:048",
+    "植物_2:047"
+  ],
+  "pdf_pages": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "input_article_sha256": {
+    "植物_2:045": "743b7fe22952cd4f56ebad8e4fc06a1214a9068a42adced89d66c843ccf80818",
+    "植物_2:046": "7773eb1d2fef5df694d3d9daef7c125bb16a3a31c0926d3ba805bca15b14704f",
+    "植物_2:048": "29567def7e877015bc7760aff8650bea25122ca587ada09c5ff4c3da1a72f6fa",
+    "植物_2:047": "7d3ff15ad89f08f2c9ec0ec0725fefd0988dfa960ff491b4076ee1eaf9babe5c"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:23:57.795928+00:00",
+  "findings": [
+    "F036"
+  ],
+  "unresolved": [
+    "植物_2:047: Unsafe historical food-safety claims and treatment directions are on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:045",
+    "植物_2:046",
+    "植物_2:048"
+  ],
+  "remaining": [
+    "植物_2:047"
+  ],
+  "sealed_articles": {
+    "植物_2:045": "article-C6-B239-植物_2-045-6b00c78a44",
+    "植物_2:046": "article-C6-B239-植物_2-046-2027ecf9d8",
+    "植物_2:048": "article-C6-B239-植物_2-048-1e626b9ebb"
+  },
+  "record_ids": [
+    "mapping-C6-B239",
+    "mapping-C6-B239-104-folio",
+    "mapping-C6-B239-105-folio",
+    "article-C6-B239-植物_2-045-6b00c78a44",
+    "article-C6-B239-植物_2-046-2027ecf9d8",
+    "article-C6-B239-植物_2-048-1e626b9ebb"
+  ],
+  "reviewed_pdf_pages": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:045": "80c74e27f7c9d37f11c6c70022d0128db700dad57788a3dee075cb53d9c8f568",
+    "植物_2:046": "24a3c8b0febd5fcd93c3666c126e70888ba78f7db3d3d1b15aa09ee425872265",
+    "植物_2:048": "908c7eee0b16889dc124b56dadc30e9900c56f5a9647c578c326fbb46b4d80ca",
+    "植物_2:047": "7d3ff15ad89f08f2c9ec0ec0725fefd0988dfa960ff491b4076ee1eaf9babe5c"
+  },
+  "updated_at": "2026-12-18T00:24:07.777663+00:00",
+  "finished_at": "2026-12-18T00:24:07.777675+00:00",
+  "next_action": "Continue C6-B240 at Plant II 049 on PDF 108.",
+  "changed_files": [
+    "assets/restored/植物_2/045-potato-and-sweet-potato-storage-temperatures.png",
+    "assets/restored/植物_2/046-cut-potato-tubers-and-sprout.png",
+    "assets/restored/植物_2/046-potato-seed-degeneration-over-four-years.png",
+    "assets/restored/植物_2/048-legume-root-nodules.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B239-104-folio-only.png",
+    "review/evidence/pilot/C6-B239-105-folio-only.png",
+    "review/evidence/pilot/C6-B239-footers.png",
+    "review/findings/F036.json",
+    "review/history/coverage/植物_2-a0e06a335149926c87727dd458cd1636996d5944aef6acc113d4defdf528074d.json",
+    "review/records/article-C6-B239-植物_2-045-6b00c78a44.json",
+    "review/records/article-C6-B239-植物_2-046-2027ecf9d8.json",
+    "review/records/article-C6-B239-植物_2-048-1e626b9ebb.json",
+    "review/records/mapping-C6-B239-104-folio.json",
+    "review/records/mapping-C6-B239-105-folio.json",
+    "review/records/mapping-C6-B239.json",
+    "review/whole-pages/植物_2-0101.json",
+    "review/whole-pages/植物_2-0102.json",
+    "review/whole-pages/植物_2-0103.json",
+    "review/whole-pages/植物_2-0104.json",
+    "review/whole-pages/植物_2-0105.json",
+    "review/whole-pages/植物_2-0106.json",
+    "review/whole-pages/植物_2-0107.json",
+    "source/articles/植物_2/045.json",
+    "source/articles/植物_2/046.json",
+    "source/articles/植物_2/048.json",
+    "source/context/illus.json"
+  ]
+}

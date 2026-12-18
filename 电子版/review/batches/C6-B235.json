@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "C6-B235",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:029",
+    "植物_2:031",
+    "植物_2:032",
+    "植物_2:030"
+  ],
+  "pdf_pages": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "input_article_sha256": {
+    "植物_2:029": "4a8f5453127b443e8ef20513917674408144d79ddfdafd7fc5a46c7f246286c2",
+    "植物_2:031": "9901987f58188ac3d9fd8c01ee7a08ad431d798fb65ffa5ef694f9a9fffbacbc",
+    "植物_2:032": "60b2a67f4a591a74d4a8e42f9a6019136c00cb0a18d1c62a68fc0a3f263fe920",
+    "植物_2:030": "6a032f7537f2a5e48edba2386c65374e49d65c540d5d8fe5bd172a1c117595a2"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:22:42.488327+00:00",
+  "findings": [
+    "F034"
+  ],
+  "unresolved": [
+    "植物_2:030: Historical use of concentrated acid for seed processing is on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:029",
+    "植物_2:031",
+    "植物_2:032"
+  ],
+  "remaining": [
+    "植物_2:030"
+  ],
+  "sealed_articles": {
+    "植物_2:029": "article-C6-B235-植物_2-029-6a9e0e572c",
+    "植物_2:031": "article-C6-B235-植物_2-031-a9406a9b88",
+    "植物_2:032": "article-C6-B235-植物_2-032-63cd66d4ec"
+  },
+  "record_ids": [
+    "mapping-C6-B235",
+    "mapping-C6-B235-73-folio",
+    "mapping-C6-B235-75-folio",
+    "article-C6-B235-植物_2-029-6a9e0e572c",
+    "article-C6-B235-植物_2-031-a9406a9b88",
+    "article-C6-B235-植物_2-032-63cd66d4ec"
+  ],
+  "reviewed_pdf_pages": [
+    71,
+    72,
+    73,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:029": "8f901569c5f6ed3847fd289f3b11b5806dd55ba6fd93e95a6886f9ad38e3f21a",
+    "植物_2:031": "40054e8b7b9635189cddfb42b3d3746dc633e77caf171bbfad62b9aa397345dc",
+    "植物_2:032": "fe228bb232028668ff74a67b5be66c36e9f9a14fa1cfc3d99c285e0c28ec0f2b",
+    "植物_2:030": "6a032f7537f2a5e48edba2386c65374e49d65c540d5d8fe5bd172a1c117595a2"
+  },
+  "updated_at": "2026-12-18T00:22:51.676289+00:00",
+  "finished_at": "2026-12-18T00:22:51.676299+00:00",
+  "next_action": "Continue C6-B236 at Plant II 033 on PDF 79.",
+  "changed_files": [
+    "assets/restored/植物_2/029-cotton-narrow-row.png",
+    "assets/restored/植物_2/029-cotton-wide-row.png",
+    "assets/restored/植物_2/031-cotton-seedling-greenhouse.png",
+    "assets/restored/植物_2/032-cotton-canopy.png",
+    "assets/restored/植物_2/032-cotton-fruit-branch.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B235-73-folio-only.png",
+    "review/evidence/pilot/C6-B235-75-folio-only.png",
+    "review/evidence/pilot/C6-B235-footers.png",
+    "review/findings/F034.json",
+    "review/records/article-C6-B235-植物_2-029-6a9e0e572c.json",
+    "review/records/article-C6-B235-植物_2-031-a9406a9b88.json",
+    "review/records/article-C6-B235-植物_2-032-63cd66d4ec.json",
+    "review/records/mapping-C6-B235-73-folio.json",
+    "review/records/mapping-C6-B235-75-folio.json",
+    "review/records/mapping-C6-B235.json",
+    "review/whole-pages/植物_2-0072.json",
+    "review/whole-pages/植物_2-0073.json",
+    "review/whole-pages/植物_2-0075.json",
+    "review/whole-pages/植物_2-0076.json",
+    "review/whole-pages/植物_2-0077.json",
+    "review/whole-pages/植物_2-0078.json",
+    "review/whole-pages/植物_2-0079.json",
+    "source/articles/植物_2/029.json",
+    "source/articles/植物_2/031.json",
+    "source/articles/植物_2/032.json",
+    "source/context/illus.json"
+  ]
+}

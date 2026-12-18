@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B231-植物_2-013-9dd86c4189",
+  "kind": "article_transcription",
+  "article_id": "植物_2:013",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "9dd86c418930c578e308fadb8d4e033b7d1e2247e7243ec76381d5a02cf451c4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:21:27.773398+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "崔寿柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "要是温度不够，把稻种播下地也不发芽。就是能发芽也很缓慢。如果发芽时间拖得长了，就会有不少害处：一方面种子里藏着的营养物质渐渐地消耗掉，种芽变得弱小；一方面种子很长时间在露天日晒夜露，免不了风吹雨打，扰乱漂走；还有天上飞的鸟呀、地上走的鼠呀来侵害，把谷种当点心吃。因此，不经过孵芽就播种，要想达到出苗齐快、不受损失、长成壮苗、不误农时是很难办到的。",
+      "after": "要是温度不够，把稻种播下地也不发芽。就是能发芽，也很缓慢。如果发芽时间拖得长了，就会有不少害处：一方面种子里藏着的营养物质渐渐地消耗掉，种芽变得弱小；一方面种子很长时间在露天日晒夜露，免不了风吹雨打，扰乱漂走；还有天上飞的鸟呀、地上走的鼠呀来侵害，把谷种当点心吃。因此，不经过孵芽就播种，要想达到出苗齐快、不受损失、长成壮苗、不误农时是很难办到的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "孵芽就是给它适当的温度、水分和空气，并且日夜当心看护，因此发芽齐快，而且粗壮，不会受到自然界各种灾害。孵了芽的稻种趁晴天播种，幼根和幼芽刚刚生长发旺，下地后就很快扎根和抽叶。等到扎牢根、抽出叶，就不怕风雨吹打刮走。种早稻或是寒冷地方种水稻，因为气温低，天气不好，长苗很慢，种子下地后极容易受到烂秧、倒秧等损失，所以都孵芽后播种。中稻也都催芽。",
+      "after": "孵芽就是给它适当的温度、水分和空气，并且日夜当心看护，因此发芽齐快，而且粗壮，不会受到自然界的各种灾害。孵了芽的稻种趁晴天播种，幼根和幼芽刚刚生长发旺，下地后就很快扎根和抽叶。等到扎牢根、抽出叶就不怕风雨吹打刮走。种早稻或是寒冷地方种水稻，因为气温低，天气不好，长苗很慢，种子下地后极容易受到烂秧、倒秧等损失，所以都孵芽后播种。中稻也都催芽。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p026_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-rice-seed-pregermination",
+      "before": "",
+      "after": "assets/restored/植物_2/013-rice-seed-pregermination.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Full PDF page 41, printed 26, including the part of article 013 and its figures."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Full PDF page 42, printed 27, including the part of article 013 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B260",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:129",
+    "植物_2:130",
+    "植物_2:131",
+    "植物_2:132"
+  ],
+  "pdf_pages": [
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265
+  ],
+  "input_article_sha256": {
+    "植物_2:129": "dda4dc0e18e752eee14b8a57de6441f716ed7d4e557daa0228415f5c703467a2",
+    "植物_2:130": "44ad520d08fc5fe628c59877571c1b958f7bfa7008ca17c78c1e1e971963b026",
+    "植物_2:131": "fdd84788c6365e71274cea154fc19decccf9e498ed4f2b239cd096b9e418108d",
+    "植物_2:132": "12fec29b81dfd6fced7a2c57d497db293d0184d8359fbc500786bce39e52a904"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:32:14.731702+00:00",
+  "findings": [
+    "F055"
+  ],
+  "unresolved": [
+    "植物_2:132: Historical hazardous insecticide application quantities are on editorial hold. Original archive unchanged."
+  ],
+  "completed": [
+    "植物_2:129",
+    "植物_2:130",
+    "植物_2:131"
+  ],
+  "remaining": [
+    "植物_2:132"
+  ],
+  "sealed_articles": {
+    "植物_2:129": "article-C6-B260-植物_2-129-5fa70e8444",
+    "植物_2:130": "article-C6-B260-植物_2-130-ff0be567c4",
+    "植物_2:131": "article-C6-B260-植物_2-131-a5ef663c2b"
+  },
+  "record_ids": [
+    "mapping-C6-B260",
+    "article-C6-B260-植物_2-129-5fa70e8444",
+    "article-C6-B260-植物_2-130-ff0be567c4",
+    "article-C6-B260-植物_2-131-a5ef663c2b"
+  ],
+  "reviewed_pdf_pages": [
+    257,
+    258,
+    259,
+    260,
+    261,
+    262
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:129": "4acaf66a7c8356fa7b94570f004e1005e9f04d8e28f3d6480bf4bee969d4afa1",
+    "植物_2:130": "616e0b7c7e76e9654d822989e579fb77bd77e68331e964bdc251c8dcd029f4d0",
+    "植物_2:131": "a0bd32d194882359e74fc7bf3eb212fe20405193291b1371ba3f64acd9d90c92",
+    "植物_2:132": "12fec29b81dfd6fced7a2c57d497db293d0184d8359fbc500786bce39e52a904"
+  },
+  "updated_at": "2026-12-18T00:32:25.201054+00:00",
+  "finished_at": "2026-12-18T00:32:25.201064+00:00",
+  "next_action": "Continue C6-B261 at Plant II 133 on PDF 265.",
+  "changed_files": [
+    "assets/restored/植物_2/129-predator-and-parasitoid.png",
+    "assets/restored/植物_2/131-mustard-oil-cartoon.png",
+    "assets/restored/植物_2/131-orchard-bait-cartoon.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B260-footers.png",
+    "review/findings/F055.json",
+    "review/history/coverage/植物_2-ca42ee9b750e5b3b5d4e54c9a979ff3e8d0e5ee0af412b3a2755e39f311a0e84.json",
+    "review/records/article-C6-B260-植物_2-129-5fa70e8444.json",
+    "review/records/article-C6-B260-植物_2-130-ff0be567c4.json",
+    "review/records/article-C6-B260-植物_2-131-a5ef663c2b.json",
+    "review/records/mapping-C6-B260.json",
+    "review/whole-pages/植物_2-0257.json",
+    "review/whole-pages/植物_2-0258.json",
+    "review/whole-pages/植物_2-0259.json",
+    "review/whole-pages/植物_2-0260.json",
+    "review/whole-pages/植物_2-0261.json",
+    "review/whole-pages/植物_2-0262.json",
+    "source/articles/植物_2/129.json",
+    "source/articles/植物_2/130.json",
+    "source/articles/植物_2/131.json",
+    "source/context/illus.json"
+  ]
+}

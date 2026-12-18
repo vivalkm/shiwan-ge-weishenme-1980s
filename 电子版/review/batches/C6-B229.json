@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "C6-B229",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:005",
+    "植物_2:006",
+    "植物_2:007",
+    "植物_2:008"
+  ],
+  "pdf_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "input_article_sha256": {
+    "植物_2:005": "166ad8427391932bcd5108bf11744c70692460c86ed05bb19d5123b71bd6109c",
+    "植物_2:006": "c0f697bb1c44dbaf73e80de71d1103d7606114e73698fd927ecfc2ceceb87bb6",
+    "植物_2:007": "c15c8cf3f70686a3bf3bc41c81efa11f46095b4489e09cb5713bcf20bff34346",
+    "植物_2:008": "926e2ff30842c712b9f25a78140a9464f60168542e56372846701975e80d041e"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:20:47.218057+00:00",
+  "findings": [
+    "F031"
+  ],
+  "unresolved": [
+    "植物_2:008: Historical use of hazardous agricultural compounds and a radioactive tracer is on editorial hold. Archived original unchanged."
+  ],
+  "completed": [
+    "植物_2:005",
+    "植物_2:006",
+    "植物_2:007"
+  ],
+  "remaining": [
+    "植物_2:008"
+  ],
+  "sealed_articles": {
+    "植物_2:005": "article-C6-B229-植物_2-005-d42dd7e9b7",
+    "植物_2:006": "article-C6-B229-植物_2-006-0607395fe9",
+    "植物_2:007": "article-C6-B229-植物_2-007-c1d6c74c05"
+  },
+  "record_ids": [
+    "mapping-C6-B229",
+    "mapping-C6-B229-30-folio",
+    "article-C6-B229-植物_2-005-d42dd7e9b7",
+    "article-C6-B229-植物_2-006-0607395fe9",
+    "article-C6-B229-植物_2-007-c1d6c74c05"
+  ],
+  "reviewed_pdf_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:005": "d449b95ec24578d7a72c7af21bc2deb9f85e11b529121c98432a1d01c7a59346",
+    "植物_2:006": "34afac289960f1b403aeb9beb5bd8b9e08e061f46ca08e32c17132af0e138c3c",
+    "植物_2:007": "0abe49416de68ad09164591ed3e3d9ca78db12aaaae9be4b85c1086050d0cac5",
+    "植物_2:008": "926e2ff30842c712b9f25a78140a9464f60168542e56372846701975e80d041e"
+  },
+  "updated_at": "2026-12-18T00:20:56.426662+00:00",
+  "finished_at": "2026-12-18T00:20:56.426674+00:00",
+  "next_action": "Continue C6-B230 at Plant II 009 on PDF 32.",
+  "changed_files": [
+    "assets/restored/植物_2/005-magnetic-field-and-water-flow.png",
+    "assets/restored/植物_2/005-wheat-seed-germination-two-dishes.png",
+    "assets/restored/植物_2/007-horse-donkey-and-mule.png",
+    "assets/restored/植物_2/007-hybrid-sorghum.png",
+    "assets/restored/植物_2/007-upland-and-sea-island-cotton-hybrid.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B229-30-folio-only.png",
+    "review/evidence/pilot/C6-B229-footers.png",
+    "review/findings/F031.json",
+    "review/history/coverage/植物_2-1bfce1fa7c10da54696b3556c8e68f5e441e22ca904fcee26d8948d9d9ab9429.json",
+    "review/records/article-C6-B229-植物_2-005-d42dd7e9b7.json",
+    "review/records/article-C6-B229-植物_2-006-0607395fe9.json",
+    "review/records/article-C6-B229-植物_2-007-c1d6c74c05.json",
+    "review/records/mapping-C6-B229-30-folio.json",
+    "review/records/mapping-C6-B229.json",
+    "review/whole-pages/植物_2-0024.json",
+    "review/whole-pages/植物_2-0025.json",
+    "review/whole-pages/植物_2-0026.json",
+    "review/whole-pages/植物_2-0027.json",
+    "review/whole-pages/植物_2-0028.json",
+    "review/whole-pages/植物_2-0029.json",
+    "review/whole-pages/植物_2-0030.json",
+    "source/articles/植物_2/005.json",
+    "source/articles/植物_2/006.json",
+    "source/articles/植物_2/007.json",
+    "source/context/illus.json"
+  ]
+}

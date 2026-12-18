@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B251-植物_2-094-09a0463df1",
+  "kind": "article_transcription",
+  "article_id": "植物_2:094",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "09a0463df19dabcac0afa2f0889b1bfd42f2671227b681d9d13d356c1e65acd8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:28:55.713156+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    193,
+    194
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "李世诚",
+      "after": "谢云桂",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p004",
+      "before": "分，是由叶子通过光合作用制造的碳水化合物，贮藏在果实里的。光照充足，贮藏的碳水化合物就多。",
+      "after": "瓜果里的糖分，是由叶子通过光合作用制造的碳水化合物，贮藏在果实里的。光照充足，贮藏的碳水化合物就多。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "如果在果实的成熟时期多阴雨天气，植物照到太阳光的时间相应减少了；光照时间不足，果实里贮存的碳水化合物一—糖就少了，甜味当然就不够。",
+      "after": "如果在果实的成熟时期多阴雨天气，植物照到太阳光的时间相应减少了；光照时间不足，果实里贮存的碳水化合物——糖就少了，甜味当然就不够。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-melon-rain-and-water",
+      "before": "",
+      "after": "assets/restored/植物_2/094-melon-rain-and-water.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-melon-light-and-sugar",
+      "before": "",
+      "after": "assets/restored/植物_2/094-melon-light-and-sugar.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Full PDF page 193, printed 178, including the part of article 094 and its figures."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Full PDF page 194, printed 179, including the part of article 094 and its figures."
+    }
+  ],
+  "images": []
+}

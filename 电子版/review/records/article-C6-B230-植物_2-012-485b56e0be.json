@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B230-植物_2-012-485b56e0be",
+  "kind": "article_transcription",
+  "article_id": "植物_2:012",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "485b56e0be7c6fbd22a9af77513ee92b0fed2e6e7726cf0b1b5ac30acc106420",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:21:15.576420+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "26",
+      "after": "25",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p008",
+      "before": "至于油料作物种子，是不能用盐水和泥水来选种的，因为油比水轻，所以用这个方法是选不出好种来。",
+      "after": "至于油料作物的种子，是不能用盐水和泥水来选种的，因为油比水轻，所以用这个方法是选不出好种来。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p024_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-seed-flotation",
+      "before": "",
+      "after": "assets/restored/植物_2/012-seed-flotation.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Full PDF page 39, printed 24, including the part of article 012 and its figures."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Full PDF page 40, printed 25, including the part of article 012 and its figures."
+    }
+  ],
+  "images": []
+}

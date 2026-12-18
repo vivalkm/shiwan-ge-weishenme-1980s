@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B257-植物_2-120-a41a3b08b1",
+  "kind": "article_transcription",
+  "article_id": "植物_2:120",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a41a3b08b15ebf514dff897357187664e9d696db5853e42f3b6fa90f310f5ab4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:31:32.931048+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "唐锡华",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "如果你种过南瓜的话，有时会碰到这样的情况：虽则表面上看看长得还不错，可是到了开花的时候，瓜蔓上却只开雄花，没有一朵雌花。你可能怀疑，难道种的是“雄南瓜”是不会开雌花吗？不是的，因为根本没有什么“雄南瓜”。南瓜蔓上只开雄花不开雌花，主要是由于种植管理不好等各种原因造成的。",
+      "after": "如果你种过南瓜的话，有时会碰到这样的情况：虽则表面上看看长得还不错，可是到了开花的时候，瓜蔓上却只开雄花，没有一朵雌花。你可能怀疑，难道种的是“雄南瓜”，是不会开雌花吗？不是的，因为根本没有什么“雄南瓜”。南瓜蔓上只开雄花不开雌花，主要是由于种植管理不好等各种原因造成的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "南瓜雌花和雄花对生活条件的需要，对外界环境条件反应不完全一样，雄花需要的日照长度比较长一些，温度也略为低一些。所以，我们可以看到在初夏开始开的花朵一般都是雄花。",
+      "after": "南瓜的雌花和雄花对生活条件的需要，对外界环境条件的反应不完全一样，雄花需要的日照长度比较长一些，温度也略为低一些。所以，我们可以看到在初夏开始开的花朵一般都是雄花。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "如果我们种植得比较晚，到开花期前苗龄还较短，一般也都只开雄花。",
+      "after": "如果我们种植得比较晚，到开花期的苗龄还较短，一般也都只开雄花。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "另外，同肥料也有很大关系，如果土壤中氮肥少、钾肥多了以后，常常只开雄花。在施肥不足、土壤瘦瘠的田里也往往只开雄花。",
+      "after": "另外，同肥料也有很大关系，如果土壤中氮肥少、钾肥多了以后，常常只开雄花。在施肥不足、土壤瘦瘠的田里，也往往只开雄花。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p223_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-pumpkin-female-and-male-flowers",
+      "before": "",
+      "after": "assets/restored/植物_2/120-pumpkin-female-and-male-flowers.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-pumpkin-vine",
+      "before": "",
+      "after": "assets/restored/植物_2/120-pumpkin-vine.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Full PDF page 238, printed 223, including the part of article 120 and its figures."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Full PDF page 239, printed 224, including the part of article 120 and its figures."
+    }
+  ],
+  "images": []
+}

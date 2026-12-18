@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B260-植物_2-131-a5ef663c2b",
+  "kind": "article_transcription",
+  "article_id": "植物_2:131",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a5ef663c2be0068a94a57d0daa34f1447d717c1f4e43488bfe9e68d69e659c13",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:32:23.020339+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    261,
+    262
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "248",
+      "after": "247",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "昆虫所以能辨别气味，就是因为它们有灵敏的嗅觉器官。它们的嗅觉器官不是鼻子，而是嗅觉孔和嗅觉毛，多数长在触角和下颚须上。昆虫凭着这种嗅觉器官，不仅能敏感地闻到不同的气味，而且都有趋向它们自己最喜爱的气味的习性。蝗虫专吃禾本科庄稼，瓢虫喜吃茄科植物，桃蟠（chin）象和象鼻虫喜欢吸食桃汁。好多种蛾子夜间都按照自己喜欢的气味去找寻食物。昆虫这种趋向气味的习性叫做趋化性。",
+      "after": "昆虫所以能辨别气味，就是因为它们有灵敏的嗅觉器官。它们的嗅觉器官不是鼻子，而是嗅觉孔和嗅觉毛，多数长在触角和下颚须上。昆虫凭着这种嗅觉器官，不仅能敏感地闻到不同的气味，而且都有趋向它们自己最喜爱的气味的习性。蝗虫专吃禾本科庄稼，瓢虫喜吃茄科植物，桃蝽（chūn）象和象鼻虫喜欢吸食桃汁。好多种蛾子夜间都按照自己喜欢的气味去找寻食物。昆虫这种趋向气味的习性叫做趋化性。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "果园里有些害虫如梨小食心虫，它幼虫蛀食到果心对梨子造成很大损失，梨小食心虫有趋向甜酸味的习性，我们可以用一些小罐盛放糖醋液，前期挂在桃树下，后期挂在梨树下，夜挂早收，蛾子就会飞入罐内淹死。我们还可以根据每天诱杀的蛾子多少用来做测报，适时采取有效防治措施。",
+      "after": "果园里有些害虫如梨小食心虫，它的幼虫蛀食到果心对梨子造成很大损失，梨小食心虫有趋向甜酸味习性，我们可以用一些小罐盛放糖醋液，前期挂在桃树下，后期挂在梨树下，夜挂早收，蛾子就会飞入罐内淹死。我们还可以根据每天诱杀的蛾子多少用来做测报，适时采取有效防治措施。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p247_0.jpg, assets/illus/植物_2/p247_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-mustard-oil-cartoon",
+      "before": "",
+      "after": "assets/restored/植物_2/131-mustard-oil-cartoon.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-orchard-bait-cartoon",
+      "before": "",
+      "after": "assets/restored/植物_2/131-orchard-bait-cartoon.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Full PDF page 261, printed 246, including the part of article 131 and its figures."
+    },
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "Full PDF page 262, printed 247, including the part of article 131 and its figures."
+    }
+  ],
+  "images": []
+}

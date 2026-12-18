@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "C6-B243",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:148",
+    "植物_2:062",
+    "植物_2:063",
+    "植物_2:064",
+    "植物_2:061"
+  ],
+  "pdf_pages": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140
+  ],
+  "input_article_sha256": {
+    "植物_2:062": "ab852e36f878cb00b93c0431eb5a4a9db8811bbbf535bf80e4ac163297003abd",
+    "植物_2:063": "3b99203920949ed6af97c8d70ef5005347659ce3f1ecb7fa7334e1ba95779202",
+    "植物_2:064": "2e7e4a3e30599b788c94012f47812df0bae143c25147677e85ea8f35c8a57080",
+    "植物_2:061": "5894e5295d7c6a4e2f451d4f4dd51c10a8e7ba21da40a02540545d81fe8a0aa2",
+    "植物_2:148": "8ff8b019cfe9f5e68bb34dc2e5c142d313c326e875679aabb7f3c5063a1cbb61"
+  },
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "created_at": "2026-12-18T00:25:44.985610+00:00",
+  "findings": [
+    "F041"
+  ],
+  "unresolved": [
+    "植物_2:061: Actionable historical toxin content is on editorial hold. A separate safe sunflower question was found in its existing archive and documented but not duplicated in the reader."
+  ],
+  "completed": [
+    "植物_2:148",
+    "植物_2:062",
+    "植物_2:063",
+    "植物_2:064"
+  ],
+  "remaining": [
+    "植物_2:061"
+  ],
+  "sealed_articles": {
+    "植物_2:148": "article-C6-B243-植物_2-148-4a0a8b8c16",
+    "植物_2:062": "article-C6-B243-植物_2-062-926c2e6e4d",
+    "植物_2:063": "article-C6-B243-植物_2-063-38e74d758e",
+    "植物_2:064": "article-C6-B243-植物_2-064-a5a270da19"
+  },
+  "record_ids": [
+    "mapping-C6-B243",
+    "article-C6-B243-植物_2-148-4a0a8b8c16",
+    "article-C6-B243-植物_2-062-926c2e6e4d",
+    "article-C6-B243-植物_2-063-38e74d758e",
+    "article-C6-B243-植物_2-064-a5a270da19"
+  ],
+  "reviewed_pdf_pages": [
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "checkpoint_article_sha256": {
+    "植物_2:148": "ad5f8b86c400e9d03a9624c8c48d9913169071351baeccb5e79b8f95be41299f",
+    "植物_2:062": "4c54c7c5b1d86275e6404d3266c07173f3a6003cc7281d54b396939b6982cf5a",
+    "植物_2:063": "c7dc9f92cc506652d554c4fecaad6086a8a8d87f90eb7319aa23da0f2f6caf22",
+    "植物_2:064": "aebe14bdca79b1dad83eb0a4cad45d4966d9ca38d2ac4062f0597006764ad5dd",
+    "植物_2:061": "5894e5295d7c6a4e2f451d4f4dd51c10a8e7ba21da40a02540545d81fe8a0aa2"
+  },
+  "updated_at": "2026-12-18T00:25:57.390251+00:00",
+  "finished_at": "2026-12-18T00:25:57.390276+00:00",
+  "next_action": "Continue C6-B244 at Plant II 065 on PDF 140.",
+  "changed_files": [
+    "assets/restored/植物_2/062-sunflower-after-old-leaf-removal.png",
+    "assets/restored/植物_2/062-sunflower-before-old-leaf-removal.png",
+    "assets/restored/植物_2/063-hand-pollinating-sunflowers.png",
+    "assets/restored/植物_2/064-lacquer-tree-branch.png",
+    "assets/restored/植物_2/148-seedlings-in-garden.png",
+    "assets/restored/植物_2/148-sunflower-seedling-cotyledons.png",
+    "review/coverage/植物_2.json",
+    "review/evidence/pilot/C6-B243-footers.png",
+    "review/findings/F041.json",
+    "review/history/coverage/植物_2-a2e3da17b61ae23e2567361568b3364393f807d142d9cd192b6d8b9d0dae720a.json",
+    "review/records/article-C6-B243-植物_2-062-926c2e6e4d.json",
+    "review/records/article-C6-B243-植物_2-063-38e74d758e.json",
+    "review/records/article-C6-B243-植物_2-064-a5a270da19.json",
+    "review/records/article-C6-B243-植物_2-148-4a0a8b8c16.json",
+    "review/records/mapping-C6-B243.json",
+    "review/whole-pages/植物_2-0135.json",
+    "review/whole-pages/植物_2-0136.json",
+    "review/whole-pages/植物_2-0137.json",
+    "review/whole-pages/植物_2-0138.json",
+    "review/whole-pages/植物_2-0139.json",
+    "source/articles/植物_2/062.json",
+    "source/articles/植物_2/063.json",
+    "source/articles/植物_2/064.json",
+    "source/articles/植物_2/148.json",
+    "source/context/illus.json",
+    "source/volumes/植物_2.json"
+  ]
+}

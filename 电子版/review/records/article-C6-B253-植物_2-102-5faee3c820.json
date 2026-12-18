@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B253-植物_2-102-5faee3c820",
+  "kind": "article_transcription",
+  "article_id": "植物_2:102",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "5faee3c820496a27ea872de637baaa938167d73641905683235d1a25f3203f33",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:29:37.166565+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "褚瑞芝",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p005",
+      "before": "另外，椰子树虽然对土壤的要求并不十分严格，但以水分比较充足的土壤为最适宜。",
+      "after": "另外，椰子树虽然对土壤的要求并不十分严格，但以水分比较充足的土壤为最适宜。沿海和岛屿周围，要谈水分那是最丰富不过了。而且椰子树特别喜欢海滩边含有盐渍的土壤，生长在这样的土中，长得特别快，特别好，因此，如果把椰子树栽培在离海岸较远的地方时（如云南南部），还要埋些粗盐在树根上，使它在有盐渍的泥土上加速生长。有人认为海风对椰子树的生长虽然不起直接作用，但和暖的季风提高了椰林的温度，同时，海风也增加了大气的湿度，有利椰子的生长。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "沿海和岛屿周围，要谈水分那是最丰富不过了。而且椰子树特别喜欢海滩边含有盐渍的土壤，生长在这样的土中，长得特别快，特别好，因此，如果把椰子树栽培在离海岸较远的地方时（如云南南部），还要埋些粗盐在树根上，使它在有盐渍的泥土上加速生长。有人认为海风对椰子树的生长虽然不起直接作用，但和暖的季风提高了椰林的温度，同时，海风也增加了大气的湿度，有利椰子的生长。",
+      "after": "由此看来，热带沿海和岛屿周围，能到处长出椰子树来，也是生物的一种生活适应。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "由此看来，热带沿海和岛屿周围，能到处长出椰子树来，也是生物的一种生活适应。",
+      "after": "",
+      "why": "Removed displaced material."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p193_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-coconut-water-dispersal",
+      "before": "",
+      "after": "assets/restored/植物_2/102-coconut-water-dispersal.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-coconut-trees-on-coast",
+      "before": "",
+      "after": "assets/restored/植物_2/102-coconut-trees-on-coast.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Full PDF page 208, printed 193, including the part of article 102 and its figures."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Full PDF page 209, printed 194, including the part of article 102 and its figures."
+    }
+  ],
+  "images": []
+}

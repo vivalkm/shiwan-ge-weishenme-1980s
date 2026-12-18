@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B235-植物_2-029-6a9e0e572c",
+  "kind": "article_transcription",
+  "article_id": "植物_2:029",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "6a9e0e572cf84fdda2d25b5ef46b6b7f06da5547417912f81ce041944a182a70",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:22:45.013291+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "赵庆华",
+      "after": "沈继丕",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "棉花种植密度增加以后，如果不采取相应的措施，往往会出现棉田过早封行，田间荫蔽，棉株下部的叶片因得不到充足阳光，有机养料制造和积累减少，造成中下部蕾铃大量脱落，同时也会造成病虫增多等情况，以致产量下降。所以，一般采用宽窄行种植的方法。",
+      "after": "棉花种植密度增加以后，如果不采取相应的措施，往往会出现棉田过早封行，田间荫蔽，棉株下部的叶片因得不到充足的阳光，有机养料的制造和积累减少，造成中下部蕾铃大量脱落，同时也会造成病虫增多等情况，以致产量下降。所以，一般采用宽窄行种植的方法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "实践证明，棉花宽窄行种植有很多好处。第一，能改善棉田通风透光条件，推迟棉田封行期，有利于棉株增加中下部的结铃数。经过试验，宽窄行种植的棉花比等行距种植棉花单株结铃数多1.4个，封行期推迟6天，增产13.9%。第二，有利于粮棉双丰收。如上海郊区土地的复种指数较高，棉花大部分套种在三麦等作物行间。棉花采用宽窄行种植，三麦的土地利用率可达35%左右，产量较高。宽行中间并能夹种绿肥，为棉花提供良好的有机肥料。同时，因麦行距较大，对棉花苗期生长较好，有利壮苗早发。第三，宽窄行种植对棉花中后期的中耕、施肥、防治病虫等管理工作较为方便，可以减少机械损伤。",
+      "after": "实践证明，棉花宽窄行种植有很多好处。第一，能改善棉田通风透光条件，推迟棉田封行期，有利于棉株增加中下部的结铃数。经过试验，宽窄行种植的棉花比等行距种植的棉花单株结铃数多1.4个，封行期推迟6天，增产13.9%。第二，有利于粮棉双丰收。如上海郊区土地的复种指数较高，棉花大部分套种在三麦等作物行间。棉花采用宽窄行种植，三麦的土地利用率可达35%左右，产量较高。麦行中间并能夹种绿肥，为棉花提供良好的有机肥料。同时，因麦行间隔较大，对棉花苗期生长较好，有利壮苗早发。第三，宽窄行种植对棉花中后期的中耕、施肥、防治病虫等管理工作较为方便，可以减少机械损伤。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p057_0.jpg, assets/illus/植物_2/p057_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-cotton-wide-row",
+      "before": "",
+      "after": "assets/restored/植物_2/029-cotton-wide-row.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-cotton-narrow-row",
+      "before": "",
+      "after": "assets/restored/植物_2/029-cotton-narrow-row.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Full PDF page 71, printed 56, including the part of article 029 and its figures."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Full PDF page 72, printed 57, including the part of article 029 and its figures."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Full PDF page 73, printed 58, including the part of article 029 and its figures."
+    }
+  ],
+  "images": []
+}

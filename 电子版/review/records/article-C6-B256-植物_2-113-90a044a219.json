@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B256-植物_2-113-90a044a219",
+  "kind": "article_transcription",
+  "article_id": "植物_2:113",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "90a044a219f8070211b2bc699f13fb730b3ef35f4592e6ad0345eacf0aebe9f0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:31:03.233544+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All original prose and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    225,
+    226
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谢云桂",
+      "after": "叶永烈",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "这是单宁在作怪哩。茄子的果实里含有单宁，它是一种结构复杂的酚类化合物。单宁有一个特性，在空气中会氧化成为黑色物质。所以当茄子切开以后，表面的单宁就暴露在空气中，时间一长表面上的单宁就逐渐氧化变成黑色了。",
+      "after": "这是单宁在作怪哩。茄子的果实里含有单宁，它是一种结构复杂的酚类化合物。单宁有一个特性，在空气中会氧化成为黑色的物质。所以当茄子切开以后，表面的单宁就暴露在空气中，时间一长表面上的单宁就逐渐氧化变成黑色了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "这是单宁在作怪哩。茄子的果实里含有单宁，它是一种结构复杂的酚类化合物。单宁有一个特性，在空气中会氧化成为黑色的物质。所以当茄子切开以后，表面的单宁就暴露在空气中，时间一长表面上的单宁就逐渐氧化变成黑色了。",
+      "after": "这是单宁在作怪哩。茄子的果实里含有单宁，它是一种结构复杂的酚类化合物。单宁有一个特性，在空气中会氧化成为黑色的物质。所以当茄子切开以后，表面的单宁就暴露在空气中，时间一长，表面上的单宁就逐渐氧化变成黑色了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "fig-cut-eggplant-browning",
+      "before": "",
+      "after": "assets/restored/植物_2/113-cut-eggplant-browning.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Full PDF page 225, printed 210, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Full PDF page 226, printed 211, including the part of article 113 and its figures."
+    }
+  ],
+  "images": []
+}

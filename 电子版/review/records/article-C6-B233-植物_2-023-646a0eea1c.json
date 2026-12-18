@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B233-植物_2-023-646a0eea1c",
+  "kind": "article_transcription",
+  "article_id": "植物_2:023",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "646a0eea1c52c61efc6abcaa757544ae38d7aa1874136bdb3645d828b3d33e3c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T00:22:09.448432+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 46; observed fragments: 植物_2:022, 植物_2:023. Printed 47; observed fragments: 植物_2:023.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "崔寿柏",
+      "after": "王文通",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "48",
+      "after": "47",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "你以为这种作法太奇怪了吧？这种方法是许多地方的好经验，它不仅能使麦苗多分蘖，同时还可以压碎土块，将分蘖节更好地埋入土中，使根部与土壤紧密结合，弥补了地表的孔隙，可以起到保墒〔shang］、保温、防风、防冻的作用，使麦苗安全越冬。",
+      "after": "你以为这种作法太奇怪了吧？这种方法是许多地方的好经验，它不仅能使麦苗多分蘖，同时还可以压碎土块，将分蘖节更好地埋入土中，使根部与土壤紧密结合，弥补了地表的孔隙，可以起到保墒［shāng］、保温、防风、防冻的作用，使麦苗安全越冬。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/植物_2/p047_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-wheat-tillering-anatomy",
+      "before": "",
+      "after": "assets/restored/植物_2/023-wheat-tillering-anatomy.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Full PDF page 61, printed 46, including the part of article 023 and its figures."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Full PDF page 62, printed 47, including the part of article 023 and its figures."
+    }
+  ],
+  "images": []
+}
