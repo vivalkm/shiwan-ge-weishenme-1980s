@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceRevision": "11796c4af26ae573bedb6fdb3b2eb27c900fda4c",
+  "sourceRevision": "ecacd36c1bf272130799c1ba497825c6e1c99ee1",
   "provenance": {
     "origin": "assistant",
     "labelZh": "助手编写的现代补注，不是原书内容。"
@@ -73,6 +73,127 @@
         }
       ],
       "articleTitle": "黑洞是什么？"
+    },
+    {
+      "id": "gps-measured-plate-motion",
+      "articleId": "地学_1:015",
+      "articleTitle": "为什么说地壳时时刻刻都在运动？",
+      "title": "用GPS量出板块移动的速度",
+      "contentSha256": "87af32ecf3fbb300f49bfdf34f8d56030d20c52489cf28f430ec7b7bc6a31992",
+      "asOf": "2026-12-17",
+      "text": "原书从岩层弯曲、断裂等现象讲到地壳运动。2006年发表的一项研究分析了冰岛18个GPS站最长5年的资料，直接测到北美板块和欧亚板块在冰岛一带彼此远离。冰岛北部位于两块板块上的两个测站，相对移动速度约为每年18毫米。当地的张开变形并不只发生在一条裂缝上，而是分布在约100至150公里宽的地带。",
+      "sources": [
+        {
+          "title": "Current plate movements across the Mid-Atlantic Ridge determined from 5 years of continuous GPS measurements in Iceland",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005JB003717",
+          "published": "2006-09-28"
+        }
+      ]
+    },
+    {
+      "id": "swot-seafloor-mapping",
+      "articleId": "地学_1:066",
+      "articleTitle": "海底的情况人们是怎样知道的？",
+      "title": "从船上测深到卫星推测海底地形",
+      "contentSha256": "3778e7c728f35f495493cb8e6c6f7a567bbcef2a811292e7d3bbc4e1cd065199",
+      "asOf": "2026-12-17",
+      "text": "原书介绍了船只用回声测量海深。研究人员利用SWOT卫星测得的海面高度，从海山等地形的引力造成的微小海面隆起，推测海底地形。这不是从太空直接测量海深。2026年4月发布的GEBCO全球海底地形图中，达到现代制图标准的区域占全球海底的28.7%。图有全球覆盖，并不意味着每处海底都已精细实测。",
+      "sources": [
+        {
+          "title": "Next-Generation Water Satellite Maps Seafloor From Space",
+          "url": "https://www.jpl.nasa.gov/news/next-generation-water-satellite-maps-seafloor-from-space/",
+          "published": "2025-03-19"
+        },
+        {
+          "title": "Release of the GEBCO_2026 Grid",
+          "url": "https://www.gebco.net/news/release-gebco2026-grid",
+          "published": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "id": "kilogram-and-weightlessness",
+      "articleId": "物理_1:002",
+      "articleTitle": "1公斤重的铁，正在自由降落的时候，有多少重？",
+      "title": "千克换了定义，失重没有改变质量",
+      "contentSha256": "ef27cd846f32650504d09310f1e972228ed1cf52c409af9bdca1b28c9dc15731",
+      "asOf": "2026-12-17",
+      "text": "自2019年5月20日起，国际单位制以固定的普朗克常数定义千克，不再以国际千克原器的质量为准。千克仍然是质量单位。自由落体时，物体和秤一起下落，理想情况下秤的读数为零，但物体的质量没有变，重力也没有消失。",
+      "sources": [
+        {
+          "title": "Resolution 1 of the 26th CGPM: On the revision of the SI",
+          "url": "https://www.bipm.org/en/-/resolution-cgpm-26-1",
+          "published": "2018"
+        },
+        {
+          "title": "What is Microgravity?",
+          "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+          "published": "2009-02-13"
+        }
+      ]
+    },
+    {
+      "id": "optical-clocks-and-the-second",
+      "articleId": "物理_1:127",
+      "articleTitle": "为什么火车站的钟，每隔半分钟才跳动一格？",
+      "title": "光钟已参与国际计时，秒的定义还没变",
+      "contentSha256": "8e4268a8745294131d9d980675e54b19719af2d1b92d5abb6fb3c4b26f65e9e2",
+      "asOf": "2026-12-17",
+      "text": "指针多久跳一格，只说明钟怎样显示时间，不等于它走得有多准。国际计量局在2026年12月报告，从当年9月起连续三个月，光学频率标准在校准国际原子时的总权重中占了过半。它们已经参与国际计时，但截至2026年12月，国际单位制的秒仍以铯-133原子的跃迁频率定义。",
+      "sources": [
+        {
+          "title": "Optical frequency standards take an increasing role in international timekeeping",
+          "url": "https://www.bipm.org/en/-/2026-12-14-optical-frequency-standards-take-an-increasing-role-in-international-timekeeping-1",
+          "published": "2026-12-14"
+        },
+        {
+          "title": "Resolution 4 (2026): On the future definition of the second",
+          "url": "https://www.bipm.org/en/cgpm-2026/resolution-4",
+          "published": "2026"
+        }
+      ]
+    },
+    {
+      "id": "gaia-stellar-parallax",
+      "articleId": "天文_1:103",
+      "articleTitle": "怎样测量恒星与我们的距离？",
+      "title": "盖亚怎样用视差给恒星测距",
+      "contentSha256": "20a7c8f7b5c70ba92ac23116f319b8a99890264267066529452ce4b4824e07d3",
+      "asOf": "2026-12-17",
+      "text": "原书用地球公转轨道两端的观测来说明周年视差：同一颗恒星在遥远背景中的位置会有微小变化。欧洲空间局的盖亚（Gaia）空间望远镜沿用这个几何原理，在不同时间反复测量天体的位置。2022年6月公布的第三批数据包含约14.7亿个天体的视差测量，并不意味着这些天体的距离都能测得同样精确。",
+      "sources": [
+        {
+          "title": "Gaia sees strange stars in most detailed Milky Way survey to date",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-sees-strange-stars-in-most-detailed-milky-way-survey-to-date",
+          "published": "2022-06-13"
+        },
+        {
+          "title": "Gaia Data Release 3: Summary of the content and survey properties",
+          "url": "https://arxiv.org/abs/2208.00211",
+          "published": "2022-07-30"
+        }
+      ]
+    },
+    {
+      "id": "modern-exoplanet-discovery",
+      "articleId": "天文_1:108",
+      "articleTitle": "每一颗恒星都带有行星吗？",
+      "title": "怎样从星光里找到系外行星",
+      "contentSha256": "ce249e149b3a2aa32dc2ec41d55331950b19aea6a6f262f3209d0b30c078683f",
+      "asOf": "2026-12-17",
+      "text": "原书介绍了一个仍然有用的想法：行星的引力会让恒星轻微摆动。1995年，天文学家从恒星光谱的周期性变化中测出恒星沿视线方向的速度变化，发现了第一颗绕类太阳恒星运行的系外行星51 Pegasi b。NASA的开普勒望远镜则用凌日法寻找行星：当一颗行星从我们与它的恒星之间经过时，星光会短暂变暗。这些发现表明系外行星很常见，但并不证明每颗恒星都有行星。",
+      "sources": [
+        {
+          "title": "Nobel Winners Changed Our Understanding with Exoplanet Discovery",
+          "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/",
+          "published": "2019-10-08"
+        },
+        {
+          "title": "What Did Kepler Teach Us? Celebrating the Space Telescope, 10 Years after Launch",
+          "url": "https://science.nasa.gov/universe/exoplanets/what-did-kepler-teach-us-celebrating-the-space-telescope-10-years-after-launch/",
+          "published": "2019-03-06"
+        }
+      ]
     }
   ]
 }

@@ -257,6 +257,22 @@ exclusions and existing local reader copies remain unchanged. Nothing
 was published. This is a three-note pilot, not an audit of all current
 science in the collection.
 
+## Modern notes and inline pinyin follow-up (2026-12-17, PT)
+
+Three reviewers added six separately sourced notes on existing verified
+articles: Gaia's stellar parallaxes, finding exoplanets, GPS measurements
+of plate motion, satellite-inferred seafloor maps, the kilogram's
+definition, and optical clocks in international timekeeping. The opt-in
+registry now has nine dated notes and 18 primary-source citations. All
+new notes match the existing approved stable IDs, exact original titles,
+and reviewed content fingerprints. They do not alter the scans, verified
+article/export data, or normal reader search index.
+
+The concurrent pinyin work is a presentation fix under the existing
+OCR plan. The original printed glosses and all source and review files
+are unchanged. The fresh combined offline build and final native
+pinyin-toggle/search/bookmark checks are still in progress.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
