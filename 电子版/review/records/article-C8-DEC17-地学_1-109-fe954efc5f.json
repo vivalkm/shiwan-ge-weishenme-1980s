@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-109-fe954efc5f",
+  "kind": "article_transcription",
+  "article_id": "地学_1:109",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "fe954efc5fca237b3672abb048132e3ab11bfdddd4c3eecae72f51693b013ce4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:33:39.391606+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 肖建亨.\nbody: The original safe descriptive mineral comparison and folio seams were verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered specimen boundaries and original captions without page number or adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    261,
+    262,
+    263
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig004",
+      "before": "assets/restored/地学_1/109-p262-ocr-04.svg",
+      "after": "assets/restored/地学_1/109-p262-ocr-04-full.png",
+      "why": "Original complete figure PDF 262, normalized box ((0.125, 0.709, 0.895, 0.901), (0.125, 0.709, 0.367, 0.734), (0.125, 0.734, 0.895, 0.901))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Original PDF 261 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "Original PDF 262 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 263,
+      "view": "full_page",
+      "note": "Original PDF 263 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

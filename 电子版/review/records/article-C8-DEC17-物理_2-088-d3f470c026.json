@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-088-d3f470c026",
+  "kind": "article_transcription",
+  "article_id": "物理_2:088",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "d3f470c026579e0b2fb2dfa245c5279e0255db5d1af3132177bd87378d3cfbce",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:33:52.159728+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 钱尊训.\nbody: Complete original conceptual lighting text and printed boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original exterior fixture feet and base.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-multi-tube-xenon-fixture",
+      "before": "assets/restored/物理_2/088-multi-tube-xenon-fixture.png",
+      "after": "assets/restored/物理_2/088-multi-tube-xenon-fixture-full.png",
+      "why": "Original complete figure PDF 161, normalized box (0.579, 0.266, 0.903, 0.382)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Original PDF 160 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Original PDF 161 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

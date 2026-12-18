@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r28`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r29`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -304,6 +304,18 @@ printed semicolon and complete forest illustration. Earlier holds were
 preserved, and Plant II 150 is now archival-only under F182; no original
 text or drawing was changed for that article. Continue the independent safe
 ranges. The webapp remains the target, and no app data has been published.
+
+Next scan comparison: Earth I 109/112, Plant II recovered entries 147/148,
+Physics II 088/089, and Meteorology I 026–028 received full original crop replacements. The Plant II
+147 chart now follows its source paragraph and 148 images follow their source
+leaf order. Plant I 098 and 100 original bylines were corrected as metadata only; held
+bodies remain unmodified. Plant I 100’s distinct second title begins on PDF246
+and ends on PDF248 with its own signature; kept combined archival text unchanged
+under F025 pending safe editorial disposition. Physics II 090's historical
+electrical material was not rechecked.
+For safe new spans continue Earth I 114–118, Meteorology I 031 onward, Plant I
+098–102, Physics II 091–095, and the next safe Astronomy I spans after the
+Plant II restored-entry review; skip existing editorial holds.
 
 ## Offline release preflight
 

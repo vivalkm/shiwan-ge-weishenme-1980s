@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-148-13d7795b79",
+  "kind": "article_transcription",
+  "article_id": "植物_2:148",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "13d7795b79af10a2dd6b2c807fdafe2ed76568c0e6f6781657904ad78199adbd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:33:48.986722+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵同芳.\nbody: Complete original safe botanical prose and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored original cotyledons image without prose and followed original relative chronology.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sunflower-seedling-cotyledons",
+      "before": "assets/restored/植物_2/148-sunflower-seedling-cotyledons.png",
+      "after": "assets/restored/植物_2/148-sunflower-seedling-cotyledons-full.png",
+      "why": "Original complete figure PDF 136, normalized box (0.745677, 0.682895, 0.921668, 0.830921)."
+    },
+    {
+      "target": "fig-seedlings-in-garden",
+      "before": "position 0",
+      "after": "after fig-sunflower-seedling-cotyledons",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Original PDF 136 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original PDF 137 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-089-f455fd461d",
+  "kind": "article_transcription",
+  "article_id": "物理_2:089",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f455fd461d4957d0d5b863d10713030f27ea78948970fad1a0cc84006b296c0f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:33:55.620508+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 林瑞五.\nbody: Complete original conceptual optics text and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered full original images and labels without neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    162,
+    163,
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-halogen-handheld-lamp",
+      "before": "assets/restored/物理_2/089-halogen-handheld-lamp.png",
+      "after": "assets/restored/物理_2/089-halogen-handheld-lamp-full.png",
+      "why": "Original complete figure PDF 163, normalized box (0.552, 0.296, 0.812, 0.504)."
+    },
+    {
+      "target": "fig-halogen-floodlight",
+      "before": "assets/restored/物理_2/089-halogen-floodlight.png",
+      "after": "assets/restored/物理_2/089-halogen-floodlight-full.png",
+      "why": "Original complete figure PDF 163, normalized box ((0.573, 0.521, 0.838, 0.67), (0.573, 0.521, 0.838, 0.659), (0.599, 0.656, 0.768, 0.67))."
+    },
+    {
+      "target": "fig-halogen-quartz-tube-labels",
+      "before": "assets/restored/物理_2/089-halogen-quartz-tube-labels.png",
+      "after": "assets/restored/物理_2/089-halogen-quartz-tube-labels-full.png",
+      "why": "Original complete figure PDF 163, normalized box ((0.558, 0.658, 0.902, 0.833), (0.776, 0.658, 0.902, 0.676), (0.558, 0.673, 0.902, 0.833))."
+    },
+    {
+      "target": "fig-tungsten-halogen-cycle-diagram",
+      "before": "assets/restored/物理_2/089-tungsten-halogen-cycle-diagram.png",
+      "after": "assets/restored/物理_2/089-tungsten-halogen-cycle-diagram-full.png",
+      "why": "Original complete figure PDF 162, normalized box ((0.077, 0.587, 0.801, 0.836), (0.409, 0.587, 0.801, 0.834), (0.077, 0.745, 0.801, 0.836))."
+    },
+    {
+      "target": "fig-tungsten-halogen-cycle-diagram",
+      "before": "position 7",
+      "after": "after p003",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-halogen-handheld-lamp",
+      "before": "position 5",
+      "after": "after p004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-halogen-floodlight",
+      "before": "position 5",
+      "after": "after fig-halogen-handheld-lamp",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-halogen-quartz-tube-labels",
+      "before": "position 2",
+      "after": "after p005",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Original PDF 162 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Original PDF 163 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Original PDF 164 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

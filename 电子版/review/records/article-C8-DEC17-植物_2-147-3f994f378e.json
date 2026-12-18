@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-147-3f994f378e",
+  "kind": "article_transcription",
+  "article_id": "植物_2:147",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3f994f378eeb9b10873af81b468368f6a3ae3d84a7d28f0f2b28e03f257e73aa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:33:45.871142+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 江国贤.\nbody: Complete original safe botanical prose and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored palm trunk, full chart and labels; kept original caption and followed its source anchor.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    126,
+    127,
+    128
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-oil-palm-and-fruit-section",
+      "before": "assets/restored/植物_2/147-oil-palm-and-fruit-section.png",
+      "after": "assets/restored/植物_2/147-oil-palm-and-fruit-section-full.png",
+      "why": "Original complete figure PDF 127, normalized box (0.066124, 0.113816, 0.479145, 0.465789)."
+    },
+    {
+      "target": "fig-oil-crop-yield-chart",
+      "before": "assets/restored/植物_2/147-oil-crop-yield-chart.png",
+      "after": "assets/restored/植物_2/147-oil-crop-yield-chart-full.png",
+      "why": "Original complete figure PDF 127, normalized box (0.19939, 0.729605, 0.709054, 0.850658)."
+    },
+    {
+      "target": "fig-oil-crop-yield-chart",
+      "before": "position 4",
+      "after": "after p004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Original PDF 127 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF 128 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
