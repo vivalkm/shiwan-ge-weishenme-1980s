@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B339-物理_2-052-4fa161740d",
+  "kind": "article_transcription",
+  "article_id": "物理_2:052",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "4fa161740de72d236004b7f4c1d4d586add8ff50adfb603cfd41b9e45e105da9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:07:23.797974+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    91,
+    92,
+    93
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "为什么毛玻璃会有这样的性呢？原来光线穿进玻璃和穿出玻璃都要产生折射，如果玻璃的两个面都是平滑的，两次的折射都很有规则，我们隔着玻璃也可以看到物体。毛玻璃有一面不光滑，它使经过的光线无规则地散乱开来，所以隔着毛玻璃就看不见物体如果毛玻璃淋到了水，毛糙面上沾了…层水，水填进了毛面上的低凹部分，使整个外表变成了光滑的水面，光线穿过它就折射得比较有规则了。这时候，毛玻璃就失去了半透明的作用，隔着它也可以看到东西。等到水蒸发完了，毛面干燥了，它又恢复了不透明的原长。",
+      "after": "为什么毛玻璃会有这样的性质呢？原来光线穿进玻璃和穿出玻璃都要产生折射，如果玻璃的两个面都是平滑的，两次的折射都很有规则，我们隔着玻璃也可以看到物体。毛玻璃有一面不光滑，它使经过的光线无规则地散乱开来，所以隔着毛玻璃就看不见物体了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "如果毛玻璃淋到了水，毛糙面上沾了一层水，水填进了毛面上的低凹部分，使整个外表变成了光滑的水面，光线穿过它就折射得比较有规则了。这时候，毛玻璃就失去了半透明的作用，隔着它也可以看到东西。等到水蒸发完了，毛面干燥了，它又恢复了不透明的原状。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "不过光线穿过毛面和水的接触处还存在着一部分不规则的折射，所以淋湿的毛玻璃并不能象普通玻璃一样的透明。如果淋湿的是光滑一面，不是毛糙的一面，那就根本没有变化，仍旧和原来一一样不透明。不信，你自己可以实验一下。",
+      "after": "不过光线穿过毛面和水的接触处，还存在着一部分不规则的折射，所以淋湿的毛玻璃并不能象普通玻璃一样的透明。如果淋湿的是光滑的一面，不是毛糙的一面，那就根本没有变化，仍旧和原来一样不透明。不信，你自己可以实验一下。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-frosted-glass-before-and-after-wetting",
+      "before": "",
+      "after": "assets/restored/物理_2/052-frosted-glass-before-and-after-wetting.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-frosted-glass-light-before-and-after-wetting",
+      "before": "",
+      "after": "assets/restored/物理_2/052-frosted-glass-light-before-and-after-wetting.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Original PDF page 91, printed 77; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Original PDF page 92, printed 78; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF page 93, printed 79; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

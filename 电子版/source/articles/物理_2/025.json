@@ -3,33 +3,49 @@
   "id": "物理_2:025",
   "volume_id": "物理_2",
   "legacy_n": 25,
-  "title": "屋權下的冰柱是怎样形成的？",
-  "author": "徐青山",
+  "title": "屋檐下的冰柱是怎样形成的？",
+  "author": "山边石",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "下雪后，大地、屋顶上盖着厚雪，在这种天气里，我们时常能看到屋檐下挂着冰柱。这冰柱是怎样形成的呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        50
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "要形成冰柱，一定要同时有两种温度：一种是能融化积雪的0°C以上的温度；一种是能使雪水冻结的0°C以下的温度。在一个天气里，怎么会有两种不同的温度同时存在呢？",
-      "pdf_pages": null
+      "text": "要形成冰柱，一定要同时有两种温度：一种是能融化积雪的0℃以上的温度；一种是能使雪水冻结的0℃以下的温度。在一个天气里，怎么会有两种不同的温度同时存在呢？",
+      "pdf_pages": [
+        50
+      ]
+    },
+    {
+      "id": "fig-roof-eaves-icicles-diagram",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        50
+      ],
+      "asset": "assets/restored/物理_2/025-roof-eaves-icicles-diagram.png",
+      "asset_sha256": "fa11729d04bd01c655201478a4682e774c776c01fd9600150ea1762e87b82075"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "原来是这样的：在晴朗的天气里，当温度只有摄氏零下1～2度时，太阳光虽然照着大地，但斜射过来的光线并没有使地面上的雪融化。不过在正对着太阳光的倾斜屋面上，几乎被太阳直晒着，温度比地面高，因此这时屋面上的雪能融化。被融化了的雪水从屋檐流下，但屋檐底下的温度仍旧在冰点以下，流下来的水滴，就自然地凝结起来了，接着第二滴雪水滴到这个已经凝结的冰滴上，也冻了起来，第三滴、第四滴……逐渐形成了挂在屋檐下的冰柱。（山边石）",
-      "pdf_pages": null
+      "text": "原来是这样的：在晴朗的天气里，当温度只有摄氏零下1～2度时，太阳光虽然照着大地，但斜射过来的光线并没有使地面上的雪融化。不过在正对着太阳光的倾斜屋面上，几乎被太阳直晒着，温度比地面高，因此这时屋面上的雪能融化。被融化了的雪水从屋檐流下，但屋檐底下的温度仍旧在冰点以下，流下来的水滴，就自然地凝结起来了，接着第二滴雪水滴到这个已经凝结的冰滴上，也冻了起来，第三滴、第四滴……逐渐形成了挂在屋檐下的冰柱。",
+      "pdf_pages": [
+        50
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》物理_2.pdf",
     "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
     "printed_start": 36,
-    "printed_last": 37,
+    "printed_last": 36,
     "legacy_end_exclusive": 37,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -60,8 +76,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B333-物理_2-025-27ba53daf4"
+    ]
   },
   "publication": {
     "cids": [

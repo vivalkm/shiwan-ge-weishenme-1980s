@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B327-物理_2-003-1eaf8c2769",
+  "kind": "article_transcription",
+  "article_id": "物理_2:003",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "1eaf8c27698738cf4d1a31dd74869fb6ef7c7d361f1eccf5f301be18180e9392",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:03:31.276632+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "5",
+      "after": "4",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "为什么热水会变凉呢？原来这杯热水在它变凉以前受着三种因素的作用：第一，周围的环境比它冷，热分子是非常活跃的，它不断跑到空气里去，以求得跟外界温度一样，这叫做热的对流。",
+      "after": "为什么热水会变凉呢？原来这杯热水在它变凉以前，受着三种因素的作用：",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "第一，周围的环境比它冷，热分子是非常活跃的，它不断跑到空气里去，以求得跟外界的温度一样，这叫做热的对流。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "第三，即使你想办法解决了杯子的传热问题，水还是会冷的。太阳射到我们身上，我们感到热呼呼的，这个热既不是对流过来的，也不是传导过来的，而是象光线一样，直射过来的，这叫做热的辐射。夏天晚上太阳已经下山了，但朝西的墙壁，还是散发着热，这也是热的辐射。",
+      "after": "第三，即使你想办法解决了杯子的传热问题，水还是会冷的。太阳射到我们身上，我们感到热呼呼的，这个热既不是对流过来的，也不是传导过来的，而是象光线一样，直射过来的，这叫做热的辐射。夏天晚上，太阳已经下山了，但朝西的墙壁，还是散发着热，这也是热的辐射。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "完善地把传热的三条道路都杜绝了，热就可以长久地保留下来；但是热水瓶绝热并不那么理想，仍然有一部分热能够跑出来，因此热水瓶的保暖时间有一定的限度。",
+      "after": "完善地把传热的三条道路都杜绝了，热就可以长久地保留下来；但是热水瓶的绝热并不那么理想，仍然有一部分热能够跑出来，因此热水瓶的保暖时间有一定的限度。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0018",
+      "before": "",
+      "after": "assets/restored/物理_2/003-fig01-pdf0018.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0018",
+      "before": "",
+      "after": "assets/restored/物理_2/003-fig02-pdf0018.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p003_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF page 17, printed 3; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original PDF page 18, printed 4; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

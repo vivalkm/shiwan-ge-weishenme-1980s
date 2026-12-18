@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B336-物理_2-040-0b2808bb99",
+  "kind": "article_transcription",
+  "article_id": "物理_2:040",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "0b2808bb9917b3b492cb853fbbeb05eee202d1b7dbba5bdc1cb28de9aac451bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:06:25.331886+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    72,
+    73,
+    74
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "路明",
+      "after": "吴惟龙",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p011",
+      "before": "编转仙校小国西世國国国因",
+      "after": "",
+      "why": "Original scan places or structures this material elsewhere."
+    },
+    {
+      "target": "fig-fig01-pdf0074",
+      "before": "",
+      "after": "assets/restored/物理_2/040-fig01-pdf0074.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0074",
+      "before": "",
+      "after": "assets/restored/物理_2/040-fig02-pdf0074.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Original PDF page 72, printed 58; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Original PDF page 73, printed 59; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Original PDF page 74, printed 60; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

@@ -3,39 +3,58 @@
   "id": "物理_2:036",
   "volume_id": "物理_2",
   "legacy_n": 36,
-  "title": "雪球为什么越滾越大？",
+  "title": "雪球为什么越滚越大？",
   "author": "贾冰如",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "大雪刚晴，操场上白茫茫一片积了很厚的雪，小朋友们兴高采烈地堆雪人、打雪仗、滚雪球。要是你滚过雪球，就会知道雪地滚雪球，会愈滚愈大。",
-      "pdf_pages": null
+      "pdf_pages": [
+        64,
+        65
+      ]
+    },
+    {
+      "id": "fig-children-rolling-snowballs",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        65
+      ],
+      "asset": "assets/restored/物理_2/036-children-rolling-snowballs.png",
+      "asset_sha256": "df91a3b881989e80a1f8fbfc3b34b1cf6190b053e6a657332495055179a73cca"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "雪球为什么会愈滚愈大呢？也许人们会这样想，它和烂泥球在沙上滚动，米粉团子在豆沙中滚动一般，靠着粘附力的作用就愈滚愈大吧！其实并不单是这样，严寒冬天的雪片和雪球本身都不潮湿，它们之间没有多大的粘附作用。那么雪球愈滚愈大，到底是什么原因呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        65
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "原来冰雪的融点只在标准大气压强下才是零度。如果加大压强，它的融点就会降低。实验证明：外界压强每增加一个大气压，它的融点就要下降0.0075°C；当压强增加到标准大气压的135倍时，比O°C低一度，冰就可以融化。",
-      "pdf_pages": null
+      "text": "原来冰雪的融点只在标准大气压强下才是零度。如果加大压强，它的融点就会降低。实验证明：外界压强每增加一个大气压，它的融点就要下降0.0075°C；当压强增加到标准大气压的135倍时，比0°C低一度，冰就可以融化。",
+      "pdf_pages": [
+        65
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "当我们把疏松的雪团紧时，加大了雪片之间的压力，融点就因此下降而融化为水，可是当所加的压力取消后，水又重行结冰，把雪片连成雪球。雪球在雪地上滚动时，由于雪片被压着的部分融化和再结冰的关系，就和雪球结在一起。这样不断地滚着、压着，融化、结冰，雪球就愈滚愈大了。",
-      "pdf_pages": null
+      "text": "当我们把疏松的雪团紧时，加大了雪片之间的压力，融点就因此下降而融化为水，可是当所加的压力取消后，水又重行结冰把雪片连成雪球。雪球在雪地上滚动时，由于雪片被压着的部分融化和再结冰的关系，就和雪球结在一起。这样不断地滚着、压着，融化、结冰，雪球就愈滚愈大了。",
+      "pdf_pages": [
+        65
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》物理_2.pdf",
     "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
     "printed_start": 50,
-    "printed_last": 52,
+    "printed_last": 51,
     "legacy_end_exclusive": 52,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -66,8 +85,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B335-物理_2-036-b470912c12"
+    ]
   },
   "publication": {
     "cids": [

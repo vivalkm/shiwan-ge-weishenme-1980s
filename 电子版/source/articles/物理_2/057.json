@@ -4,25 +4,52 @@
   "volume_id": "物理_2",
   "legacy_n": 57,
   "title": "为什么探照灯的灯光是平行地照射出去？",
-  "author": "杨谋",
+  "author": "赵易林",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "在寂静的晚上，有时候，空中有好几条探照灯的光线划破了黑夜的长空，交叉地移动着，一忽儿，银光的一端又结成团，真可说是蔚为壮观！你有没有想到：探照灯光线为什么能够平行地照射出来？",
-      "pdf_pages": null
+      "text": "在寂静的晚上，有时候，空中有好几条探照灯的光线，划破了黑夜的长空，交叉地移动着，一忽儿，银光的一端又结成一团，真可说是蔚为壮观！你有没有想到：探照灯的光线为什么能够平行地照射出来？",
+      "pdf_pages": [
+        101
+      ]
+    },
+    {
+      "id": "fig-crossed-searchlight-beams",
+      "kind": "illustration",
+      "text": "空中交叉的探照灯光束",
+      "pdf_pages": [
+        101
+      ],
+      "asset": "assets/restored/物理_2/057-crossed-searchlight-beams.png",
+      "asset_sha256": "d24cfd93d5da19b0c132f4c4199e89304e6963befb7858da3eebb42902c79ca3"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "原来探照灯的外壳，都是做成象碗的形状，这种形状叫做抛物面。它的内壁涂得非常光亮，使灯光照在内壁上，能够很好地反射出去。而H灯泡正是装在这个抛物面的焦点J。这样，从灯泡发射出来的光线，照到内璧后再反射出去时，这些光线，就能比较平行地照射出去了。",
-      "pdf_pages": null
+      "text": "原来探照灯的外壳，都是做成象碗的形状，这种形状叫做抛物面。它的内壁涂得非常光亮，使灯光照在内壁上，能够很好地反射出去。而且灯泡正是装在这个抛物面的焦点上。这样，从灯泡发射出来的光线，照到内壁后再反射出去时，这些光线，就能比较平行地照射出去了。",
+      "pdf_pages": [
+        101,
+        102
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "由于灯滟的发光区域不可能都在焦点f，或者抛物面做得不十分小确时，光线就不能很好平行地照射出去。手电筒的光线不能平行直射，就是这个原因。探照灯做得比较精确，所以它的灯光能平行地照射出去",
-      "pdf_pages": null
+      "text": "由于灯泡的发光区域不可能都在焦点上，或者抛物面做得不十分正确时，光线就不能很好平行地照射出去。手电筒的光线不能平行直射，就是这个原因。探照灯做得比较精确，所以它的灯光能平行地照射出去。",
+      "pdf_pages": [
+        102
+      ]
+    },
+    {
+      "id": "fig-parallel-reflected-rays",
+      "kind": "illustration",
+      "text": "探照灯反射光线示意",
+      "pdf_pages": [
+        102
+      ],
+      "asset": "assets/restored/物理_2/057-parallel-reflected-rays.png",
+      "asset_sha256": "47f76ac988f60ff4c6874c53332f12152b73a1ac281e0fc078bd74c7bb07d2b1"
     }
   ],
   "source": {
@@ -60,8 +87,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B341-物理_2-057-ce6e3e50f4"
+    ]
   },
   "publication": {
     "cids": [

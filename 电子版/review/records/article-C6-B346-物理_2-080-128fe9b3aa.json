@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B346-物理_2-080-128fe9b3aa",
+  "kind": "article_transcription",
+  "article_id": "物理_2:080",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "128fe9b3aaa686297100074092774d3261684a0f25b1050f5146d529e29830fe",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:09:52.065166+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘家松",
+      "after": "俞乐",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "可是雨滴并不能用来发电呀！的确如此，雨滴虽然从几千米的高空落下，但是雨滴太小，要用它来直接推动机械设备，是非常困难的。正因为这样，用水力来进行发电，除了必须维持一定的落差之外，还要具有相当的流量。因此在每个水电站的上游，总要筑起拦河坝，修起蓄水库，来积蓄水量，提高落差。",
+      "after": "可是雨滴并不能用来发电呀！的确如此，雨滴虽然从几千米的高空落下，但是雨滴太小，要用它来直接推动机械设备，是非常困难的。正因为这样，用水力来进行发电，除了必须维持一定的落差之外，还要具有相当的流量。因此，在每个水电站的上游，总要筑起拦河坝，修起蓄水库，来积蓄水量，提高落差。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-hydroelectric-dam-water-turbine-cutaway",
+      "before": "",
+      "after": "assets/restored/物理_2/080-hydroelectric-dam-water-turbine-cutaway.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p133_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Original PDF page 146, printed 132; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Original PDF page 147, printed 133; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Original PDF page 148, printed 134; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

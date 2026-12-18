@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B344-物理_2-072-42a3aeea89",
+  "kind": "article_transcription",
+  "article_id": "物理_2:072",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "42a3aeea898ee415ac73cf604ae7b698cd2f5bff8f50416a1fccf0e8bb35231a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:09:04.116135+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    129,
+    130
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "117",
+      "after": "116",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "当然，并不是什么光都可以当尺来用。就讲太阳光吧，它由人眼看不见的光和从红到紫各种颜色的光组成，可见光的波长从0.4微米到0.77微米（一微米是百万分之一米）长短相差近一倍，以哪一种波长做标准呢？因此不能用太阳光做尺。做“尺”的光，波长必须单一。也就是说颜色要单纯，是单色光。当然，单色也是比较而言的。以橙光为例，波长从0.60微米到0.63微米，虽然它是一种单色光，也不是只有一种波长，科学家用一种光的波长范围与它的中间波长的比值，来表示光的单色程度。这比值越小，说明颜色越纯，单色性越好。在特殊的技术条件下，氪86灯的橙红光在真空中的波长为0.60578021微米，波长范围约0.00000001微米，单色程度达到10-8左右。这是有激光以前最好的单色光，但是很弱，用起来很困难。",
+      "after": "当然，并不是什么光都可以当尺来用的。就讲太阳光吧，它由人眼看不见的光和从红到紫各种颜色的光组成，可见光的波长从0.4微米到0.77微米（一微米是百万分之一米）长短相差近一倍，以哪一种波长做标准呢？因此不能用太阳光做尺。做“尺”的光，波长必须单一。也就是说颜色要单纯，是单色光。当然，单色也是比较而言的。以橙光为例，波长从0.60微米到0.63微米，虽然它是一种单色光，也不是只有一种波长。科学家用一种光的波长范围与它的中间波长的比值，来表示光的单色程度。这比值越小，说明颜色越纯，单色性越好。在特殊的技术条件下，氪86灯的橙红光在真空中的波长为0.60578021微米，波长范围约0.00000001微米，单色程度达到10⁻⁸左右。这是有激光以前最好的单色光，但是很弱，用起来很困难。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-wavelength-comparator-and-hair-illustration",
+      "before": "",
+      "after": "assets/restored/物理_2/072-wavelength-comparator-and-hair-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p116_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Original PDF page 129, printed 115; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Original PDF page 130, printed 116; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

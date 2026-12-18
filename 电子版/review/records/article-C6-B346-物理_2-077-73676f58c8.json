@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B346-物理_2-077-73676f58c8",
+  "kind": "article_transcription",
+  "article_id": "物理_2:077",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "73676f58c829b9d75bd29c06551e3be67bf1da550daf0f05c03ecdc2e0104de9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:09:43.510840+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    141,
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "山边石",
+      "after": "俞乐",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "这是什么缘故呢？前面我们已经说过，用电可以发生光，用光也可以获得电，由于光的强弱和光的颜色的不同对于安放在高度真空中的光电装置来说，这个反应是极其灵敏，所以在纺织工业上人们常常用光导管来监视染料成分的配制，在食品工业中，人们也常常用它来挑选橘子和柠檬，甚至区别开同一种已经熟透或者还未熟透的果子。",
+      "after": "这是什么缘故呢？前面我们已经说过，用电可以发生光，用光也可以获得电，由于光的强弱和光的颜色的不同，对于安放在高度真空中的光电装置来说，这个反应是极其灵敏的。所以在纺织工业上人们常常用光导管来监视染料成分的配制，在食品工业中，人们也常常用它来挑选橘子和柠檬，甚至区别开同一种已经熟透或者还未熟透的果子。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-photoelectric-tube-sorts-glass-containers",
+      "before": "",
+      "after": "assets/restored/物理_2/077-photoelectric-tube-sorts-glass-containers.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p128_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Original PDF page 141, printed 127; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Original PDF page 142, printed 128; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Original PDF page 143, printed 129; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

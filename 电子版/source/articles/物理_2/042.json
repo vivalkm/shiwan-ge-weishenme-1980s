@@ -4,37 +4,68 @@
   "volume_id": "物理_2",
   "legacy_n": 42,
   "title": "为什么雨中路灯有一圈圈光环？",
-  "author": "",
+  "author": "王燮山",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "下雨天的夜晚，到马路上，往往可以看到路灯周围，被一圈圈的彩色光环包围起来，在风雨中不停地摇曳。",
-      "pdf_pages": null
+      "pdf_pages": [
+        76
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "为什么唯独下雨天才出现光环，而晴天却没有呢？其实，这是光线玩的把戏。我们知道，阳光透过三棱镜时，里面的各种颜色光就分了家。这时我们看到了红、橙、黄、绿、蓝、靛、紫这七种颜色。电灯光也不外乎是由这几种颜色光组成的，只不过其中红、橙、黄色光的成分比较多，而蓝和紫色光比较少一些。",
-      "pdf_pages": null
+      "pdf_pages": [
+        76
+      ]
+    },
+    {
+      "id": "fig-pedestrian-and-rainy-streetlight",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        76
+      ],
+      "asset": "assets/restored/物理_2/042-pedestrian-and-rainy-streetlight.png",
+      "asset_sha256": "c60c1dd0d797e3c67c870136a387847830d1025185b254a544c701c24e00359b"
+    },
+    {
+      "id": "fig-light-through-a-droplet-sketch",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        76
+      ],
+      "asset": "assets/restored/物理_2/042-light-through-a-droplet-sketch.png",
+      "asset_sha256": "f70ecf14c91e3bce7f4913f9c2fd98051144a768a95033afe8e0a5a5f735fe53"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "下雨天，空气中充满了细小的水珠，路灯也就被数不清的小水珠包围起来了。每一颗小水珠都好象是一个能分光三棱镜。路灯光射出以后，立刻就进入到由这些数不清的微小“三棱镜”组成的包围圈里，发生折射。于是灯光中的各种成分就分了家，色散成各种颜色。由于小水珠是均匀地悬在路灯四周的，因此灯光在这里折射以后，色散的各种彩色也就在路灯的周围“编织”成一圈圈美丽光环。",
-      "pdf_pages": null
+      "text": "下雨天，空气中充满了细小的水珠，路灯也就被数不清的小水珠包围起来了。每一颗小水珠都好象是一个能分光的三棱镜。路灯的光射出以后，立刻就进入到由这些数不清的微小“三棱镜”组成的包围圈里，发生折射。于是灯光中的各种成分就分了家，色散成各种颜色。由于小水珠是均匀地悬在路灯的四周的，因此灯光在这里折射以后，色散的各种彩色也就在路灯的周围“编织”成一圈圈美丽的光环。",
+      "pdf_pages": [
+        76,
+        77
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "光线碰到微小冰粒时，也会发生折射而色散。因此在严寒的天气里，如果空气中充满着微小的冰粒，路灯周围也会出现光环。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "天空中的太阳和月亮，就好象是巨大“天灯”，当高空薄云中充满冰晶粒时，光线通过时也会发生折射，产生出彩色的光环，这种光环叫做“晕”。晕的出现和路灯周围出现光环的道理是一样的。",
-      "pdf_pages": null
+      "text": "天空中的太阳和月亮，就好象是巨大的“天灯”，当高空薄云中充满冰晶粒时，光线通过时也会发生折射，产生出彩色的光环，这种光环叫做“晕”。晕的出现和路灯周围出现光环的道理是一样的。",
+      "pdf_pages": [
+        77
+      ]
     }
   ],
   "source": {
@@ -72,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B337-物理_2-042-8d0ef99c2f"
+    ]
   },
   "publication": {
     "cids": [

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B354-物理_2-109-580474af08",
+  "kind": "article_transcription",
+  "article_id": "物理_2:109",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "580474af08e35eec5eac105b8f9dc926d03e3eb9d2d7d5c844ea54e21b8a70be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:12:29.767837+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    195,
+    196,
+    197
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "戴道宣黄聚定王增林",
+      "after": "陈嘉榴",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "从电视发射台发出的无线电波，是向四面八方传播出去的，它一方面直接传播到接收天线，另一方面也可能传播到某一个高大建筑物上以后，再发生反射，这个反射出来的电波也会传播到接收天线上。这样两个电波，由于它们各自所走的路程不一样，到达接收天线的时间也就不一样，在电视机屏幕上出现的图像就有重迭的影子了。有时候也可能有很多重迭的影子，这是因为有好几个反射波被接收天线收到的缘故。如果有这种现象产生，旋转接收天线的方向，可以得到改善，最好是采用方向性较强的天线，例如用三根空心金属形，并将中间一根金属管弯成长条形的环状再用一根木头把这三根金属管连接起来，成为一个“王”字形的定向天线。采用这种天线可以减少反射电波的强度，经过仔细旋转天线的方向，使直接传来的电波最强，那么，图像上的重迭影子可以大大改善了。这里也需注意，如果使用了不适当的引入线，也会发生重迭的影子，这是由于电波在引入线两端产生的反射所造成的。",
+      "after": "从电视发射台发出的无线电波，是向四面八方传播出去的，它一方面直接传播到接收天线，另一方面也可能传播到某一个高大建筑物上以后，再发生反射，这个反射出来的电波也会传播到接收天线上。这样两个电波，由于它们各自所走的路程不一样，到达接收天线的时间也就不一样，在电视机屏幕上出现的图像就有重迭的影子了。有时候也可能有很多重迭的影子，这是因为有好几个反射波被接收天线收到的缘故。如果有这种现象产生，旋转接收天线的方向，可以得到改善，最好是采用方向性较强的天线，例如用三根空心金属管先排成三字形，并将中间的一根金属管弯成长条形的环状，再用一根木头把这三根金属管连接起来，成为一个“王”字形的定向天线。采用这种天线可以减少反射电波的强度，经过仔细旋转天线的方向，使直接传来的电波最强，那么，图像上的重迭影子可以大大改善了。这里也需注意，如果使用了不适当的引入线，也会发生重迭的影子，这是由于电波在引入线两端产生的反射所造成的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-viewers-and-shadowed-television-screen",
+      "before": "",
+      "after": "assets/restored/物理_2/109-viewers-and-shadowed-television-screen.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-television-multipath-signal-illustration",
+      "before": "",
+      "after": "assets/restored/物理_2/109-television-multipath-signal-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-three-element-television-aerial",
+      "before": "",
+      "after": "assets/restored/物理_2/109-three-element-television-aerial.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p182_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Original PDF page 195, printed 181; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Original PDF page 196, printed 182; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Original PDF page 197, printed 183; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

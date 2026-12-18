@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B345-物理_2-075-68971f4c61",
+  "kind": "article_transcription",
+  "article_id": "物理_2:075",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "68971f4c614657d03ea4efdd2e04089fcb32ce4b5663a4b2e5957170c941758d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:09:22.287744+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "126",
+      "after": "125",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "住在城市的人，常常可以看到运送汽油的汽车，在它的车尾总有一根铁链拖在地上。有的人第一次看到它，还以为这根铁链条坏了，所以拖在地上。其实这是特意安装上“尾巴”，也是运油车必不可少的一项安全措施。",
+      "after": "住在城市的人，常常可以看到运送汽油的汽车，在它的车尾总有一根铁链拖在地上。有的人第一次看到它，还以为这根铁链条坏了，所以拖在地上。其实这是特意安装上的“尾巴”，也是运油车必不可少的一项安全措施。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "运油汽车里装运的是汽油，汽车在开动的时候，里面装运的汽油不停地晃动，使汽油跟油槽壁发生冲撞和摩擦，这样，就会使油槽带电。",
+      "after": "运油汽车里装运的是汽油，汽车在开动的时候，里面装运的汽油不停地晃动，使汽油跟油槽的壁发生冲撞和摩擦，这样，就会使油槽带电。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "汽车轮胎是橡胶的，也就是说，是绝缘体，油槽里发生的电荷不可能通过轮胎传到地下，这样，电荷就会积聚起来，甚至有时会发出电火花。汽油是极易燃烧的物质，遇到火花，就很容易发生爆炸。还有，空气中有些灰尘也带有微量的电荷，往往会把电荷传到它所停留的物体上。汽车在行驶时，灰尘扬起，会积累在汽油车上，积累多了，可能达到发生火花放电的程度，在倾倒汽油时就有爆炸的危险。怎样来防止这种危险的事故呢？唯一的办法是：把油槽里发生的电荷，以及跟着灰尘积在汽车上的电荷，随时传到地下使它不能积蓄起来。这个传导工作，就得靠汽车后面拖在地上的铁链来完成了。它能随时把电荷传到地面，减少积在汽油车上电荷，以免发生爆炸。",
+      "after": "汽车的轮胎是橡胶的，也就是说，是绝缘体，油槽里发生的电荷不可能通过轮胎传到地下，这样，电荷就会积聚起来，甚至有时会发出电火花。汽油是极易燃烧的物质，遇到火花，就很容易发生爆炸。还有，空气中有些灰尘也带有微量的电荷，往往会把电荷传到它所停留的物体上。汽车在行驶时，灰尘扬起，会积累在汽油车上，积累多了，可能达到发生火花放电的程度，在倾倒汽油时就有爆炸的危险。怎样来防止这种危险的事故呢？唯一的办法是：把油槽里发生的电荷，以及跟着灰尘积在汽车上的电荷，随时传到地下，使它不能积蓄起来。这个传导工作，就得靠汽车后面拖在地上的铁链来完成了。它能随时把电荷传到地面，减少积在汽油车上的电荷，以免发生爆炸。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-historic-fuel-tanker-static-grounding-diagram",
+      "before": "",
+      "after": "assets/restored/物理_2/075-historic-fuel-tanker-static-grounding-diagram.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p125_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original PDF page 138, printed 124; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF page 139, printed 125; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

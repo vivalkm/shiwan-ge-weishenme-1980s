@@ -3,39 +3,76 @@
   "id": "物理_2:043",
   "volume_id": "物理_2",
   "legacy_n": 43,
-  "title": "为什么滴在退马路上的汽油，会形成瑰丽的五彩颜色？",
-  "author": "玉愛山",
+  "title": "为什么滴在湿马路上的汽油，会形成瑰丽的五彩颜色？",
+  "author": "王燮山",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "雨后天晴，潮湿的柏油马路，在阳光的照射下，常常泛现出一块块具有瑰丽色彩的油花。仔细地瞧一下，你会发现，这是来往汽车漏落的汽油造成的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "落在水上的汽油怎么会泛现出瑰丽的彩色呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "汽油比水轻，落在水中就铺展开来，漂浮在水面上，形成一层薄薄的油膜。油膜虽然极薄，但它却象一张透明的玻璃纸，也有正面和背面。当阳光从正面穿入油膜，碰到了贴在水面的油膜背面，立即反射回来；反射回来的光线回到油膜正面，又会引起一定的反射。光线在油膜内，就好象乒乓球在两块平行平面之间来回弹射一川光是由红、橙、黄、绿、蓝、靛、紫七种颜色组成的复色光。当它在油膜的正面和背面来回反射的时候，由于这两个平面之间距离极微小，两股反射的光线，就可能重迭起来。阳光中的七色光，在不同厚度地方，有的会得到加强，有的却会减弱，甚至相互地抵消。这样一来，油膜上有些地方显得红一些，有些地方显得蓝一些，有些地方显出别的颜色。于是油膜就现出了瑰丽的彩色。这样的现象，叫做光的“干涉”。",
-      "pdf_pages": null
+      "text": "汽油比水轻，落在水中就铺展开来，漂浮在水面上，形成一层薄薄的油膜。油膜虽然极薄，但它却象一张透明的玻璃纸，也有正面和背面。当阳光从正面穿入油膜，碰到了贴在水面的油膜背面，立即反射回来；反射回来的光线回到油膜正面，又会引起一定的反射。光线在油膜内，就好象乒乓球在两块平行平面之间来回弹射一样。",
+      "pdf_pages": [
+        77,
+        78
+      ]
+    },
+    {
+      "id": "fig-children-looking-at-oil-sheen",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        78
+      ],
+      "asset": "assets/restored/物理_2/043-children-looking-at-oil-sheen.png",
+      "asset_sha256": "ebafdee4ee16726c2cee1547fd11da3f4170077af721321187ca3f68aa871299"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "其实，不仅油膜上会形成光干涉，只要光线射入任何透明薄膜时，都会发生这种现象。譬如肥皂泡，蜻蜓或苍蝇的翅膀，在阳光照射下，也显得彩色缤纷，这都是光线玩的把戏。",
-      "pdf_pages": null
+      "text": "阳光是由红、橙、黄、绿、蓝、靛、紫七种颜色组成的复色光。当它在油膜的正面和背面来回反射的时候，由于这两个平面之间的距离极微小，两股反射的光线，就可能重迭起来。阳光中的七色光，在不同厚度的地方，有的会得到加强，有的却会减弱，甚至相互地抵消。这样一来，油膜上有些地方显得红一些，有些地方显得蓝一些，有些地方显出别的颜色。于是油膜就现出了瑰丽的彩色。这样的现象，叫做光的“干涉”。",
+      "pdf_pages": [
+        78
+      ]
+    },
+    {
+      "id": "fig-oil-and-water-film-reflection-paths",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        78
+      ],
+      "asset": "assets/restored/物理_2/043-oil-and-water-film-reflection-paths.png",
+      "asset_sha256": "6b448ba4030b3c2bfb30812a185ee0afd75c22180471877b6dbb7971af64d78e"
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "其实，不仅油膜上会形成光的干涉，只要光线射入任何透明薄膜时，都会发生这种现象。譬如肥皂泡，蜻蜓或苍蝇的翅膀，在阳光照射下，也显得彩色缤纷，这都是光线玩的把戏。",
+      "pdf_pages": [
+        78
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》物理_2.pdf",
     "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
     "printed_start": 63,
-    "printed_last": 65,
+    "printed_last": 64,
     "legacy_end_exclusive": 65,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -66,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B337-物理_2-043-89f0b6c271"
+    ]
   },
   "publication": {
     "cids": [

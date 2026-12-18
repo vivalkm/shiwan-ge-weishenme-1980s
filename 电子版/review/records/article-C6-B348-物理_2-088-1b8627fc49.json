@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B348-物理_2-088-1b8627fc49",
+  "kind": "article_transcription",
+  "article_id": "物理_2:088",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "1b8627fc49b21873932e43a65146b94ab45cb53dcce7af32e88154cc4c96dcfd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:10:25.018433+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么称氙灯为小太？",
+      "after": "为什么称氙灯为小太阳？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "148",
+      "after": "147",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "一般说，提高气体放电灯内的气压，增大放电电流，就能使发光强度大为增加，光色也随之改善。但是我们不能无限止地提高气压与加大电流，因为这会给灯的制造带来越来越大的困难。于是人们又从其他方面探索，知道气体分子的结构，对于气体放电时电磁波辐射强度和频率范围有很大关系；分子结构越复杂，气体密度越大，则辐射越强，频率范围越广。氙灯就是采用原子量最大、核外电子最多，因而使电子运转所“规定”的轨道更多、更复杂的惰性气体——氙气，来做气体放电灯，这种灯即使在不很高的压强下，也能提供较大的发光强度和最接近日光的颜色。跟其他光源比较起来，氙灯能比较容易地做到很大功率，从几千瓦、几万瓦，直到几十万瓦，这样大的功率对其他光源来说是难以达到的。同时，氙灯的发光效率比白炽灯和碘钨灯都高，所以它发出的光线是极其强大的，光线的颜色又非常接近自然白光。这就无怪乎人们都夸它为小太阳了。",
+      "after": "一般说，提高气体放电灯内的气压，增大放电电流，就能使发光强度大为增加，光色也随之改善。但是我们不能无限止地提高气压与加大电流，因为这会给灯的制造带来越来越大的困难。于是人们又从其他方面探索，知道气体分子的结构，对于气体放电时电磁波辐射的强度和频率范围有很大关系；分子结构越复杂，气体的密度越大，则辐射越强，频率范围越广。氙灯就是采用原子量最大、核外电子最多，因而使电子运转所“规定”的轨道更多、更复杂的惰性气体——氙气，来做气体放电灯，这种灯即使在不很高的压强下，也能提供较大的发光强度和最接近日光的颜色。跟其他光源比较起来，氙灯能比较容易地做到很大的功率，从几千瓦、几万瓦，直到几十万瓦，这样大的功率对其他光源来说是难以达到的。同时，氙灯的发光效率比白炽灯和碘钨灯都高，所以它发出的光线是极其强大的，光线的颜色又非常接近自然白光。这就无怪乎人们都夸它为小太阳了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "氙灯除了要求比较严格工艺之外，还需要很多不平常的材料，如高纯度氙气，具有良好的发射电子本领的耐高温电极材料，和高质量的石英玻璃管等等。",
+      "after": "氙灯除了要求比较严格的工艺之外，还需要很多不平常的材料，如高纯度的氙气，具有良好的发射电子本领的耐高温电极材料，和高质量的石英玻璃管等等。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-multi-tube-xenon-fixture",
+      "before": "",
+      "after": "assets/restored/物理_2/088-multi-tube-xenon-fixture.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-upright-xenon-lamp-fixture",
+      "before": "",
+      "after": "assets/restored/物理_2/088-upright-xenon-lamp-fixture.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p147_0.jpg, assets/illus/物理_2/p147_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Original PDF page 160, printed 146; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Original PDF page 161, printed 147; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

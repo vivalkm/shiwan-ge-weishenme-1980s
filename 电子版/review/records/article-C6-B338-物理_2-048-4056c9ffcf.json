@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B338-物理_2-048-4056c9ffcf",
+  "kind": "article_transcription",
+  "article_id": "物理_2:048",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "4056c9ffcf1779bcddd36b6e89f3ebc7ff6c72599f3811f9e68b005ff789237f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:07:02.829281+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "山边石",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "这片加在镜头前面的有色玻璃叫做滤色镜。因为不同颜色的玻璃吸收光和允许通过光是不同，把滤色镜加在镜头前、能使照出照片给人以真实或特殊效果感觉。如果用黄色玻璃加在镜头前，蓝天中的白云就特别清晰。原来青色、蓝色在底片中感光特别灵敏，会使照片中的这一部分特別明亮，而黄玻璃却能大量地吸收由蓝天和别处散身来角青光、蓝光，不让它们通过，这就使得照片中青蓝色部分变暗、突出了别的部分，例如白云的轮廓。如果用红玻璃，由于红玻璃能大黄地吸收绿光和蓝光，使照片中蓝天和绿树变为深暗色，得到了如问在月光下照的像那种特殊效果了谁要想把照片拍得更好、淮就要祺好地熟悉…下光件能",
+      "after": "这片加在镜头前面的有色玻璃叫做滤色镜。因为不同颜色的玻璃吸收的光和允许通过的光是不同的，把滤色镜加在镜头前，能使照出的照片给人以真实的或特殊效果的感觉。如果用黄色玻璃加在镜头前，蓝天中的白云就特别清晰。原来青色、蓝色在底片中感光特别灵敏，会使照片中的这一部分特别明亮，而黄玻璃却能大量地吸收由蓝天和别处散射来的青光、蓝光，不让它们通过，这就使得照片中青蓝色部分变暗，突出了别的部分，例如白云的轮廓。如果用红玻璃，由于红玻璃能大量地吸收绿光和蓝光，使照片中蓝天和绿树变为深暗色，得到了如同在月光下照的像那种特殊效果了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "谁要想把照片拍得更好，谁就要很好地熟悉一下光的性能。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-camera-without-colour-filter",
+      "before": "",
+      "after": "assets/restored/物理_2/048-camera-without-colour-filter.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-camera-with-colour-filter",
+      "before": "",
+      "after": "assets/restored/物理_2/048-camera-with-colour-filter.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p072_0.jpg, assets/illus/物理_2/p072_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF page 86, printed 72; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF page 87, printed 73; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

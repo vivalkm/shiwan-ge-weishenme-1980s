@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B350-物理_2-094-6172cf8401",
+  "kind": "article_transcription",
+  "article_id": "物理_2:094",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "6172cf8401877ca212451d126607b3802e76e87a8404a193b5274a1ef3c0236c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:11:01.587698+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    169,
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "应书填",
+      "after": "朱章",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "原来，普通铁的分子和其他物质一样，由原子组成，原子是由原子核和绕核旋转的电子组成。电子除绕原子核运动外，它还绕自身轴线旋转，叫做自旋，原子内电子的这些运动，形成所谓环形分子电流。这些分子电流各自产生磁场，所以物质微粒都形成一个个小磁体，这些小磁体也有南极和北极。在不通电时，也就是在没有外磁场的作用情况下，这些分子电流的取向是混乱的，各自产生的磁场，彼此互相抵消，从外面来看整个铁就显示不出磁性来。当激磁线圈通入电流以后，由于该电流所产生的磁场的作用，各个物质微粒里的分子电流取向比较一致，各个分子电流所产生磁场方向，转向激磁线圈里电流所产生的磁场方向，这样，它们的磁性就不会抵消，因此这块铁就成为电磁铁了，具有吸引铁物质的本领。",
+      "after": "原来，普通铁的分子和其他物质一样，由原子组成，原子是由原子核和绕核旋转的电子组成。电子除绕原子核运动外，它还绕自身的轴线旋转，叫做自旋，原子内电子的这些运动，形成所谓环形分子电流。这些分子电流各自产生磁场，所以物质微粒都形成一个个小磁体，这些小磁体也有南极和北极。在不通电时，也就是在没有外磁场的作用情况下，这些分子电流的取向是混乱的，各自产生的磁场，彼此互相抵消，从外面来看整个铁就显示不出磁性来。当激磁线圈通入电流以后，由于该电流所产生的磁场的作用，各个物质微粒里的分子电流的取向比较一致，各个分子电流所产生的磁场方向，转向激磁线圈里电流所产生的磁场方向，这样，它们的磁性就不会抵消，因此这块铁就成为电磁铁了，具有吸引铁物质的本领。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0170",
+      "before": "",
+      "after": "assets/restored/物理_2/094-fig01-pdf0170.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0170",
+      "before": "",
+      "after": "assets/restored/物理_2/094-fig02-pdf0170.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p155_0.jpg, assets/illus/物理_2/p156_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Original PDF page 169, printed 155; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Original PDF page 170, printed 156; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Original PDF page 171, printed 157; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

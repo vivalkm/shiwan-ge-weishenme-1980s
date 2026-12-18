@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B332-物理_2-022-6d05f6139e",
+  "kind": "article_transcription",
+  "article_id": "物理_2:022",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "6d05f6139e7122a0805aa819f30d10ea5c9509310416153ae1da58e8663a5cdf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:56.722249+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    45,
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张世经",
+      "after": "林连宝",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p007",
+      "before": "那么冷空气就会自由自在地直闯进来，等到它走了一大段路，房间里的空气被它搞冷了以后，才被暖气片捕获住，这岂不是太晚了。卫兵总是把守住山关要道的。暖气片安置在窗子附近也正是这个道理。",
+      "after": "那么冷空气就会自由自在地直闯进来，等到它走了一大段路，房间里的空气被它搞冷了以后，才被暖气片捕获住，这岂不是太晚了吗？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "卫兵总是把守住山关要道的。暖气片安置在窗子附近，也正是这个道理。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0046",
+      "before": "",
+      "after": "assets/restored/物理_2/022-fig01-pdf0046.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0046",
+      "before": "",
+      "after": "assets/restored/物理_2/022-fig02-pdf0046.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig03-pdf0046",
+      "before": "",
+      "after": "assets/restored/物理_2/022-fig03-pdf0046.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p031_0.jpg, assets/illus/物理_2/p032_0.jpg, assets/illus/物理_2/p032_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Original PDF page 45, printed 31; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Original PDF page 46, printed 32; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Original PDF page 47, printed 33; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

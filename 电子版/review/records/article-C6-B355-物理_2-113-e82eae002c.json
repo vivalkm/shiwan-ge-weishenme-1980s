@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B355-物理_2-113-e82eae002c",
+  "kind": "article_transcription",
+  "article_id": "物理_2:113",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "e82eae002cb75c43a5c03272e9b2f84a3c65997acd74c74c96006008aaf12a57",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:12:50.138504+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    202,
+    203,
+    204
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "191",
+      "after": "190",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "你在山脚下大喊一声，不久就听到山谷里来的回声。在离高墙几十米的空旷地方喊一声，一会儿也会听到高墙的回声。原来声音是最空气的波动传播出去的，声波遇到山或墙壁反射回来，就成了回声。",
+      "after": "你在山脚下大喊一声，不久就听到山谷里来的回声。在离高墙几十米的空旷地方喊一声，一会儿也会听到高墙来的回声。原来声音是靠空气的波动传播出去的，声波遇到山或墙壁反射回来，就成了回声。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "现在，雷达利用一些自动装置与电子设备，能够自动把目标（飞机和轮船等）显示在它的指示器的荧光屏上，不用计算，就可以知道飞机或轮船的位置与距离了，再根据连续测量，可以求出目标的行进速度与方向。随着计算机技术的发展，近代的雷达，不仅能够自动追随活动的目标。如果雷达本身包含计算机或者与计算机联用，还可以做到测量、计算、跟踪自动化。",
+      "after": "现在，雷达利用一些自动装置与电子设备，能够自动把目标（飞机和轮船等）显示在它的指示器的荧光屏上，不用计算，就可以知道飞机或轮船的位置与距离了，再根据连续测量，可以求出目标的行进速度与方向。随着计算机技术的发展，近代的雷达，不仅能够自动追随活动的目标，如果雷达本身包含计算机或者与计算机联用，还可以做到测量、计算、跟踪自动化。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-echo-between-boy-and-mountains",
+      "before": "",
+      "after": "assets/restored/物理_2/113-echo-between-boy-and-mountains.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-radar-reflection-airplane",
+      "before": "",
+      "after": "assets/restored/物理_2/113-radar-reflection-airplane.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-radar-range-bearing-and-height",
+      "before": "",
+      "after": "assets/restored/物理_2/113-radar-range-bearing-and-height.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p189_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Original PDF page 202, printed 188; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Original PDF page 203, printed 189; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "Original PDF page 204, printed 190; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

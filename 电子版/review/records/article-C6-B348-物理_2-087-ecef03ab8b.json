@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B348-物理_2-087-ecef03ab8b",
+  "kind": "article_transcription",
+  "article_id": "物理_2:087",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ecef03ab8b6f1ccd590f9b54cd63346ebfc0d96c3568b184f9f150287df1e1e9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:10:22.218341+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    157,
+    158,
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "林哲夫",
+      "after": "蔡祖泉",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p006",
+      "before": "目前，点亮时的高压水银荧光灯里水银蒸气的压力，一般是3个大气压，所以是比较高的。你可能会问，如果我们在水银灯里面放进更多的水银，使水银蒸气的压力更高，那不是灯更亮了吗？这个问题很有意思。事实上在我国工业生产、科学实验的某些方面已经应用了水银蒸气压力更高的灯，达十几个或几十个大气压力，甚至更高。这种灯叫做超高压水银灯，里面放入了更多的水银。这种超高压水银灯在放电后产生的光线，是逐渐亮起来的，与高压水银灯一样。不过，超高压水银灯在亮足之后发出的光线，比高压水银荧光灯要更近似于太阳光，不需要荧光粉来改善，照在物体上的光色显得很自然。",
+      "after": "目前，点亮时的高压水银荧光灯里水银蒸气的压力，一般是3个大气压，所以是比较高的。你可能会问，如果我们在水银灯里面放进更多的水银，使水银蒸气的压力更高，那不是灯更亮了吗？这个问题很有意思。事实上在我国工业生产、科学实验的某些方面，已经应用了水银蒸气压力更高的灯，达十几个或几十个大气压力，甚至更高。这种灯叫做超高压水银灯，里面放入了更多的水银。这种超高压水银灯在放电后产生的光线，是逐渐亮起来的，与高压水银灯一样。不过，超高压水银灯在亮足之后发出的光线，比高压水银荧光灯要更近似于太阳光，不需要荧光粉来改善，照在物体上的光色显得很自然。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-mercury-street-light-fixture-and-lamp",
+      "before": "",
+      "after": "assets/restored/物理_2/087-mercury-street-light-fixture-and-lamp.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-street-illuminated-by-mercury-lamps",
+      "before": "",
+      "after": "assets/restored/物理_2/087-street-illuminated-by-mercury-lamps.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p145_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Original PDF page 157, printed 143; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Original PDF page 158, printed 144; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Original PDF page 159, printed 145; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Original PDF page 160, printed 146; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

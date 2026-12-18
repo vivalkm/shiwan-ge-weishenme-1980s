@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B328-物理_2-007-1c4d07be42",
+  "kind": "article_transcription",
+  "article_id": "物理_2:007",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "1c4d07be423d7c6d754c49706006e67f4eed71dc418b03a2f443de7038bf506c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:03:43.325210+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "10",
+      "after": "9",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "水一溅入热油锅，马上会产生“劈劈”“拍拍”一阵爆炸声。如果油花溅在皮肤上，还会烫起小泡，疼得很。",
+      "after": "水一溅入热油锅，马上会产生“劈劈”“拍拍”的一阵爆炸声。如果油花溅在皮肤上，还会烫起小泡，疼得很。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "这要从水受热后的变化说起：水加热到100°C，就达到了沸点，这时它从原来的液体状态变成气体状态，成了水蒸气。当一滴水落进了热油锅后，由于油的沸点一般都在200°C以上，加热后的油即使没有达到沸点，也早已超过100°C了，所以，水滴的温度立刻升到沸点，变成水蒸气。水变成蒸气以后，它的体积大约要加大1000多倍，这一个体积变化，不但进行得很快，同时又由于水比油重，所以小水点一滴进锅里就沉入锅底，而水蒸气又比油轻，它化成的水蒸气必然要上升跃出油面，因此引起了剧烈的震动，发出了响声和爆炸，溅起了油花。",
+      "after": "这要从水受热后的变化说起：水加热到100℃，就达到了沸点，这时它从原来的液体状态变成气体状态，成了水蒸气。当一滴水落进了热油锅后，由于油的沸点一般都在200℃以上，加热后的油即使没有达到沸点，也早已超过100℃了，所以，水滴的温度立刻升到沸点，变成水蒸气。水变成蒸气以后，它的体积大约要加大1000多倍，这一个体积的变化，不但进行得很快，同时又由于水比油重，所以小水点一滴进锅里就沉入锅底，而水蒸气又比油轻，它化成的水蒸气必然要上升跃出油面，因此引起了剧烈的震动，发出了响声和爆炸，溅起了油花。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-water-hot-oil-diagram",
+      "before": "",
+      "after": "assets/restored/物理_2/007-water-hot-oil-diagram.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-hot-oil-splash-kitchen",
+      "before": "",
+      "after": "assets/restored/物理_2/007-hot-oil-splash-kitchen.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p008_0.jpg, assets/illus/物理_2/p009_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Original PDF page 22, printed 8; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF page 23, printed 9; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

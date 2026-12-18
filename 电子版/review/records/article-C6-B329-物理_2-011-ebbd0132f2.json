@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B329-物理_2-011-ebbd0132f2",
+  "kind": "article_transcription",
+  "article_id": "物理_2:011",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ebbd0132f26311a826cfab505b0ada3f4382bb5c08c6e38994387a998af50ca8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:05.094426+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    31
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "18",
+      "after": "17",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "你可曾想过：为什么一般温度计的水银柱会跟着温度降低，自动降下来；而体温计用过以后，一定要用力甩几甩，水银柱才会降下来呢？",
+      "after": "你可曾想过：为什么一般温度计的水银柱会跟着温度的降低，自动降下来；而体温计用过以后，一定要用力甩几甩，水银柱才会降下来呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "这里的秘密在于：一般温度计玻璃管内径是一样大小的；体温计玻璃管内径的大小却不一样，而是在水银柱和水银球相接的地方做得特别细。当体温计放在口腔里的时候，水银球里的水银受热膨胀，它就从这个狭窄口子里挤上去。可是，当体温计从口腔里取出来以后，水银受冷再加上它本身具有的内聚力拚命收缩，结果使水银柱在玻璃内径特别狭的口子处断成两截。上面的一截是指示体温，由于它自身的内聚力，不会流回到水银球里。只有把体温计的头部朝下，用力甩几下，使上面一截水银柱在甩动的惯性作用下，回到下面的水银球里。",
+      "after": "这里的秘密在于：一般温度计玻璃管内径是一样大小的；体温计玻璃管内径的大小却不一样，而是在水银柱和水银球相接的地方做得特别细。当体温计放在口腔里的时候，水银球里的水银受热膨胀，它就从这个狭窄的口子里挤上去。可是，当体温计从口腔里取出来以后，水银受冷再加上它本身具有的内聚力拚命收缩，结果使水银柱在玻璃内径特别狭的口子处断成两截。上面的一截是指示体温，由于它自身的内聚力，不会流回到水银球里。只有把体温计的头部朝下，用力甩几下，使上面一截水银柱在甩动的惯性作用下，回到下面的水银球里。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-clinical-thermometer-constriction",
+      "before": "",
+      "after": "assets/restored/物理_2/011-clinical-thermometer-constriction.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p017_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Original PDF page 31, printed 17; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

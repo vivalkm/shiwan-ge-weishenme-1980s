@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B331",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:017",
+    "物理_2:018",
+    "物理_2:020",
+    "物理_2:019"
+  ],
+  "pdf_pages": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "input_article_sha256": {
+    "物理_2:017": "9c9371a65aaa21256258cf3ff54672c8021de36d8e9d9380cbb1d3e9c97758dc",
+    "物理_2:018": "e8a8497fed68cf24806d11322e84380bcaa01cd0d7c67a1501e82f1e86efe474",
+    "物理_2:020": "a1941e0816e7052083c47927ce9f15b9cffcd53a53c6729e221ff1b956a502da",
+    "物理_2:019": "2b4ccdf5a6b462a7fc8b339dafc96916187162ca3ece2698a18006b68b651a54"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:04:45.010960+00:00",
+  "updated_at": "2026-12-18T01:04:45.010970+00:00",
+  "finished_at": "2026-12-18T01:04:45.010973+00:00",
+  "completed": [
+    "物理_2:017",
+    "物理_2:018",
+    "物理_2:020"
+  ],
+  "remaining": [
+    "物理_2:019"
+  ],
+  "findings": [
+    "F088"
+  ],
+  "unresolved": [
+    "物理_2:019: Obsolete active-fire directions; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:017": "article-C6-B331-物理_2-017-04be634341",
+    "物理_2:018": "article-C6-B331-物理_2-018-fb0be7d1dd",
+    "物理_2:020": "article-C6-B331-物理_2-020-495a291611"
+  },
+  "record_ids": [
+    "mapping-C6-B331",
+    "mapping-C6-B331-41-folio",
+    "mapping-C6-B331-42-folio",
+    "article-C6-B331-物理_2-017-04be634341",
+    "article-C6-B331-物理_2-018-fb0be7d1dd",
+    "article-C6-B331-物理_2-020-495a291611"
+  ],
+  "reviewed_pdf_pages": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:017": "39d27afe42ac37ab543f80de9ad9d5aac5e6bcc07b8786cd347b2dbdbd18f855",
+    "物理_2:018": "9ed0d110724aca6ad85de448a5cfb8fb37183c34eccd5eb3febd0813848ad580",
+    "物理_2:020": "f600a79eb0503199e5cb55c416d61923076aec332d58d729fcc6ea7c15a1136f",
+    "物理_2:019": "2b4ccdf5a6b462a7fc8b339dafc96916187162ca3ece2698a18006b68b651a54"
+  },
+  "next_action": "Continue C6-B332 at Physics II 021 on PDF 44.",
+  "changed_files": [
+    "assets/restored/物理_2/017-pot-gentle-simmer.png",
+    "assets/restored/物理_2/017-pot-rapid-boiling.png",
+    "assets/restored/物理_2/020-flame-convection.png",
+    "assets/restored/物理_2/020-solar-convection.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B331-41-folio-only.png",
+    "review/evidence/pilot/C6-B331-42-folio-only.png",
+    "review/evidence/pilot/C6-B331-footers.png",
+    "review/findings/F088.json",
+    "review/records/article-C6-B331-物理_2-017-04be634341.json",
+    "review/records/article-C6-B331-物理_2-018-fb0be7d1dd.json",
+    "review/records/article-C6-B331-物理_2-020-495a291611.json",
+    "review/records/mapping-C6-B331-41-folio.json",
+    "review/records/mapping-C6-B331-42-folio.json",
+    "review/records/mapping-C6-B331.json",
+    "review/whole-pages/物理_2-0039.json",
+    "review/whole-pages/物理_2-0040.json",
+    "review/whole-pages/物理_2-0041.json",
+    "review/whole-pages/物理_2-0042.json",
+    "review/whole-pages/物理_2-0043.json",
+    "review/whole-pages/物理_2-0044.json",
+    "source/articles/物理_2/017.json",
+    "source/articles/物理_2/018.json",
+    "source/articles/物理_2/020.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

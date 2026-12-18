@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B353-物理_2-105-0a756aab62",
+  "kind": "article_transcription",
+  "article_id": "物理_2:105",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "0a756aab620b6d61c1a1ae74a282b0c6e7c5a2cf3c9776cd5658543dfc37fa06",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:12:08.295747+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    187,
+    188,
+    189
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "陈嘉榴",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "这是由于它们的频率（或波长）不一样。一般收音机收听的是中波和短波，它们频率范围是从几百千赫到20兆赫左右，波长从几百米到十几米。而电视广播用的是超短波，波长只有几米，因此一般收音机收不到电视广播声。如果我们把收音机的调谐回路改到了超短波范围，能不能收到电视广播的声音呢？还是不能。这又是什么原因？因为一般广播和电视广播的声音，加到载波（无线电波）上去的方法（调制形式）各不相同。一般广播采用调幅制，就是说，声音加到载波上去的方法，是使载波幅度的大小按声音的强弱而变化。收音机收到了这种载波，就按它幅度变化规律检出来还原成声音。在电视广播里，声音是采用调频制，也就是说，载波的频率按声音强弱而变化。载波的幅度是稳定不变的。这种载波即使被收音机收到了也检不出声音讯号来，因为它的幅度没有按声音的规律变化。",
+      "after": "这是由于它们的频率（或波长）不一样。一般收音机收听的是中波和短波，它们的频率范围是从几百千赫到20兆赫左右，波长从几百米到十几米。而电视广播用的是超短波，波长只有几米，因此一般收音机收不到电视广播的声音。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "如果我们把收音机的调谐回路改到了超短波范围，能不能收到电视广播的声音呢？还是不能。这又是什么原因呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "因为一般广播和电视广播的声音，加到载波（无线电波）上去的方法（调制形式）各不相同。一般广播采用调幅制，就是说，声音加到载波上去的方法，是使载波幅度的大小按声音的强弱而变化。收音机收到了这种载波，就按它的幅度变化的规律检出来还原成声音。在电视广播里，声音是采用调频制，也就是说，载波的频率按声音强弱而变化。载波的幅度是稳定不变的，这种载波即使被收音机收到了，也检不出声音讯号来，因为它的幅度没有按声音的规律变化。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "怎样使收音机能收听到电视广播的声音呢？只有用能检出调频电波调频收音机，才能收听电视广播的声音。当然，这个调频收音机还必须调到电视伴音频率（或波长）范围内，否则还是收不到的。",
+      "after": "怎样使收音机能收听到电视广播的声音呢？只有用能检出调频电波的调频收音机，才能收听电视广播的声音。当然，这个调频收音机还必须调到电视伴音的频率（或波长）范围内，否则还是收不到的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0188",
+      "before": "",
+      "after": "assets/restored/物理_2/105-fig01-pdf0188.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p174_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF page 187, printed 173; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Original PDF page 188, printed 174; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF page 189, printed 175; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

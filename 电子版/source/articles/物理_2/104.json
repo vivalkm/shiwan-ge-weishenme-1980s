@@ -3,38 +3,68 @@
   "id": "物理_2:104",
   "volume_id": "物理_2",
   "legacy_n": 104,
-  "title": "电子管收音机要等一会才响？",
-  "author": "刘家松",
+  "title": "为什么半导体收音机电源开关一开就响，电子管收音机要等一会才响？",
+  "author": "曹富津",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "要想收听广播节目，先得把收音机的电源插头插上，再打开收音机上的开关。嚓的一声，玻璃刻度盘后面的小电灯立刻亮起来了，这时喇叭里仍旧是静悄悄的，要耐心等一会儿，大概过了20秒钟以后，才有声音出来，而且这声音开始很轻，是逐渐大起来。",
-      "pdf_pages": null
+      "text": "要想收听广播节目，先得把收音机的电源插头插上，再打开收音机上的开关。嚓的一声，玻璃刻度盘后面的小电灯立刻亮起来了，这时喇叭里仍旧是静悄悄的，要耐心等一会儿，大概过了20秒钟以后，才有声音出来，而且这声音开始很轻，是逐渐大起来的。",
+      "pdf_pages": [
+        186
+      ]
+    },
+    {
+      "id": "fig-children-and-two-receivers",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        186
+      ],
+      "asset": "assets/restored/物理_2/104-children-and-two-receivers.png",
+      "asset_sha256": "aa5d3f88974bc8cb0d66db305973f75045e5a57042387617ecb6e63e1afb52c9"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "要想知道这是为什么，请你把收音机关掉，再把收音机挪动一下，使你能从收音机背后看到里面的零件。",
-      "pdf_pages": null
+      "pdf_pages": [
+        187
+      ]
+    },
+    {
+      "id": "fig-warming-valve-and-cold-transistor",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        187
+      ],
+      "asset": "assets/restored/物理_2/104-warming-valve-and-cold-transistor.png",
+      "asset_sha256": "c8347dd67d31907c56f98e4219cd2f3bb625a6bb4a870e4492ae9a659f2606a9"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "现在，再把收音机电源开关打开跟上次一样，小电灯亮了，可是电子管不是一下子亮起来，而是慢慢地亮起来的。开始是暗红色，最后才变成鲜红色，这时，喇叭里就有了声音了。",
-      "pdf_pages": null
+      "text": "现在，再把收音机的电源开关打开，跟上次一样，小电灯亮了，可是电子管不是一下子亮起来，而是慢慢地亮起来的。开始是暗红色，最后才变成鲜红色，这时，喇叭里就有了声音了。",
+      "pdf_pages": [
+        187
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "全部的秘密都在这里，电子管收音机不能一下子开啊正是因为电子管要加热到一定程度以后才能正常工作，这一段使电子管加热的时间，就是我们打开开关以后到听见声音时所需要等待的一段时间。",
-      "pdf_pages": null
+      "text": "全部的秘密都在这里，电子管收音机不能一下子开响，正是因为电子管要加热到一定程度以后才能正常工作，这一段使电子管加热的时间，就是我们打开开关以后到听见声音时所需要等待的一段时间。",
+      "pdf_pages": [
+        187
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "半导体收音机用的不是电子管，而是用半导体做成的晶体管，它根本没有灯丝，是在冷状态下工作的，所以就没有加热的问题，一接通电源，立刻就可以工作。（曹富津）",
-      "pdf_pages": null
+      "text": "半导体收音机用的不是电子管，而是用半导体做成的晶体管，它根本没有灯丝，是在冷状态下工作的，所以就没有加热的问题，一接通电源，立刻就可以工作。",
+      "pdf_pages": [
+        187
+      ]
     }
   ],
   "source": {
@@ -72,8 +102,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B352-物理_2-104-a247f481aa"
+    ]
   },
   "publication": {
     "cids": [

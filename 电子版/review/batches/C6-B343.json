@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "C6-B343",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:066",
+    "物理_2:067",
+    "物理_2:068",
+    "物理_2:065"
+  ],
+  "pdf_pages": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "input_article_sha256": {
+    "物理_2:066": "f048a52318abd7274867b351b120114444f05ee6f150ffa6d0161a7d008a661a",
+    "物理_2:067": "c368936e4f85a5f6a3e860be0db85eff6dcef8cb51d67368b8a9ec6155563f2f",
+    "物理_2:068": "7689f8cc2b4d84ba82d86441bd37b7de3d910780d3cc6c235e09a5f7c0776b1b",
+    "物理_2:065": "3dff1708d44bd11e808225f201f1efd2a5ee6f4373f641e7fa243eb26e7e2f3c"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:08:45.361620+00:00",
+  "updated_at": "2026-12-18T01:08:45.361634+00:00",
+  "finished_at": "2026-12-18T01:08:45.361638+00:00",
+  "completed": [
+    "物理_2:066",
+    "物理_2:067",
+    "物理_2:068"
+  ],
+  "remaining": [
+    "物理_2:065"
+  ],
+  "findings": [
+    "F091"
+  ],
+  "unresolved": [
+    "物理_2:065: Unsafe historical improvised fire-starting demonstration; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:066": "article-C6-B343-物理_2-066-4b4b8e4ff2",
+    "物理_2:067": "article-C6-B343-物理_2-067-41d35e3184",
+    "物理_2:068": "article-C6-B343-物理_2-068-1e0febbb0d"
+  },
+  "record_ids": [
+    "mapping-C6-B343",
+    "mapping-C6-B343-116-folio",
+    "article-C6-B343-物理_2-066-4b4b8e4ff2",
+    "article-C6-B343-物理_2-067-41d35e3184",
+    "article-C6-B343-物理_2-068-1e0febbb0d"
+  ],
+  "reviewed_pdf_pages": [
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:066": "d9e556d52c9d85f6134b8f6f815c497582c7fc251800e0f28ea3d6c517526feb",
+    "物理_2:067": "1b1778be83e29388497827a19ad3e7ea7a31b7021103d07cec2631c091ca277d",
+    "物理_2:068": "e83a42a1102c181facedba0504f836853673daebd4e1cd69b109376f5e65521f",
+    "物理_2:065": "3dff1708d44bd11e808225f201f1efd2a5ee6f4373f641e7fa243eb26e7e2f3c"
+  },
+  "next_action": "Continue C6-B344 at Physics II 069 on PDF 122.",
+  "changed_files": [
+    "assets/restored/物理_2/066-photoelectric-current-and-circuit-control.png",
+    "assets/restored/物理_2/067-fiber-optic-communication-and-layers.png",
+    "assets/restored/物理_2/068-atom-emits-light-when-energy-falls.png",
+    "assets/restored/物理_2/068-historical-lighting-montage.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B343-116-folio-only.png",
+    "review/evidence/pilot/C6-B343-footers.png",
+    "review/findings/F091.json",
+    "review/history/coverage/物理_2-75a70a5cc088fdb649ec6b1267b375397a27ea78945e414293b5aa893594e357.json",
+    "review/records/article-C6-B343-物理_2-066-4b4b8e4ff2.json",
+    "review/records/article-C6-B343-物理_2-067-41d35e3184.json",
+    "review/records/article-C6-B343-物理_2-068-1e0febbb0d.json",
+    "review/records/mapping-C6-B343-116-folio.json",
+    "review/records/mapping-C6-B343.json",
+    "review/whole-pages/物理_2-0116.json",
+    "review/whole-pages/物理_2-0117.json",
+    "review/whole-pages/物理_2-0118.json",
+    "review/whole-pages/物理_2-0119.json",
+    "review/whole-pages/物理_2-0120.json",
+    "review/whole-pages/物理_2-0121.json",
+    "source/articles/物理_2/066.json",
+    "source/articles/物理_2/067.json",
+    "source/articles/物理_2/068.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

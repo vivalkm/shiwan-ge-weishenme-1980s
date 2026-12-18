@@ -4,19 +4,54 @@
   "volume_id": "物理_2",
   "legacy_n": 109,
   "title": "为什么电视屏幕上有时候会出现重迭的影子？",
-  "author": "戴道宣黄聚定王增林",
+  "author": "陈嘉榴",
   "blocks": [
+    {
+      "id": "fig-viewers-and-shadowed-television-screen",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        196
+      ],
+      "asset": "assets/restored/物理_2/109-viewers-and-shadowed-television-screen.png",
+      "asset_sha256": "2896834f6f4dc3aa9b1a81cdb722a68723a803b747a538ae618f8b24b3e129ba"
+    },
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "无线电波在空间传播的时候，如果遇到了高大的建筑物、山峰等障碍物，就要发生折射或反射。",
-      "pdf_pages": null
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "id": "fig-television-multipath-signal-illustration",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        196
+      ],
+      "asset": "assets/restored/物理_2/109-television-multipath-signal-illustration.png",
+      "asset_sha256": "a1c9c33114dad25849076a60cb014c87e4a136c1d3c41454abda99969d83da85"
+    },
+    {
+      "id": "fig-three-element-television-aerial",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        196
+      ],
+      "asset": "assets/restored/物理_2/109-three-element-television-aerial.png",
+      "asset_sha256": "c09a7f110fa703fc402ea215f2d59a3a488ed8f5bb56bf5c2bf3cc2b513290ea"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "从电视发射台发出的无线电波，是向四面八方传播出去的，它一方面直接传播到接收天线，另一方面也可能传播到某一个高大建筑物上以后，再发生反射，这个反射出来的电波也会传播到接收天线上。这样两个电波，由于它们各自所走的路程不一样，到达接收天线的时间也就不一样，在电视机屏幕上出现的图像就有重迭的影子了。有时候也可能有很多重迭的影子，这是因为有好几个反射波被接收天线收到的缘故。如果有这种现象产生，旋转接收天线的方向，可以得到改善，最好是采用方向性较强的天线，例如用三根空心金属形，并将中间一根金属管弯成长条形的环状再用一根木头把这三根金属管连接起来，成为一个“王”字形的定向天线。采用这种天线可以减少反射电波的强度，经过仔细旋转天线的方向，使直接传来的电波最强，那么，图像上的重迭影子可以大大改善了。这里也需注意，如果使用了不适当的引入线，也会发生重迭的影子，这是由于电波在引入线两端产生的反射所造成的。",
-      "pdf_pages": null
+      "text": "从电视发射台发出的无线电波，是向四面八方传播出去的，它一方面直接传播到接收天线，另一方面也可能传播到某一个高大建筑物上以后，再发生反射，这个反射出来的电波也会传播到接收天线上。这样两个电波，由于它们各自所走的路程不一样，到达接收天线的时间也就不一样，在电视机屏幕上出现的图像就有重迭的影子了。有时候也可能有很多重迭的影子，这是因为有好几个反射波被接收天线收到的缘故。如果有这种现象产生，旋转接收天线的方向，可以得到改善，最好是采用方向性较强的天线，例如用三根空心金属管先排成三字形，并将中间的一根金属管弯成长条形的环状，再用一根木头把这三根金属管连接起来，成为一个“王”字形的定向天线。采用这种天线可以减少反射电波的强度，经过仔细旋转天线的方向，使直接传来的电波最强，那么，图像上的重迭影子可以大大改善了。这里也需注意，如果使用了不适当的引入线，也会发生重迭的影子，这是由于电波在引入线两端产生的反射所造成的。",
+      "pdf_pages": [
+        196,
+        197
+      ]
     }
   ],
   "source": {
@@ -54,8 +89,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B354-物理_2-109-580474af08"
+    ]
   },
   "publication": {
     "cids": [

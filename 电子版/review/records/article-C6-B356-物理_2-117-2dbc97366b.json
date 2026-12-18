@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B356-物理_2-117-2dbc97366b",
+  "kind": "article_transcription",
+  "article_id": "物理_2:117",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "2dbc97366b28ba3c281a44c00e1fc187df2e9435a5b23b4edddaaa8cb24c1ee7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:13:11.065379+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    213,
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的电话既能通话又能着见人像？",
+      "after": "为什么有的电话既能通话又能看见人像？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "用电话线传输电视虽与广播电视用无线电传送不同，但是，它们采取的制式却是相同的。一对电视电话的两端，都有摄像管连续地对图像进行扫描，扫描的速度同广播电视一样，每秒扫描25幅图像，每幅图像分成625行，所以一秒钟里要扫描15625行。为了避免图像的闪烁，又采用了隔行扫描方式，先扫描第一、三五、七、九等奇数行；然后再扫描二、四、六、八、十等偶数行这样每秒钟共扫描50幅图像。摄像管不停地对图像进行扫描所产生的电视信号，通过电话线的传输，就能在电视电话另一端的显像管上，重新还原显示出原来图像。",
+      "after": "用电话线传输电视虽与广播电视用无线电传送不同，但是，它们采取的制式却是相同的。一对电视电话的两端，都有摄像管连续地对图像进行扫描，扫描的速度同广播电视一样，每秒扫描25幅图像，每幅图像分成625行，所以一秒钟里要扫描15625行。为了避免图像的闪烁，又采用了隔行扫描方式，先扫描第一、三、五、七、九等奇数行；然后再扫描二、四、六、八、十等偶数行，这样每秒钟共扫描50幅图像。摄像管不停地对图像进行扫描所产生的电视信号，通过电话线的传输，就能在电视电话另一端的显像管上，重新还原显示出原来的图像。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "由于扫描的速度极快，图像信号的频带宽度达4～8兆赫，这样高的频率在电话线中传输衰耗是很大的，传送距离就很短，而且所用的线对的要求也很高。改进办法，一般是把扫描行数减半，把频带压缩到一兆赫以内，并在电话线上每隔1.7公里左右装一只均衡中继，使衰耗电信号，不断得到增强。",
+      "after": "由于扫描的速度极快，图像信号的频带宽度达4～8兆赫，这样高的频率在电话线中传输衰耗是很大的，传送距离就很短，而且所用的线对的要求也很高。改进办法，一般是把扫描行数减半，把频带压缩到一兆赫以内，并在电话线上每隔1.7公里左右装一只均衡中继器，使衰耗的电信号，不断得到增强。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "普通电话线是二线制的，也就是一只电话，需要用一对线连接到电话局。电视电话的电话线却不同，它是六线制的，即一只电视电话，要占用三对电话线，其中一对线用来通话，其余二对线则分别在两个方向，同时传输电视烈信信号。所以，电视电话是双向的，通话的双方都可强飞热看到。",
+      "after": "普通电话线是二线制的，也就是一只电话，需要用一对线连接到电话局。电视电话的电话线却不同，它是六线制的，即一只电视电话，要占用三对电话线，其中一对线用来通话，其余二对线则分别在两个方向，同时传输电视图像信号。所以，电视电话是双向的，通话的双方都可以互相看到。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "电视电话在电话线中的传输距离较长，一般可法十只公里，适用于市内电话网中。但由于电视中话频带较窄：它的图像分辨能力比不上工业电视和广播电视。",
+      "after": "电视电话在电话线中的传输距离较长，一般可达十几公里，适用于市内电话网中。但由于电视电话频带较窄，它的图像分辨能力比不上工业电视和广播电视。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0213",
+      "before": "",
+      "after": "assets/restored/物理_2/117-fig01-pdf0213.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-fig02-pdf0214",
+      "before": "",
+      "after": "assets/restored/物理_2/117-fig02-pdf0214.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p199_0.jpg, assets/illus/物理_2/p199_1.jpg, assets/illus/物理_2/p200_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Original PDF page 213, printed 199; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Original PDF page 214, printed 200; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Original PDF page 215, printed 201; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

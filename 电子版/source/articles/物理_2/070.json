@@ -4,49 +4,84 @@
   "volume_id": "物理_2",
   "legacy_n": 70,
   "title": "为什么说激光比太阳光亮？",
-  "author": "王荣祯",
+  "author": "李海沧",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "一种常用氦氖激光器，它射出一条鲜红的激光束，这束激光的总功率大约相当于25瓦电灯泡发出的光功率的千分之一，可是它却比太阳光还要亮！",
-      "pdf_pages": null
+      "text": "一种常用的氦氖激光器，它射出一条鲜红的激光束，这束激光的总功率大约相当于25瓦电灯泡发出的光功率的千分之一，可是它却比太阳光还要亮！",
+      "pdf_pages": [
+        125
+      ]
+    },
+    {
+      "id": "fig-helium-neon-laser-exterior",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        125
+      ],
+      "asset": "assets/restored/物理_2/070-helium-neon-laser-exterior.png",
+      "asset_sha256": "b0bc019b2ecf67419a93b0d96f6f71901d3f8d8a1178fe46a2e6b6edfdff2130"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "为什么小小的激光束竟然比太阳光还要亮呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        125
+      ]
+    },
+    {
+      "id": "fig-brightness-and-beam-spread-illustration",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        126
+      ],
+      "asset": "assets/restored/物理_2/070-brightness-and-beam-spread-illustration.png",
+      "asset_sha256": "319b9226e345ae1a5863c6472013016d71e52dd7410980b5232766d440bd544a"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "原来，一种光的亮度高低，并不是单单看这光源的发光功率的大小，还要看光线集中的程度。严格地说，亮度是光源在单位面积上，向某一方向单位立体角内发射的光功率。也就是说，同样光功率的两束光，在单位面积上如果它们的发射角不同亮度就不同，发射角小，光线集中，那么亮度就高。",
-      "pdf_pages": null
+      "text": "原来，一种光的亮度高低，并不是单单看这光源的发光功率的大小，还要看光线集中的程度。严格地说，亮度是光源在单位面积上，向某一方向的单位立体角内发射的光功率。也就是说，同样光功率的两束光，在单位面积上，如果它们的发射角不同，亮度就不同，发射角小，光线集中，那么亮度就高。",
+      "pdf_pages": [
+        125,
+        126
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "在地球上看月球，月球虽则明亮如镜，但测量一下它的亮度，才只有蜡烛光亮度一半。太阳光可以算是亮度很高的光吧！它比蜡烛光亮度要高30万倍，可是，同发射角极小，光线非常集中的氦氖激光相比，亮度要弱几十倍甚至上百倍。",
-      "pdf_pages": null
+      "text": "在地球上看月球，月球虽则明亮如镜，但测量一下它的亮度，才只有蜡烛光亮度的一半。太阳光可以算是亮度很高的光吧！它比蜡烛光亮度要高30万倍，可是，同发射角极小，光线非常集中的氦氖激光相比，亮度要弱几十倍甚至上百倍。",
+      "pdf_pages": [
+        126
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "在各种激光当中，氦氖激光只能算个“小家伙”，“金刚大力士”还有的是！有一种巨脉冲激光器，能在十亿分之一秒钟内发出一个强大的光脉冲，亮度可比太阳光高二百亿倍左右。目前，科学家还可以做出更亮的激光来。",
-      "pdf_pages": null
+      "pdf_pages": [
+        126
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "亮度高有什么用呢？中等的激光会聚起来，可以在焦点上产生几千度，甚至上万度的高温。在这样的高温下，几乎一切物质都会化成一缕青烟。因此激光可以用来加工各种硬、脆、韧的材料；可以打只有头发丝十分之一的微孔，进行高速、精密加工。还可以进行焊接和表面处理等。现在激光已成为一种高、精、尖的加工工具。",
-      "pdf_pages": null
+      "pdf_pages": [
+        126
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "利用高亮度的激光，在医学上，可以做外科手术刀（称光刀）；军事上，用来作为一种武器，去截击敌人飞机和导弹等等。",
-      "pdf_pages": null
+      "pdf_pages": [
+        127
+      ]
     }
   ],
   "source": {
@@ -84,8 +119,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B344-物理_2-070-e89557d700"
+    ]
   },
   "publication": {
     "cids": [

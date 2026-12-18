@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B329-物理_2-010-a995866778",
+  "kind": "article_transcription",
+  "article_id": "物理_2:010",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "a995866778f44a03be6978439c36c2766a5902bac5348a666ef4f14e795f9994",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:02.441636+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有温度计里装酒精，有的装水银？",
+      "after": "为什么有的温度计里装酒精，有的装水银？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "17",
+      "after": "16",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p003",
+      "before": "红色的液柱是酒精，银白色液柱是水银。",
+      "after": "红色的液柱是酒精，银白色的液柱是水银。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "酒精和水银各有不同的职能，酒精是很“耐寒”的，它在-117°C才会凝结，就是在地球上温度最低的南极洲，酒精温度计也能用。水银就不同了，在-39°C就凝结。水银凝固后，失去了流动性，即使周围的温度继续下降，水银也不能再指示温度了。在我国东北有些地方，冬季的气温常在一40°，因此在这些比较寒冷的地方只适宜用酒精温度计。",
+      "after": "酒精和水银各有不同的职能，酒精是很“耐寒”的，它在-117°C才会凝结，就是在地球上温度最低的南极洲，酒精温度计也能用。水银就不同了，在-39°C就凝结。水银凝固后，失去了流动性，即使周围的温度继续下降，水银也不能再指示温度了。在我国东北有些地方，冬季的气温常在-40°C，因此在这些比较寒冷的地方只适宜用酒精温度计。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "可是，酒精也有个大缺点，就是同样重量酒精和水银，要使它们的温度升高1°C所花的热量，酒精比水银大得多。使酒精升高（或降低）I°C的热量大约可以使水银升高（或降低）20°C。对于同样的温度变化，水银温度计比酒精温度计又灵敏得多。因此在作科学实验中，或是在测量人的体温时，一般都用水银温度计。水银温度计还有一个优点，就是能用来测量高温，因为它的沸点高达356.6°C。",
+      "after": "可是，酒精也有个大缺点，就是同样重量的酒精和水银，要使它们的温度升高1°C所花的热量，酒精比水银大得多。使酒精升高（或降低）1°C的热量，大约可以使水银升高（或降低）20°C。对于同样的温度变化，水银温度计比酒精温度计又灵敏得多。因此在作科学实验中，或是在测量人的体温时，一般都用水银温度计。水银温度计还有一个优点，就是能用来测量高温，因为它的沸点高达356.6°C。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-sealed-mercury-and-alcohol-thermometers",
+      "before": "",
+      "after": "assets/restored/物理_2/010-sealed-mercury-and-alcohol-thermometers.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Original PDF page 29, printed 15; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Original PDF page 30, printed 16; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

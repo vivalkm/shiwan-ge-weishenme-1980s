@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B347-物理_2-082-3289da4029",
+  "kind": "article_transcription",
+  "article_id": "物理_2:082",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "3289da402992dc46775520f8703d17eb92d18967a5cb083322dd57433bf467f9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:10:06.037701+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "山边石",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "凡是在不应通电的地方发生了通电的现象，就是“漏电”。为什么会漏电呢？原因很多，但主要发生在输电线路较多，例如路边的树木长高了穿过了电线，电线经过与树枝间不断地摩擦，擦破了外面绝缘包皮，导线就和树枝接触，遇到天雨，树枝潮湿了变成导电的东西，这就发生了漏电。又如室内的电线使用年份很久了，如果绝缘包皮霉烂变质，原来是绝缘的物质变成不绝缘了，就会局部导电，这也是漏电的一个普遍的原因。凡是两根电线上有导电的东西就会有电流通过，有电流通过的物体（如潮湿的树枝和变了质的包皮）就要发热。通过电流越大热度就越高，过高了就要引起火灾，我们有时听到“走电失火”的事故，走电就是漏电的通俗说法。",
+      "after": "凡是在不应通电的地方发生了通电的现象，就是“漏电”。为什么会漏电呢？原因很多，但主要发生在输电线路较多，例如路边的树木长高了，穿过了电线，电线经过与树枝间不断地摩擦，擦破了外面的绝缘包皮，导线就和树枝接触，遇到天雨，树枝潮湿了变成导电的东西，这就发生了漏电。又如室内的电线使用年份很久了，如果绝缘包皮霉烂变质，原来是绝缘的物质变成不绝缘了，就会局部导电，这也是漏电的一个普遍的原因。凡是两根电线上有导电的东西就会有电流通过，有电流通过的物体（如潮湿的树枝和变了质的包皮）就要发热。通过电流越大，热度就越高，过高了就要引起火灾，我们有时听到“走电失火”的事故，走电就是漏电的通俗说法。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "有人说，线路上装有保险丝，漏电了保险丝会烧断，这是错误的，漏电不一定会烧断保险丝，漏电的物体好象一个电器用具如电炉那样在白白地消耗电能，不一定会烧掉保险丝。只有在线路发生短路，也就是两根电线直接相碰时候，电流极大，保险丝才会烧断，或者漏电的程度很严重；通过的电流超过了保险丝负荷时才会烧断保险丝，所以室内的电线和电器用具要注意检查，才能避免漏电事故。",
+      "after": "有人说，线路上装有保险丝，漏电了保险丝会烧断，这是错误的，漏电不一定会烧断保险丝，漏电的物体好象一个电器用具如电炉那样在白白地消耗电能，不一定会烧掉保险丝。只有在线路发生短路，也就是两根电线直接相碰的时候，电流极大，保险丝才会烧断，或者漏电的程度很严重，通过的电流超过了保险丝的负荷时才会烧断保险丝，所以，室内的电线和电器用具要注意检查，才能避免漏电事故。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0150",
+      "before": "",
+      "after": "assets/restored/物理_2/082-fig01-pdf0150.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p136_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Original PDF page 150, printed 136; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Original PDF page 151, printed 137; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

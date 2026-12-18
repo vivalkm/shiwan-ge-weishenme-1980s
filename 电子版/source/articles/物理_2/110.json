@@ -4,25 +4,42 @@
   "volume_id": "物理_2",
   "legacy_n": 110,
   "title": "为什么电视屏幕上有时会出现滚动的黑条？",
-  "author": "除嘉榴",
+  "author": "陈嘉榴",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "当你看电视的时候，有时会看见屏幕上有一条或两条又粗又黑的黑条，不停地上下滚动着，屏幕上的图像也会随着波动。这是什么原因引起的呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        197
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "原来，电视台每秒钟传送25个画面，而每个画面前后传送两次，那就是说，每秒钟要传送50个完整的图像。如果碰到电视机使用的电源系统不稳定，在整流出来的直流中就会出现交流成份，干扰画面的亮暗。如果这时市电的频率恰好是标准的50赫，那么，这种干扰引起的后果，就是在屏幕上呈现一条或两条不滚动的横向黑条子。如果市电的频率低于50赫，那么与电视台工作场频产生差频，就会在屏幕上出现一条或两条向下移动的横向黑条子。例如：当市电为49赫时，在屏幕上会有一条或两条黑条子，每秒钟从上到下移动一次。",
-      "pdf_pages": null
+      "pdf_pages": [
+        197,
+        198
+      ]
+    },
+    {
+      "id": "fig-television-screen-with-two-horizontal-bars",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        197
+      ],
+      "asset": "assets/restored/物理_2/110-television-screen-with-two-horizontal-bars.png",
+      "asset_sha256": "b1fd2246a5fc3092c45c3317a9e677de4a7730c2a3daf5320370f2f4b809a8c5"
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "但有些电视接收机，特别是电子管式的电视机，出现滚动的黑条是由于电视机本身质量有问题而引起的。例如：整流电路滤波不良或电源变压器离显像管太近，而变压器外壳隔离又不好，这样，变压器中漏出来的交流磁场也会干扰显像管。由于电源频率不是严格的每秒50赫，而电视台发出的同步信号则是严格的50赫，结果两者的差频就形成屏幕上的滚动黑条了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        198
+      ]
     }
   ],
   "source": {
@@ -60,8 +77,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B354-物理_2-110-f9f8b4c201"
+    ]
   },
   "publication": {
     "cids": [

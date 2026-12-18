@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "C6-B350",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:093",
+    "物理_2:094",
+    "物理_2:096",
+    "物理_2:095"
+  ],
+  "pdf_pages": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+  ],
+  "input_article_sha256": {
+    "物理_2:093": "1633b9dd7d6abaf988d601c195899f55d84594d26682e3359c8efc812abbf774",
+    "物理_2:094": "4a1d3d23579ad624455b92eebdd093ec21e8a3eb756a899f27367066af2bf859",
+    "物理_2:096": "d9cbf613091bc77ceb05704c69eb62673435a56f412a4b5e58da6c8ff488ae4c",
+    "物理_2:095": "21cbc3ddcdfd27a8bcbfb25fbc99c163f7cf44783951159d616e64d45e460c90"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:11:07.247192+00:00",
+  "updated_at": "2026-12-18T01:11:07.247203+00:00",
+  "finished_at": "2026-12-18T01:11:07.247206+00:00",
+  "completed": [
+    "物理_2:093",
+    "物理_2:094",
+    "物理_2:096"
+  ],
+  "remaining": [
+    "物理_2:095"
+  ],
+  "findings": [
+    "F095"
+  ],
+  "unresolved": [
+    "物理_2:095: Original illustrated red-hot material demonstration presents an actionable injury hazard; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:093": "article-C6-B350-物理_2-093-b22831ad06",
+    "物理_2:094": "article-C6-B350-物理_2-094-6172cf8401",
+    "物理_2:096": "article-C6-B350-物理_2-096-68d268f130"
+  },
+  "record_ids": [
+    "mapping-C6-B350",
+    "mapping-C6-B350-171-folio",
+    "mapping-C6-B350-173-folio",
+    "article-C6-B350-物理_2-093-b22831ad06",
+    "article-C6-B350-物理_2-094-6172cf8401",
+    "article-C6-B350-物理_2-096-68d268f130"
+  ],
+  "reviewed_pdf_pages": [
+    168,
+    169,
+    170,
+    171,
+    173,
+    174
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:093": "f49384cb05216917a6781a69eed371140904ff51a2b6f9f3edc311cac0b0ce5f",
+    "物理_2:094": "9e33ff9582e5974a919d706dcee658a8f1feebd8f2deef92b79f2e6949597e19",
+    "物理_2:096": "2700eee47fb40e4ada7111691a796ea83df1721848de0500d78b01c4206038c1",
+    "物理_2:095": "21cbc3ddcdfd27a8bcbfb25fbc99c163f7cf44783951159d616e64d45e460c90"
+  },
+  "next_action": "Continue C6-B351 at Physics II 097 on PDF 175.",
+  "changed_files": [
+    "assets/restored/物理_2/093-fig01-pdf0169.png",
+    "assets/restored/物理_2/094-fig01-pdf0170.png",
+    "assets/restored/物理_2/094-fig02-pdf0170.png",
+    "assets/restored/物理_2/096-fig01-pdf0173.png",
+    "assets/restored/物理_2/096-fig02-pdf0174.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B350-171-folio-only.png",
+    "review/evidence/pilot/C6-B350-173-folio-only.png",
+    "review/evidence/pilot/C6-B350-footers.png",
+    "review/findings/F095.json",
+    "review/history/coverage/物理_2-520b26f9e8e86ba87c4660ca196b8fe5aacf713ca7436977b8851c1993bff754.json",
+    "review/records/article-C6-B350-物理_2-093-b22831ad06.json",
+    "review/records/article-C6-B350-物理_2-094-6172cf8401.json",
+    "review/records/article-C6-B350-物理_2-096-68d268f130.json",
+    "review/records/mapping-C6-B350-171-folio.json",
+    "review/records/mapping-C6-B350-173-folio.json",
+    "review/records/mapping-C6-B350.json",
+    "review/whole-pages/物理_2-0169.json",
+    "review/whole-pages/物理_2-0170.json",
+    "review/whole-pages/物理_2-0171.json",
+    "review/whole-pages/物理_2-0173.json",
+    "review/whole-pages/物理_2-0174.json",
+    "source/articles/物理_2/093.json",
+    "source/articles/物理_2/094.json",
+    "source/articles/物理_2/096.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

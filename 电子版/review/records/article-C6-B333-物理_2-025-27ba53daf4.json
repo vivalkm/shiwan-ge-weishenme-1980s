@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B333-物理_2-025-27ba53daf4",
+  "kind": "article_transcription",
+  "article_id": "物理_2:025",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "27ba53daf40347fb9eee3b20513640a4be2a650fbf160d225b313ed08d81dc6b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:05:14.927327+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "屋權下的冰柱是怎样形成的？",
+      "after": "屋檐下的冰柱是怎样形成的？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "徐青山",
+      "after": "山边石",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "37",
+      "after": "36",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "要形成冰柱，一定要同时有两种温度：一种是能融化积雪的0°C以上的温度；一种是能使雪水冻结的0°C以下的温度。在一个天气里，怎么会有两种不同的温度同时存在呢？",
+      "after": "要形成冰柱，一定要同时有两种温度：一种是能融化积雪的0℃以上的温度；一种是能使雪水冻结的0℃以下的温度。在一个天气里，怎么会有两种不同的温度同时存在呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "原来是这样的：在晴朗的天气里，当温度只有摄氏零下1～2度时，太阳光虽然照着大地，但斜射过来的光线并没有使地面上的雪融化。不过在正对着太阳光的倾斜屋面上，几乎被太阳直晒着，温度比地面高，因此这时屋面上的雪能融化。被融化了的雪水从屋檐流下，但屋檐底下的温度仍旧在冰点以下，流下来的水滴，就自然地凝结起来了，接着第二滴雪水滴到这个已经凝结的冰滴上，也冻了起来，第三滴、第四滴……逐渐形成了挂在屋檐下的冰柱。（山边石）",
+      "after": "原来是这样的：在晴朗的天气里，当温度只有摄氏零下1～2度时，太阳光虽然照着大地，但斜射过来的光线并没有使地面上的雪融化。不过在正对着太阳光的倾斜屋面上，几乎被太阳直晒着，温度比地面高，因此这时屋面上的雪能融化。被融化了的雪水从屋檐流下，但屋檐底下的温度仍旧在冰点以下，流下来的水滴，就自然地凝结起来了，接着第二滴雪水滴到这个已经凝结的冰滴上，也冻了起来，第三滴、第四滴……逐渐形成了挂在屋檐下的冰柱。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-roof-eaves-icicles-diagram",
+      "before": "",
+      "after": "assets/restored/物理_2/025-roof-eaves-icicles-diagram.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Original PDF page 50, printed 36; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

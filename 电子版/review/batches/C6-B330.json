@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "C6-B330",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:013",
+    "物理_2:014",
+    "物理_2:016",
+    "物理_2:015"
+  ],
+  "pdf_pages": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "input_article_sha256": {
+    "物理_2:013": "379601903845ff1786f4ae5079e7f36f956b100281354275645ce91bb2ef13d8",
+    "物理_2:014": "58b21abd3dcbfe3cf316f7706781c17eff66918838daed9e34a5c3b0f053b420",
+    "物理_2:016": "b4ad747326ad559f6ea41cb3ef5967415855a48aa923a2325bb9d52a581f508e",
+    "物理_2:015": "69548d070cf812b9e77823db4d957663b8cc6e8821ae9516fbb8ca2fff2049aa"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:04:28.507419+00:00",
+  "updated_at": "2026-12-18T01:04:28.507432+00:00",
+  "finished_at": "2026-12-18T01:04:28.507435+00:00",
+  "completed": [
+    "物理_2:013",
+    "物理_2:014",
+    "物理_2:016"
+  ],
+  "remaining": [
+    "物理_2:015"
+  ],
+  "findings": [
+    "F087"
+  ],
+  "unresolved": [
+    "物理_2:015: Historical burn-risk demonstration; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:013": "article-C6-B330-物理_2-013-41d8366071",
+    "物理_2:014": "article-C6-B330-物理_2-014-fd31820615",
+    "物理_2:016": "article-C6-B330-物理_2-016-2bf3651dbd"
+  },
+  "record_ids": [
+    "mapping-C6-B330",
+    "mapping-C6-B330-35-folio",
+    "mapping-C6-B330-36-folio",
+    "article-C6-B330-物理_2-013-41d8366071",
+    "article-C6-B330-物理_2-014-fd31820615",
+    "article-C6-B330-物理_2-016-2bf3651dbd"
+  ],
+  "reviewed_pdf_pages": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:013": "fccad83c599cfb80a5d830af0b0b9d5295d7b5f72648b5f141f0e867929a649c",
+    "物理_2:014": "1340a1ffd5c911c7edb1a0614c5e1b97c3411110b592a135e3af467695199e6a",
+    "物理_2:016": "e1ebc97cef296865f12cdc689f86d75895552a809ce1228f798e3f1eb058f50d",
+    "物理_2:015": "69548d070cf812b9e77823db4d957663b8cc6e8821ae9516fbb8ca2fff2049aa"
+  },
+  "next_action": "Continue C6-B331 at Physics II 017 on PDF 38.",
+  "changed_files": [
+    "assets/restored/物理_2/013-overflowing-starch-porridge-and-bubbles.png",
+    "assets/restored/物理_2/014-convection-versus-bubbling-pots.png",
+    "assets/restored/物理_2/016-altitude-and-mine-boiling-points.png",
+    "assets/restored/物理_2/016-kettle-at-standard-boiling-point.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B330-35-folio-only.png",
+    "review/evidence/pilot/C6-B330-36-folio-only.png",
+    "review/evidence/pilot/C6-B330-footers.png",
+    "review/findings/F087.json",
+    "review/records/article-C6-B330-物理_2-013-41d8366071.json",
+    "review/records/article-C6-B330-物理_2-014-fd31820615.json",
+    "review/records/article-C6-B330-物理_2-016-2bf3651dbd.json",
+    "review/records/mapping-C6-B330-35-folio.json",
+    "review/records/mapping-C6-B330-36-folio.json",
+    "review/records/mapping-C6-B330.json",
+    "review/whole-pages/物理_2-0034.json",
+    "review/whole-pages/物理_2-0035.json",
+    "review/whole-pages/物理_2-0036.json",
+    "review/whole-pages/物理_2-0037.json",
+    "review/whole-pages/物理_2-0038.json",
+    "source/articles/物理_2/013.json",
+    "source/articles/物理_2/014.json",
+    "source/articles/物理_2/016.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B334-物理_2-032-40a3532d52",
+  "kind": "article_transcription",
+  "article_id": "物理_2:032",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "40a3532d521116a8c9ec8bacb3059ecd8dd7780cea7dbe5915cae54d5f8ec010",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:05:46.073546+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    60,
+    61
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "刘有常",
+      "after": "山边石",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p003",
+      "before": "夏天，在烈日照射下，你摸铁和木头的时候觉得怎样？我们会觉得铁比木头热得多。虽然情况跟前面刚刚相反，道理却是一个。因为我们人的体温是37°C左右，如果气温达到40°C，也就是说，这时候的铁和木头都比人的体温高，由于铁传热比木头快，所以我们就觉得铁比木头烫得多。",
+      "after": "夏天，在烈日照射下，你摸铁和木头的时候觉得怎样？我们会觉得铁比木头热得多。虽然情况跟前面的刚刚相反，道理却是一个。因为我们人的体温是37°C左右，如果气温达到40°C，也就是说，这时候的铁和木头都比人的体温高，由于铁传热比木头快，所以我们就觉得铁比木头烫得多。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-metal-wood-seasonal-touch",
+      "before": "",
+      "after": "assets/restored/物理_2/032-metal-wood-seasonal-touch.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Original PDF page 60, printed 46; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Original PDF page 61, printed 47; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

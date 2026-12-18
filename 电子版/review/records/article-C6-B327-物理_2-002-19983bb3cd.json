@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B327-物理_2-002-19983bb3cd",
+  "kind": "article_transcription",
+  "article_id": "物理_2:002",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "19983bb3cdb5a809577c014bb29c22f03f84eebde462e5f82b1862eccc32879a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:03:27.992367+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    16,
+    17
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "山边石",
+      "after": "吴麟初",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "火车车厢的玻璃窗总是两层的，因为，在冬天或较冷的天气里，如果只有一层玻璃窗，这层玻璃就成了冷空气和热空气的媒介物，车厢里热空气温度就会降低到跟外面冷空气差不多，车厢内空气里多余的水汽也会在玻璃上凝成霜、露，影响玻璃的透明性另外，尽管玻璃窗缝踪很小，小风仍旧会从窗缝里源源不绝地钻进来，这样，车厢内要受到冷风，同时车厢里的热量也容易外散，降低了车内的温度。",
+      "after": "火车车厢的玻璃窗总是两层的，因为，在冬天或较冷的天气里，如果只有一层玻璃窗，这层玻璃就成了冷空气和热空气的媒介物，车厢里热空气的温度就会降低到跟外面的冷空气差不多，车厢内空气里多余的水汽也会在玻璃上凝成霜、露，影响玻璃的透明性。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "另外，尽管玻璃窗的缝隙很小，小风仍旧会从窗缝里源源不绝地钻进来，这样，车厢内要受到冷风。同时车厢里的热量也容易外散，降低了车厢内的温度。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "空气比起别物质来是不易传热，用空气来做个隔层，车厢好象穿了一件棉衣，外层玻璃虽已很冷，内层玻璃还可以很暖，这就不容易受到外面冷空气的侵袭了。",
+      "after": "空气比起别的物质来是不易传热的，用空气来做个隔层，车厢好象穿了一件棉衣，外层玻璃虽已很冷，内层玻璃还可以很暖，这就不容易受到外面冷空气的侵袭了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "除了车願以外，在北方，为了保暖，房屋的窗子也常用两层玻璃窗。",
+      "after": "除了车厢以外，在北方，为了保暖，房屋的窗子也常用两层玻璃窗。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fig01-pdf0017",
+      "before": "",
+      "after": "assets/restored/物理_2/002-fig01-pdf0017.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p002_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original PDF page 16, printed 2; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF page 17, printed 3; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

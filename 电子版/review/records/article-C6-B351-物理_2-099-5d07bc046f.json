@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B351-物理_2-099-5d07bc046f",
+  "kind": "article_transcription",
+  "article_id": "物理_2:099",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "5d07bc046fab9794c8ba15e83e278f34f64c8507c249bb9841075c4c7a4b375a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:11:21.450441+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "曹富津",
+      "after": "贡光禹",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "当你打开电子管收音机的外壳，你能看见里面有好几个电子管，而且每个电子管内壁上有着一层银灰色的薄膜。这是为什么呢？",
+      "after": "当你打开电子管收音机的外壳，你能看见里面有好几个电子管，而且每个电子管的内壁上有着一层银灰色的薄膜。这是为什么呢？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "电子管又叫真空管。顾名思义，电子管内部是抽掉了空气的。为什么电子管要抽成真空呢？因为最简单的电子管有两个电极——阳极和阴极，当加上电压，灯丝炽热后，阴极内部电子得到了较大的能量，就能克服金属表面的阻碍而跳出来。这时候，如果电子管的阳极上有正电压，这些跳出来的电子就向阳极奔去。假若这时候电子管里还残留着空气，那么跳出来的电子就会同空气里的气体分子相碰撞，把气体分子中的电子撞出来，使气体分子变成带正电离子。当这些离子移向阴极时，以一定的速度去撞击阴极，这样一来，电子管阴极的表面很快就被撞坏了。所以真空度是与电子管的寿命有密切关系的。",
+      "after": "电子管又叫真空管。顾名思义，电子管内部是抽掉了空气的。为什么电子管要抽成真空呢？因为最简单的电子管有两个电极——阳极和阴极，当加上电压，灯丝炽热后，阴极内部电子得到了较大的能量，就能克服金属表面的阻碍而跳出来。这时候，如果电子管的阳极上有正电压，这些跳出来的电子就向阳极奔去。假若这时候电子管里还残留着空气，那么跳出来的电子就会同空气里的气体分子相碰撞，把气体分子中的电子撞出来，使气体分子变成带正电的离子。当这些离子移向阴极时，以一定的速度去撞击阴极，这样一来，电子管阴极的表面很快就被撞坏了。所以真空度是与电子管的寿命有密切关系的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-two-vacuum-tubes",
+      "before": "",
+      "after": "assets/restored/物理_2/099-two-vacuum-tubes.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-vacuum-tube-getter-and-silver-deposit",
+      "before": "",
+      "after": "assets/restored/物理_2/099-vacuum-tube-getter-and-silver-deposit.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p164_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF page 178, printed 164; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF page 179, printed 165; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

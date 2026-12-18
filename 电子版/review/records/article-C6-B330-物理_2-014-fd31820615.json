@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B330-物理_2-014-fd31820615",
+  "kind": "article_transcription",
+  "article_id": "物理_2:014",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "fd318206155d6d68b5f3a0ac5bea439b33efb1c0f53f5d224a686c13658061e4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:22.592494+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "湜介",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "烧水时候，只要看到沸腾起来，就知道水已开透了；这时候水已经热到100°C。",
+      "after": "烧水的时候，只要看到沸腾起来，就知道水已开透了，这时候的水已经热到100℃。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "当我们烧冷稀饭的时候，锅子放在火上不一会，就听到锅里咕嘟咕嘟地翻腾，揭开锅盖，只见又是蒸气，又是气泡。你可能想稀饭该是热透了吧。可是一吃到嘴里，还是冷的。这究竟是怎么回事呢？冷稀饭是比较粘稠的胶状物体，流动性很差，不能象液体那样受热后就上下对流。当我们把装冷稀饭的锅子放在火上，锅底上的稀饭受热后，由于不能上升，就继续留在锅底受热，饭粒外面包着的水分受热后很快沸腾生成气泡在稀饭里乱窜，形成沸腾的假象。这时候，上层的冷稀饭由于不能下沉到锅底受热只能从上升的蒸气泡中吸收极少量的热量，所以还是不热。因此烧冷稀饭时，最好先在锅里烧一点水，等水沸腾了再倒入稀饭，这就容易热透了。",
+      "after": "当我们烧冷稀饭的时候，锅子放在火上不一会，就听到锅里咕嘟咕嘟地翻腾，揭开锅盖，只见又是蒸气，又是气泡。你可能想稀饭该是热透了吧。可是一吃到嘴里，还是冷的。这究竟是怎么回事呢？冷稀饭是比较粘稠的胶状物体，流动性很差，不能象液体那样受热后就上下对流。当我们把装冷稀饭的锅子放在火上，锅底上的稀饭受热后，由于不能上升，就继续留在锅底受热，饭粒外面包着的水分受热后很快沸腾生成气泡在稀饭里乱窜，形成沸腾的假象。这时候，上层的冷稀饭由于不能下沉到锅底受热，只能从上升的蒸气泡中吸收极少量的热量，所以还是不热。因此烧冷稀饭时，最好先在锅里烧一点水，等水沸腾了再倒入稀饭，这就容易热透了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-convection-versus-bubbling-pots",
+      "before": "",
+      "after": "assets/restored/物理_2/014-convection-versus-bubbling-pots.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p020_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Original PDF page 34, printed 20; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Original PDF page 35, printed 21; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

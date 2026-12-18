@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B344-物理_2-070-e89557d700",
+  "kind": "article_transcription",
+  "article_id": "物理_2:070",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "e89557d7004a2b337395d67dee4cc80298fdba6e288e9436ab5e2f84dda3072e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:08:58.562041+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    125,
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王荣祯",
+      "after": "李海沧",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "一种常用氦氖激光器，它射出一条鲜红的激光束，这束激光的总功率大约相当于25瓦电灯泡发出的光功率的千分之一，可是它却比太阳光还要亮！",
+      "after": "一种常用的氦氖激光器，它射出一条鲜红的激光束，这束激光的总功率大约相当于25瓦电灯泡发出的光功率的千分之一，可是它却比太阳光还要亮！",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "原来，一种光的亮度高低，并不是单单看这光源的发光功率的大小，还要看光线集中的程度。严格地说，亮度是光源在单位面积上，向某一方向单位立体角内发射的光功率。也就是说，同样光功率的两束光，在单位面积上如果它们的发射角不同亮度就不同，发射角小，光线集中，那么亮度就高。",
+      "after": "原来，一种光的亮度高低，并不是单单看这光源的发光功率的大小，还要看光线集中的程度。严格地说，亮度是光源在单位面积上，向某一方向的单位立体角内发射的光功率。也就是说，同样光功率的两束光，在单位面积上，如果它们的发射角不同，亮度就不同，发射角小，光线集中，那么亮度就高。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "在地球上看月球，月球虽则明亮如镜，但测量一下它的亮度，才只有蜡烛光亮度一半。太阳光可以算是亮度很高的光吧！它比蜡烛光亮度要高30万倍，可是，同发射角极小，光线非常集中的氦氖激光相比，亮度要弱几十倍甚至上百倍。",
+      "after": "在地球上看月球，月球虽则明亮如镜，但测量一下它的亮度，才只有蜡烛光亮度的一半。太阳光可以算是亮度很高的光吧！它比蜡烛光亮度要高30万倍，可是，同发射角极小，光线非常集中的氦氖激光相比，亮度要弱几十倍甚至上百倍。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-helium-neon-laser-exterior",
+      "before": "",
+      "after": "assets/restored/物理_2/070-helium-neon-laser-exterior.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-brightness-and-beam-spread-illustration",
+      "before": "",
+      "after": "assets/restored/物理_2/070-brightness-and-beam-spread-illustration.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p111_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Original PDF page 125, printed 111; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF page 126, printed 112; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Original PDF page 127, printed 113; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

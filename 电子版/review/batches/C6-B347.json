@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "C6-B347",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:081",
+    "物理_2:082",
+    "物理_2:083",
+    "物理_2:084"
+  ],
+  "pdf_pages": [
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+  ],
+  "input_article_sha256": {
+    "物理_2:081": "8e45f8613681588700248b02f1a4c5e8e5a516cac14455350bae8a66d17c50b6",
+    "物理_2:082": "024430b5507ac0e6a54a5141b55fa4edfb5995dac2b0198df452a78b1ec80b9b",
+    "物理_2:083": "a63edebc385b17738d7ce4e95b752feda2d74fc9b3954dd20263239058d7bd74",
+    "物理_2:084": "0710bdb2df8f28daab98ce5cd33f23e85b31579eb72357fb20f8e35beb48c389"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:10:09.235852+00:00",
+  "updated_at": "2026-12-18T01:10:09.235865+00:00",
+  "finished_at": "2026-12-18T01:10:09.235867+00:00",
+  "completed": [
+    "物理_2:081",
+    "物理_2:082"
+  ],
+  "remaining": [
+    "物理_2:083",
+    "物理_2:084"
+  ],
+  "findings": [
+    "F092",
+    "F093"
+  ],
+  "unresolved": [
+    "物理_2:083: Unsafe historical live-conductor handling; original archive unchanged.",
+    "物理_2:084: Unsafe historical mains fuse procedure; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:081": "article-C6-B347-物理_2-081-cc1ca1f180",
+    "物理_2:082": "article-C6-B347-物理_2-082-3289da4029"
+  },
+  "record_ids": [
+    "mapping-C6-B347",
+    "mapping-C6-B347-151-folio",
+    "article-C6-B347-物理_2-081-cc1ca1f180",
+    "article-C6-B347-物理_2-082-3289da4029"
+  ],
+  "reviewed_pdf_pages": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:081": "1faf7df3274c66c44224f0e5181ec8ca808ca946716e46ab0ae63de2f05a4134",
+    "物理_2:082": "d0b21aaab9088f3a58cb44649b5ec33efc0aaee7930a3b942e059a6194e7b5dd",
+    "物理_2:083": "a63edebc385b17738d7ce4e95b752feda2d74fc9b3954dd20263239058d7bd74",
+    "物理_2:084": "0710bdb2df8f28daab98ce5cd33f23e85b31579eb72357fb20f8e35beb48c389"
+  },
+  "next_action": "Continue C6-B348 at Physics II 085 on PDF 154.",
+  "changed_files": [
+    "assets/restored/物理_2/081-fig01-pdf0148.png",
+    "assets/restored/物理_2/081-fig02-pdf0149.png",
+    "assets/restored/物理_2/082-fig01-pdf0150.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B347-151-folio-only.png",
+    "review/evidence/pilot/C6-B347-footers.png",
+    "review/findings/F092.json",
+    "review/findings/F093.json",
+    "review/history/coverage/物理_2-2b9bde7fdff9578acec7a842f805f1dd3f59b11b4e1f9ce3b7344921da909553.json",
+    "review/records/article-C6-B347-物理_2-081-cc1ca1f180.json",
+    "review/records/article-C6-B347-物理_2-082-3289da4029.json",
+    "review/records/mapping-C6-B347-151-folio.json",
+    "review/records/mapping-C6-B347.json",
+    "review/whole-pages/物理_2-0149.json",
+    "review/whole-pages/物理_2-0150.json",
+    "review/whole-pages/物理_2-0151.json",
+    "source/articles/物理_2/081.json",
+    "source/articles/物理_2/082.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B334-物理_2-029-15d06b35ff",
+  "kind": "article_transcription",
+  "article_id": "物理_2:029",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "15d06b35ff53981ae308ed90d5584b180655a312825e316e373b84850f8f6b6c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:05:38.081933+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "徐青山",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "夏天，大家都要搧扇子，吹电风扇，扇子搧在身上为什么会凉快呢？有人说，因为扇子把空气给搧凉了。",
+      "after": "夏天，大家都要搧扇子，吹电风扇。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "扇子搧在身上为什么会凉快呢？有人说，因为扇子把空气给搧凉了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "不信，请用温度计在电风扇跟前去吹吹看！你会看到温度计的水银柱始终是不变的。",
+      "after": "不信，请用温度计在电风扇跟前去吹吹看！你会看到，温度计的水银柱始终是不变的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "我们的身体无时无刻不在散发热量和水分，这些水分蒸发的时候，会带走身体的一部分热量，我们就感到凉快。搧扇子，一方面是赶走罩在身体附近热空气，让周围的冷空气赶快流过来补充；另一方面使身体的蒸发加快，因为蒸发越快，我们身体散失的热量也越多，就越感到凉快。",
+      "after": "我们的身体无时无刻不在散发热量和水分，这些水分蒸发的时候，会带走身体的一部分热量，我们就感到凉快。搧扇子，一方面是赶走罩在身体附近的热空气，让周围的冷空气赶快流过来补充；另一方面使身体的蒸发加快，因为蒸发越快，我们身体散失的热量也越多，就越感到凉快。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-fan-airflow",
+      "before": "",
+      "after": "assets/restored/物理_2/029-fan-airflow.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Original PDF page 56, printed 42; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Original PDF page 57, printed 43; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

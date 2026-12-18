@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B353-物理_2-108-f8cf3fed6b",
+  "kind": "article_transcription",
+  "article_id": "物理_2:108",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f8cf3fed6b8f6a7c80592e8434e7926f5e3c4df100be7b76c9716d466fd74ae9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:12:17.002372+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "吴安甫",
+      "after": "戴道宣、黄聚定、王增林",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "fig-fig01-pdf0194",
+      "before": "",
+      "after": "assets/restored/物理_2/108-fig01-pdf0194.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p180_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Original PDF page 194, printed 180; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Original PDF page 195, printed 181; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

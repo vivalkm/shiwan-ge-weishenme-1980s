@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B331-物理_2-020-495a291611",
+  "kind": "article_transcription",
+  "article_id": "物理_2:020",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "495a291611e2c1c8ff8c50ea85372db41dd2559167649e2f40cc818756ed1269",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:42.491148+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    42,
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "贾冰如",
+      "after": "俞乐",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "不论是夏天或冬天，是早晨或晚上，你大概都会遇到一阵阵或大或小的风。有时候，微风拂面，惬人心意：有时候狂风怒号，飞沙走石。可是你有否想过，风是怎样形成的？",
+      "after": "不论是夏天或冬天，是早晨或晚上，你大概都会遇到一阵阵或大或小的风。有时候，微风拂面，惬人心意；有时候狂风怒号，飞沙走石。可是你有否想过，风是怎样形成的？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "大大小小的风，都是太阳照射的结果。我们知道在地面附近10公里左右的高度内，厚厚地覆盖着一层空气（对流层）。在阳光的照射下，海洋上空与陆地上空的空气冷热程度是不一样的，假如你取同样体积、不同温度的空气来称一下，就会发现热空气比冷空气要轻一些。正是由于这个缘故，所以温度较高的热空气就会从地面向天空升起；当四周冷空气流过来补充的时候，就形成了我们天天所遇到的风。正因为热空气比冷空气轻，热空气总是向上升，所以人们在烧水煮饭的时候，总是把水壶或锅子放在火的上面。假如你能留意一下，还可以发现教室里的气窗都开得较高；公共汽车的气窗，甚至是开在车顶上的呢！",
+      "after": "大大小小的风，都是太阳照射的结果。我们知道在地面附近10公里左右的高度内，厚厚地覆盖着一层空气（对流层）。在阳光的照射下，海洋上空与陆地上空的空气冷热程度是不一样的，假如你取同样体积、不同温度的空气来称一下，就会发现热空气比冷空气要轻一些。正是由于这个缘故，所以温度较高的热空气就会从地面向天空升起；当四周冷空气流过来补充的时候，就形成了我们天天所遇到的风。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "正因为热空气比冷空气轻，热空气总是向上升，所以人们在烧水煮饭的时候，总是把水壶或锅子放在火的上面。假如你能留意一下，还可以发现教室里的气窗都开得较高；公共汽车的气窗，甚至是开在车顶上的呢！",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-solar-convection",
+      "before": "",
+      "after": "assets/restored/物理_2/020-solar-convection.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-flame-convection",
+      "before": "",
+      "after": "assets/restored/物理_2/020-flame-convection.png",
+      "why": "Retained original scan figure and source label."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Original PDF page 42, printed 28; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Original PDF page 43, printed 29; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Original PDF page 44, printed 30; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

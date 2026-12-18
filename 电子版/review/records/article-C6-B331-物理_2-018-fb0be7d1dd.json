@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B331-物理_2-018-fb0be7d1dd",
+  "kind": "article_transcription",
+  "article_id": "物理_2:018",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "fb0be7d1dd438b35d3c40ef3761a13a2afcf6e8220163169a11e74606a1cec1a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:04:39.650544+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    40,
+    41
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "柴容易着火？",
+      "after": "在同温度的情况下，木屑为什么比大块木柴容易着火？",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨谋",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p002",
+      "before": "一块木柴和一堆木屑，虽然是同样数量，但是木柴和空气的接触面是有限的。木屑却不同了，每粒木屑周围都和空气接触，如果把这些空气接触面加起来，就比木柴的接触面要增加几十倍、几百倍。同时木屑里的水分容易蒸发，比较干燥。因此在同样着火点下，木屑要比木柴容易着火得多。",
+      "after": "一块木柴和一堆木屑，虽然是同样的数量，但是木柴和空气的接触面是有限的。木屑却不同了，每粒木屑周围都和空气接触，如果把这些空气接触面加起来，就比木柴的接触面要增加几十倍、几百倍。同时木屑里的水分容易蒸发，比较干燥。因此在同样的着火点下，木屑要比木柴容易着火得多。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Original PDF page 40, printed 26; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Original PDF page 41, printed 27; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

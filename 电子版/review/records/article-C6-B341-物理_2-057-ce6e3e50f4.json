@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B341-物理_2-057-ce6e3e50f4",
+  "kind": "article_transcription",
+  "article_id": "物理_2:057",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ce6e3e50f431ed1ccad05971d6ce8b51f5d74c2d5dc00cbf0999a3444fd2a25a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:07:56.327677+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    101,
+    102
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨谋",
+      "after": "赵易林",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "在寂静的晚上，有时候，空中有好几条探照灯的光线划破了黑夜的长空，交叉地移动着，一忽儿，银光的一端又结成团，真可说是蔚为壮观！你有没有想到：探照灯光线为什么能够平行地照射出来？",
+      "after": "在寂静的晚上，有时候，空中有好几条探照灯的光线，划破了黑夜的长空，交叉地移动着，一忽儿，银光的一端又结成一团，真可说是蔚为壮观！你有没有想到：探照灯的光线为什么能够平行地照射出来？",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "原来探照灯的外壳，都是做成象碗的形状，这种形状叫做抛物面。它的内壁涂得非常光亮，使灯光照在内壁上，能够很好地反射出去。而H灯泡正是装在这个抛物面的焦点J。这样，从灯泡发射出来的光线，照到内璧后再反射出去时，这些光线，就能比较平行地照射出去了。",
+      "after": "原来探照灯的外壳，都是做成象碗的形状，这种形状叫做抛物面。它的内壁涂得非常光亮，使灯光照在内壁上，能够很好地反射出去。而且灯泡正是装在这个抛物面的焦点上。这样，从灯泡发射出来的光线，照到内壁后再反射出去时，这些光线，就能比较平行地照射出去了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "由于灯滟的发光区域不可能都在焦点f，或者抛物面做得不十分小确时，光线就不能很好平行地照射出去。手电筒的光线不能平行直射，就是这个原因。探照灯做得比较精确，所以它的灯光能平行地照射出去",
+      "after": "由于灯泡的发光区域不可能都在焦点上，或者抛物面做得不十分正确时，光线就不能很好平行地照射出去。手电筒的光线不能平行直射，就是这个原因。探照灯做得比较精确，所以它的灯光能平行地照射出去。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-crossed-searchlight-beams",
+      "before": "",
+      "after": "assets/restored/物理_2/057-crossed-searchlight-beams.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-parallel-reflected-rays",
+      "before": "",
+      "after": "assets/restored/物理_2/057-parallel-reflected-rays.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p087_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Original PDF page 101, printed 87; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Original PDF page 102, printed 88; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

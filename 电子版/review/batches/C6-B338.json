@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "C6-B338",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:045",
+    "物理_2:047",
+    "物理_2:048",
+    "物理_2:046"
+  ],
+  "pdf_pages": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "input_article_sha256": {
+    "物理_2:045": "287cebe79876c3e2d8c938748e51ed855ef2e6bfd1353a4801b06a039368846b",
+    "物理_2:047": "a567de119cde3d9f6e9d0297326f8ded5e4189af7935277755cfea67edbe2e0c",
+    "物理_2:048": "374b2b2c732f2a14677bb4db03d8fb2b68c9bfb617a6bed2dd1df1b7f2c6851e",
+    "物理_2:046": "e49610e973322cde23a5d342f07de9b3784cad3cefc1a5e9b9c657ad707f8760"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:07:05.433383+00:00",
+  "updated_at": "2026-12-18T01:07:05.433394+00:00",
+  "finished_at": "2026-12-18T01:07:05.433397+00:00",
+  "completed": [
+    "物理_2:045",
+    "物理_2:047",
+    "物理_2:048"
+  ],
+  "remaining": [
+    "物理_2:046"
+  ],
+  "findings": [
+    "F090"
+  ],
+  "unresolved": [
+    "物理_2:046: Actionable use of a spear in the historical discussion; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:045": "article-C6-B338-物理_2-045-6de0c4535a",
+    "物理_2:047": "article-C6-B338-物理_2-047-ed0037aa82",
+    "物理_2:048": "article-C6-B338-物理_2-048-4056c9ffcf"
+  },
+  "record_ids": [
+    "mapping-C6-B338",
+    "mapping-C6-B338-84-folio",
+    "article-C6-B338-物理_2-045-6de0c4535a",
+    "article-C6-B338-物理_2-047-ed0037aa82",
+    "article-C6-B338-物理_2-048-4056c9ffcf"
+  ],
+  "reviewed_pdf_pages": [
+    80,
+    81,
+    84,
+    85,
+    86,
+    87
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:045": "7119998a84c879b7d5100f25b689498225db01a113d120fff0163f5e8a1e4b7a",
+    "物理_2:047": "f4279b392cc5e02d69168bc2214dbf99ff52312c958e1eea95e8c4fad7d1c688",
+    "物理_2:048": "f37d3e3285accc68270e037c3066494d71a61b6103b7a5beb88f3655e4229c32",
+    "物理_2:046": "e49610e973322cde23a5d342f07de9b3784cad3cefc1a5e9b9c657ad707f8760"
+  },
+  "next_action": "Continue C6-B339 at Physics II 049 on PDF 87.",
+  "changed_files": [
+    "assets/restored/物理_2/045-sea-light-spectrum.png",
+    "assets/restored/物理_2/047-paint-in-daylight.png",
+    "assets/restored/物理_2/047-paint-in-lamplight.png",
+    "assets/restored/物理_2/048-camera-with-colour-filter.png",
+    "assets/restored/物理_2/048-camera-without-colour-filter.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B338-84-folio-only.png",
+    "review/evidence/pilot/C6-B338-footers.png",
+    "review/findings/F090.json",
+    "review/history/coverage/物理_2-938b4b0a000626eef3b5663e6e7f39476a43909f304d0abb57823c74cea4753f.json",
+    "review/records/article-C6-B338-物理_2-045-6de0c4535a.json",
+    "review/records/article-C6-B338-物理_2-047-ed0037aa82.json",
+    "review/records/article-C6-B338-物理_2-048-4056c9ffcf.json",
+    "review/records/mapping-C6-B338-84-folio.json",
+    "review/records/mapping-C6-B338.json",
+    "review/whole-pages/物理_2-0081.json",
+    "review/whole-pages/物理_2-0084.json",
+    "review/whole-pages/物理_2-0085.json",
+    "review/whole-pages/物理_2-0086.json",
+    "review/whole-pages/物理_2-0087.json",
+    "source/articles/物理_2/045.json",
+    "source/articles/物理_2/047.json",
+    "source/articles/物理_2/048.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

@@ -4,61 +4,98 @@
   "volume_id": "物理_2",
   "legacy_n": 29,
   "title": "搧扇子为什么会凉快？",
-  "author": "",
+  "author": "徐青山",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "夏天，大家都要搧扇子，吹电风扇，扇子搧在身上为什么会凉快呢？有人说，因为扇子把空气给搧凉了。",
-      "pdf_pages": null
+      "text": "夏天，大家都要搧扇子，吹电风扇。",
+      "pdf_pages": [
+        56
+      ]
+    },
+    {
+      "id": "p001a",
+      "kind": "paragraph",
+      "text": "扇子搧在身上为什么会凉快呢？有人说，因为扇子把空气给搧凉了。",
+      "pdf_pages": [
+        56
+      ]
+    },
+    {
+      "id": "fig-fan-airflow",
+      "kind": "illustration",
+      "text": "扇子带动冷空气与热空气",
+      "pdf_pages": [
+        56
+      ],
+      "asset": "assets/restored/物理_2/029-fan-airflow.png",
+      "asset_sha256": "1820d5ee12bdaed9e0a3ee923e20e915bbc72cdab6d2fe0de9a45867ecfd96d9"
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "这种说法对不对呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "不对。完全说错了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "不信，请用温度计在电风扇跟前去吹吹看！你会看到温度计的水银柱始终是不变的。",
-      "pdf_pages": null
+      "text": "不信，请用温度计在电风扇跟前去吹吹看！你会看到，温度计的水银柱始终是不变的。",
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "可见，扇子或者是电风扇并不能把空气吹凉。",
-      "pdf_pages": null
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "可以继续再做这个实验：你洒些同空气温度一样的水在温度计的水银球上，然后再用电风扇吹。这下子你可以看到，水银柱开始降下来了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "这是怎么回事呢？因为，温度计的水银球上的水在蒸发的时候，要消耗热量。这样一来，水银球的温度就降低了，于是，温度计的水银柱就降下来了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        56
+      ]
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "我们的身体无时无刻不在散发热量和水分，这些水分蒸发的时候，会带走身体的一部分热量，我们就感到凉快。搧扇子，一方面是赶走罩在身体附近热空气，让周围的冷空气赶快流过来补充；另一方面使身体的蒸发加快，因为蒸发越快，我们身体散失的热量也越多，就越感到凉快。",
-      "pdf_pages": null
+      "text": "我们的身体无时无刻不在散发热量和水分，这些水分蒸发的时候，会带走身体的一部分热量，我们就感到凉快。搧扇子，一方面是赶走罩在身体附近的热空气，让周围的冷空气赶快流过来补充；另一方面使身体的蒸发加快，因为蒸发越快，我们身体散失的热量也越多，就越感到凉快。",
+      "pdf_pages": [
+        56,
+        57
+      ]
     },
     {
       "id": "p009",
       "kind": "paragraph",
       "text": "在潮湿无风的日子里，蒸发作用进行得很慢，甚至停止进行，所以我们感到特别闷热；在干燥有风的日子里，蒸发很快，因此，我们觉得十分爽快舒适。",
-      "pdf_pages": null
+      "pdf_pages": [
+        57
+      ]
     }
   ],
   "source": {
@@ -96,8 +133,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B334-物理_2-029-15d06b35ff"
+    ]
   },
   "publication": {
     "cids": [

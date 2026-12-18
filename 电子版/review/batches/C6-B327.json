@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "C6-B327",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:001",
+    "物理_2:002",
+    "物理_2:003",
+    "物理_2:004"
+  ],
+  "pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "input_article_sha256": {
+    "物理_2:001": "9b8e0c378918398dd139b6ab9fd8ecd954d28ec7a1c747f71e14828c8228e52e",
+    "物理_2:002": "2bec5d24330c2bf55ce8ce42808533295b415ed8effbf45a3a3699d623accf68",
+    "物理_2:003": "6cbbdb7a71989914baeb7770c1d6d2424a36f29dec2610e7ad5cd5678102f6db",
+    "物理_2:004": "db5350717442089125478c470e8687c9370e5f77c2c2b918e88f06787ae11f16"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:03:34.169745+00:00",
+  "updated_at": "2026-12-18T01:03:34.169755+00:00",
+  "finished_at": "2026-12-18T01:03:34.169758+00:00",
+  "completed": [
+    "物理_2:001",
+    "物理_2:002",
+    "物理_2:003"
+  ],
+  "remaining": [
+    "物理_2:004"
+  ],
+  "findings": [
+    "F084"
+  ],
+  "unresolved": [
+    "物理_2:004: Unsafe historical freshly boiled water and pressure demonstration; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:001": "article-C6-B327-物理_2-001-79599ab87c",
+    "物理_2:002": "article-C6-B327-物理_2-002-19983bb3cd",
+    "物理_2:003": "article-C6-B327-物理_2-003-1eaf8c2769"
+  },
+  "record_ids": [
+    "mapping-C6-B327",
+    "article-C6-B327-物理_2-001-79599ab87c",
+    "article-C6-B327-物理_2-002-19983bb3cd",
+    "article-C6-B327-物理_2-003-1eaf8c2769"
+  ],
+  "reviewed_pdf_pages": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:001": "32b6291157bd083a8a23b9b95d7d089c9ae13991dd50bdeb372b019408a00eed",
+    "物理_2:002": "cc4583dcab4b013dc262fa78d50db174a435d6d78bea6bf5029c4405a649cb6d",
+    "物理_2:003": "f1bfc53839b6eab9e96ebe86cf3d31c4a9cc0fbde314f0f761b9acaa1f1a8e98",
+    "物理_2:004": "db5350717442089125478c470e8687c9370e5f77c2c2b918e88f06787ae11f16"
+  },
+  "next_action": "Continue C6-B328 at Physics II 005 on PDF 20.",
+  "changed_files": [
+    "assets/restored/物理_2/001-fig01-pdf0015.png",
+    "assets/restored/物理_2/001-fig02-pdf0015.png",
+    "assets/restored/物理_2/001-fig03-pdf0016.png",
+    "assets/restored/物理_2/001-fig04-pdf0016.png",
+    "assets/restored/物理_2/002-fig01-pdf0017.png",
+    "assets/restored/物理_2/003-fig01-pdf0018.png",
+    "assets/restored/物理_2/003-fig02-pdf0018.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B327-footers.png",
+    "review/findings/F084.json",
+    "review/history/coverage/物理_2-fd332d2948be6a5ca7b7df5ef83bf85c74eab92ac138d283fc3358ddac2c523b.json",
+    "review/records/article-C6-B327-物理_2-001-79599ab87c.json",
+    "review/records/article-C6-B327-物理_2-002-19983bb3cd.json",
+    "review/records/article-C6-B327-物理_2-003-1eaf8c2769.json",
+    "review/records/mapping-C6-B327.json",
+    "review/whole-pages/物理_2-0015.json",
+    "review/whole-pages/物理_2-0016.json",
+    "review/whole-pages/物理_2-0017.json",
+    "review/whole-pages/物理_2-0018.json",
+    "source/articles/物理_2/001.json",
+    "source/articles/物理_2/002.json",
+    "source/articles/物理_2/003.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

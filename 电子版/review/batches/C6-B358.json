@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "C6-B358",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:128",
+    "物理_2:133",
+    "物理_2:125",
+    "物理_2:126",
+    "物理_2:127"
+  ],
+  "pdf_pages": [
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241
+  ],
+  "input_article_sha256": {
+    "物理_2:128": "f134de9976b74ed6fedea4f70277df1aacde50b9167908588fa9315f74806bf1",
+    "物理_2:125": "b6e277b2d53cc4558a470c137720f909110eca7b1e327b3314b6845633f40d3c",
+    "物理_2:126": "90bcac8f4aed3fb28be44f43e76c0ef22656e541206204dd821ff19661d2a79c",
+    "物理_2:127": "b9297a0ca3640cb3c3f329c4e1c9738ecae9e116518bb8929143f55d34cb191a",
+    "物理_2:133": "f5ca798edc47a3c2a570bc79dbc29da21b81b60599ba8365ca30db3f0e741190"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:13:50.671674+00:00",
+  "updated_at": "2026-12-18T01:13:50.671684+00:00",
+  "finished_at": "2026-12-18T01:13:50.671686+00:00",
+  "completed": [
+    "物理_2:128",
+    "物理_2:133"
+  ],
+  "remaining": [
+    "物理_2:125",
+    "物理_2:126",
+    "物理_2:127"
+  ],
+  "findings": [
+    "F098",
+    "F099",
+    "F100"
+  ],
+  "unresolved": [
+    "物理_2:125: Nuclear-weapon effects and real-world weapon material on editorial hold; archive unchanged.",
+    "物理_2:126: Weapon-specific nuclear material on editorial hold; archive unchanged.",
+    "物理_2:127: Weapon-specific nuclear material on editorial hold; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:128": "article-C6-B358-物理_2-128-5d129aff23",
+    "物理_2:133": "article-C6-B358-物理_2-133-50b55798fb"
+  },
+  "record_ids": [
+    "mapping-C6-B358",
+    "mapping-C6-B358-238-folio",
+    "article-C6-B358-物理_2-128-5d129aff23",
+    "article-C6-B358-物理_2-133-50b55798fb"
+  ],
+  "reviewed_pdf_pages": [
+    238,
+    239,
+    240,
+    241
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:128": "bb629375bd584fb02349cf1eb9577b8593d8f1e9dca0ac82016922813e816020",
+    "物理_2:133": "9ff7caf386617c50e14e8113c759e371d5857462d51709c0730fb2e87965a140",
+    "物理_2:125": "b6e277b2d53cc4558a470c137720f909110eca7b1e327b3314b6845633f40d3c",
+    "物理_2:126": "90bcac8f4aed3fb28be44f43e76c0ef22656e541206204dd821ff19661d2a79c",
+    "物理_2:127": "b9297a0ca3640cb3c3f329c4e1c9738ecae9e116518bb8929143f55d34cb191a"
+  },
+  "next_action": "Continue C6-B359 at Medicine I 001 on PDF 15.",
+  "changed_files": [
+    "assets/restored/物理_2/128-sunlight-photovoltaic.png",
+    "assets/restored/物理_2/133-fusion-energy-drawing.png",
+    "assets/restored/物理_2/133-ocean-energy-drawing.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B358-238-folio-only.png",
+    "review/evidence/pilot/C6-B358-footers.png",
+    "review/findings/F098.json",
+    "review/findings/F099.json",
+    "review/findings/F100.json",
+    "review/history/coverage/物理_2-0dc5fe70f1443434038b47bf78da1f427821fd188c201e969f2ecd26b426ded6.json",
+    "review/records/article-C6-B358-物理_2-128-5d129aff23.json",
+    "review/records/article-C6-B358-物理_2-133-50b55798fb.json",
+    "review/records/mapping-C6-B358-238-folio.json",
+    "review/records/mapping-C6-B358.json",
+    "review/whole-pages/物理_2-0238.json",
+    "review/whole-pages/物理_2-0239.json",
+    "review/whole-pages/物理_2-0240.json",
+    "review/whole-pages/物理_2-0241.json",
+    "source/articles/物理_2/128.json",
+    "source/articles/物理_2/133.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

@@ -4,55 +4,100 @@
   "volume_id": "物理_2",
   "legacy_n": 12,
   "title": "为什么饺子煮熟以后会浮起来？",
-  "author": "",
+  "author": "路明",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "如果你是北方人，你一定喜欢吃饺子，那么，有几个关于饺子的问题你回答得出来吗？",
-      "pdf_pages": null
+      "pdf_pages": [
+        32
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "为什么生饺子刚倒进锅里去的时候要沉下去？这是第一个问题。",
-      "pdf_pages": null
+      "pdf_pages": [
+        32
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "为什么饺子煮熟以后会浮起来，并且只有浮起来的饺子才是煮熟了的？这是第二个问题。为什么饺子冷了以后，又要重新沉入锅底？这是第三个问题。你想想看，怎样回答？",
-      "pdf_pages": null
+      "text": "为什么饺子煮熟以后会浮起来，并且只有浮起来的饺子才是煮熟了的？这是第二个问题。",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "id": "p003-third-question",
+      "kind": "paragraph",
+      "text": "为什么饺子冷了以后，又要重新沉入锅底？这是第三个问题。你想想看，怎样回答？",
+      "pdf_pages": [
+        32
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "生饺子倒下锅以后，它的比重比水大，所以都沉下去了。但是煮熟以后，为什么又会浮起来呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "id": "fig-boiling-dumplings",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        32
+      ],
+      "asset": "assets/restored/物理_2/012-boiling-dumplings.png",
+      "asset_sha256": "175bf7930d4d77f32bc32f0a55aed3bc3f21facb6b7543997eb6d2562fa0d9c7"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "原来，随着炉子的加热，锅中的水和饺子都慢慢地热起来了。我们知道热的物体是要膨胀；饺子也不例外。饺馅和饺皮吸饱了热水以后，渐渐胀起来，体积自然就增大了许多。这一点，你一定很清楚，熟饺子确是胀得鼓鼓的，比生饺子大得多。饺子的重量并没有增加，当体积增大以后，单位体积的重量就减小了。等到饺子煮熟，饺馅和饺皮都充分膨胀以后，它比重就变得比水的比重还小，所以就浮起来了。吃浮起来的饺子，当然不会有夹生的了。",
-      "pdf_pages": null
+      "text": "原来，随着炉子的加热，锅中的水和饺子都慢慢地热起来了。我们知道热的物体是要膨胀的，饺子也不例外。饺馅和饺皮吸饱了热水以后，渐渐胀起来，体积自然就增大了许多。这一点，你一定很清楚，熟饺子确是胀得鼓鼓的，比生饺子大得多。饺子的重量并没有增加，当体积增大以后，单位体积的重量就减小了。等到饺子煮熟，饺馅和饺皮都充分膨胀以后，它的比重就变得比水的比重还小，所以就浮起来了。吃浮起来的饺子，当然不会有夹生的了。",
+      "pdf_pages": [
+        32,
+        33
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "饺子煮熟浮起来以后，当它稍冷的时候为什么又沉下去了呢？原来膨胀快的东西，也一定收缩得快，当水冷下来以后，饺子又收缩了。收缩以后的饺子，单位体积的重量又增加了，它的比重又变得比水大了，所以又沉入锅底了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        33
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "南方人爱吃汤团、馄饨，煮汤团、馄饨同煮饺子的情祝是一样的道理也是一样。",
-      "pdf_pages": null
+      "text": "南方人爱吃汤团、馄饨，煮汤团、馄饨同煮饺子的情况是一样的，道理也是一样的。",
+      "pdf_pages": [
+        33
+      ]
+    },
+    {
+      "id": "fig-buoyancy-and-weight-of-dumplings",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        33
+      ],
+      "asset": "assets/restored/物理_2/012-buoyancy-and-weight-of-dumplings.png",
+      "asset_sha256": "5cc91e3b95aedb128acf70b565f43ca985f2934069d70e08cc087b5e7e377dcf"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "请看：就在饺子沉浮这样一个小事情中，也有这么多的科学道理。",
-      "pdf_pages": null
+      "text": "请看，就在饺子沉浮这样一个小事情中，也有这么多的科学道理。",
+      "pdf_pages": [
+        33
+      ]
     }
   ],
   "source": {
@@ -90,8 +135,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B329-物理_2-012-32320e4732"
+    ]
   },
   "publication": {
     "cids": [

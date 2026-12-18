@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "C6-B357",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:121",
+    "物理_2:122",
+    "物理_2:123",
+    "物理_2:124"
+  ],
+  "pdf_pages": [
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232
+  ],
+  "input_article_sha256": {
+    "物理_2:121": "dc564484833049016bc09d5cb6638534ff29932ceb0027e50b8931a98e5cd5bd",
+    "物理_2:122": "6405ae73fc904829dd3fce7ad12a3d2d17d5ed72c2a197f55dcedf309b152a70",
+    "物理_2:123": "80d6d58251010705ea6a0abcaba175520123e554c4639471920e17f35d3bc982",
+    "物理_2:124": "03ae3d3af87178db9e3901e244749326093fa8ae1c0d145368e077c863f95e92"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:13:37.407077+00:00",
+  "updated_at": "2026-12-18T01:13:37.407087+00:00",
+  "finished_at": "2026-12-18T01:13:37.407089+00:00",
+  "completed": [
+    "物理_2:121",
+    "物理_2:122",
+    "物理_2:123"
+  ],
+  "remaining": [
+    "物理_2:124"
+  ],
+  "findings": [
+    "F097"
+  ],
+  "unresolved": [
+    "物理_2:124: Actionable reactor operation placed on editorial hold; original archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:121": "article-C6-B357-物理_2-121-5a46d2dda2",
+    "物理_2:122": "article-C6-B357-物理_2-122-7f3e20b9f0",
+    "物理_2:123": "article-C6-B357-物理_2-123-b4a2363a50"
+  },
+  "record_ids": [
+    "mapping-C6-B357",
+    "mapping-C6-B357-230-folio",
+    "article-C6-B357-物理_2-121-5a46d2dda2",
+    "article-C6-B357-物理_2-122-7f3e20b9f0",
+    "article-C6-B357-物理_2-123-b4a2363a50"
+  ],
+  "reviewed_pdf_pages": [
+    225,
+    226,
+    227,
+    228,
+    229,
+    230
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:121": "ade97bb6b263722b29fca3e9f7106af6cc9ab06947d0d6dc133b57c1cf866d4a",
+    "物理_2:122": "9c5420373f59350d98e957d7d2445b4b64dfa4e20135ec42cec922577dd5f007",
+    "物理_2:123": "2b05e175d4262c44a189a4abe6e4c15fe915ca5369f6acf892679efe5d6c5a01",
+    "物理_2:124": "03ae3d3af87178db9e3901e244749326093fa8ae1c0d145368e077c863f95e92"
+  },
+  "next_action": "Continue C6-B358 at Physics II 125 on PDF 232.",
+  "changed_files": [
+    "assets/restored/物理_2/123-conceptual-nuclear-fission-illustration.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B357-230-folio-only.png",
+    "review/evidence/pilot/C6-B357-footers.png",
+    "review/findings/F097.json",
+    "review/history/coverage/物理_2-913862766a12abc59b5db39766d2ce4f8e84ecd72edcc9e5735d841b6ecb8d5f.json",
+    "review/records/article-C6-B357-物理_2-121-5a46d2dda2.json",
+    "review/records/article-C6-B357-物理_2-122-7f3e20b9f0.json",
+    "review/records/article-C6-B357-物理_2-123-b4a2363a50.json",
+    "review/records/mapping-C6-B357-230-folio.json",
+    "review/records/mapping-C6-B357.json",
+    "review/whole-pages/物理_2-0226.json",
+    "review/whole-pages/物理_2-0227.json",
+    "review/whole-pages/物理_2-0228.json",
+    "review/whole-pages/物理_2-0229.json",
+    "review/whole-pages/物理_2-0230.json",
+    "source/articles/物理_2/121.json",
+    "source/articles/物理_2/122.json",
+    "source/articles/物理_2/123.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

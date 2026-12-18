@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B344-物理_2-071-5cf3f041f7",
+  "kind": "article_transcription",
+  "article_id": "物理_2:071",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "5cf3f041f79683377836170d081092322fe6b16ec5a2b1e718a669f2fb9d9cb0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:09:01.303539+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    127,
+    128
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "115",
+      "after": "114",
+      "why": "Confirmed the terminal printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "“使者”是谁呢？大家会想到1969年登月的宇宙飞行员，事实上，最早“使者”是激光。早在1962年，就有人把激光从地球射到月球上去，然后从月球反射回地球。激光越过万里青天，来去只花了2.6秒时间。",
+      "after": "“使者”是谁呢？大家会想到1969年登月的宇宙飞行员，事实上，最早的“使者”是激光。早在1962年，就有人把激光从地球射到月球上去，然后从月球反射回地球。激光越过万里青天，来去只花了2.6秒时间。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "探照灯的光不也是很集中的吗？探照灯的光柱看起来很直，实际上是锥形的，它的发散角（锥的顶角），最小也有5°左右。地球离月球距离约384400公里。如果探照灯的光要射到月球上，这锥形的底面直径大约要有40000公里，而月球的直径才3400公里左右。这样，光基本上消失在太空中，只能有去无回。再看激光，由于我们控制了它的发射方向，几乎是一束又细又直的平行光，它的发散角极小，可以比探照灯小一万倍。我们再算一下，它到达月球时，光锥底面直径不过几公里；即使方向性差一点的激光，也不过散到几十公里：因面积和直径的平方成正比，论单位面积强度，激光比探照灯强亿万倍。所以，将激光射到月球表面，地球上还可以收到“回音”",
+      "after": "探照灯的光不也是很集中的吗？探照灯的光柱看起来很直，实际上是锥形的，它的发散角（锥的顶角），最小也有5°左右。地球离月球距离约384400公里。如果探照灯的光要射到月球上，这锥形的底面直径大约要有40000公里，而月球的直径才3400公里左右。这样，光基本上消失在太空中，只能有去无回。再看激光，由于我们控制了它的发射方向，几乎是一束又细又直的平行光，它的发散角极小，可以比探照灯小一万倍。我们再算一下，它到达月球时，光锥底面直径不过几公里；即使方向性差一点的激光，也不过散到几十公里。圆面积和直径的平方成正比，论单位面积强度，激光比探照灯强亿万倍。所以，将激光射到月球表面，地球上还可以收到“回音”。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "利用激光方向性好，可以用来作测距、火炮瞄准和引导炸弹等工作。也可以把它作为准绳，帮助工人造高层建筑、开地下隧道、装配大型机器和监视水坝、桥梁的变形等等。",
+      "after": "利用激光方向性好，可以用来作测距、火炮瞄准和引导炸弹等工作。也可以把它作为准绳，帮助工人造高层建筑、开地下隧道、装配大型机器和监视水坝、桥梁的变形等等。帮助工人造高层建筑、开地下隧道、装配大型机器和监视水坝、桥梁的变形等等。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-laser-and-searchlight-aimed-at-the-moon-art",
+      "before": "",
+      "after": "assets/restored/物理_2/071-laser-and-searchlight-aimed-at-the-moon-art.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p113_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Original PDF page 127, printed 113; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF page 128, printed 114; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

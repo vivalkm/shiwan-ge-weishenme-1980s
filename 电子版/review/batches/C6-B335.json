@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "C6-B335",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:033",
+    "物理_2:035",
+    "物理_2:036",
+    "物理_2:034"
+  ],
+  "pdf_pages": [
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "input_article_sha256": {
+    "物理_2:033": "92c608433a41cb9925a559078db92c7690a6b66b835fca712a0cfac287035298",
+    "物理_2:035": "200dd204e7ca390fd8f3ecb4d5ac20ab89d6b7dd841a35d525fad8b29ec5f344",
+    "物理_2:036": "cd279aabba370bb5bd20d50946c9332554246d06f0fe1a9f0ac754acea83a200",
+    "物理_2:034": "73f9cc0bada3387a2870a764799b6873206c851a776232359d4b8c32a82a0b05"
+  },
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "created_at": "2026-12-18T01:06:05.593311+00:00",
+  "updated_at": "2026-12-18T01:06:05.593335+00:00",
+  "finished_at": "2026-12-18T01:06:05.593338+00:00",
+  "completed": [
+    "物理_2:033",
+    "物理_2:035",
+    "物理_2:036"
+  ],
+  "remaining": [
+    "物理_2:034"
+  ],
+  "findings": [
+    "F089"
+  ],
+  "unresolved": [
+    "物理_2:034: Unsafe hands-on flame demonstrations; archive unchanged."
+  ],
+  "sealed_articles": {
+    "物理_2:033": "article-C6-B335-物理_2-033-7529cc5ff9",
+    "物理_2:035": "article-C6-B335-物理_2-035-8dab8829f0",
+    "物理_2:036": "article-C6-B335-物理_2-036-b470912c12"
+  },
+  "record_ids": [
+    "mapping-C6-B335",
+    "mapping-C6-B335-62-folio",
+    "mapping-C6-B335-63-folio",
+    "article-C6-B335-物理_2-033-7529cc5ff9",
+    "article-C6-B335-物理_2-035-8dab8829f0",
+    "article-C6-B335-物理_2-036-b470912c12"
+  ],
+  "reviewed_pdf_pages": [
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "checkpoint_article_sha256": {
+    "物理_2:033": "8f249c9d2263852e0bb48ed518cc93a254b563ce8b51e613aa150d3069fa889d",
+    "物理_2:035": "7382c2aa6b209abe25276f608eff74e030eaf48e8c3e100672c413fc8f2ef3fb",
+    "物理_2:036": "285e4df69f1e86c5e524f38185c0567d7db84e7d5fd547e525ffa56f36d08194",
+    "物理_2:034": "73f9cc0bada3387a2870a764799b6873206c851a776232359d4b8c32a82a0b05"
+  },
+  "next_action": "Continue C6-B336 at Physics II 037 on PDF 66.",
+  "changed_files": [
+    "assets/restored/物理_2/033-heat-flow-at-wood-and-stone-surfaces.png",
+    "assets/restored/物理_2/033-straw-and-bamboo-mats-and-air-spaces.png",
+    "assets/restored/物理_2/035-light-snow-and-dark-surface-radiation.png",
+    "assets/restored/物理_2/036-children-rolling-snowballs.png",
+    "review/coverage/物理_2.json",
+    "review/evidence/pilot/C6-B335-62-folio-only.png",
+    "review/evidence/pilot/C6-B335-63-folio-only.png",
+    "review/evidence/pilot/C6-B335-footers.png",
+    "review/findings/F089.json",
+    "review/history/coverage/物理_2-be962519710033a186c0c30056923a319dbee0685484ea9b9545a0437723be81.json",
+    "review/records/article-C6-B335-物理_2-033-7529cc5ff9.json",
+    "review/records/article-C6-B335-物理_2-035-8dab8829f0.json",
+    "review/records/article-C6-B335-物理_2-036-b470912c12.json",
+    "review/records/mapping-C6-B335-62-folio.json",
+    "review/records/mapping-C6-B335-63-folio.json",
+    "review/records/mapping-C6-B335.json",
+    "review/whole-pages/物理_2-0062.json",
+    "review/whole-pages/物理_2-0063.json",
+    "review/whole-pages/物理_2-0064.json",
+    "review/whole-pages/物理_2-0065.json",
+    "source/articles/物理_2/033.json",
+    "source/articles/物理_2/035.json",
+    "source/articles/物理_2/036.json",
+    "source/context/illus.json",
+    "source/volumes/物理_2.json"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B339-物理_2-050-967da7160b",
+  "kind": "article_transcription",
+  "article_id": "物理_2:050",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "967da7160b82c985aadc68f24058935b0ee8e6edb47eeea0040a29d8fbdfaff7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:07:18.122433+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张樂德〉",
+      "after": "曹富津",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p001",
+      "before": "光线射到哪里，哪里就有反射，反射的光线射到我们的眼里，我们就看到了东西在房间的窗或者门上排--张竹街，当我们从竹帘内向外看时，由于竹帘外很亮，各种物体反射出来的光线也很强，它通过竹帘子韵缝隊對入我们眼里，还能看得很清楚。",
+      "after": "光线射到哪里，哪里就有反射，反射的光线射到我们的眼里，我们就看到了东西。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "在房间的窗子或者门上挂一张竹帘，当我们从竹帘内向外看时，由于竹帘外很亮，各种物体反射出来的光线也很强，它通过竹帘子的缝隙射入我们的眼里，还能看得很清楚。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "从竹帘外向内看时候，情况就不同了，竹帘内一般都比较暗，帘内的东西反射出来光线也就比较弱，它通过育子的缝除再射入我们眼睛就更弱了；这时竹帘本身反射出来的光线，比从帘子缝隙里射出来光线强得多，所以我们的眼睛只能看到竹帘面看不到许帘背后的东西。",
+      "after": "从竹帘外向内看的时候，情况就不同了，竹帘内一般都比较暗，帘内的东西反射出来的光线也就比较弱，它通过帘子的缝隙再射入我们的眼睛就更弱了；这时竹帘本身反射出来的光线，比从帘子缝隙里射出来的光线强得多，所以我们的眼睛只能看到竹帘而看不到竹帘背后的东西。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-bamboo-blind-view-from-inside",
+      "before": "",
+      "after": "assets/restored/物理_2/050-bamboo-blind-view-from-inside.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-bamboo-blind-view-from-outside",
+      "before": "",
+      "after": "assets/restored/物理_2/050-bamboo-blind-view-from-outside.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p075_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF page 89, printed 75; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Original PDF page 90, printed 76; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

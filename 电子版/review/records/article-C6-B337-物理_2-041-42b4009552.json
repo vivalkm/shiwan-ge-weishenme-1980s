@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B337-物理_2-041-42b4009552",
+  "kind": "article_transcription",
+  "article_id": "物理_2:041",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "42b4009552475b4729b546365b8eb22a9828ff17f9733d430565c4f375aa33ff",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:06:37.391677+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    74,
+    75,
+    76
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "吳惟龙",
+      "after": "路明",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p004",
+      "before": "你感到奇怪吗？原来这是光在和我们变戏法哩。要揭穿这个戏法的底，请看英国科学家牛顿做过的实验：牛顿让一束白色的太阳光经过三棱镜，结果在另一边的布幕上却看到了红、橙、黄、绿、蓝、靛、紫七色光谱。因为这些单色光在由一种物质进入另一种物质时，就要被屈折开来；不同的色光，被屈折的程度也不一样。蓝光比红光容易被屈折，所以蓝光经过人们凸镜似的眼珠时，比红光聚焦（聚成一点）更近，因此当蓝色和红色离眼睛一样远一样大时，我们看来就觉得蓝色的较大。秋天蔚蓝的天空显得特别高；礼堂等建筑常用蓝色来粉刷天棚，也显得高旷，都是这个缘故。（路明）",
+      "after": "你感到奇怪吗？原来这是光在和我们变戏法哩。要揭穿这个戏法的底，请看英国科学家牛顿做过的实验：牛顿让一束白色的太阳光经过三棱镜，结果在另一边的布幕上却看到了红、橙、黄、绿、蓝、靛、紫七色光谱。因为这些单色光在由一种物质进入另一种物质时，就要被屈折开来；不同的色光，被屈折的程度也不一样。蓝光比红光容易被屈折，所以蓝光经过人们凸镜似的眼珠时，比红光聚焦（聚成一点）更近，因此当蓝色和红色离眼睛一样远、一样大时，我们看来就觉得蓝色的较大。秋天蔚蓝的天空显得特别高；礼堂等建筑常用蓝色来粉刷天棚，也显得高旷，都是这个缘故。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-french-tricolor-labeled-diagram",
+      "before": "",
+      "after": "assets/restored/物理_2/041-french-tricolor-labeled-diagram.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p061_0.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Original PDF page 74, printed 60; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Original PDF page 75, printed 61; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Original PDF page 76, printed 62; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

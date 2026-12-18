@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B334-物理_2-031-5da8faa6aa",
+  "kind": "article_transcription",
+  "article_id": "物理_2:031",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "5da8faa6aa10372d08a4dae35a0216668d3fe172d2b4fd89caed9d81133e08be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T01:05:43.184981+00:00",
+  "method": "Independent full scan comparison of this article.\ntitle_author: Original heading and closing byline compared.\nbody: Original scan text and joins compared by the independent reviewer. \nformulas_tables: Numbers, equations and tabular information checked where present.\nfigures_captions: Original figures and captions checked; displaced legacy graphics not counted as proof.\nomissions_duplicates: Checked whole article and paragraph joins.\narticle_boundaries: First heading and actual final folio checked.",
+  "pdf_pages": [
+    58,
+    59,
+    60
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨谋",
+      "after": "刘有常",
+      "why": "Compared the original heading or signed byline."
+    },
+    {
+      "target": "p006",
+      "before": "可是，当我们把手浸到一盆冷水里，情况就大不相同了。虽然水与空气的温度是一样的，但是单位体积内水所拥有分子数目，比空气大1200多倍，在同样的时间里，跟手“碰头”的水分子就比空气分子多得多，手上热量也就迅速被水“带”走了，因此感到冷水是刺手的，时间一长，手就冻得发麻了。",
+      "after": "可是，当我们把手浸到一盆冷水里，情况就大不相同了。虽然水与空气的温度是一样的，但是单位体积内水所拥有的分子数目，比空气大1200多倍，在同样的时间里，跟手“碰头”的水分子就比空气分子多得多，手上的热量也就迅速被水“带”走了，因此感到冷水是刺手的，时间一长，手就冻得发麻了。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "类似的事情，在日常生活中经常碰到，比如夏天，当我们急于要喝水，而恰好又没有冷开水的时候，我们往往把盛开水杯子浸到一盆冷水中，这样不用多久，开水很快就变凉了。反过来，煤炉炉火上方的空气，温度超过100°C，当我们用手从炉火上方掠过时，手并不感到很烫。可是假如我们将手伸进100°C的沸水中，不管你动作多快，手与沸水接触的时间多短，手必定会烫伤，道理也是一样的。",
+      "after": "类似的事情，在日常生活中经常碰到，比如夏天，当我们急于要喝水，而恰好又没有冷开水的时候，我们往往把盛开水的杯子浸到一盆冷水中，这样不用多久，开水很快就变凉了。反过来，煤炉炉火上方的空气，温度超过100°C，当我们用手从炉火上方掠过时，手并不感到很烫。可是假如我们将手伸进100°C的沸水中，不管你动作多快，手与沸水接触的时间多短，手必定会烫伤，道理也是一样的。",
+      "why": "Compared exact wording, symbols and original paragraph boundaries."
+    },
+    {
+      "target": "fig-washing-cold-water",
+      "before": "",
+      "after": "assets/restored/物理_2/031-washing-cold-water.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "fig-air-water-particles-compared",
+      "before": "",
+      "after": "assets/restored/物理_2/031-air-water-particles-compared.png",
+      "why": "Retained original scan figure and source label."
+    },
+    {
+      "target": "legacy figures",
+      "before": "assets/illus/物理_2/p044_0.jpg, assets/illus/物理_2/p045_0.jpg, assets/illus/物理_2/p045_1.jpg",
+      "after": "",
+      "why": "Removed replaced or misattributed legacy graphics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 58,
+      "view": "full_page",
+      "note": "Original PDF page 58, printed 44; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 59,
+      "view": "full_page",
+      "note": "Original PDF page 59, printed 45; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Original PDF page 60, printed 46; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}
