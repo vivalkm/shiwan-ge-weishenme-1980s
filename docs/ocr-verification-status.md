@@ -181,7 +181,7 @@ python -B 电子版/tools/build_verified_reader.py --knowledge-pilot --output �
 Open that copy's `index.html` in Edge and select **主题试验**. For example,
 廿四个节气 finds the matching Astronomy and Meteorology articles under
 二十四节气. Suggested links appear under **编辑试验 · 非原书内容** only
-while the pilot is enabled. No user data is saved or sent.
+while the pilot is enabled. The topic pilot itself saves or sends no user data.
 
 The opt-in builder reads only the committed registry at the selected
 revision. It rejects unverified IDs, stale title/page/review fingerprints,
@@ -192,6 +192,37 @@ byte-for-byte across modes. Tests: 76 Node, six Python pilot validator
 cases, and 32 default, 39 opted-in desktop, and 40 opted-in narrow Edge
 checks on the existing reader. No source, existing preview or production
 output was altered. The candidate links are not automatically promoted.
+
+## Local bookmarks (2026-12-17, PT)
+
+The verified reader now has explicit **收藏本篇** and **书签** controls.
+Bookmarks store only exact verified article IDs in the browser used to
+save them. No reading history, titles, account data, uploads or sync.
+Opening a held, unresolved or unknown link cannot save the fallback
+article. Bookmark data and the optional helper are not read before a
+bookmark action.
+
+The JSON backup contains only versioned IDs. **导出书签 / 导入书签**
+transfers an explicit list to another browser profile or device,
+merging only IDs that are verified in the receiving reader. The reader
+does not overwrite old bookmark storage with malformed data. If storage
+is unavailable, it labels the list temporary and allows export. Don't
+assume every browser shares local storage across local reader folders.
+
+The newest combined standalone copy is
+`电子版/.work/verified-reader-bookmarks/index.html`. It includes verified
+search and optional topics. Build another copy in a fresh directory with:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --knowledge-pilot --output 电子版/.work/verified-reader-bookmarks-next
+```
+
+Omit `--knowledge-pilot` to keep the topic pilot out; local bookmarks
+remain available. Checks: 92 Node tests; 48 desktop and 49 narrow Edge
+checks with topics, and 41 desktop without topics. An isolated direct-file
+Edge reload preserved a saved ID; explicit JSON export/import was exercised
+between isolated profiles. Original article and search data are unchanged.
+No preview or live output was replaced or published.
 
 ## C8 recheck: PDF-to-ebook accuracy
 

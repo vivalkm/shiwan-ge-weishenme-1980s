@@ -15,12 +15,13 @@ APPDATA='verified-reader-v1'
 SHELL_FILES=('index.html','assets/app.css','assets/app.js','assets/reader-routes.js')
 SEARCH_HELPER='assets/reader-search.js'
 KNOWLEDGE_HELPER='assets/reader-knowledge.js'
+BOOKMARKS_HELPER='assets/reader-bookmarks.js'
 SEARCH_FIELDS_VERSION=1
 
 
 def shell_names(index):
     # Older selected revisions remain buildable without the optional search UI.
-    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER) if name.encode('ascii') in index)
+    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER) if name.encode('ascii') in index)
 
 
 def resolve_repo(repo):

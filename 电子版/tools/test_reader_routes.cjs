@@ -3,6 +3,8 @@ const assert=require('node:assert/strict'), {test}=require('node:test'), vm=requ
 const helper='../assets/reader-routes.js', app='../assets/app.js';
 const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
 const appJS=fs.readFileSync(require.resolve(app),'utf8');
+const bookmarkJS=fs.readFileSync(require.resolve('../assets/reader-bookmarks.js'),'utf8');
+const {TextEncoder}=require('node:util');
 const pilotJS=fs.readFileSync(require.resolve('../assets/reader-knowledge.js'),'utf8');
 const searchJS=fs.readFileSync(require.resolve('../assets/reader-search.js'),'utf8');
 const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
@@ -34,6 +36,9 @@ class El{
  addEventListener(){}
  getBoundingClientRect(){return {top:0,bottom:100,height:100};}
  blur(){}
+ focus(){this.focused=true;}
+ removeChild(e){this.children=this.children.filter(x=>x!==e);}
+ click(){if(this.onclick)this.onclick(); if(this.download)this.downloaded=true;}
  querySelector(selector){
    if (selector!=='.global-head:last-child') return null;
    const html=this._html, at=html.lastIndexOf('<div class="global-head">');
@@ -43,6 +48,7 @@ class El{
  querySelectorAll(s){
  if(this.map.has(s))return this.map.get(s);
  const cfg={'.link-row':[/class="link-row" data-i="(\d+)"/g,'i'],'.global-item':[/class="global-item" data-hit="(\d+)"/g,'hit'],
+ '.bookmark-remove':[/class="bookmark-remove" data-id="([^"]+)"/g,'id'],
  '.toc-item':[/class="toc-item[^"]*" data-n="(\d+)"/g,'n']}[s];
  const list=cfg?Array.from(this._html.matchAll(cfg[0]),m=>{const e=new El();e.dataset[cfg[1]]=m[1];return e;}):[];
  this.map.set(s,list);return list;
@@ -56,9 +62,11 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  if(fixture.pilotVersion!=null)M.knowledgePilotVersion=fixture.pilotVersion;
  const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:v+'.pdf',subject:'fixture',offset:14}])),
  SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
+ let storageReads=0;
+ Object.defineProperty(window,'localStorage',{get(){storageReads++; if(fixture.blockStorage)throw new Error('denied'); return fixture.storage;}});
  const loc={hash};
  const el=k=>{
-   if(!elements.has(k)){const e=new El();if(['export-index','pilot-shell','pilot-panel','pilot-related'].includes(k))e.hidden=true;elements.set(k,e);}
+   if(!elements.has(k)){const e=new El();if(['export-index','pilot-shell','pilot-panel','pilot-related','bookmark-save','bookmark-toggle','bookmark-panel','bookmark-empty'].includes(k))e.hidden=true;elements.set(k,e);}
    return elements.get(k);
  };
  const document={body:new El('body'),createElement:t=>new El(t),activeElement:new El(),querySelectorAll:()=>[],addEventListener(){},getElementById:el,
@@ -69,6 +77,10 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
      else if(src==='data/search-fields.js'){
        if(fixture.fields===undefined){s.onerror();return;}
        window.SWHY_SEARCH_FIELDS=fixture.fields;
+     }
+     else if(src==='assets/reader-bookmarks.js'){
+       if(fixture.noBookmarkHelper){s.onerror();return;}
+       vm.runInContext(bookmarkJS,ctx,{filename:'reader-bookmarks.js'});
      }
      else if(src==='assets/reader-knowledge.js') {
        if(fixture.noPilotHelper){s.onerror();return;}
@@ -85,7 +97,9 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
    if(delays.has(src)){if(!queued.has(src))queued.set(src,[]);queued.get(src).push(dispatch);}else dispatch();
  }}};
  let next=0;
- const ctx={window,document,location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;}},
+ const exportData=[];
+ const ctx={window,document,TextEncoder,Blob:class {constructor(parts){this.parts=parts;}},
+ URL:{createObjectURL(blob){exportData.push(blob.parts.join(''));return 'blob:fixture';},revokeObjectURL(){}},location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;}},
  setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
  vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
  vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});
@@ -104,6 +118,18 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   async finishComposing(){el('search').oncompositionend();const fn=[...timers.values()];
     timers.clear();fn.forEach(cb=>cb());await idle();},
   get searchHtml(){return el('toc-list').innerHTML;},
+  get bookmarks(){return {
+    save:el('bookmark-save'), toggle:el('bookmark-toggle'), panel:el('bookmark-panel'),
+    heading:el('bookmark-heading'), status:el('bookmark-status').textContent,
+    list:el('bookmark-list').innerHTML, exportData, storageReads
+  };},
+  async importBookmark(json, size=50){
+    const input=el('bookmark-import');input.files=[{size,text:async()=>json}];
+    input.onchange();await idle();
+  },
+  clickNow(k){el(k).onclick();},
+  get bookmarkControls(){return {export:el('bookmark-export'),import:el('bookmark-import')};},
+  async removeBookmark(){el('bookmark-list').querySelectorAll('.bookmark-remove')[0].onclick();await idle();},
   get exportLink(){return el('export-index');},
   get original(){return el('content').innerHTML;},
   get pilot(){return {
@@ -455,3 +481,134 @@ test('live scan-only hash preserves reader and same inline action without popup'
    assert.equal(pilotRequests(a).length,2);
  });
 }
+
+
+/* Bookmarks compose with the real app shell, using only synthetic approved IDs. */
+function bookmarkFixture(options={}) {
+ const base=structuredClone(D);
+ for(const d of Object.values(base)) {
+   d.articles.forEach(a=>a.verification={status:'verified'});
+   const byId={},byOrdinal=[null],byPage=[],pageMode=[];
+   for(const a of d.articles){
+     byId[a.sourceId]={n:a.n,page:a.page};byOrdinal[a.n]=a.sourceId;
+     if(!byPage[a.page])byPage[a.page]=a.sourceId;
+     pageMode[a.page]='verified';
+   }
+   d.historicalRoutes={byId,byOrdinal,byPage,pageMode};
+ }
+ base[C].historicalRoutes.byId['化学_1:099']={n:null,page:10};
+ base[C].historicalRoutes.byOrdinal[19]='化学_1:099';
+ base[C].historicalRoutes.pageMode[10]='scan_only';
+ base[C].historicalRoutes.byPage[10]='化学_1:099';
+ return {data:base,rows,verified:true,...options};
+}
+function bookmarkStorage(initial=null){
+ return {value:initial, writes:0, getItem(){return this.value;},setItem(key,text){
+  assert.equal(key,'swhy-bookmarks-v1');this.writes++;this.value=text;
+ }};
+}
+test('bookmark verified boot is dormant; first explicit save stores exact split stable ID only',async()=>{
+ const storage=bookmarkStorage(), a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
+ const original=a.original, hash=a.hashValue;
+ assert.equal(a.bookmarks.storageReads,0);
+ assert.ok(!a.loads.includes('assets/reader-bookmarks.js'));
+ assert.equal(a.bookmarks.save.hidden,false);assert.equal(a.bookmarks.save.disabled,false);
+ await a.button('bookmark-save');assert.deepEqual(JSON.parse(storage.value),{version:1,ids:['化学_1:136']});
+ assert.equal(storage.writes,1);assert.equal(a.bookmarks.save['aria-pressed'],'true');
+ await a.button('bookmark-toggle');
+ assert.equal(a.bookmarks.heading.focused,true);
+ assert.match(a.bookmarks.list,new RegExp('href="[^"]*&amp;'+id('化学_1:136')+'"'));
+ assert.doesNotMatch(a.bookmarks.list,/Split first/);
+ assert.equal(a.original,original);assert.equal(a.hashValue,hash);
+ assert.equal(a.loads.filter(x=>x==='assets/reader-bookmarks.js').length,1);
+ await a.removeBookmark();assert.deepEqual(JSON.parse(storage.value).ids,[]);
+});
+test('persisted exact ID survives fresh page, initial unpressed Save cannot remove it',async()=>{
+ const storage=bookmarkStorage('{"version":1,"ids":["化学_1:136"]}');
+ const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
+ assert.equal(a.bookmarks.save['aria-pressed'],'false');
+ await a.button('bookmark-save');
+ assert.deepEqual(JSON.parse(storage.value).ids,['化学_1:136']);
+ assert.equal(storage.writes,0);assert.equal(a.bookmarks.save['aria-pressed'],'true');
+});
+test('never save held, unknown, wrong-volume, malformed, missing legacy or external fallbacks',async()=>{
+ const storage=bookmarkStorage(), a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
+ for(const hash of [
+  H(C,id('化学_1:099')),H(C,id('化学_1:999')+'&n=2'),H(C,id('动物_1:079')+'&n=2'),
+  H(C,'id=%FF&n=2'),H(C,'id=&n=2'),H(C,id('化学_1:136')+'&id=%FF'),
+  H(C,'p=10'),H(C,'p=999'),H(C,'n=19'),H(C,'n=999'),H('未知卷',id('化学_1:136')),
+  H(U,'p=12')
+ ]){
+   await a.hash(hash);assert.equal(a.bookmarks.save.disabled,true,hash);
+   await a.button('bookmark-save');
+ }
+ assert.equal(storage.writes,0);assert.equal(a.bookmarks.storageReads,0);
+ await a.hash(H(C,'p=2'));assert.equal(a.bookmarks.save.disabled,false);
+ await a.hash(H(C,'n=2'));assert.equal(a.bookmarks.save.disabled,false);
+});
+test('verified manifest without exact approved article proof cannot save',async()=>{
+ const f=bookmarkFixture({storage:bookmarkStorage()});f.data[C].articles[1].verification.status='pending';
+ const a=await setup(H(C,id('化学_1:136')),[],f);
+ assert.equal(a.bookmarks.save.disabled,true);
+ await a.button('bookmark-save');assert.equal(f.storage.writes,0);
+});
+test('pending load or navigation during helper initialization never saves stale article',async()=>{
+ const fixture=bookmarkFixture({storage:bookmarkStorage()});
+ const a=await setup(H(C,id('化学_1:136')),['assets/reader-bookmarks.js','data/vols/动物_1.js'],fixture);
+ await a.button('bookmark-save');await a.hash(H(A,id('动物_1:079')));
+ assert.equal(a.bookmarks.save.disabled,true);
+ a.release('assets/reader-bookmarks.js');await idle();
+ assert.equal(fixture.storage.writes,0);
+ a.release('data/vols/动物_1.js');await idle();
+ assert.equal(a.bookmarks.save.disabled,false);
+ await a.button('bookmark-save');assert.deepEqual(JSON.parse(fixture.storage.value).ids,['动物_1:079']);
+});
+test('portable JSON merges exact approved IDs; omits held/unknown refs and exports no text',async()=>{
+ const storage=bookmarkStorage('{"version":1,"ids":["化学_1:099","化学_1:136"]}');
+ const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
+ await a.button('bookmark-toggle');
+ assert.match(a.bookmarks.status,/1 条书签在当前版本不可用/);
+ await a.importBookmark('{"version":1,"ids":["动物_1:143","化学_1:999","化学_1:136"]}');
+ assert.match(a.bookmarks.status,/导入 1 条；跳过 2 条/);
+ assert.doesNotMatch(a.bookmarks.list,/099|999|Synthetic/);
+ await a.button('bookmark-export');
+ assert.deepEqual(JSON.parse(a.bookmarks.exportData[0]),{version:1,ids:['化学_1:136','动物_1:143']});
+ const before=storage.value;
+ await a.importBookmark('{"version":1,"ids":["动物_1:080"],"title":"not allowed"}');
+ assert.match(a.bookmarks.status,/书签文件无效/);assert.equal(storage.value,before);
+ await a.importBookmark('{"version":1,"ids":["动物_1:080"]}',32769);
+ assert.match(a.bookmarks.status,/32 KB/);assert.equal(storage.value,before);
+});
+test('denied browser access and writes fall back to explicit memory-only book marks',async()=>{
+ for(const options of [
+  {blockStorage:true}, {storage:{getItem(){return null;},setItem(){throw new Error('blocked');}}}
+ ]){
+  const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture(options));
+  await a.button('bookmark-save');await a.button('bookmark-toggle');
+  assert.equal(a.bookmarks.save['aria-pressed'],'true');
+  assert.match(a.bookmarks.status,/只在此标签页有效/);assert.match(a.bookmarks.list,/Split second/);
+  await a.button('bookmark-export');
+  assert.deepEqual(JSON.parse(a.bookmarks.exportData[0]).ids,['化学_1:136']);
+ }
+});
+test('legacy reader never activates bookmark controls or optional helper',async()=>{
+ const a=await setup(H(C,id('化学_1:136')));
+ assert.equal(a.bookmarks.save.hidden,true);assert.equal(a.bookmarks.toggle.hidden,true);
+ assert.equal(a.bookmarks.storageReads,0);assert.ok(!a.loads.includes('assets/reader-bookmarks.js'));
+});
+
+test('opening bookmark list disables existing rows immediately during revalidation',async()=>{
+ const storage=bookmarkStorage('{"version":1,"ids":["化学_1:136"]}');
+ const a=await setup(H(C,id('化学_1:136')),['data/vols/动物_1.js'],bookmarkFixture({storage}));
+ await a.button('bookmark-toggle');assert.doesNotMatch(a.bookmarks.list,/ disabled/);
+ await a.button('bookmark-close');
+ storage.value='{"version":1,"ids":["化学_1:136","动物_1:143"]}';
+ a.clickNow('bookmark-toggle');
+ assert.equal(a.bookmarkControls.export.disabled,true);
+ assert.equal(a.bookmarkControls.import.disabled,true);
+ assert.match(a.bookmarks.list,/class="bookmark-remove"[^>]+ disabled/);
+ a.release('data/vols/动物_1.js');await idle();
+ assert.equal(a.bookmarkControls.export.disabled,false);
+ await a.removeBookmark();
+ assert.deepEqual(JSON.parse(storage.value).ids,['动物_1:143']);
+});

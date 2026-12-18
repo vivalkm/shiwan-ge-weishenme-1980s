@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="swhy-bookmarks-helper" content="assets/reader-bookmarks.js">
 <meta name="swhy-knowledge-helper" content="assets/reader-knowledge.js">
 <title>十万个为什么 · 电子版</title>
 <link rel="icon" href="data:,">
@@ -36,6 +37,8 @@
       <button class="tool size-btn" data-size="2" title="大字号">大</button>
       <button class="tool primary" id="btn-notes" title="知识导读、科学进展与延伸阅读分层">注记分层</button>
       <button class="tool" id="btn-kids" title="低龄友好阅读模式">少儿版</button>
+      <button class="tool" type="button" id="bookmark-save" aria-pressed="false" hidden disabled>收藏本篇</button>
+      <button class="tool" type="button" id="bookmark-toggle" aria-controls="bookmark-panel" aria-expanded="false" hidden>书签</button>
       <button class="tool" id="btn-print" title="打印当前篇目">打印本篇</button>
       <button class="tool" id="btn-share" title="复制当前页链接">分享</button>
     </div>
@@ -62,6 +65,20 @@
     </aside>
 
     <main class="main" id="main">
+      <section id="bookmark-panel" class="bookmark-panel" aria-labelledby="bookmark-heading" hidden>
+        <div class="bookmark-heading"><h2 id="bookmark-heading" tabindex="-1">我的书签</h2>
+          <button id="bookmark-close" type="button">关闭书签</button></div>
+        <p class="bookmark-help">书签仅保存在此浏览器。换设备或移动阅读器目录前，可导出 JSON 并在新位置导入。</p>
+        <div class="bookmark-actions">
+          <button id="bookmark-export" type="button" disabled>导出书签 JSON</button>
+          <label for="bookmark-import">从 JSON 导入（合并）</label>
+          <input id="bookmark-import" type="file" accept=".json,application/json" disabled>
+        </div>
+        <p id="bookmark-status" role="status"></p>
+        <p id="bookmark-empty" hidden>还没有可用的书签。</p>
+        <ul id="bookmark-list"></ul>
+      </section>
+
       <div class="paper" id="paper">
         <div class="page-head">
           <div class="page-title" id="page-title">—</div>
@@ -86,6 +103,7 @@
       </div>
     </main>
   </div>
+  <div id="bookmark-announcement" role="status" class="bookmark-announcement"></div>
   <div id="print-area"></div>
   <div id="toast"></div>
 </div>

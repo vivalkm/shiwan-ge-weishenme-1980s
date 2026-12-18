@@ -238,12 +238,42 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
       await run('default verified reader neither exposes nor requests the topic pilot',()=>{},
         ()=>(!pilotShell||pilotShell.hidden)&&!pilotData()&&!window.SWHY_KNOWLEDGE_PILOT);
     }
+    const save=document.getElementById('bookmark-save'), bookmarkPanel=document.getElementById('bookmark-panel');
+    if(save && !save.closest('[hidden]')){
+      const toggle=document.getElementById('bookmark-toggle');
+      const c2=E['化学_1:136'], c1=E['化学_1:001'];
+      const link=()=>document.querySelector('#bookmark-list a.bookmark-link[href]');
+      const loadedBookmarkFile=()=>performance.getEntriesByType('resource')
+        .filter(r=>new URL(r.name).pathname.endsWith('/assets/reader-bookmarks.js')).length;
+      await run('explicit exact article is bookmarkable without eager helper or storage UI',()=>select(c2),
+        ()=>original(c2)&&!save.disabled&&!loadedBookmarkFile()&&bookmarkPanel.hidden);
+      await run('explicit save bookmarks only the exact split article',()=>save.click(),
+        ()=>save.getAttribute('aria-pressed')==='true'&&loadedBookmarkFile()===1);
+      await run('bookmark list contains the exact native link rather than its old page or sibling',()=>{
+        if(bookmarkPanel.hidden)toggle.click();
+      },()=>link()&&link().getAttribute('href').includes(id(c2.id))&&
+          !Array.from(document.querySelectorAll('#bookmark-list a.bookmark-link[href]')).some(a=>a.getAttribute('href').includes(id(c1.id))));
+      await run('held navigation cannot save a visible fallback article',()=>{location.hash=make(withheld.v,'n='+withheld.n);},
+        ()=>blocked()&&save.disabled&&link()&&link().getAttribute('href').includes(id(c2.id)));
+      await run('unknown stable ID cannot save another article',()=>{location.hash=make(withheld.v,id('动物_1:999'));},
+        ()=>save.disabled&&link()&&link().getAttribute('href').includes(id(c2.id)));
+      await run('explicit next verified route is no longer treated as a fallback',()=>select(c1),
+        ()=>original(c1)&&!save.disabled&&save.getAttribute('aria-pressed')!=='true');
+      await run('native bookmark navigation returns the correct original body',()=>link().click(),
+        ()=>original(c2)&&!save.disabled&&save.getAttribute('aria-pressed')==='true');
+      await run('reopened bookmark panel refreshes the verified list before removal',()=>{
+        if(bookmarkPanel.hidden)toggle.click();
+      },()=>!bookmarkPanel.hidden&&!save.disabled&&document.querySelector('#bookmark-list .bookmark-remove:not([disabled])'));
+      await run('explicit remove clears the saved article without changing original display',()=>{
+        document.querySelector('#bookmark-list .bookmark-remove').click();
+      },()=>original(c2)&&!link()&&save.getAttribute('aria-pressed')!=='true');
+    }
     log.dataset.status='pass';log.textContent=JSON.stringify(checks);
   })().catch(e=>{log.dataset.status='failure';log.textContent=JSON.stringify({checks,error:String(e)});});
 })();
 ''';
 static = {'index.html':index.encode('utf8'),'probe.js':probe.encode('utf8')}
-shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js'}
+shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js','assets/reader-bookmarks.js'}
 data_files = {'data/'+f.relative_to(PACK/'data').as_posix() for f in (PACK/'data').rglob('*.js')}
 requests=[]
 class Handler(BaseHTTPRequestHandler):
