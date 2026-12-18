@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-source-fidelity-物理_2-044-7be5a2bb43",
+  "kind": "article_transcription",
+  "article_id": "物理_2:044",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "7be5a2bb43c61db05133ad931db359ec768c429a8598c1439af746b5fb1b4701",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:28:22.086575+00:00",
+  "method": "Complete bounded optical article re-read against the native original on PDF 79–80, including signed close, page seam and the single uncaptioned illustration. Restored the whole original artwork with a small clear margin, and recovered two missing printed characters in paragraph p002.",
+  "pdf_pages": [
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "的时候却",
+      "after": "的时候，却",
+      "why": "PDF 79 directly shows the comma after 时候."
+    },
+    {
+      "target": "p002",
+      "before": "从各个不同方向",
+      "after": "从各个不同的方向",
+      "why": "PDF 79 directly shows 的 before 方向."
+    },
+    {
+      "target": "fig-broken-glass-and-multidirectional-rays",
+      "before": "assets/restored/物理_2/044-broken-glass-and-multidirectional-rays-full.png",
+      "after": "assets/restored/物理_2/044-broken-glass-and-multidirectional-rays-0b74840f8d5f.png",
+      "why": "PDF 79 rectangle [358, 442, 614, 661] in native points contains the complete boy, pile of glass, and edge of the optical inset; former crop clipped the lower edges."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Printed 65; heading, first two paragraphs including both exact fixes and the complete uncaptioned illustration."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Printed 66; both closing paragraphs and original signature 湜介, followed by the unrelated next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/source-fidelity/physics-ii-044-pdf79-printed-comma.png",
+      "sha256": "733f8c9384a53246ce195056a0915d77a9b2388c7e7c20de4d3ef41d06f435fe",
+      "pdf_pages": [
+        79
+      ]
+    },
+    {
+      "path": "review/evidence/source-fidelity/physics-ii-044-pdf79-printed-de.png",
+      "sha256": "aeaa4104cecacbc7cd1015322ab2bb6f7db3883ca6e5fa79713a8d9468a76caa",
+      "pdf_pages": [
+        79
+      ]
+    }
+  ]
+}

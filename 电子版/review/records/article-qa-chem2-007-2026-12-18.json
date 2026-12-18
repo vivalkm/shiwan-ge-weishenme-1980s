@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-qa-chem2-007-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "化学_2:007",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "786595802ce7fdb1ed15d940b3908f1b2fe1c516a0ab74f2b1748df48ec7e056",
+  "result": "verified",
+  "reviewer": "Independent original scan QA",
+  "reviewed_at": "2026-12-18T19:24:59.395163+00:00",
+  "method": "Compared the full article, both page seams, signed ending and original figure against the scan. Corrected one visible OCR omission; all other source wording, art and folio mappings remain intact.",
+  "pdf_pages": [
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "防油污整理剂",
+      "after": "防油污的整理剂",
+      "why": "PDF 29 (printed 16) explicitly includes 的 immediately before 整理剂; it is visible in the original two-line crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Printed 15. Title and the bounded article beginning compared; preceding article not included."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed 16. Complete bounded article text and uncaptained ironing illustration checked; restored the printed 的 in p003."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed 17. Matched continuation and 朱光鉴 credit above the neighboring article heading; neighboring article body not reviewed."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/qa/chem2-007-p0029-missing-de.png",
+      "sha256": "3bf4ada11d860e4a52249517f93f0700126d21b9aa9d3c0344aeed5f6f09b42c",
+      "pdf_pages": [
+        29
+      ]
+    }
+  ]
+}

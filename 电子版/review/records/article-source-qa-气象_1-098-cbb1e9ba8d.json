@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-气象_1-098-cbb1e9ba8d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:098",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "cbb1e9ba8da8e051eda722ebef2ea7c56cb917231b9c88d749cb67b97a765326",
+  "result": "verified",
+  "reviewer": "Independent complete figure and article-boundary recheck",
+  "reviewed_at": "2026-12-18T19:28:14.230713+00:00",
+  "method": "Compared the full safe article and both illustration panels with original PDF pages 207–208, including the mid-sentence folio seam and the following separate heading. The prior crop ends before the lower edge of the daytime panel, omitting the lower shore and the original 海风 label. The replacement is a single uninterrupted 250 dpi crop of the two original panels; title, author, body, paragraph structure and figure placement are unchanged.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-land-and-sea-breeze-comparison",
+      "before": "assets/restored/气象_1/098-land-and-sea-breeze-comparison-full.png",
+      "after": "assets/restored/气象_1/098-land-and-sea-breeze-comparison-native-full.png",
+      "why": "Original PDF 208, printed 193: native 250 DPI crop x=1365, y=490, width=780, height=1335 restores the complete lower daytime panel and its 海风 label without article prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 192 starts the article and opening prose."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 193 includes the pair of original diagrams and the closing 严济远 credit."
+    }
+  ],
+  "images": []
+}

@@ -42,6 +42,31 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Source illustrations: additional bounded repairs
+
+- 气象_1:098 now includes both complete sea/land breeze panels and the printed
+  海风 label. 医学_2:055 now uses the complete original drawing without a
+  cropped line of neighboring prose or an invented caption. Both article
+  bodies are unchanged.
+- 物理_2:044 now includes the full original optics illustration and the
+  comma and 的 visible on the scan. Original assets and prior review
+  records are retained as evidence.
+- 物理_1:093 now includes the full original bell illustration, without
+  neighboring article text or an added caption. Its original prose is intact.
+
+## Evidence maintenance: reviewed folios and exact wording
+
+- Completed the second and third Medicine II folio waves. All 36 legacy
+  single-folio crops in that volume were checked: 35 are now backed by direct
+  digit crops, and the damaged printed folio 4 remains clearly labeled inferred.
+- Plant II's 23 legacy folios all agree with the original printed values.
+  Nine proof images needed tighter framing across the three waves; the
+  remaining legible crops were kept. All 16 Plant I legacy crops are legible.
+- Added direct original-margin proof for seven more Physics I folios without
+  changing readings, ownership, findings, or transcription decisions.
+- Restored the printed character 的 in 化学_2:007 and resealed the exact
+  transcription with a tight scan crop. No article count or OCR archive changed.
+
 ## Evidence maintenance: folio crops and original illustrations
 
 - Checked the remaining six Physics II legacy single-folio crops of the type

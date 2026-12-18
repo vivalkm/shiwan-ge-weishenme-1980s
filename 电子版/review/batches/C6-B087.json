@@ -77,12 +77,14 @@
     "source/articles/化学_2/008.json",
     "source/articles/化学_2/009.json",
     "source/articles/化学_2/010.json",
-    "source/context/illus.json"
+    "source/context/illus.json",
+    "review/records/article-qa-chem2-007-2026-12-18.json",
+    "review/evidence/qa/chem2-007-p0029-missing-de.png"
   ],
   "next_action": "Resume C6-B088.",
   "sealed_articles": {
     "化学_2:006": "article-C6-B087-化学_2-006-2947e9bcc0",
-    "化学_2:007": "article-C6-B087-化学_2-007-87a1cd826c",
+    "化学_2:007": "article-qa-chem2-007-2026-12-18",
     "化学_2:009": "article-C6-B087-化学_2-009-d3c61ce9f7",
     "化学_2:010": "article-risk-context-化学_2-010-2026-12-18"
   },
@@ -92,11 +94,12 @@
     "article-C6-B087-化学_2-007-87a1cd826c",
     "article-C6-B087-化学_2-009-d3c61ce9f7",
     "article-C6-B087-化学_2-008-followup",
-    "article-C6-B087-化学_2-010-followup"
+    "article-C6-B087-化学_2-010-followup",
+    "article-qa-chem2-007-2026-12-18"
   ],
   "checkpoint_article_sha256": {
     "化学_2:006": "c5848cc82c585d879af8c8faf38798a1c46a57a4562bd7d4a771c71fb89d2117",
-    "化学_2:007": "d430e3345504575e08e210f047fd73ae149cbda550bee36b8686f318e48b09ab",
+    "化学_2:007": "11f3594dce1d85a61d1c15113d6428c08cfe1a56756d867a6b127af02928e66c",
     "化学_2:008": "66ffc512f954cfd0a8e68548ed6f4f6a2028d70ff348070a832c93ec17060bea",
     "化学_2:009": "05a10ed5a43ca0f1522d0c628c13ff1eb8eb135ba6f5a1d547f5d4b32b6e2d6e",
     "化学_2:010": "9a4610007b30e590f7846fc11bc3f6b9e2c28c0d021e710b1d47408f6f3903a9"
@@ -115,13 +118,14 @@
     36
   ],
   "finished_at": "2026-12-16T06:19:30.529392+00:00",
-  "updated_at": "2026-12-18T18:55:53.995451+00:00",
+  "updated_at": "2026-12-18T19:24:59.395163+00:00",
   "observations": [
     "Reviewed full original scan pages and reconciled shared article boundaries. Reader generation verified in memory.",
     "008: original lab conditions and obsolete protection advice were not retranscribed, despite scan-confirmed paragraph breaks; 010: dated health assertion also has a scan discrepancy. Their source texts are unchanged. PDF 36 begins 011 without 010; legacy held 010 range retained.",
     "Some original archived material remains unchanged and was not fully checked. No claim of scan verification is made for those articles; continue independently with the next batch.",
     "008, PDF 30–32. Confirmed heading, benign opening on the vulnerability of natural fibers, closing 刘有常 credit and following heading. Historical laboratory conditions and obsolete fiber-protection advice require editorial review.",
     "010, PDF 34–35. Confirmed heading, opening description of static sparks, closing 叶永烈 credit, and new heading on PDF 36. Historical therapeutic claims require independent editorial review.",
-    "化学_2:010: full original rechecked and restored; in-reader correction is separate from original wording."
+    "化学_2:010: full original rechecked and restored; in-reader correction is separate from original wording.",
+    "Independent QA for 007: restored one printed 的 on PDF 29. Previous positive scan record and all mappings retained; 008 remains on its prior hold."
   ]
 }

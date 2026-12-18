@@ -32,4 +32,8 @@ any source verified, follow `docs/migration/page-mapping-and-review.md` and reso
 linked findings. F001/F002 were resolved during C5; retain their evidence.
 See `docs/migration/pilot-report.md` for pilot limits and measurements.
 Source-boundary changes require `review.py inventory --refresh` to
-retain observations while reconciling page associations.
+retain observations while reconciling page associations. For printed folios,
+check that the saved tight crop actually shows the complete digits from the
+original scan; a matching image hash alone does not establish what is visible.
+If the digit is damaged, distinguish an inference from a direct reading and
+require independently visible bracketing folios before inferring.

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-fidelity-crop-recheck-医学_2-055-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_2:055",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "bac9707f302e6f3d7903a6f1772e1015585484ab7fbcf15d50291ebd0cde2f8a",
+  "result": "verified",
+  "reviewer": "Independent native scan and artwork recheck",
+  "reviewed_at": "2026-12-18T19:28:40.025789+00:00",
+  "method": "Compared complete signed article, both continuations and artwork against bounded native scan; the prior source review remains the historical proof. Prose unchanged.",
+  "pdf_pages": [
+    101,
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-itchy-healing-knee crop",
+      "before": "assets/restored/医学_2/055-itchy-healing-knee.png",
+      "after": "assets/restored/医学_2/055-itchy-healing-knee-full-recheck.png",
+      "why": "Restore the complete original figure, including left profile, hand and leg and lower furniture, without adjacent prose."
+    },
+    {
+      "target": "fig-itchy-healing-knee caption",
+      "before": "伤口愈合时感觉痒的插图",
+      "after": "",
+      "why": "Printed illustration is uncaptioned; the generic phrase was not printed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed 87: original title, early text, and complete uncaptioned source art. p002 continues at 生发层."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed 88: continuation through p005, including the final sentence of p003; checked against intact existing text."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed 89: p005 continuation from 再生 to 也出现得比较晚 and signed close 李树莱."
+    }
+  ],
+  "images": []
+}
