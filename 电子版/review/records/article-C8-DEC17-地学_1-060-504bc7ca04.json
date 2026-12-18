@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-060-504bc7ca04",
+  "kind": "article_transcription",
+  "article_id": "地学_1:060",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "504bc7ca042e2bfde79d5e40ec631fdbbc9e2752dafa87caaa484dbf7ee48486",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:10.598554+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王仰之、石工.\nbody: Complete original prose and printed punctuation compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original figure checked complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    160,
+    161,
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002a",
+      "before": "如果我们盛一盆自来水再盛一盆海水",
+      "after": "如果我们盛一盆自来水，再盛一盆海水",
+      "why": "The original PDF 161 prints the comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Original PDF 160 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Original PDF 161 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Original PDF 162 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Original PDF 163 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

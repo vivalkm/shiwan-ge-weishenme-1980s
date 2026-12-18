@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-020-72f32698c7",
+  "kind": "article_transcription",
+  "article_id": "植物_2:020",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "72f32698c775bd8d4430ce85505b83d7cd2344556a8cd7fbc647895cbdd24f73",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:33.845942+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谢云桂.\nbody: Compared the full original agricultural weather explanation, text and quantities.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both original illustrations.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "小面积进行喷雾",
+      "after": "小面积的进行喷雾",
+      "why": "The original PDF 57 includes 的. No substance name added to the original wording."
+    },
+    {
+      "target": "fig-rice-panicles",
+      "before": "assets/restored/植物_2/020-rice-panicles.png",
+      "after": "assets/restored/植物_2/020-rice-panicles-full.png",
+      "why": "Original complete figure PDF 56, normalized box (0.66531, 0.520395, 0.897253, 0.811184)."
+    },
+    {
+      "target": "fig-hot-wind-crossing-rice-field",
+      "before": "assets/restored/植物_2/020-hot-wind-crossing-rice-field.png",
+      "after": "assets/restored/植物_2/020-hot-wind-crossing-rice-field-full.png",
+      "why": "Original complete figure PDF 57, normalized box (0.132248, 0.133553, 0.783316, 0.404605)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Original PDF 56 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Original PDF 57 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

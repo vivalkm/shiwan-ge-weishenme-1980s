@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-018-b9d3aab5fc",
+  "kind": "article_transcription",
+  "article_id": "植物_2:018",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b9d3aab5fc54b89b3a10536edd5eafd54c44836f73e103b75af41f91af6c8172",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:27.039915+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘犁.\nbody: Complete wording and nomenclature checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both original illustrations and complete labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-floating-plants",
+      "before": "assets/restored/植物_2/018-floating-plants.png",
+      "after": "assets/restored/植物_2/018-floating-plants-full.png",
+      "why": "Original complete figure PDF 53, normalized box (0.084435, 0.125658, 0.338759, 0.394737)."
+    },
+    {
+      "target": "fig-rice-growing-with-azolla",
+      "before": "assets/restored/植物_2/018-rice-growing-with-azolla.png",
+      "after": "assets/restored/植物_2/018-rice-growing-with-azolla-full.png",
+      "why": "Original complete figure PDF 53, normalized box (0.06002, 0.410526, 0.343845, 0.688816)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Original PDF 52 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Original PDF 53 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Original PDF 54 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

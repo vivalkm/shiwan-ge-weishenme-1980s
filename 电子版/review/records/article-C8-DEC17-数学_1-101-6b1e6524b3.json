@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-101-6b1e6524b3",
+  "kind": "article_transcription",
+  "article_id": "数学_1:101",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "6b1e6524b3348fa16a612f74498170eda50e9cbee60d146564faed237e4ce9c6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:00.878866+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 金志华.\nbody: Full exact original prose verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Placed the paired layouts above the two paragraphs referring to the figures above.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    272,
+    273,
+    274,
+    275
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mixed-direction-rectangle-layouts",
+      "before": "position 7",
+      "after": "before p004",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 272,
+      "view": "full_page",
+      "note": "Original PDF 272 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Original PDF 273 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Original PDF 274 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Original PDF 275 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

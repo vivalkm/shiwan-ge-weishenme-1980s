@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,618 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,887 pages covered by known verified articles and 2,842
+totals are 1,902 sources, 1,616 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,882 pages covered by known verified articles and 2,837
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r14-corrected`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r15`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -175,11 +175,18 @@ separate title and signature were restored as metadata on printed pages
 The updated local illustrated ebook includes 1,618 verified articles and
 continues to exclude 284 unverified articles.
 
-Continue without an approval checkpoint: integrate scan-proven deltas from
-Math I 092–096, Earth Science I 054–058, and Plant II 016–020, then continue
-their next ranges. Plant I 054/056/057 layout-only findings are not full-text
-reviews. Review Plant I 058–062 and Physics II 036–045 only in safe scope.
-Continue consecutive non-overlapping reviews.
+The following pass corrected the figure order in Math I 094 and 101, restored
+the printed pronunciation in 105; fixed Earth Science I 056/060 and Plant I
+058; and corrected the independently checked Plant II 007/012/017–020 and
+Physics II illustrations in 041–045. There are 14 scan-corrected illustration
+crops plus four figure placement corrections. Newly opened holds F177 and
+F178 preserve the original archive for Physics II 038 and Plant I 059 while
+excluding the unsafe historical material from the verified reading copy.
+
+Continue with Math I 107 onward, Earth Science I 064 onward, Plant I 063 onward
+and prior art-only candidates, Plant II 001–005 and next uncovered range, and
+Physics II 046 onward. Keep working in independent batches; no confirmation is
+needed for ordinary scan corrections.
 Use the fallback only if the active review session is interrupted.
 
 

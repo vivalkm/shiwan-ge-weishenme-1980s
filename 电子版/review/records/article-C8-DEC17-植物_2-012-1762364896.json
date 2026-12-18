@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-012-1762364896",
+  "kind": "article_transcription",
+  "article_id": "植物_2:012",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "17623648967a87a1bbd89974d53385b2e10d6b95399d8512fa3a4eebedc6512a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:20.466982+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陆时万.\nbody: Complete original wording and boundary checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing original figure scope checked.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "使瘦的种子浮在上面",
+      "after": "使瘪瘦的种子浮在上面",
+      "why": "Original PDF 39 clearly prints 瘪瘦."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Original PDF 39 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Original PDF 40 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

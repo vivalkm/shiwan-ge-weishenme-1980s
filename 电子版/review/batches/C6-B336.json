@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B336",
-  "status": "done",
+  "status": "blocked",
   "volume_id": "物理_2",
   "article_ids": [
     "物理_2:037",
@@ -28,20 +28,22 @@
   },
   "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "created_at": "2026-12-18T01:06:28.200568+00:00",
-  "updated_at": "2026-12-18T01:06:28.200583+00:00",
+  "updated_at": "2026-12-18T03:08:54.141904+00:00",
   "finished_at": "2026-12-18T01:06:28.200586+00:00",
   "completed": [
     "物理_2:037",
-    "物理_2:038",
     "物理_2:039",
     "物理_2:040"
   ],
-  "remaining": [],
-  "findings": [],
+  "remaining": [
+    "物理_2:038"
+  ],
+  "findings": [
+    "F177"
+  ],
   "unresolved": [],
   "sealed_articles": {
     "物理_2:037": "article-C6-B336-物理_2-037-9239848c76",
-    "物理_2:038": "article-C6-B336-物理_2-038-4172f8dafc",
     "物理_2:039": "article-C6-B336-物理_2-039-a622c12cb7",
     "物理_2:040": "article-C6-B336-物理_2-040-0b2808bb99"
   },
@@ -100,6 +102,10 @@
     "source/articles/物理_2/039.json",
     "source/articles/物理_2/040.json",
     "source/context/illus.json",
-    "source/volumes/物理_2.json"
+    "source/volumes/物理_2.json",
+    "review/findings/F177.json"
+  ],
+  "observations": [
+    "物理_2:038: held by F177; source unchanged."
   ]
 }

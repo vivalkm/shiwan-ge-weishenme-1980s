@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-056-816a867a10",
+  "kind": "article_transcription",
+  "article_id": "地学_1:056",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "816a867a1042a9ffa246f1b34e53e71f91a7cb7be58aec1898cdb77a80cbb87a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:07.419374+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘兴诗.\nbody: Complete original prose compared; retained original numerical assertions.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No illustration in the article.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p009",
+      "before": "因河流改道等原因而减少或者是水分消耗增加了",
+      "after": "因河流改道等原因而减少，或者是水分消耗增加了",
+      "why": "The original PDF 153 prints the comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Original PDF 151 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Original PDF 152 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF 153 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

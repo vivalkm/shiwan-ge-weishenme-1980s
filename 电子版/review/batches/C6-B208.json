@@ -35,23 +35,23 @@
   "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
   "created_at": "2026-12-18T00:06:46.501262+00:00",
   "findings": [
-    "F013"
+    "F013",
+    "F178"
   ],
   "unresolved": [
     "植物_1:060: The legacy plant-latex entry contains unsafe ingestion and preparation advice. Its original combined archive is unchanged; two separately headed safe fragments were documented as drafts but not duplicated in the reader."
   ],
   "completed": [
     "植物_1:139",
-    "植物_1:059",
     "植物_1:061",
     "植物_1:062"
   ],
   "remaining": [
-    "植物_1:060"
+    "植物_1:060",
+    "植物_1:059"
   ],
   "sealed_articles": {
     "植物_1:139": "article-C6-B208-植物_1-139-0559e78646",
-    "植物_1:059": "article-C6-B208-植物_1-059-d089f987e4",
     "植物_1:061": "article-C6-B208-植物_1-061-2eefc3170a",
     "植物_1:062": "article-C6-B208-植物_1-062-94ed631a00"
   },
@@ -80,7 +80,7 @@
     "植物_1:139": "11e5189f28dc1f1f10e70be01c2883f6083f1ce0c89a64e50cc8a7a1fa105342",
     "植物_1:062": "6a7a24c729c414ad29d047a167b9cfce213180676bb24ef726991218d7ae2c9b"
   },
-  "updated_at": "2026-12-18T00:06:56.674532+00:00",
+  "updated_at": "2026-12-18T03:08:54.141904+00:00",
   "finished_at": "2026-12-18T00:06:56.674540+00:00",
   "next_action": "Continue C6-B209 at Plant I 063 on PDF 153.",
   "changed_files": [
@@ -112,6 +112,10 @@
     "source/articles/植物_1/062.json",
     "source/articles/植物_1/139.json",
     "source/context/illus.json",
-    "source/volumes/植物_1.json"
+    "source/volumes/植物_1.json",
+    "review/findings/F178.json"
+  ],
+  "observations": [
+    "植物_1:059: held by F178; source unchanged."
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-017-e083f0f5af",
+  "kind": "article_transcription",
+  "article_id": "植物_2:017",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "e083f0f5afb308cc9c18524db9f5899d85726f4844b0606deec23f3655c781a9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:23.689769+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 丁昌龄.\nbody: Full original agricultural explanation and text compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored entire root diagram, excluding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    49,
+    50,
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "凡稻株生长茁壮",
+      "after": "凡稻株生长苗壮",
+      "why": "Original PDF 49 visibly prints 苗."
+    },
+    {
+      "target": "fig-rice-root-oxidation-ring",
+      "before": "assets/restored/植物_2/017-rice-root-oxidation-ring.png",
+      "after": "assets/restored/植物_2/017-rice-root-oxidation-ring-full.png",
+      "why": "Original complete figure PDF 50, normalized box (0.4059, 0.292763, 0.897253, 0.434211)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Original PDF 49 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Original PDF 50 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Original PDF 51 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Original PDF 52 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

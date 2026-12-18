@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-058-22af3572e3",
+  "kind": "article_transcription",
+  "article_id": "植物_1:058",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "22af3572e32a8cd097fa7d9ff9942e5ebd34f40c47b9e61402d2bea00353d767",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:09:14.059766+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 孙鸿乔.\nbody: Full safe original text verified.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored all three original embedded labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    139,
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003a",
+      "before": "柽［chēng］柳",
+      "after": "柽〔chēng〕柳",
+      "why": "Original PDF 140 prints angled phonetic brackets."
+    },
+    {
+      "target": "fig-halophytes-triptych",
+      "before": "assets/restored/植物_1/058-halophytes-triptych.png",
+      "after": "assets/restored/植物_1/058-halophytes-triptych-full.png",
+      "why": "Original complete figure PDF 140, normalized box (0.139, 0.104, 0.914, 0.431)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF 139 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Original PDF 140 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Original PDF 141 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
