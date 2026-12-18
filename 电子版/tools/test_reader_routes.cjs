@@ -1,0 +1,266 @@
+'use strict';
+const assert=require('node:assert/strict'), {test}=require('node:test'), vm=require('node:vm'), fs=require('node:fs');
+const helper='../assets/reader-routes.js', app='../assets/app.js';
+const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
+const appJS=fs.readFileSync(require.resolve(app),'utf8');
+const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+const A='《十万个为什么》动物_1',P='《十万个为什么》物理_1',C='《十万个为什么》化学_1',U='《十万个为什么》目录_2';
+const id=s=>'id='+encodeURIComponent(s), H=(v,q)=>'#v='+encodeURIComponent(v)+'&'+q;
+const art=(n,sourceId,page,title,links=[])=>({n,sourceId,page,title,links,paras:['Synthetic harmless fixture.'],py:[''],author:'Fixture',notes:[],progress:[],summary:'Fixture',core:[],easy:true});
+const vol=articles=>{const pageMap=[];for(const a of articles)if(!(a.page in pageMap))pageMap[a.page]=a.n-1;return {articles,pageMap,toc:articles.map(a=>[a.n,a.title,a.page])};};
+const D={
+ [P]:vol([art(1,'物理_1:121',1,'Physics opening',[
+ {v:A,p:140,targetId:'动物_1:143',t:'exact sibling',c:'fixture',built:true},
+ {v:A,p:140,t:'legacy page',c:'fixture',built:true}
+ ]),art(2,'物理_1:001',4,'Physics second')]),
+ [A]:vol([art(1,'动物_1:079',137,'Earlier',[{v:U,p:12,t:'scan',c:'fixture',built:false}]),
+ art(2,'动物_1:080',140,'Shared first'),art(3,'动物_1:143',140,'Shared exact')]),
+ [C]:vol([art(1,'化学_1:001',1,'Split first'),art(2,'化学_1:136',2,'Split second')])
+};
+const rows=[[A,140,'exact row','',2,'动物_1:143'],[A,140,'old positional row','',3],
+ [A,140,'old page row',''],[A,140,'wrong volume row','',3,'化学_1:001'],[U,12,'scan-only row','']];
+const idle=()=>new Promise(r=>setImmediate(r));
+class El{
+ constructor(tag='div'){this.tagName=tag.toUpperCase();this.style={};this.options=[];this.children=[];
+ this.classList={add(){},remove(){},toggle(){}};this.dataset={};this._html='';this.map=new Map();this.value='';this.scrollTop=0;this.clientHeight=800;}
+ set innerHTML(s){this._html=String(s);this.map.clear();this.children=[];}
+ get innerHTML(){return this._html;}
+ insertAdjacentHTML(_,s){this.innerHTML=this._html+s;}
+ appendChild(e){this.children.push(e);if(e.tagName==='OPTION')this.options.push(e);return e;}
+ prepend(e){this.children.unshift(e);}
+ setAttribute(key,value){this[key]=value;}
+ addEventListener(){}
+ getBoundingClientRect(){return {top:0,bottom:100,height:100};}
+ querySelector(){return null;}
+ querySelectorAll(s){
+ if(this.map.has(s))return this.map.get(s);
+ const cfg={'.link-row':[/class="link-row" data-i="(\d+)"/g,'i'],'.global-item':[/class="global-item" data-hit="(\d+)"/g,'hit'],
+ '.toc-item':[/class="toc-item[^"]*" data-n="(\d+)"/g,'n']}[s];
+ const list=cfg?Array.from(this._html.matchAll(cfg[0]),m=>{const e=new El();e.dataset[cfg[1]]=m[1];return e;}):[];
+ this.map.set(s,list);return list;
+ }
+}
+async function setup(hash,initialDelays=[], fixture={data:D,rows}){
+ const elements=new Map(),handlers={},loads=[],scans=[],delays=new Set(initialDelays),queued=new Map(),timers=new Map();
+ const all=[P,A,C,U],M={builtIds:[P,A,C],volumes:all.map(id=>({id,name:id})),stamp:'fixture'};
+ if(fixture.verified){M.sourceMode='verified-reader-v1';M.verification={scanFilesIncluded:false};}
+ const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:v+'.pdf',subject:'fixture',offset:14}])),
+ SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
+ const loc={hash};
+ const el=k=>{
+   if(!elements.has(k)){const e=new El();if(k==='export-index')e.hidden=true;elements.set(k,e);}
+   return elements.get(k);
+ };
+ const document={body:new El('body'),createElement:t=>new El(t),activeElement:new El(),querySelectorAll:()=>[],addEventListener(){},getElementById:el,
+ head:{appendChild(s){
+   const src=s.src.split('?')[0];loads.push(src);
+   const dispatch=()=>queueMicrotask(()=>{
+     if(src==='data/search.js')window.SWHY_SEARCH=fixture.rows;
+     else if(src==='data/manifest.js')window.SWHY_MANIFEST=M;
+     else {const k=Object.keys(fixture.data).find(v=>src.endsWith(v.split('》')[1]+'.js'));if(!k){s.onerror();return;}window.SWHY_VOL[k]=fixture.data[k];}
+     s.onload();
+   });
+   if(delays.has(src)){if(!queued.has(src))queued.set(src,[]);queued.get(src).push(dispatch);}else dispatch();
+ }}};
+ let next=0;
+ const ctx={window,document,location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;}},
+ setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
+ vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
+ vm.runInContext(appJS,ctx,{filename:'app-preview.js'});await idle();
+ return {
+  async hash(h){loc.hash=h;handlers.hashchange();await idle();},
+  async search(q){const field=el('search');field.value=q;field.oninput();
+    const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();
+    el('toc-list').querySelectorAll('.global-item')[0].onclick();await idle();},
+  async note(n,e){el('notes').querySelectorAll('.link-row')[n].onclick(e);await idle();},
+  async locateResult(q){const field=el('search');field.value=q;field.oninput();
+    const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();return el('toc-list').innerHTML;},
+  get exportLink(){return el('export-index');},
+  async button(k){el(k).onclick();await idle();},
+  release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
+  get title(){return el('article-title').textContent;},get hashValue(){return loc.hash;},
+  get printed(){return el('page-foot').innerHTML;},get inlineScan(){return el('page-foot').children.find(e=>e.id==='scan-fallback');},
+  get blocked(){return el('content').children.find(e=>e.id==='route-unavailable');},get notes(){return el('notes').innerHTML;},scans,loads
+ };
+}
+test('malformed percent escape is isolated',()=>{
+ const p=R.parse(H(A,'id=%E0%A4%A&n=3&py=0&notes=1'),P,[P,A,C]);
+ assert.deepEqual([p.v,p.id,p.n,p.prefs.py,p.prefs.notes],[A,null,3,0,1]);
+});
+test('ID shape and unsafe numeric range checked',()=>{
+ const p=R.parse(H(P,'id=%3A2&p=999999999999999999&n=2'),C,[P,A,C]);
+ assert.deepEqual([p.id,p.p,p.n],[null,null,2]);
+});
+test('shared start without pageMap retains first manifest article',()=>assert.equal(R.resolve({articles:D[A].articles},{p:140},1),2));
+test('folio gaps use latest preceding source start',()=>assert.equal(R.resolve(D[A],{p:138}),1));
+test('out-of-range legacy hit ordinal uses printed page',()=>assert.equal(R.resolve(D[A],{p:140,n:999,preferOrdinal:true}),2));
+test('stable hash keeps old ordinal for older readers',()=>{
+ const h=R.toHash({v:A,n:3,py:1,size:1,notes:1,kids:0},D[A].articles[2]);
+ assert.ok(h.includes(id('动物_1:143')));assert.match(h,/&n=3&/);
+});
+test('ID-only boot infers unambiguous known volume stem',async()=>assert.equal((await setup('#'+id('化学_1:136'))).title,'Split second'));
+test('exact ID wins over page and ordinal; footer stays correct',async()=>{
+ const a=await setup(H(C,id('化学_1:001')+'&p=2&n=2'));
+ assert.equal(a.title,'Split first');assert.match(a.printed,/印刷页 1/);assert.match(a.printed,/#page=15/);
+});
+test('page-only boot hits independently split item',async()=>{
+ const a=await setup(H(C,'p=2'));assert.equal(a.title,'Split second');
+ assert.match(a.printed,/印刷页 2/);assert.match(a.printed,/#page=16/);
+});
+test('cold page hash resolves after loading another volume',async()=>{
+ const a=await setup(H(P,'n=1'));await a.hash(H(A,'p=140'));
+ assert.equal(a.title,'Shared first');assert.ok(a.loads.includes('data/vols/动物_1.js'));
+});
+test('warm shared-page fallback is first; sibling still addressable',async()=>{
+ const a=await setup(H(A,'p=140'));await a.hash(H(A,'p=140&'+id('动物_1:143')));
+ assert.equal(a.title,'Shared exact');await a.hash(H(A,'p=140'));assert.equal(a.title,'Shared first');
+ assert.equal(a.loads.filter(x=>x==='data/vols/动物_1.js').length,1);
+});
+test('old ordinal survives absent, malformed, and unknown IDs',async()=>{
+ const a=await setup(H(A,'n=3'));assert.equal(a.title,'Shared exact');
+ await a.hash(H(A,'id=%FF&n=2'));assert.equal(a.title,'Shared first');
+ await a.hash(H(A,id('动物_1:999')+'&n=3'));assert.equal(a.title,'Shared exact');
+});
+test('legacy page hash keeps precedence over legacy n',async()=>assert.equal((await setup(H(A,'p=140&n=3'))).title,'Shared first'));
+for(const [term,title] of [
+ ['exact row','Shared exact'],['old positional row','Shared exact'],
+ ['old page row','Shared first'],['wrong volume row','Shared exact']
+])test('interactive global search: '+term,async()=>{const a=await setup(H(P,'n=1'));await a.search(term);assert.equal(a.title,title);});
+test('related exact ID and page-only link resolve distinctly',async()=>{
+ const a=await setup(H(P,'n=1'));await a.note(0);assert.equal(a.title,'Shared exact');
+ await a.hash(H(P,'n=1'));await a.note(1);assert.equal(a.title,'Shared first');
+});
+const scan='../'+encodeURIComponent(U+'.pdf')+'#page=26';
+test('legacy search row in non-built volume opens original scan',async()=>{
+ const a=await setup(H(P,'n=1'));await a.search('scan-only row');
+ assert.equal(a.title,'Physics opening');assert.deepEqual(a.scans,[scan]);
+});
+test('non-built related link opens scan without fetching reader volume',async()=>{
+ const a=await setup(H(A,'n=1'));await a.note(0);assert.deepEqual(a.scans,[scan]);
+ assert.ok(!a.loads.some(x=>x.endsWith('目录_2.js')));
+});
+test('next and cross-volume previous maintain stable bookmarks',async()=>{
+ const a=await setup(H(P,'n=1'));await a.button('btn-next');
+ assert.ok(a.hashValue.includes(id('物理_1:001')));await a.button('btn-next');assert.equal(a.title,'Earlier');
+ await a.button('btn-prev');assert.equal(a.title,'Physics second');assert.ok(a.hashValue.includes(id('物理_1:001')));
+});
+test('older cold request cannot overwrite newer route',async()=>{
+ const a=await setup(H(P,'n=1'),['data/vols/动物_1.js']);
+ await a.hash(H(A,'p=140'));await a.hash(H(C,'p=2'));
+ a.release('data/vols/动物_1.js');await idle();
+ assert.equal(a.title,'Split second');assert.ok(a.hashValue.includes(id('化学_1:136')));
+});
+test('boot to scan-only hash renders usable reader, inline scan and no automatic popup',async()=>{
+ const a=await setup(H(U,'p=12'));assert.equal(a.title,'Physics second');
+ assert.equal(a.inlineScan.href,scan);assert.equal(a.inlineScan.rel,'noopener');assert.deepEqual(a.scans,[]);
+ assert.equal(a.hashValue,H(U,'p=12'));await a.button('btn-prev');assert.equal(a.title,'Physics opening');
+});
+test('live scan-only hash preserves reader and same inline action without popup',async()=>{
+ const a=await setup(H(A,'n=3'));await a.hash(H(U,'p=12'));
+ assert.equal(a.title,'Shared exact');assert.equal(a.inlineScan.href,scan);assert.deepEqual(a.scans,[]);
+});
+{
+ const f=structuredClone({data:D,rows}), d=f.data[P], held='物理_1:004';
+ const mode=[], byPage=[];
+ mode[1]='verified';byPage[1]='物理_1:121';
+ mode[2]='scan_only';byPage[2]=held;
+ mode[3]='missing';
+ mode[4]='verified';byPage[4]='物理_1:001';
+ d.articles[0].historicalOrdinal=1;d.articles[1].historicalOrdinal=3;
+ d.historicalRoutes={byOrdinal:[null,'物理_1:121',held,'物理_1:001'],byPage,pageMode:mode,
+ byId:{'物理_1:121':{n:1,page:1,historicalOrdinal:1},[held]:{n:null,page:2,historicalOrdinal:2,scanAllowed:false},
+ '物理_1:001':{n:2,page:4,historicalOrdinal:3}}};
+ f.rows.push([P,4,'historical five rows','',3],[P,4,'historical seven rows','',2,'物理_1:001',3]);
+ test('old n=3 opens historical ordinal despite closed n=2; relink keeps historical n',async()=>{
+  const a=await setup(H(P,'n=3'),[],f);assert.equal(a.title,'Physics second');
+  assert.ok(a.hashValue.includes(id('物理_1:001')));assert.match(a.hashValue,/&n=3&/);
+ });
+ test('old n=2 for withheld entry displays notice and no scan target',async()=>{
+  const a=await setup(H(P,'n=2'),[],f);
+  assert.match(a.blocked.textContent,/未收录/);assert.deepEqual(a.blocked.children,[]);
+  assert.deepEqual(a.scans,[]);assert.ok(a.hashValue.includes(id(held)));
+ });
+ test('legacy p for withheld article is not silently remapped to a body',async()=>{
+  const a=await setup(H(P,'p=2'),[],f);
+  assert.match(a.blocked.textContent,/以下显示的是其他篇目/);assert.deepEqual(a.blocked.children,[]);
+  assert.ok(a.hashValue.includes('&p=2'));
+ });
+ test('explicitly missing legacy page results in neutral unavailable notice',async()=>{
+  const a=await setup(H(P,'p=3'),[],f);assert.ok(a.blocked);assert.deepEqual(a.blocked.children,[]);
+ });
+ test('exact withheld ID wins over contradictory approved n and p',async()=>{
+  const a=await setup(H(P,id(held)+'&p=1&n=1'),[],f);
+  assert.ok(a.blocked);assert.deepEqual(a.scans,[]);
+ });
+ test('exact approved ID wins over contradictory withheld n and p',async()=>{
+  const a=await setup(H(P,id('物理_1:121')+'&p=2&n=2'),[],f);
+  assert.equal(a.title,'Physics opening');assert.equal(a.blocked,undefined);
+ });
+ for(const term of ['historical five rows','historical seven rows'])
+  test('historical integration search: '+term,async()=>{
+   const a=await setup(H(P,'n=1'),[],f);await a.search(term);
+   assert.equal(a.title,'Physics second');assert.match(a.hashValue,/&n=3&/);
+  });
+ test('ordinary dense next skips withheld manifest entry and shares correct historical ordinal',async()=>{
+  const a=await setup(H(P,'n=1'),[],f);await a.button('btn-next');
+  assert.equal(a.title,'Physics second');assert.match(a.hashValue,/&n=3&/);
+ });
+ test('reviewed stable-only suggestion is distinct from pending editorial suggestions',async()=>{
+  const testFixture=structuredClone(f), first=testFixture.data[P].articles[0];
+  first.stableLinkCandidates=[
+   {v:A,p:140,sourceId:'动物_1:143',t:'approved fixture',c:'tests',status:'unique_title',built:false},
+   {v:A,p:140,sourceId:'动物_1:080',t:'not approved',status:'pending',built:false}
+  ];
+  first.pendingLinks=[{v:A,p:140,t:'unresolved split fixture',sourceId:'动物_1:080',built:false}];
+  const a=await setup(H(P,'n=1'),[],testFixture);
+  const note=a.notes;
+  assert.match(note,/approved fixture/);assert.doesNotMatch(note,/not approved|unresolved split fixture/);
+  await a.note(2);
+  assert.equal(a.title,'Shared exact');
+ });
+ const approved=structuredClone(f); approved.verified=true;
+ const opening=approved.data[P].articles[0];
+ opening.links[0].status='unique_title';opening.links[0].sourceId='动物_1:143';opening.links[0].historicalOrdinal=3;
+ opening.links[1].status='pending_editorial';
+ test('real index keeps archive UI inert before reader mode is known',()=>{
+   assert.match(index,/<a id="export-index" hidden target="_blank" rel="noopener">/);
+   assert.doesNotMatch(index,/href="export\/index\.html"/);
+   assert.ok(index.indexOf("'assets/reader-routes.js'")<index.indexOf("'assets/app.js'"));
+ });
+ test('legacy runtime keeps original scan and export catalogue',async()=>{
+   const a=await setup(H(P,'n=1'));
+   assert.match(a.printed,/#page=/); assert.equal(a.exportLink.href,'export/index.html');
+   assert.equal(a.exportLink.hidden,false);
+ });
+ test('approved runtime has printed page label and no scan/export guard bypass',async()=>{
+   const a=await setup(H(P,'n=1'),[],approved);
+   assert.match(a.printed,/印刷页 1/);assert.doesNotMatch(a.printed,/<a |#page=/);
+   assert.equal(a.exportLink.href,undefined);assert.equal(a.exportLink.hidden,true);
+   await a.hash(H(U,'p=12')); assert.ok(a.blocked);assert.equal(a.inlineScan,undefined);
+   assert.deepEqual(a.scans,[]);
+ });
+ test('verified search never offers scan-only rows for unbuilt volumes',async()=>{
+   const a=await setup(H(P,'n=1'),[],approved);
+   const list=await a.locateResult('scan-only row');
+   assert.doesNotMatch(list,/scan-only row|跳转扫描原页/);
+ });
+ test('approved recommendation and search produce shareable real hrefs, legacy pending hidden',async()=>{
+   const a=await setup(H(P,'n=1'),[],approved);
+   assert.match(a.notes,/<a class="link-row"[^>]+href="#v=[^"]+&amp;id=[^"]+/);
+   assert.doesNotMatch(a.notes,/legacy page/);
+   await a.note(0,{button:0,ctrlKey:true,preventDefault(){throw new Error('modified click hijacked');}});
+   assert.equal(a.title,'Physics opening');
+   await a.note(0);assert.equal(a.title,'Shared exact');
+   const out=await a.locateResult('exact row');
+   assert.match(out,/<a class="global-item"[^>]+href="#v=[^"]+&amp;id=[^"]+/);
+ });
+ test('withheld request stays visible and shares same hash after preference toggles',async()=>{
+   const a=await setup(H(P,'n=2'),[],approved);
+   const hash=a.hashValue;
+   for(const id of ['btn-pinyin','btn-notes','btn-kids']){
+     await a.button(id);assert.ok(a.blocked);assert.equal(a.hashValue,hash);
+     assert.deepEqual(a.blocked.children,[]);
+   }
+   await a.button('btn-prev');assert.equal(a.blocked,undefined);
+ });
+}

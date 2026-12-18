@@ -4,7 +4,10 @@
   var M = window.SWHY_MANIFEST, C = window.SWHY_CONCEPTS, CAT = window.SWHY_CATALOG;
   var $ = function (id) { return document.getElementById(id); };
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
-  var legacyPage = 0;
+  var routes = window.SWHY_ROUTES, navSerial = 0, routeMessage = null, scanNotice = null;
+  // A verified-only bundle does not ship archive PDFs or static unverified exports.
+  var archiveLinks = M.sourceMode !== 'verified-reader-v1' &&
+    !(M.verification && M.verification.scanFilesIncluded === false);
   var conceptMap = {};
   C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
   var volCache = {}, searchData = null, loadingSearch = null, progressOpen = false;
@@ -37,10 +40,30 @@
   }
   function volName(v) { return (CAT[v] || {}).name || v; }
   function pdfUrl(v, p) {
-    var c = CAT[v]; if (!c) return '#';
-    return '../' + encodeURIComponent(c.pdf) + '#page=' + (Number(p) + c.offset);
+    var c = CAT[v], page = Number(p), offset = Number(c && c.offset);
+    if (!archiveLinks || !c || typeof c.pdf !== 'string' || !c.pdf ||
+        !Number.isSafeInteger(page) || page <= 0 || !Number.isSafeInteger(offset)) return null;
+    return '../' + encodeURIComponent(c.pdf) + '#page=' + (page + offset);
   }
-  function openPdf(v, p) { window.open(pdfUrl(v, p), '_blank'); }
+  function openPdf(v, p) {
+    var url = pdfUrl(v, p);
+    if (url) window.open(url, '_blank', 'noopener');
+    else toast('此阅读器不提供原页扫描');
+  }
+  function articleHref(v, id, n, p) {
+    var out = '#v=' + encodeURIComponent(v);
+    if (id) out += '&id=' + encodeURIComponent(id);
+    if (n) out += '&n=' + encodeURIComponent(n);
+    else if (p) out += '&p=' + encodeURIComponent(p);
+    return out;
+  }
+  function followClick(event) {
+    if (!event) return true;
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey) return false;
+    event.preventDefault();
+    return true;
+  }
   // 长期开着的标签页可能还停留在旧数据上：回到页面时核对构建指纹
   var checking = false, stampAtLoad = M.stamp || '';
   function checkUpdate() {
@@ -63,22 +86,60 @@
     var t = $('toast'); t.textContent = msg; t.classList.add('show');
     clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('show'); }, 1900);
   }
-  function parseHash() {
-    var h = location.hash.replace(/^#/, '');
-    if (!h) return;
-    h.split('&').forEach(function (kv) {
-      var i = kv.indexOf('='), k = kv.slice(0, i), v = decodeURIComponent(kv.slice(i + 1));
-      if (i < 0) return;
-      if (k === 'p') { legacyPage = +v || 0; return; }  // 旧链接里的印刷页码
-      if (!(k in state)) return;
-      if (k === 'v') { if (M.builtIds.indexOf(v) >= 0) state.v = v; }
-      else state[k] = /^\d+$/.test(v) ? +v : v;
-    });
+  function readHash() {
+    return routes.parse(location.hash, state.v, M.builtIds, Object.keys(CAT));
   }
   function writeHash() {
-    var q = [];
-    for (var k in state) if (k !== 'toc') q.push(k + '=' + encodeURIComponent(state[k]));
-    history.replaceState(null, '', '#' + q.join('&'));
+    var d = volCache[state.v], next;
+    if (routeMessage) next = routes.blockedHash(routeMessage.v, routeMessage.request, routeMessage.outcome);
+    else if (scanNotice) next = articleHref(scanNotice.v, null, null, scanNotice.p);
+    else next = routes.toHash(state, d && currentArticle(d));
+    history.replaceState(null, '', next);
+  }
+  function navigate(request, starting) {
+    var v = request.v, serial = ++navSerial;
+    if (M.builtIds.indexOf(v) < 0) {
+      if (request.userGesture) {
+        openPdf(v, request.p);
+        return Promise.resolve(null);
+      }
+      // Direct scan-only links must retain a usable reader without opening a popup.
+      return navigate({v: state.v, prefs: request.prefs, externalRoute: request}, starting);
+    }
+    var fallback = state.v === v ? state.n : 1;
+    return getVol(v).then(function (d) {
+      if (serial !== navSerial) return null;
+      state.v = v;
+      Object.assign(state, request.prefs || {});
+      var resolved = routes.resolveEntry(d, request, fallback);
+      var external = request.externalRoute, scan = external && pdfUrl(external.v, external.p);
+      routeMessage = resolved.blocked ? {v: v, request: request, outcome: resolved} :
+        (external && !scan ? {v: external.v, request: external, outcome: {}} : null);
+      scanNotice = scan ? {v: external.v, p: external.p, url: scan} : null;
+      state.n = resolved.n;
+      progressOpen = false;
+      writeHash();
+      if (starting) bind();
+      render(); $('main').scrollTop = 0;
+      return d;
+    });
+  }
+  function scanAnchor(url, id, text) {
+    var link = document.createElement('a');
+    if (id) link.id = id;
+    link.href = url; link.target = '_blank'; link.rel = 'noopener';
+    link.textContent = text;
+    return link;
+  }
+  function renderUnavailable(content) {
+    if (!routeMessage) return;
+    var notice = document.createElement('aside');
+    notice.id = 'route-unavailable';
+    notice.setAttribute('role', 'status');
+    notice.textContent = '指定篇目或页码未收录于此阅读器。以下显示的是其他篇目。';
+    var u = pdfUrl(routeMessage.v, routeMessage.outcome.scan);
+    if (u) notice.appendChild(scanAnchor(u, null, ' 打开原页扫描 ↗'));
+    content.prepend(notice);
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
@@ -120,14 +181,6 @@
     }
   }
   function currentArticle(data) { return data.articles[state.n - 1] || null; }
-  function articleAtPage(data, p) {
-    var aid = (data.pageMap || [])[p];
-    if (aid >= 0) return aid + 1;
-    for (var i = data.articles.length - 1; i >= 0; i--) {
-      if (data.articles[i].page <= p) return i + 1;
-    }
-    return 1;
-  }
   function ownNotesHtml(a) {
     return (a.notes || []).map(function (x) {
       var host = (x.sources || []).map(function (u) {
@@ -172,20 +225,40 @@
     }
     return html + '</div>';
   }
+  function relatedRoute(l) {
+    return M.builtIds.indexOf(l.v) >= 0 &&
+      (l.built || (l.status === 'unique_title' && (l.sourceId || l.targetId)));
+  }
+  function readerLinks(a) {
+    if (!a) return [];
+    var links = a.links || [];
+    var verifiedLinks = (a.stableLinkCandidates || []).filter(function (l) {
+      return l.status === 'unique_title' && (l.sourceId || l.targetId) && M.builtIds.indexOf(l.v) >= 0;
+    });
+    if (!archiveLinks) links = links.filter(function (l) {
+      return l.status === 'unique_title' && (l.sourceId || l.targetId) && relatedRoute(l);
+    });
+    return links.concat(verifiedLinks);
+  }
   function notesHtml(data, a) {
     if (!a) return '';
+    var related = readerLinks(a);
     var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">第 ' +
       a.n + ' 篇 · ' + esc(a.title) + '</span></span><span class="badge' + (a.easy ? '' : ' warn') + '">' +
       (a.easy ? '低频友好' : '低频提示') + '</span></div>' +
       '<p class="guide-text">' + esc(a.summary) + '</p>' +
       '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
       a.core.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span></div>';
-    if (a.links && a.links.length) {
+    if (related.length) {
       html += '<div class="readmore"><div class="lab">延伸阅读 · 不同学科的相关篇目</div>';
-      a.links.forEach(function (l, i) {
-        html += '<div class="link-row" data-i="' + i + '"><span class="lt">' + esc(l.t) +
+      related.forEach(function (l, i) {
+        var internal = relatedRoute(l);
+        var href = internal ? articleHref(l.v, l.targetId || l.sourceId, l.historicalOrdinal, l.p) : pdfUrl(l.v, l.p);
+        if (!href) return;
+        html += '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
+          (internal ? '' : ' target="_blank" rel="noopener"') + '><span class="lt">' + esc(l.t) +
           '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
-          ' 页 · 关联「' + esc(l.c) + '」</span></div>';
+          ' 页 · 关联「' + esc(l.c) + '」</span></a>';
       });
       html += '</div>';
     }
@@ -246,6 +319,7 @@
     var sel = $('vol-select');
     if (!sel.options.length) {
       M.volumes.forEach(function (m) {
+        if (!archiveLinks && M.builtIds.indexOf(m.id) < 0) return;
         var o = document.createElement('option');
         o.value = m.id;
         o.textContent = '《' + m.name + '》' + (M.builtIds.indexOf(m.id) < 0 ? ' · 目录' : '');
@@ -254,12 +328,14 @@
       sel.onchange = function () {
         var v = sel.value;
         if (M.builtIds.indexOf(v) >= 0) switchVol(v, 1, 1);
-        else { window.open('export/' + volFile(v).split('/').pop().replace('.js', '') + '/index.html', '_blank');
-               sel.value = state.v; toast('该册尚未电子化，已打开它的目录（可跳扫描原页）'); }
+        else if (archiveLinks && CAT[v]) {
+          window.open('export/' + volFile(v).split('/').pop().replace('.js', '') + '/index.html', '_blank', 'noopener');
+          sel.value = state.v; toast('该册尚未电子化，已打开它的目录（可跳扫描原页）');
+        } else { sel.value = state.v; }
       };
     }
     sel.value = v;
-    document.title = '十万个为什么 · ' + cat.name + ' · 第 ' + state.n + ' 篇';
+    document.title = '十万个为什么 · ' + cat.name + (routeMessage ? ' · 未收录链接' : ' · 第 ' + state.n + ' 篇');
     renderToc(data, ($('search').value || '').trim());
     $('page-title').textContent = a ? '第 ' + a.n + ' 篇 · ' + a.title : cat.name;
     $('article-title').textContent = a ? a.title : '';
@@ -273,14 +349,18 @@
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
+    renderUnavailable(content);
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
     var pages = a ? '印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') : '';
+    var originalPage = a && pdfUrl(v, a.page);
     $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· 第 ' + state.n + ' 篇 · ' + pages + '</span>' +
-      (a ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
+      (originalPage ? '<a href="' + esc(originalPage) + '" target="_blank" rel="noopener">对照扫描原页 ↗</a>' : '');
+    if (scanNotice) $('page-foot').appendChild(scanAnchor(scanNotice.url, 'scan-fallback', '打开指定扫描原页 ↗'));
     $('bottom-label').textContent = a ? '第 ' + a.n + ' / ' + data.articles.length + ' 篇' : cat.name;
-    $('side-foot').textContent = '文本由扫描件识别生成 · 可对照原页 · 版本 ' + (M.stamp || '—');
+    $('side-foot').textContent = (archiveLinks ? '文本由扫描件识别生成 · 可对照原页' : '只收录已校对篇目') +
+      ' · 版本 ' + (M.stamp || '—');
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
     $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
     $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
@@ -291,32 +371,33 @@
     var pt = $('prog-toggle');
     if (pt) pt.onclick = function () { progressOpen = !progressOpen; render(); };
     Array.prototype.forEach.call($('notes').querySelectorAll('.link-row'), function (el) {
-      el.onclick = function () {
-        var l = a.links[+el.dataset.i];
-        if (l.built) switchVol(l.v, l.p);
+      el.onclick = function (event) {
+        if (!followClick(event)) return;
+        var l = readerLinks(a)[+el.dataset.i];
+        if (relatedRoute(l)) switchVol(l.v, l.p, undefined, l.targetId || l.sourceId);
         else openPdf(l.v, l.p);
       };
     });
   }
-  function go(n) {
+  function go(n, allowPreviousBoundary) {
     var d = volCache[state.v]; if (!d) return;
-    n = +n || 1;
+    n = +n;
+    if (!Number.isSafeInteger(n) || (!n && !allowPreviousBoundary)) n = 1;
     var ids = M.builtIds, i = ids.indexOf(state.v);
     if (n < 1 && i > 0) { switchVol(ids[i - 1], 1, 0); return; }   // 上一篇跨到上一册末篇
     if (n > d.articles.length && i < ids.length - 1) { switchVol(ids[i + 1], 1, 1); return; }
+    navSerial++;
+    routeMessage = scanNotice = null;
     state.n = Math.max(1, Math.min(d.articles.length, n));
     progressOpen = false;
     writeHash(); render(); $('main').scrollTop = 0;
   }
-  function switchVol(v, p, nOverride) {
-    if (M.builtIds.indexOf(v) < 0) { openPdf(v, p); return; }
-    state.v = v; writeHash();
-    getVol(v).then(function (d) {
-      state.n = nOverride === 0 ? d.articles.length :
-                (nOverride != null ? nOverride : articleAtPage(d, +p || 1));
-      progressOpen = false;
-      writeHash(); render(); $('main').scrollTop = 0;
-    }).catch(function (e) { toast(e.message); });
+  function switchVol(v, p, nOverride, id, hit) {
+    return navigate({v: v, p: p, n: nOverride, id: id,
+      last: nOverride === 0, userGesture: true, preferOrdinal: nOverride != null,
+      denseOrdinal: hit ? hit.denseOrdinal : true, denseFallback: hit && hit.denseFallback}).catch(function (e) {
+      toast(e.message);
+    });
   }
 
   /* ---------- 全库检索 ---------- */
@@ -340,23 +421,31 @@
     ensureSearch().then(function (rows) {
       var hits = [];
       for (var i = 0; i < rows.length && hits.length < 18; i++) {
-        var r = rows[i];
+        var r = rows[i], built = M.builtIds.indexOf(r[0]) >= 0;
+        if (!built && !pdfUrl(r[0], r[1])) continue;
         if (r[2].indexOf(q) >= 0) hits.push({ r: r, s: '' , k: 2 });
         else if (r[3] && r[3].indexOf(q) >= 0) hits.push({ r: r, s: snippet(r[3], q), k: 1 });
       }
       hits.sort(function (x, y) { return y.k - x.k; });
       var d = volCache[state.v];
       renderToc(d, q);
-      list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条（含未上线册的篇名）</div>');
+      list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条' +
+        (archiveLinks ? '（含未上线册的篇名）' : '（已校对篇目）') + '</div>');
       list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
-        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] +
-          '" data-n="' + (+h.r[4] || '') + '">' +
-          esc(h.r[2]) + '<span class="meta">《' + esc(volName(h.r[0])) + '》· 第 ' + h.r[1] + ' 页' +
-          (M.builtIds.indexOf(h.r[0]) < 0 ? ' · 跳转扫描原页' : '') + '</span>' +
-          (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</div>';
+        var hit = routes.fromHit(h.r), built = M.builtIds.indexOf(hit.v) >= 0;
+        var href = built ? articleHref(hit.v, hit.id, hit.n, hit.p) : pdfUrl(hit.v, hit.p);
+        return '<a class="global-item" data-hit="' + i + '" href="' + esc(href) + '"' +
+          (built ? '' : ' target="_blank" rel="noopener"') + '>' +
+          esc(h.r[2]) + '<span class="meta">《' + esc(volName(hit.v)) + '》· 第 ' + h.r[1] + ' 页' +
+          (!built ? ' · 跳转扫描原页' : '') + '</span>' +
+          (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</a>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
       Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
-        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p, +el.dataset.n || undefined); };
+        el.onclick = function (event) {
+          if (!followClick(event)) return;
+          var hit = routes.fromHit(hits[+el.dataset.hit].r);
+          switchVol(hit.v, hit.p, hit.n == null ? undefined : hit.n, hit.id, hit);
+        };
       });
     }).catch(function () {
       var h = list.querySelector('.global-head:last-child'); if (h) h.textContent = '检索数据加载失败';
@@ -365,6 +454,7 @@
 
   /* ---------- 打印本篇 ---------- */
   function printArticle() {
+    if (routeMessage) { toast('请先选择一篇已收录的文章'); return; }
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
     var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
@@ -413,7 +503,13 @@
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
   }
   function bind() {
-    $('btn-prev').onclick = $('btn-prev2').onclick = function () { go(state.n - 1); };
+    var exportIndex = $('export-index');
+    if (archiveLinks && exportIndex) {
+      exportIndex.href = 'export/index.html';
+      exportIndex.hidden = false;
+    }
+
+    $('btn-prev').onclick = $('btn-prev2').onclick = function () { go(state.n - 1, true); };
     $('btn-next').onclick = $('btn-next2').onclick = function () { go(state.n + 1); };
     $('page-no').onchange = function () { go(+this.value); };
     $('page-no').onkeydown = function (e) { if (e.key === 'Enter') { go(+this.value); this.blur(); } };
@@ -448,7 +544,7 @@
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
       if (e.key === '/') { e.preventDefault(); $('search').focus(); $('search').select(); }
-      else if (e.key === 'ArrowLeft') go(state.n - 1);
+      else if (e.key === 'ArrowLeft') go(state.n - 1, true);
       else if (e.key === 'ArrowRight') go(state.n + 1);
       else if (e.key === 'p' || e.key === 'P') $('btn-pinyin').click();
     });
@@ -477,10 +573,7 @@
       if (narrow !== wasNarrow) { wasNarrow = narrow; setToc(!narrow); }
     });
     window.addEventListener('hashchange', function () {
-      var old = state.v; legacyPage = 0; parseHash();
-      if (legacyPage && volCache[state.v]) state.n = articleAtPage(volCache[state.v], legacyPage);
-      if (old !== state.v) getVol(state.v).then(function () { render(); $('main').scrollTop = 0; });
-      else render();
+      navigate(readHash()).catch(function (e) { toast(e.message); });
     });
   }
   function fallbackCopy(text) {
@@ -489,12 +582,9 @@
     catch (e) { toast('链接：' + text); } document.body.removeChild(t);
   }
 
-  parseHash();
   if (window.innerWidth < 900) state.toc = 0;
-  getVol(state.v).then(function (d) {
-    if (legacyPage) state.n = articleAtPage(d, legacyPage);
-    state.n = Math.max(1, Math.min(d.articles.length, state.n));
-    writeHash(); bind(); render(); checkUpdate();
+  navigate(readHash(), true).then(function (d) {
+    if (d) checkUpdate();
   }).catch(function (e) {
     document.getElementById('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
   });
