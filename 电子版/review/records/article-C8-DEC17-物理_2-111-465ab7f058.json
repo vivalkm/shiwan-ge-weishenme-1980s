@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-物理_2-111-465ab7f058",
+  "kind": "article_transcription",
+  "article_id": "物理_2:111",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "465ab7f058b15ff6255e45ea31720f49831129acd25404559a64df47b71e7943",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:45:19.710501+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴道宣、黄聚定、王增林.\nbody: Complete original general broadcast-display explanation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both complete chain drawings and original labels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-color-television-camera-and-broadcast-chain",
+      "before": "assets/restored/物理_2/111-color-television-camera-and-broadcast-chain.png",
+      "after": "assets/restored/物理_2/111-color-television-camera-and-broadcast-chain-full.png",
+      "why": "Original complete figure PDF 199, normalized box (0.211, 0.153, 0.822, 0.399)."
+    },
+    {
+      "target": "fig-color-television-reception-display-and-sound",
+      "before": "assets/restored/物理_2/111-color-television-reception-display-and-sound.png",
+      "after": "assets/restored/物理_2/111-color-television-reception-display-and-sound-full.png",
+      "why": "Original complete figure PDF 199, normalized box (0.218, 0.647, 0.826, 0.862)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Original PDF 198 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Original PDF 199 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Original PDF 200 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

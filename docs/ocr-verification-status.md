@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,612 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,880 pages covered by known verified articles and 2,834
+totals are 1,902 sources, 1,611 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,878 pages covered by known verified articles and 2,832
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r34`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r35`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -368,6 +368,14 @@ restore an original byline and complete illustrations. Physics I 004/006/007 and
 Physics II 106/110 now use the full original crop extents, without duplicate legacy
 illustrations. Weather I 066–075 was not freshly verified where text access was
 limited to metadata. Safe checks continue independently in the next ranges.
+
+Next safe scan pass restored Physics I 013's complete original diagrams and
+a separate historical-context note; the prose is unchanged. Held Physics I
+012 has its original author credit restored without touching its body. Physics
+II 111/112 and Plant I 118 now have complete original images, and the printed
+particle in II 112 is restored. Animals I 049 remains archival only under
+F183; its unsafe historical procedure was not reproduced. Continue the
+separate safe ranges and keep the webapp handoff focused on verified content.
 
 ## Offline release preflight
 

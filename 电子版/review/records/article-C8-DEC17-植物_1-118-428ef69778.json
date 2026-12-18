@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-118-428ef69778",
+  "kind": "article_transcription",
+  "article_id": "植物_1:118",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "428ef69778fc33079b0df08d4bcd12e6e0fcf82fdd631f337ec0ccd078bd39aa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:45:26.302992+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘子德.\nbody: Complete original benign descriptive botany and signed byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered full trunk and leaves of the original figure.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    281,
+    282,
+    283
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-changbai-pine-profile",
+      "before": "assets/restored/植物_1/118-changbai-pine-profile.png",
+      "after": "assets/restored/植物_1/118-changbai-pine-profile-full.png",
+      "why": "Original complete figure PDF 282, normalized box (0.609, 0.116, 0.935, 0.435)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "Original PDF 281 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 282,
+      "view": "full_page",
+      "note": "Original PDF 282 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 283,
+      "view": "full_page",
+      "note": "Original PDF 283 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

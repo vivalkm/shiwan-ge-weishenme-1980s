@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B010",
-  "status": "done",
+  "status": "blocked",
   "volume_id": "动物_1",
   "article_ids": [
     "动物_1:049",
@@ -31,14 +31,17 @@
   },
   "created_at": "2026-12-16T02:04:43.226381+00:00",
   "completed": [
-    "动物_1:049",
     "动物_1:050",
     "动物_1:051",
     "动物_1:052",
     "动物_1:053"
   ],
-  "remaining": [],
-  "findings": [],
+  "remaining": [
+    "动物_1:049"
+  ],
+  "findings": [
+    "F183"
+  ],
   "unresolved": [],
   "changed_files": [
     "assets/restored/动物_1/049-cockroaches.png",
@@ -73,7 +76,8 @@
     "source/articles/动物_1/050.json",
     "source/articles/动物_1/051.json",
     "source/articles/动物_1/052.json",
-    "source/articles/动物_1/053.json"
+    "source/articles/动物_1/053.json",
+    "review/findings/F183.json"
   ],
   "next_action": "Continue with C6-B011 at article 054 on PDF 110.",
   "record_ids": [
@@ -104,10 +108,10 @@
     "050 verified against PDF 103–105.",
     "051 verified against PDF 105–106.",
     "052 verified against PDF 107–108.",
-    "053 verified against PDF 108–110."
+    "053 verified against PDF 108–110.",
+    "Animals I 049 excluded from the verified reader under F183, archive unchanged."
   ],
   "sealed_articles": {
-    "动物_1:049": "article-C6-B010-动物_1-049-46d5f260fb",
     "动物_1:050": "article-C6-B010-动物_1-050-b7397330b2",
     "动物_1:051": "article-C6-B010-动物_1-051-b66625056e",
     "动物_1:052": "article-C6-B010-动物_1-052-773b8a4e32",
@@ -120,6 +124,6 @@
     "动物_1:052": "b7bb88b0acc92e8daca368f988d48be54b82b71e34a247b2a5fa51e882e16a7b",
     "动物_1:053": "9703b9de97429185f82d13f18708e5572c18adf091ad9cfa4dabb7b92dac6dee"
   },
-  "updated_at": "2026-12-16T02:08:56.201308+00:00",
+  "updated_at": "2026-12-18T03:45:13.381297+00:00",
   "finished_at": "2026-12-16T02:08:56.201302+00:00"
 }
