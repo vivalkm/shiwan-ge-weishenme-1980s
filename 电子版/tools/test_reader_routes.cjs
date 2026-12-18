@@ -3,6 +3,7 @@ const assert=require('node:assert/strict'), {test}=require('node:test'), vm=requ
 const helper='../assets/reader-routes.js', app='../assets/app.js';
 const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
 const appJS=fs.readFileSync(require.resolve(app),'utf8');
+const pinyinJS=fs.readFileSync(require.resolve('../assets/reader-pinyin.js'),'utf8');
 const modernJS=fs.readFileSync(require.resolve('../assets/reader-modern-notes.js'),'utf8');
 const bookmarkJS=fs.readFileSync(require.resolve('../assets/reader-bookmarks.js'),'utf8');
 const {TextEncoder}=require('node:util');
@@ -113,6 +114,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
  vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
  vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});
+ if(!fixture.noPinyinHelper)vm.runInContext(pinyinJS,ctx,{filename:'reader-pinyin.js'});
  vm.runInContext(appJS,ctx,{filename:'app-preview.js'});await idle();
  return {
   async hash(h){loc.hash=h;handlers.hashchange();await idle();},
@@ -703,4 +705,41 @@ test('closing during lazy load does not leak modern text; late result is checked
  assert.equal(a.modern.status,'');
  await a.button('modern-notes-toggle');assert.equal(a.modern.section.hidden,true);
  await a.hash(H(C,id('化学_1:136')));assert.equal(a.modern.section.hidden,false);
+});
+
+
+function pinyinFixture(options={}) {
+ const f=bookmarkFixture(options);
+ const a=f.data[A].articles[0];
+ a.paras=['鳖〔biē〕字（原书）','地方台表〔xuǎn〕','<演〔yǎn〕>','对照样式〔1〕','补充〔zhū rú解释〕'];
+ a.py=['bié zì yuán shū','dì fāng tái biǎo','yán','duì zhào yàng shì','bǔ chōng jiě shì'];
+ a.blocks=[{kind:'paragraph'},{kind:'table'},{kind:'heading'},{kind:'paragraph',asset:'assets/fixture.jpg'},{kind:'paragraph'}];
+ return f;
+}
+test('verified screen converts recognized printed gloss to one ruby, toggle off removes just annotation',async()=>{
+ const a=await setup(H(A,id('动物_1:079')),[],pinyinFixture());
+ assert.match(a.original,/<ruby>鳖<rt>biē<\/rt><\/ruby>/);
+ assert.doesNotMatch(a.original,/〔biē〕|bié/);
+ assert.match(a.original,/<ruby>字<rt>zì<\/rt><\/ruby>/);
+ assert.match(a.original,/<pre[^>]*>地方台表〔xuǎn〕<\/pre>/);
+ assert.match(a.original,/对照样式〔1〕/);
+ assert.match(a.original,/<h3>&lt;<ruby>演<rt>yǎn<\/rt><\/ruby><wbr>&gt;<\/h3>/);
+ await a.button('btn-pinyin');
+ assert.match(a.original,/<p>鳖字（原书）<\/p>/);
+ assert.doesNotMatch(a.original,/<rt>|biē/);
+ assert.match(a.original,/补充〔zhū rú解释〕/);
+ await a.button('btn-kids');
+ assert.match(a.original,/<ruby>鳖<rt>biē<\/rt><\/ruby>/);
+});
+test('verified print preserves historical inline pronunciation while legacy display is unchanged',async()=>{
+ const a=await setup(H(A,id('动物_1:079')+'&py=0'),[],pinyinFixture());
+ assert.doesNotMatch(a.original,/〔biē〕/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/鳖〔biē〕/);
+ assert.match(a.printHtml,/地方台表〔xuǎn〕/);
+ const legacy=await setup(H(A,id('动物_1:079')),[],pinyinFixture({verified:false}));
+ assert.match(legacy.original,/〔biē〕/);
+ assert.match(legacy.original,/<ruby>鳖<rt>bié<\/rt><\/ruby>/);
+ const oldShell=await setup(H(A,id('动物_1:079')),[],pinyinFixture({noPinyinHelper:true}));
+ assert.match(oldShell.original,/〔biē〕/);
 });

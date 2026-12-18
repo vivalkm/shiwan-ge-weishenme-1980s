@@ -1,0 +1,63 @@
+'use strict';
+const assert=require('node:assert/strict'),{test}=require('node:test');
+const R=require('../assets/reader-pinyin.js');
+function rt(ch,py){return '<ruby>'+ch+'<rt>'+py+'</rt></ruby><wbr>';}
+test('single marked gloss overrides one slot only, brackets omitted when prose pinyin off',()=>{
+ assert.equal(R.render('是鳖〔biē〕吗','shì bié ma',true,'动物_1:001'),rt('是','shì')+rt('鳖','biē')+rt('吗','ma'));
+ assert.equal(R.render('是鳖〔biē〕吗','shì bié ma',false,'动物_1:001'),'是鳖吗');
+ assert.equal(R.render('薄〔báo〕','bó',true),rt('薄','báo'));
+ assert.equal(R.render('绿〔lǜ〕','lù',true),rt('绿','lǜ'));
+ assert.equal(R.render('孩〔ha\u0301i〕','hái',true),rt('孩','ha\u0301i'));
+});
+test('display handles supplementary Han by code point without consuming the next Basic-Han slot',()=>{
+ assert.equal(R.render('𩽾鳖〔biē〕A鳄','bié è',true), '𩽾'+rt('鳖','biē')+'A'+rt('鳄','è'));
+ assert.equal(R.render('𩽾〔yīn〕鳖','bié',true),rt('𩽾','yīn')+rt('鳖','bié'));
+ assert.equal(R.render('𩽾〔yīn〕鳖','bié',false),'𩽾鳖');
+});
+test('decline unknown, nested, unstable and mixed literals without normalization',()=>{
+ for(const text of [
+   '横〔注①〕','甲〔i〕','甲〔Photosynthesis〕','甲〔jīn and note〕','甲〔B〕', '甲〔bing〕',
+   '甲〔a123〕','甲〔bé〕','甲〔m̀u〕','甲〔haì〕','甲〔fēng1〕','行〔xíng háng〕',
+   '甲〔未闭合鳖〔biē〕','甲〔甲鳖〔biē〕〕','甲、〔jiǎ〕','（鳖）〔biē〕',
+   '侏儒〔zhū rú身材矮小的人〕','鳖〔biē〕〔bié〕','𫘝𫘨”〔juétí〕', '乙（yǐ）'
+ ]) assert.equal(R.render(text,'jiǎ',false,'动物_2:088'),null,text);
+});
+test('a recognized span does not move or remove unrelated brackets and safely escapes body text',()=>{
+ const s='鳖〔biē〕&<原文>〔引语〕 侏儒〔zhū rú身材矮小的人〕';
+ const out=R.render(s,'bié yuán wén yǐn yǔ zhū rú shēn cái ǎi xiǎo de rén',false,'天文_1:004');
+ assert.equal(out,'鳖&amp;&lt;原文&gt;〔引语〕 侏儒〔zhū rú身材矮小的人〕');
+});
+test('exact approved compounds use printed split and tones only with corroborated Basic-Han bases',()=>{
+ assert.equal(R.render('玛瑙〔mǎnǎo〕呀','mǎ nǎo ya',true,'动物_1:007'),rt('玛','mǎ')+rt('瑙','nǎo')+rt('呀','ya'));
+ assert.equal(R.render('玛瑙〔mǎnǎo〕呀','mǎ nǎo ya',false,'动物_1:007'),'玛瑙呀');
+ assert.equal(R.render('蛞蝓〔kuòyú〕','kuò yú',true,'动物_1:012'),rt('蛞','kuò')+rt('蝓','yú'));
+ assert.equal(R.render('嘌呤〔piāo lǐng〕','piào líng',true,'化学_2:111'),rt('嘌','piāo')+rt('呤','lǐng'));
+ assert.equal(R.render('萎蔫〔wěi niān〕','wēi niān',true,'植物_1:001'),rt('萎','wěi')+rt('蔫','niān'));
+ for(const [text,py,id] of [
+  ['玛瑙〔mǎnǎo〕','mǎ niǎo','动物_1:007'],
+  ['玛瑙〔mǎnǎo〕','mǎ nǎo','动物_1:012'],
+  ['石榴〔mǎnǎo〕','mǎ nǎo','动物_1:007'],
+  ['玛瑙〔mǎ nǎo〕','mǎ nǎo','动物_1:007'],
+  ['蛞，蝓〔kuòyú〕','kuò yú','动物_1:012']
+ ]) assert.equal(R.render(text,py,false,id),null,text);
+});
+test('fullwidth punctuation changes only exact reviewed reader-view anchors',()=>{
+ assert.equal(R.render('棰（chuí）子','chuí zǐ',true,'数学_1:105'),rt('棰','chuí')+rt('子','zǐ'));
+ assert.equal(R.render('桃蝽（chūn）袭','táo chūn xí',false,'植物_2:131'),'桃蝽袭');
+ assert.equal(R.render('棰（chuí）子','chuí zǐ',true,'数学_1:104'),null);
+ assert.equal(R.render('银装素裹［guǒ］','yín zhuāng sù guǒ',false,'植物_1:118'),'银装素裹');
+ assert.equal(R.render('的裹［guǒ］','de guǒ',false,'植物_1:118'),null);
+ assert.equal(R.render('桃蝽（补注）','táo chūn bǔ zhù',true,'植物_2:131'),null);
+ assert.equal(R.render('桃蝽（chūn）','táo chùn',true,'植物_2:131'),rt('桃','táo')+rt('蝽','chūn'));
+});
+
+test('independently flagged different-base OCR ambiguities keep printed literals and ordinary generated reading',()=>{
+ for (const [text,py,id] of [
+  ['蛇〔zhà〕','shé','动物_1:006'],['柏〔jiù〕','bǎi','化学_2:074'],['朒（róu）','nǜ','数学_1:056']
+ ]) {
+  assert.equal(R.render(text,py,true,id),null);
+  assert.equal(R.render(text,py,false,id),null);
+ }
+ assert.equal(R.render('蛇〔zhà〕、鳖〔biē〕','shé bié',true,'动物_1:006'),
+  rt('蛇','shé')+'〔zhà〕、'+rt('鳖','biē'));
+});

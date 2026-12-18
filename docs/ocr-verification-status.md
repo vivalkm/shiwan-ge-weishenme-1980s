@@ -268,10 +268,33 @@ new notes match the existing approved stable IDs, exact original titles,
 and reviewed content fingerprints. They do not alter the scans, verified
 article/export data, or normal reader search index.
 
-The concurrent pinyin work is a presentation fix under the existing
-OCR plan. The original printed glosses and all source and review files
-are unchanged. The fresh combined offline build and final native
-pinyin-toggle/search/bookmark checks are still in progress.
+The inline pinyin fix applies to on-screen prose in the verified reader.
+With pinyin on, a confidently matched gloss appears once over its
+character or exact word (for example 玛瑙 or 蛞蝓); a printed tone takes
+precedence over the generated one. With pinyin off, the recognized
+gloss is hidden in the reading view. Uncertain readings, explanatory
+brackets, and non-prose labels stay literal. Original glosses remain
+exact in the editable source, evidence, data, search and print path;
+no source articles or review records were changed.
+
+The combined Edge checks passed on desktop and mobile (67 and 68),
+including pinyin on/off, correct printed tones, raw-gloss search and
+stable bookmarks. All 110 Node tests passed. The render-only package
+comparison preserved all 22 article/search/pilot data bundles
+byte-for-byte with the same frozen source revision. The expanded notes
+passed the full data checker with all 1,611 verified articles.
+
+Open the fresh offline copy `电子版/.work/verified-reader-pinyin/index.html`.
+It includes the nine optional modern notes and the topic pilot. Rebuild
+in a new directory with:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --knowledge-pilot --modern-notes --output 电子版/.work/verified-reader-pinyin-next
+```
+
+The 291 excluded articles remain excluded. Any later review of clearer
+source material or a genuine transcription gap is a separate selective
+OCR task, not a consequence of this display or note change.
 
 ## C8 recheck: PDF-to-ebook accuracy
 

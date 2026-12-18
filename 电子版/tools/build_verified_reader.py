@@ -17,12 +17,13 @@ SEARCH_HELPER='assets/reader-search.js'
 KNOWLEDGE_HELPER='assets/reader-knowledge.js'
 BOOKMARKS_HELPER='assets/reader-bookmarks.js'
 MODERN_NOTES_HELPER='assets/reader-modern-notes.js'
+PINYIN_HELPER='assets/reader-pinyin.js'
 SEARCH_FIELDS_VERSION=1
 
 
 def shell_names(index):
     # Older selected revisions remain buildable without the optional search UI.
-    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER,MODERN_NOTES_HELPER) if name.encode('ascii') in index)
+    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER,MODERN_NOTES_HELPER,PINYIN_HELPER) if name.encode('ascii') in index)
 
 
 def resolve_repo(repo):

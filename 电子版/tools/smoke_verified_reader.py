@@ -64,6 +64,9 @@ if manifest.get('knowledgePilotVersion') == 1:
     targets+=['天文_1:129','气象_1:045','数学_1:005']
 if manifest.get('modernNotesVersion') == 1:
     targets += ['天文_1:047','天文_1:082','天文_1:114']
+pinyin_helper='assets/reader-pinyin.js' in (PACK/'index.html').read_text(encoding='utf8')
+if pinyin_helper:
+    targets += ['动物_1:007','动物_1:012','植物_1:001','天文_1:004','数学_1:056']
 vol=lambda sid:'《十万个为什么》'+sid.split(':')[0]
 def slim(aid):
     a=all_active[aid]
@@ -98,7 +101,7 @@ math_text=next(b['text'] for b in all_active['数学_1:116']['blocks'] if b['kin
 stable=next((x,link) for x in all_active.values() for link in x['stableLinkCandidates']
             if all(l['t']!=link['t'] for l in x['links']))
 stable_request=dict(source=slim(stable[0]['sourceId']), target=slim(stable[1]['sourceId']), title=stable[1]['t'])
-proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),knowledgePilotVersion=manifest.get('knowledgePilotVersion'),modernNotesVersion=manifest.get('modernNotesVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
+proof=dict(mobile=args.mobile,pinyinHelper=pinyin_helper,searchFieldsVersion=manifest.get('searchFieldsVersion'),knowledgePilotVersion=manifest.get('knowledgePilotVersion'),modernNotesVersion=manifest.get('modernNotesVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
            ill=ill,mathAsset=math_asset,mathText=math_text,stable=stable_request,
            pending=all_active['动物_2:106']['pendingLinks'][0]['v'] if all_active['动物_2:106']['pendingLinks'] and
               'v' in all_active['动物_2:106']['pendingLinks'][0] else None)
@@ -108,7 +111,7 @@ need(index.count('</body>') == 1 and 'assets/reader-routes.js' in index, 'untrac
 index=index.replace('</body>','<script src="probe.js"></script>\n</body>',1)
 probe='window.PROBE='+js(proof)+';\n'+r'''
 (function () {
-  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion,knowledgePilotVersion,modernNotesVersion}=window.PROBE;
+  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion,knowledgePilotVersion,modernNotesVersion,pinyinHelper}=window.PROBE;
   const id=s=>'id='+encodeURIComponent(s);
   const make=(v,field)=>'#v='+encodeURIComponent(v)+'&'+field;
   const title=()=>document.getElementById('article-title').textContent;
@@ -312,12 +315,50 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
       await run('ordinary reader neither exposes nor requests modern annotations',()=>{},
         ()=>(!modernToggle||modernToggle.hidden||modernToggle.closest('[hidden]'))&&!showModern()&&!modernData()&&!window.SWHY_MODERN_NOTES);
     }
+    if(pinyinHelper){
+      const toggle=document.getElementById('btn-pinyin');
+      const agate=E['动物_1:007'], slug=E['动物_1:012'], wilt=E['植物_1:001'], mixed=E['天文_1:004'], ambiguous=E['数学_1:056'];
+      const blocks=()=>Array.from(content.children).filter(e=>/^(P|PRE|H3)$/.test(e.tagName));
+      const base=()=>blocks().map(el=>{const copy=el.cloneNode(true);copy.querySelectorAll('rt,wbr').forEach(x=>x.remove());return copy.textContent;});
+      const text=()=>base().join('\n');
+      const rubies=()=>Array.from(content.querySelectorAll('ruby')).map(r=>[r.firstChild?.textContent,r.querySelector('rt')?.textContent]);
+      const rubyPair=(a,x,b,y)=>{const rr=rubies();return rr.some((v,i)=>v[0]===a&&v[1]===x&&rr[i+1]?.[0]===b&&rr[i+1]?.[1]===y);};
+      const sourceExact=(r,printed,word)=>r.paras.some(p=>p.includes(printed))&&hashHas(r)&&title()===r.title&&
+        JSON.stringify(base())===JSON.stringify(r.paras.map(x=>x.replace(printed,word)));
+      await run('joined scanned gloss becomes one exact syllable per character, not duplicate inline text',()=>{
+        select(agate,'&py=1&kids=0');
+      },()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubyPair('玛','mǎ','瑙','nǎo'));
+      await run('pinyin off hides the recognized gloss in the reader without deleting its characters',()=>toggle.click(),
+        ()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubies().length===0);
+      let printCalls=0;
+      const nativePrint=window.print; window.print=()=>{printCalls++;};
+      try{
+        await run('pinyin display does not remove the original printed gloss from print',()=>document.getElementById('btn-print').click(),
+          ()=>printCalls===1&&document.getElementById('print-area').textContent.includes('玛瑙〔mǎnǎo〕'));
+      }finally{window.print=nativePrint;}
+      await run('toggle on restores the literal joined readings without a duplicate',()=>toggle.click(),
+        ()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubyPair('玛','mǎ','瑙','nǎo'));
+      await run('a second joined gloss preserves the two adjacent Han positions',()=>select(slug,'&py=1'),
+        ()=>sourceExact(slug,'蛞蝓〔kuòyú〕','蛞蝓')&&rubyPair('蛞','kuò','蝓','yú'));
+      await run('the printed tone takes precedence over the generated tone',()=>select(wilt,'&py=1'),
+        ()=>sourceExact(wilt,'萎蔫〔wěi niān〕','萎蔫')&&rubyPair('萎','wěi','蔫','niān'));
+      await run('mixed explanation and tone-marked gloss are not silently removed',()=>select(mixed,'&py=0'),
+        ()=>original(mixed)&&text().includes('〔zhū rú身材矮小的人〕'));
+      await run('an uncertain parenthesized reading remains literal',()=>select(ambiguous,'&py=1'),
+        ()=>original(ambiguous)&&text().includes('朒（róu）'));
+      const exactLink=()=>Array.from(document.querySelectorAll('a.global-item[href]')).find(a=>a.getAttribute('href').includes(id(agate.id)));
+      await run('raw scan gloss remains searchable by exact stable ID after the display fix',()=>{
+        search.value='玛瑙〔mǎnǎo〕';search.dispatchEvent(new Event('input',{bubbles:true}));
+      },()=>!!exactLink());
+      await run('search opens the correct original article after the display fix',()=>exactLink().click(),
+        ()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubyPair('玛','mǎ','瑙','nǎo'));
+    }
     log.dataset.status='pass';log.textContent=JSON.stringify(checks);
   })().catch(e=>{log.dataset.status='failure';log.textContent=JSON.stringify({checks,error:String(e)});});
 })();
 ''';
 static = {'index.html':index.encode('utf8'),'probe.js':probe.encode('utf8')}
-shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js','assets/reader-bookmarks.js','assets/reader-modern-notes.js'}
+shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js','assets/reader-knowledge.js','assets/reader-bookmarks.js','assets/reader-modern-notes.js','assets/reader-pinyin.js'}
 data_files = {'data/'+f.relative_to(PACK/'data').as_posix() for f in (PACK/'data').rglob('*.js')}
 requests=[]
 class Handler(BaseHTTPRequestHandler):

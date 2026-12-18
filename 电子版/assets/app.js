@@ -294,14 +294,18 @@
     // Editable captions are authoritative; rendering must not filter their text.
     return String(s || '');
   }
-  function bodyBlockHtml(a, txt, i, py) {
+  function bodyBlockHtml(a, txt, i, py, readerView) {
     var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
     if (b && b.asset) {
       return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
     }
     if (kind === 'equation' || kind === 'table') return '<pre class="body-structured">' + esc(txt) + '</pre>';
     var tag = kind === 'heading' ? 'h3' : 'p';
-    return '<' + tag + '>' + rich(txt, py) + '</' + tag + '>';
+    // Printed pronunciation glosses are a verified on-screen presentation only.
+    // Originals, saved text, typed evidence and the print path remain untouched.
+    var pronunciation = readerView && bookmarkEnabled && window.SWHY_READER_PINYIN && (kind === 'paragraph' || kind === 'heading') ?
+      window.SWHY_READER_PINYIN.render(txt, a.py && a.py[i], readerView.pronunciationOn, a.sourceId) : null;
+    return '<' + tag + '>' + (pronunciation == null ? rich(txt, py) : pronunciation) + '</' + tag + '>';
   }
   function illusHtml(list) {
     if (!list.length) return '';
@@ -320,7 +324,7 @@
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
-      out += bodyBlockHtml(a, txt, i, pyOn ? a.py[i] : null);
+      out += bodyBlockHtml(a, txt, i, pyOn && a.py ? a.py[i] : null, {pronunciationOn:!!pyOn});
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;
