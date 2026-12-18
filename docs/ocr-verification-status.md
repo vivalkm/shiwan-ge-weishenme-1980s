@@ -183,6 +183,30 @@ now applies to all volumes. Preserve the original when suitable, put a labeled
 note beside the risky claim or image, explain why, and verify that context is
 not lost in reader, search or print. Documentation only; no reader rebuild.
 
+## Independent restoration and enrichment batch (2026-12-18)
+
+- Restored complete scans of 《为什么一个纸圈只有一面？》 (Math I 134, PDF
+  189–190) and 《1+1=1吗？》 (Math I 135, PDF 191–192), both signed 赵宪初.
+  Includes the three original artwork groups. The archive and hold for merged
+  Math I 067 remain unchanged, and the review index links directly to both
+  restored standalone articles from that record.
+- Added two separate sourced modern notes, about Webb’s findings in the Orion
+  Nebula and why bruises change color, and three candidate cross-volume links
+  about bees pollinating fruit and rapeseed and squirrels dispersing seeds.
+  Total: 13 modern notes and 12 trial links. Historical wording is unchanged
+  in the articles receiving notes or links.
+- The private index now lists catalog titles and a primary historical reason
+  per original cohort entry, distinguishing original reasons from live reader
+  status. No archive or held-body links. The five articles Lincoln was
+  reviewing remained unchanged. Chemistry I 036/110 and Chemistry II 049
+  still have separate documented procedural holds; title safety alone did not
+  clear them.
+- Next independently titled sources to check: two safe neighboring Plant I
+  articles in the legacy combined entry 060, and the separately headed
+  Medicine II child-tooth entry within 034. Keep the held neighboring material
+  unchanged. Latest private build: `电子版/.work/verified-reader-safe-math/index.html`
+  and `review-index.html` alongside it.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification

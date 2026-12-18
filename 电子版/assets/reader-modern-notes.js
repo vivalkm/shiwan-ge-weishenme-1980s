@@ -52,7 +52,7 @@
         !REVISION.test(raw.sourceRevision) || raw.sourceRevision !== raw.sourceRevision.trim() || !Array.isArray(volumes) ||
         !shape(raw.provenance, ['origin','labelZh']) || raw.provenance.origin !== 'assistant' ||
         raw.provenance.labelZh !== PROVENANCE ||
-        !Array.isArray(raw.notes) || !raw.notes.length || raw.notes.length > 12) {
+        !Array.isArray(raw.notes) || !raw.notes.length || raw.notes.length > 16) {
       throw new TypeError('Invalid modern-note registry');
     }
     const used = new Set(), byArticle = new Map();

@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:135",
+  "volume_id": "数学_1",
+  "legacy_n": 135,
+  "title": "1+1=1吗？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p008a",
+      "kind": "paragraph",
+      "text": "我们初学算术时，就早已知道1+1=2了。这是确定无疑的。如果有人做加法而1+1的答数不是2，那就要得0分。",
+      "pdf_pages": [
+        191
+      ]
+    },
+    {
+      "id": "p008b",
+      "kind": "paragraph",
+      "text": "可是，当我们学到了二进位制的计数法以后，就知道在二进位制里1+1=10而不是1+1=2了。因为，在二进位制里，根本就没有2这个数字的。",
+      "pdf_pages": [
+        191
+      ]
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "现在这里又写了这样一个等式1+1=1。是什么道理呢？这叫做逻辑代数中的加法。",
+      "pdf_pages": [
+        191
+      ]
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "在逻辑代数里，也和二进位制一样，我们只有两个符号：1和0。但二进位制里的1，确实表示是有一样东西的1，1是真正的数字。0表示没有，也是真正的数字。而在逻辑代数里，1和0不是数字而是符号。在通常的逻辑电路中，1表示电路是通的，0表示电路是断的。",
+      "pdf_pages": [
+        191
+      ]
+    },
+    {
+      "id": "p011a",
+      "kind": "paragraph",
+      "text": "譬如有一个电路：",
+      "pdf_pages": [
+        191
+      ]
+    },
+    {
+      "id": "fig-dry-cell-circuit",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        191
+      ],
+      "asset": "assets/restored/数学_1/135-boolean-or-circuit.png",
+      "asset_sha256": "d0a3fa704c6595e504c3fa5815cb34dc2ae5051ca5d9cc803020c1d5a7016cb1"
+    },
+    {
+      "id": "p011b",
+      "kind": "paragraph",
+      "text": "在这个电路里，E是电源，譬如是几只干电池。P是一只小的灯泡。电路里通了电，小灯泡P就发光，这个时候的符号是1。电路里断了电，小灯泡P就不发光，这个时候的符号是0。",
+      "pdf_pages": [
+        191,
+        192
+      ]
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "图里的A和B是两个开关。按上了就通电，拉开了就断电。",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "现在如果开关A按上，开关B拉开。那么，电路通过开关A接通了，灯泡P亮了，得1。",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "如果开关A拉开，开关B按上。那么，电路通过开关B接通了，灯泡P亮了，也得1。",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "text": "现在如果把开关A和开关B都按上，两条电路都接通了，那就应该是1+1了。但灯泡P只能发同样的亮光。因此也还是1。",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p016a",
+      "kind": "paragraph",
+      "text": "所以，用数学式子来表示，就得",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p016b",
+      "kind": "equation",
+      "text": "1+1=1，",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p016c",
+      "kind": "paragraph",
+      "text": "不是完全正确吗？",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "text": "从这几个情况来看，开关A按上了是1，开关B按上了也是1，开关A和B一起按上了还是1，这是什么道理呢？",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "text": "这就叫逻辑代数的加法。",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "text": "在我国四个现代化的过程中，逻辑代数这样的数学知识，将逐步变为人人都应该知道也可以人人了解的常识了。从逻辑代数里，我们知道，0和1这些原来的数字，并不是代表数，而是代表一种情况。因此，有许多有关数字计算习惯用的法则，在逻辑代数里就发生了一些新的概念。",
+      "pdf_pages": [
+        192
+      ]
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 177,
+    "printed_last": 178,
+    "legacy_end_exclusive": 179,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-safe-math-split-135-2026-12-18"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

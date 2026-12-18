@@ -70,6 +70,18 @@
       "type": "topic",
       "label": "多普勒效应与系外行星",
       "aliases": []
+    },
+    {
+      "id": "pollination-and-fruit-set",
+      "type": "topic",
+      "label": "传粉与结实",
+      "aliases": []
+    },
+    {
+      "id": "seed-dispersal",
+      "type": "topic",
+      "label": "种子传播",
+      "aliases": []
     }
   ],
   "articleTags": [
@@ -207,6 +219,51 @@
       "contentSha256": "ce249e149b3a2aa32dc2ec41d55331950b19aea6a6f262f3209d0b30c078683f",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "动物_1:095",
+      "conceptId": "pollination-and-fruit-set",
+      "title": "蜜蜂授粉为什么能增加农作物产量？",
+      "printedPage": 161,
+      "contentSha256": "915c605f55cf73935505253beed50beb2bb56e78dcd639d9860a001d13f4f7cb",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_2:083",
+      "conceptId": "pollination-and-fruit-set",
+      "title": "苹果园里为什么要种一些传粉树？",
+      "printedPage": 160,
+      "contentSha256": "750af2a728d3606d93c6a1b489a46c8bd22107b59e940177fb16912073ab3756",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_2:055",
+      "conceptId": "pollination-and-fruit-set",
+      "title": "油菜开花时放蜂有什么好处？",
+      "printedPage": 104,
+      "contentSha256": "11544a6d8d6b8622e2b2dd0861d0dc93a52b04ad49caa3866c42f5198a4df78e",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_1:030",
+      "conceptId": "seed-dispersal",
+      "title": "植物怎样传播自己的种子和果实？",
+      "printedPage": 59,
+      "contentSha256": "caa777ee30d0ca6d3b58316b4407598bbd46c8bec6387166c4322f964cbd803f",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "动物_2:098",
+      "conceptId": "seed-dispersal",
+      "title": "松鼠等小动物为什么要贮藏食物？",
+      "printedPage": 161,
+      "contentSha256": "6f72cc1627d4b9a0d9bf2c2d87c24fa8fa55010f09388d34cb39674272b25692",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -271,6 +328,27 @@
       "targetId": "天文_1:108",
       "type": "background_for",
       "rationaleZh": "先从汽笛的声调变化认识多普勒效应，再读行星如何让恒星来回摆动。补注里的视向速度法不是听声音，而是测恒星光谱线的周期性偏移。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "动物_1:095",
+      "targetId": "植物_2:083",
+      "type": "background_for",
+      "rationaleZh": "蜜蜂能把花粉从一朵花带到另一朵花；到了苹果园，还要问传来的花粉是不是来自花期相近、能够互相授粉的品种。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "动物_1:095",
+      "targetId": "植物_2:055",
+      "type": "background_for",
+      "rationaleZh": "先看蜜蜂怎样把花粉带到柱头，再看油菜篇怎样用结实、菜籽重量和出油率衡量授粉效果。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "植物_1:030",
+      "targetId": "动物_2:098",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "植物篇讲种子怎样借动物来到别处；动物篇给出一个具体例子：松鼠忘在土里的松子，来年可能长成红松苗。",
       "decision": "candidate"
     }
   ]

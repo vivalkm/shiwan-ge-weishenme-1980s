@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:134",
+  "volume_id": "数学_1",
+  "legacy_n": 134,
+  "title": "为什么一个纸圈只有一面？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "一张纸一般总有正反两面。我们把一张狭长的白纸条的反面涂以黑色，并在正反两面的中央各画一根直线，然后把纸条的两端用浆糊粘合起来，使白色的一面都向外面（如左图）。这样做成的纸圈，外面是白色，里面是黑色。",
+      "pdf_pages": [
+        189
+      ]
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "如果捉一个蚂蚁放在白色的一面爬行，不许越过边线，那么，这个蚂蚁爬来爬去，总是在白色的一面。相反地，如果把这个蚂蚁放在黑色的一面上，那么，它就只能老是在黑色的一面爬行了。",
+      "pdf_pages": [
+        189
+      ]
+    },
+    {
+      "id": "fig-paper-loops",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        189
+      ],
+      "asset": "assets/restored/数学_1/134-paper-loops.png",
+      "asset_sha256": "0ac17a07f1b5beb826e7648b644f88c9b8d39f861e6bf087d8ea7d53138be10e"
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "现在我们另外用一条同样的纸条，反面也涂以黑色，不过，在粘合两端时，把其中一端翻一个身，使黑的一面向外与另一端白色的一面粘合起来，如右图的纸圈。",
+      "pdf_pages": [
+        189,
+        190
+      ]
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "那么，这个纸圈就分不出里外圈和正反面了。如果捉一个蚂蚁放在纸圈上任意一个地方，让它自由爬行，它可以不跨过边线，就能到达黑白两面所有的地方。换句话说，这个纸圈变成只有一面了。",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "不仅如此，这个纸圈还有一个奇怪的特点。假若沿这个纸圈中间的一根线剪开，并不会一分为二，而是成为一个较长的纸圈。如果再沿这个长的纸圈中间剪开，就成为两个互相联串的纸圈。不信，你可以试试看，这是一个很有趣的事实。",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "id": "fig-paper-cuts",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        190
+      ],
+      "asset": "assets/restored/数学_1/134-paper-cuts.png",
+      "asset_sha256": "21740ec4173a36098db817635acce1666058817230af8e977ccd91401b829196"
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "你看，奇怪不奇怪？这样的事实是数学里所研究的一个问题，也就是著名的莫比乌斯圈。",
+      "pdf_pages": [
+        190
+      ]
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 175,
+    "printed_last": 176,
+    "legacy_end_exclusive": 177,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-safe-math-split-134-2026-12-18"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

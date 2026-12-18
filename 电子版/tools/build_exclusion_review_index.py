@@ -8,6 +8,44 @@ from verified_reader_scope import Frozen, PREFIX, dataset, require, sha, trusted
 BASE = 'f6f4e1007ae100353f8c8816759f192bfb05e40c'
 DIGEST = 'd584a521bb2a347410e3a1d95c43f0aef4539d0bebdced971818fbecaa975d87'
 
+def original_reasons(baseline, cohort, findings):
+    # Classify the frozen review cohort by one primary *recorded* reason.
+    # This is triage metadata; it neither clears a hold nor reads an article body.
+    case_ids={int(r['id'][1:]): a for r in findings.values()
+              for a in r['related_article_ids'] if a in cohort}
+    source_groups={
+        '署名不清': {115,136,146},
+        '医疗或急救建议': (set(range(101,174)) - {115,136,146,114,119,120,154,155,160,162,163,172})
+                          | {178,21,23,24,27,175,179,182,14,22},
+        '生物、毒素或动物实验': {114,119,120,154,155,160,162,172,25,38,39,40,41,180,54,74,30,33},
+        '武器、军事或暴力事件': {60,66,69,70,75,77,78,79,80,82,83,90,181,98,99,100},
+        '食品、误食或辨识': {12,13,15,26,28,36,46,47,49,176},
+        '太阳观测安全': {6},
+        '家庭、电气、户外或天气安全': {8,16,18,19,35,57,67,68,72,73,81,84,86,87,88,89,91,92,93,94,95},
+    }
+    require(sum(map(len,source_groups.values()))==len(set.union(*source_groups.values())),
+            'Overlapping frozen classifications')
+    chemical='化学、实验、农业或环境操作'
+    source_groups[chemical]=set(case_ids)-set.union(*source_groups.values())
+    groups={k:{case_ids[i] for i in ids} for k,ids in source_groups.items()}
+    for label,aid in {
+        '医疗或急救建议':'地学_1:088','武器、军事或暴力事件':'地学_1:118',
+        '太阳观测安全':'天文_1:061','家庭、电气、户外或天气安全':'地学_1:061',
+    }.items():
+        groups[label].add(aid)
+    groups[chemical].update({'地学_1:113','天文_1:096'})
+    from csv import DictReader
+    from io import StringIO
+    rows=DictReader(StringIO(baseline.read('docs/migration/c7-unresolved-articles.csv').decode('utf-8-sig')))
+    groups['化学旧批次：待逐篇复核']={r['stable_article_id'] for r in rows
+        if r['status']=='earlier batch exception' and r['stable_article_id'].startswith('化学_')
+        and r['stable_article_id'] in cohort}
+    by_id={aid:label for label,ids in groups.items() for aid in ids}
+    require(sum(map(len,groups.values()))==len(by_id)==289 and set(by_id)==set(cohort),
+            'Triage labels do not exactly partition the frozen cohort')
+    return by_id
+
+
 def build(root,reader):
     reader=reader.resolve(strict=True)
     require(reader.is_relative_to((root/PREFIX/'.work').resolve(strict=True)) and (reader/'index.html').is_file(),
@@ -16,11 +54,12 @@ def build(root,reader):
     require(subprocess.run(['git','merge-base','--is-ancestor',BASE,rev],cwd=root).returncode==0,'Unexpected reader revision')
     review,_=trusted_tools(root)
     with Frozen(root,BASE) as f:
-        _,_,_,excluded,_=dataset(f,review.CHECKS)
+        _,_,baseline_findings,excluded,_=dataset(f,review.CHECKS)
         edits={e['articleId'] for e in f.json(PREFIX+'knowledge/editorial-excerpts.json')['entries']}
         cohort=sorted(excluded-edits)
         require(len(cohort)==289 and sha(json.dumps(cohort,ensure_ascii=False,separators=(',',':')).encode())==DIGEST
                 and not f.body_reads,'Unexpected exclusion cohort')
+        reasons=original_reasons(f,cohort,baseline_findings)
     counts=collections.Counter()
     groups=[]
     with Frozen(root,rev) as f:
@@ -48,18 +87,30 @@ def build(root,reader):
                 else:
                     require(aid in blocked,'Missing normal route')
                     state='待审：编辑保留' if aid in holds else '待审：早期批次例外'
-                    title='—' if aid in holds else escape(legacy.get(int(aid.split(':')[1]),'—'))
+                    title=escape(legacy.get(int(aid.split(':')[1]),'—'))
+                    if aid=='数学_1:067':
+                        recovered=[]
+                        for child in ('数学_1:134','数学_1:135'):
+                            if child not in verified:
+                                continue
+                            cn=data['historicalRoutes']['byId'][child]['n']
+                            require(type(cn) is int and data['articles'][cn-1]['sourceId']==child,
+                                    'Missing safe split reading route')
+                            child_url='index.html#'+urlencode({'v':data['meta']['id'],'id':child})
+                            recovered.append(f'<a href="{escape(child_url,quote=True)}">{escape(data["articles"][cn-1]["title"])}</a>')
+                        if recovered:
+                            title += '<br>已恢复独立原文：'+'、'.join(recovered)
                 counts[state]+=1
-                rows.append(f'<tr><td>{escape(aid)}</td><td>{title}</td><td>{state}</td></tr>')
+                rows.append(f'<tr><td>{escape(aid)}</td><td>{title}</td><td>{escape(reasons[aid])}</td><td>{state}</td></tr>')
             if rows:
                 opened='open' if vid.startswith('医学') else ''
-                groups.append(f'<details {opened}><summary>{escape(vid)} · {len(rows)}</summary><table><thead><tr><th>篇目编号</th><th>目录标题 / 阅读链接</th><th>状态</th></tr></thead><tbody>{"".join(rows)}</tbody></table></details>')
+                groups.append(f'<details {opened}><summary>{escape(vid)} · {len(rows)}</summary><table><thead><tr><th>篇目编号</th><th>目录标题 / 阅读链接</th><th>最初搁置原因</th><th>当前状态</th></tr></thead><tbody>{"".join(rows)}</tbody></table></details>')
         require(sum(counts.values())==289 and not f.body_reads,'Incomplete index or unexpected original body read')
     status='；'.join(f'{k} {n}' for k,n in counts.items())
     doc=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>待审篇目索引</title>
 <style>body{{font:1rem/1.6 system-ui,sans-serif;margin:1.5rem auto;max-width:58rem;padding:0 1rem}}details{{margin:.75rem 0}}summary{{font-weight:600;cursor:pointer}}table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #8886;padding:.45rem;text-align:left;vertical-align:top}}td:first-child{{white-space:nowrap}}</style></head>
 <body><nav><a href="index.html">返回阅读器</a></nav><main><h1>待审篇目索引</h1><p>原始名单 289 篇。{escape(status)}。</p>
-<p>已恢复的篇目可点击标题阅读。仍待审核的篇目只显示目录元数据，不附原文或扫描。</p>{"".join(groups)}</main></body></html>'''
+<p>已恢复的篇目可点击标题阅读。待审标题来自旧目录，可能与扫描原题有出入；只列目录资料，不附原文或扫描。原因是初次整理时的归类，后续复核可改变归类或状态。</p>{"".join(groups)}</main></body></html>'''
     out=reader/'review-index.html'
     with out.open('x',encoding='utf-8') as file:
         file.write(doc)
