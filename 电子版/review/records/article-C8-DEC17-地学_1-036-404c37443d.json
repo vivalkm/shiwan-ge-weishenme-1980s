@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-036-404c37443d",
+  "kind": "article_transcription",
+  "article_id": "地学_1:036",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "404c37443dcc41fd58bb2a03e8fd1874489e68de692402c1fe65e53088037197",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:50:19.218007+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 张庆麟.\nbody: Compared complete original wording and restored two missing characters.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original figures complete, including all twelve rows of the table and eight figure panels.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    97,
+    98,
+    99
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "地震时地表产生变动，还有对建筑物影响来确定",
+      "after": "地震时地表产生的变动，还有对建筑物的影响来确定",
+      "why": "PDF98 prints both particles 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Original PDF 97 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Original PDF 98 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Original PDF 99 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

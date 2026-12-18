@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-030-caa777ee30",
+  "kind": "article_transcription",
+  "article_id": "植物_1:030",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "caa777ee30d0ca6d3b58316b4407598bbd46c8bec6387166c4322f964cbd803f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:48:44.204787+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 邱蓮卿.\nbody: Compared all six target span pages, restoring two missing particles.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Removed visible adjacent prose from the dandelion art; all other original images complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "这种植物后代",
+      "after": "这种植物的后代",
+      "why": "PDF75 prints 的 after 植物."
+    },
+    {
+      "target": "p007",
+      "before": "它们要靠水帮助来传播繁殖体",
+      "after": "它们要靠水的帮助来传播繁殖体",
+      "why": "PDF76 prints 的 after 水."
+    },
+    {
+      "target": "fig-dandelion",
+      "before": "assets/restored/植物_1/030-dandelion.png",
+      "after": "assets/restored/植物_1/030-dandelion-full.png",
+      "why": "Original complete figure PDF 75, normalized box (0.073, 0.481, 0.534, 0.859)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Original PDF 74 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Original PDF 75 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Original PDF 76 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF 77 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Original PDF 78 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

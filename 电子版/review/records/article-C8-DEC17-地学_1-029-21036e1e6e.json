@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-029-21036e1e6e",
+  "kind": "article_transcription",
+  "article_id": "地学_1:029",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "21036e1e6e365acdabb051c9d276b136374725c2e39328ed58cac57b65c057a6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:46:06.389692+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 石工.\nbody: All wording and historical terminology match the scan.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete ocean-floor cross section and volcano diagrams without nearby prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    77,
+    78,
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig013",
+      "before": "assets/restored/地学_1/029-p079-ocr-13.svg",
+      "after": "assets/restored/地学_1/029-p079-ocr-13-full.png",
+      "why": "Original complete figure PDF 79, normalized box (0.069, 0.134, 0.468, 0.277)."
+    },
+    {
+      "target": "fig015",
+      "before": "assets/restored/地学_1/029-p080-ocr-15.svg",
+      "after": "assets/restored/地学_1/029-p080-ocr-15-full.png",
+      "why": "Original complete figure PDF 80, normalized box (0.651, 0.145, 0.867, 0.54)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Original PDF 77 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Original PDF 78 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Original PDF 80 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-058-e3960412e8",
+  "kind": "article_transcription",
+  "article_id": "植物_2:058",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "e3960412e8f6af9db496d03669d32aa9a88a81ef08a8115543bb5f9231b2a321",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:47:17.938594+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 吴国芳.\nbody: Complete original prose and byline match the source.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full source artwork without the original adjacent prose bleed.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    128,
+    129
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-olive-branch-and-fruit",
+      "before": "assets/restored/植物_2/058-olive-branch-and-fruit.png",
+      "after": "assets/restored/植物_2/058-olive-branch-and-fruit-full.png",
+      "why": "Original complete figure PDF 128, normalized box (0.562564, 0.585526, 0.884028, 0.846711)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF 128 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Original PDF 129 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

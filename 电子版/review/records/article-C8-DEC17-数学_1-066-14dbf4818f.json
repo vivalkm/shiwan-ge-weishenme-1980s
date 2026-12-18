@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-066-14dbf4818f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:066",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "14dbf4818f03fa3fdc8b57f64827045341d12ab39641d017743060ea7473636a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:50:43.721050+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 金志华.\nbody: All original notation, subscripts and route descriptors matched on these safe target pages.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the bottom edges of the floor plan and the original A4 subscript label.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    183,
+    184,
+    185,
+    186
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-weaving-and-floor-plan",
+      "before": "assets/restored/数学_1/066-weaving-and-floor-plan.png",
+      "after": "assets/restored/数学_1/066-weaving-and-floor-plan-full.png",
+      "why": "Original complete figure PDF 183, normalized box (0.159, 0.394, 0.493, 0.75)."
+    },
+    {
+      "target": "fig-closed-loop-rest",
+      "before": "assets/restored/数学_1/066-closed-loop-rest.png",
+      "after": "assets/restored/数学_1/066-closed-loop-rest-full.png",
+      "why": "Original complete figure PDF 185, normalized box (0.682, 0.388, 0.904, 0.574)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Original PDF 183 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Original PDF 184 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Original PDF 185 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Original PDF 186 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

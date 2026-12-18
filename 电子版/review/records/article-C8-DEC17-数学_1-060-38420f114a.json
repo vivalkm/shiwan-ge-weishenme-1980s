@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-060-38420f114a",
+  "kind": "article_transcription",
+  "article_id": "数学_1:060",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "38420f114add6e05c7ab10f195f19e38255de0e02daeaf84eb04253cc2a14709",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:47:45.306443+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨荣祥.\nbody: All original terms, numbers and the rabbit table checked; no other changes.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original rabbit illustration is complete and clear.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    165,
+    166,
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "eq-fibonacci-24",
+      "before": "＝144（89＋233）。",
+      "after": "＝144（89＋233）",
+      "why": "PDF168 has no stop after the intermediate expression. The concluding line retains its stop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Original PDF 165 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Original PDF 166 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Original PDF 167 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Original PDF 168 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

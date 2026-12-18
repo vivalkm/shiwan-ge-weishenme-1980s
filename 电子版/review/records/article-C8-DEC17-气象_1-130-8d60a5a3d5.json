@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-130-8d60a5a3d5",
+  "kind": "article_transcription",
+  "article_id": "气象_1:130",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "8d60a5a3d5f8e597f391c7f7a29b8b665c21069e9c998be2bf64b45092e3586b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:48:24.875488+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴期.\nbody: All original prose, values and page seams checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both crops now include full foreground and directional arrows with 高/低, no neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-high-pressure-subsidence",
+      "before": "assets/restored/气象_1/130-high-pressure-subsidence.png",
+      "after": "assets/restored/气象_1/130-high-pressure-subsidence-full.png",
+      "why": "Original complete figure PDF 265, normalized box (0.091, 0.585, 0.381, 0.83)."
+    },
+    {
+      "target": "fig-low-pressure-rise",
+      "before": "assets/restored/气象_1/130-low-pressure-rise.png",
+      "after": "assets/restored/气象_1/130-low-pressure-rise-full.png",
+      "why": "Original complete figure PDF 266, normalized box (0.552, 0.127, 0.894, 0.382)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "Original PDF 265 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 266,
+      "view": "full_page",
+      "note": "Original PDF 266 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-032-eaf9e8961f",
+  "kind": "article_transcription",
+  "article_id": "地学_1:032",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "eaf9e8961f00c847f5e08900c968fba989c2a5f403a8f86d788c0e089b6a865c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:48:18.222358+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Full prose and page order compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both existing crops intact; corrected one reader-added description.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig016",
+      "before": "地震与岩层运动示意",
+      "after": "震源与地震波传播示意",
+      "why": "PDF86 original labels shown are 震源 and 地震波; this is a reader description, not a printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Original PDF 85 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r7`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r8`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -97,6 +97,26 @@ Next in progress: Math I 056–058, Earth Science I 029–030, Plant I 026–028
 and Meteorology I 120–122. Next Plant II safe candidates are 055–058; check
 the editorial queue before opening them. Skip held procedures rather than
 stopping the remaining independent work.
+
+### Consecutive follow-up checkpoint
+
+Continued without waiting for confirmation. Renewed scan evidence and corrected
+27 articles across Math I 056–066, Earth Science I 029–036, Plant I 029–034,
+Plant II 052–058, and Meteorology I 120–141 (the completed groups were
+120–131 and 138–142; 128 and other existing holds were bypassed). Restored
+29 original figure crops. Plant I 026–028 safe material was checked
+separately; added a reader caution to the historical demonstration in 028
+without changing its source. Math I 058 printed errors were preserved with
+separate notes; Math I 057 already has its complete scan table in the
+illustrated reader. Earth I 035 retains its archival source; the reader
+now places a contemporary safety context before the historical discussion.
+F175 remains on hold and unchanged since the preceding checkpoint.
+
+Next in progress: Math I 068–070 checked without changes; continue 071–074
+after screening. Earth Science I 037–040, Plant I 035–038, Plant II 044–047,
+and Physics II 006–010 are independently queued or being compared.
+Continue the safe work consecutively; the scheduled recovery is only for
+interruption. Do not wait for user approval between batches.
 
 ## Offline release preflight
 

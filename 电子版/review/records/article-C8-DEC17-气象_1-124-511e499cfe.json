@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-124-511e499cfe",
+  "kind": "article_transcription",
+  "article_id": "气象_1:124",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "511e499cfe4731d695ab2f580099558a27a2cfdf57aac89328329218a20d45f9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:46:42.672887+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴期.\nbody: Full text and seam compared, including the closing signature.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original people-at-computers illustration already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    255,
+    256
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "一些描述天气气候变化的统计规律",
+      "after": "一些描述天气、气候变化的统计规律",
+      "why": "Enumeration comma is printed at the end of the PDF255 line."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Original PDF 255 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Original PDF 256 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

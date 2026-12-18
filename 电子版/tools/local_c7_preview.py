@@ -186,6 +186,10 @@ def build(out, illustrated=False):
                         observed = e(folio['conflicting_observed_folio'])
                         logical = e(folio['printed_page'])
                         body += f'<p class="note">扫描页角可见 {observed}，本版按前后页顺序记为 {logical}。</p>'
+            for note in a.get('notes', []):
+                if (note.get('status') == 'approved' and note.get('kind') == 'source_note'
+                        and note.get('position') == 'before'):
+                    body += f'<aside><strong>{e(note["title"])}</strong><p>{e(note["text"])}</p></aside>'
             for tag, value, asset in blocks:
                 value = value.replace('\r\n', '\n').replace('\r', '\n')
                 if tag:
@@ -200,7 +204,8 @@ def build(out, illustrated=False):
                     if fig['src'] not in explicit:
                         body += image_figure(fig['src'], fig.get('caption') or '', assets)
             for note in a.get('notes', []):
-                if note.get('status') == 'approved' and note.get('kind') == 'source_note':
+                if (note.get('status') == 'approved' and note.get('kind') == 'source_note'
+                        and note.get('position') != 'before'):
                     body += f'<aside><strong>{e(note["title"])}</strong><p>{e(note["text"])}</p></aside>'
             pages[filename] = document(title, body + '</article></main>')
         counts.append((i, name, len(articles), ''.join(rows)))

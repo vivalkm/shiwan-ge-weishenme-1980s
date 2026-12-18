@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-057-cc2b99d5ff",
+  "kind": "article_transcription",
+  "article_id": "植物_2:057",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "cc2b99d5ff2d61a815a3feff8098770ab52bdfce0f581418ed9b7353bb35133c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:47:14.754145+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 江国贤.\nbody: Independent full text and original byline comparison.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the original vine and fruit/seeds drawings; masked the neighboring prose on the vine.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    124,
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-oil-gourd-vine",
+      "before": "assets/restored/植物_2/057-oil-gourd-vine.png",
+      "after": "assets/restored/植物_2/057-oil-gourd-vine-full.png",
+      "why": "Original complete figure PDF 125, normalized box ((0.111902, 0.114474, 0.765005, 0.407895), (0.111902, 0.114474, 0.765005, 0.294079), (0.147508, 0.294079, 0.339776, 0.358553), (0.147508, 0.358553, 0.236012, 0.407895))."
+    },
+    {
+      "target": "fig-oil-gourd-fruit-and-seeds",
+      "before": "assets/restored/植物_2/057-oil-gourd-fruit-and-seeds.png",
+      "after": "assets/restored/植物_2/057-oil-gourd-fruit-and-seeds-full.png",
+      "why": "Original complete figure PDF 125, normalized box (0.537131, 0.689474, 0.799593, 0.826974)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Original PDF 124 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Original PDF 125 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

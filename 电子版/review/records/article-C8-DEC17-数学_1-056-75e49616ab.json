@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-056-75e49616ab",
+  "kind": "article_transcription",
+  "article_id": "数学_1:056",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "75e49616ab1e84ff09db2bae6509e9fb597964f81c50abe3afded0a18c9119f1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:46:09.402339+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 何绍庚.\nbody: All original calculations, prose, and the printed pronunciation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original gift-price drawing complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    153,
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "“盈不足”又称“盈朒”，",
+      "after": "“盈不足”又称“盈朒（róu）”，",
+      "why": "PDF154 clearly prints the pronunciation róu."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Original PDF 153 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Original PDF 154 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Original PDF 155 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

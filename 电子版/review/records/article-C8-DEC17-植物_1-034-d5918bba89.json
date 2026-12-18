@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-034-d5918bba89",
+  "kind": "article_transcription",
+  "article_id": "植物_1:034",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "d5918bba89b81dc2fb8d9abfa9ddd3aa72031af443cae0a6ac4099058c6cfb11",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:50:40.529455+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Full text of ordinary seed germination demonstration checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the lower covered dish in full without body text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    87,
+    88
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-open-and-covered-germination-dishes",
+      "before": "assets/restored/植物_1/034-open-and-covered-germination-dishes.png",
+      "after": "assets/restored/植物_1/034-open-and-covered-germination-dishes-full.png",
+      "why": "Original complete figure PDF 87, normalized box (0.13, 0.704, 0.332, 0.858)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF 88 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-121-48ae5675c2",
+  "kind": "article_transcription",
+  "article_id": "气象_1:121",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "48ae5675c269a0cc23fa48ab39a792cf174893e0000118ed3c00987a6414303a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:46:16.140526+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王鹏飞.\nbody: Full civilian weather exposition compared; restored two missing particles.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Preserved the original full arc in the diagram and removed surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    244,
+    245,
+    246,
+    247
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "解释高空一些气象现象",
+      "after": "解释高空的一些气象现象",
+      "why": "PDF245 original prints 的 after 高空."
+    },
+    {
+      "target": "p007",
+      "before": "上面云被低空的云遮住了",
+      "after": "上面的云被低空的云遮住了",
+      "why": "PDF245 original prints 的 after 上面."
+    },
+    {
+      "target": "fig-earths-ionosphere-and-solar-radiation",
+      "before": "assets/restored/气象_1/121-earths-ionosphere-and-solar-radiation.png",
+      "after": "assets/restored/气象_1/121-earths-ionosphere-and-solar-radiation-full.png",
+      "why": "Original complete figure PDF 246, normalized box (0.428, 0.11, 0.905, 0.464)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Original PDF 244 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "Original PDF 245 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Original PDF 246 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Original PDF 247 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

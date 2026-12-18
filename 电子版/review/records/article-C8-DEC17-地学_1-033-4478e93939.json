@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-033-4478e93939",
+  "kind": "article_transcription",
+  "article_id": "地学_1:033",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "4478e93939fc93773d97b7aab2900f62792fa7f36c3564995337061187c2aa00",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:48:21.422211+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨幼章、石凡.\nbody: Complete exact proofread including geographical labels and two punctuation omissions.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: All three existing figures intact; restored printed map caption.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "在太平洋东岸北起北美洲的阿拉斯加",
+      "after": "在太平洋东岸，北起北美洲的阿拉斯加",
+      "why": "PDF88 prints the comma after 东岸."
+    },
+    {
+      "target": "p005",
+      "before": "在这个地震带上如在1976年",
+      "after": "在这个地震带上，如在1976年",
+      "why": "PDF89 to 90 seam has visible comma before 如."
+    },
+    {
+      "target": "fig019",
+      "before": "中国主要地震分布图",
+      "after": "我国地震带分布图",
+      "why": "PDF90 caption identifies geological zones, not earthquake occurrences."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF 88 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Original PDF 90 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Original PDF 91 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

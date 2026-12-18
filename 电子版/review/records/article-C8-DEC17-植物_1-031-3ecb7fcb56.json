@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-031-3ecb7fcb56",
+  "kind": "article_transcription",
+  "article_id": "植物_1:031",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "3ecb7fcb56f632759160ca93a903f793aeea9ebd5accd3fb9b623e4f805c6973",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:48:47.317483+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈、褚瑞芝.\nbody: Independent full botanical text, historical source facts and credits checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both ancient and new seed labels, full container base, and all five short-lived seed drawings.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-lotus-seed-old-and-new",
+      "before": "assets/restored/植物_1/031-lotus-seed-old-and-new.png",
+      "after": "assets/restored/植物_1/031-lotus-seed-old-and-new-full.png",
+      "why": "Original complete figure PDF 79, normalized box (0.702, 0.688, 0.848, 0.87)."
+    },
+    {
+      "target": "fig-lotus-in-container",
+      "before": "assets/restored/植物_1/031-lotus-in-container.png",
+      "after": "assets/restored/植物_1/031-lotus-in-container-full.png",
+      "why": "Original complete figure PDF 80, normalized box (0.536, 0.59, 0.916, 0.852)."
+    },
+    {
+      "target": "fig-short-lived-seeds",
+      "before": "assets/restored/植物_1/031-short-lived-seeds.png",
+      "after": "assets/restored/植物_1/031-short-lived-seeds-full.png",
+      "why": "Original complete figure PDF 81, normalized box (0.07, 0.453, 0.28, 0.854)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Original PDF 79 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Original PDF 80 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Original PDF 81 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Original PDF 82 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Original PDF 83 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-033-7d2c10f3a1",
+  "kind": "article_transcription",
+  "article_id": "植物_1:033",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7d2c10f3a1355b2a03b12a81f902a01074b3e7acb470833e83f01d769ac4e8a2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:50:37.701455+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 黄智明.\nbody: Full body and punctuation checked including precise semicolon.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored all emerging roots and excluded nearby prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    85,
+    86
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "胚根比其他部分先吸收到水分，生长得最早",
+      "after": "胚根比其他部分先吸收到水分；生长得最早",
+      "why": "The visible original punctuation on PDF86 is a semicolon."
+    },
+    {
+      "target": "fig-radicle-emergence-stages",
+      "before": "assets/restored/植物_1/033-radicle-emergence-stages.png",
+      "after": "assets/restored/植物_1/033-radicle-emergence-stages-full.png",
+      "why": "Original complete figure PDF 86, normalized box (0.55, 0.726, 0.839, 0.865)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Original PDF 85 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Original PDF 86 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

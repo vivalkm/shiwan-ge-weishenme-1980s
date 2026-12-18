@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-063-68d9185c94",
+  "kind": "article_transcription",
+  "article_id": "数学_1:063",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "68d9185c94bf76cf7cdcb4f70b3c3c9644ae953d2f33bb3be23d6536cfd921ec",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:49:15.243624+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谈祥柏.\nbody: Complete prose, recurrence and figures compared directly.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the long oval base, right wire and hand in the first diagram and complete D label/lower lines in the second.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-nine-rings",
+      "before": "assets/restored/数学_1/063-nine-rings.png",
+      "after": "assets/restored/数学_1/063-nine-rings-full.png",
+      "why": "Original complete figure PDF 174, normalized box (0.115, 0.744, 0.81, 0.877)."
+    },
+    {
+      "target": "fig-ring-sequence-abcd",
+      "before": "assets/restored/数学_1/063-ring-sequence-abcd.png",
+      "after": "assets/restored/数学_1/063-ring-sequence-abcd-full.png",
+      "why": "Original complete figure PDF 175, normalized box (0.643, 0.269, 0.9, 0.869)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Original PDF 174 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Original PDF 175 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "Original PDF 176 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Original PDF 177 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF 178 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

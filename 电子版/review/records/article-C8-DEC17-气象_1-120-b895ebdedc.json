@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-120-b895ebdedc",
+  "kind": "article_transcription",
+  "article_id": "气象_1:120",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "b895ebdedc6fc104b6816144d8f12cbf54241e353789449e5946e9ec900ce4ab",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:46:12.768300+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨家安.\nbody: Compared all safe original prose and numeric values, retained historical terminology.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the full optical diagrams and lower instrument feet, removing stray edge ink.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cloud-ceiling-optical-method",
+      "before": "assets/restored/气象_1/120-cloud-ceiling-optical-method.png",
+      "after": "assets/restored/气象_1/120-cloud-ceiling-optical-method-full.png",
+      "why": "Original complete figure PDF 242, normalized box (0.499, 0.116, 0.937, 0.578)."
+    },
+    {
+      "target": "fig-return-light-from-clouds",
+      "before": "assets/restored/气象_1/120-return-light-from-clouds.png",
+      "after": "assets/restored/气象_1/120-return-light-from-clouds-full.png",
+      "why": "Original complete figure PDF 243, normalized box (0.126, 0.13, 0.567, 0.343)."
+    },
+    {
+      "target": "fig-historical-cloud-ceilometer",
+      "before": "assets/restored/气象_1/120-historical-cloud-ceilometer.png",
+      "after": "assets/restored/气象_1/120-historical-cloud-ceilometer-full.png",
+      "why": "Original complete figure PDF 243, normalized box (0.552, 0.508, 0.837, 0.8)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Original PDF 241 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Original PDF 242 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Original PDF 243 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
