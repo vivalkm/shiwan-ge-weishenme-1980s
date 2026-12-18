@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_2-033-67bd644856",
+  "kind": "article_transcription",
+  "article_id": "动物_2:033",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "67bd644856746706dee2aa4a37ada9bf54f8e8c0f412bea9f178bfad5d2c6b7c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:32:29.173358+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘浦山.\nbody: Complete safe perching-bird article matched the scan and byline.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: The existing complete original anatomical figure is unchanged.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "弯曲胫跗骨和跗蹠骨",
+      "after": "弯曲胫跗〔jìngfū〕骨和跗蹠〔zhí〕骨",
+      "why": "PDF72 prints both bracketed pronunciation glosses at their first appearance."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Original PDF 72 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
