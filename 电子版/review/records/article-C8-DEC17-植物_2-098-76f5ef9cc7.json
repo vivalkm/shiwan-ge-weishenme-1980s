@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-098-76f5ef9cc7",
+  "kind": "article_transcription",
+  "article_id": "植物_2:098",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "76f5ef9cc7bafe9d97e861d8d64531932c56f093e4a454ce243ba245d8f9a9e1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:18:45.976780+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 伍辉民.\nbody: Complete original historical culinary explanation checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both figures complete; their original positions relative to the first two printed paragraphs were restored.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-eating-pineapple",
+      "before": "position 3",
+      "after": "after p001",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "fig-pineapple-plant",
+      "before": "position 2",
+      "after": "after p002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Original PDF 201 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Original PDF 202 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

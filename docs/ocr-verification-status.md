@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,616 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,883 pages covered by known verified articles and 2,838
+totals are 1,902 sources, 1,615 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,881 pages covered by known verified articles and 2,836
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -28,8 +28,8 @@ reason, and no replacement entries account for the change.
 The end product is the existing article-reading webapp, not the local verification
 preview or a separate landing page. Follow the [knowledge-library plan](knowledge-library-plan.md):
 keep schema v1, verified source and stable article IDs, then validate the existing
-reader against the split Chemistry pair, restored Physics opening, and an illustrated
-Animals article. Use the current source revision for coverage, not the planning
+reader against verified Chemistry I 001/136, verified Physics I 121 (the restored
+opening), and Animals I 001, whose complete illustration accompanies its verified text. Use the current source revision for coverage, not the planning
 snapshot. Hold review and broader search/enrichment remain separate from scan accuracy.
 
 ## C8 recheck: PDF-to-ebook accuracy
@@ -44,7 +44,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r19`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r20`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -230,6 +230,14 @@ index as its locator. Keep the existing webapp as the rendering target and
 carry stable IDs into reader navigation and search before relying on those links.
 Use the fallback only if the active review session is interrupted.
 
+
+The next pass confirmed Math I 119's semicolon already matches the source and
+attached Math I 116's four full-size source
+images to the existing typed equation blocks instead of displaying them twice,
+and corrected Physics II 061 and Plant II 094/096–098/102 from the scans.
+Plant II 100 is now outside the verified reader under F179; archived text is
+unchanged. Earth I 079–083 needed no corrections. Next ranges: Math I 122–127,
+Earth I 084–088, Plant I 083–087, Plant II 105–109, Physics II 066–070.
 
 ## Offline release preflight
 

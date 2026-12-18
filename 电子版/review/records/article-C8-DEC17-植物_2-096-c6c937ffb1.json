@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-096-c6c937ffb1",
+  "kind": "article_transcription",
+  "article_id": "植物_2:096",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "c6c937ffb16dd87087ca9a4107dc0dc314b17ff73385eb2efe8624e9ef3b20bb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:18:39.915350+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 卞咏梅.\nbody: Complete original text and punctuation compared; byline corrected.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both existing original illustrations are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    196,
+    197,
+    198
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卞味梅",
+      "after": "卞咏梅",
+      "why": "Original PDF 198 signature matches the independently checked same-volume example."
+    },
+    {
+      "target": "p004",
+      "before": "它的祖先遗传特点",
+      "after": "它的祖先遗传的特点",
+      "why": "Original PDF 198 includes 的 after 遗传."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Original PDF 196 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Original PDF 197 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Original PDF 198 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

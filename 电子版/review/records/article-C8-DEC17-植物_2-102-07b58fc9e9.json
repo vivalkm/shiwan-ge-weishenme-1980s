@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-102-07b58fc9e9",
+  "kind": "article_transcription",
+  "article_id": "植物_2:102",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "07b58fc9e94f06818abad606e9ac5ff35e5ac74e486817eb85bbcbf344fdfef8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:18:49.207993+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Complete original text and byline compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored a clean coast illustration without neighboring body letters.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-coconut-trees-on-coast",
+      "before": "assets/restored/植物_2/102-coconut-trees-on-coast.png",
+      "after": "assets/restored/植物_2/102-coconut-trees-on-coast-full.png",
+      "why": "Original complete figure PDF 209, normalized box ((0.07528, 0.114474, 0.490336, 0.455263), (0.07528, 0.114474, 0.409969, 0.352632), (0.07528, 0.352632, 0.490336, 0.455263))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Original PDF 208 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Original PDF 209 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

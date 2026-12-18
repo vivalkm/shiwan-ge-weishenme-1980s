@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-116-e3037823ef",
+  "kind": "article_transcription",
+  "article_id": "数学_1:116",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "e3037823efd636b3a840ea8e2c056e7f2a17a09191fc106fdd46f8f174b35b36",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:18:30.314363+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王诗刚.\nbody: Prior full source comparison remains valid; text, typed values and symbols are unchanged here.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: The four full-size scan crops replace the existing equation-associated crops in their original slots, with no duplicate image blocks.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    323,
+    324,
+    325,
+    326,
+    327,
+    328
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "eq-23-division-layout",
+      "before": "assets/restored/数学_1/116-division-arrow-example.png",
+      "after": "assets/restored/数学_1/116-eq-23-division-layout-full.png",
+      "why": "Use the full-size original crop on the existing typed block; remove redundant separately inserted copy."
+    },
+    {
+      "target": "eq-08125-multiplication-layout",
+      "before": "assets/restored/数学_1/116-multiplication-arrow-example.png",
+      "after": "assets/restored/数学_1/116-eq-08125-multiplication-layout-full.png",
+      "why": "Use the full-size original crop on the existing typed block; remove redundant separately inserted copy."
+    },
+    {
+      "target": "eq-1101-multiply-and-add",
+      "before": "assets/restored/数学_1/116-integer-accumulation-example.png",
+      "after": "assets/restored/数学_1/116-eq-1101-multiply-and-add-full.png",
+      "why": "Use the full-size original crop on the existing typed block; remove redundant separately inserted copy."
+    },
+    {
+      "target": "eq-fraction-add-and-divide",
+      "before": "assets/restored/数学_1/116-fraction-accumulation-example.png",
+      "after": "assets/restored/数学_1/116-eq-fraction-add-and-divide-full.png",
+      "why": "Use the full-size original crop on the existing typed block; remove redundant separately inserted copy."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 323,
+      "view": "full_page",
+      "note": "Original PDF 323 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 324,
+      "view": "full_page",
+      "note": "Original PDF 324 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 325,
+      "view": "full_page",
+      "note": "Original PDF 325 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 326,
+      "view": "full_page",
+      "note": "Original PDF 326 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 327,
+      "view": "full_page",
+      "note": "Original PDF 327 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 328,
+      "view": "full_page",
+      "note": "Original PDF 328 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

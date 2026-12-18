@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "C6-B252",
-  "status": "done",
+  "status": "blocked",
   "volume_id": "植物_2",
   "article_ids": [
     "植物_2:100",
@@ -29,21 +29,23 @@
   },
   "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
   "created_at": "2026-12-18T00:29:08.770958+00:00",
-  "findings": [],
+  "findings": [
+    "F179"
+  ],
   "unresolved": [],
   "completed": [
-    "植物_2:100",
     "植物_2:150",
     "植物_2:097",
     "植物_2:098",
     "植物_2:099"
   ],
-  "remaining": [],
+  "remaining": [
+    "植物_2:100"
+  ],
   "sealed_articles": {
-    "植物_2:100": "article-C6-B252-植物_2-100-b653dbbee2",
     "植物_2:150": "article-C6-B252-植物_2-150-00085a2001",
-    "植物_2:097": "article-C6-B252-植物_2-097-cc0f0ee17b",
-    "植物_2:098": "article-C6-B252-植物_2-098-2aad77b686",
+    "植物_2:097": "article-C8-DEC17-植物_2-097-d3d25533ea",
+    "植物_2:098": "article-C8-DEC17-植物_2-098-76f5ef9cc7",
     "植物_2:099": "article-C6-B252-植物_2-099-dfed3750a1"
   },
   "record_ids": [
@@ -52,7 +54,9 @@
     "article-C6-B252-植物_2-150-00085a2001",
     "article-C6-B252-植物_2-097-cc0f0ee17b",
     "article-C6-B252-植物_2-098-2aad77b686",
-    "article-C6-B252-植物_2-099-dfed3750a1"
+    "article-C6-B252-植物_2-099-dfed3750a1",
+    "article-C8-DEC17-植物_2-097-d3d25533ea",
+    "article-C8-DEC17-植物_2-098-76f5ef9cc7"
   ],
   "reviewed_pdf_pages": [
     198,
@@ -67,11 +71,11 @@
   "checkpoint_article_sha256": {
     "植物_2:100": "5337ed24fce0d3b6d1dc63e5d916afed5c12f31015c040388d6ed40f53491596",
     "植物_2:150": "29253e95e3329b9a21fe113e6ed1a52eeb8412a08c77cbd8cf2fb1b69a08c338",
-    "植物_2:097": "c8be2486bbe78aea3f26290ef6b95d95251c966032be69106585c856524d41b5",
-    "植物_2:098": "1a5f175410628334e93cab10d0f32d42c60d8e1228008c639fc222a7cba7be1c",
+    "植物_2:097": "930fd0dd3e7a1a4bee5c648b9ebf528b30f8c30a10a308489694e292520280df",
+    "植物_2:098": "81071890bb44557dd766402d9b328de93f615ebd54a8100e4e88626f2d2a5538",
     "植物_2:099": "57dfd88f6f070458de984d867f16ad4b547eb082a001a059104a880d0d1baf33"
   },
-  "updated_at": "2026-12-18T00:29:24.144957+00:00",
+  "updated_at": "2026-12-18T03:19:35.304480+00:00",
   "finished_at": "2026-12-18T00:29:24.144968+00:00",
   "next_action": "Continue C6-B253 at Plant II 101 on PDF 206.",
   "changed_files": [
@@ -105,6 +109,15 @@
     "source/articles/植物_2/100.json",
     "source/articles/植物_2/150.json",
     "source/context/illus.json",
-    "source/volumes/植物_2.json"
+    "source/volumes/植物_2.json",
+    "review/records/article-C8-DEC17-植物_2-097-d3d25533ea.json",
+    "assets/restored/植物_2/097-hami-melon-harvest-full.png",
+    "review/records/article-C8-DEC17-植物_2-098-76f5ef9cc7.json",
+    "review/findings/F179.json"
+  ],
+  "observations": [
+    "Follow-up: 植物_2:097: 1 scan-confirmed correction(s). Complete verification renewed.",
+    "Follow-up: 植物_2:098: 2 scan-confirmed correction(s). Complete verification renewed.",
+    "Plant II 100 excluded from the reader under F179. Original text unchanged."
   ]
 }

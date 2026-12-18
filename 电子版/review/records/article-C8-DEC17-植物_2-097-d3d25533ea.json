@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-097-d3d25533ea",
+  "kind": "article_transcription",
+  "article_id": "植物_2:097",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d3d25533ea7024dcda242dbd34d6cbe385faa50c6b6bdd3fe31e111b24ed4cd9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:18:43.049998+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈曾逸.\nbody: Complete agricultural exposition compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored low foreground without folio or adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hami-melon-harvest",
+      "before": "assets/restored/植物_2/097-hami-melon-harvest.png",
+      "after": "assets/restored/植物_2/097-hami-melon-harvest-full.png",
+      "why": "Original complete figure PDF 199, normalized box ((0.063072, 0.578947, 0.526958, 0.849342), (0.063072, 0.578947, 0.526958, 0.843421), (0.255341, 0.843421, 0.526958, 0.849342))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Original PDF 198 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Original PDF 199 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
