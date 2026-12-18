@@ -86,6 +86,51 @@ python -B 电子版/tools/smoke_verified_reader.py --reader-dir 电子版/.work/
 Add `--mobile` to test narrow layout. `check_verified_reader.py --help`
 shows the exact data and repeat-build checks.
 
+## Search continuation checkpoint (paused 2026-12-17, 22:16 PT)
+
+The owner paused before integration. The last working app checkpoint is
+`d1c1274b`. The verified reader at
+`电子版/.work/verified-main-reader/index.html` still opens directly in Edge:
+1,611 verified articles across 14 volumes and 291 excluded. No search drafts
+have been added to the tracked app, and neither local preview was replaced.
+The OCR retry is disabled. Nothing was pushed or published.
+
+The next step is **Stage 2 search**, not another scan pass. The current
+reader caps matches before ranking: searching 森林 finds 51 eligible matches
+but shows none of the three matching titles in the first 18. It also joins
+paragraphs for search, which can invent a phrase across a boundary. A fixed
+16-query local experiment reached 14 of 14 expected positive results in the
+top five with a candidate field-aware ranker versus 8 of 14 with current
+search. Both negative probes were clean for the candidate versus one for
+current search. These are comparison results, not a production test pass.
+
+Local-only drafts are under `电子版/.work/`:
+
+- `reader-search-d1c1274b/overlay/电子版/`: app, static ranking helper, styles
+  and entry-point draft. It is not yet reviewed or wired into a committed build.
+- `reader-search-data-d1c1274b/`: builder and checker drafts plus
+  `pack-base`, `pack-first` and `pack-repeat`. The optional
+  `search-fields.js` adds source bylines, captions, formulas, tables and
+  UTF-16 paragraph boundaries (197,947 bytes in the draft build) without
+  changing the seven-column `search.js`. The field-to-verified-ID check and
+  original search hash agreed. The full repeat-build validator was stopped
+  when work paused; no validator result is claimed.
+- `search-main-qa-d1c1274b/smoke_verified_reader.py`: actual-reader browser
+  tests for ranked titles, bylines, captions, formulas, no false cross-paragraph
+  phrase and stale-query handling. The previous build still passed narrow
+  Edge checks; the combined new app and data have not run through these tests.
+- `verified-search-benchmark-142771ee76/`: fixed queries, expected stable
+  IDs, and reproducible comparison. This used only verified data.
+
+**Resume here:** Finish validating the draft paired index and browser
+helper (including complete sidecar IDs and literal paragraph boundaries),
+then build the combined app in a new isolated directory and run the desktop,
+mobile, and direct-open Edge checks. Verify that old stable bookmarks and
+markerless search still work and that the supplemental file loads only on
+search. If those checks pass, commit only scoped reader code, tests, and
+this tracker. Leave existing generated files, the open preview, excluded
+content, and publication unchanged.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.
