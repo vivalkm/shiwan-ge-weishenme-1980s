@@ -362,6 +362,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
             report['knowledge_pilot']=pilot_report
         if notes is not None:
             report['modern_notes']=notes_report
+            report['guards'][1]='no legacy annotations; modern notes use a separate opt-in file'
         (work/'pack-report.json').write_text(pack_json(report)+'\n',encoding='utf-8',newline='\n')
     require(not os.path.lexists(out),'Output became occupied during build')
     work.rename(out)
