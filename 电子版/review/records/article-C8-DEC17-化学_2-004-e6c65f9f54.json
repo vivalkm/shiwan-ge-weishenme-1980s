@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-化学_2-004-e6c65f9f54",
+  "kind": "article_transcription",
+  "article_id": "化学_2:004",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "e6c65f9f54ef2b478a71e35467bdec4ceadad155c28883962d0b50f38f817747",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:20:57.688324+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 周国桢.\nbody: Complete original benign historical and descriptive article checked; these two particles were the only differences.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing complete original illustration and labels preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    22,
+    23,
+    24
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "由于在地壳中构成原因",
+      "after": "由于在地壳中构成的原因",
+      "why": "PDF22 reads 构成的原因."
+    },
+    {
+      "target": "p007",
+      "before": "等气体组成）组成和数量",
+      "after": "等气体组成）的组成和数量",
+      "why": "PDF24 prints 的 after the closing bracket."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Original PDF 22 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Original PDF 23 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 24,
+      "view": "full_page",
+      "note": "Original PDF 24 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
