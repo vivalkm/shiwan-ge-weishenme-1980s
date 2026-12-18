@@ -55,6 +55,32 @@ reason, and no replacement entries account for the change.
   or 12 topics. Feature testing, UI/navigation redesign, and release remain
   deferred. No generated data or offline copies were replaced.
 
+## Editorial excerpt pilot (2026-12-18)
+
+Lincoln approved restoring separable, safe passages as clearly labeled excerpts,
+with a warning at the top and omissions marked where they occur. This is a
+reader-only layer, not an OCR promotion. Apply it to comparable holds only when
+the remaining text can stand on its own and be checked against the scan.
+A missing byline alone is not a reason to withhold otherwise verified text;
+keep its credit unconfirmed. No remaining article was identified as byline-only,
+and the existing full-article gate was not broadened.
+
+- Astronomy I 056, 《太阳上的黑子是什么？》 (石工), retains the two historic
+  accounts, the sunspot description, and the discussion of solar activity in
+  the pilot. Compared against original PDF 129–131 (printed 115–117); the
+  PDF matches the recorded SHA-256. The two unsafe viewing passages are
+  omitted and marked in place. No original illustrations or scan files
+  are bundled in this companion. The warning and NASA modern explanation
+  are separately labeled, not changes to the archival text.
+- The opt-in verified-reader build links to `editorial-sunspots.html`.
+  The original article remains outside the 1,611 verified originals and its
+  historical source, review records, search data and route are unchanged.
+  Never include entire held article bodies in the offline bundle.
+- Build a new offline copy with `--editorial-excerpt --knowledge-pilot --modern-notes`.
+  Next: screen related solar-viewing holds for genuinely separable, scan-backed
+  excerpts. Keep primarily procedural material excluded rather than copying it
+  with a warning. No general navigation redesign or publication.
+
 ## Product handoff: verified content feeds the existing webapp
 
 The end product is the existing article-reading webapp, not the local verification

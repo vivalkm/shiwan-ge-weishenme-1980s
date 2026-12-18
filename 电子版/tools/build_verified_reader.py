@@ -145,7 +145,7 @@ def historical_maps(d,vid,volume_rows,full_set):
         withheld[p].add(aid)
     return dense,byid,byord,withheld
 
-def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=False):
+def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=False,editorial_excerpt=False):
     root=resolve_repo(root)
     out=under_work(root,output)
     require(out.parent.is_dir(),'Create the dedicated ignored output parent first')
@@ -187,7 +187,14 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
         if modern_notes:
             from verified_modern_notes import read_modern_notes
             notes,notes_report=read_modern_notes(g,d)
+        excerpt_report=None
+        if editorial_excerpt:
+            from verified_editorial_excerpt import PAGE, link_excerpt, read_excerpt
+            excerpt_html,excerpt_report=read_excerpt(g,d)
+            shell_files['index.html']=link_excerpt(shell_files['index.html'])
         work.mkdir()
+        if excerpt_report is not None:
+            (work/PAGE).write_bytes(excerpt_html)
         vdata={}; catalog={}; locations={}; ordered=[]; by_id={}
         volumes_meta=[]
         for vol in volumes:
@@ -322,6 +329,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
             h.update(raw)
         for file in (Path(__file__),Path(__file__).with_name('verified_reader_scope.py'),SCHEMA_FILE):
             h.update(file.read_bytes())
+        if excerpt_report is not None:
+            h.update(excerpt_html)
         h.update(pinyin_version.encode('ascii'))
         manifest={'stamp':h.hexdigest()[:16],'sourceFingerprint':h.hexdigest(),'sourceMode':APPDATA,
                   'volumes':volumes_meta,'built':list(c['name'] for c in catalog.values()),'builtIds':list(catalog),
@@ -364,6 +373,9 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Fal
         if notes is not None:
             report['modern_notes']=notes_report
             report['guards'][1]='no legacy annotations; modern notes use a separate opt-in file'
+        if excerpt_report is not None:
+            report['editorial_excerpt']=excerpt_report
+            report['guards'].append('separate opt-in editorial companion; no full held article or scan')
         (work/'pack-report.json').write_text(pack_json(report)+'\n',encoding='utf-8',newline='\n')
     require(not os.path.lexists(out),'Output became occupied during build')
     work.rename(out)
@@ -379,9 +391,11 @@ def main():
                     help='Include vetted text-only topic metadata from the selected commit (off by default)')
     ap.add_argument('--modern-notes',action='store_true',
                     help='Include separate, vetted modern notes from the selected commit (off by default)')
+    ap.add_argument('--editorial-excerpt',action='store_true',
+                    help='Include the separately labeled sunspots excerpt pilot (off by default)')
     args=ap.parse_args()
     try:
-        build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot,args.modern_notes)
+        build(args.repo,args.revision,args.output,args.shell,args.knowledge_pilot,args.modern_notes,args.editorial_excerpt)
     except (OSError,ValueError,KeyError,subprocess.CalledProcessError) as err:
         ap.exit(1,f'Build refused: {err}\n')
 
