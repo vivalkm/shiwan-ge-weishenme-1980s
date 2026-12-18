@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-082-b36e835eab",
+  "kind": "article_transcription",
+  "article_id": "植物_2:082",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b36e835eab82dd936ff357c7c2790aa2864dbde5c69276e03d94c5ed4bbd274b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:53.730707+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 庄恩及.\nbody: Independently checked complete target text and paragraph continuity.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Removed neighboring prose and restored ground, fruit, and lower drawing portions.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    173,
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-peach-tree-with-fallen-fruit",
+      "before": "assets/restored/植物_2/082-peach-tree-with-fallen-fruit.png",
+      "after": "assets/restored/植物_2/082-peach-tree-with-fallen-fruit-full.png",
+      "why": "Original complete figure PDF 173, normalized box (0.081384, 0.639474, 0.378433, 0.842105)."
+    },
+    {
+      "target": "fig-peach-tree-care",
+      "before": "assets/restored/植物_2/082-peach-tree-care.png",
+      "after": "assets/restored/植物_2/082-peach-tree-care-full.png",
+      "why": "Original complete figure PDF 174, normalized box (0.543235, 0.111184, 0.948118, 0.308553)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Printed 158 heading and fallen-fruit original artwork."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Printed 159 full second drawing and article continuation."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Printed 160 article closes at 庄恩及."
+    }
+  ],
+  "images": []
+}

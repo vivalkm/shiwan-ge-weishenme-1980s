@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-081-adcfb13f05",
+  "kind": "article_transcription",
+  "article_id": "植物_2:081",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "adcfb13f056b2df5f54a126fa786e7392873614a4f405e84d569f66bef60531e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:51.084854+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 庄恩及.\nbody: Compared full target prose, removed one duplicated 的.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recropped container and dormancy cycle to preserve all the original art, including the final sprout.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    171,
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "要求通过休眠的时间的长短也不一样",
+      "after": "要求通过休眠的时间长短也不一样",
+      "why": "PDF172 original does not repeat 的 after 时间."
+    },
+    {
+      "target": "fig-wet-sand-seed-storage",
+      "before": "assets/restored/植物_2/081-wet-sand-seed-storage.png",
+      "after": "assets/restored/植物_2/081-wet-sand-seed-storage-full.png",
+      "why": "Original complete figure PDF 171, normalized box (0.065107, 0.701974, 0.305188, 0.826316)."
+    },
+    {
+      "target": "fig-fruit-tree-seed-dormancy-cycle",
+      "before": "assets/restored/植物_2/081-fruit-tree-seed-dormancy-cycle.png",
+      "after": "assets/restored/植物_2/081-fruit-tree-seed-dormancy-cycle-full.png",
+      "why": "Original complete figure PDF 172, normalized box (0.712106, 0.119079, 0.907426, 0.643421)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed 156 heading, first text, and original sand-container illustration."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Printed 157 complete dormancy-cycle diagram, with exact p007 wording."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Printed 158 closing text and 庄恩及 credit."
+    }
+  ],
+  "images": []
+}

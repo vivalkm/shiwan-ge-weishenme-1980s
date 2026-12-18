@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-012-16c5fb88f4",
+  "kind": "article_transcription",
+  "article_id": "植物_1:012",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "16c5fb88f4005ddd4c9f09f2cf2faf886916ce6851612d92dbc77b0d3e717bd1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:15.141927+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 许定发.\nbody: Compared all four pages and retained unusual historical punctuation where present.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No source figures or captions for this article.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    39,
+    40,
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "人类在地球上活动，特别是",
+      "after": "人类在地球上的活动，特别是",
+      "why": "PDF39 visibly includes 的. Unusual p005 punctuation remains as printed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed 24 title, opening prose and restored particle."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Printed 25 continuation prose."
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed 26 continuation, no original illustration."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed 27 signed ending at 许定发."
+    }
+  ],
+  "images": []
+}

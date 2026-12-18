@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-103-3408c15b58",
+  "kind": "article_transcription",
+  "article_id": "气象_1:103",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "3408c15b58fae77f173adb539e795e4c9d8da5adbe4dd5f4f931ce6e84205bb6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:23.291009+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 李叔廷、王鹏飞.\nbody: Compared complete prose and all numerical examples.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored left edge of the globe and rays with no adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-solar-rays-and-temperature-by-latitude",
+      "before": "assets/restored/气象_1/103-solar-rays-and-temperature-by-latitude.png",
+      "after": "assets/restored/气象_1/103-solar-rays-and-temperature-by-latitude-full.png",
+      "why": "Original complete figure PDF 214, normalized box (0.469, 0.625, 0.884, 0.845)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Printed 199 begins title and body; complete globe and rays illustration."
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Printed 200 rest of article and 李叔廷、王鹏飞 credit."
+    }
+  ],
+  "images": []
+}

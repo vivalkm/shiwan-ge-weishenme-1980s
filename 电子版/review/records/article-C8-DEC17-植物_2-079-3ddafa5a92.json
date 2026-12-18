@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-079-3ddafa5a92",
+  "kind": "article_transcription",
+  "article_id": "植物_2:079",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3ddafa5a928e19ffd238a263fc0dcff40d66f08dd9063a0cb0901d7e9b923b4a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:48.454185+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 庄恩及.\nbody: Exact prose and byline verification; no changes to text.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Used clean native two-rectangle mask to exclude adjacent baseline/prose, preserving fruit pair and connecting lines.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    167,
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-seed-cross-fruits",
+      "before": "assets/restored/植物_2/079-seed-cross-fruits.png",
+      "after": "assets/restored/植物_2/079-seed-cross-fruits-full.png",
+      "why": "Original complete figure PDF 168, normalized box [.583927,.125,.944049,.292105] plus [.650051,.253947,.944049,.338816], native combined view."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed 152 opens following preceding credit."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed 153 original seed-cross figure and text."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Printed 154 closing 庄恩及 credit and entry boundary."
+    }
+  ],
+  "images": []
+}

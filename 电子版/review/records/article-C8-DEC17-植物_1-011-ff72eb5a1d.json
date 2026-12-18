@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-011-ff72eb5a1d",
+  "kind": "article_transcription",
+  "article_id": "植物_1:011",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ff72eb5a1d1c26861bc0c02aab61633c32c34fa4aa820a33db4d1e215fea2dee",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:12.370765+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Read entire target and confirmed the original paragraph seam.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Replaced both incorrectly clipped crops without copying nearby prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-ginkgo-trees",
+      "before": "assets/restored/植物_1/011-ginkgo-trees.png",
+      "after": "assets/restored/植物_1/011-ginkgo-trees-full.png",
+      "why": "Original complete figure PDF 38, normalized box (0.27, 0.348, 0.735, 0.673)."
+    },
+    {
+      "target": "fig-ginkgo-male-female",
+      "before": "assets/restored/植物_1/011-ginkgo-male-female.png",
+      "after": "assets/restored/植物_1/011-ginkgo-male-female-full.png",
+      "why": "Original complete figure PDF 38, normalized box (0.17, 0.695, 0.792, 0.864)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed 22 begins at the ginkgo title."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed 23 prose and two original uncaptained tree illustrations; recropped to retain complete foreground, branches and signs."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed 24 continues p003 then closes at 叶永烈 before next article."
+    }
+  ],
+  "images": []
+}

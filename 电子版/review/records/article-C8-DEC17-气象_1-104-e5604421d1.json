@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-104-e5604421d1",
+  "kind": "article_transcription",
+  "article_id": "气象_1:104",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "e5604421d10aee21c4af705dd6ea122407ea9fca4e7f6a1e73114cf91ebd8add",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:26.009352+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 林春育.\nbody: Checked full prose, including historical minus sign/temperature retained as printed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original air-flow figure is complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    215,
+    216
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "根据历史天气资料的记载",
+      "after": "根据历史气象资料的记载",
+      "why": "PDF215 / printed 200 reads 气象."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Printed 200 heading/opening and confirmed 气象 source wording."
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Printed 201 full source illustration, body, and 林春育 credit."
+    }
+  ],
+  "images": []
+}

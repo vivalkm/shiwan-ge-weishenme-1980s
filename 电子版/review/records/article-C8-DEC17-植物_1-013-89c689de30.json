@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-013-89c689de30",
+  "kind": "article_transcription",
+  "article_id": "植物_1:013",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "89c689de30b390a12ae8d6942c76246c5925a54ee44f318881db9fd422c6eb5b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:17.862399+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 褚瑞芝.\nbody: Independent full comparison found no text discrepancy.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete wheat and bean pairs including their lower roots and bases; excluded body text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    42,
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wheat-seedling-and-plant",
+      "before": "assets/restored/植物_1/013-wheat-seedling-and-plant.png",
+      "after": "assets/restored/植物_1/013-wheat-seedling-and-plant-full.png",
+      "why": "Original complete figure PDF 43, normalized box (0.116, 0.144, 0.29, 0.582)."
+    },
+    {
+      "target": "fig-bean-seedling-and-plant",
+      "before": "assets/restored/植物_1/013-bean-seedling-and-plant.png",
+      "after": "assets/restored/植物_1/013-bean-seedling-and-plant-full.png",
+      "why": "Original complete figure PDF 43, normalized box (0.36, 0.683, 0.867, 0.877)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed 27 begins after the prior title and signed ending."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Printed 28 complete wheat and garden-bean pairs, no external captions."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Printed 29 closes at 褚瑞芝."
+    }
+  ],
+  "images": []
+}

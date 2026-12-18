@@ -29,7 +29,7 @@ hold is unchanged. F007 remains open: Math I 028/029 text and figures
 matched, but the printed folio on PDF 78 is still not visible.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r2`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r3`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -37,8 +37,22 @@ The second audit corrected Math I 024, Earth Science I 007, Plant I 008,
 Plant II 083–085, and Meteorology I 100/102. Seven further original figure
 crops were widened or corrected. The illustrated reader renders structure
 blocks and legacy figure overlays without the older export's clipped
-fallback art. Next: continue safe source checks on Math I 030–032,
-Earth Science I 010–012, and Plant I 011–013 after checking for holds.
+fallback art.
+
+The third audit corrected scan-checked text or illustrations in Earth
+Science I 012, Plant I 011–013, Plant II 078–082, and Meteorology I 103–104.
+Eleven complete figure crops replaced clipped ones in verified articles.
+Math I 031–032 retain two print anomalies in the original material, with
+distinct reader notes so readers can distinguish them from OCR errors.
+Math I 030/033–035 match the source. Physics II 005 now has corrected text,
+its original drawing, and the observed PDF20-only article boundary. The
+page-6 folio is inferred, not visible, so F085 remains open and 005 is not
+included in the verified reading copy. Coverage was reconciled without
+changing the folio observation.
+
+Next audit: Math I 036–038, Earth Science I 013–015, and Plant I 014–016,
+after excluding any holds or unsafe procedures; correct source text and
+figures before regenerating the verified reading copy.
 
 ## Offline release preflight
 

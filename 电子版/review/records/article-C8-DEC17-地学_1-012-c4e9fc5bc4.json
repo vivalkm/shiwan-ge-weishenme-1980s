@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-012-c4e9fc5bc4",
+  "kind": "article_transcription",
+  "article_id": "地学_1:012",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "c4e9fc5bc455d83f0edccef8a164f91ea6bfc1a931ebef38907cde6516ea3d38",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:12:20.480093+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 北地、张庆麟.\nbody: Compared the complete article and preserved historical numbers and prose.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original geothermal diagrams and their labels match.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    38,
+    39,
+    40,
+    41
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "我们可以看出地球",
+      "after": "我们可以看出，地球",
+      "why": "PDF39 / printed 26 visibly includes the comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed 25 opening title and prose."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed 26 continuation includes p004 and p005 comma; first complete diagram."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Printed 27 p005/006 seam and second complete diagram."
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed 28 final paragraphs and 北地、张庆麟 credit."
+    }
+  ],
+  "images": []
+}
