@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r44`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r45-rebuilt`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -444,6 +444,24 @@ has all three complete original alpine vegetation images. Both article texts
 were compared and matched. Physics I 069–071 now has complete original diagrams
 in scan-relative order, without changing its already matching text. Existing held propagation scopes remain outside
 fresh proof. Continue consecutive independent safe scan-check batches.
+
+Physics I 066/068/076/077/079 now display the eleven complete original
+conceptual illustrations, with source text unchanged. 074/075/078’s excluded
+historical operating discussions and 081–083's existing holds were not
+reopened. Physics I 088 original wave pictures and Animals I 109’s printed pronunciation
+are restored; Plant I 147 now keeps the exact original caption 地衣的诞生 and
+complete uncaptained figures separately. Other safe no-change ranges remain valid; continue separate
+source-proofed batches and keep the application handoff anchored to verified
+article IDs rather than display order.
+
+Physics I 066/068/076/077/079 now display the eleven complete original
+conceptual illustrations, with source text unchanged. 074/075/078’s excluded
+historical operating discussions and 081–083's existing holds were not
+reopened. Physics I 088 original wave pictures and Animals I 109’s printed pronunciation
+are restored; Plant I 147 now keeps the exact original caption 地衣的诞生 and
+complete uncaptained figures separately. Other safe no-change ranges remain valid; continue separate
+source-proofed batches and keep the application handoff anchored to verified
+article IDs rather than display order.
 
 ## Offline release preflight
 

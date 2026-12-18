@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_1-109-de76ef3b65",
+  "kind": "article_transcription",
+  "article_id": "动物_1:109",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "de76ef3b65d1abe6099c0bdf61d0d0debb75ad8c72f603c26f2f663fb1411a62",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:16:14.121349+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈素芝.\nbody: Complete original safe natural-history description and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing complete original illustration preserved.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "如体色美丽的鮨鱼",
+      "after": "如体色美丽的鮨〔yì〕鱼",
+      "why": "Original PDF202 prints the fourth-tone gloss in angled brackets."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Original PDF 201 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Original PDF 202 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-147-75275eecd9",
+  "kind": "article_transcription",
+  "article_id": "植物_1:147",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "75275eecd939a369c4d4e67c537361214f7d3682d029f06a995309f49aa47b11",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:16:18.213606+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘犁.\nbody: Complete original lichen description and attribution checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the three full original uncaptained pictures, retaining exact source captions separately.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    257,
+    258,
+    259
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-structure",
+      "before": "地衣的构造",
+      "after": "地衣的诞生",
+      "why": "Original caption on PDF258 visibly reads 诞生; the crop excludes printed duplicate caption."
+    },
+    {
+      "target": "fig-structure",
+      "before": "assets/restored/植物_1/147-structure.png",
+      "after": "assets/restored/植物_1/147-structure-full.png",
+      "why": "Original complete figure PDF 258, normalized box (0.58, 0.116, 0.866, 0.269)."
+    },
+    {
+      "target": "fig-cladonia",
+      "before": "assets/restored/植物_1/147-cladonia.png",
+      "after": "assets/restored/植物_1/147-cladonia-full.png",
+      "why": "Original complete figure PDF 258, normalized box (0.142, 0.543, 0.281, 0.634)."
+    },
+    {
+      "target": "fig-foliose",
+      "before": "assets/restored/植物_1/147-foliose.png",
+      "after": "assets/restored/植物_1/147-foliose-full.png",
+      "why": "Original complete figure PDF 258, normalized box ((0.103, 0.658, 0.464, 0.875), (0.103, 0.658, 0.464, 0.841), (0.103, 0.841, 0.177, 0.875), (0.25, 0.841, 0.464, 0.875))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Original PDF 257 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Original PDF 258 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Original PDF 259 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
