@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-046-843baf4cb4",
+  "kind": "article_transcription",
+  "article_id": "数学_1:046",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "843baf4cb45cc9faff3aafb652f08199f1c9af7bacf58706ce15e72cf6cc25b0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:42:52.873857+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谈祥柏.\nbody: Compared complete original prose and all numbers.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the complete matchsticks and the C tag on the key.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    131,
+    132,
+    133
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-performers-and-matches",
+      "before": "assets/restored/数学_1/046-performers-and-matches.png",
+      "after": "assets/restored/数学_1/046-performers-and-matches-full.png",
+      "why": "Original complete figure PDF 132, normalized box (0.064, 0.127, 0.295, 0.619)."
+    },
+    {
+      "target": "fig-three-objects",
+      "before": "assets/restored/数学_1/046-three-objects.png",
+      "after": "assets/restored/数学_1/046-three-objects-full.png",
+      "why": "Original complete figure PDF 132, normalized box (0.602, 0.627, 0.786, 0.903)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Original PDF 131 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Original PDF 132 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Original PDF 133 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

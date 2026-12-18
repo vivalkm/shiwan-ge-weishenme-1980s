@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-115-c35b70ecb2",
+  "kind": "article_transcription",
+  "article_id": "气象_1:115",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "c35b70ecb2b465ddd3c5922156ac1e0211ccb62ed01845f8e9bc5770e2afa5ce",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:18.705239+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 束家欣.\nbody: Verified literal historical instrument description and page seam.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored underside of the original indoor instrument artwork.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-indoor-barometer-reading",
+      "before": "assets/restored/气象_1/115-indoor-barometer-reading.png",
+      "after": "assets/restored/气象_1/115-indoor-barometer-reading-full.png",
+      "why": "Original complete figure PDF 234, normalized box (0.572, 0.148, 0.888, 0.419)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Original PDF 233 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-118-20abc9ae1e",
+  "kind": "article_transcription",
+  "article_id": "气象_1:118",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "20abc9ae1e6cb93e5077844cf6da696f5a1cd7115d62b068e223b4710d1c4836",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:28.839119+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 戴期.\nbody: Full safe text, titles, quantities and signature checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete original foreground and removed top prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-winds-at-height-and-weather-systems",
+      "before": "assets/restored/气象_1/118-winds-at-height-and-weather-systems.png",
+      "after": "assets/restored/气象_1/118-winds-at-height-and-weather-systems-full.png",
+      "why": "Original complete figure PDF 238, normalized box (0.472, 0.557, 0.869, 0.837)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Original PDF 238 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Original PDF 239 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

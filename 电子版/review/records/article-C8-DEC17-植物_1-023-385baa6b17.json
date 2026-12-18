@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-023-385baa6b17",
+  "kind": "article_transcription",
+  "article_id": "植物_1:023",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "385baa6b17337e06e57a3a2517934e258fc2b1f99a0bb375ff1df239654614e6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:42:58.973029+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪劲武.\nbody: Full original comparison with two printed glosses restored.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both complete original drawings and embedded 杨/柳 labels checked.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    60,
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "叫做柔荑花序",
+      "after": "叫做柔荑〔tí〕花序",
+      "why": "PDF61 gives the original pronunciation of 荑."
+    },
+    {
+      "target": "p006",
+      "before": "河柳、杞柳等",
+      "after": "河柳、杞〔qǐ〕柳等",
+      "why": "PDF62 gives the original pronunciation of 杞."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Original PDF 60 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Original PDF 61 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Original PDF 62 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

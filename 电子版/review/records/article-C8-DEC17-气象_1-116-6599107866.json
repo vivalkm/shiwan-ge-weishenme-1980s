@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-116-6599107866",
+  "kind": "article_transcription",
+  "article_id": "气象_1:116",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6599107866b18e904b0675ce01cf47c6e71afd1c5f753f065bcc65773cc2a3e7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:22.006371+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 李叔廷.\nbody: Full prose, quantities and original shared-page seam matched.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored rain gauge base and true lower arrows/虹吸管; removed prose bleed.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rain-gauge-exterior",
+      "before": "assets/restored/气象_1/116-rain-gauge-exterior.png",
+      "after": "assets/restored/气象_1/116-rain-gauge-exterior-full.png",
+      "why": "Original complete figure PDF 235, normalized box (0.14, 0.151, 0.352, 0.398)."
+    },
+    {
+      "target": "fig-siphon-recording-rain-gauge",
+      "before": "assets/restored/气象_1/116-siphon-recording-rain-gauge.png",
+      "after": "assets/restored/气象_1/116-siphon-recording-rain-gauge-full.png",
+      "why": "Original complete figure PDF 235, normalized box (0.531, 0.529, 0.842, 0.817)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Original PDF 235 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -3,6 +3,7 @@
 import argparse
 import csv
 import hashlib
+import json
 import re
 import shutil
 from xml.etree import ElementTree
@@ -137,8 +138,15 @@ def build(out, illustrated=False):
     excluded = article_ids - verified
     if (len(volumes), len(article_ids), len(historical_exceptions)) != (14, 1902, 285):
         raise ValueError('The source no longer matches the C7 catalog baseline')
-    if not historical_exceptions <= article_ids or not excluded <= historical_exceptions:
-        raise ValueError('Unexpected regression in the effective verified article set')
+    active_editorial_holds = set()
+    for finding_path in (APP / 'review/findings').glob('*.json'):
+        finding = json.loads(finding_path.read_text(encoding='utf-8-sig'))
+        if finding['status'] == 'open' and finding['kind'] == 'editorial_hold':
+            active_editorial_holds.update(finding['related_article_ids'])
+    if (not historical_exceptions <= article_ids
+            or not excluded <= historical_exceptions | active_editorial_holds
+            or not active_editorial_holds <= excluded):
+        raise ValueError('Unexpected change in effective verified status or editorial exclusions')
 
     pages, expected, assets = {}, {}, {}
     context = outputs["illus.js"][1]

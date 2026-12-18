@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-062-a0f268b072",
+  "kind": "article_transcription",
+  "article_id": "植物_2:062",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a0f268b07297f3b26d92a744da5907e795c4b73879e41af729ab708376cda13c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:08.818155+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 湜介.\nbody: Full prose, closing byline and independent opening title confirmed from PDF135.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored both original sunflower drawings to include complete roots, excluding adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    135,
+    136
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sunflower-before-old-leaf-removal",
+      "before": "assets/restored/植物_2/062-sunflower-before-old-leaf-removal.png",
+      "after": "assets/restored/植物_2/062-sunflower-before-old-leaf-removal-full.png",
+      "why": "Original complete figure PDF 135, normalized box (0.6052899287894201, 0.24539473684210528, 0.7934893184130214, 0.6013157894736842)."
+    },
+    {
+      "target": "fig-sunflower-after-old-leaf-removal",
+      "before": "assets/restored/植物_2/062-sunflower-after-old-leaf-removal.png",
+      "after": "assets/restored/植物_2/062-sunflower-after-old-leaf-removal-full.png",
+      "why": "Original complete figure PDF 135, normalized box (0.0671414038657172, 0.46907894736842104, 0.25635808748728384, 0.8243421052631579)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Original PDF 135 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Original PDF 136 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

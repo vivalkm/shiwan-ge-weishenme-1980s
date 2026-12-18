@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-063-ea924fd8cf",
+  "kind": "article_transcription",
+  "article_id": "植物_2:063",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ea924fd8cf78a82dcdcc3d02103ffdf52340d80ccf546ba5ed8aff7d891d9fe4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:12.123453+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Compared exact supplied prose to both original pages.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored whole pollination drawing including lower tips; no prose included.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    137,
+    138
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hand-pollinating-sunflowers",
+      "before": "assets/restored/植物_2/063-hand-pollinating-sunflowers.png",
+      "after": "assets/restored/植物_2/063-hand-pollinating-sunflowers-full.png",
+      "why": "Original complete figure PDF 138, normalized box (0.5849440488301119, 0.11381578947368422, 0.9359104781281791, 0.34539473684210525)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original PDF 137 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original PDF 138 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

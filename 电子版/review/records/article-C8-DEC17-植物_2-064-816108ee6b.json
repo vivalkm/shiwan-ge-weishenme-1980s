@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-064-816108ee6b",
+  "kind": "article_transcription",
+  "article_id": "植物_2:064",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "816108ee6ba0e8a157de4f0b66726d6c907f5626c8c2e95bb7f861be98cbd81d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:15.347986+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 吴国芳.\nbody: Full original text checked; no practical safety guidance reconstructed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete fruit image, excluding top body text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-lacquer-tree-branch",
+      "before": "assets/restored/植物_2/064-lacquer-tree-branch.png",
+      "after": "assets/restored/植物_2/064-lacquer-tree-branch-full.png",
+      "why": "Original complete figure PDF 139, normalized box (0.04374364191251272, 0.5881578947368421, 0.3123092573753815, 0.825)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original PDF 138 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF 139 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

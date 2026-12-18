@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-025-04d190bb16",
+  "kind": "article_transcription",
+  "article_id": "植物_1:025",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "04d190bb161bdbd925e811afd786b48ddd4ab80afcdd99bdc24bbe1e273228b9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:05.553755+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈定慧.\nbody: Compared all paragraphs and restored a printed pronunciation gloss.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both exact original panels and their embedded labels verified.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    64,
+    65,
+    66
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "这些杯状体合成聚伞花序",
+      "after": "这些杯状体合成聚伞〔sǎn〕花序",
+      "why": "PDF66 prints the pronunciation sǎn."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Original PDF 65 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Original PDF 66 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

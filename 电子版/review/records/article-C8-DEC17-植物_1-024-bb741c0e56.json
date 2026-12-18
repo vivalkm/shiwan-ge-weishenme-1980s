@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-024-bb741c0e56",
+  "kind": "article_transcription",
+  "article_id": "植物_1:024",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "bb741c0e56bbe2b08234afa171695539f35aaeae0aa96828e4e04f6a5a2ed843",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:43:02.347570+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陆时万.\nbody: Compared complete body and original byline.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Masked neighboring body text from the complete ivy sprig. House drawing remains intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    62,
+    63,
+    64
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-ivy-leaves-and-roots",
+      "before": "assets/restored/植物_1/024-ivy-leaves-and-roots.png",
+      "after": "assets/restored/植物_1/024-ivy-leaves-and-roots-full.png",
+      "why": "Original complete figure PDF 63, normalized box ((0.1, 0.387, 0.425, 0.873), (0.1, 0.387, 0.425, 0.56), (0.1, 0.56, 0.38, 0.7), (0.1, 0.7, 0.326, 0.873))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Original PDF 62 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Original PDF 63 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -9,8 +9,8 @@ and chunk tracking. C1-C4 are complete: sources/publishing are migrated, all 3,8
 PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
-totals are 1,902 sources, 1,620 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,889 pages covered by known verified articles and 2,844
+totals are 1,902 sources, 1,619 verified articles, 3,371 directly confirmed folios,
+3 inferred locations, 2,888 pages covered by known verified articles and 2,843
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r6`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r7`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -77,9 +77,26 @@ Plant I 022 (its complete original remains under 021). Plant II 072
 remains on editorial hold and was not reopened. The verified article
 total remains 1,620; the other 282 entries are excluded from the local reader.
 
-Next audit: Math I 046–048, Earth Science I 023–025, Plant I 023–025,
-Plant II 063–066, and Meteorology I 115–118. Screen titles and the
-findings queue before rendering; keep existing editorial holds intact.
+The next continuous pass compared Math I 046–055, Earth Science I 023–028,
+Plant I 023–025, Plant II 062–064 and the safe material in 065, and
+Meteorology I 115–118. Applied exact changes to Math I 046, Earth Science
+I 023, Plant I 023–025, Plant II 062–064, and Meteorology I 115–118.
+Restored 12 complete illustrations and three printed pronunciation glosses.
+Plant II 065 now has editorial hold F175 on unsafe historical first-aid
+advice. Its archived source is unchanged and it is excluded from the
+verified reader; older local snapshots have not been refreshed. Plant II
+061/066 and Meteorology I 119 were not reopened. The verified set is now
+1,619, with 283 excluded; 065 is the sole newly flagged needs-review item.
+
+The native Windows tool's default runner hit a desktop resource limit;
+a scoped single-writer recovery succeeded. Review workers are resuming
+back-to-back wherever access permits. The existing recovery check is
+only a fallback for interrupted work; it does not gate individual waves.
+
+Next in progress: Math I 056–058, Earth Science I 029–030, Plant I 026–028,
+and Meteorology I 120–122. Next Plant II safe candidates are 055–058; check
+the editorial queue before opening them. Skip held procedures rather than
+stopping the remaining independent work.
 
 ## Offline release preflight
 

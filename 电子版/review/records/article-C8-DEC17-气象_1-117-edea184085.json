@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-117-edea184085",
+  "kind": "article_transcription",
+  "article_id": "气象_1:117",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "edea184085e5925cdad6a8e3a1c4ddd67bab00055a31abd09c628e3a3bf0ece2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:44:04.968480+00:00",
+  "method": "Full scan check with final native illustration inspection and annotation.\ntitle_author: Independently compared the full original body, folios and captionless civilian meteorology illustration.\nbody: Independently compared the full original body, folios and captionless civilian meteorology illustration.\nformulas_tables: Independently compared the full original body, folios and captionless civilian meteorology illustration.\nfigures_captions: Independently compared the full original body, folios and captionless civilian meteorology illustration.\nomissions_duplicates: Independently compared the full original body, folios and captionless civilian meteorology illustration.\narticle_boundaries: Independently compared the full original body, folios and captionless civilian meteorology illustration.",
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-weather-radar-and-echo-screen",
+      "before": "assets/restored/气象_1/117-weather-radar-and-echo-screen.png",
+      "after": "assets/restored/气象_1/117-weather-radar-and-echo-screen-full.png",
+      "why": "PDF237: enlarged original weather-radar illustration; masked prose, retained the full tower, dashed connection, screen and person. Native normalized box (0.143, 0.126, 0.823, 0.792), retained rectangles [(0.143, 0.126, 0.823, 0.29), (0.684, 0.28, 0.823, 0.63), (0.433, 0.622, 0.823, 0.791)]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "Original PDF 237 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

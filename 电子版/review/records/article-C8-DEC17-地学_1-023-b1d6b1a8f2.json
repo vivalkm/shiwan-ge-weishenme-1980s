@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-023-b1d6b1a8f2",
+  "kind": "article_transcription",
+  "article_id": "地学_1:023",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "b1d6b1a8f2f979ad74d7774beb01d82329e0aa3c59866be16e81fa1ec3812101",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:42:55.803993+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 刘兴诗.\nbody: Full exact prose comparison; only punctuation changed.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Original PDF64 figure complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    62,
+    63,
+    64
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005a",
+      "before": "检查了它的“身份证”，注意研究",
+      "after": "检查了它的“身份证”——注意研究",
+      "why": "PDF64 original prints a double em dash, not comma."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Original PDF 62 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Original PDF 63 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}

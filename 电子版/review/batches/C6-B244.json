@@ -30,23 +30,23 @@
   "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
   "created_at": "2026-12-18T00:26:13.037147+00:00",
   "findings": [
-    "F042"
+    "F042",
+    "F175"
   ],
   "unresolved": [
     "植物_2:066: Historical actionable preparation and use of a toxic plant pesticide is on editorial hold. Original archive unchanged."
   ],
   "completed": [
     "植物_2:149",
-    "植物_2:065",
     "植物_2:067",
     "植物_2:068"
   ],
   "remaining": [
-    "植物_2:066"
+    "植物_2:066",
+    "植物_2:065"
   ],
   "sealed_articles": {
     "植物_2:149": "article-C6-B244-植物_2-149-c31313a4ae",
-    "植物_2:065": "article-C6-B244-植物_2-065-85ffea8dfd",
     "植物_2:067": "article-C6-B244-植物_2-067-1cebc9ef7b",
     "植物_2:068": "article-C6-B244-植物_2-068-6b528d74cf"
   },
@@ -76,9 +76,9 @@
     "植物_2:068": "24059bb6b7af87f29ecb1e77afe2c6c6fcf1d1712101a3d8fea7e775bce6e6c6",
     "植物_2:066": "4591bd588f56089c3d213422103bf1f729bdd3247bd8bbd70a5104b1d3cadd72"
   },
-  "updated_at": "2026-12-18T00:26:25.492409+00:00",
+  "updated_at": "2026-12-18T02:42:05.466035+00:00",
   "finished_at": "2026-12-18T00:26:25.492417+00:00",
-  "next_action": "Continue C6-B245 at Plant II 069 on PDF 147.",
+  "next_action": "Keep 065 on editorial hold while continuing safe neighboring articles.",
   "changed_files": [
     "assets/restored/植物_2/065-pine-resin-and-turpentine-bottle.png",
     "assets/restored/植物_2/067-female-and-male-mulberry-plants.png",
@@ -112,5 +112,8 @@
     "source/articles/植物_2/149.json",
     "source/context/illus.json",
     "source/volumes/植物_2.json"
+  ],
+  "observations": [
+    "065 leaves the current verified reader due to new editorial hold F175. Original source and prior historical review record remain unchanged."
   ]
 }
