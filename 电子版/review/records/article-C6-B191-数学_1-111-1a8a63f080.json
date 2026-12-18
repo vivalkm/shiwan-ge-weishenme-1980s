@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B191-数学_1-111-1a8a63f080",
+  "kind": "article_transcription",
+  "article_id": "数学_1:111",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "1a8a63f080afaf6a9ba84744ba2e690dacbd6b70207ac9cec3ae780b10699f08",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:56:57.829385+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 287: heading after 110 credit, opening prose, dual-view track illustration; transition at 可是，. Printed 288: remainder, rolling wheel example, closing paragraphs and credit. PDF303 begins a distinct article.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    301,
+    302
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨荣祥",
+      "after": "谈祥柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "292",
+      "after": "288",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "如果让一个金属球沿着联接A与B两点的磨光金属斜槽滚下，希望它能在最短的时间落到底，这金属槽应该做成怎样的形状？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "这个问题初看起来一点也不难，好象这个金属槽应当做成直的，因为两点之间以直线为最短。可是，这个问题并不是要求最短的路线，而是要求最短的时间。要知道：球下落的时间不仅跟路线的长短有关系，跟球落下的速度也有关系。如果把金属槽的中部向下弯曲，从A点开始部分就比直槽更陡，因此，钢球沿这部分落下来所获得的速度一定比在同样长短的直槽部分所获得的速度来得大。可是也要注意到一点，倘若把槽的上半部做得太陡，那么，下面联接B的部分就会很平坦，因此，在前面部分球虽然跑得很快，可是，到了后面部分球就跑得很慢，到达B点所用的时间也不一定最短。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "到底应当把槽做成什么样的形状呢？意大利物理学家和天文学家伽利略曾经考虑过这个问题，他认为这个槽应当做成圆弧形。可是50年后，在1700年前后，瑞士数学家伯努利用精密计算证明不应当如此，这个槽应当弯曲成摆线的弧（如上页右图中最下面的一个槽）。从这个时候起摆线就获得了“最速降落线”的名称。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "摆线是怎样的曲线呢？当一个圆在定直线上滚动（而不是滑动）时，这圆周上一个定点所描出的图形，就是“摆线”（如下图），又叫做“旋轮线”。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "这个问题的解答方法，后来发展成为一个新的数学分支—变分学，因而在数学史上起过重大的作用。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "由于系统工程和运筹学的发展，变分学又恢复了青春的活力。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "用两种颜色能把直线划分的区域分隔开吗？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "什么叫做区域？直观地说，就是用曲线或者直线划分平面所成的各个部分。譬如在平面上画一个圆，把平面分成圆内和圆外两个部分，圆内和圆外就叫做不同的两个区域。在绘制地图时，如果需要把相互相邻的省（或区）着上不同的颜色，我们从绘制地图的经验得知，只要用4种不同的颜色就可以了。但是，在下面的特殊情况下，只需用？种颜色，就可以在相互相邻的区域里着上不同的颜色。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "问题是这样的：在平面上有“条直线，一共把平面分成若干区域，现在用黑白两种颜色，要使所有相邻区域能着上不同的颜色。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "如果给我们一个若干条直线所划分区域的具体图形用黑白两色按照上述要求进行着色，是不会发生任何困难的。但是，要我们说明当直线是“条时上述要求的着色一定可能的道理，恐怕就不容易说得清楚了。现在让我们一边作图，一边分析，问题就容易说明了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "先画上第一条直线4，平面被分为两个区域只需把一边涂上黑色，另一边再涂上白色就可以了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p012",
+      "before": "所以，当“=1时成立。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p013",
+      "before": "如果再画上直线，只要在！任何一侧，把所有的区域改变原来着色，就是把白的改黑，黑的改白就可以所以，当M=2时也成我们依上法画下去，并假定当n=时仍然成立。就在这个图上，再添上第A+1条直线“+1，然后把直线“a+1一側所有的区域改变原来的着色，即黑的改白，白的改黑；照这样改变着色以后，就能与直线‘+1的另一侧所有相邻的区域，具有不同的着色。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p014",
+      "before": "而且直线L+1的改变着色那一侧的区域，本来是黑白两色相间的，现在全部改变它们的颜色后，显然仍是黑白两色相间的。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p015",
+      "before": "所以，当n=尾+1时仍然成立。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p016",
+      "before": "因此可以说明，当“是任何自然数时，“条直线划分平面所成的区域，用黑白两色区别着色，是完全可能的。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p017",
+      "before": "什么是“四色问题”",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p018",
+      "before": "画一张着色地图，我们有这样一个习惯，总是把相邻不同区域涂上不同颜色来加以区别。譬如画一张浙江省的地图，它与上海市、江苏省、安徽省、江西省、福建省和东海都是相邻的。而这些省市和东海，又是相互交错毗邻。必须用不同的颜色才能把它们明显地分开。这里就产生了一个数学问题：画一张着色地图，要用几种不同的颜色呢？人们试验了各种情况，实践的经验告诉我们，至少必须用四种不同的颜色才够用。也只须用四种颜色就够用了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p019",
+      "before": "为什么必须用四种颜色又只须用四种颜色呢？从数学的观点来说，应该有一个逻辑的证明。这个问题，长期以来，许多数学家们进行探讨，曾经证明过有五种颜色就够用了。叫做“五色定理”。但要从五色缩减到四色，实践上虽然觉得是可行的，理论上却使许多数学家们被困扰着。所以，这个“四色问题”长期以来成为数学上许多未解决的著名问题之一。困难点是需要非常繁复的计算，似乎是人们所不能克服的困难。但随着计算工具不断发展，1976年终于在电子计算机帮助下，把这个问题解决了。这是1978年世界数学领域的一件大事。现在我们已把这个“四色问题”变成“四色定理”了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "如果让一个金属球沿着联接A与B两点的磨光的金属斜槽滚下，希望它能在最短的时间落到底，这金属槽应该做成怎样的形状？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "这个问题初看起来一点也不难，好象这个金属槽应当做成直的，因为两点之间以直线为最短。可是，这个问题并不是要求最短的路线，而是要求最短的时间。要知道：球下落的时间不仅跟路线的长短有关系，跟球落下的速度也有关系。如果把金属槽的中部向下弯曲，从A点开始的部分就比直槽更陡，因此，钢球沿这部分落下来所获得的速度，一定比在同样长短的直槽部分所获得的速度来得大。可是，也要注意到一点，倘若把槽的上半部做得太陡，那么，下面联接B的部分就会很平坦，因此，在前面部分球虽然跑得很快，可是，到了后面部分球就跑得很慢，到达B点所用的时间也不一定最短。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "到底应当把槽做成什么样的形状呢？意大利物理学家和天文学家伽利略曾经考虑过这个问题，他认为这个槽应当做成圆弧形。可是50年后，在1700年前后，瑞士数学家伯努利用精密的计算证明不应当如此，这个槽应当弯曲成摆线的弧（如上页右图中最下面的一个槽）。从这个时候起，摆线就获得了“最速降落线”的名称。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "摆线是怎样的曲线呢？当一个圆在定直线上滚动（而不是滑动）时，这圆周上一个定点所描出的图形，就是“摆线”（如下图），又叫做“旋轮线”。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "这个问题的解答方法，后来发展成为一个新的数学分支——变分学，因而在数学史上起过重大的作用。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "由于系统工程和运筹学的发展，变分学又恢复了青春的活力。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p287_0.jpg, assets/illus/数学_1/p288_0.jpg, assets/illus/数学_1/p290_0.jpg, assets/illus/数学_1/p290_1.jpg, assets/illus/数学_1/p291_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-three-descent-tracks",
+      "before": "",
+      "after": "assets/restored/数学_1/111-three-descent-tracks.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-cycloid-rolling-wheel",
+      "before": "",
+      "after": "assets/restored/数学_1/111-cycloid-rolling-wheel.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 301,
+      "view": "full_page",
+      "note": "Full PDF page 301, printed 287, including the part of article 111 and its figures."
+    },
+    {
+      "pdf_page": 302,
+      "view": "full_page",
+      "note": "Full PDF page 302, printed 288, including the part of article 111 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -4,37 +4,86 @@
   "volume_id": "数学_1",
   "legacy_n": 92,
   "title": "不用直角尺怎样巧妙地画直角？",
-  "author": "赵宪初",
+  "author": "傅数",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "如果有一块长方形木板，它的两条对边是整齐且平行，但另外两条对边参差不齐，需要用锯子锯整齐，而你手边没有直角尺，你能正确地画出一个直角吗？我们拿出一把有刻度的直尺，先在AB边上量出相距30厘米的两个点E和F，然后分别以E点和F点为圆心，以50厘米和40厘米为半径划圆弧，两弧交于G点，连接FG，则LEFG=90°。沿FG锯下，就把BC边锯整齐了。用同样方法，也可以把AD边锯整齐。",
-      "pdf_pages": null
+      "text": "如果有一块长方形的木板，它的两条对边是整齐且平行的，但另外两条对边参差不齐，需要用锯子锯整齐，而你手边没有直角尺，你能正确地画出一个直角吗？我们拿出一把有刻度的直尺，先在AB边上量出相距30厘米的两个点E和F，然后分别以E点和F点为圆心，以50厘米和40厘米为半径划圆弧，两弧交于G点，连接FG，则∠EFG＝90°。沿FG锯下，就把BC边锯整齐了。用同样方法，也可以把AD边锯整齐。",
+      "pdf_pages": [
+        255,
+        256
+      ]
+    },
+    {
+      "id": "fig-board-right-angle-345",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        255
+      ],
+      "asset": "assets/restored/数学_1/092-board-right-angle-345.png",
+      "asset_sha256": "0faccbae178e926cbf61c7bb1e5fac5d9c8c9abb874610e28a92293a3922d872"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "为什么说LEFG是直角呢？因为这时AEFG的三边之比E：FG:EG为3:4：5，恰与勾三股四弦五直角三角形相似。因此，它也是一个直角三角形，长边EG对角LEFG就是直角。",
-      "pdf_pages": null
+      "text": "为什么说∠EFG是直角呢？因为这时△EFG的三边之比EF∶FG∶EG为3∶4∶5，恰与勾三股四弦五的直角三角形相似。因此，它也是一个直角三角形，长边EG的对角∠EFG就是直角。",
+      "pdf_pages": [
+        256
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "假若连有刻度的直尺也没有，你要画出直角，又该怎么办呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        256
+      ]
+    },
+    {
+      "id": "fig-board-right-angle-rod",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        256
+      ],
+      "asset": "assets/restored/数学_1/092-board-right-angle-rod.png",
+      "asset_sha256": "dd4d46a37b2e2ee96ff20a36d9f46e8e36b23733329cde86293eb8603a62084f"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "我们可以找一根比较直的木杆，用粉笔在木杆上画了两个点M和N。然后把木杆斜放在木板上，使M点靠着木板的边，用粉笔在M和N的位置记下两个点P和Q。再把木杆换一个方向，使N点不动M点靠着木板边，在M点位置记下R点。再把RO延长，在延长线上截取QS=MN连接PS，则LRPS=90°。用这个简捷的方法就可以作出直角，把木板的两条对边锯齐。",
-      "pdf_pages": null
+      "text": "我们可以找一根比较直的木杆，用粉笔在木杆上画了两个点M和N。然后把木杆斜放在木板上，使M点靠着木板的边，用粉笔在M和N的位置记下两个点P和Q。再把木杆换一个方向，使N点不动，M点靠着木板的边，在M点的位置记下R点。再把RQ延长，在延长线上截取QS＝MN，连接PS，则∠RPS＝90°。用这个简捷的方法就可以作出直角，把木板的两条对边锯齐。",
+      "pdf_pages": [
+        256
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "为了证明LRPS是直角我们连结PQ。由于RO=PO=QS，所以AROP与ASQP都是等腰三角形。因此由于LRPS、LPRS、LRSP为ARPS的三个内角它们的和为180°，所以LRPS=90°",
-      "pdf_pages": null
+      "text": "为了证明∠RPS是直角，我们连结PQ。由于RQ＝PQ＝QS，所以△RQP与△SQP都是等腰三角形。因此",
+      "pdf_pages": [
+        256,
+        257
+      ]
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "text": "∠RPS＝∠RPQ＋∠QPS\n　　＝∠PRQ＋∠QSP。",
+      "pdf_pages": [
+        257
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "由于∠RPS、∠PRS、∠RSP为△RPS的三个内角，它们的和为180°，所以∠RPS＝90°。",
+      "pdf_pages": [
+        257
+      ]
     }
   ],
   "source": {
@@ -72,8 +121,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B186-数学_1-092-8f7b55f691"
+    ]
   },
   "publication": {
     "cids": [],

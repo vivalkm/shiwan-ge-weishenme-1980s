@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B167-数学_1-020-b7e6803d2f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:020",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "b7e6803d2f63dad2e57a9bba94266b0cb67832989e6663e9e5a2b74e31bddd80",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:27:34.787510+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    61,
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "赵宪初",
+      "after": "顾忠德",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "现在有五本书要放到四个抽屉里去，放法是很多的，有的抽屉可以不放，有的可以放一本，有的可以放二本、三本四本甚至放五本。但是，随便怎样放法，至少总可以找到一个抽屉里至少放上二本书。",
+      "after": "现在有五本书要放到四个抽屉里去，放法是很多的，有的抽屉可以不放，有的可以放一本，有的可以放二本、三本、四本甚至放五本。但是，随便怎样放法，至少总可以找到一个抽屉里至少放上二本书。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p002",
+      "before": "如果每一个抽屉代表一个集合，每一本书就代表一个元素。假使有“+1或比n+1多的元素要放到n个集合里去，那也没有疑问，其中必定至少有一个集合里至少放进二个元素。这就是“抽屉原则”的抽象涵义。",
+      "after": "如果每一个抽屉代表一个集合，每一本书就代表一个元素。假使有n+1或比n+1多的元素要放到n个集合里去，那也没有疑问，其中必定至少有一个集合里至少放进二个元素。这就是“抽屉原则”的抽象涵义。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "一般的情况，书本的数目并不一定比抽屉数目多1，可以更多一些，例如多6本、7本放到四个抽屉里。如果更多呢？例如21本书放到4个抽屉里，道理也是一样，也就是无论怎样放法，至少可以找到一个抽屉里至少有6本书。这样的情况，即把（mxn+1）或比（mxn+1）多元素放到n个集合里的话，无论怎样放法，其中必定至少有一个集合里至少放进m+1个元素。",
+      "after": "一般的情况，书本的数目并不一定比抽屉数目多1，可以更多一些，例如多6本、7本放到四个抽屉里。如果更多呢？例如21本书放到4个抽屉里，道理也是一样，也就是无论怎样放法，至少可以找到一个抽屉里至少有6本书。这样的情况，即把（m×n+1）或比（m×n+1）多的元素放到n个集合里的话，无论怎样放法，其中必定至少有一个集合里至少放进m+1个元素。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "我们来试试看，假使在一个平面上有任意六个点，无三点共线，每二点用红色或蓝色线段连起来，都连好以后能不能找到一个由这些线段构成的三角形，它们三条边是同一颜色的？",
+      "after": "我们来试试看，假使在一个平面上有任意六个点，无三点共线，每二点用红色或蓝色线段连起来，都连好以后，能不能找到一个由这些线段构成的三角形，它们三条边是同一颜色的？",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "我们来试试看，假使在一个平面上有任意六个点，无三点共线，每二点用红色或蓝色线段连起来，都连好以后，能不能找到一个由这些线段构成的三角形，它们三条边是同一颜色的？",
+      "after": "我们来试试看，假使在一个平面上有任意六个点，无三点共线，每二点用红色或蓝色线段连起来，都连好以后，能不能找到一个由这些线段构成的三角形，它们的三条边是同一颜色的？",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p006",
+      "before": "我们可以随便选择其中任何一点，可以看到这一点到其他五个点之间连接了5条线段，这5条线段中，至少有三条是同一种颜色，假定是红色（即图中实线）。现在我们单独来看这三条红色的线段吧，这三条线段的另一端不是也有不同颜色的线段连接起来构成三角形的吗？假使其中有一条是红色的，那么，这条红色的线段和其他原来连接的两条红色线段就组成了一个我们所要找的三角形。假使这三条都是蓝色的呢，那么，这三条蓝色线段本身组成的也是我们所要找的三角形。所以，无论你怎样着色在这任意六个点之间所有的线段中至少能找到同一种颜色的一个三角形。",
+      "after": "我们可以随便选择其中任何一点，可以看到这一点到其他五个点之间连接了5条线段，这5条线段中，至少有三条是同一种颜色，假定是红色（即图中实线）。现在我们单独来看这三条红色的线段吧，这三条线段的另一端不是也有不同颜色的线段连接起来构成三角形的吗？假使其中有一条是红色的，那么，这条红色的线段和其他原来连接的两条红色线段就组成了一个我们所要找的三角形。假使这三条都是蓝色的呢，那么，这三条蓝色线段本身组成的也是我们所要找的三角形。所以，无论你怎样着色，在这任意六个点之间所有的线段中至少能找到同一种颜色的一个三角形。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "fig-two-color-triangles",
+      "before": "",
+      "after": "assets/restored/数学_1/020-two-color-triangles.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Full PDF page 61, printed 47, including the part of article 020 and its figures."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Full PDF page 62, printed 48, including the part of article 020 and its figures."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Full PDF page 63, printed 49, including the part of article 020 and its figures."
+    }
+  ],
+  "images": []
+}

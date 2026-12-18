@@ -4,43 +4,193 @@
   "volume_id": "数学_1",
   "legacy_n": 31,
   "title": "什么叫做贾宪三角形？",
-  "author": "",
+  "author": "赵宪初",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "让我们先看看下面这个表这个表就叫做贾宪三角形。这个表有什么用呢？它表示二项式a+b乘方，所得结果各项依次排列的系数。",
-      "pdf_pages": null
+      "text": "让我们先看看下面这个表：",
+      "pdf_pages": [
+        81
+      ]
+    },
+    {
+      "id": "table001",
+      "kind": "table",
+      "text": "              1\n            1   1\n          1   2   1\n        1   3   3   1\n      1   4   6   4   1\n    1   5  10  10   5   1\n  1   6  15  20  15   6   1\n1   7  21  35  35  21   7   1\n………………………………",
+      "pdf_pages": [
+        81
+      ],
+      "format": "plain"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "譬如它的两项的系数是1和1；它的三项的系数依次是1、2、1；",
-      "pdf_pages": null
+      "text": "这个表就叫做贾宪三角形。",
+      "pdf_pages": [
+        81
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "它的四项系数依次是1、3、3、1等。这样，根据这个表，我们就可以知道如果我们要求（a+6）”的结果，只要把这个三角形再写下去两行，就可以得出各项依次的系数，因而可以写出（a+6）°的结果来。",
-      "pdf_pages": null
+      "text": "这个表有什么用呢？",
+      "pdf_pages": [
+        81
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "至于第一行的1，是为了使三角形从一个数开始，所以写上的。但也有它的意义，那就是我们知道，代数里对指数0是有定义的，那就是只要这一三角形是怎样排列出来的呢？仔细一看，就清楚了，它每下一行的数比上一行多1个，两边都是1，中间各数都写在上一行两数的中间，且等于它们的和。例如第五行的4，就是第四行的3与1之和，6就是3与3之和。等等。",
-      "pdf_pages": null
+      "text": "它表示二项式 a＋b 乘方，所得结果的各项依次排列的系数。",
+      "pdf_pages": [
+        81
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "显然，它的各项的系数，就是前一行相应的前后两个项的系数的和。",
-      "pdf_pages": null
+      "text": "譬如",
+      "pdf_pages": [
+        81
+      ]
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "text": "(a＋b)¹＝a＋b，",
+      "pdf_pages": [
+        81
+      ],
+      "format": "plain"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "这一法则，我国宋代数学家杨辉在1261年著作的《详解九章算法》十二卷里就提出了。而杨辉在这本书中引用了贾宪著的《开方作法本源》（就是指数为正整数二项定理系数表）和“增乘开方法”。因此，这个表叫做贾宪三角形。在欧洲，这一三角形叫做帕斯卡三角形。帕斯卡是在1654年研究这一规律，比贾宪迟600年。",
-      "pdf_pages": null
+      "text": "它的两项的系数是1和1；",
+      "pdf_pages": [
+        81
+      ]
+    },
+    {
+      "id": "eq002",
+      "kind": "equation",
+      "text": "(a＋b)²＝a²＋2ab＋b²，",
+      "pdf_pages": [
+        81
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "它的三项的系数依次是1、2、1；",
+      "pdf_pages": [
+        81
+      ]
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "text": "(a＋b)³＝a³＋3a²b＋3ab²＋b³，",
+      "pdf_pages": [
+        81
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "它的四项的系数依次是1、3、3、1等。这样，根据这个表，我们就可以知道",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "eq004",
+      "kind": "equation",
+      "text": "(a＋b)⁷＝a⁷＋7a⁶b＋21a⁵b²＋35a⁴b³\n　　　　＋35a³b⁴＋21a²b⁵＋7ab⁶＋b⁷。",
+      "pdf_pages": [
+        82
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "如果我们要求 (a＋b)⁹ 的结果，只要把这个三角形再写下去两行，就可以得出各项依次的系数，因而可以写出 (a＋b)⁹ 的结果来。",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "至于第一行的1，是为了使三角形从一个数开始，所以写上的。但也有它的意义，那就是",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "eq005",
+      "kind": "equation",
+      "text": "(a＋b)⁰＝1。",
+      "pdf_pages": [
+        82
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "我们知道，代数里对指数0是有定义的，那就是只要 a＋b≠0，",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "eq006",
+      "kind": "equation",
+      "text": "(a＋b)⁰＝1。",
+      "pdf_pages": [
+        82
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "这一三角形是怎样排列出来的呢？仔细一看，就清楚了，它每下一行的数比上一行多1个，两边都是1，中间各数都写在上一行两数的中间，且等于它们的和。例如第五行的4，就是第四行的3与1之和，6就是3与3之和。等等。",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "显然，它的各项的系数，就是前一行相应的前后两个项的系数的和。",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "id": "fig-jia-xian-triangle-dialogue",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        83
+      ],
+      "asset": "assets/restored/数学_1/031-jia-xian-triangle-dialogue.png",
+      "asset_sha256": "163dffcd59ec92d4c830b9c02cef9a5927312e83d1ad68f34d784923489ca1cf"
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "text": "这一法则，我国宋代数学家杨辉在1261年著作的《详解九章算法》十二卷里就提出了。而杨辉在这本书中引用了贾宪著的《开方作法本源》（就是指数为正整数的二项定理的系数表）和“增乘开方法”。因此，这个表叫做贾宪三角形。在欧洲，这一三角形叫做帕斯卡三角形。帕斯卡是在1654年研究这一规律的，比贾宪迟600年。",
+      "pdf_pages": [
+        82,
+        83
+      ]
     }
   ],
   "source": {
@@ -78,8 +228,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B170-数学_1-031-1e3b46a2a0"
+    ]
   },
   "publication": {
     "cids": [

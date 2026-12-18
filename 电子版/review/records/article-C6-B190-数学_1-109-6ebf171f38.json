@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B190-数学_1-109-6ebf171f38",
+  "kind": "article_transcription",
+  "article_id": "数学_1:109",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "6ebf171f38aac45c0509aa4d124d050711a8bb0a3552256a6ab1627e3766e157",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:56:33.305643+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    293,
+    294,
+    295,
+    296,
+    297,
+    298
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么用矩阵能计算游览路线数目？",
+      "after": "为什么用矩阵能计算游览路线的数目？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "表二",
+      "after": "张莫宙",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "那么，旅行社同志是怎样计算的呢？",
+      "after": "那么，旅行社的同志是怎样计算的呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "先考虑最简单情况。我们把从一个城市到相邻另一个城市（单程）称做一级路。例如从上海到苏州有一条一级路，但从上海到南京没有一级路（因为中间要经过苏州或杭州）。如果我们把各城市之间的一级路数目用表格形式列出来，就是表一。表中第一行有四个数0,1,0,1，分别表示南京到苏州、杭州有一条一级路，到上海没有一级路。",
+      "after": "先考虑最简单的情况。我们把从一个城市到相邻的另一个城市（单程）称做一级路。例如从上海到苏州有一条一级路，但从上海到南京没有一级路（因为中间要经过苏州或杭州）。如果我们把各城市之间的一级路数目用表格形式列出来，就是表一。表中第一行有四个数0，1，0，1，分别表示南京到苏州、杭州有一条一级路，到上海没有一级路。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "tbl001",
+      "before": "",
+      "after": "　│　A（南京）　│　B（苏州）　│　C（上海）　│　D（杭州）\nA（南京）　│　0　│　1　│　0　│　1\nB（苏州）　│　1　│　0　│　1　│　1\nC（上海）　│　0　│　1　│　0　│　1\nD（杭州）　│　1　│　1　│　1　│　0\n（表一）",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "T₁ = (0 1 0 1; 1 0 1 1; 0 1 0 1; 1 1 1 0)",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "A（南京）0B（苏州）1C（上海）0D（杭州）1一级路比较单纯，一看就知道。把表一的各个数字排起来，成为四行四列方阵工。这种排成方形（或矩形）的数字阵称为矩阵，横的叫行，竖的称为列。",
+      "after": "一级路比较单纯，一看就知道。把表一的各个数字排起来，成为四行四列的方阵T₁。这种排成方形（或矩形）的数字阵称为矩阵，横的叫行，竖的称为列。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "现在考虑二级路。我们把连续走两段一级路称为二级路。例如从上海到南京有两条二级路：上海——苏州-—南京，上海——杭州——南京。上海到苏州有一条二级路：上海——杭州——苏州。特别是上海到上海也有两条二级路：上海—杭州——上海，上海——苏州—一上海。也就是说从一城市到相邻城市一来一回应算二级路。二级路总共有多少条？我们不妨再用观察法，把四城市之间的所有二级路都找出来，列成表二。",
+      "after": "现在考虑二级路。我们把连续走两段一级路的路称为二级路。例如从上海到南京有两条二级路：上海——苏州——南京，上海——杭州——南京。上海到苏州有一条二级路：上海——杭州——苏州。特别是上海到上海也有两条二级路：上海——杭州——上海，上海——苏州——上海。也就是说从一城市到相邻城市一来一回应算二级路。二级路总共有多少条？我们不妨再用观察法，把四城市之间的所有二级路都找出来，列成表二。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "tbl002",
+      "before": "",
+      "after": "　│　A　│　B　│　C　│　D\nA　│　2　│　1　│　2　│　1\nB　│　1　│　3　│　1　│　2\nC　│　2　│　1　│　2　│　1\nD　│　1　│　2　│　1　│　3\n（表二）",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "T₂ = (2 1 2 1; 1 3 1 2; 2 1 2 1; 1 2 1 3)",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "列表二就比列表一吃力了，弄不好还会漏算一条。如果城市数多，问题更复杂。假使我们要考虑三级路、四级路（即连续旅行三或四段一级路所成的路线），凭观察法会越来越困难。在数学上解决这个问题的办法，是引进矩阵的乘法。那时只要把一级路矩阵T」自乘，就得到Ta:TyT=T2=Tz。那么，究竟什么是矩阵相乘呢。为了简单起见，我们先讲两行两列的矩阵乘法。",
+      "after": "列表二就比列表一吃力了，弄不好还会漏算一条。如果城市数多，问题更复杂。假使我们要考虑三级路、四级路（即连续旅行三或四段一级路所成的路线），凭观察法会越来越困难。在数学上解决这个问题的办法，是引进矩阵的乘法。那时只要把一级路矩阵T₁自乘，就得到T₂：T₁·T₁=T₁²=T₂。那么，究竟什么是矩阵相乘呢。为了简单起见，我们先讲两行两列的矩阵乘法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "设有两个矩阵A和B我们把A.B定义为具体作法是：把A的第一行（Q11，Q.12）和B的第一列（6g6z1）中两个数先分别相乘再加起来，作为乘积矩阵C的Czt把A的第一行和B的第二列中两个数分别相乘再加起来作为Cr2，依次类推，得到Cz1和Cz，它们分别处于矩阵的四个角。下面是一个具体数字的例子。",
+      "after": "设有两个矩阵A和B：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "A = (a₁₁  a₁₂; a₂₁  a₂₂)　　B = (b₁₁  b₁₂; b₂₁  b₂₂)",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009a",
+      "before": "",
+      "after": "我们把A·B定义为：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "C = A·B = (a₁₁b₁₁+a₁₂b₂₁    a₁₁b₁₂+a₁₂b₂₂; a₂₁b₁₁+a₂₂b₂₁    a₂₁b₁₂+a₂₂b₂₂) = (C₁₁  C₁₂; C₂₁  C₂₂)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009b",
+      "before": "",
+      "after": "具体作法是：把A的第一行（a₁₁，a₁₂）和B的第一列（b₁₁，b₂₁）中两个数先分别相乘再加起来，作为乘积矩阵C的C₁₁，把A的第一行和B的第二列中两个数分别相乘再加起来作为C₁₂，依次类推，得到C₂₁和C₂₂，它们分别处于矩阵的四个角。下面是一个具体数字的例子。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq005",
+      "before": "",
+      "after": "设 A = (1  0; 2  3)， B = (0  1; 1  2)，则",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq006",
+      "before": "",
+      "after": "C = (1×0+0×1    1×1+0×2; 2×0+3×1    2×1+3×2) = (0  1; 3  8)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010",
+      "before": "设4=（2g），B=（12），则现在再回到四行四列的矩阵上来。位于矩阵第：行第j列处的元素记为Cuj。我们有如下的乘法定义和两行两列矩阵的乘法一样。其中，Ci=a16+az6z1+asbs1+016643G12=011612+018622+a13632+a16423…依次类推，反正总是A的第：行和B的第j列各数字分别相乘然后相加构成Cu。这样就把矩阵的乘法定义好了。现在我们把两个一级路矩阵相乘这是因为T的第一行和T」的第一列相乘是0x0+1x1+0x0+1x1=2，第一行乘第二列得0x1+1x0+0x1+1x1=1，⋯，第二行乘第二列是1x1+0x0+1x1+1x1=3，依此类推，得到的Ti•Ti恰巧是我们计算过的表二和Ize现在让我们来计算三级路矩阵它说明从南京到南京的三级路有两条：南京——杭州——苏州——南京，以及南京——苏州——杭州——南京。而上海到南京的三级路也有两条：（1）上海——杭州-—苏州——南京，（2）上海——苏州——杭州——南京。从上海到杭州则有五条：（1）上海——苏州——南京——杭州，（2）上海——杭州——苏州——杭州，（3）上海——杭州-—南京-—杭州，（4）上海——苏州——上海——杭州，（5）上海—杭州——上海—杭州。三级路线数目又比二级路线多得多了，但用矩阵乘法很快可以算出。",
+      "after": "现在再回到四行四列的矩阵上来。位于矩阵第i行第j列处的元素记为Cᵢⱼ。我们有如下的乘法定义：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq007",
+      "before": "",
+      "after": "A·B = (a₁₁ a₁₂ a₁₃ a₁₄; a₂₁ a₂₂ a₂₃ a₂₄; a₃₁ a₃₂ a₃₃ a₃₄; a₄₁ a₄₂ a₄₃ a₄₄) (b₁₁ b₁₂ b₁₃ b₁₄; b₂₁ b₂₂ b₂₃ b₂₄; b₃₁ b₃₂ b₃₃ b₃₄; b₄₁ b₄₂ b₄₃ b₄₄) = (C₁₁ C₁₂ C₁₃ C₁₄; C₂₁ C₂₂ C₂₃ C₂₄; C₃₁ C₃₂ C₃₃ C₃₄; C₄₁ C₄₂ C₄₃ C₄₄) = C，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010a",
+      "before": "",
+      "after": "和两行两列矩阵的乘法一样。其中，C₁₁=a₁₁b₁₁+a₁₂b₂₁+a₁₃b₃₁+a₁₄b₄₁，C₁₂=a₁₁b₁₂+a₁₂b₂₂+a₁₃b₃₂+a₁₄b₄₂，……依次类推，反正总是A的第i行和B的第j列各数字分别相乘然后相加构成Cᵢⱼ。这样就把矩阵的乘法定义好了。现在我们把两个一级路矩阵相乘：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq008",
+      "before": "",
+      "after": "T₂ = T₁·T₁ = (0 1 0 1; 1 0 1 1; 0 1 0 1; 1 1 1 0) (0 1 0 1; 1 0 1 1; 0 1 0 1; 1 1 1 0) = (2 1 2 1; 1 3 1 2; 2 1 2 1; 1 2 1 3)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010b",
+      "before": "",
+      "after": "这是因为T₁的第一行和T₁的第一列相乘是0×0+1×1+0×0+1×1=2，第一行乘第二列得0×1+1×0+0×1+1×1=1，……，第二行乘第二列是1×1+0×0+1×1+1×1=3，依此类推，得到的T₁·T₁恰巧是我们计算过的表二和T₂。现在让我们来计算三级路矩阵",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq009",
+      "before": "",
+      "after": "T₃ = T₁·T₁·T₁ = T₁·T₂ = (0 1 0 1; 1 0 1 1; 0 1 0 1; 1 1 1 0) (2 1 2 1; 1 3 1 2; 2 1 2 1; 1 2 1 3) = (2 5 2 5; 5 4 5 5; 2 5 2 5; 5 5 5 4)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010c",
+      "before": "",
+      "after": "它说明从南京到南京的三级路有两条：南京——杭州——苏州——南京，以及南京——苏州——杭州——南京。而上海到南京的三级路也有两条：（1）上海——杭州——苏州——南京，（2）上海——苏州——杭州——南京。从上海到杭州则有五条：（1）上海——苏州——南京——杭州，（2）上海——杭州——苏州——杭州，（3）上海——杭州——南京——杭州，（4）上海——苏州——上海——杭州，（5）上海——杭州——上海——杭州。三级路线数目又比二级路线多得多了，但用矩阵乘法很快可以算出。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "细心的读者可能注意到我们的路线矩阵从左上角到右下角的对角线都是对称即Cj=Cji。这是因为后从上海到南京和从南京到上海的路线数目一样的缘故。可是，路线的情况可以各种各样，如何求前页下面两个交通图的路线矩阵？你不妨试试看。",
+      "after": "细心的读者可能注意到，我们的路线矩阵从左上角到右下角的对角线都是对称的：即Cᵢⱼ=Cⱼᵢ。这是因为从上海到南京和从南京到上海的路线数目一样的缘故。可是，路线的情况可以各种各样，如何求前页下面两个交通图的路线矩阵？你不妨试试看。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "A（南京）B（苏州）C（上海）D（杭州）",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "fig-intercity-route-map",
+      "before": "",
+      "after": "assets/restored/数学_1/109-intercity-route-map.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-graph-exercises",
+      "before": "",
+      "after": "assets/restored/数学_1/109-graph-exercises.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 293,
+      "view": "full_page",
+      "note": "Full PDF page 293, printed 279, including the part of article 109 and its figures."
+    },
+    {
+      "pdf_page": 294,
+      "view": "full_page",
+      "note": "Full PDF page 294, printed 280, including the part of article 109 and its figures."
+    },
+    {
+      "pdf_page": 295,
+      "view": "full_page",
+      "note": "Full PDF page 295, printed 281, including the part of article 109 and its figures."
+    },
+    {
+      "pdf_page": 296,
+      "view": "full_page",
+      "note": "Full PDF page 296, printed 282, including the part of article 109 and its figures."
+    },
+    {
+      "pdf_page": 297,
+      "view": "full_page",
+      "note": "Full PDF page 297, printed 283, including the part of article 109 and its figures."
+    },
+    {
+      "pdf_page": 298,
+      "view": "full_page",
+      "note": "Full PDF page 298, printed 284, including the part of article 109 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B191-数学_1-113-92224a9a08",
+  "kind": "article_transcription",
+  "article_id": "数学_1:113",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "92224a9a08ca08f8fb974c0072f89f41d2d7743c4508fed06514249a79dff3b3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:01.958246+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 298: starts below previous byline, opening narrative and introductory art. Printed 299: illustrated crossing procedure, river flowchart and computer explanation seam. Printed 300: flowchart examples for concrete and number-sequence exercise. Printed 301: exercise and 顾忠德 credit before article 114.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    312,
+    313,
+    314,
+    315
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "顾忠德",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "暴风雨过去了，一支巡回医疗队来到河边，那知木桥已被洪水冲断，怎么办呢？正在焦急的时候，忽然看见一条小船向这边驶来。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "“啊，太好啦！村里两个少先队员来接我们啦！”大家高兴极了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "可是，这条船实在太小，它只能承载两个孩子或者一个大人。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "“怎样才能全部渡到对岸去呢？”大家都在沉思着。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "聪明机智的少先队员，很快想出了渡河方案，巧妙地把大家全都渡到对岸。是怎样一个方案呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "首先，两个少先队员把船划到对岸。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "接着，他们之中一个留在对岸，另一个划回来。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "这个少先队员上岸，一个医疗队员划过去。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "医疗队员上岸，留在对岸的少先队员划回来。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "这时，一个医疗队员已到对岸，而两个少先队员却都回到这边来。整个过程这样重复下去，直到每一个医疗队员全都渡过河去为止。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "这里渡河的程序是何等重要，先怎样，后怎样，再怎样必须按一定的次序。为了清楚明白地表示渡河程序，我们把它画成一种带有箭头的框图。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p012",
+      "before": "这种框图也叫流向图，在用电子计算机解题时很有用。电子计算机自己不会思考，需要人们去指挥它。用电子计算机解某个实际问题，先要把实际问题归纳为数学问题，再选用适当的计算方法，然后画出流向图，表示先算什么，后算什么，再算什么。根据流向图，就可以用电子计算机能懂得的特别语言——算法语言，编写计算程序，在纸带上打孔，输入计算机。这样，电子计算机就会按照你的命令进行运算，并把计算结果打印在纸上。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p013",
+      "before": "流向图的本身是十分复杂的。左面是一个生产上最简单的流向图-—搅拌混凝土的流向图。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p014",
+      "before": "在渡河的流向图里有一个尖角的框格，在搅拌混凝土的流向图里有三个尖角框格，它们都是问句，有两个“分支”从那里出来，一个“是”，一个“否”。这是因为计算机建立在“是”或“否”的系统上，回答“也许”是不允许的。按照回答的“是”或“否”，沿着各自的“回答”继续做下去直到整个过程终止。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p015",
+      "before": "想一想：如果按一张象前面那样的流向图计算，将得到怎样的数集？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "暴风雨过去了，一支巡回医疗队来到河边，那知木桥已被洪水冲断，怎么办呢？正在焦急的时候，忽然看见一条小船向这边驶来。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "“啊，太好啦！村里两个少先队员来接我们啦！”大家高兴极了。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "可是，这条船实在太小，它只能承载两个孩子或者一个大人。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "“怎样才能全部渡到对岸去呢？”大家都在沉思着。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "聪明机智的少先队员，很快想出了渡河方案，巧妙地把大家全都渡到对岸。是怎样一个方案呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "首先，两个少先队员把船划到对岸。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "接着，他们之中一个留在对岸，另一个划回来。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "这个少先队员上岸，一个医疗队员划过去。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "医疗队员上岸，留在对岸的少先队员划回来。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "这时，一个医疗队员已到对岸，而两个少先队员却都回到这边来。整个过程这样重复下去，直到每一个医疗队员全都渡过河去为止。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "这里渡河的程序是何等重要，先怎样，后怎样，再怎样，必须按一定的次序。为了清楚明白地表示渡河程序，我们把它画成一种带有箭头的框图。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "这种框图也叫流向图，在用电子计算机解题时很有用。电子计算机自己不会思考，需要人们去指挥它。用电子计算机解某个实际问题，先要把实际问题归纳为数学问题，再选用适当的计算方法，然后画出流向图，表示先算什么，后算什么，再算什么。根据流向图，就可以用电子计算机能懂得的特别语言——算法语言，编写计算程序，在纸带上打孔，输入计算机。这样，电子计算机就会按照你的命令进行运算，并把计算结果打印在纸上。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "流向图的本身是十分复杂的。左面是一个生产上最简单的流向图——搅拌混凝土的流向图。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "在渡河的流向图里有一个尖角的框格，在搅拌混凝土的流向图里有三个尖角框格，它们都是问句，有两个“分支”从那里出来，一个“是”，一个“否”。这是因为计算机建立在“是”或“否”的系统上，回答“也许”是不允许的。按照回答的“是”或“否”，沿着各自的“回答”继续做下去，直到整个过程终止。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "想一想：如果按一张象前面那样的流向图计算，将得到怎样的数集？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p298_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-boat-river-party",
+      "before": "",
+      "after": "assets/restored/数学_1/113-boat-river-party.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-boat-four-crossings",
+      "before": "",
+      "after": "assets/restored/数学_1/113-boat-four-crossings.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-boat-flowchart",
+      "before": "",
+      "after": "assets/restored/数学_1/113-boat-flowchart.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-concrete-flowchart",
+      "before": "",
+      "after": "assets/restored/数学_1/113-concrete-flowchart.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-number-sequence-flowchart",
+      "before": "",
+      "after": "assets/restored/数学_1/113-number-sequence-flowchart.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 312,
+      "view": "full_page",
+      "note": "Full PDF page 312, printed 298, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 313,
+      "view": "full_page",
+      "note": "Full PDF page 313, printed 299, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 314,
+      "view": "full_page",
+      "note": "Full PDF page 314, printed 300, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Full PDF page 315, printed 301, including the part of article 113 and its figures."
+    }
+  ],
+  "images": []
+}

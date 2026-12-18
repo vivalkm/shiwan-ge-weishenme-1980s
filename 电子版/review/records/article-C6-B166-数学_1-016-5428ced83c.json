@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B166-数学_1-016-5428ced83c",
+  "kind": "article_transcription",
+  "article_id": "数学_1:016",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5428ced83cc9ce17bac69c483ec352ead978dcf9f1aa4684465c8fc190bd8b82",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:27:17.171563+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 35; article(s) 015, 016. Printed 36; article(s) 016. Printed 37; article(s) 016. Printed 38; article(s) 016, 017.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    49,
+    50,
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "有理数要排队编号，比起整数来，要复杂得多。因为整数排队，可以按它们的绝对值大小来分别前后。而有理数呢，就不同了。譬如在相邻的两个自然数2与3之间，就有无限多个有理数。如果仍旧按它们的绝对值大小来排队是编不出号码的。",
+      "after": "有理数要排队编号，比起整数来，要复杂得多。因为整数排队，可以按它们的绝对值的大小来分别前后。而有理数呢，就不同了。譬如在相邻的两个自然数2与3之间，就有无限多个有理数。如果仍旧按它们的绝对值大小来排队，是编不出号码的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "先看一看下面这个表从上面这个表，可以看出，第一行是自然数，就是分母是1，分子是自然数由小到大的分数；第二行分母是2，分子是自然数由小到大的分数；第三行以下可以依次类推。行数是无限的。这样一个表，就可以包括所有的正有理数了。",
+      "after": "先看一看下面这个表：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-rational-number-grid",
+      "before": "",
+      "after": "     1      2      3      4      5      6      7  ……\n    1/2    2/2    3/2    4/2    5/2    6/2    7/2  ……\n    1/3    2/3    3/3    4/3    5/3    6/3    7/3  ……\n    1/4    2/4    3/4    4/4    5/4    6/4    7/4  ……\n    …………\n    …………",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006a",
+      "before": "",
+      "after": "从上面这个表，可以看出，第一行是自然数，就是分母是1，分子是自然数由小到大的分数；第二行分母是2，分子是自然数由小到大的分数；第三行以下可以依次类推。行数是无限的。这样一个表，就可以包括所有的正有理数了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "现在就可以把这个表上的所有的数排队编号了。排队编号的方法是按照下列的路线先从1起，向右到&，然后向左下斜行到多，再向下到号，再向有上斜行过号到3，又向右到4，又向左下斜行⋯这样，可以经过所有表上的有理数，一个也不会漏掉。但是，这里有些有理数是重复。如1和多，§.……，实际上都是1步，号，号等等也是重复的，实际上都是臺。所以，在这个排列的表中，要把出现重复的地方去掉。",
+      "after": "现在就可以把这个表上的所有的数排队编号了。排队编号的方法是按照下列的路线：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007a",
+      "before": "",
+      "after": "先从1起，向右到2，然后向左下斜行到1/2，再向下到1/3，再向右上斜行过2/2到3，又向右到4，又向左下斜行……",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007b",
+      "before": "",
+      "after": "这样，可以经过所有表上的有理数，一个也不会漏掉。但是，这里有些有理数是重复的。如1和2/2，3/3……，实际上都是1；1/2，2/4，3/6，……等等也是重复的，实际上都是1/2。所以，在这个排列的表中，要把出现重复的地方去掉。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "这样得到是：1,2，号，字，3，4，臺，号卖号，5…这里，言和3之间的多去掉了。言和5之间附乡学，告都去掉了。",
+      "after": "这样得到的是：1，2，1/2，1/3，3，4，3/2，2/3，1/4，1/5，5……。这里，1/3和3之间的2/2去掉了。1/5和5之间的2/4，3/3，4/2都去掉了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p009",
+      "before": "这样，正有理数的排队就解决了。排队排好，编号就不成问题了。1是1号，2是2号，立是3号，亏是4号，3是5号等等。",
+      "after": "这样，正有理数的排队就解决了。排队排好，编号就不成问题了。1是1号，2是2号，1/2是3号，1/3是4号，3是5号等等。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p011",
+      "before": "你不要以为这样的排队编号，是一种消遣性质的数学游戏。在数学里，象自然数、整数、有理数这类可以把所有的数排队编号的集合，叫做“可数集合”。另一方面，象实数（包括有理数和无理数）、复数（包括实数和虚数）这样数的集合，就不能把所有有类的数排队编号，这样的集合，叫做“不可数集合”。可数集合和不可数集合的性质和规律是有所不同的。",
+      "after": "你不要以为这样的排队编号，是一种消遣性质的数学游戏。在数学里，象自然数、整数、有理数这类可以把所有的数排队编号的集合，叫做“可数集合”。另一方面，象实数（包括有理数和无理数）、复数（包括实数和虚数）这样数的集合，就不能把所有有关的数排队编号，这样的集合，叫做“不可数集合”。可数集合和不可数集合的性质和规律是有所不同的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p035_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-diagonal-enumeration",
+      "before": "",
+      "after": "assets/restored/数学_1/016-diagonal-enumeration.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Full PDF page 49, printed 35, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Full PDF page 50, printed 36, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Full PDF page 51, printed 37, including the part of article 016 and its figures."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Full PDF page 52, printed 38, including the part of article 016 and its figures."
+    }
+  ],
+  "images": []
+}

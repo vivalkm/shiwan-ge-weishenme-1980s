@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B165-数学_1-013-e07e9f830e",
+  "kind": "article_transcription",
+  "article_id": "数学_1:013",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "e07e9f830e43711e0693329fb64e095b0abf28e2582c8eac1d9d7c3e8d10b2bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:26:59.115722+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 30: title, p001, grain sacks, and main ratio paragraph continuing at the folio. Printed 31: comparison drawing, remaining text and display equation; 钱行 credit before next article.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    44,
+    45
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "钱行",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "乙生产队亩产粮食800斤，甲生产队亩产粮食1000斤，每亩的产量甲比乙多200斤。200斤是800斤的25%即甲生产队比乙生产队亩产多25%。反过来，乙生产队比甲生产队亩产少200斤，200斤是1000斤的20%，即乙生产队比甲生产队亩产低20%。",
+      "after": "乙生产队亩产粮食800斤，甲生产队亩产粮食1000斤，每亩的产量甲比乙多200斤。200斤是800斤的25%，即甲生产队比乙生产队亩产多25%。反过来，乙生产队比甲生产队亩产少200斤，200斤是1000斤的20%，即乙生产队比甲生产队亩产低20%。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p002",
+      "before": "如果离开具体例子，在一般情况下，“甲比乙多几斤”，“乙比甲少几斤”，都是用一个算式“甲-乙”来计算，结果当然一样。但是，“甲比乙多百分之几”，“乙比甲少百分之几”，计算起来却不是单纯“甲一乙”了。甲比乙多百分之几应该是甲一乙，乙比甲少百分之几应该是甲品飞。分子相同而分母却是不同的，所以答数也就不同了。",
+      "after": "如果离开具体例子，在一般情况下，“甲比乙多几斤”，“乙比甲少几斤”，都是用一个算式“甲−乙”来计算，结果当然一样。但是，“甲比乙多百分之几”，“乙比甲少百分之几”，计算起来却不是单纯“甲−乙”了。甲比乙多百分之几应该是(甲−乙)/乙；乙比甲少百分之几应该是(甲−乙)/甲。分子相同而分母却是不同的，所以答数也就不同了。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p003",
+      "before": "举一个例子，假如只知道甲比乙多25%，没有具体的数量，而要知道乙比甲少百分之几时，我们可以选定乙为标准，即乙为100%。因为甲比乙多25%，即甲是125%，于是甲-乙_125%-100%即乙比甲少20%。这种例子我们日常碰到很多，你不妨自己算算看。",
+      "after": "举一个例子，假如只知道甲比乙多25%，没有具体的数量，而要知道乙比甲少百分之几时，我们可以选定乙为标准，即乙为100%。因甲比乙多25%，即甲是125%，于是",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "(甲−乙)/甲＝(125%−100%)/125%＝25/125＝1/5＝20%，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "即乙比甲少20%。这种例子我们日常碰到很多，你不妨自己算算看。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p030_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-grain-sacks",
+      "before": "",
+      "after": "assets/restored/数学_1/013-grain-sacks.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-percentage-comparison",
+      "before": "",
+      "after": "assets/restored/数学_1/013-percentage-comparison.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Full PDF page 44, printed 30, including the part of article 013 and its figures."
+    },
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Full PDF page 45, printed 31, including the part of article 013 and its figures."
+    }
+  ],
+  "images": []
+}

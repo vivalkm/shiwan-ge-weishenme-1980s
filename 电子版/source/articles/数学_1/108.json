@@ -3,140 +3,268 @@
   "id": "数学_1:108",
   "volume_id": "数学_1",
   "legacy_n": 108,
-  "title": "矩降与行列式有什么不同？",
-  "author": "等却并不",
+  "title": "矩阵和行列式有什么不同？",
+  "author": "赵宪初",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "有人刚学习矩阵时。就想，矩阵是不是就是行列式呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        289
+      ],
+      "text": "有人刚学习矩阵时。就想，矩阵是不是就是行列式呢？"
+    },
+    {
+      "id": "fig-matrix-cartoon",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        289
+      ],
+      "asset": "assets/restored/数学_1/108-matrix-cartoon.png",
+      "asset_sha256": "d8433b7465ede52f650129772d895f7978504f0fee7c92093946f1f1d2bb174d"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "寶劑/預帝員不是。矩阵和行列式是有点联系的。但矩阵和行列式不是相同的概念。",
-      "pdf_pages": null
+      "pdf_pages": [
+        290
+      ],
+      "text": "不是。矩阵和行列式是有点联系的。但矩阵和行列式不是相同的概念。"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "它们之间有哪些不同点呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        290
+      ],
+      "text": "它们之间有哪些不同点呢？"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "1.矩阵的符号是左右两边都用圆括号，而行列式的左右两边是用直线作记号，例如（7号）是矩阵，而｜25|是行列式。",
-      "pdf_pages": null
+      "pdf_pages": [
+        290
+      ],
+      "text": "1．矩阵的符号是左右两边都用圆括号，而行列式的左右两边是用直线作记号的，例如"
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "pdf_pages": [
+        290
+      ],
+      "text": "(3  5; 4  1) 是矩阵，而 |3  5; 4  1| 是行列式。",
+      "format": "plain"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "2.矩阵的行数和列数是可以不同的，而行列式的行数和列数总是相同的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        290
+      ],
+      "text": "2．矩阵的行数和列数是可以不同的，而行列式的行数和列数总是相同的。"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "3.行列式表示一个数。譬如行列式年量表示数值是3x1-4×5=-17，又如行列式2a表示一个数ad-Dc，行列式也表示一个数，它的数值用对角线規则g全屋来计算，计算法是aeh+hdc+bfg-ceg-fha-dbk。它的加和被都有一定程摩。但矩阵（21）",
-      "pdf_pages": null
+      "pdf_pages": [
+        290,
+        291
+      ],
+      "text": "3．行列式表示一个数。譬如行列式 |3  5; 4  1| 表示的数值是3×1−4×5=−17，又如行列式 |a  b; c  d| 表示一个数ad−bc，行列式 |a  b  c; d  e  f; g  h  k| 也表示一个数，它的数值用对角线规则来计算，计算法是aek+hdc+bfg−ceg−fha−dbk。它的加和减都有一定的程序。但矩阵 (3  5; 4  1)、(3  5  0; 1  1  3; 2  4  3) 等却并不表示一个数，不能计算它的数值。"
     },
     {
-      "id": "p007",
-      "kind": "paragraph",
-      "text": "不表示一个数，不能计算它的数值。",
-      "pdf_pages": null
+      "id": "fig-determinant-diagonals",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        290
+      ],
+      "asset": "assets/restored/数学_1/108-determinant-diagonals.png",
+      "asset_sha256": "7f3bc53f68f553310b0499943c25b778f47bd11c6bc5a62878d9d2b6622fb300"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "有趣的是，矩阵虽然不表示数，但矩阵之间也有相等的概念。也可以进行一定的运算。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "有趣的是，矩阵虽然不表示数，但矩阵之间也有相等的概念。也可以进行一定的运算。"
     },
     {
       "id": "p009",
       "kind": "paragraph",
-      "text": "怎样才算两个矩阵相等呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "怎样才算两个矩阵相等呢？"
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "两个矩阵行数相等，列数也相等，各同行同列的对应元素分别相等。这两个矩阵就叫相等。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "两个矩阵行数相等，列数也相等，各同行同列的对应元素分别相等。这两个矩阵就叫相等。"
     },
     {
-      "id": "p011",
-      "kind": "paragraph",
-      "text": "譬如有两个矩阵（22）和（2月）",
-      "pdf_pages": null
+      "id": "eq002",
+      "kind": "equation",
+      "pdf_pages": [
+        291
+      ],
+      "text": "譬如有两个矩阵 (a  b; c  d) 和 (3  5; 4  7)",
+      "format": "plain"
     },
     {
       "id": "p012",
       "kind": "paragraph",
-      "text": "只有当a=3,6=5,C=4,d=7的时候，我们说这两个矩阵是相等的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "只有当a=3，b=5，c=4，d=7的时候，我们说这两个矩阵是相等的。"
     },
     {
       "id": "p013",
       "kind": "paragraph",
-      "text": "现在我们来介绍两个行数和列数相同的矩阵的乘法的规定。如有两个短降（台2）和（4g），它们的行数和列数都是2。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "现在我们来介绍两个行数和列数相同的矩阵的乘法的规定。如有两个矩阵 (2  1; 3  2) 和 (1  2; 4  3)，它们的行数和列数都是2。"
     },
     {
       "id": "p014",
       "kind": "paragraph",
-      "text": "怎样把它们乘起来呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "怎样把它们乘起来呢？"
     },
     {
       "id": "p015",
       "kind": "paragraph",
-      "text": "我们规定，把第一个矩阵的第一行的两个数，分别与第二个矩阵的第一列的两个数相乘，再加起来，结果就是乘积矩阵的第一行第一列的数，即2x1+1x4=6。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291
+      ],
+      "text": "我们规定，把第一个矩阵的第一行的两个数，分别与第二个矩阵的第一列的两个数相乘，再加起来，结果就是乘积矩阵的第一行第一列的数，即2×1+1×4=6。"
     },
     {
       "id": "p016",
       "kind": "paragraph",
-      "text": "把第一个矩阵的第一行的两个数，分别与第二个矩阵的第二列的两个数相乘，再加起来，结果就是乘积矩阵的第一行第二列的数，即2x2+1x3=7把第一个矩阵第二行数和第二个矩阵第一列的数分别相乘，再加起来，结果就是乘积矩阵的第二行第一列的数，即3x1+2x4=11。",
-      "pdf_pages": null
+      "pdf_pages": [
+        291,
+        292
+      ],
+      "text": "把第一个矩阵的第一行的两个数，分别与第二个矩阵的第二列的两个数相乘，再加起来，结果就是乘积矩阵的第一行第二列的数，即2×2+1×3=7，"
+    },
+    {
+      "id": "p016b",
+      "kind": "paragraph",
+      "pdf_pages": [
+        292
+      ],
+      "text": "把第一个矩阵的第二行的数和第二个矩阵的第一列的数分别相乘，再加起来，结果就是乘积矩阵的第二行第一列的数，即3×1+2×4=11。"
     },
     {
       "id": "p017",
       "kind": "paragraph",
-      "text": "把第一个矩阵的第二行的数和第二个矩阵的第二列数分别相乘，再加起来，结果就是乘积矩阵的第二行第二列的数，即3x2+2x3=12。",
-      "pdf_pages": null
+      "pdf_pages": [
+        292
+      ],
+      "text": "把第一个矩阵的第二行的数和第二个矩阵的第二列的数分别相乘，再加起来，结果就是乘积矩阵的第二行第二列的数，即3×2+2×3=12。"
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "pdf_pages": [
+        292
+      ],
+      "text": "所以　(2  1; 3  2) · (1  2; 4  3) = (6  7; 11  12)。",
+      "format": "plain"
     },
     {
       "id": "p018",
       "kind": "paragraph",
-      "text": "所以（82）（48）=（112）。我们如果把第一个矩阵和第二个矩阵位置交换一下，也用刚才那样方法来计算它们的积。",
-      "pdf_pages": null
+      "pdf_pages": [
+        292
+      ],
+      "text": "我们如果把第一个矩阵和第二个矩阵的位置交换一下，也用刚才那样方法来计算它们的积。"
     },
     {
-      "id": "p019",
+      "id": "eq004",
+      "kind": "equation",
+      "pdf_pages": [
+        292
+      ],
+      "text": "那么，　(1  2; 4  3)　(2  1; 3  2)",
+      "format": "plain"
+    },
+    {
+      "id": "p019a",
       "kind": "paragraph",
-      "text": "那么，（13）（32）第一行第一列的数是1x2+2x3=8第一行第二列的数是1x1+2x2=5第二行第一列的数是4x2+3x3=17第二行第二列的数是4x1+3x2=10得（43）（82）=（1品）。我们看到，这个矩阵（110）和刚才所得的积（f12）",
-      "pdf_pages": null
+      "pdf_pages": [
+        292
+      ],
+      "text": "第一行第一列的数是1×2+2×3=8，"
+    },
+    {
+      "id": "p019b",
+      "kind": "paragraph",
+      "pdf_pages": [
+        292
+      ],
+      "text": "第一行第二列的数是1×1+2×2=5，"
+    },
+    {
+      "id": "p019c",
+      "kind": "paragraph",
+      "pdf_pages": [
+        292
+      ],
+      "text": "第二行第一列的数是4×2+3×3=17，"
+    },
+    {
+      "id": "p019d",
+      "kind": "paragraph",
+      "pdf_pages": [
+        292
+      ],
+      "text": "第二行第二列的数是4×1+3×2=10，"
+    },
+    {
+      "id": "eq005",
+      "kind": "equation",
+      "pdf_pages": [
+        292
+      ],
+      "text": "得　(1  2; 4  3) · (2  1; 3  2) = (8  5; 17  10)。",
+      "format": "plain"
     },
     {
       "id": "p020",
       "kind": "paragraph",
-      "text": "的各对应元素都不相等，所以它们是不等的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        292
+      ],
+      "text": "我们看到，这个矩阵 (8  5; 17  10) 和刚才求得的积 (6  7; 11  12) 的各对应元素都不相等，所以它们是不等的。"
     },
     {
-      "id": "p021",
-      "kind": "paragraph",
-      "text": "所以（32）（43）+（43）（32）。",
-      "pdf_pages": null
+      "id": "eq006",
+      "kind": "equation",
+      "pdf_pages": [
+        292
+      ],
+      "text": "所以　(2  1; 3  2) · (1  2; 4  3) ≠ (1  2; 4  3) · (2  1; 3  2)。",
+      "format": "plain"
     },
     {
       "id": "p022",
       "kind": "paragraph",
-      "text": "这就是说，对矩阵的乘法来说，交换律是不成立的。从这些例子看，矩阵的概念和行列式是不同的。以后在学到矩阵的课程时，就会得到更系统的概念了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        293
+      ],
+      "text": "这就是说，对矩阵的乘法来说，交换律是不成立的。从这些例子看，矩阵的概念和行列式是不同的。以后在学到矩阵的课程时，就会得到更系统的概念了。"
     }
   ],
   "source": {
@@ -174,8 +302,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B190-数学_1-108-ebad5d39bc"
+    ]
   },
   "publication": {
     "cids": [

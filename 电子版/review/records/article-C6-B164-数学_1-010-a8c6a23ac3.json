@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B164-数学_1-010-a8c6a23ac3",
+  "kind": "article_transcription",
+  "article_id": "数学_1:010",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "a8c6a23ac3cf3dc00c9bb755067241c34e84c26599813a78b72cadf07ae4290c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:26:39.971874+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  Drop p001–p004 transferred/restored into 009 p036–p039. End printed26, leave legacy_end_exclusive 27 as frozen provenance.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    38,
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "一＝0吗？",
+      "after": "1＝0吗？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "27",
+      "after": "26",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p006",
+      "before": "把无限多个1和无限多个-1，一个隔一个地用“+”号列成一个算式这个算式里这些加数是可以无限地延续下去的，通常把它叫做一个无限级数，算式里每一个数1或-1叫做它的一个项。从第一个1开始各项，顺序叫做第1项、第2项、第3项⋯。在这个级数里，当项数是奇数时，这一项是1，项数是偶数时，这一项是-1。这个事实可以用符号（-I）”+1（n是自然数）来表示，叫做这个无限级数的一般项（或通项），无限级数可以表示成现在我们来作一个“证明”。",
+      "after": "把无限多个1和无限多个−1，一个隔一个地用“+”号列成一个算式：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "1+(−1)+1+(−1)+1+(−1)+……。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "这个算式里的这些加数是可以无限地延续下去的，通常把它叫做一个无限级数，算式里每一个数1或−1叫做它的一个项。从第一个1开始的各项，顺序叫做第1项、第2项、第3项……。在这个级数里，当项数是奇数时，这一项是1，项数是偶数时，这一项是−1。这个事实可以用符号(−1)ⁿ⁺¹（n是自然数）来表示，叫做这个无限级数的一般项（或通项），无限级数可以表示成",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "1+(−1)+1+(−1)+……+(−1)ⁿ⁺¹+……。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "现在我们来作一个“证明”。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "〔证明〕 ∵ 1+(−1)+1+(−1)+……+(−1)ⁿ⁺¹+……=1+(−1)+1+(−1)+……+(−1)ⁿ⁺¹+……\n（等量等于等量）\n左边=1+(−1)+1+(−1)+……+(−1)ⁿ⁺¹+……\n=1+[(−1)+1]+[(−1)+1]+……\n（加法结合律）\n=1+0+0+……\n=1\n右边=1+(−1)+1+(−1)+……+(−1)ⁿ⁺¹+……\n=[1+(−1)]+[1+(−1)]+[1+(−1)]+……\n（加法结合律）\n=0+0+0+……\n=0\n∴ 1=0 （等量代换）",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "（证明］•1+（-1）+1+（-1）+⋯＋（一1）*+1+左边=1+（-1）+1+（-1）+⋯＋（-1）*+1+⋯右边=1+（-1）+1+（-1）+⋯+（-1）#+1+⋯上面这个“证明”，在推演过程中，除掉简单的计算以外，每一步都写出了根据。这样得出的结果，按理来说应该是正确的，但是，为什么会得出1=0这样一个荒谬的结论呢？问题就在于推演过程中我们错误地运用了那个加法运算的结合律。",
+      "after": "上面这个“证明”，在推演过程中，除掉简单的计算以外，每一步都写出了根据。这样得出的结果，按理来说应该是正确的，但是，为什么会得出1=0这样一个荒谬的结论呢？问题就在于推演过程中我们错误地运用了那个加法运算的结合律。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "我们都知道，加法运算和乘法有以下这五个基本运算定律（1）加法的交换律（2）加法结合律（3）乘法的交换律（4）乘法结合律（5）乘法对加法的分配律（a+b）xc=axc+BxC。",
+      "after": "我们都知道，加法运算和乘法有以下这五个基本运算定律：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "（1）加法的交换律 a+b=b+a，\n（2）加法的结合律 (a+b)+c=a+(b+c)，\n（3）乘法的交换律 a×b=b×a，\n（4）乘法的结合律 (a×b)×c=a×(b×c)，\n（5）乘法对加法的分配律 (a+b)×c=a×c+b×c。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "这些运算定律，不管式中的字母代表什么样的数（自然数分数、有理数⋯⋯），它们都是正确的，并且还可以推广到一般的情况，例如n个数相加，可以把其中的任何两个数互相交换，或者把其中几个数先行结合起来相加，然后再把所得的和相加等等。但是，应该注意，这里所说的n个数相加是指有限个数相加，做加法的次数是有限的。对于有限次数的加法或乘法运算来说，上面所说的五个基本定律确实是正确的。",
+      "after": "这些运算定律，不管式中的字母代表什么样的数（自然数、分数、有理数……），它们都是正确的，并且还可以推广到一般的情况，例如n个数相加，可以把其中的任何两个数互相交换，或者把其中几个数先行结合起来相加，然后再把所得的和相加等等。但是，应该注意，这里所说的n个数相加是指有限个数相加，做加法的次数是有限的。对于有限次数的加法或乘法运算来说，上面所说的五个基本定律确实是正确的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010",
+      "before": "我们刚刚搞的那个“证明”，需要把无限多个数1和-1相加起来，加法运算就得无限次数地做下去。对于无限次数的加法运算，加法结合律是不是仍旧适用，还没有验证过。现在，我们冒冒失失地把在有限次数的加法运算中成立的结合律，不加验证地就套用到无限次的加法运算上去这样，就自然得出象1=0这样错误的结果。",
+      "after": "我们刚刚搞的那个“证明”，需要把无限多个数1和−1相加起来，加法运算就得无限次数地做下去。对于无限次数的加法运算，加法结合律是不是仍旧适用，还没有验证过。现在，我们冒冒失失地把在有限次数的加法运算中成立的结合律，不加验证地就套用到无限次的加法运算上去，这样，就自然得出象1=0这样错误的结果。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p001",
+      "before": "法也有分配性质。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p002",
+      "before": "同样，我们还可以根据乘法对于加、减法有分配性质来推出除法对于加、减法也有分配性质等等。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p003",
+      "before": "这样，乘法对于加法的分配律叫做基本运算律的道理就更清楚了。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p004",
+      "before": "最后，要注意，第三级运算对于第一级运算一般没有分配性质，例如（a+6）2=a2+6是错误。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "fig-question",
+      "before": "",
+      "after": "assets/restored/数学_1/010-question.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Full PDF page 38, printed 24, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Full PDF page 39, printed 25, including the part of article 010 and its figures."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Full PDF page 40, printed 26, including the part of article 010 and its figures."
+    }
+  ],
+  "images": []
+}

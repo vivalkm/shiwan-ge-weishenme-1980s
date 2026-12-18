@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B174-数学_1-043-b9fda4f6df",
+  "kind": "article_transcription",
+  "article_id": "数学_1:043",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "b9fda4f6dfeefa400e14cbdc7bc1d1bf144d325be3c0d74a15fe2963927f0a0a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:04.952997+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    121,
+    122,
+    123,
+    124,
+    125
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "113",
+      "after": "111",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "研究历史的学者，常常要根据旧文献作细致考证工作。譬如，我国资本主义萌芽因素问题，固然从明清以来的书籍中可以知道一些当时社会的情况，然而象当时的田赋发票、帐单、当票等原始材料，对历史学家来说，是重要的第一手资料。",
+      "after": "研究历史的学者，常常要根据旧文献作细致的考证工作。譬如，我国资本主义萌芽因素问题，固然从明清以来的书籍中可以知道一些当时社会的情况，然而象当时的田赋、发票、帐单、当票等原始材料，对历史学家来说，是重要的第一手资料。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "可惜这些原始资料，往往由于年代久远，保存不善，有的字迹已经磨灭，有的被老鼠或蛀出哎掉了，弄得残缺不全，字迹模糊难辨。有什么办法能够了解它们本来的面目呢？这时候，数学家也许有可能帮助历史学家来弄清它们的本来数字。",
+      "after": "可惜这些原始资料，往往由于年代久远，保存不善，有的字迹已经磨灭，有的被老鼠或蛀虫咬掉了，弄得残缺不全，字迹模糊难辨。有什么办法能够了解它们本来的面目呢？这时候，数学家也许有可能帮助历史学家来弄清它们的本来数字。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p003",
+      "before": "有一位学者在研究清朝康熙年间湖广地区的米价时看到一张发票，被老鼠咬了几个洞，只留下来一部分字迹可是，看不出这张发票上所开的每担米价是多少。为了搞清楚这个问题，根据一些残存的数字，应用数学就可以把它准确无误地算出来。",
+      "after": "有一位学者在研究清朝康熙年间湖广地区的米价时，看到一张发票，被老鼠咬了几个洞，只留下来一部分字迹，可是，看不出这张发票上所开的每担米价是多少。为了搞清楚这个问题，根据一些残存的数字，应用数学就可以把它准确无误地算出来。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p005",
+      "before": "设每担米价为银x分，共计价格为银y两二钱七分，则得到不定方程如下不定方程的解法很多，主要是连分数法本题可以求出它的一般解为（t=0，±1，土2，）",
+      "after": "设每担米价为银x分，共计价格为银y两二钱七分，则得到不定方程如下：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p006",
+      "before": "根据史书上其他资料旁证，当时每担米价在银一两以内，所以在解中应舍弃一些数字太大或太小的解，只有当t二一4时，“数值才小于100，所以取t=一4，则因此，当时每担米的价格为银5钱9分；153担的价格，共计为银90两2钱7分。",
+      "after": "153x=100y+27",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p007",
+      "before": "上面是一般性的解法，其实，就本题来说，还有一个更简单的解法设白米价格以分为单位，按照发票上残存字迹，可以排出下列算式：（草式中的＊号表示看不出数字）。",
+      "after": "不定方程的解法很多，主要是连分数法，本题可以求出它的一般解为",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p008",
+      "before": "现在我们只要运用算术知识，就可以猜出这些未知的数字来。",
+      "after": "⎧ x=459+100t\n⎩ y=702+153t    (t=0，±1，±2，……)",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p009",
+      "before": "首先，我们来看一下乘数的末位数字，显然，它一定等于9，否则它与被乘数末位数字3相乘，所得积的末位是不会等于7。知道了乘数的末位数字是9，就把它乘出来得到下面的式子现在我们再来看算式中的第四列数字，显然，这一排数字的末位数字一定是5，否则，它与7相加的结果，末位是得不到2的。而一个数字与3相乘的积，末位要等于5，这个数字一定等于5，因此，我们就确定了乘数的十位数字是5。既然被乘数和乘数都已经知道了，那么，这个算式中的未知数都可以算出来了。",
+      "after": "根据史书上其他资料的旁证，当时每担米价在银一两以内，所以在解中应舍弃一些数字太大或太小的解，只有当t=−4时，x的数值才小于100，所以取t=−4，则",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p010",
+      "before": "因此，这张发票原来面目是：当时白米每担价格为银5钱9分；153担的价格，共计银90两2钱7分。",
+      "after": "⎧ x=59，\n⎩ y=90。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p011",
+      "before": "显然，这种方法比起上面的一般性解法要容易得多了。有人以为这种方法立足于“猜”，不足为训。但是“猜”也是根据数的性质，按照严格的逻辑推理循序渐进的。国内外数学竞赛的试题中，同类问题层出不穷，应当引起我们的注怎样把1000只盘子巧装在10只箱子里？",
+      "after": "因此，当时每担米的价格为银5钱9分；153担的价格，共计为银90两2钱7分。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p012",
+      "before": "有一个人，把1000只盘子分装在10只箱子里，他分装得非常巧妙，不论你向他借多少只（1000以内）盘子，他总是拿几只箱子给你就对了；他从来不要打开箱子一只只地数，而这几只箱子里的盘子，正好跟你所要借的数目一样多。你想想看，他是怎样分装的。",
+      "after": "上面是一般性的解法，其实，就本题来说，还有一个更简单的解法：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p013",
+      "before": "这个聪明人，他把10只箱子分别标上号码（I）、（2）（3）、•••、（10），再在这10只箱子里，依次装进1、2、4、8、16、32、64、128、256、489只盘子。这样，1000只盘子刚好全部装进去。",
+      "after": "设白米的价格以分为单位，按照发票上残存的字迹，可以排出下列的算式：（草式中的＊号表示看不出的数字）。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p014",
+      "before": "如果你要借1只盘子，他拿（1）号箱子就行了。如果你要借盘子数少于4只，他就在（1）和（2）号箱子间拿。如果少于8只，他只要在（1）至（3）号箱子间计算一下，就如数地拿出了。依次类推，如果少于512只，只要在（1）至（9）号箱子间计算一下就行了。不信，你可以试试看。",
+      "after": "  1 5 3\n×   * *\n───────\n* * * *\n* * *\n───────\n* * 2 7",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p015",
+      "before": "你有没有发现，这个问题的答案还不止一个哩！譬如把（9）号箱子改成装245只，（10）号箱子改成装500只，其余的不变，也是一个正确的答案。",
+      "after": "现在我们只要运用算术知识，就可以猜出这些未知的数字来。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p016",
+      "before": "尽管答案相当多，然而道理是一样的。因为每一个自然数都可以用1、2、4、8、16、32•••等数中若干个数的和来表示。",
+      "after": "首先，我们来看一下乘数的末位数字，显然，它一定等于9，否则它与被乘数末位数字3相乘，所得积的末位是不会等于7的。知道了乘数的末位数字是9，就把它乘出来，得到下面的式子：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p017",
+      "before": "根据这一个道理，再计算一下我们知道，如果把原来的问题里的盘子数改为1023那么，只要把原来答案里的（10）号箱子改成装512只盘子就是新问题的答案了。而且新问题的答案只有这一个。",
+      "after": "  1 5 3\n×   * 9\n───────\n1 3 7 7\n* * *\n───────\n* * 2 7",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p018",
+      "before": "因此，这个问题里盘子数目——1000和箱子的数目——10，并不是单纯从数学角度来选择的。否则的话，盘子数应改为1023。",
+      "after": "现在我们再来看算式中的第四列数字，显然，这一排数字的末位数字一定是5，否则，它与7相加的结果，末位是得不到2的。而一个数字与3相乘的积，末位要等于5，这个数字一定等于5，因此，我们就确定了乘数的十位数字是5。既然被乘数和乘数都已经知道了，那么，这个算式中的未知数都可以算出来了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p019",
+      "before": "在这个问题里所用的数学方法和记数制度的原理是有关系。",
+      "after": "  1 5 3\n×   5 9\n───────\n1 3 7 7\n7 6 5\n───────\n9 0 2 7",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p020",
+      "before": "我们常用的记数制度叫做十进位制。在十进位制中所用的位率是逢十进一的，它们是：一、十、百、千、万⋯等等，所用的数码一共有十个，它们是0.1、2•9。用了这些位率和数码就可以写出任何一个自然数。",
+      "after": "因此，这张发票的原来面目是：当时白米的每担价格为银5钱9分；153担的价格，共计银90两2钱7分。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p021",
+      "before": "我们也可以采用二进位制，在二进位制中所用的位率是逢二进一的，它们是：一、二、四、八位⋯等等，所用数码一共只有两个，它们是0和1。用了这些位率和数码同样可以写出任何一个自然数，例如：23等于16、4、2、1的和，因此，用二进位制写出来就是10111。对于这个二进位制的数从右边向左边看，在第一、二、三、五等4个数位上的数码都是1，其他的数位上数码都是0，因此，在上面分装盘子的问题中，第1、2、3、5号四只箱子里一共有23只盘子。",
+      "after": "显然，这种方法比起上面的一般性解法要容易得多了。有人以为这种方法立足于“猜”，不足为训。但是“猜”也是根据数的性质，按照严格的逻辑推理循序渐进的。国内外数学竞赛的试题中，同类问题层出不穷，应当引起我们的注意。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p108_0.jpg, assets/illus/数学_1/p111_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-gnawed-manuscripts",
+      "before": "",
+      "after": "assets/restored/数学_1/043-gnawed-manuscripts.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-damaged-receipt",
+      "before": "",
+      "after": "assets/restored/数学_1/043-damaged-receipt.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Full PDF page 121, printed 107, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Full PDF page 122, printed 108, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Full PDF page 123, printed 109, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Full PDF page 124, printed 110, including the part of article 043 and its figures."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Full PDF page 125, printed 111, including the part of article 043 and its figures."
+    }
+  ],
+  "images": []
+}

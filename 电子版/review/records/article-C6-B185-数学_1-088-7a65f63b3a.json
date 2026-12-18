@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B185-数学_1-088-7a65f63b3a",
+  "kind": "article_transcription",
+  "article_id": "数学_1:088",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "7a65f63b3aed5cb95b08fa3c6930e9167bfc2b81ed236f32c9840edde75a4e46",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:40:53.672849+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    247,
+    248
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "张永祺",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "Q+6=C，如果a、6、C都是自然数，我们可以有无限多这样的数组。",
+      "after": "a²+b²=c²，如果a、b、c都是自然数，我们可以有无限多这样的数组。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "有人就联想到这样的问题：有没有自然数组的a、B、C满足a＋63=C呢？有没有自然数组的a、6、C满足Q+6二C呢？换句话说，有没有自然数组的a.B、c满足a*+ぶ=c”（当n是大于2的自然数）呢？",
+      "after": "有人就联想到这样的问题：有没有自然数组的a、b、c满足a³+b³=c³呢？有没有自然数组的a、b、c满足a⁴+b⁴=c⁴呢？换句话说，有没有自然数组的a、b、c满足aⁿ+bⁿ=cⁿ（当n是大于2的自然数）呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "十七世纪的法国大数学家费马曾经研究过这个问题他的结论是：当“是大于2的自然数时，没有自然数组的a、6、C能满足α*＋ぶ=c*。这就是著名的费马大定理。其实，这个结论如果没有证明，是不能叫做定理的。不过人们一直这样叫了，所以也没有人去改正这个名称了。",
+      "after": "十七世纪的法国大数学家费马曾经研究过这个问题，他的结论是：当n是大于2的自然数时，没有自然数组的a、b、c能满足aⁿ+bⁿ=cⁿ。这就是著名的费马大定理。其实，这个结论如果没有证明，是不能叫做定理的。不过人们一直这样叫了，所以也没有人去改正这个名称了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "费马说，这个问题他已经找到了证明，可是他的证明不见了。因为他有一个习惯，常常把一些结论用小注形式写在他所读的书上。这个问题的结论，他就是写在一本书的边上。由于证明太长了，写不下去，因此后面的部分他没有写。他的结论对不对呢？",
+      "after": "费马说，这个问题他已经找到了证明，可是他的证明不见了。因为他有一个习惯，常常把一些结论用小注形式写在他所读的书上。这个问题的结论，他就是写在一本书的边上。由于证明太长了，写不下去，因此后面的部分他没有写。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004b",
+      "before": "",
+      "after": "他的结论对不对呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "这还是个谜，直到现在，还没有人能找出合于a“+6=ごa、6、c自然数数组（当n是大于2的自然数时）。但是，这个问题是应该有证明的。既然费马的证明失传了，后代的数学家们就不得不设法去证明它。",
+      "after": "这还是个谜，直到现在，还没有人能找出合于aⁿ+bⁿ=cⁿ的a、b、c的自然数组（当n是大于2的自然数时）。但是，这个问题是应该有证明的。既然费马的证明失传了，后代的数学家们就不得不设法去证明它。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "1797年，瑞士数学家欧拉证明了Q3+83=C及a‘+6二C‘没有自然数数组。1823年法国数学家勒让德尔证明了a+85=c没有自然数数组。到现在为止，当2<n<619的自然数时，a＋ぶ二C没有自然数组已经证明了。但对于任意自然数n，到现在为止还没有人能加以证明。",
+      "after": "1797年，瑞士数学家欧拉证明了a³+b³=c³及a⁴+b⁴=c⁴没有自然数组。1823年法国数学家勒让德尔证明了a⁵+b⁵=c⁵没有自然数组。到现在为止，当2<n<619的自然数时，aⁿ+bⁿ=cⁿ没有自然数组已经证明了。但对于任意自然数n，到现在为止还没有人能加以证明。",
+      "why": "Restored printed prose or equations."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Full PDF page 247, printed 233, including the part of article 088 and its figures."
+    },
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Full PDF page 248, printed 234, including the part of article 088 and its figures."
+    }
+  ],
+  "images": []
+}

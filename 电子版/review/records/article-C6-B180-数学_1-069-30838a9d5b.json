@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B180-数学_1-069-30838a9d5b",
+  "kind": "article_transcription",
+  "article_id": "数学_1:069",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "30838a9d5be086b86609bce813ed98e8a39d223c0c81805aed1a9d2e7bebe744",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:38:52.324530+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    200,
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么两个球的间陳一样大？",
+      "after": "为什么两个球的间隙一样大？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "路明",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "有一位数学老师，给同学们出了一个题目：假定我们要给地球的腰上打一个箍，也给小小足球的腰上打一个箍，这两个箍要不大不小，刚好能紧紧地套住这两个“球”。如果不小心把两个箍都打长（周长）了1米，试问，当把这两个打长了的箍再套到这两个“球”上去的时候，它们和“球”的间隙哪一个大？是地球上的大，还是足球上的大？老师出完题目后还补充说：“不要急于回答，要是不经过考虑，肯定会答错。”",
+      "after": "有一位数学老师，给同学们出了一个题目：假定我们要给地球的腰上打一个箍，也给小小的足球的腰上打一个箍，这两个箍要不大不小，刚好能紧紧地套住这两个“球”。如果不小心把两个箍都打长（周长）了1米，试问，当把这两个打长了的箍再套到这两个“球”上去的时候，它们和“球”的间隙哪一个大？是地球上的大，还是足球上的大？老师出完题目后还补充说：“不要急于回答，要是不经过考虑，肯定会答错。”",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "可是，很多同学还是急急忙忙地回答：“当然是足球上的间隙大啊！”老师笑了，叫起一个同学问为什么，他回答“这不是显而易见的吗？地球的半径那么大，围绕赤道的周长是那么长，即使增加1米也等于没增加，对于半径来说几乎没有影响。可是，一个小小足球，周长还不到1米，再加长1米，做成箍，这比那足球肯定要大得多，足球套在这个箍里肯定是晃里晃当的。”",
+      "after": "可是，很多同学还是急急忙忙地回答：“当然是足球上的间隙大啊！”老师笑了，叫起一个同学问为什么，他回答：“这不是显而易见的吗？地球的半径那么大，围绕赤道的周长是那么长，即使增加1米也等于没增加，对于半径来说几乎没有影响。可是，一个小小足球，周长还不到1米，再加长1米，做成箍，这比那足球肯定要大得多，足球套在这个箍里肯定是晃里晃当的。”",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "只有一个同学没有响，这时才说话：“不，一样大！……•”老师完全同意他的意见。",
+      "after": "只有一个同学没有响，这时才说话：“不，一样大！……”老师完全同意他的意见。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "原来在他脑子里经过了一番简单的运算假定地球周长是L；足球周长是！。那么，周长增加1米后，这两个箍的直径分别是「十上称“节1一。箍的直径和球直径之差就是间除了。我们算算看对于地球，这间隙是一十1-号=L+1-上=赤对于足球，这间隙是“芥-—=「1=。",
+      "after": "原来在他脑子里经过了一番简单的运算：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "假定地球周长是L；足球周长是l。那么，周长增加1米后，这两个箍的直径分别是(L+1)/π和(l+1)/π。箍的直径和球的直径之差就是间隙了。我们算算看：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005c",
+      "before": "",
+      "after": "对于地球，这间隙是(L+1)/π−L/π=(L+1−L)/π=1/π，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005d",
+      "before": "",
+      "after": "对于足球，这间隙是(l+1)/π−l/π=(l+1−l)/π=1/π。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p187_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-globe-ball",
+      "before": "",
+      "after": "assets/restored/数学_1/069-globe-ball.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Full PDF page 200, printed 186, including the part of article 069 and its figures."
+    },
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "Full PDF page 201, printed 187, including the part of article 069 and its figures."
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Full PDF page 202, printed 188, including the part of article 069 and its figures."
+    }
+  ],
+  "images": []
+}

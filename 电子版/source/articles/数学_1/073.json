@@ -3,44 +3,87 @@
   "id": "数学_1:073",
   "volume_id": "数学_1",
   "legacy_n": 73,
-  "title": "怎样用简单的方法求出棉形的重心？",
-  "author": "",
+  "title": "怎样用简单的方法求出梯形的重心？",
+  "author": "陈恕行",
   "blocks": [
+    {
+      "id": "fig-cardboard-centroid-balance",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        212
+      ],
+      "asset": "assets/restored/数学_1/073-cardboard-centroid-balance.png",
+      "asset_sha256": "fc1f7b371bb8e6babb9bb1a3059cc6e43cc4280afd18586e05b5f0227b028bb2"
+    },
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "如果拿一块厚薄均匀的硬纸板任意剪一个图形，并把它搁在针尖上，一般情况下这块纸板很快就掉下来，但是，如果针尖位置选得恰当，这块纸板可以在针尖上保持平衡，这个位置就是平面图形的重心。",
-      "pdf_pages": null
+      "pdf_pages": [
+        212
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "圆的重心就在圆心上，三角形（薄板）的重心在其中线的交点上，平行四边形的重心是在其对角线的交点上。这些是大家都很熟悉的。但是，能不能用一个简单的办法来求得梯形的重心呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        212
+      ]
+    },
+    {
+      "id": "fig-trapezoid-two-centroids",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        212
+      ],
+      "asset": "assets/restored/数学_1/073-trapezoid-two-centroids.png",
+      "asset_sha256": "4e8dd96e3dd49003cbf9ad3d9c7c64e857610b44b1de461d20e5f45f4dd3422b"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "图里，梯形ABCD，我们把AD中点P，和BC中点Q连结起来，梯形的重心G就应该在PQ的连线上。但是究竟在线段PQ上的哪一点呢？",
-      "pdf_pages": null
+      "text": "图里，梯形 ABCD，我们把 AD 的中点 P，和 BC 的中点 Q 连结起来，梯形的重心 G 就应该在 PQ 的连线上。但是究竟在线段 PQ 上的哪一点呢？",
+      "pdf_pages": [
+        212
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "我们知道，既然样形是由两个三角形拼合而成的，那么，就有可能把样形的问题转化为三角形的问题，利用这两个三角形的重心去找出样形的重心。于是，连结梯形的对角线BD，把样形分成两个三角形ABD和BCD，找出这两个三角形的重心Gi和Gz，再连结G,G，则样形的重心G应该在线段G,Gz上，因此，PO和GiGa的交点G就是棉形的重心。",
-      "pdf_pages": null
+      "text": "我们知道，既然梯形是由两个三角形拼合而成的，那么，就有可能把梯形的问题转化为三角形的问题，利用这两个三角形的重心去找出梯形的重心。于是，连结梯形的对角线 BD，把梯形分成两个三角形 ABD 和 BCD，找出这两个三角形的重心 G₁ 和 G₂，再连结 G₁G₂，则梯形的重心 G 应该在线段 G₁G₂ 上，因此，PQ 和 G₁G₂ 的交点 G 就是梯形的重心。",
+      "pdf_pages": [
+        212,
+        213
+      ]
+    },
+    {
+      "id": "fig-trapezoid-centroid-extension",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        213
+      ],
+      "asset": "assets/restored/数学_1/073-trapezoid-centroid-extension.png",
+      "asset_sha256": "932077548adb9c74bd5e57bc31a96ba9998e1f0a5e8e118bb4e540c75839a7fe"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "还有一个求梯形ABCD的重心的更为简便的方法。这就是，先把AD延长到E，使DE=BC，把CB延长到F，使BF=AD，连结EF；再连结AD中点P和BC的中点Q。那么，EF和PQ的交点G就是棉形的重心。",
-      "pdf_pages": null
+      "text": "还有一个求梯形 ABCD 的重心的更为简便的方法。这就是，先把 AD 延长到 E，使 DE＝BC，把 CB 延长到 F，使 BF＝AD，连结 EF；再连结 AD 的中点 P 和 BC 的中点 Q。那么，EF 和 PQ 的交点 G 就是梯形的重心。",
+      "pdf_pages": [
+        213
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "你不妨做个实验试一试，再想一想，究竟什么道理？",
-      "pdf_pages": null
+      "pdf_pages": [
+        213
+      ]
     }
   ],
   "source": {
@@ -78,8 +121,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B181-数学_1-073-000e3a8827"
+    ]
   },
   "publication": {
     "cids": [

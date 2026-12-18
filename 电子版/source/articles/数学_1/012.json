@@ -3,50 +3,128 @@
   "id": "数学_1:012",
   "volume_id": "数学_1",
   "legacy_n": 12,
-  "title": "01和010是一样的吗？",
-  "author": "张奠宙",
+  "title": "0.1和0.10是一样的吗？",
+  "author": "赵宪初",
   "blocks": [
+    {
+      "id": "fig-decimal-balance",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        42
+      ],
+      "asset": "assets/restored/数学_1/012-decimal-balance.png",
+      "asset_sha256": "01fbff93b10d5d1af09c1dd9b44bfc43c8543561a0e8d1093d307ee3245d4dd9"
+    },
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "我们在只学到准确小数的时候，觉得这个问题是多余的。0.1=1，0.10=100。我们将_100分数约简，就是。所以两者值是完全一样的。一般说来，我们觉得0.10的写法不是最简分数的写法，因此认为最后一个零是不必写的。",
-      "pdf_pages": null
+      "text": "我们在只学到准确小数的时候，觉得这个问题是多余的。0.1＝1/10，0.10＝10/100。我们将10/100分数约简，就是1/10。所以两者的值是完全一样的。一般说来，我们觉得0.10的写法不是最简分数的写法，因此认为最后一个零是不必写的。",
+      "pdf_pages": [
+        42,
+        43
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "但是，当我们学到近似小数的时候，这个情况就不同了。近似小数所表示的，实际上是一个数值范围。为了使我们的近似小数尽量精确，我们要求这个数值范围尽可能地小。",
-      "pdf_pages": null
+      "text": "但是，当我们学到近似小数的时候，这个情况就不同了。",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "id": "p002b",
+      "text": "近似小数所表示的，实际上是一个数值的范围。为了使我们的近似小数尽量精确，我们要求这个数值范围尽可能地小。",
+      "pdf_pages": [
+        43
+      ],
+      "kind": "paragraph"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "在四舍五入取近似值的时候，小数0.1，也许是从0.05用“五入”得到O.1的，也可能是从0.14用“四舍”得到0.1的。因此，近似小数0.1就表示它的准确值在大于或等于0.05到小于0.15之间。如果用x表示它准确值，那么如果写0.10呢？这个近似小数也许是从0.095用“五入”得到，也可能是从0.1049用“四舍”得到。如果我们用“表示它的准确值，那么它的范围要比0.1小得多了。",
-      "pdf_pages": null
+      "text": "在四舍五入取近似值的时候，小数0.1，也许是从0.05用“五入”得到0.1的，也可能是从0.14用“四舍”得到0.1的。因此，近似小数0.1就表示它的准确值在大于或等于0.05到小于0.15之间。如果用x表示它的准确值，那么，",
+      "pdf_pages": [
+        43
+      ]
+    },
+    {
+      "id": "eq001",
+      "text": "0.05≤x＜0.15。",
+      "pdf_pages": [
+        43
+      ],
+      "kind": "equation",
+      "format": "plain"
+    },
+    {
+      "id": "p003b",
+      "text": "如果写0.10呢？这个近似小数也许是从0.095用“五入”得到的，也可能是从0.1049用“四舍”得到的。如果我们用x表示它的准确值，那么，",
+      "pdf_pages": [
+        43
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "id": "eq002",
+      "text": "0.095≤x＜0.105。",
+      "pdf_pages": [
+        43
+      ],
+      "kind": "equation",
+      "format": "plain"
+    },
+    {
+      "id": "p003c",
+      "text": "它的范围要比0.1小得多了。",
+      "pdf_pages": [
+        43
+      ],
+      "kind": "paragraph"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "从数轴上来观察，显然0.10表示数值范围小。而0.1表示的数值范围大。",
-      "pdf_pages": null
+      "text": "从数轴上来观察，显然0.10表示的数值范围小。而0.1表示的数值范围大。",
+      "pdf_pages": [
+        43,
+        44
+      ]
+    },
+    {
+      "id": "fig-decimal-interval-number-line",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        43
+      ],
+      "asset": "assets/restored/数学_1/012-decimal-interval-number-line.png",
+      "asset_sha256": "d658e53f781c431332859e20525de9d06fa369bb8b747daee65fb71d883fa141"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "因此，在近似小数内O.1和0.10是不同。",
-      "pdf_pages": null
+      "text": "因此，在近似小数内0.1和0.10是不同的。",
+      "pdf_pages": [
+        44
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "在处理准确小数的时候，确值应该把0.10写做0.1最后一个零是多余的。",
-      "pdf_pages": null
+      "text": "在处理准确小数的时候，确值应该把0.10写做0.1，最后一个零是多余的。",
+      "pdf_pages": [
+        44
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "在处理近似小数的时候，却又切不可把0.10的最后一个零去掉，这个零是非常重要的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        44
+      ]
     }
   ],
   "source": {
@@ -84,8 +162,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B165-数学_1-012-1c5f9d0cdc"
+    ]
   },
   "publication": {
     "cids": [

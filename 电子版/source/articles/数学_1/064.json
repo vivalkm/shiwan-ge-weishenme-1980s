@@ -3,104 +3,203 @@
   "id": "数学_1:064",
   "volume_id": "数学_1",
   "legacy_n": 64,
-  "title": "为什么马能走遍棋盘上每一点？",
-  "author": "谈祥枸",
+  "title": "为什么马能走遍棋盘上的每一点？",
+  "author": "杨荣祥",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "你爱下象棋吗？在下棋时，一般都很重视马的走法，但是却很少有人注意马从一点走到某一点最少需要几步？如果要说明这个为什么的道理，作出比较满意的解答，的确也不很容易。",
-      "pdf_pages": null
+      "pdf_pages": [
+        178
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
       "kind": "paragraph",
-      "text": "我们为了说明方便起见，先列成表以马起步点作为坐标原点，到达目的马可能到达目点坐标为H（a,6）",
-      "pdf_pages": null
+      "text": "我们为了说明方便起见，先列成表：",
+      "pdf_pages": [
+        178
+      ],
+      "id": "p002"
     },
     {
+      "kind": "table",
+      "text": "马可能到达目的点的步数 │ 以马的起步点作为坐标原点，到达目的点的坐标为H(a,b)\n1 │ 当|a|+|b|=3，且|a|与|b|都≤2时。\n2 │ 当|a|+|b|≤6的偶数，且|a|与|b|都≤4时。（除H(2,2)一个例外。）\n3 │ 当|a|+|b|≤9的奇数，且|a|与|b|都≤6时。\n4 │ 当|a|+|b|≤12的偶数，且|a|与|b|都≤8时。\n5 │ 当|a|+|b|≤15的奇数时。\n6 │ 当|a|+|b|≤18的偶数时。\n7 │ 当|a|+|b|≤21的奇数时。",
+      "pdf_pages": [
+        179
+      ],
       "id": "p003",
-      "kind": "paragraph",
-      "text": "点步数当/al+161=3，且1a1与161都三2时。当lal+161≤6的偶数，且」al与161都4时。（除H（2,2）一个例外。）当ial+161三9奇数，且1al与16都当|al+101≤12的偶数，且1a1与161都≤8时。当|al+161≤15的奇数时。当|al+161≤18的偶数时。当lal+161三21的奇数时。",
-      "pdf_pages": null
+      "format": "plain"
     },
     {
-      "id": "p004",
       "kind": "paragraph",
       "text": "先谈谈上表是怎样列出来的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        179
+      ],
+      "id": "p004"
     },
     {
-      "id": "p005",
-      "kind": "paragraph",
-      "text": "对于马的步法大家是熟悉的，马走日字，就是沿格子线先走一格，再从这一点走小方格子的对角线，为一步。现在，我们以马的起步点作为直角坐标的原点，坐标的其他规定象代数里所讲一样，并设马希望到达的目的点为H，坐标为（a,6）。",
-      "pdf_pages": null
+      "id": "fig-horse-board",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        179
+      ],
+      "asset": "assets/restored/数学_1/064-horse-board.png",
+      "asset_sha256": "435f0d8b7c6b0bd9506c3464d3436fabbc0add633cc250ba391e2e009cccaa06"
     },
     {
-      "id": "p006",
       "kind": "paragraph",
-      "text": "当马走一步后，H（a,6）最多有8种，就是（2,1）（-1，-2）8个点的坐标。因此，有的人说马的步法是八面玲珑的。以（a,6）的绝对值之和来考虑，则有又马走一步，每个坐标最多2格，可知|al和1都应≤2。而且a6中一个是奇数，另一个为偶数。",
-      "pdf_pages": null
+      "text": "对于马的步法大家是熟悉的，马走日字，就是沿格子线先走一格，再从这一点走小方格子的对角线，为一步。现在，我们以马的起步点作为直角坐标的原点，坐标的其他规定象代数里所讲一样，并设马希望到达的目的点为H，坐标为(a,b)。",
+      "pdf_pages": [
+        179
+      ],
+      "id": "p005"
     },
     {
-      "id": "p007",
       "kind": "paragraph",
-      "text": "反过来看，具有上述条件的点H（a,6），马可以一步达到目的H点。",
-      "pdf_pages": null
+      "text": "当马走一步后，H(a,b)最多有8种，就是(2,1)，(1,2)，(−1,2)，(−2,1)，(1,−2)，(2,−1)，(−2,−1)，(−1,−2)8个点的坐标。因此，有的人说马的步法是八面玲珑的。以(a,b)的绝对值之和来考虑，则有",
+      "pdf_pages": [
+        179
+      ],
+      "id": "p006"
     },
     {
-      "id": "p008",
-      "kind": "paragraph",
-      "text": "当马走两步时，lal和161只能同是奇数或者同是偶数又因两个奇数或两个偶数之和总是偶数，且最多不超过6，所以有Ial+161≤6的偶数。",
-      "pdf_pages": null
+      "kind": "equation",
+      "format": "plain",
+      "text": "|a|+|b|=3，",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p007"
     },
     {
-      "id": "p009",
       "kind": "paragraph",
-      "text": "马走两步每个坐标最多4格可知|al和｜61都≤4，反过来也成立。（除H（2,2）一个例外，到达H（2,2）需要四步。）",
-      "pdf_pages": null
+      "text": "又马走一步，每个坐标最多2格，可知|a|和|b|都应≤2。而且a、b中一个是奇数，另一个为偶数。",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p008"
     },
     {
-      "id": "p010",
       "kind": "paragraph",
-      "text": "当马走三步每个坐标最多6格，可知|al和161都三6。",
-      "pdf_pages": null
+      "text": "反过来看，具有上述条件的点H(a,b)，马可以一步达到目的地H点。",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p009"
     },
     {
-      "id": "p011",
       "kind": "paragraph",
-      "text": "至于走四步、五步…⋯都可照上法求得。",
-      "pdf_pages": null
+      "text": "当马走两步时，|a|和|b|只能同是奇数或者同是偶数，又因两个奇数或两个偶数之和总是偶数，且最多不超过6，所以有|a|+|b|≤6的偶数。",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p010"
     },
     {
-      "id": "p012",
-      "kind": "paragraph",
-      "text": "现在来举例说明表的用法例1：马自左面河边象位起步要走到对方右边车原来的位置上至少要走几步？",
-      "pdf_pages": null
+      "id": "fig-two-moves",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        180
+      ],
+      "asset": "assets/restored/数学_1/064-two-moves.png",
+      "asset_sha256": "0ca10119facee3854aa734dab3d257640a4b76a1361ff2464b82b8ca72fe3085"
     },
     {
-      "id": "p013",
       "kind": "paragraph",
-      "text": "解：日的坐标是（一2,5），而1-21+15|=7，且其中151<6，从表中可知走三步、五步、七步均可到达H点，但三步是最少。",
-      "pdf_pages": null
+      "text": "马走两步每个坐标最多4格，可知|a|和|b|都≤4，反过来也成立的。（除H(2,2)一个例外，到达H(2,2)需要四步。）",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p011"
     },
     {
-      "id": "p014",
       "kind": "paragraph",
-      "text": "例2：马自右边车位起步，要走到对方的右边车位上至少走几步？",
-      "pdf_pages": null
+      "text": "当马走三步每个坐标最多6格，可知|a|和|b|都≤6。",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p012"
     },
     {
-      "id": "p015",
       "kind": "paragraph",
-      "text": "解：H的坐标是（一8,9），而1-8|+19|=17，从表中可知最少要走七步。",
-      "pdf_pages": null
+      "text": "至于走四步、五步……都可照上法求得。",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p013"
     },
     {
-      "id": "p016",
       "kind": "paragraph",
-      "text": "最后要说的是，马是否可以走遍棋盘上的各点，我们从棋盘构造的格数可知，H（a.，6）中|al+161最多不会超过17（如例2），而在表中凡lal+161小于或等于17的数都有，这就证明了马一定可以走遍棋盘上各个点了。",
-      "pdf_pages": null
+      "text": "现在来举例说明表的用法：",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p014"
+    },
+    {
+      "kind": "paragraph",
+      "text": "例1：马自左面河边象位起步，要走到对方右边车原来的位置上，至少要走几步？",
+      "pdf_pages": [
+        180
+      ],
+      "id": "p015"
+    },
+    {
+      "id": "fig-example-one",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        180
+      ],
+      "asset": "assets/restored/数学_1/064-example-one.png",
+      "asset_sha256": "9113bc1ecf8bc1c852b4407da2a399b493ad40ac2a7a95721a6bc65b6cb62e01"
+    },
+    {
+      "kind": "paragraph",
+      "text": "解：H的坐标是(−2,5)，而|−2|+|5|=7，且其中|5|<6，从表中可知走三步、五步、七步均可到达H点，但三步是最少。",
+      "pdf_pages": [
+        180,
+        181
+      ],
+      "id": "p016"
+    },
+    {
+      "kind": "paragraph",
+      "text": "例2：马自右边车位起步，要走到对方的右边车位上，至少走几步？",
+      "pdf_pages": [
+        181
+      ],
+      "id": "p017"
+    },
+    {
+      "kind": "paragraph",
+      "text": "解：H的坐标是(−8,9)，而|−8|+|9|=17，从表中可知最少要走七步。",
+      "pdf_pages": [
+        181
+      ],
+      "id": "p018"
+    },
+    {
+      "id": "fig-example-two",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        181
+      ],
+      "asset": "assets/restored/数学_1/064-example-two.png",
+      "asset_sha256": "0fd3d9df004e67f093b5a59f6571ad6a6491430b82e7a9d56653260b3cdb0602"
+    },
+    {
+      "kind": "paragraph",
+      "text": "最后要说的是，马是否可以走遍棋盘上的各点，我们从棋盘构造的格数可知，H(a,b)中的|a|+|b|最多不会超过17（如例2），而在表中凡|a|+|b|小于或等于17的数都有，这就证明了马一定可以走遍棋盘上的各个点了。",
+      "pdf_pages": [
+        181
+      ],
+      "id": "p019"
     }
   ],
   "source": {
@@ -138,8 +237,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B179-数学_1-064-3658dd845c"
+    ]
   },
   "publication": {
     "cids": [

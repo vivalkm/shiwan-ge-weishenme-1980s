@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B191-数学_1-114-d955514e04",
+  "kind": "article_transcription",
+  "article_id": "数学_1:114",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "d955514e04eb02ed3556efb1f734c697af028d43eee6e9fd48c880557030dd3f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:04.041327+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 301: article starts after 113 credit; first table and explanation. Printed 302: seven constraints, objective display, and array reduction. Printed 303: decomposed arrays and expression, transformed rates and solution table; conclusion begins. Printed 304: conclusion and 王安琛 credit before distinct satellite title.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions. The tiny embedded mark in the scan is indistinct and is retained graphically, not guessed.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    315,
+    316,
+    317,
+    318
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "306",
+      "after": "304",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "在生产安排上，经常会遇到怎样用最少的人力、物力完成一定生产任务，或是使一定人力、物力完成最多的任务。从数学的角度来说，就是在一定条件下求极小值或极大值问题。应用数学方法，往往可以帮助我们在复杂的数量关系中，找出最合理、最有效的方案。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "例如有一批工业物资，要由A1、Az、A：三个仓库调运到B、B、B、B，四个工厂去，假定每个仓库存量和每个工厂的需量以及它们之间的单位运价如下表（单位：W）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "现在要我们求出一个总的运价最省的调运方案。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "设¥11，$12，…，134分别为各个仓库到各个工厂的调运数量（xx2为仓库A，到工厂B的调运数量，*z1为仓库Ag到工厂B1的调运数量），那么，由上表可知问题就是求出这些未知量，使这些未知量满足以上方程组并且要使总运价为最小。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "凭直观和经验也能找到较好的方案，但是，现代数学有一整套方法可以把这样一类的问题解决得尽善尽美。如果先对运价表进行纵横的变换：（方框边上和下边的数字就是要变换数字）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "这个意思就是因此，总运价S=S+Sz+S'=520+205+S'=725+S'。显然，当S'最小时，S也最小。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "我们在变换后的运价表（即S'的表）上运价为0的地方逐步填上运量，尽可能不填或少填在运价不是v地方根据原来的平衡表，不难填出一个方案这里，S'=0已是最小不过了，可知总运价已经取得了最小值。这就找到了总运价最省的调运方案。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "实际问题当然不会这样简单，也不会这样凑巧，但问题越是复杂，就越要精打细算。在国民经济中，这样一类的问题是很多的，物资调运、车船调度、机床组合、作物布局、节约用料、降低成本等等，虽然不完全是上面解法可以顺利解决的，但已经有一门数学分支——线性规划专门研究这类问题，这就是安排生产可以用数学方法的道为什么人造地球卫星的周期不能任意缩短？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "人造地球卫星绕地球旋转一周所需要的时间，称为一个周期。我国第一颗人造地球卫星的周期是114分钟。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "人造地球卫星的周期，是它运动规律的一个重要因素。有时，有些人会想到，能不能任意缩短周期，使人造卫星尽快地绕地球飞行呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "我们知道，人造地球卫星绕地球运动的轨道是椭圆形它的半长轴a和半短轴6当然都应该大于地球赤道半径（R=6378公里），否则，人造地球卫星就要落到地面上了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p012",
+      "before": "人们通过对天体运行的长期观察，发现行星（如地球）绕太阳运行时，行星运转周期T的平方与行星轨道的半长轴a的立方成正比，即其中ったご生か？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p013",
+      "before": "从，A是一个常数，它等于引力常数同太阳质量的乘积。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p014",
+      "before": "人造地球卫星绕地球运转时也要满足类似的规律，即其中，た二4双，这里，从是引力常数广利地球质量从的乘（1）式也可写作a二1下由于引力常数f=3862~厘米/秒克地球质量所以3862°✕5.98x1027厘米/秒23862°✕215x101公里1/分-✕38622✕10-14分2/公里”",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p015",
+      "before": "=0.184x14915044x10-14分2/公里3=2.74×10-8分2/公里”。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p016",
+      "before": "要使人造地球卫星不落在地面上，必须使a>R，由（2）式知Y一右＞R，因此这说明人造地球卫星绕地球运动的周期，不能小于84.3分钟。因为地球周围有一层大气包围着，当卫星运行周期接近于87分钟时，卫星就要进入离地面200公里的大气层，由于大气层的摩擦，会使卫星发热而陨落。所以卫星的运行周期不能任意缩短，而是有一定限度的。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "在生产安排上，经常会遇到怎样用最少的人力、物力完成一定的生产任务，或是使一定人力、物力完成最多的任务。从数学的角度来说，就是在一定条件下求极小值或极大值的问题。应用数学方法，往往可以帮助我们在复杂的数量关系中，找出最合理、最有效的方案。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "例如有一批工业物资，要由A₁、A₂、A₃三个仓库调运到B₁、B₂、B₃、B₄四个工厂去，假定每个仓库的存量和每个工厂的需量以及它们之间的单位运价如下表：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "table001",
+      "before": "",
+      "after": "平衡运价表（单位：吨/元）\n仓库/工厂 | B₁ | B₂ | B₃ | B₄ | 存量\nA₁ | 8，x₁₁ | 5，x₁₂ | 6，x₁₃ | 7，x₁₄ | 25\nA₂ | 9，x₂₁ | 3，x₂₂ | 7，x₂₃ | 5，x₂₄ | 25\nA₃ | 7，x₃₁ | 4，x₃₂ | 4，x₃₃ | 8，x₃₄ | 80\n需量 | 45 | 20 | 30 | 35 | 130",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "说明：仓库A₁应调出25吨，仓库A₂应调出25吨，仓库A₃应调出80吨；工厂B₁应调入45吨，工厂B₂应调入20吨，工厂B₃应调入30吨，工厂B₄应调入35吨；从仓库A₁运1吨物资到工厂B₁的运价为8元。余同。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "现在要我们求出一个总的运价最省的调运方案。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "设x₁₁，x₁₂，…，x₃₄分别为各个仓库到各个工厂的调运数量（x₁₂为仓库A₁到工厂B₂的调运数量，x₂₁为仓库A₂到工厂B₁的调运数量），那么，由上表可知：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "x₁₁＋x₁₂＋x₁₃＋x₁₄＝25\nx₂₁＋x₂₂＋x₂₃＋x₂₄＝25\nx₃₁＋x₃₂＋x₃₃＋x₃₄＝80\nx₁₁＋x₂₁＋x₃₁＝45　（x₁₁，x₁₂，…，x₃₄≥0）\nx₁₂＋x₂₂＋x₃₂＝20\nx₁₃＋x₂₃＋x₃₃＝30\nx₁₄＋x₂₄＋x₃₄＝35",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "问题就是求出这些未知量，使这些未知量满足以上方程组，并且要使总的运价",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "S＝8x₁₁＋5x₁₂＋6x₁₃＋7x₁₄＋9x₂₁＋3x₂₂＋7x₂₃＋5x₂₄＋\n　　7x₃₁＋4x₃₂＋4x₃₃＋8x₃₄",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "为最小。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "凭直观和经验也能找到较好的方案，但是，现代数学有一整套方法可以把这样一类的问题解决得尽善尽美。如果先对运价表进行纵横的变换：（方框边上和下边的数字就是要变换的数字）",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "[8 5 6 7；9 3 7 5；7 4 4 8] → [3 0 1 2；6 0 4 2；3 0 0 4] → [0 0 1 0；3 0 4 0；0 0 0 2]\n各行分别−5、−3、−4；再令第1列−3、第4列−2。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "这个意思就是：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "[8 5 6 7；9 3 7 5；7 4 4 8]＝[5 5 5 5；3 3 3 3；4 4 4 4]＋[3 0 0 2；3 0 0 2；3 0 0 2]＋[0 0 1 0；3 0 4 0；0 0 0 2]\nS＝8x₁₁＋5x₁₂＋6x₁₃＋7x₁₄＋9x₂₁＋3x₂₂＋7x₂₃＋5x₂₄＋7x₃₁＋4x₃₂＋4x₃₃＋8x₃₄\nS₁＝5（x₁₁＋x₁₂＋x₁₃＋x₁₄）＋3（x₂₁＋x₂₂＋x₂₃＋x₂₄）＋4（x₃₁＋x₃₂＋x₃₃＋x₃₄）＝5×25＋3×25＋4×80＝520（元）\nS₂＝3（x₁₁＋x₂₁＋x₃₁）＋2（x₁₄＋x₂₄＋x₃₄）＝3×45＋2×35＝205（元）\nS′＝x₁₃＋3x₂₁＋4x₂₃＋2x₃₄",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "因此，总运价S＝S₁＋S₂＋S′＝520＋205＋S′＝725＋S′。显然，当S′最小时，S也最小。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "我们在变换后的运价表（即S′的表）上运价为0的地方逐步填上运量，尽可能不填或少填在运价不是0的地方，根据原来的平衡表，不难填出一个方案：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "table002",
+      "before": "",
+      "after": "调运方案（单位：吨/元）\n仓库/工厂 | B₁ | B₂ | B₃ | B₄ | 存量\nA₁ | 0 | 0 | 1 | 0，25 | 25\nA₂ | 3 | 0，15 | 4 | 0，10 | 25\nA₃ | 0，45 | 0，5 | 0，30 | 2 | 80\n需量 | 45 | 20 | 30 | 35 | 130",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "这里，S′＝0已是最小不过了，可知总运价S＝725＋S′＝725（元）已经取得了最小值。这就找到了总的运价最省的调运方案。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "实际问题当然不会这样简单，也不会这样凑巧，但问题越是复杂，就越要精打细算。在国民经济中，这样一类的问题是很多的，物资调运、车船调度、机床组合、作物布局、节约用料、降低成本等等，虽然不完全是上面的解法可以顺利解决的，但已经有一门数学分支——线性规划，专门研究这类问题，这就是安排生产可以用数学方法的道理。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "fig-transport-input-original",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-input-original.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-transport-reduction-original",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-reduction-original.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-transport-decomposition-original",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-decomposition-original.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-transport-solution-original",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-solution-original.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Full PDF page 315, printed 301, including the part of article 114 and its figures."
+    },
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "Full PDF page 316, printed 302, including the part of article 114 and its figures."
+    },
+    {
+      "pdf_page": 317,
+      "view": "full_page",
+      "note": "Full PDF page 317, printed 303, including the part of article 114 and its figures."
+    },
+    {
+      "pdf_page": 318,
+      "view": "full_page",
+      "note": "Full PDF page 318, printed 304, including the part of article 114 and its figures."
+    }
+  ],
+  "images": []
+}

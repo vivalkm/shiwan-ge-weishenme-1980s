@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B170-数学_1-032-a1e96cc006",
+  "kind": "article_transcription",
+  "article_id": "数学_1:032",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "a1e96cc006876bd128943b942e2b393a2e2451e5bf97585bd8eecf13f7a67807",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:30:26.119706+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 69: independent decimal heading and its first two displayed decimal examples. Printed 70: finite and recurring examples and first general formula, including exact denominator values. Printed 71: second general formula, worked examples and four exercises; ends with 王梓坤. Printed 72 starts a different article.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    83,
+    84,
+    85
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "72",
+      "after": "71",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "任何真分数，或者是一个有限小数，或者是一个循环小数，例如是有限小数，因为它只有有限多位（小数点后只有两位）；而是循环小数，它有无限多位，按照“243”、“243”循环下去，没完没了。我们称“243”为一个“循环节”。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "如果把分数化成小数，只要用分母除分子就行了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "现在来讨论反面的问题：假设先给了一个小数，怎样把它化为分数呢？如果这是有限小数，那很好办，例如由此可见，只要把小数点后的数当作分子，再用100⋯0去除就行了；0的个数，等于小数点后面的数的位数。这条规则可以用下面的公式来表达（共1个0）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "这里，每个a代表任何一个非负整数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "上面说的是有限小数的化法；循环小数又如何呢？乍一看来，问题似乎困难得多，因为循环小数有无限多位。其实不然，也容易得很。例如如果你不信，只要倒转来验算就行了。用9除2，必得其余两个等式也可同样证明。根据这些例子，可以总结出一条规律：要把象上面形式循环小数化为分数只要把一个循环节当作分子，把99……9当作分母就行了；9的个数应等于分子的位数。这条规则也可以用公式来表达（共1个9）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "（1）（2）两式非常相象，很容易记住。我们再举一些例子左面四题请你自己试试。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "任何真分数，或者是一个有限小数，或者是一个循环小数，例如：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "1/4＝0.25",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "是有限小数，因为它只有有限多位（小数点后只有两位）；而",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "243/999＝0.243243243……",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "是循环小数，它有无限多位，按照“243”、“243”循环下去，没完没了。我们称“243”为一个“循环节”。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "如果把分数化成小数，只要用分母除分子就行了。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "现在来讨论反面的问题：假设先给了一个小数，怎样把它化为分数呢？如果这是有限小数，那很好办，例如：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "0.2＝2/10＝1/5；　　　0.25＝25/100＝1/4；\n0.437＝437/1000；　　0.3129＝3129/10000。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "由此可见，只要把小数点后的数当作分子，再用100……0去除就行了；0的个数，等于小数点后面的数的位数。这条规则可以用下面的公式来表达：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "0.a₁a₂……aₙ＝(a₁a₂……aₙ)/(100……0)　（共n个0）　（1）",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "这里，每个 a 代表任何一个非负整数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "上面说的是有限小数的化法；循环小数又如何呢？乍一看来，问题似乎困难得多，因为循环小数有无限多位。其实不然，也容易得很。例如：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq005",
+      "before": "",
+      "after": "0.222……＝2/9；\n0.353535……＝35/99；\n0.402402402……＝402/999＝134/333。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "如果你不信，只要倒转来验算就行了。用9除2，必得0.222……；其余两个等式也可同样证明。根据这些例子，可以总结出一条规律：要把象上面形式的循环小数化为分数，只要把一个循环节当作分子，把99……9当作分母就行了；9的个数应等于分子的位数。这条规则也可以用公式来表示：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq006",
+      "before": "",
+      "after": "0.a₁a₂……aₙ a₁a₂……aₙ a₁a₂……aₙ……\n＝(a₁a₂……aₙ)/(99……9)　（共n个9）　（2）",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "（1）（2）两式非常相象，很容易记住。我们再举一些例子：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq007",
+      "before": "",
+      "after": "0.272727……＝27/99＝3/11；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq008",
+      "before": "",
+      "after": "1.42272727……＝1.42＋\n(0.272727)/10²＝1.42＋27/99×1/10²\n＝142/100＋3/1100＝313/220；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq009",
+      "before": "",
+      "after": "0.0313131……＝1/10×0.313131……\n＝1/10×31/99＝31/990；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq010",
+      "before": "",
+      "after": "3.457457457……＝3＋457/999\n　　　　　　　＝3 457/999。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq011",
+      "before": "",
+      "after": "2.00313131……＝？\n3.0012252525……＝？\n0.727272……＝？\n0.0213213213……＝？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "左面四题请你自己试试。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p071_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-calculating-recurring-decimals",
+      "before": "",
+      "after": "assets/restored/数学_1/032-calculating-recurring-decimals.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Full PDF page 83, printed 69, including the part of article 032 and its figures."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Full PDF page 84, printed 70, including the part of article 032 and its figures."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Full PDF page 85, printed 71, including the part of article 032 and its figures."
+    }
+  ],
+  "images": []
+}

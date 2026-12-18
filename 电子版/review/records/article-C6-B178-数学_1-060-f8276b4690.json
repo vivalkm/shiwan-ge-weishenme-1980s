@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B178-数学_1-060-f8276b4690",
+  "kind": "article_transcription",
+  "article_id": "数学_1:060",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "f8276b46902cadb7302c9bc4020d643e8c324c1d7191759515035e5db3f6572e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:35:41.067439+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    165,
+    166,
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "路明",
+      "after": "杨荣祥",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "现在先列表计算如下（去年）1/2/3在二月份里，这对兔子生了一对小兔，总共是2对；在三月份里，仍然只有原来的一对能生小兔，所以总共是3对；在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了；在五月份里，又增加了三月份出生的兔子生小兔，这一个月就能生3对，所以总共有8对；依同样的方法算出各个月份兔子的总数，如表中所列出的数目。",
+      "after": "现在先列表计算如下：在二月份里，这对兔子生了一对小兔，总共是2对；在三月份里，仍然只有原来的一对能生小兔，所以总共是3对；在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了；在五月份里，又增加了三月份出生的兔子生小兔，这一个月就能生3对，所以总共有8对；依同样的方法算出各个月份兔子的总数，如表中所列出的数目。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p004",
+      "before": "从表中所列各个月份的兔子对数，我们发现了一个有趣的规律，就是后面一个月的兔子总数，恰好等于前面两个月的兔子总数的和。现在把各月份的兔子对数，排成一列数为上面这一列数就称为斐波那契数列。这数列的每项叫做斐波那契数。",
+      "after": "从表中所列各个月份的兔子对数，我们发现了一个有趣的规律，就是后面一个月的兔子总数，恰好等于前面两个月的兔子总数的和。现在把各月份的兔子对数，排成一列数为：上面这一列数就称为斐波那契数列。这数列的每项叫做斐波那契数。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "前面表中各月份兔子的对数，是一步一步地推算出来的，倘使月份再长一些，仍然用这方法推算就感到不方便了。如果运用一些数学知识和数学方法，就可得到斐波那契数计算公式。",
+      "after": "前面表中各月份兔子的对数，是一步一步地推算出来的，倘使月份再长一些，仍然用这方法推算就感到不方便了。如果运用一些数学知识和数学方法，就可得到斐波那契数的计算公式。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p006",
+      "before": "根据斐波那契数的性质：后面那个数，总是等于它前面两个数的和。用数学归纳法就可以得出计算斐波那契数列第（m+n）项的公式：应用这个公式时，要先已知等式右边那几个数，在一般情况下，m与n可以取得接近些，对计算是有利的。",
+      "after": "根据斐波那契数的性质：后面那个数，总是等于它前面两个数的和。用数学归纳法就可以得出计算斐波那契数列第（m＋n）项的公式：应用这个公式时，要先已知等式右边那几个数，在一般情况下，m与n可以取得接近些，对计算是有利的。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p007",
+      "before": "现在让我们来算两个题目：1.求斐波那契数列的第25项，即求a25。我们取m=13，16=12，使m+1=25。代入公式，得=144+83（鹽泡醬務聚智数覽鈉.）",
+      "after": "现在让我们来算两个题目：1. 求斐波那契数列的第25项，即求a₂₅。我们取m＝13，n＝12，使m＋n＝25。代入公式，得",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p008",
+      "before": "2.求斐波那契数列的第24项，即求G210我们取m=12,1=12，使m+1=24。代入公式，得",
+      "after": "2. 求斐波那契数列的第24项，即求a₂₄。我们取m＝12，n＝12，使m＋n＝24。代入公式，得",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "现在先列表计算如下：在二月份里，这对兔子生了一对小兔，总共是2对；在三月份里，仍然只有原来的一对能生小兔，所以总共是3对；在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了；在五月份里，又增加了三月份出生的兔子生小兔，这一个月就能生3对，所以总共有8对；依同样的方法算出各个月份兔子的总数，如表中所列出的数目。",
+      "after": "现在先列表计算如下：\n\n在二月份里，这对兔子生了一对小兔，总共是2对；在三月份里，仍然只有原来的一对能生小兔，所以总共是3对；在四月份里，因为二月份出生的兔子会生小兔子，因此，这个月生了2对小兔，总共就有5对了；在五月份里，又增加了三月份出生的兔子生小兔，这一个月就能生3对，所以总共有8对；依同样的方法算出各个月份兔子的总数，如表中所列出的数目。",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "从表中所列各个月份的兔子对数，我们发现了一个有趣的规律，就是后面一个月的兔子总数，恰好等于前面两个月的兔子总数的和。现在把各月份的兔子对数，排成一列数为：上面这一列数就称为斐波那契数列。这数列的每项叫做斐波那契数。",
+      "after": "从表中所列各个月份的兔子对数，我们发现了一个有趣的规律，就是后面一个月的兔子总数，恰好等于前面两个月的兔子总数的和。现在把各月份的兔子对数，排成一列数为：\n\n上面这一列数就称为斐波那契数列。这数列的每项叫做斐波那契数。",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "p006",
+      "before": "根据斐波那契数的性质：后面那个数，总是等于它前面两个数的和。用数学归纳法就可以得出计算斐波那契数列第（m＋n）项的公式：应用这个公式时，要先已知等式右边那几个数，在一般情况下，m与n可以取得接近些，对计算是有利的。",
+      "after": "根据斐波那契数的性质：后面那个数，总是等于它前面两个数的和。用数学归纳法就可以得出计算斐波那契数列第（m＋n）项的公式：\n\n应用这个公式时，要先已知等式右边那几个数，在一般情况下，m与n可以取得接近些，对计算是有利的。",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "p007",
+      "before": "现在让我们来算两个题目：1. 求斐波那契数列的第25项，即求a₂₅。我们取m＝13，n＝12，使m＋n＝25。代入公式，得",
+      "after": "现在让我们来算两个题目：\n\n1. 求斐波那契数列的第25项，即求a₂₅。我们取m＝13，n＝12，使m＋n＝25。代入公式，得",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "table-rabbit-months",
+      "before": "",
+      "after": "月份\t12（去年）\t1\t2\t3\t4\t5\t6\t7\t8\t9\t10\t11\t12\n兔子的对数\t1\t1\t2\t3\t5\t8\t13\t21\t34\t55\t89\t144\t233",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-fibonacci-series",
+      "before": "",
+      "after": "1，1，2，3，5，8，……233，……",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-fibonacci-identity",
+      "before": "",
+      "after": "aₘ₊ₙ＝aₘ₋₁·aₙ＋aₘ·aₙ₊₁。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-fibonacci-25",
+      "before": "",
+      "after": "a₁₃₊₁₂＝a₁₃₋₁·a₁₂＋a₁₃·a₁₂₊₁\n　　　　＝a₁₂²＋a₁₃²\n　　　　＝144²＋233²（因为斐波那契数的第12项是144，第13项是233。）\n∴ a₂₅＝75025。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-fibonacci-24",
+      "before": "",
+      "after": "a₁₂₊₁₂＝a₁₂₋₁·a₁₂＋a₁₂·a₁₂₊₁\n　　　　＝a₁₁·a₁₂＋a₁₂·a₁₃\n　　　　＝a₁₂（a₁₁＋a₁₃）\n　　　　＝144（89＋233）。\n∴ a₂₄＝46368。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p152_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-two-rabbits-to-233",
+      "before": "",
+      "after": "assets/restored/数学_1/060-two-rabbits-to-233.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Full PDF page 165, printed 151, including the part of article 060 and its figures."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Full PDF page 166, printed 152, including the part of article 060 and its figures."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Full PDF page 167, printed 153, including the part of article 060 and its figures."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Full PDF page 168, printed 154, including the part of article 060 and its figures."
+    }
+  ],
+  "images": []
+}

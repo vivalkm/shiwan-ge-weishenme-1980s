@@ -4,121 +4,349 @@
   "volume_id": "数学_1",
   "legacy_n": 80,
   "title": "为什么正多面体只有五种？",
-  "author": "",
+  "author": "黄松年",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "在一些结晶体中，常见到一些特殊形状的多面体，它们的每一个面是全等的正多边形，每一个多面角是全等的正多面角。象这些结晶体，都是正多面体。在建筑雕刻和工艺美术方面，正多面体的图形就见得更多了。尽管正多面体图形见得多，但它的图形只有五种，这是为什么呢？",
-      "pdf_pages": null
+      "text": "在一些结晶体中，常见到一些特殊形状的多面体，它们的每一个面是全等的正多边形，每一个多面角是全等的正多面角。象这些结晶体，都是正多面体。在建筑雕刻和工艺美术方面，正多面体的图形就见得更多了。尽管正多面体的图形见得多，但它的图形只有五种，这是为什么呢？",
+      "pdf_pages": [
+        226
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "十七世纪，瑞士有一个杰出数学家欧拉曾经证明了这个问题。",
-      "pdf_pages": null
+      "pdf_pages": [
+        226
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "欧拉首先对一般多面体面数、棱数、顶点数之间相互制约的关系，指出了一些规律。令E表示多面体棱数V表示多面体的顶点数，F表示多面体的面数。他提出了一个函数解析式：E=V+F-2。为了表彰他的功绩，在数学上叫做欧拉公式。",
-      "pdf_pages": null
+      "text": "欧拉首先对一般多面体的面数、棱数、顶点数之间相互制约的关系，指出了一些规律。令E表示多面体的棱数，V表示多面体的顶点数，F表示多面体的面数。他提出了一个函数解析式：E＝V＋F−2。为了表彰他的功绩，在数学上叫做欧拉公式。",
+      "pdf_pages": [
+        226
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "这个欧拉公式，可用直观方法来推导任何一个多面体，都可以看成是由若干个多边形为面所拼合而成的。",
-      "pdf_pages": null
+      "text": "这个欧拉公式，可用直观方法来推导：",
+      "pdf_pages": [
+        226
+      ]
+    },
+    {
+      "id": "p004-polyhedron",
+      "kind": "paragraph",
+      "text": "任何一个多面体，都可以看成是由若干个多边形为面所拼合而成的。",
+      "pdf_pages": [
+        226
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "如果先取一个n多边形面，这样，有n个顶点和n条棱（多边形边看成是多面体的棱）因此，E=V，也就是E=Vi+（1-1）。",
-      "pdf_pages": null
+      "text": "如果先取一个n多边形的面，这样，有n个顶点和n条棱（多边形的边看成是多面体的棱）因此，E₁＝V₁，也就是E₁＝V₁＋（1−1）。",
+      "pdf_pages": [
+        226
+      ]
+    },
+    {
+      "id": "fig-one-polygon-face",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        226
+      ],
+      "asset": "assets/restored/数学_1/080-one-polygon-face.png",
+      "asset_sha256": "f955d63aeb1700488f2a7fd8584f2927d2f0ef5a66a50192c9f5a78a41b91cd3"
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "如果取两个多边形为面，这时必有一条棱重合且有两个顶点重合，因此，增加的棱数比增加的顶点数要多1。",
-      "pdf_pages": null
+      "pdf_pages": [
+        226,
+        227
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "所以Eュ=Va+1，也就是Eュ=Va+如果取三个多边形为面，这时必有两条棱或三条棱重合，且有四个顶点重合，因此，增加的棱数总比增加的顶点数要多1。",
-      "pdf_pages": null
+      "text": "所以E₂＝V₂＋1，也就是E₂＝V₂＋（2−1）。",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "fig-two-polygon-faces",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        227
+      ],
+      "asset": "assets/restored/数学_1/080-two-polygon-faces.png",
+      "asset_sha256": "6f062bfe547a08a91e5ef68d1a8fa17ef9f915fb9a6975fc871b1efe020bfc91"
+    },
+    {
+      "id": "p007-three-faces",
+      "kind": "paragraph",
+      "text": "如果取三个多边形为面，这时必有两条棱或三条棱重合，且有四个顶点重合，因此，增加的棱数总比增加的顶点数要多1。",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "fig-three-polygon-faces",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        227
+      ],
+      "asset": "assets/restored/数学_1/080-three-polygon-faces.png",
+      "asset_sha256": "81135fee7ec39a53cc6b2a2e69ae035dbe934beb4601c03a2ac3bc38e3ce822e"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "所以E=Va+2也就是E=Va+（3-1）。依次类推，可以得到因为多面体面数为，在下-1个面的基础上，如果再添上一个面，就是有下个面的多面体。但最后加上的第F个面的边，与原来F-1个面所组成的空间图形有关的棱是重合，且顶点也是重合的，因此，棱数没有增加，顶点数也没有增加，所以EァニVァ+（F-1）-1，也就是E=V+F-2。",
-      "pdf_pages": null
+      "text": "所以E₃＝V₃＋2，也就是E₃＝V₃＋（3−1）。",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "p008-induction",
+      "kind": "paragraph",
+      "text": "依次类推，可以得到：",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "eq-induction-expansion",
+      "kind": "equation",
+      "text": "E₄＝V₄＋（4−1），E₅＝V₅＋（5−1），…… E_(F−1)＝V_(F−1)＋（F−1）−1。",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "p008-last-face",
+      "kind": "paragraph",
+      "text": "因为多面体的面数为F，在F−1个面的基础上，如果再添上一个面，就是有F个面的多面体。但最后加上的第F个面的边，与原来F−1个面所组成的空间图形有关的棱是重合的，且顶点也是重合的，因此，棱数没有增加，顶点数也没有增加，所以，E_F＝V_F＋（F−1）−1，也就是E＝V＋F−2。",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "id": "fig-last-face-of-polyhedron",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        227
+      ],
+      "asset": "assets/restored/数学_1/080-last-face-of-polyhedron.png",
+      "asset_sha256": "2778f68a605eea0a63ba0f64e8a36f993b57961bccac64c0c32191c3dc129cae"
     },
     {
       "id": "p009",
       "kind": "paragraph",
       "text": "现在我们再来运用欧拉公式证明正多面体只有五种。",
-      "pdf_pages": null
+      "pdf_pages": [
+        227
+      ]
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "假设组成正多面体每个面的边数为m，那么，F个面共有mF条棱，但每一条棱为相邻两个面所公有，因此假设组成正多面体的每一个顶点上的正多面角有n条棱，那么，V个顶点共有nV条棱，但每一条棱有两个顶点因此F-2V=2，代入欧拉公式所以变形得用正三角形为面构成的正多面体是怎样的呢？",
-      "pdf_pages": null
+      "text": "假设组成正多面体每个面的边数为m，那么，F个面共有mF条棱，但每一条棱为相邻两个面所公有，因此，",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "eq-edges-faces",
+      "kind": "equation",
+      "text": "mF＝2E。……………………（1）",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "p010-vertices",
+      "kind": "paragraph",
+      "text": "假设组成正多面体的每一个顶点上的正多面角有n条棱，那么，V个顶点共有nV条棱，但每一条棱有两个顶点，因此",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "eq-edges-vertices",
+      "kind": "equation",
+      "text": "nV＝2E。……………………（2）",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "eq-recast-euler",
+      "kind": "equation",
+      "text": "所以　F＝2E/m，V＝2E/n，代入欧拉公式\n则　　E＝2E/n＋2E/m−2，\n变形得　1/E＝1/n＋1/m−1/2。……………………（3）",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "p010-triangles",
+      "kind": "paragraph",
+      "text": "用正三角形为面构成的正多面体是怎样的呢？",
+      "pdf_pages": [
+        228
+      ]
     },
     {
       "id": "p011",
       "kind": "paragraph",
-      "text": "由于多面角它面角的和只能小于360°，而正三角形内角是60°，因此，用正三角形组成的正多面角只可能有：正三面角、正四面角和正五面角三种，为什么不能组成正六面角？如果存在的话，那么，它的面角的和是6x60°=360°，这就拼成一个平面而不是一个多面角了。",
-      "pdf_pages": null
+      "text": "由于多面角它的面角的和只能小于360°，而正三角形内角是60°，因此，用正三角形组成的正多面角只可能有：正三面角、正四面角和正五面角三种，为什么不能组成正六面角？如果存在的话，那么，它的面角的和是6×60°＝360°，这就拼成一个平面而不是一个多面角了。",
+      "pdf_pages": [
+        228
+      ]
     },
     {
       "id": "p012",
       "kind": "paragraph",
-      "text": "因此，当m=3时若1=3代入上面（1）、（3）两式可得同理：若n=4，则E=12,F=8；",
-      "pdf_pages": null
+      "text": "因此，当m＝3时若n＝3，代入上面（1）、（3）两式可得：",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "eq-tetrahedron",
+      "kind": "equation",
+      "text": "E＝6，F＝4。",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "p012-octahedron",
+      "kind": "paragraph",
+      "text": "同理：若n＝4，则E＝12，F＝8；",
+      "pdf_pages": [
+        228
+      ]
     },
     {
       "id": "p013",
       "kind": "paragraph",
-      "text": "若化=5，则E=30,F=20。",
-      "pdf_pages": null
+      "text": "若n＝5，则E＝30，F＝20。",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "id": "fig-three-triangle-faced-polyhedra",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        229
+      ],
+      "asset": "assets/restored/数学_1/080-three-triangle-faced-polyhedra.png",
+      "asset_sha256": "fb952c13f36a6b34c7ff6e988e7a6da19c53871ee3ba421548e90228a24da2c7"
     },
     {
       "id": "p014",
       "kind": "paragraph",
-      "text": "这就是说：用正三角形为面，只能构成正四面体、正八面体。正二十面体三种。",
-      "pdf_pages": null
+      "text": "这就是说：用正三角形为面，只能构成正四面体、正八面体、正二十面体三种。",
+      "pdf_pages": [
+        229
+      ]
     },
     {
       "id": "p015",
       "kind": "paragraph",
       "text": "用正方形为面构成的正多面体是怎样的呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        229
+      ]
     },
     {
       "id": "p016",
       "kind": "paragraph",
-      "text": "正方形内角是90，因此，用正方形只能组成正三面因此，当m=4，且n=3时代入（1）、（3）两式可得这就是说，用正方形为面，只能构成一个正六面体。",
-      "pdf_pages": null
+      "text": "正方形的内角是90°，因此，用正方形只能组成正三面角。因此，当m＝4，且n＝3时，代入（1）、（3）两式可得：",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "id": "eq-cube",
+      "kind": "equation",
+      "text": "E＝12，F＝6。",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "id": "p016-cube",
+      "kind": "paragraph",
+      "text": "这就是说，用正方形为面，只能构成一个正六面体。",
+      "pdf_pages": [
+        229
+      ]
     },
     {
       "id": "p017",
       "kind": "paragraph",
-      "text": "用正五边形为面构成的正多面体又怎样的呢？",
-      "pdf_pages": null
+      "text": "用正五边形为面构成的正多面体又是怎样的呢？",
+      "pdf_pages": [
+        229
+      ]
     },
     {
       "id": "p018",
       "kind": "paragraph",
-      "text": "正五边形的内角是108，因此，用正五边形只能组成正三面角。因此，当m=5，且亿=3时代入（1）、（3）两式可得这就是说，用正正六面体五边形只能构成一个正十二面体。",
-      "pdf_pages": null
+      "text": "正五边形的内角是108°，因此，用正五边形只能组成正三面角。因此，当m＝5，且n＝3时，代入（1）、（3）两式可得：",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "id": "eq-dodecahedron",
+      "kind": "equation",
+      "text": "E＝30，F＝12。",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "id": "p018-dodecahedron",
+      "kind": "paragraph",
+      "text": "这就是说，用正五边形只能构成一个正十二面体。",
+      "pdf_pages": [
+        229,
+        230
+      ]
+    },
+    {
+      "id": "fig-cube-and-dodecahedron",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        229
+      ],
+      "asset": "assets/restored/数学_1/080-cube-and-dodecahedron.png",
+      "asset_sha256": "151da371d9b7426a550fa182d56e9825c3b48a224c69ebd98cf4e4adf104b11e"
     },
     {
       "id": "p019",
       "kind": "paragraph",
-      "text": "由此可见，正多面体只能包括正四面体、正六面体、正八面体、正十二面体和正二十面体五种图形。（黄松年）",
-      "pdf_pages": null
+      "text": "由此可见，正多面体只能包括正四面体、正六面体、正八面体、正十二面体和正二十面体五种图形。",
+      "pdf_pages": [
+        230
+      ]
     }
   ],
   "source": {
@@ -156,8 +384,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B183-数学_1-080-78d7b5848f"
+    ]
   },
   "publication": {
     "cids": [

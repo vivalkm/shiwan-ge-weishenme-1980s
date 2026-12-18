@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-038-ef127e979f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:038",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "ef127e979f8ca8b45356e9bdfb734b5a633ffdb1f64fd3fb2d2ad057c1cc8f9f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:35.432438+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 90; observed fragments: 数学_1:new:number-guessing, 数学_1:038. Printed 91; observed fragments: 数学_1:038. Printed 92; observed fragments: 数学_1:038.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    104,
+    105,
+    106
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谈祥柏",
+      "after": "邱调梅",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "97",
+      "after": "92",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.legacy_end_exclusive",
+      "before": "97",
+      "after": "93",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "如果你把自己的年龄乘以67，然后把乘积末二位数字告诉我，我就能马上说出你的年龄你相信吗？",
+      "after": "如果你把自己的年龄乘以67，然后把乘积末二位的数字告诉我，我就能马上说出你的年龄来。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "你相信吗？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002",
+      "before": "例如：一个少先队员的年龄是14岁，就把67x14=938。他只要把这乘积的末两位数字（38）告诉我，我立刻就能知道他是14岁。",
+      "after": "例如：一个少先队员的年龄是14岁，就把67×14=938。他只要把这乘积的末两位数字（38）告诉我，我立刻就能知道他是14岁。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005",
+      "before": "这是利用了67x3=201的性质。这个少先队员报出38这个数，我只要把38x3=114。那么，14就是他的年龄。",
+      "after": "这是利用了67×3=201的性质。这个少先队员报出38这个数，我只要把38×3=114。那么，14就是他的年龄。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p009",
+      "before": "先看看这些表的造法。因为表一到表五的第一个数字为：1、2、4、8、16，从这五个数中任意取出两个到五个数相加，一共可得31个不同的数。把所得的和数分别填入以各表第一个数字为加数的表里。例如3=1+2，就把3分别填入表一和表二；11=1+2+8，就把11分别填入表一表二和表四等等。",
+      "after": "先看看这些表的造法。因为表一到表五的第一个数字为：1、2、4、8、16，从这五个数中任意取出两个到五个数相加，一共可得31个不同的数。把所得的和数分别填入以各表的第一个数字为加数的表里。例如3=1+2，就把3分别填入表一和表二；11=1+2+8，就把11分别填入表一、表二和表四等等。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "table-binary-age",
+      "before": "",
+      "after": "表一   表二   表三   表四   表五\n 1      2      4      8     16\n 3      3      5      9     17\n 5      6      6     10     18\n 7      7      7     11     19\n 9     10     12     12     20\n11     11     13     13     21\n13     14     14     14     22\n15     15     15     15     23\n17     18     20     24     24\n19     19     21     25     25\n21     22     22     26     26\n23     23     23     27     27\n25     26     28     28     28\n27     27     29     29     29\n29     30     30     30     30\n31     31     31     31     31",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p012",
+      "before": "老师是怎样判别谁算得对的？“你们各人都随便设想一个四位数，不要告诉我！”老师吩咐孩子们。“怎么样，想好了吗？”",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p013",
+      "before": "“好•…现在把你想好四位数的第一个数码移到这个数的末尾。这不是得到了另一个四位数了吗？”老师继续说，“再把这两个四位数相加。比方，你设想是1234，那么，就把1234和2341相加。现在你们把各人加得结果告诉我。”",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p014",
+      "before": "孩子们很高兴，纷纷地把结果读出来小明说，8612；小珍说，4322；小华说，9867；小芹说“哈哈，你们呐——，除了小华算对了以外，小明、小珍和小芹都算错了。”",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p015",
+      "before": "于是，小明、小珍和小芹都重新计算了一下，果然，老师说得不错，的确是算错了。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p016",
+      "before": "这真奇怪呀！",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p017",
+      "before": "孩子们惊奇地望着老师，心里想：“老师的本领真不小，我们心里想的什么数，她并不知道，可是她怎么能猜出谁对谁错呢？”",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p018",
+      "before": "后来，老师也就把秘密讲给孩子们听了：“原来呀，无论你想的数是什么，把第一个数码移到后面去之后，这两个四位数相加，其和一定能被11整除！”",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p019",
+      "before": "比方，四位数是1000a+1006+10c+d，那么，第一位移至末尾去之后，新的四位数是10006+100c+10d+a，因此，这两个四位数相加，其和就是这个和数中的每一部分都能被11整除，这也就说明这个和数也能被11整除。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p020",
+      "before": "检查一个数能不能让11整除，是很方便的，所以老师能较快地判别孩子们的计算是不是准确。现在，除了小华说的9867之外，小明、小珍和小芹所报出来的数都不能让11整除，所以说，他们的计算是错的！",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p021",
+      "before": "为什么乘红、蓝两路电车的次数会相差得很远？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p022",
+      "before": "有一位小朋友居住在一条街上，行驶着红、蓝两路电车，这两路电车的数目相同，并且都是每隔10分钟就驶过一辆。这位小朋友几乎每天都要坐一次电车，这两条路线对他来说是一样的，都可以到达学校。他上车的时间是没有一定的，只要看见一辆电车来了就乘上去，不管是红的还是蓝的。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p023",
+      "before": "照理，他乘每种电车的次数，应各占总次数的一半，因为乘两种电车的机会是相等的。就算是乘两种电车次数不恰恰一致，也应该相差不多。这位小朋友把每次乘车情况记下来，记了几个月之后，竟发觉坐红色电车次数是总数90%，而坐蓝色电车的次数只有10%，电车运行情况是完全正常的，为什么会出现这种现象呢？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p024",
+      "before": "粗看一下，似乎不可理解，但事后了解到：原来每一辆蓝色电车以后要隔9分钟才有一辆红色电车，而每一辆红色电车之后只隔一分钟就有一辆蓝色电车开过。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p025",
+      "before": "例如蓝色电车照下列时间行驶而红色电车的时间是这样，这位小朋友如果在6.00到6.09之间到达电车站，他乘到的必定是红色电车，只有在6.09到6.10之间到达，他才能乘到蓝色电车，所以它们的机会是1与9之比。问题的关键也就在这里。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p026",
+      "before": "会不会出现从头到尾完全相同的棋局？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p027",
+      "before": "我们常常下棋。在那千万盘棋局里，会不会出现从头到尾完全相同的棋局呢？我们不妨从数学的角度来看看。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p028",
+      "before": "譬如下围棋，围棋盘上有361个位置。从理论上来讲第一个子就可以有361种下法（如果先布4子的有357种下法）。当然，第一子不会放在最外面的边线上的，事实上可摆的位置不会这么多。我们算它50个可能吧。实际上第二子可以放的位置，当然不止50个，这里我们不妨假定它也是50个可能吧。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p029",
+      "before": "这样，黑白各下一子的变化就可以有50x50=2500种。如果黑白各下50子，假定每一子都有50种不同下法那么，总的变化就得50100。这个数约有170位整数。我们用亿、万这些数作单位来谈是谈不清楚的。不要说下棋，就是简单地数数，我们用普通速度从1数到100约需50秒钟。在100以后的数，数起来位数越多，当然时间越长。就拿这个速度来说，数1000要500秒钟，数1亿要50000000秒钟（约14000小时）。一天24小时，不睡不吃，也得要数500天。一个100岁的人，从生出来就数起，数到100岁，不过36525天，还数不到100亿，只有11位整数呢！而170位整数数还要比它大10159倍呢？你看，重复附机会是多少分之我们再来看看下象棋的情况如何。象棋棋局，看起来子是少一点，而且开局的时候，一般变化也不是太多。但是后来厮杀的时候，变化较多，一只车就可以前后左右有十来种走法，所以，下一步棋有10种到20种变化也是完全可能。如果双方各走30步，那么变化也有1080即61位整数的数，比起刚才一生数数也只能数到11位整数的数，倍数还是大得说不清楚。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p030",
+      "before": "所以一般说来，下棋，从头到尾完全相同的棋局，其可能性是极小的。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p090_0.jpg, assets/illus/数学_1/p092_0.jpg, assets/illus/数学_1/p093_0.jpg, assets/illus/数学_1/p095_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-age-guessing-cartoon",
+      "before": "",
+      "after": "assets/restored/数学_1/038-age-guessing-cartoon.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full PDF page 104, printed 90, including the part of article 038 and its figures."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Full PDF page 105, printed 91, including the part of article 038 and its figures."
+    },
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Full PDF page 106, printed 92, including the part of article 038 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -3,44 +3,128 @@
   "id": "数学_1:089",
   "volume_id": "数学_1",
   "legacy_n": 89,
-  "title": "为什么直径增大|倍，球的体积就增大到8倍？",
-  "author": "赵宪初",
+  "title": "为什么直径增大1倍，球的体积就增大到8倍？",
+  "author": "赵易林",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "一碗糯米粉可以搓100只汤团；如果要搓直径比原来大1倍的100只汤团，该用几碗糯米粉？也许你会说：要用两碗糯米粉：不，太少了。那么四碗？还是少！告诉你，要用八碗糯米粉。",
-      "pdf_pages": null
+      "pdf_pages": [
+        248,
+        249
+      ],
+      "text": "一碗糯米粉可以搓100只汤团；如果要搓直径比原来大1倍的100只汤团，该用几碗糯米粉？也许你会说：要用两碗糯米粉！不，太少了。那么四碗？还是少！告诉你，要用八碗糯米粉。"
+    },
+    {
+      "id": "fig-balance",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        249
+      ],
+      "asset": "assets/restored/数学_1/089-balance.png",
+      "asset_sha256": "8ceb7a429c651eec3616ae7131b4078c4a4e43d5cc9be4bb5b09542d4ebc2326"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "两个铅球，左边一个的直径比右边一个大1倍。倘若右边一个铅球重5斤左边一个铅球重多少斤？如果你猜它重40斤，那就猜对了。因为40斤是5斤的8倍。",
-      "pdf_pages": null
+      "pdf_pages": [
+        249
+      ],
+      "text": "两个铅球，左边一个的直径比右边一个大1倍。倘若右边一个铅球重5斤，左边一个铅球重多少斤？如果你猜它重40斤，那就猜对了。因为40斤是5斤的8倍。"
+    },
+    {
+      "id": "p002b",
+      "kind": "paragraph",
+      "pdf_pages": [
+        249
+      ],
+      "text": "为什么直径增大1倍，球的体积就增大到8倍呢？"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "我们通常说这和那相差1倍，在数学上就是指这样东西是那样东西的2倍。如果甲球直径比乙球大1倍，也就是甲球直径是乙球的2倍。设乙球的直径是d，那么甲球直径就该是2d。",
-      "pdf_pages": null
+      "pdf_pages": [
+        249
+      ],
+      "text": "我们通常说这和那相差1倍，在数学上就是指这样东西是那样东西的2倍。如果甲球的直径比乙球大1倍，也就是甲球的直径是乙球的2倍。设乙球的直径是d，那么，甲球的直径就该是2d。"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "球的体积公式是其中，V就是球的体积，d是球的直径。",
-      "pdf_pages": null
+      "pdf_pages": [
+        249
+      ],
+      "text": "球的体积公式是："
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "pdf_pages": [
+        249
+      ],
+      "text": "V = (1/6)πd³，",
+      "format": "plain"
+    },
+    {
+      "id": "p004b",
+      "kind": "paragraph",
+      "pdf_pages": [
+        249
+      ],
+      "text": "其中，V就是球的体积，d是球的直径。"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "这样，我们可以求出甲、乙两球的体积来了。V甲ー言が（2の）＝8言なな。",
-      "pdf_pages": null
+      "pdf_pages": [
+        249
+      ],
+      "text": "这样，我们可以求出甲、乙两球的体积来了。"
+    },
+    {
+      "id": "eq002",
+      "kind": "equation",
+      "pdf_pages": [
+        249
+      ],
+      "text": "∴ V甲 = (1/6)π(2d)³ = 8·(1/6)πd³，\nV乙 = (1/6)πd³，",
+      "format": "plain"
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "pdf_pages": [
+        249
+      ],
+      "text": "可见，　V甲 = 8V乙。",
+      "format": "plain"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "可见因此，搓直径比原来大1倍的汤团，就要用8倍数量的米粉。至于铅球，它的重量是和它的体积成比例的。铅球甲的体积是乙的8倍，因此，甲球的重量也是乙球8事实上，不只是球有这样的性质。一切相似多面体，只要对应的边长（或棱长）增大1倍，体积就要增到8倍。例如，立方体就有这种关系。",
-      "pdf_pages": null
+      "pdf_pages": [
+        250
+      ],
+      "text": "因此，搓直径比原来大1倍的汤团，就要用8倍数量的糯米粉。至于铅球，它的重量是和它的体积成比例的。铅球甲的体积是乙的8倍，因此，甲球的重量也是乙球的8倍。"
+    },
+    {
+      "id": "p006b",
+      "kind": "paragraph",
+      "pdf_pages": [
+        250
+      ],
+      "text": "事实上，不只是球有这样的性质。一切相似的多面体，只要对应的边长（或棱长）增大1倍，体积就要增到8倍。例如，立方体就有这种关系。"
+    },
+    {
+      "id": "fig-cubes",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        250
+      ],
+      "asset": "assets/restored/数学_1/089-cubes.png",
+      "asset_sha256": "75ac8012c3c327d03da3935fcf472b7ab3da7de57d06a341eddbd35aede0ce6b"
     }
   ],
   "source": {
@@ -78,8 +162,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B185-数学_1-089-f4f5809037"
+    ]
   },
   "publication": {
     "cids": [

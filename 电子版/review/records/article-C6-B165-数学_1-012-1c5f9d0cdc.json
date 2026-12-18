@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B165-数学_1-012-1c5f9d0cdc",
+  "kind": "article_transcription",
+  "article_id": "数学_1:012",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "1c5f9d0cdc3a2feb59f6d6c115c1b5e43ead3f68275baa17181ac512fb90ddda",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:26:57.168461+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 28: heading starts after the preceding article, with the decimal balance figure and p001 continuation. Printed 29: checked both quadratic-free inequalities directly, number line, all prose and the break after 而. Printed 30: text concludes at 赵宪初; percentage question below is independent.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    42,
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "01和010是一样的吗？",
+      "after": "0.1和0.10是一样的吗？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "张奠宙",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "我们在只学到准确小数的时候，觉得这个问题是多余的。0.1=1，0.10=100。我们将_100分数约简，就是。所以两者值是完全一样的。一般说来，我们觉得0.10的写法不是最简分数的写法，因此认为最后一个零是不必写的。",
+      "after": "我们在只学到准确小数的时候，觉得这个问题是多余的。0.1＝1/10，0.10＝10/100。我们将10/100分数约简，就是1/10。所以两者的值是完全一样的。一般说来，我们觉得0.10的写法不是最简分数的写法，因此认为最后一个零是不必写的。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p002",
+      "before": "但是，当我们学到近似小数的时候，这个情况就不同了。近似小数所表示的，实际上是一个数值范围。为了使我们的近似小数尽量精确，我们要求这个数值范围尽可能地小。",
+      "after": "但是，当我们学到近似小数的时候，这个情况就不同了。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p003",
+      "before": "在四舍五入取近似值的时候，小数0.1，也许是从0.05用“五入”得到O.1的，也可能是从0.14用“四舍”得到0.1的。因此，近似小数0.1就表示它的准确值在大于或等于0.05到小于0.15之间。如果用x表示它准确值，那么如果写0.10呢？这个近似小数也许是从0.095用“五入”得到，也可能是从0.1049用“四舍”得到。如果我们用“表示它的准确值，那么它的范围要比0.1小得多了。",
+      "after": "在四舍五入取近似值的时候，小数0.1，也许是从0.05用“五入”得到0.1的，也可能是从0.14用“四舍”得到0.1的。因此，近似小数0.1就表示它的准确值在大于或等于0.05到小于0.15之间。如果用x表示它的准确值，那么，",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p004",
+      "before": "从数轴上来观察，显然0.10表示数值范围小。而0.1表示的数值范围大。",
+      "after": "从数轴上来观察，显然0.10表示的数值范围小。而0.1表示的数值范围大。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p005",
+      "before": "因此，在近似小数内O.1和0.10是不同。",
+      "after": "因此，在近似小数内0.1和0.10是不同的。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p006",
+      "before": "在处理准确小数的时候，确值应该把0.10写做0.1最后一个零是多余的。",
+      "after": "在处理准确小数的时候，确值应该把0.10写做0.1，最后一个零是多余的。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "近似小数所表示的，实际上是一个数值的范围。为了使我们的近似小数尽量精确，我们要求这个数值范围尽可能地小。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "0.05≤x＜0.15。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "如果写0.10呢？这个近似小数也许是从0.095用“五入”得到的，也可能是从0.1049用“四舍”得到的。如果我们用x表示它的准确值，那么，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "0.095≤x＜0.105。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003c",
+      "before": "",
+      "after": "它的范围要比0.1小得多了。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "fig-decimal-balance",
+      "before": "",
+      "after": "assets/restored/数学_1/012-decimal-balance.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-decimal-interval-number-line",
+      "before": "",
+      "after": "assets/restored/数学_1/012-decimal-interval-number-line.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Full PDF page 42, printed 28, including the part of article 012 and its figures."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Full PDF page 43, printed 29, including the part of article 012 and its figures."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Full PDF page 44, printed 30, including the part of article 012 and its figures."
+    }
+  ],
+  "images": []
+}

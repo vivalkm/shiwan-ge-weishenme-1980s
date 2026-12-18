@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-125-cc0ac90434",
+  "kind": "article_transcription",
+  "article_id": "数学_1:125",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "cc0ac9043431a95c044099c0b705307836d9e5f8373e29051ca663d9aecdd33e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:26.971178+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 94; observed fragments: 数学_1:new:teacher-divisibility, 数学_1:new:trolley-probability. Printed 95; observed fragments: 数学_1:new:trolley-probability. Printed 96; observed fragments: 数学_1:new:trolley-probability, 数学_1:new:chess-repetition.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "90",
+      "after": "94",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "97",
+      "after": "96",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.legacy_end_exclusive",
+      "before": "97",
+      "after": "96",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p022",
+      "before": "",
+      "after": "有一位小朋友居住的一条街上，行驶着红、蓝两路电车，这两路电车的数目相同，并且都是每隔10分钟就驶过一辆。这位小朋友几乎每天都要坐一次电车，这两条路线对他来说是一样的，都可以到达学校。他上车的时间是没有一定的，只要看见一辆电车来了就乘上去，不管是红的还是蓝的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p023",
+      "before": "",
+      "after": "照理，他乘每种电车的次数，应各占总次数的一半，因为乘两种电车的机会是相等的。就算是乘两种电车的次数不恰恰一致，也应该相差不多。这位小朋友把每次乘车情况记下来，记了几个月之后，竟发觉坐红色电车的次数是总数的90%，而坐蓝色电车的次数只有10%，电车的运行情况是完全正常的，为什么会出现这种现象呢？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p024",
+      "before": "",
+      "after": "粗看一下，似乎不可理解，但事后了解到：原来每一辆蓝色电车以后要隔9分钟才有一辆红色电车，而每一辆红色电车之后只隔一分钟就有一辆蓝色电车开过。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p025a",
+      "before": "",
+      "after": "例如蓝色电车照下列时间行驶：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "table-blue-trolley",
+      "before": "",
+      "after": "6.00，6.10，6.20，6.30，6.40，……",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p025b",
+      "before": "",
+      "after": "而红色电车的时间是：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "table-red-trolley",
+      "before": "",
+      "after": "6.09，6.19，6.29，\n6.39，6.49，……",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p025",
+      "before": "",
+      "after": "这样，这位小朋友如果在6.00到6.09之间到达电车站，他乘到的必定是红色电车，只有在6.09到6.10之间到达，他才能乘到蓝色电车，所以它们的机会是1与9之比。问题的关键也就在这里。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "fig-trolley-stop",
+      "before": "",
+      "after": "assets/restored/数学_1/125-trolley-stop.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Full PDF page 108, printed 94, including the part of article 125 and its figures."
+    },
+    {
+      "pdf_page": 109,
+      "view": "full_page",
+      "note": "Full PDF page 109, printed 95, including the part of article 125 and its figures."
+    },
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Full PDF page 110, printed 96, including the part of article 125 and its figures."
+    }
+  ],
+  "images": []
+}

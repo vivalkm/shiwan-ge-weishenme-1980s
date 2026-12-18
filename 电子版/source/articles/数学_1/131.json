@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:131",
+  "volume_id": "数学_1",
+  "legacy_n": 131,
+  "title": "什么是“四色问题”？",
+  "author": "赵宪初",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "画一张着色地图，我们有这样一个习惯，总是把相邻的不同区域涂上不同颜色来加以区别。譬如画一张浙江省的地图，它与上海市、江苏省、安徽省、江西省、福建省和东海都是相邻的。而这些省市和东海，又是相互交错毗邻。必须用不同的颜色才能把它们明显地分开。这里就产生了一个数学问题：画一张着色地图，要用几种不同的颜色呢？人们试验了各种情况，实践的经验告诉我们，至少必须用四种不同的颜色才够用。也只须用四种颜色就够用了。",
+      "pdf_pages": [
+        305
+      ]
+    },
+    {
+      "id": "fig-four-color-zhejiang-map",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        305
+      ],
+      "asset": "assets/restored/数学_1/131-four-color-zhejiang-map.png",
+      "asset_sha256": "4546865471e4f213951a2ea9c2278f11edab24072cec7f6cca2dd3619af0fadd"
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "为什么必须用四种颜色又只须用四种颜色呢？从数学的观点来说，应该有一个逻辑的证明。这个问题，长期以来，许多数学家们进行探讨，曾经证明过有五种颜色就够用了。叫做“五色定理”。但要从五色缩减到四色，实践上虽然觉得是可行的，理论上却使许多数学家们被困扰着。所以，这个“四色问题”长期以来成为数学上许多未解决的著名问题之一。困难点是需要非常繁复的计算，似乎是人们所不能克服的困难。但随着计算工具不断发展，1976年终于在电子计算机帮助下，把这个问题解决了。这是1976年世界数学领域的一件大事。现在我们已把这个“四色问题”变成“四色定理”了。",
+      "pdf_pages": [
+        305,
+        306
+      ]
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 291,
+    "printed_last": 292,
+    "legacy_end_exclusive": 293,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B191-数学_1-131-36dbbfc6c2"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B171-数学_1-121-9d70faab29",
+  "kind": "article_transcription",
+  "article_id": "数学_1:121",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9d70faab298c629b97b7d81394a72173cc6662cbc4daa31bc955feba56b8284f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:30:58.150272+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 78. Independent heading after preceding byline, followed by worked 35² example. Printed 79. Full proof and closing 路明 before the next independent article about general two-digit squares.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    92,
+    93
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "",
+      "after": "如果你不用笔算，能很快地说出一个末位数是5的两位数的平方数吗？",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "例如：35的平方是多少呢？",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "这类题目，我们利用代数的知识，就可以进行速算。末位数是5的两位数平方，就等于用比十位数大1的数乘十位数，再在所得的积后加25。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "请看：35的平方，等于十位数3加1后，乘以十位数3，",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "即　　　　(3＋1)×3＝12，",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "再在这乘积12的后面写上25就行了，也就是1225。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "为什么这样速算是对的呢？",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "原来，任何一个末位数是5的两位数都可以写成10a＋5，a 代表十位数。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "有一个代数公式：(a＋b)²＝a²＋2ab＋b²。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "因此，末位数是5的两位数的平方都可以写成：",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "(10a＋5)²＝100a²＋2×5×10a＋25\n　　　　 ＝100a²＋100a＋25\n　　　　 ＝100a(a＋1)＋25\n　　　　 ＝a(a＋1)×100＋25。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "也就是用 a 乘上比 a 大1的数（a＋1），然后在它的后面写上25，就得到它的平方数了。这也就是我们所说的速算法的根据。",
+      "why": "Restored as an independent separately headed scan article."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Full PDF page 92, printed 78, including the part of article 121 and its figures."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Full PDF page 93, printed 79, including the part of article 121 and its figures."
+    }
+  ],
+  "images": []
+}

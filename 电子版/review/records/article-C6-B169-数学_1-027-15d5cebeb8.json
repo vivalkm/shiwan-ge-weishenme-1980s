@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B169-数学_1-027-15d5cebeb8",
+  "kind": "article_transcription",
+  "article_id": "数学_1:027",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "15d5cebeb86be5bf4375060d4ac9dab09f660cdaaca57c9b49b174b81b5e2b2b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:53.038680+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    75,
+    76,
+    77
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "姚人杰",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "为什么三个连续奇数一定两两互素呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "我们知道，任何一个奇数都是不能被？整除的，因此它的约数也只能是奇数。",
+      "after": "我们知道，任何一个奇数都是不能被2整除的，因此，它的约数也只能是奇数。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "有了这些知识，我们就能够回答上面提出的“为什么”了。首先我们证明（一）任意两个连续奇数一定互素。",
+      "after": "有了这些知识，我们就能够回答上面提出的“为什么”了。首先我们证明：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "（一）任意两个连续奇数一定互素。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "设a和a+2是任意两个连续奇数，b是它们的任意一个公约数。那么，a和a+2都是6的倍数，因此，a+2与a的差也是b的倍数，也就是说，2是6的倍数。反过来，b是2的约数，所以，6只有等于1或者2两种可能。但是，6是奇数的约数，因此，6只能是奇数不可能是偶数，所以，6等于1。这样，就证明了任意的两个连续奇数a与a+2是互素的。",
+      "after": "设a和a+2是任意两个连续奇数，b是它们的任意一个公约数。那么，a和a+2都是b的倍数，因此，a+2与a的差也是b的倍数，也就是说，2是b的倍数。反过来，b是2的约数，所以，b只有等于1或者2两种可能。但是，b是奇数的约数，因此，b只能是奇数不可能是偶数，所以，b等于1。这样，就证明了任意的两个连续奇数a与a+2是互素的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "其次，我们还可以证明（二）任意两个奇数a，a+4也是互素。",
+      "after": "其次，我们还可以证明：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "（二）任意两个奇数a，a+4也是互素的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "理由和（一）的证明类似。设b是a，a+4的任意一个公约数，那么，6是（a+4）-a=4的一个约数，但6同时是奇数的约数，因此，6只能等于1。所以，a和a+4是互素现在设a、a+2,a十4是任意三个连续奇数。那么，根据（一），就可以知道a，a+2；a+2,a+4；都是互素。再根据（二），又可以知道a，a+4是互素的。因此，Q，a+2a+4是两两互素。",
+      "after": "理由和（一）的证明类似。设b是a，a+4的任意一个公约数，那么，b是(a+4)−a=4的一个约数，但b同时是奇数的约数，因此，b只能等于1。所以，a和a+4是互素的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "现在设a. a+2，a+4是任意三个连续奇数。那么，根据（一），就可以知道a，a+2；a+2，a+4；都是互素的。再根据（二），又可以知道a，a+4是互素的。因此，a，a+2，a+4是两两互素的。",
+      "why": "Restored printed prose or equations."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Full PDF page 75, printed 61, including the part of article 027 and its figures."
+    },
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Full PDF page 76, printed 62, including the part of article 027 and its figures."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Full PDF page 77, printed 63, including the part of article 027 and its figures."
+    }
+  ],
+  "images": []
+}

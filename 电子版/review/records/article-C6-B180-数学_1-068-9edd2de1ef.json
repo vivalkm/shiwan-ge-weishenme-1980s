@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B180-数学_1-068-9edd2de1ef",
+  "kind": "article_transcription",
+  "article_id": "数学_1:068",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9edd2de1ef37a0ae4b54eb737171f3c6bfcfd8e9701ab3fac301be7b736b1334",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:38:50.388644+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    195,
+    196,
+    197,
+    198
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "186",
+      "after": "184",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "这个比的前项总是1，后项是缩小的倍数。譬如158000000就是表示地图把实际大小缩小到58000006。那么，既然说明了这个缩小的比，还要下面那个尺做什么用呢？这个尺放在那里，是便于我们观测地图上两点间的距离，不必再进行计算。譬如，我们用一条硬纸把这个比例尺画上去，拿它在地图上量任意两点间的距离，不必进行计算，就可以在这个尺上直接读出它们的距离。",
+      "after": "这个比的前项总是1，后项是缩小的倍数。譬如1∶58000000就是表示地图把实际大小缩小到1/58000000。那么，既然说明了这个缩小的比，还要下面那个尺做什么用呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "这个尺放在那里，是便于我们观测地图上两点间的距离，不必再进行计算。譬如，我们用一条硬纸把这个比例尺画上去，拿它在地图上量任意两点间的距离，不必进行计算，就可以在这个尺上直接读出它们的距离。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "在建筑图纸上，或是工厂里制造零件的设计图纸上，也往往标有缩小或放大的比，习惯上也叫它做比例尺。譬如某一个零件的设计图纸上标出1:1，就是说图样的大小与实长相等。标出1:2的，就是图样比实长缩小到号（俗称缩小2倍），即实长是图样上的长的2倍。在制图的时候，机器零件一般的缩小比例规定是1:1,1:2,1:5,1:10,1:20，1:30,1:50,1:100等。在建筑图样上，一般的比例尺是1:100,1:200,1:400,1:500,1:1000等，因为这样比较容易计算。在制图的时候，也有把图画得比原来的实物大的。特别是一些微小的精密零件的图纸，放大的比一般也有规定，大概有3:1,5:1,10:1,20:1,50:1……等。比的前项是1时，表示图形比实物缩小。比的后项是1时，表示图形比实物放大。前后项都是1时，表示图形与实物大小相同。",
+      "after": "在建筑图纸上，或是工厂里制造零件的设计图纸上，也往往标有缩小或放大的比，习惯上也叫它做比例尺。譬如某一个零件的设计图纸上标出1∶1，就是说图样的大小与实长相等。标出1∶2的，就是图样比实长缩小到1/2（俗称缩小2倍），即实长是图样上的长的2倍。在制图的时候，机器零件一般的缩小比例规定是1∶1，1∶2，1∶5，1∶10，1∶20，1∶30，1∶50，1∶100等。在建筑图样上，一般的比例尺是1∶100，1∶200，1∶400，1∶500，1∶1000等，因为这样比较容易计算。在制图的时候，也有把图画得比原来的实物大的。特别是一些微小的精密零件的图纸，放大的比一般也有规定，大概有3∶1，5∶1，10∶1，20∶1，50∶1……等。比的前项是1时，表示图形比实物缩小。比的后项是1时，表示图形比实物放大。前后项都是1时，表示图形与实物大小相同。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "为了画图方便，避免随时计算，在制图工具里，有一根叫三棱尺，它的三个面六条边上标有不同比例的尺，如果尺的某一边是1:1，尺上标出的长度就是实际长度。如果是1:2，尺上标出来的长度就是实际长度的2倍，用这一边的尺来画图，就得到比实长缩小到步的图形了。",
+      "after": "为了画图方便，避免随时计算，在制图工具里，有一根叫三棱尺，它的三个面六条边上标有不同比例的尺，如果尺的某一边是1∶1，尺上标出的长度就是实际长度。如果是1∶2，尺上标出来的长度就是实际长度的2倍，用这一边的尺来画图，就得到比实长缩小到1/2的图形了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "还有一种叫做分数比例尺（对角线尺），如后图是一个1:100的分数比例尺。图上1厘米长的线段写做1m，所以实长是1米的线段，用这个尺画上去的图上线段就是1厘米。分数比例尺的用处是可以利用尺的左端量出较小长度的线段。这里可以量到0.01m。譬如要作一个线段4.56m，那么，就在左端标有0.06这一横线上去量，这一横线上有许多斜线，这些斜线的每一格是0.1，在它与斜线0.5相交之处（c），就是所得的一点，连结线段cd就等于4.56m。又如ef=3.29。这样画起来比较准确，又很方便。你自己试试在尺上读出5.34m和7.18m，还可以自己试制一个可以读出0.1米的1:1000的分数比例尺来。如果你能做出这样一根尺来，你对分数比例尺的知识就算是基本掌握了。",
+      "after": "还有一种叫做分数比例尺（对角线尺），如后图是一个1∶100的分数比例尺。图上1厘米长的线段写做1m，所以，实长是1米的线段，用这个尺画上去的图上线段就是1厘米。分数比例尺的用处是可以利用尺的左端量出较小长度的线段。这里可以量到0.01m。譬如要作一个线段4.56m，那么，就在左端标有0.06这一横线上去量，这一横线上有许多斜线，这些斜线的每一格是0.1，在它与斜线0.5相交之处（c），就是所得的一点，连结线段cd就等于4.56m。又如ef=3.29。这样画起来比较准确，又很方便。你自己试试在尺上读出5.34m和7.18m，还可以自己试制一个可以读出0.1米的1∶1000的分数比例尺来。如果你能做出这样一根尺来，你对分数比例尺的知识就算是基本掌握了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "为什么车轮是圆的？",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p007",
+      "before": "为什么车轮是圆的？你也许会说，这个问题还不简单，因为圆的轮子能滴溜溜地滚动啊！难道谁见过方的、长的或是三角形的可以滚动的轮子吗？",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p008",
+      "before": "这话虽然不错，但总不太能说服人，因为这只是凭我们的感觉和经验而说的，并没有从圆的性质来找出根本原因。圆有什么重要的性质呢？",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p009",
+      "before": "我们先看看右面画的一个圆。外面的圆圈叫圆周，画圆圈时圆规扎的一点（为了容易看见，现在画成一个黑点），叫圆心。让我们拿一根尺子量一量圆周上任何一点到圆心的距离吧，它们都是相等的。这相等的距离，叫做半径。这就是圆的重要性质。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p010",
+      "before": "如果把车轮做成圆形，车轴安在圆心上，当车轮在地面滚动的时候，车轴离开地面的距离，就总是等于车轮半径那么长。因此，车厢里坐的人，都将平稳地被车子拉着走。假设这车轮子变了形，已经不成圆形了，轮缘上高一块低一块的，也就是说从轮缘到轮子圆心的距离都不相等，那么，这种车子走起来，一定要把你的头颠昏。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p011",
+      "before": "车轮做成圆的，当然也还有别的原因，例如，当一样东西在地上滚动的时候，要比在地面上拖着走省劲多了，这是因为滚动摩擦阻力比滑动摩擦阻力小的缘故。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p012",
+      "before": "那么，这时你一定知道为什么画圆时要用圆规了。因为圆规脚张开后，它两脚的距离是不变的。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p013",
+      "before": "人们什么时候认识了圆的这个性质的呢？这确是很早以前的事了。最初，是大自然给予了人们以启发，看，天上的太阳，月半的月亮，都是多么圆啊！从这儿，人得到了圆的形象。人们开始学着画圆，可是要画出滴溜光滑的圆来确实很不容易。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p014",
+      "before": "直到人们从实践中知道了一个圆的半径都是相等这个特点以后，才发明了用圆规来画一个圆。我们中国，大约在两千年以前，就能画出道道地地的圆来了。因为孟子曾经说过这样的话：“不论多巧的工匠，如果不用规和矩，是作不出方形和圆形的东西来的。”这里所说的规和矩，就是指的画圆和画正方形的工具，它们大致象我们今天所使用的圆规和曲尺。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "p015",
+      "before": "其实，从地下挖出来的一些古代实物，也已经证明古人不仅能画圆，而且还能做出许多巧妙的圆形的器具和装饰品了。",
+      "after": "",
+      "why": "Removed displaced material or replaced with structured blocks."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p182_0.jpg, assets/illus/数学_1/p182_1.jpg, assets/illus/数学_1/p183_0.jpg, assets/illus/数学_1/p184_0.jpg, assets/illus/数学_1/p185_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-map-scale",
+      "before": "",
+      "after": "assets/restored/数学_1/068-map-scale.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-paper-scale",
+      "before": "",
+      "after": "assets/restored/数学_1/068-paper-scale.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-triangular-scale",
+      "before": "",
+      "after": "assets/restored/数学_1/068-triangular-scale.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-diagonal-scale",
+      "before": "",
+      "after": "assets/restored/数学_1/068-diagonal-scale.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Full PDF page 195, printed 181, including the part of article 068 and its figures."
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Full PDF page 196, printed 182, including the part of article 068 and its figures."
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Full PDF page 197, printed 183, including the part of article 068 and its figures."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Full PDF page 198, printed 184, including the part of article 068 and its figures."
+    }
+  ],
+  "images": []
+}

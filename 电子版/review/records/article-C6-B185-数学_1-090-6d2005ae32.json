@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B185-数学_1-090-6d2005ae32",
+  "kind": "article_transcription",
+  "article_id": "数学_1:090",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "6d2005ae32e2b92c1a32e45eb50e8918dba50cf57862025b0af5c3130e69c48e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:40:57.728740+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    250,
+    251,
+    252,
+    253
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "赵易林",
+      "after": "谈祥柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "几何学上告诉我们许多立体的求积法，例如，圆柱体积公式，圆锥的体积公式，球的体积公式等等，这些公式，有些人可能已经相当熟悉了。",
+      "after": "几何学上告诉我们许多立体的求积法，例如，圆柱的体积公式，圆锥的体积公式，球的体积公式等等，这些公式，有些人可能已经相当熟悉了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "圆柱、圆台和圆锥是三种不相同的几何图形，各有其特殊点，也有互相联系、互相贯通的地方。现在我们来介绍一个公式，它能够体现各种公式的共性，可以用来计算各种形体体积。这个公式是这里，6、表示下底的面积，6z是中截面的面积，b是上底的面积，h是立体的高。",
+      "after": "圆柱、圆台和圆锥虽是三种不相同的几何图形，各有其特殊点，也有互相联系、互相贯通的地方。现在我们来介绍一个公式，它能够体现各种公式的共性，可以用来计算各种形体的体积。这个公式是：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "V = (h/6)(b₁+4b₂+b₃)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "这里，b₁表示下底的面积，b₂是中截面的面积，b₃是上底的面积，h是立体的高。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "先来看一看棱柱和圆柱。这时候，很明显6=6z=63因此，可以用同一个字母6来表示这就是通常所说的棱柱和圆柱的体积公式。它们的体积等于底面积和高的乘积。",
+      "after": "先来看一看棱柱和圆柱。这时候，很明显b₁=b₂=b₃，因此，可以用同一个字母b来表示，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "∴ V = (h/6)(b+4b+b) = bh。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004b",
+      "before": "",
+      "after": "这就是通常所说的棱柱和圆柱的体积公式。它们的体积等于底面积和高的乘积。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "再来看一看棱锥和圆锥的情况。这时候，bz=-V=台（6.+4×4+0）=發。",
+      "after": "再来看一看棱锥和圆锥的情况。这时候，b₂=b₁/4，而b₃=0，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "∴ V = (h/6)(b₁+4×(b₁/4)+0) = b₁h/3。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "设”是球的半径。很明显，61=0，6z=你看，它又变成球的体积公式至于棱台、圆台的体积公式，你自己就可以去验证了。",
+      "after": "设r是球的半径。很明显，b₁=0，b₂=πr²，b₃=0，而h=2r，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "∴ V = (1/6)(0+4πr²+0) × 2r = (4/3)πr³。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008b",
+      "before": "",
+      "after": "你看，它又变成球的体积公式了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008c",
+      "before": "",
+      "after": "至于棱台、圆台的体积公式，你自己就可以去验证了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "最奇妙的，这个公式的意义还不限于此，如果我们把公式里字母的意义改变一下，即61表示下底长度，6z表示中间一线的长度，b表示上底长度，h表示高。",
+      "after": "最奇妙的，这个公式的意义还不限于此，如果我们把公式里字母的意义改变一下，即",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009b",
+      "before": "",
+      "after": "b₁表示下底长度，b₂表示中间一线的长度，b₃表示上底长度，h表示高。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "我们先来看一下平行四边形的情况很明显，61=62=63可用同一个字母6来代表面积4-台（6+46+6）=66。",
+      "after": "我们先来看一下平行四边形的情况：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011b",
+      "before": "",
+      "after": "很明显，b₁=b₂=b₃，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011c",
+      "before": "",
+      "after": "可用同一个字母b来代表，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq005",
+      "before": "",
+      "after": "∴ 面积 A = (h/6)(b+4b+b) = bh。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p013",
+      "before": "应用到梯形的时候，62=2一台（6.+63）0比较一下梯形的面积公式，我们发现它真是一点也不差。",
+      "after": "应用到梯形的时候，b₂=(1/2)(b₁+b₃)，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq006",
+      "before": "",
+      "after": "∴ A = (h/6)(b₁+4×((b₁+b₃)/2)+b₃)\n= (h/2)(b₁+b₃)。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p013b",
+      "before": "",
+      "after": "比较一下梯形的面积公式，我们发现它真是一点也不差。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p014",
+      "before": "再把这公式应用到三角形，那么1-台（6.+4×号+0）=0。",
+      "after": "再把这公式应用到三角形，那么",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq007",
+      "before": "",
+      "after": "b₂=b₁/2，　b₃=0",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq008",
+      "before": "",
+      "after": "∴ A = (h/6)(b₁+4×(b₁/2)+0) = b₁h/2。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-prism-cylinder",
+      "before": "",
+      "after": "assets/restored/数学_1/090-prism-cylinder.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-pyramid-cone",
+      "before": "",
+      "after": "assets/restored/数学_1/090-pyramid-cone.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-sphere",
+      "before": "",
+      "after": "assets/restored/数学_1/090-sphere.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-frusta",
+      "before": "",
+      "after": "assets/restored/数学_1/090-frusta.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-parallelogram",
+      "before": "",
+      "after": "assets/restored/数学_1/090-parallelogram.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-trapezoid",
+      "before": "",
+      "after": "assets/restored/数学_1/090-trapezoid.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-triangle",
+      "before": "",
+      "after": "assets/restored/数学_1/090-triangle.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Full PDF page 250, printed 236, including the part of article 090 and its figures."
+    },
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "Full PDF page 251, printed 237, including the part of article 090 and its figures."
+    },
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Full PDF page 252, printed 238, including the part of article 090 and its figures."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Full PDF page 253, printed 239, including the part of article 090 and its figures."
+    }
+  ],
+  "images": []
+}

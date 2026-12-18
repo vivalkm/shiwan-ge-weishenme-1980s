@@ -4,110 +4,257 @@
   "volume_id": "数学_1",
   "legacy_n": 79,
   "title": "怎样用直尺画出正五边形的近似图形？",
-  "author": "",
+  "author": "龚升",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "你能用直尺画出一个正五边形的近似图形吗？",
-      "pdf_pages": null
+      "pdf_pages": [
+        222
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "我国劳动人民在生产实践中，积累了许多宝贵的经验，创造了很多简捷的绘图方法。这些方法既好记，又好画。",
-      "pdf_pages": null
+      "pdf_pages": [
+        222
+      ]
+    },
+    {
+      "id": "fig-pentagonal-pavilion",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        222
+      ],
+      "asset": "assets/restored/数学_1/079-pentagonal-pavilion.png",
+      "asset_sha256": "25e33c7804d457069e5a4e61c67d33ddbd32de8d6ca9cba2d01f8b689cbb93be"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "有一次，一位木匠师傅问我：“你知道公园中的五角亭是怎样盖起来吗？”",
-      "pdf_pages": null
+      "text": "有一次，一位木匠师傅问我：“你知道公园中的五角亭是怎样盖起来的吗？”",
+      "pdf_pages": [
+        222
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "我不知道，虚心向他求教。他说：“盖五角亭，我们相传下来有两句口诀，这就是一六中间坐，二八分两旁。”",
-      "pdf_pages": null
+      "text": "我不知道，虚心向他求教。",
+      "pdf_pages": [
+        222
+      ]
+    },
+    {
+      "id": "p004-craftsman",
+      "kind": "paragraph",
+      "text": "他说：“盖五角亭，我们相传下来有两句口诀，这就是：‘一六中间坐，二八分两旁。’按这口诀就能用直尺作出一个五角形，然后在上面立柱……”",
+      "pdf_pages": [
+        222
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "按这口诀就能用直尺作出一个五角形，然后在上面立什么明嫩“一六中间坐”晚？就是取1个单位长线段AB（即AB等于1），然后在4B的中点F，作垂直线FCD长度是1.6，其中FG的长度是1，GD的长度是0.6（见后图），这就是一六中间坐。再通过G作平行于AB的线EGC而EG和GC各为0.8，这就是二八分两旁。连结BC、CD、DE、EA，就得到一个正五边形的近似图形。",
-      "pdf_pages": null
+      "text": "什么叫做“一六中间坐”呢？就是取1个单位长的线段AB（即AB等于1），然后在AB的中点F，作垂直线FGD，长度是1.6，其中FG的长度是1，GD的长度是0.6（如后图），这就是一六中间坐。再通过G作平行于AB的线EGC，而EG和GC各为0.8，这就是二八分两旁。连结BC、CD、DE、EA，就得到一个正五边形的近似图形。",
+      "pdf_pages": [
+        222,
+        223
+      ]
+    },
+    {
+      "id": "fig-approximate-pentagon-first",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        223
+      ],
+      "asset": "assets/restored/数学_1/079-approximate-pentagon-first.png",
+      "asset_sha256": "9a74dbc846035e46374ad11c1faee17ab07921e9a024cf5cd855602d220bf516"
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "尽管这样得到的五边形不是真正的正五边形，却是一个非常良好的近似图形。不妨来看看它精确到怎样的程度。",
-      "pdf_pages": null
+      "pdf_pages": [
+        223
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "由勾股定理，可知DE和DC长度都是1,AE和BC长度都是1.044。所以，从长度来讲，把它同正五边形五个边比较一下，知道它们有三边相同，还有两边也不过是相差4.4%，在实际盖亭子的时候，这是个很小的数字。",
-      "pdf_pages": null
+      "text": "由勾股定理，可知DE和DC的长度都是1，AE和BC的长度都是1.044。所以，从长度来讲，把它同正五边形五个边比较一下，知道它们有三边相同，还有两边也不过是相差4.4%，在实际盖亭子的时候，这是个很小的数字。",
+      "pdf_pages": [
+        223
+      ]
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "再来看看它们的角度，正五边形每个角度是108°而在所得到的近似五边形中，LEAB=LABC=106°42，仅比108°小1°18'；而LEDC=106°16，比108°小1°44；LAED=LBCD=110°10'，比108°大2°10'。这些相差的角度有多大呢？拿2°10'来讲，也不过是钟表面上1分钟的三分之一那么大小；与108°比较，相对误差不过是2%，这可以说是相当精确的了。",
-      "pdf_pages": null
+      "text": "再来看看它们的角度，正五边形的每个角度是108°，而在所得到的近似的五边形中，∠EAB＝∠ABC＝106°42′，仅比108°小1°18′；而∠EDC＝106°16′，比108°小1°44′；∠AED＝∠BCD＝110°10′，比108°大2°10′。这些相差的角度有多大呢？拿2°10′来讲，也不过是钟表面上1分钟的三分之一那么大小；与108°比较，相对误差不过是2%，这可以说是相当精确的了。",
+      "pdf_pages": [
+        223
+      ]
     },
     {
       "id": "p009",
       "kind": "paragraph",
-      "text": "我们再从每边边长为1的正五边形PORST出发（如左图），取PQ的中点V，连结VS,TR与VS交于W。",
-      "pdf_pages": null
+      "text": "我们再从每边边长为1的正五边形PQRST出发（如左图），取PQ的中点V，连结VS，TR与VS交于W。",
+      "pdf_pages": [
+        223
+      ]
+    },
+    {
+      "id": "fig-exact-pentagon-construction",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        223
+      ],
+      "asset": "assets/restored/数学_1/079-exact-pentagon-construction.png",
+      "asset_sha256": "bf400be18b80a0944a66c24ee7d2223d259ecdb8dacfae6d4341fa158531113e"
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "通过计算，可知从这里可以看出，前面所说的近似图形，就是将SWWT、WV用四舍五入的办法取小数后一位的近似值，就得出了“一六中间坐，二八分两旁”的结果。因此，用这两句口诀来作五边形，能跟正五边形很接近。",
-      "pdf_pages": null
+      "text": "通过计算，可知：",
+      "pdf_pages": [
+        223
+      ]
+    },
+    {
+      "id": "eq-exact-pentagon",
+      "kind": "equation",
+      "text": "SW＝(1/2)√((5−√5)/2)＝0.588，\nWT＝(1/4)(√5＋1)＝0.809，\nWV＝(1/2)√((5＋√5)/2)＝0.951。",
+      "pdf_pages": [
+        223,
+        224
+      ]
+    },
+    {
+      "id": "p010-rounding",
+      "kind": "paragraph",
+      "text": "从这里可以看出，前面所说的近似图形，就是将SW、WT、WV用四舍五入的办法取小数后一位的近似值，就得出了“一六中间坐，二八分两旁”的结果。因此，用这两句口诀来作五边形，能跟正五边形很接近。",
+      "pdf_pages": [
+        224
+      ]
     },
     {
       "id": "p011",
       "kind": "paragraph",
-      "text": "后来，又听到了作正五边形的近似图形的两句更精确的口诀，这就是“九五顶五九，二八两边分。”",
-      "pdf_pages": null
+      "text": "后来，又听到了作正五边形的近似图形的两句更精确的口诀，这就是：“九五顶五九，二八两边分。”",
+      "pdf_pages": [
+        224
+      ]
     },
     {
       "id": "p012",
       "kind": "paragraph",
-      "text": "意思就是：先取单位长HJ，在HJ的中点N作垂线NOL其中NO为0.95，LO为0.59，然后通过0作E】平行线MOK，其中MO和OK为0.8，连结HIM、MIL、LAKJ，图形HTKLM就是正五边形的近似图形（如下图）。与上页的PORST正五边形相比，LO和ON实际上是SW和WV的值用四舍五入办法取两位小数的近似值。",
-      "pdf_pages": null
+      "text": "意思就是：先取单位长HJ，在HJ的中点N作垂线NOL，其中NO为0.95，LO为0.59，然后通过O作HJ的平行线MOK，其中MO和OK为0.8，连结HM、ML、LK、KJ，图形HJKLM就是正五边形的近似图形（如下图）。与上页的PQRST正五边形相比，LO和ON实际上是SW和WV的值用四舍五入的办法取两位小数的近似值。",
+      "pdf_pages": [
+        224
+      ]
+    },
+    {
+      "id": "fig-approximate-pentagon-refined",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        224
+      ],
+      "asset": "assets/restored/数学_1/079-approximate-pentagon-refined.png",
+      "asset_sha256": "c10fa60d6b4d208a5d597f665312d53e018279f8653425fdf878a7a7d1845f18"
     },
     {
       "id": "p013",
       "kind": "paragraph",
-      "text": "通过计算，可以知道从长度来讲，误差不过是千分之六。从角度来讲，误差最多不过是53，不超过1°。",
-      "pdf_pages": null
+      "text": "通过计算，可以知道：",
+      "pdf_pages": [
+        224
+      ]
+    },
+    {
+      "id": "eq-refined-method",
+      "kind": "equation",
+      "text": "HJ＝1；\nML＝LK＝0.994；\nMH＝JK＝0.996。\n而　∠MLK＝107°11′，\n　　∠KJH＝∠JHM＝107°31′，\n　　∠LMH＝∠LKJ＝108°53′。",
+      "pdf_pages": [
+        224,
+        225
+      ]
+    },
+    {
+      "id": "p013-error",
+      "kind": "paragraph",
+      "text": "从长度来讲，误差不过是千分之六。从角度来讲，误差最多不过是53′，不超过1°。",
+      "pdf_pages": [
+        225
+      ]
     },
     {
       "id": "p014",
       "kind": "paragraph",
-      "text": "这里还启发了我们，如果对TW和WR的值也用四舍五入的办法取两位小数的近似值，还可以得到更进一步的结果。也就是，如果我们取依旧保持，那么，口诀也可以改为“九五顶五九，八一两边分。”",
-      "pdf_pages": null
+      "text": "这里还启发了我们，如果对TW和WR的值也用四舍五入的办法取两位小数的近似值，还可以得到更进一步的结果。也就是，如果我们取",
+      "pdf_pages": [
+        225
+      ]
+    },
+    {
+      "id": "eq-adjust-both-sides",
+      "kind": "equation",
+      "text": "MO＝OK＝0.81，\n而　LO＝0.59和ON＝0.95",
+      "pdf_pages": [
+        225
+      ]
+    },
+    {
+      "id": "p014-updated-mnemonic",
+      "kind": "paragraph",
+      "text": "依旧保持，那么，口诀也可以改为：“九五顶五九，八一两边分。”",
+      "pdf_pages": [
+        225
+      ]
+    },
+    {
+      "id": "p014-this-case",
+      "kind": "paragraph",
+      "text": "这时，",
+      "pdf_pages": [
+        225
+      ]
+    },
+    {
+      "id": "eq-improved-method",
+      "kind": "equation",
+      "text": "ML＝LK＝1.0021，\nMH＝JK＝0.9993。\n而　∠MLK＝107°52′，\n　　∠KJH＝∠JHM＝108°4′，\n　　∠LMH＝∠LKJ＝108°0′。",
+      "pdf_pages": [
+        225
+      ]
     },
     {
       "id": "p015",
       "kind": "paragraph",
-      "text": "这时从长度来讲，误差仅为千分之二，从角度来讲，误差最多不过8，精确的程度应该说是使人十分满意了。",
-      "pdf_pages": null
+      "text": "从长度来讲，误差仅为千分之二，从角度来讲，误差最多不过8′，精确的程度应该说是使人十分满意了。",
+      "pdf_pages": [
+        225
+      ]
     },
     {
       "id": "p016",
       "kind": "paragraph",
       "text": "我们要注意的是，这是一种画近似五边形的方法，也是工人师傅们多年积累的宝贵经验，如果我们要得到真正的正五边形，还得应用正规的绘图方法。",
-      "pdf_pages": null
+      "pdf_pages": [
+        225
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》数学_1.pdf",
     "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
     "printed_start": 208,
-    "printed_last": 212,
+    "printed_last": 211,
     "legacy_end_exclusive": 212,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -138,8 +285,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B183-数学_1-079-e41e21fe05"
+    ]
   },
   "publication": {
     "cids": [

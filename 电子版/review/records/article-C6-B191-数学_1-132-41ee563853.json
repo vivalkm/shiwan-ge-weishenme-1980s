@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B191-数学_1-132-41ee563853",
+  "kind": "article_transcription",
+  "article_id": "数学_1:132",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "41ee56385344ce9e957debce39aaec426615bb33fe915f0517018a808586067a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:10.214570+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 296: separate title, unimodality prose and restored graph. Printed 297: interval sketch, four displayed equations; conclusion continues. Printed 298: closing paragraph and fee credit before article 113 starts.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    310,
+    311,
+    312
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "",
+      "after": "我们用折纸法做试验时，要用到一个数——0.618。这个数是怎么来的呢？",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "人们总是通过实验，来了解生产规律和自然界规律的。在做试验时，经常会遇到这种情况：当影响产品的因素在某一点时，质量最好，如这种因素的数值减小，指标就下降；因素的数值增大，指标也是下降。反映这种关系的现象，我们称为“单峰”情况。如下图所示，以y表示某产品的质量指标，x表示影响产品质量的某一因素。因素x取值x*时，质量指标y*最好。任选两点x₁、x₂做试验时，如试验结果y₁比y₂差（即y₁＜y₂），那么，把x₁左边部分丢掉，这时最好点不会被丢掉。在用折纸法做试验时，比较两次试验后，把差的一段剪掉，其道理也就在这里。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "现在的问题是要使试验的次数尽可能少，究竟先做哪一点的试验呢？若（0,1）线段表示试验范围，用折纸法做试验时，先取一点X做试验后，再取一点Y做试验，进行比较。由于在做试验时对于哪一点好所出现的可能性是一样的，因此丢了（0,Y）段和丢了（X,1）段的可能性也是相同的。这就要求两个线段一样长，即",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "Y＝1－X ……（1）",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "也就是说，Y是X的对称点〔对于（0，1）线段的中点来说〕。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "另外，如果丢掉的是（X，1）段，留下（0，X）段，因为其中Y点已做过试验，它与原来（0，1）中已做过点X的试验相仿；也就是说，Y在（0，X）中所处的位置比例，与X在（0，1）中所处的位置比例是一样的，即",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "Y/X＝X/1，Y＝X² ……（2）",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "将（2）式代入（1）式，得方程：",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "X²＋X－1＝0",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "解出方程，取其正根",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "X＝（√5－1）/2＝0.6180339……",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "在优选法中的数0.618是（√5－1）/2的近似值，在做试验时就把它作为常数来使用。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "在用折纸法做试验时，不论你丢了哪一段，剩下的纸条的长度总是原来纸条长度的0.618倍，丢掉的纸条长度是原来纸条长度的0.382倍。这个方法也就是将长度为1的线段分成二部分，其分点为（√5－1）/2；在平面几何学上称它为“黄金分割法”。因而这种“优选法”也可称为“黄金分割法”。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "fig-golden-section-unimodal-curve",
+      "before": "",
+      "after": "assets/restored/数学_1/132-golden-section-unimodal-curve.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-golden-section-interval",
+      "before": "",
+      "after": "assets/restored/数学_1/132-golden-section-interval.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 310,
+      "view": "full_page",
+      "note": "Full PDF page 310, printed 296, including the part of article 132 and its figures."
+    },
+    {
+      "pdf_page": 311,
+      "view": "full_page",
+      "note": "Full PDF page 311, printed 297, including the part of article 132 and its figures."
+    },
+    {
+      "pdf_page": 312,
+      "view": "full_page",
+      "note": "Full PDF page 312, printed 298, including the part of article 132 and its figures."
+    }
+  ],
+  "images": []
+}

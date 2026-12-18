@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B175-数学_1-049-7325281753",
+  "kind": "article_transcription",
+  "article_id": "数学_1:049",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "732528175321c502d26b9e0f35a785ab6fbc08a9d8b6361ba9d86300dc0e995f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:34.565050+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    138,
+    139,
+    140
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "怎样推算出影片名次？",
+      "after": "怎样推算出影片的名次？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "邱调梅",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "主编打趣地说：“你猜错的技巧倒是很高的，既没有一张影片在正确的位置上，又没有一张影片是紧接在它前一张后面。”",
+      "after": "主编打趣地说：“你猜错的技巧倒是很高的，既没有一张影片在正确的位置上，又没有一张影片是紧接在它前一张的后面。”",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "小京京推算了一下，再猜说：“好，那么是不是B、A主编摇头说：“仍然没有一张影片在正确的位置上。”",
+      "after": "小京京推算了一下，再猜说：“好，那么是不是B、A、D、C？”",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "主编摇头说：“仍然没有一张影片在正确的位置上。”",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "本来A.B.C、D四张影片，按一、二、三、四的名次排列，有24种排法。小京京在猜名次时，把这24种排法写在一张纸上根据主编第一次回答中的第一句话：“没有一张影片在正确的位置上。”这就是说，“A不在第一位，B不在第二位C不在第三位，D不在第四位。”小京京就把A、B、C、D至少有一个放在这些位置上的排法弃去，于是，剩下9种排再根据主编第一次回答中的第二句话：“没有一张影片是紧接在它前一张的后面。”这就是说：“名次不会有AB、BC、CD这样排在一起的。”于是，上面的9种排法中又要去掉5种，现在只剩下4种了，那就是在第二次回答中，小京京说出了“BADC”，而主编说“仍没有一张影片在正确的位置上。”这就是说：“B不能在第一位，A不能在第二位，D不能在第三位，C不能在第四位。”你们看，照这条件，正确的名次该是哪一种？",
+      "after": "本来A、B、C、D四张影片，按一、二、三、四的名次排列，有24种排法。小京京在猜名次时，把这24种排法写在一张纸上：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "table001",
+      "before": "",
+      "after": "ABCD　│　BACD　│　CABD　│　DABC\nABDC　│　BADC　│　CADB　│　DACB\nACBD　│　BCAD　│　CBAD　│　DBAC\nACDB　│　BCDA　│　CBDA　│　DBCA\nADBC　│　BDAC　│　CDAB　│　DCAB\nADCB　│　BDCA　│　CDBA　│　DCBA",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "根据主编第一次回答中的第一句话：“没有一张影片在正确的位置上。”这就是说，“A不在第一位，B不在第二位，C不在第三位，D不在第四位。”小京京就把A、B、C、D至少有一个放在这些位置上的排法弃去，于是，剩下9种排法：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "table002",
+      "before": "",
+      "after": "BADC　│　CADB　│　DABC\nBCDA　│　CDAB　│　DCAB\nBDAC　│　CDBA　│　DCBA",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "再根据主编第一次回答中的第二句话：“没有一张影片是紧接在它前一张的后面。”这就是说：“名次不会有AB、BC、CD这样排在一起的。”于是，上面的9种排法中又要去掉5种，现在只剩下4种了，那就是：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "table003",
+      "before": "",
+      "after": "BADC　│　BDAC　│　CADB　│　DCBA",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "在第二次回答中，小京京说出了“BADC”，而主编说：“仍没有一张影片在正确的位置上。”这就是说：“B不能在第一位，A不能在第二位，D不能在第三位，C不能在第四位。”你们看，照这条件，正确的名次该是哪一种？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-elimination-diagram",
+      "before": "",
+      "after": "assets/restored/数学_1/049-elimination-diagram.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Full PDF page 138, printed 124, including the part of article 049 and its figures."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Full PDF page 139, printed 125, including the part of article 049 and its figures."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Full PDF page 140, printed 126, including the part of article 049 and its figures."
+    }
+  ],
+  "images": []
+}

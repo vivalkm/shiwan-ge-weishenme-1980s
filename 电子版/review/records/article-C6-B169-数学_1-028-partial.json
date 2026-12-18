@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B169-数学_1-028-partial",
+  "kind": "article_transcription",
+  "article_id": "数学_1:028",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3990722d67b7f27b8876c8c3b20ca2541a547e06b4ed8f11819d9f3f16868fad",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:55.140383+00:00",
+  "method": "Full scan compared; PDF78 folio not visible. Text is recorded without a full seal.",
+  "pdf_pages": [
+    77,
+    78
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "怎样计算222？",
+      "after": "怎样计算2^(2²)？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "姚人杰",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "怎样计算22？是把它作为（2）呢？还是把它作为2q2号）呢？不妨算算看。两种计算结果是相同的。是不是两种方法都可以呢？且慢作结论。再换一个类似题目试试。计算计算23°看。如果是这样算：（2°）3=8”=512如果是这样算两种方法的答案相差很大。",
+      "after": "怎样计算2^(2²)？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "是把它作为(2²)²呢？还是把它作为2^(2²)呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "不妨算算看。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "(2²)²=4²=16，\n2^(2²)=2⁴=16。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "两种计算结果是相同的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "是不是两种方法都可以呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "且慢作结论。再换一个类似的题目试试。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "计算计算2^(3³)看。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "如果是这样算：(2³)³=8³=512",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "如果是这样算：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "2^(3³)=2²⁷=134217728",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "两种方法的答案相差很大。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "因此，把2“作为4=16的计算方法是错误的，虽然答数16是不错的。",
+      "after": "因此，把2^(2²)作为4²=16的计算方法是错误的，虽然答数16是不错的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "我们可以知道，凡是指数里面是一个又有指数的幂时应该先进行指数里面的运算，也不必另加括号。也就是说遇到这种情况，计算时由上而下，先算出上面的指数。",
+      "after": "我们可以知道，凡是指数里面是一个又有指数的幂时，应该先进行指数里面的运算，也不必另加括号。也就是说，遇到这种情况，计算时由上而下，先算出上面的指数。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "根据这一原则，算算82看。",
+      "after": "根据这一原则，算算2^(2^(2²))看。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-exponents-board",
+      "before": "",
+      "after": "assets/restored/数学_1/028-exponents-board.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [
+    "PDF 78 folio not visible; printed 64 is inferred from adjacent pages."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Full PDF page 77, printed 63, including the part of article 028 and its figures."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Full PDF page 78, printed 64, including the part of article 028 and its figures."
+    }
+  ],
+  "images": []
+}

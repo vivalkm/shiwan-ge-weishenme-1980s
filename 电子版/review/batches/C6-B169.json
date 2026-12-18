@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "C6-B169",
+  "status": "blocked",
+  "volume_id": "数学_1",
+  "article_ids": [
+    "数学_1:027",
+    "数学_1:028",
+    "数学_1:029",
+    "数学_1:030"
+  ],
+  "pdf_pages": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "input_article_sha256": {
+    "数学_1:027": "2a00d18db289c98c009494b0d293f08147573d8f4b6dd53429087c042354da58",
+    "数学_1:028": "831687aae43acd966b0b0a4aa01ce7c20dfd88a742ed9a76c0c6ab95ebaf8759",
+    "数学_1:029": "81ed285f14ae74ee4fa0ecda2915d2b50edbb49ecc1191f48b54900d4c64576c",
+    "数学_1:030": "b2e5595c323d271ac224e49e68fb6727a9f7a7e27d0c72b1e0a21a8390c21929"
+  },
+  "input_pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "created_at": "2026-12-17T23:29:50.793316+00:00",
+  "findings": [
+    "F007"
+  ],
+  "unresolved": [
+    "PDF 78: visible printed folio missing; articles 028–029 on mapping hold."
+  ],
+  "completed": [
+    "数学_1:027",
+    "数学_1:030"
+  ],
+  "remaining": [
+    "数学_1:028",
+    "数学_1:029"
+  ],
+  "sealed_articles": {
+    "数学_1:027": "article-C6-B169-数学_1-027-15d5cebeb8",
+    "数学_1:030": "article-C6-B169-数学_1-030-9f87bbee97"
+  },
+  "record_ids": [
+    "mapping-C6-B169",
+    "article-C6-B169-数学_1-027-15d5cebeb8",
+    "article-C6-B169-数学_1-030-9f87bbee97",
+    "article-C6-B169-数学_1-028-partial",
+    "article-C6-B169-数学_1-029-partial"
+  ],
+  "reviewed_pdf_pages": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "checkpoint_article_sha256": {
+    "数学_1:027": "226da50a8d389522f68cb51f6cde1f52e13ddaa58922e13fba8d3d77e0223387",
+    "数学_1:028": "2e989703c35af90807e9368bdd27bcfc49d5846fe81289d24e900444b1b91433",
+    "数学_1:029": "695e8ba2b21cc779c5b2b4cd4ce7ce0b87773989e6d7b02b856ff37f783abdf0",
+    "数学_1:030": "9fc9b76f7dea1ba8d9e3372904855649a5a76ac96e234b2fd47f789948efe5ff"
+  },
+  "updated_at": "2026-12-17T23:29:57.147670+00:00",
+  "finished_at": "2026-12-17T23:29:57.147682+00:00",
+  "next_action": "Continue C6-B170 at Mathematics I 031 on PDF 81.",
+  "changed_files": [
+    "assets/restored/数学_1/028-exponents-board.png",
+    "assets/restored/数学_1/029-negative-root-crossed.png",
+    "assets/restored/数学_1/029-positive-root.png",
+    "assets/restored/数学_1/030-imaginary-unit.png",
+    "review/coverage/数学_1.json",
+    "review/evidence/pilot/C6-B169-footers.png",
+    "review/history/coverage/数学_1-47936dac487ed1904037d5190b5fc3e399ec24cc5b046ef972527933a5db4028.json",
+    "review/records/article-C6-B169-数学_1-027-15d5cebeb8.json",
+    "review/records/article-C6-B169-数学_1-028-partial.json",
+    "review/records/article-C6-B169-数学_1-029-partial.json",
+    "review/records/article-C6-B169-数学_1-030-9f87bbee97.json",
+    "review/records/mapping-C6-B169.json",
+    "review/whole-pages/数学_1-0076.json",
+    "review/whole-pages/数学_1-0077.json",
+    "review/whole-pages/数学_1-0078.json",
+    "review/whole-pages/数学_1-0079.json",
+    "review/whole-pages/数学_1-0080.json",
+    "source/articles/数学_1/027.json",
+    "source/articles/数学_1/028.json",
+    "source/articles/数学_1/029.json",
+    "source/articles/数学_1/030.json",
+    "source/context/illus.json"
+  ]
+}

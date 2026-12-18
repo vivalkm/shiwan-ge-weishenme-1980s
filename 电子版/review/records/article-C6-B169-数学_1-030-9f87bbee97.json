@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B169-数学_1-030-9f87bbee97",
+  "kind": "article_transcription",
+  "article_id": "数学_1:030",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9f87bbee970744cfccc191c1f2030483c2c0cb5e97027c01d8a4746dde076499",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:55.147304+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    79,
+    80
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么在虚数里要采用で作单位？",
+      "after": "为什么在虚数里要采用i作单位？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "67",
+      "after": "66",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "我们知道负数的平方根在实数范围内是没有意义的。譬如-4的平方根在实数范围内就没有意义，因为十2的平方是十4，一2的平方也是+4，不可能找到一个实数它的平方会等于一4的。",
+      "after": "我们知道负数的平方根在实数范围内是没有意义的。譬如−4的平方根在实数范围内就没有意义，因为+2的平方是+4，−2的平方也是+4，不可能找到一个实数它的平方会等于−4的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "这样，我们就引进了虚数。通常习惯，我们把：定作虚数单位。",
+      "after": "这样，我们就引进了虚数。通常习惯，我们把i定作虚数的单位。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "虚数的单位为什么要用这个字母；呢？",
+      "after": "虚数的单位为什么要用这个字母i呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "因为虚数的外文imaginary的第一个字母是，，所以就把：作为虚数单位的符号。",
+      "after": "因为虚数的外文imaginary的第一个字母是i，所以就把i作为虚数单位的符号。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "i等于多少呢？它和实数的关系是で=ー1。",
+      "after": "i等于多少呢？它和实数的关系是i²=−1。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "为什么不用符号V-1作为虚数的单位呢？V-I不是不要字母了吗？",
+      "after": "为什么不用符号√(−1)作为虚数的单位呢？√(−1)不是不要字母了吗？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "这中间也有一个缘故。在代数里V4=2,V/T=1，这叫做算术根。我们说正数的正的方根叫做算术根，但v-1表示的是负数的平方根，这里就不符合算术根的定义。所以严格讲起来，一1的平方根有两个，一个是十之，一个是一z即Vニエ=土。",
+      "after": "这中间也有一个缘故。在代数里√4=2，√1=1，这叫做算术根。我们说正数的正的方根叫做算术根，但√(−1)表示的是负数的平方根，这里就不符合算术根的定义。所以严格讲起来，−1的平方根有两个，一个是+i，一个是−i，即√(−1)=±i。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "因为～-1没有象算术根那样规定单值。V-I是可以表示十i或一讠的，所以我们要尽量避免V一I这样的写法。",
+      "after": "因为√(−1)没有象算术根那样规定单值。√(−1)是可以表示+i或−i的，所以我们要尽量避免√(−1)这样的写法。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "譬如，在复数范围内解二次方程时，ポ=ー2，要写x=士v2i。可不可以写做x=士V-2=士V2i呢？也是可以的，因为这里正负符号是同时出现的。",
+      "after": "譬如，在复数范围内解二次方程时，x²=−2，要写x=±√2 i。可不可以写做x=±√(−2)=±√2 i呢？也是可以的，因为这里正负符号是同时出现的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p010",
+      "before": "又如，解方程x2+x+1=0，用公式法这里正负号也是同时出现的。",
+      "after": "又如，解方程x²+x+1=0，用公式法",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "x=(−1±√(−3))/2=(−1±√3 i)/2",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "这里正负号也是同时出现的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p011",
+      "before": "在正负号不同时出现时，如果说V-2=V2t，这个说法是不妥当的。",
+      "after": "在正负号不同时出现时，如果说√(−2)=√2 i，这个说法是不妥当的。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-imaginary-unit",
+      "before": "",
+      "after": "assets/restored/数学_1/030-imaginary-unit.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Full PDF page 79, printed 65, including the part of article 030 and its figures."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Full PDF page 80, printed 66, including the part of article 030 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -4,67 +4,108 @@
   "volume_id": "数学_1",
   "legacy_n": 74,
   "title": "为什么用相等的任意四边形废木料也能铺地板？",
-  "author": "陈怨行",
+  "author": "谈祥柏",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "当我们学过一条数学定理以后，光是把它记牢、做几道练习题就算数，那是不够的，应当随时注意把它与生活和生产实践紧密地联系起来。",
-      "pdf_pages": null
+      "pdf_pages": [
+        213,
+        214
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "在初中所学的几何知识，看起来肤浅得很，例如：“任意四边形（指凸的，以下都如此）各内角之和等于360°”这一条定理，学过初中几何的都知道。在实际生活中，它又有什么用呢？",
-      "pdf_pages": null
+      "text": "在初中所学的几何知识，看起来肤浅得很，例如：“任意四边形（指凸的，以下都如此）各内角之和等于360°。”这一条定理，学过初中几何的都知道。在实际生活中，它又有什么用呢？",
+      "pdf_pages": [
+        214
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "有一年春天，上海市正在大力推广运筹学。这时候，有一个厂的废料堆里，正堆放着大量四边形木块，这些剩料大小和形状是一样的，它们既不是正方形，也不是长方形，都是歪七歪八的四边形。",
-      "pdf_pages": null
+      "text": "有一年春天，上海市正在大力推广运筹学。这时候，有一个厂的废料堆里，正堆放着大量四边形木块，这些剩料的大小和形状是一样的，它们既不是正方形，也不是长方形，都是歪七歪八的四边形。",
+      "pdf_pages": [
+        214
+      ]
+    },
+    {
+      "id": "fig-quadrilateral-tiling-form",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        214
+      ],
+      "asset": "assets/restored/数学_1/074-quadrilateral-tiling-form.png",
+      "asset_sha256": "04c1df2db86367fa78a9eeffd23bfd8584fbc4d2e7a2d6ac18145b8dedb923b4"
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "如果把它们做成比较规则的形状，必须锯掉一些边角，就要浪费很多木料。有的人感到伤脑筋，不知怎样利用才好。",
-      "pdf_pages": null
+      "pdf_pages": [
+        214
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "这时候，有人建议用这些木板来铺地板。而且任何大小的地板都可以用它来铺，只不过在两头的突出部分再加加工就行了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        214
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "为什么呢？因为四边形内角之和是360°，按照上图的拼法，就能填满整个平面，而毫无隙缝。",
-      "pdf_pages": null
+      "pdf_pages": [
+        214
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
       "text": "照这样子反复地排列下去，用这些木板可以铺成极长的带形；当然，也可以把木板向另外两方面排列，把它拼成宽阔的一大块。",
-      "pdf_pages": null
+      "pdf_pages": [
+        214
+      ]
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "因此，凡是有着同样大小同样形状的任意四边形木块，都可用来拼地板。",
-      "pdf_pages": null
+      "text": "因此，凡是有着同样大小、同样形状的任意四边形木块，都可用来拼地板。",
+      "pdf_pages": [
+        215
+      ]
+    },
+    {
+      "id": "fig-workers-tiling-floor",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        215
+      ],
+      "asset": "assets/restored/数学_1/074-workers-tiling-floor.png",
+      "asset_sha256": "448979ad16bed164639749ae822096f78796edb39d240eeb7ae68554036ca2a6"
     },
     {
       "id": "p009",
       "kind": "paragraph",
       "text": "利用电子计算机的结果，发现了许多前所未有的镶嵌图案，把这个理论大大地向前推进了一步。",
-      "pdf_pages": null
+      "pdf_pages": [
+        215
+      ]
     },
     {
       "id": "p010",
       "kind": "paragraph",
       "text": "从这里，你可以知道镶嵌图案的数学是很有趣的，而且具有一定的应用价值哩。",
-      "pdf_pages": null
+      "pdf_pages": [
+        215
+      ]
     }
   ],
   "source": {
@@ -102,8 +143,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B181-数学_1-074-08e40b252a"
+    ]
   },
   "publication": {
     "cids": [

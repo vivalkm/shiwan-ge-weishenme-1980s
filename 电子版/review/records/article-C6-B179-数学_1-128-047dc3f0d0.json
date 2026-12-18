@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B179-数学_1-128-047dc3f0d0",
+  "kind": "article_transcription",
+  "article_id": "数学_1:128",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "047dc3f0d078af18fab1c21c0f53db2da3e29a15130ec38cd7cfaa15f10c694e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:37:31.843809+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    186,
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "169",
+      "after": "172",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "175",
+      "after": "174",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "我们看看温度计，知道今天的温度是摄氏多少度，或者是华氏几度？因为温度计上已标出它们的度数，不用计算，一看就知道了。比如摄氏10度就相当于华氏50度。其实，温度计就是一种最简单的图算法，又称为诺模图。什么叫做图算法呢？就是利用特制的线条进行计算的一种方法。我们知道摄氏温标与华氏温标之间的关系是：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "F=(9/5)C+32。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "利用这个公式，根据C的已知值（例如10），虽然可以算出F的值（例如50），但是如果用温度计上面的特制线条图算法，就可以避免公式计算，应用非常方便。这是图算法的一个显著优点。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "再来看一个例子。设有两只电阻并联起来，其中一只电阻为5千欧，另一只电阻为7.5千欧，问并联以后的阻值是多少？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "对于这个问题，一般是利用公式",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "1/R=1/R₁+1/R₂，",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "来进行计算。但我们也可以设计出一种图算法来。作一只120°的角，再画一根角平分线，在角的两边及角平分线上用同样的单位长进行刻度，这张简单的图就制好了。使用的时候，我们只要用一把直尺，把图上刻着7.5与5的两点联成一直线，这条直线与角平分线的交点的刻度是3，因此，我们就知道",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "R=3千欧。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "这个图算法还可以用于光学中凸透镜公式",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "1/u+1/v=1/f。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "从图上我们可以看到，若u=7.5厘米，f=3厘米，则象距v=5厘米。你看，用这种方法，避免了繁复的计算，答数仍很精确，岂不是很好吗？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "如果不采用120°的角，而改用其他办法，也是可能的。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "图算法有许多显著的优点，它的运用极为简便，不需要繁复的计算；得出的数据虽然是近似值，但在大多数情况下是能够应用的。尤其对于经常需要用同一类公式去计算的人（如测量制图人员，化工仪表操作人员），更能体会到它的优越性。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "图算法的设计属于应用数学范畴。由于它紧密联系生产，目前已广泛地用于科学和工程计算中。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "fig-dual-scale-thermometer",
+      "before": "",
+      "after": "assets/restored/数学_1/128-dual-scale-thermometer.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-resistor-nomogram",
+      "before": "",
+      "after": "assets/restored/数学_1/128-resistor-nomogram.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-convex-lens",
+      "before": "",
+      "after": "assets/restored/数学_1/128-convex-lens.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Full PDF page 186, printed 172, including the part of article 128 and its figures."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Full PDF page 187, printed 173, including the part of article 128 and its figures."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Full PDF page 188, printed 174, including the part of article 128 and its figures."
+    }
+  ],
+  "images": []
+}

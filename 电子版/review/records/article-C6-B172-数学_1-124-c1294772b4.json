@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-124-c1294772b4",
+  "kind": "article_transcription",
+  "article_id": "数学_1:124",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c1294772b41f8e229fef748cf692153f65b95c56df3e8c113b21a95b15ff5227",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:25.413694+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 93; observed fragments: 数学_1:new:teacher-divisibility. Printed 94; observed fragments: 数学_1:new:teacher-divisibility, 数学_1:new:trolley-probability.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "90",
+      "after": "93",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "97",
+      "after": "94",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.legacy_end_exclusive",
+      "before": "97",
+      "after": "94",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "“你们各人都随便设想一个四位数，不要告诉我！”老师吩咐孩子们。“怎么样，想好了吗？”",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "“好……现在把你想好的四位数的第一个数码移到这个数的末尾。这不是得到了另一个四位数了吗？”老师继续说，“再把这两个四位数相加。比方，你设想的是1234，那么，就把1234和2341相加。现在你们把各人加得的结果告诉我。”",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "孩子们很高兴，纷纷地把结果读出来：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p014a",
+      "before": "",
+      "after": "小明说，8612；小珍说，4322；小华说，9867；小芹说，13859。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p014b",
+      "before": "",
+      "after": "“哈哈，你们呐——，除了小华算对了以外，小明、小珍和小芹都算错了。”",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "于是，小明、小珍和小芹都重新计算了一下，果然，老师说得不错，的确是算错了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "这真奇怪呀！",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "孩子们惊奇地望着老师，心里想：“老师的本领真不小，我们心里想的什么数，她并不知道，可是她怎么能猜出谁对谁错呢？”",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "后来，老师也就把秘密讲给孩子们听了：“原来呀，无论你想的数是什么，把第一个数码移到后面去之后，这两个四位数相加，其和一定能被11整除！”",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "比方，四位数是1000a+100b+10c+d，那么，第一位移至末尾去之后，新的四位数是1000b+100c+10d+a，因此，这两个四位数相加，其和就是：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-cyclic-sum",
+      "before": "",
+      "after": "1001a+1100b+110c+11d。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p019a",
+      "before": "",
+      "after": "这个和数中的每一部分都能被11整除，这也就说明，这个和数也能被11整除。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p020",
+      "before": "",
+      "after": "检查一个数能不能让11整除，是很方便的，所以老师能较快地判别孩子们的计算是不是准确。现在，除了小华说的9867之外，小明、小珍和小芹所报出来的数都不能让11整除，所以说，他们的计算是错的！",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "fig-teacher-pupils",
+      "before": "",
+      "after": "assets/restored/数学_1/124-teacher-pupils.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Full PDF page 107, printed 93, including the part of article 124 and its figures."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Full PDF page 108, printed 94, including the part of article 124 and its figures."
+    }
+  ],
+  "images": []
+}

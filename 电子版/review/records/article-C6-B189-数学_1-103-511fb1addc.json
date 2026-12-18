@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B189-数学_1-103-511fb1addc",
+  "kind": "article_transcription",
+  "article_id": "数学_1:103",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "511fb1addc202971d0c43ab8ed2034ef338c0406ed7a70ef11a160c77e85b68e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:56:12.680573+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    278,
+    279,
+    280
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "267",
+      "after": "266",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "现在有式样、大小完全相同的四张硬纸片，上面分别写了1、2、3、4四个不同的数字。如果不看数字，任意抽一张取出来的那一张是什么数字呢？",
+      "after": "现在有式样、大小完全相同的四张硬纸片，上面分别写了1、2、3、4四个不同的数字。如果不看数字，任意抽一张，取出来的那一张是什么数字呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "不一定，1、2、3、4都是可能的。因为它们的式样、大小完全相同。我们又是任意抽取的。应该说，1、2、3、4这几个数字被抽出的机会完全均等。所以，每一个数字被抽取的机会都是去。这是理论。实践怎样呢？如果你这样试抽比较多的次数，譬如说一万次，那么，我们会发现，1、2、3、4被抽取的次数，大致都接近于2500次，即都接近于上帕次数。实践和理论是一致的。抽取的次数越多，这个数字可以越接近。",
+      "after": "不一定，1、2、3、4都是可能的。因为它们的式样、大小完全相同。我们又是任意抽取的。应该说，1、2、3、4这几个数字被抽出的机会完全均等。所以，每一个数字被抽取的机会都是1/4。这是理论。实践怎样呢？如果你这样试抽比较多的次数，譬如说一万次，那么，我们会发现，1、2、3、4被抽取的次数，大致都接近于2500次，即都接近于1/4的次数。实践和理论是一致的。抽取的次数越多，这个数字可以越接近。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "在数学里，我们把一件事情可能发生的次数，在实践总次数中的那个比值，叫做这件事情发生的概率。",
+      "after": "在数学里，我们把一件事情可能发生的次数，在实践的总次数中的那个比值，叫做这件事情发生的概率。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "这里，在每一次抽取中，抽出的数字是1、2、3或4的概率都是去。而它们的总和是1。",
+      "after": "这里，在每一次抽取中，抽出的数字是1、2、3或4的概率都是1/4。而它们的总和是1。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "这里，总共可以有5种结果，即它们和是3、4、5、6或7。那么，是不是它们的概率都是言不是的，因为它们的机会不是均等的。",
+      "after": "这里，总共可以有5种结果，即它们的和是3、4、5、6或7。那么，是不是它们的概率都是1/5呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "这里，一共有6种可能这六种是机会均等的。其中有二种不同情况1+4和2+3结果都是5。",
+      "after": "不是的，因为它们的机会不是均等的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p009",
+      "before": "因此，我们说，和是5的概率应该是多即号。",
+      "after": "这里，一共有6种可能：",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p010",
+      "before": "大量实践后的统计结果证明，这样的估计也是符合实际理论。",
+      "after": "1＋2＝3，  1＋3＝4，  1＋4＝5，\n2＋3＝5，  2＋4＝6，  3＋4＝7。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p011",
+      "before": "我们再搞得复杂一点。",
+      "after": "这六种是机会均等的。其中有二种不同情况1＋4和2＋3结果都是5。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p012",
+      "before": "如果连续抽取两次，每次只抽一张，抽后仍旧放还。这样连抽二次都抽到2字的概率是多少呢？",
+      "after": "因此，我们说，和是5的概率应该是2/6即1/3。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p013",
+      "before": "我们可以这样分析。如果实践4000次。因为1、2、3、4是机会均等。结果是抽到2字的次数是接近1000次的。在第一次抽不到2的3000次中第二次抽取时，不论再抽到什么，都不符合要求。第一次抽到2的1000次中，第二次又抽到2的应该接近1000前安，即250次。所以连续两次都抽到2的概率应该是16。即卡×元。",
+      "after": "大量实践后的统计结果证明，这样的估计也是符合实际的理论。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p014",
+      "before": "当然，不要忘记，这叫概率，在具体实践中，是接近了。不能要求一点点也没有相差的。",
+      "after": "我们再搞得复杂一点。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p015",
+      "before": "概率计算对我们的日常生活有没有用处呢？有的。譬如在大量生产某种产品时，要抽样检验，估计废品率；譬如在高炮部队炮打敢于侵犯我国领空的敌机时，要计算命中率等等，都要用到概率的计算。",
+      "after": "如果连续抽取两次，每次只抽一张，抽后仍旧放还。这样连抽二次都抽到2字的概率是多少呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p016",
+      "before": "因为概率的计算有许多重要的用处，所以已经发展成为数学的一门分支，叫做“概率论”。",
+      "after": "我们可以这样分析。如果实践4000次。因为1、2、3、4是机会均等的。结果是抽到2字的次数是接近1000次的。在第一次抽不到2的3000次中第二次抽取时，不论再抽到什么，都不符合要求。第一次抽到2的1000次中，第二次又抽到2的应该接近1000的1/4，即250次。所以连续两次都抽到2的概率应该是",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "250/4000＝1/16。即 1/4×1/4。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "当然，不要忘记，这叫概率，在具体实践中，是接近1/16，不能要求一点点也没有相差的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "概率的计算对我们的日常生活有没有用处呢？有的。譬如在大量生产某种产品时，要抽样检验，估计废品率；譬如，在高炮部队炮打敢于侵犯我国领空的敌机时，要计算命中率等等，都要用到概率的计算。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p020",
+      "before": "",
+      "after": "因为概率的计算有许多重要的用处，所以已经发展成为数学的一门分支，叫做“概率论”。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p266_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-card-draws",
+      "before": "",
+      "after": "assets/restored/数学_1/103-card-draws.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Full PDF page 278, printed 264, including the part of article 103 and its figures."
+    },
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Full PDF page 279, printed 265, including the part of article 103 and its figures."
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Full PDF page 280, printed 266, including the part of article 103 and its figures."
+    }
+  ],
+  "images": []
+}

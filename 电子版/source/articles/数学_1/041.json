@@ -4,67 +4,172 @@
   "volume_id": "数学_1",
   "legacy_n": 41,
   "title": "不翻日历你能算出随便哪一天是星期几吗？",
-  "author": "",
+  "author": "谈祥柏",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "如果你要想知道历史上一些重要日子，或是未来随便哪一天是星期几，不翻日历，能算得出来吗？",
-      "pdf_pages": null
+      "pdf_pages": [
+        117
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "根据历法原理，按照下面的公式计算，就可以知道某年、某月、某日是星期几了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        117
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "这个公式是这里，“是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［*-表示为“-上的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
-      "pdf_pages": null
+      "text": "这个公式是：",
+      "pdf_pages": [
+        117
+      ]
+    },
+    {
+      "id": "eq-calendar-weekday",
+      "kind": "equation",
+      "text": "S＝x−1＋［（x−1）/4］−［（x−1）/100］＋［（x−1）/400］＋C。",
+      "pdf_pages": [
+        117
+      ]
+    },
+    {
+      "id": "p003-variables",
+      "kind": "paragraph",
+      "text": "这里，x是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［（x−1）/4］表示为（x−1）/4的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
+      "pdf_pages": [
+        117
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "求出S以后，再用7除。如果恰能除尽，这一天一定是星期日；若余数是1，那么，这一天是星期一；余数是2，这一天就是星期二。依此类推。",
-      "pdf_pages": null
+      "pdf_pages": [
+        117
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "例1：1921年7月1日，中国共产党在上海成立。你可知道1921年7月1日是星期几？",
-      "pdf_pages": null
+      "pdf_pages": [
+        117,
+        118
+      ]
+    },
+    {
+      "id": "fig-july-1921-calendar-leaf",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        118
+      ],
+      "asset": "assets/restored/数学_1/041-july-1921-calendar-leaf.png",
+      "asset_sha256": "cab51f7c2c8ddd0bca11457f7fd53dd4c025b8341ee3cc54afa24a6d46f84887"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "按上面的公式，可得余数是5。所以，1921年7月1日是星期五。",
-      "pdf_pages": null
+      "text": "按上面的公式，可得：",
+      "pdf_pages": [
+        118
+      ]
+    },
+    {
+      "id": "eq-1921",
+      "kind": "equation",
+      "text": "S＝1921−1＋［（1921−1）/4］−［（1921−1）/100］\n　＋［（1921−1）/400］＋（31＋28＋31＋30＋31＋30＋1）\n　＝1920＋480−19＋4＋182\n　＝2567。\n2567÷7＝366……5。",
+      "pdf_pages": [
+        118
+      ]
+    },
+    {
+      "id": "p006-result",
+      "kind": "paragraph",
+      "text": "余数是5。所以，1921年7月1日是星期五。",
+      "pdf_pages": [
+        118
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "例2:1949年10月1日是伟大的中华人民共和国成立的日子，这一天是星期几？",
-      "pdf_pages": null
+      "text": "例2：1949年10月1日是伟大的中华人民共和国成立的日子，这一天是星期几？",
+      "pdf_pages": [
+        118
+      ]
+    },
+    {
+      "id": "fig-october-1949-calendar-leaf",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        118
+      ],
+      "asset": "assets/restored/数学_1/041-october-1949-calendar-leaf.png",
+      "asset_sha256": "f8c62c62b5b1fa9b00580cd56011a4fafe7ba0a8e5a8edfa112800c4bfece174"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "按上面公式计算，可以知道余数是6。所以，1949年10月1日是星期六。",
-      "pdf_pages": null
+      "text": "按上面公式计算，可以知道：",
+      "pdf_pages": [
+        118
+      ]
+    },
+    {
+      "id": "eq-1949",
+      "kind": "equation",
+      "text": "S＝1949−1＋［（1949−1）/4］−［（1949−1）/100］\n　＋［（1949−1）/400］＋（31＋28＋31＋30＋31＋30＋31\n　　＋31＋30＋1）\n　＝1948＋487−19＋4＋274\n　＝2694。\n2694÷7＝384……6。",
+      "pdf_pages": [
+        118
+      ]
+    },
+    {
+      "id": "p008-result",
+      "kind": "paragraph",
+      "text": "余数是6。所以，1949年10月1日是星期六。",
+      "pdf_pages": [
+        118
+      ]
     },
     {
       "id": "p009",
       "kind": "paragraph",
       "text": "例3：1984年元旦是星期几？",
-      "pdf_pages": null
+      "pdf_pages": [
+        118
+      ]
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "按上面公式可得没有余数。所以，1984年元旦是星期日。",
-      "pdf_pages": null
+      "text": "按上面公式可得：",
+      "pdf_pages": [
+        119
+      ]
+    },
+    {
+      "id": "eq-1984",
+      "kind": "equation",
+      "text": "S＝1984−1＋［（1984−1）/4］−［（1984−1）/100］\n　＋［（1984−1）/400］＋1\n　＝1983＋495−19＋4＋1\n　＝2464。\n2464÷7＝352。",
+      "pdf_pages": [
+        119
+      ]
+    },
+    {
+      "id": "p010-result",
+      "kind": "paragraph",
+      "text": "没有余数。所以，1984年元旦是星期日。",
+      "pdf_pages": [
+        119
+      ]
     }
   ],
   "source": {
@@ -102,8 +207,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B173-数学_1-041-1042e0748f"
+    ]
   },
   "publication": {
     "cids": [

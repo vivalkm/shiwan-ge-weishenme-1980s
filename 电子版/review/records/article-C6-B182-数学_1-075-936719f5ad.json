@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B182-数学_1-075-936719f5ad",
+  "kind": "article_transcription",
+  "article_id": "数学_1:075",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "936719f5ad932d03876d3c64e2262e552e1eed3454f44630d37eed66f7476692",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:41.198014+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 201; observed fragments: 数学_1:074, 数学_1:075. Printed 202; observed fragments: 数学_1:075, 数学_1:076.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    215,
+    216
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谈祥柏",
+      "after": "俞乐",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p006",
+      "before": "原来四边形这种图形的性质和三角形不同，四条边长一定的四边形，它的形状并不固定；四边形的这种性质，叫做四边形的不稳定性。一个方形木框往往很容易损坏，火柴盒子不需多大的力气就能压扁，都正是由于这个缘故。",
+      "after": "原来四边形这种图形的性质和三角形不同，四条边长一定的四边形，它的形状并不固定；四边形的这种性质，叫做四边形的不稳定性。一个方形的木框往往很容易损坏，火柴盒子不需多大的力气就能压扁，都正是由于这个缘故。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p201_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-folding-gate",
+      "before": "",
+      "after": "assets/restored/数学_1/075-folding-gate.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "Full PDF page 215, printed 201, including the part of article 075 and its figures."
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Full PDF page 216, printed 202, including the part of article 075 and its figures."
+    }
+  ],
+  "images": []
+}

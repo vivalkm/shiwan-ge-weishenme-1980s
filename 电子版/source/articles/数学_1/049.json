@@ -3,68 +3,157 @@
   "id": "数学_1:049",
   "volume_id": "数学_1",
   "legacy_n": 49,
-  "title": "怎样推算出影片名次？",
-  "author": "",
+  "title": "怎样推算出影片的名次？",
+  "author": "邱调梅",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "小京京很喜欢看电影。有一次某杂志评选优秀影片，已决定A、B、C、D四张影片为前四名，但名次还没有公布。小京京急于想知道它们的名次，她就跑去问杂志主编。主编说：“名次已排定，等一会就要公布，如果你有兴趣，可以猜一下，我可以告诉你有没有猜中。”",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "小京京很喜欢看电影。有一次某杂志评选优秀影片，已决定A、B、C、D四张影片为前四名，但名次还没有公布。小京京急于想知道它们的名次，她就跑去问杂志主编。主编说：“名次已排定，等一会就要公布，如果你有兴趣，可以猜一下，我可以告诉你有没有猜中。”"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "小京京说：“是不是A、B、C、D？”",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "小京京说：“是不是A、B、C、D？”"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "主编打趣地说：“你猜错的技巧倒是很高的，既没有一张影片在正确的位置上，又没有一张影片是紧接在它前一张后面。”",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "主编打趣地说：“你猜错的技巧倒是很高的，既没有一张影片在正确的位置上，又没有一张影片是紧接在它前一张的后面。”"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "小京京推算了一下，再猜说：“好，那么是不是B、A主编摇头说：“仍然没有一张影片在正确的位置上。”",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "小京京推算了一下，再猜说：“好，那么是不是B、A、D、C？”"
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "pdf_pages": [
+        138
+      ],
+      "text": "主编摇头说：“仍然没有一张影片在正确的位置上。”"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "小京京又考虑了一番，终于说出了正确的名次。",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "小京京又考虑了一番，终于说出了正确的名次。"
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "为什么小京京能在第三次猜中了名次，她是怎样推算出来呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "为什么小京京能在第三次猜中了名次，她是怎样推算出来呢？"
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "原来在他们两人的谈话中，已暗示了这四张影片名次间的关系。",
-      "pdf_pages": null
+      "pdf_pages": [
+        138
+      ],
+      "text": "原来在他们两人的谈话中，已暗示了这四张影片名次间的关系。"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "本来A.B.C、D四张影片，按一、二、三、四的名次排列，有24种排法。小京京在猜名次时，把这24种排法写在一张纸上根据主编第一次回答中的第一句话：“没有一张影片在正确的位置上。”这就是说，“A不在第一位，B不在第二位C不在第三位，D不在第四位。”小京京就把A、B、C、D至少有一个放在这些位置上的排法弃去，于是，剩下9种排再根据主编第一次回答中的第二句话：“没有一张影片是紧接在它前一张的后面。”这就是说：“名次不会有AB、BC、CD这样排在一起的。”于是，上面的9种排法中又要去掉5种，现在只剩下4种了，那就是在第二次回答中，小京京说出了“BADC”，而主编说“仍没有一张影片在正确的位置上。”这就是说：“B不能在第一位，A不能在第二位，D不能在第三位，C不能在第四位。”你们看，照这条件，正确的名次该是哪一种？",
-      "pdf_pages": null
+      "pdf_pages": [
+        139
+      ],
+      "text": "本来A、B、C、D四张影片，按一、二、三、四的名次排列，有24种排法。小京京在猜名次时，把这24种排法写在一张纸上："
+    },
+    {
+      "id": "table001",
+      "kind": "table",
+      "pdf_pages": [
+        139
+      ],
+      "text": "ABCD　│　BACD　│　CABD　│　DABC\nABDC　│　BADC　│　CADB　│　DACB\nACBD　│　BCAD　│　CBAD　│　DBAC\nACDB　│　BCDA　│　CBDA　│　DBCA\nADBC　│　BDAC　│　CDAB　│　DCAB\nADCB　│　BDCA　│　CDBA　│　DCBA",
+      "format": "plain"
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "pdf_pages": [
+        139
+      ],
+      "text": "根据主编第一次回答中的第一句话：“没有一张影片在正确的位置上。”这就是说，“A不在第一位，B不在第二位，C不在第三位，D不在第四位。”小京京就把A、B、C、D至少有一个放在这些位置上的排法弃去，于是，剩下9种排法："
+    },
+    {
+      "id": "table002",
+      "kind": "table",
+      "pdf_pages": [
+        139
+      ],
+      "text": "BADC　│　CADB　│　DABC\nBCDA　│　CDAB　│　DCAB\nBDAC　│　CDBA　│　DCBA",
+      "format": "plain"
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "pdf_pages": [
+        139
+      ],
+      "text": "再根据主编第一次回答中的第二句话：“没有一张影片是紧接在它前一张的后面。”这就是说：“名次不会有AB、BC、CD这样排在一起的。”于是，上面的9种排法中又要去掉5种，现在只剩下4种了，那就是："
+    },
+    {
+      "id": "table003",
+      "kind": "table",
+      "pdf_pages": [
+        139
+      ],
+      "text": "BADC　│　BDAC　│　CADB　│　DCBA",
+      "format": "plain"
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "pdf_pages": [
+        140
+      ],
+      "text": "在第二次回答中，小京京说出了“BADC”，而主编说：“仍没有一张影片在正确的位置上。”这就是说：“B不能在第一位，A不能在第二位，D不能在第三位，C不能在第四位。”你们看，照这条件，正确的名次该是哪一种？"
+    },
+    {
+      "id": "fig-elimination-diagram",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        140
+      ],
+      "asset": "assets/restored/数学_1/049-elimination-diagram.png",
+      "asset_sha256": "775de200ab07e8b9db95325495a9d2adae4a68d4d9862b32da265da9b60f9f38"
     },
     {
       "id": "p009",
       "kind": "paragraph",
-      "text": "当然只有DCBA了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        140
+      ],
+      "text": "当然只有DCBA了。"
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "小京京就是用这样的分析来猜中的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        140
+      ],
+      "text": "小京京就是用这样的分析来猜中的。"
     }
   ],
   "source": {
@@ -102,8 +191,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B175-数学_1-049-7325281753"
+    ]
   },
   "publication": {
     "cids": [

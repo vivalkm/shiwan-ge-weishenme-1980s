@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B179-数学_1-065-c837f7e3c0",
+  "kind": "article_transcription",
+  "article_id": "数学_1:065",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c837f7e3c0c794ce2d8bb60711165ac7d8444e2911d1f85b6ff07209e4bb89ba",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:37:36.705441+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    181,
+    182,
+    183
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "杨荣祥",
+      "after": "金志华",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "有个邮递员在邮局附近的一个地段送书报、信件，这个地段的地形图如下图。他每天从邮局0出发，要走遍这一个地段的大街小巷。为了尽可能少走重复路，而尽快地投递这些邮件，就得考虑走怎样的路线。实际上，这也是个一笔画的问题。它的起点和终点都在邮局（0点）。根据一笔画原理，如果不走重复的路，这个图形中的奇点最多只能有两个。但在下图中4、C、E、G四点都是奇点，因此，要走遍所有街道而又不走重复的路是不可能的。那么，怎样走法，才使重复的路最少呢？",
+      "after": "有个邮递员在邮局附近的一个地段送书报、信件，这个地段的地形图如下图。他每天从邮局O出发，要走遍这一个地段的大街小巷。为了尽可能少走重复路，而尽快地投递这些邮件，就得考虑走怎样的路线。实际上，这也是个一笔画的问题。它的起点和终点都在邮局（O点）。根据一笔画的原理，如果不走重复的路，这个图形中的奇点最多只能有两个。但在下图中A、C、E、G四点都是奇点，因此，要走遍所有街道而又不走重复的路是不可能的。那么，怎样走法，才使重复的路最少呢？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "第一种走法：我们在右图中添上若干新线段如下面的左图，如把新添线段也算在内则这个图形的每个点都是偶点，从而可以不重复地一笔画出了。画法为：0->4->B>Eー>F>0，如果按照这种画法去走的话则添线的地方就是重复的路程。这种走法是不是最好呢？不是因为在ABCGA这一个圈中，添线部分长度超过了不添线部分。",
+      "after": "第一种走法：我们在右图中添上若干新线段如下面的左图，如把新添线段也算在内，则这个图形的每个点都是偶点，从而可以不重复地一笔画出了。画法为：O→A→B→C→G→A→B→C→D→E→G→C→D→E→F→O，如果按照这种画法去走的话，则添线的地方就是重复的路程。这种走法是不是最好呢？不是的。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p003",
+      "before": "第二种走法：我们把左上图中4B、BC、CG旁边线都擦去，而在4、G旁边添上线，就成为它旁边的一个图形了。这个图形仍可不重复地一笔画出，但添线缩短了，也就是重复路程缩短了。这时候的走法是0->4->B-xC→>D->E->G→4->G->C->D-）E->F->0，这种走法比第一种走法重复的路线减少了，而且也是一种重复路程最短的走法。因为每一个圈中添线部分都不超过不添线部分。",
+      "after": "因为在ABCGA这一个圈中，添线部分长度超过了不添线部分。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "第二种走法：我们把左上图中AB、BC、CG旁边的添线都擦去，而在A、G旁边添上线，就成为它旁边的一个图形了。这个图形仍可不重复地一笔画出，但添线缩短了，也就是重复的路程缩短了。这时候的走法是O→A→B→C→D→E→G→A→G→C→D→E→F→O，这种走法比第一种走法重复的路线减少了，而且也是一种重复路程最短的走法。因为每一个圈中添线部分都不超过不添线部分。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p167_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-postal-map",
+      "before": "",
+      "after": "assets/restored/数学_1/065-postal-map.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-two-walks",
+      "before": "",
+      "after": "assets/restored/数学_1/065-two-walks.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Full PDF page 181, printed 167, including the part of article 065 and its figures."
+    },
+    {
+      "pdf_page": 182,
+      "view": "full_page",
+      "note": "Full PDF page 182, printed 168, including the part of article 065 and its figures."
+    },
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Full PDF page 183, printed 169, including the part of article 065 and its figures."
+    }
+  ],
+  "images": []
+}

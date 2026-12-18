@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:133",
+  "volume_id": "数学_1",
+  "legacy_n": 133,
+  "title": "为什么人造地球卫星的周期不能任意缩短？",
+  "author": "王国荣",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "人造地球卫星绕地球旋转一周所需要的时间，称为一个周期。我国第一颗人造地球卫星的周期是114分钟。",
+      "pdf_pages": [
+        318
+      ]
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "人造地球卫星的周期，是它运动规律的一个重要因素。有时，有些人会想到，能不能任意缩短周期，使人造卫星尽快地绕地球飞行呢？",
+      "pdf_pages": [
+        318
+      ]
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "我们知道，人造地球卫星绕地球运动的轨道是椭圆形，它的半长轴a和半短轴b当然都应该大于地球赤道半径（R=6378公里），否则，人造地球卫星就要落到地面上了。",
+      "pdf_pages": [
+        318
+      ]
+    },
+    {
+      "id": "fig-earth-orbit-period-diagram",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        318
+      ],
+      "asset": "assets/restored/数学_1/133-earth-orbit-period-diagram.png",
+      "asset_sha256": "3a0d9a4e24da370323e41e0c4019d5ca48f25a01f9b917707759987581f27fb0"
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "人们通过对天体运行的长期观察，发现行星（如地球）绕太阳运行时，行星运转周期T的平方与行星轨道的半长轴a的立方成正比，即",
+      "pdf_pages": [
+        318,
+        319
+      ]
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "text": "T²＝ka³，",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "text": "其中，k＝4π²/μ，μ是一个常数，它等于引力常数同太阳质量的乘积。",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "text": "人造地球卫星绕地球运转时也要满足类似的规律，即",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq002",
+      "kind": "equation",
+      "text": "T²＝ka³，　（1）",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "text": "其中，k＝4π²/μ，这里，μ是引力常数f和地球质量M的乘积",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "text": "μ＝f·M，",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "text": "（1）式也可写作",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq004",
+      "kind": "equation",
+      "text": "a＝∛（T²/k），　（2）",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "text": "由于引力常数",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq005",
+      "kind": "equation",
+      "text": "f＝1/3862² 厘米³/秒²·克，",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "text": "地球质量",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq006",
+      "kind": "equation",
+      "text": "M＝5.98×10²⁷克，",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "text": "所以，",
+      "pdf_pages": [
+        319
+      ]
+    },
+    {
+      "id": "eq007",
+      "kind": "equation",
+      "text": "μ＝f·M＝（1/3862²）×5.98×10²⁷ 厘米³/秒²\n　＝（1/3862²）×215×10¹⁴ 公里³/分²，",
+      "pdf_pages": [
+        319
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "eq008",
+      "kind": "equation",
+      "text": "k＝4π²/μ＝（39.48/215）×3862²×10⁻¹⁴ 分²/公里³\n　＝0.184×14915044×10⁻¹⁴ 分²/公里³\n　＝2.74×10⁻⁸ 分²/公里³。",
+      "pdf_pages": [
+        320
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "text": "要使人造地球卫星不落在地面上，必须使a＞R，由（2）式知∛（T²/k）＞R，因此，",
+      "pdf_pages": [
+        320
+      ]
+    },
+    {
+      "id": "eq009",
+      "kind": "equation",
+      "text": "T＞√（k×R³）＝√（2.74×10⁻⁸×6378³）\n　＝√（2.74×10⁻⁸×2595×10⁸）\n　＝√7110\n　＝84.3（分）。",
+      "pdf_pages": [
+        320
+      ],
+      "format": "plain"
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "text": "这说明人造地球卫星绕地球运动的周期，不能小于84.3分钟。因为地球周围有一层大气包围着，当卫星的运行周期接近于87分钟时，卫星就要进入离地面200公里的大气层，由于大气层的摩擦，会使卫星发热而陨落。所以，卫星的运行周期不能任意缩短，而是有一定限度的。",
+      "pdf_pages": [
+        320
+      ]
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 304,
+    "printed_last": 306,
+    "legacy_end_exclusive": 307,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B191-数学_1-133-018756c325"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

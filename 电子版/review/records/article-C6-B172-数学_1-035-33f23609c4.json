@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-035-33f23609c4",
+  "kind": "article_transcription",
+  "article_id": "数学_1:035",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "33f23609c498cfb77011b56a6957ff683524263653a656a5c5cdc3ef0e787b8f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:30.301182+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 79; observed fragments: 数学_1:034, 数学_1:035. Printed 80; observed fragments: 数学_1:035, 数学_1:036.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "邱调梅",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "末位数是5的两位数的平方可以速算，那么，末位数不可以。譬如：272、98”…都有办法速算。我们从代数公式上面的各数，用（2）式右边的式子运算都比较快，因为对于某些两位以上的数，也可用这方法进行速算。",
+      "after": "末位数是5的两位数的平方可以速算，那么，末位数不是5的任何两位数的平方，都可以速算吗？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "可以的。譬如：27²、98²……都有办法速算。我们从代数公式：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-difference",
+      "before": "",
+      "after": "a²−b²=(a+b)(a−b)。    （1）\n得\n a²=(a+b)(a−b)+b²。    （2）",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "上面的各数，用（2）式右边的式子运算都比较快，因为",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-27-98",
+      "before": "",
+      "after": "27²=(27+3)(27−3)+9\n   =30×24+9\n   =720+9\n   =729。\n98²=(98+2)(98−2)+4\n   =100×96+4\n   =9600+4\n   =9604。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001c",
+      "before": "",
+      "after": "对于某些两位以上的数，也可用这方法进行速算。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-104",
+      "before": "",
+      "after": "例如：104²=(104−4)(104+4)+16\n          =100×108+16\n          =10800+16\n          =10816。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002",
+      "before": "例如如果你熟练以后，把中间的步骤省掉，就可以很快地算出来了。",
+      "after": "如果你熟练以后，把中间的步骤省掉，就可以很快地算出来了。",
+      "why": "Restored printed prose and mathematics."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Full PDF page 93, printed 79, including the part of article 035 and its figures."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Full PDF page 94, printed 80, including the part of article 035 and its figures."
+    }
+  ],
+  "images": []
+}

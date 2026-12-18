@@ -3,45 +3,76 @@
   "id": "数学_1:076",
   "volume_id": "数学_1",
   "legacy_n": 76,
-  "title": "为什么三角形结构有稳定作用？",
+  "title": "为什么三角形的结构有稳定作用？",
   "author": "俞乐",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "如果你坐的椅子或者凳子坏了，准备用几根木条固定一下，那么，该怎样钉法最牢固呢？",
-      "pdf_pages": null
+      "text": "如果你坐的椅子或者凳子坏了，准备拿几根木条固定一下，那么，该怎样钉法最牢固呢？",
+      "pdf_pages": [
+        216
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
       "text": "倘使你把木条顺着摇晃的凳脚钉去，那么，过不几天又摇动了。要是让它跟凳脚和座板相交并构成一个三角形，在接头的地方，钉上三枚铁钉，让它们也分布成三角形，这样修理之后，凳子就会相当牢固了。",
-      "pdf_pages": null
+      "pdf_pages": [
+        216,
+        217
+      ]
+    },
+    {
+      "id": "fig-stool-bracing",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        217
+      ],
+      "asset": "assets/restored/数学_1/076-stool-bracing.png",
+      "asset_sha256": "071380ea34751139d937bf02809c9193c15435b48b91407ed578fecdd5d19f56"
     },
     {
       "id": "p003",
       "kind": "paragraph",
       "text": "为什么同样粗细的一根木条，顺着凳脚和斜着钉去会产生不同的效果的呢？为什么用三枚钉子就足够了呢？原来这是因为三角形有一种特殊的性质：只要三边的长度确定了，三角形的形状、大小也就不能再改变。这种性质，我们叫做三角形的稳定性。许多栅栏门往往要斜着钉一根木条，桥梁或屋顶常常用一个个的三角形构成支架，也正是由于这个缘故。",
-      "pdf_pages": null
+      "pdf_pages": [
+        217
+      ]
+    },
+    {
+      "id": "fig-roof-and-gate-bracing",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        217
+      ],
+      "asset": "assets/restored/数学_1/076-roof-and-gate-bracing.png",
+      "asset_sha256": "91f4da98728dec811bd46e9b8cbb9bf1f5cc180ef351c209ca83527c93c1ad34"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "现在你一定还能够想起来，为什么在郊外野营的时候少先队员们常常把三根木棍扎在一起撑起来，就能搭成一个稳固的架子。这是因为他们除了利用三角形的稳定性以外，还根据不在一条直线上的三个点，可以而且只能确定一个平面位置的道理，使三脚架的重垂线正好落在三根木棍底端所确定的三角形内的缘故。",
-      "pdf_pages": null
+      "text": "现在你一定还能够想起来，为什么在郊外野营的时候，少先队员们常常把三根木棍扎在一起撑起来，就能搭成一个稳固的架子。这是因为他们除了利用三角形的稳定性以外，还根据不在一条直线上的三个点，可以而且只能确定一个平面位置的道理，使三脚架的重垂线正好落在三根木棍底端所确定的三角形内的缘故。",
+      "pdf_pages": [
+        217
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
       "text": "几何知识在日常生活中是多么有用啊！",
-      "pdf_pages": null
+      "pdf_pages": [
+        217
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》数学_1.pdf",
     "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
     "printed_start": 202,
-    "printed_last": 204,
+    "printed_last": 203,
     "legacy_end_exclusive": 204,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -72,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B182-数学_1-076-363d575bdd"
+    ]
   },
   "publication": {
     "cids": [

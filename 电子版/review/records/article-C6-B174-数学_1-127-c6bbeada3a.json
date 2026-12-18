@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B174-数学_1-127-c6bbeada3a",
+  "kind": "article_transcription",
+  "article_id": "数学_1:127",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c6bbeada3ab1b106a08b3da39eb3fda019810f094d3ff41bc9813111a7ead2d3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:03.211960+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    125,
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "107",
+      "after": "111",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "有一个人，把1000只盘子分装在10只箱子里，他分装得非常巧妙，不论你向他借多少只（1000以内）盘子，他总是拿几只箱子给你就对了；他从来不要打开箱子一只只地数，而这几只箱子里的盘子，正好跟你所要借的数目一样多。你想想看，他是怎样分装的。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "这个聪明人，他把10只箱子分别标上号码（1）、（2）、（3）、……、（10），再在这10只箱子里，依次装进1、2、4、8、16、32、64、128、256、489只盘子。这样，1000只盘子刚好全部装进去。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "如果你要借1只盘子，他拿（1）号箱子就行了。如果你要借的盘子数少于4只，他就在（1）和（2）号箱子间拿。如果少于8只，他只要在（1）至（3）号箱子间计算一下，就如数地拿出了。依次类推，如果少于512只，只要在（1）至（9）号箱子间计算一下就行了。不信，你可以试试看。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "你有没有发现，这个问题的答案还不止一个哩！譬如：把（9）号箱子改成装245只，（10）号箱子改成装500只，其余的不变，也是一个正确的答案。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "尽管答案相当多，然而道理是一样的。因为每一个自然数都可以用1、2、4、8、16、32……等数中若干个数的和来表示。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "根据这一个道理，再计算一下：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "1+2+4+8+16+32+64+128+256+512=1023",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "我们知道，如果把原来的问题里的盘子数改为1023，那么，只要把原来答案里的（10）号箱子改成装512只盘子，就是新问题的答案了。而且新问题的答案只有这一个。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "因此，这个问题里的盘子数目——1000和箱子的数目——10，并不是单纯从数学角度来选择的。否则的话，盘子数应改为1023。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "在这个问题里所用的数学方法和记数制度的原理是有关系的。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "我们常用的记数制度叫做十进位制。在十进位制中所用的位率是逢十进一的，它们是：一、十、百、千、万……等等，所用的数码一共有十个，它们是0、1、2……9。用了这些位率和数码就可以写出任何一个自然数。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "我们也可以采用二进位制，在二进位制中所用的位率是逢二进一的，它们是：一、二、四、八位……等等，所用的数码一共只有两个，它们是0和1。用了这些位率和数码同样可以写出任何一个自然数，例如：23等于16、4、2、1的和，因此，用二进位制写出来就是10111。对于这个二进位制的数从右边向左边看，在第一、二、三、五等4个数位上的数码都是1，其他的数位上数码都是0，因此，在上面分装盘子的问题中，第1、2、3、5号四只箱子里一共有23只盘子。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "fig-numbered-boxes",
+      "before": "",
+      "after": "assets/restored/数学_1/127-numbered-boxes.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Full PDF page 125, printed 111, including the part of article 127 and its figures."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Full PDF page 126, printed 112, including the part of article 127 and its figures."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Full PDF page 127, printed 113, including the part of article 127 and its figures."
+    }
+  ],
+  "images": []
+}

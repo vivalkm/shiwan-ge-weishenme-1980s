@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B176-数学_1-051-4bfdaebdd4",
+  "kind": "article_transcription",
+  "article_id": "数学_1:051",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "4bfdaebdd48ab61c3fdd9b23f2cf97b866454e0541e81c22cca6142fb6f0eab9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:53.793586+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 127. Article starts after 路明 credit for horse-racing; first two printed paragraphs. Printed 128. Complete original fruit-count/remainder illustration, prose and displayed remainder sequence. Printed 129. Worked formulas and conclusion through 朱思良, above the separate 韩信点兵 heading.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    141,
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "朱思良",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "六一国际儿童节，幼儿园的老师为了分一批枇杷给小朋友，产生了一个有趣的算术题目他们原想把枇杷分做10只一袋，但是，这样分下去，有一个袋只好分到9只；如果按照9只一袋分配，有一只袋只能分到8只；按8只一袋分配，结果却多了7只；按7只分多6只；按6只分，还多5只。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "这是怎么回事？如果每袋再分配得少一点，你会发现按5只分，多4只；按4只分，多3只；按3只分，多2只；按2只分，多1只。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "现在，这批枇杷到底一共有几只？换句话说，你能不能求出一个数，而这个数有这么个奇妙的特性用2除余1用3除余2用4除余3用10除余9。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "这个问题，初一看，似乎也很难解决，其实呢，运用数学上的计算就可轻易解决。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "那么，这枇杷数目（叫它是x）到底是多少呢？你想要是我们在这个数目（*）上加上1，将“+1去除以2、34、⋯10，会怎么样呢？结果*+1正好能被2、3、4、•••10这些数整除，都没有余数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "一个数能被2、3、4、•10整除，这个数最小应该是多少呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "求一求2、3、4、•10这九个数的最小公倍数，就是既然所以枇杷数目应该是2519只。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "因为2520的任一个倍数也都能被2、3、4、••10整除（比方如5040、7560、••••），所以说，枇杷的数目，也可能是更大一点的：5039、7559",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "六一国际儿童节，幼儿园的老师为了分一批枇杷给小朋友，产生了一个有趣的算术题目：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "他们原想把枇杷分做10只一袋，但是，这样分下去，有一个袋只好分到9只；如果按照9只一袋分配，有一只袋只能分到8只；按8只一袋分配，结果却多了7只；按7只分，多6只；按6只分，还多5只。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "这是怎么回事？如果每袋再分配得少一点，你会发现：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "按5只分，多4只；按4只分，多3只；按3只分，多2只；按2只分，多1只。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "现在，这批枇杷到底一共有几只？换句话说，你能不能求出一个数，而这个数有这么个奇妙的特性：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "用2除余1，\n用3除余2，\n用4除余3，\n………………\n………………\n用10除余9。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "这个问题，初一看，似乎也很难解决，其实呢，运用数学上的计算就可轻易解决。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "那么，这批枇杷的数目（叫它是 x）到底是多少呢？你想，要是我们在这个数目（x）上加上1，将 x＋1 去除以2、3、4、……10，会怎么样呢？结果 x＋1 正好能被2、3、4、……10这些数整除，都没有余数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "一个数能被2、3、4、……10整除，这个数最小应该是多少呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "求一求2、3、4、……10这九个数的最小公倍数，就是：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "5·8·7·9＝2520。\n既然　　x＋1＝2520，\n∴　　　　x＝2519。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "所以枇杷的数目应该是2519只。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "因为2520的任一个倍数也都能被2、3、4、……10整除（比方如5040、7560、……），所以说，枇杷的数目，也可能是更大一点的：5039、7559、……",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p127_0.jpg, assets/illus/数学_1/p128_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-loquat-remainders",
+      "before": "",
+      "after": "assets/restored/数学_1/051-loquat-remainders.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Full PDF page 141, printed 127, including the part of article 051 and its figures."
+    },
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Full PDF page 142, printed 128, including the part of article 051 and its figures."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Full PDF page 143, printed 129, including the part of article 051 and its figures."
+    }
+  ],
+  "images": []
+}

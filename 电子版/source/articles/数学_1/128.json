@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "数学_1:128",
+  "volume_id": "数学_1",
+  "legacy_n": 128,
+  "title": "什么是图算法？",
+  "author": "谈祥柏",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "我们看看温度计，知道今天的温度是摄氏多少度，或者是华氏几度？因为温度计上已标出它们的度数，不用计算，一看就知道了。比如摄氏10度就相当于华氏50度。其实，温度计就是一种最简单的图算法，又称为诺模图。什么叫做图算法呢？就是利用特制的线条进行计算的一种方法。我们知道摄氏温标与华氏温标之间的关系是：",
+      "pdf_pages": [
+        186
+      ],
+      "id": "p001"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "F=(9/5)C+32。",
+      "pdf_pages": [
+        187
+      ],
+      "id": "p002"
+    },
+    {
+      "id": "fig-dual-scale-thermometer",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        187
+      ],
+      "asset": "assets/restored/数学_1/128-dual-scale-thermometer.png",
+      "asset_sha256": "88b963586e503557ba92576ec827bbad800351c40c6fe0721c4babe2c900ce0b"
+    },
+    {
+      "kind": "paragraph",
+      "text": "利用这个公式，根据C的已知值（例如10），虽然可以算出F的值（例如50），但是如果用温度计上面的特制线条图算法，就可以避免公式计算，应用非常方便。这是图算法的一个显著优点。",
+      "pdf_pages": [
+        187
+      ],
+      "id": "p003"
+    },
+    {
+      "kind": "paragraph",
+      "text": "再来看一个例子。设有两只电阻并联起来，其中一只电阻为5千欧，另一只电阻为7.5千欧，问并联以后的阻值是多少？",
+      "pdf_pages": [
+        187
+      ],
+      "id": "p004"
+    },
+    {
+      "kind": "paragraph",
+      "text": "对于这个问题，一般是利用公式",
+      "pdf_pages": [
+        187
+      ],
+      "id": "p005"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "1/R=1/R₁+1/R₂，",
+      "pdf_pages": [
+        187
+      ],
+      "id": "p006"
+    },
+    {
+      "id": "fig-resistor-nomogram",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        187
+      ],
+      "asset": "assets/restored/数学_1/128-resistor-nomogram.png",
+      "asset_sha256": "5601c93abcb09c111e8977e840f14d731e65cb604732e8e5aff5d9bd9c890449"
+    },
+    {
+      "kind": "paragraph",
+      "text": "来进行计算。但我们也可以设计出一种图算法来。作一只120°的角，再画一根角平分线，在角的两边及角平分线上用同样的单位长进行刻度，这张简单的图就制好了。使用的时候，我们只要用一把直尺，把图上刻着7.5与5的两点联成一直线，这条直线与角平分线的交点的刻度是3，因此，我们就知道",
+      "pdf_pages": [
+        187,
+        188
+      ],
+      "id": "p007"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "R=3千欧。",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p008"
+    },
+    {
+      "kind": "paragraph",
+      "text": "这个图算法还可以用于光学中凸透镜公式",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p009"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "1/u+1/v=1/f。",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p010"
+    },
+    {
+      "kind": "paragraph",
+      "text": "从图上我们可以看到，若u=7.5厘米，f=3厘米，则象距v=5厘米。你看，用这种方法，避免了繁复的计算，答数仍很精确，岂不是很好吗？",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p011"
+    },
+    {
+      "kind": "paragraph",
+      "text": "如果不采用120°的角，而改用其他办法，也是可能的。",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p012"
+    },
+    {
+      "id": "fig-convex-lens",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        188
+      ],
+      "asset": "assets/restored/数学_1/128-convex-lens.png",
+      "asset_sha256": "53d7494928f4d5c9e139cd89b2b64c2e581ab59564c280f28b9a2f29fd1cf9e6"
+    },
+    {
+      "kind": "paragraph",
+      "text": "图算法有许多显著的优点，它的运用极为简便，不需要繁复的计算；得出的数据虽然是近似值，但在大多数情况下是能够应用的。尤其对于经常需要用同一类公式去计算的人（如测量制图人员，化工仪表操作人员），更能体会到它的优越性。",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p013"
+    },
+    {
+      "kind": "paragraph",
+      "text": "图算法的设计属于应用数学范畴。由于它紧密联系生产，目前已广泛地用于科学和工程计算中。",
+      "pdf_pages": [
+        188
+      ],
+      "id": "p014"
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》数学_1.pdf",
+    "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "printed_start": 172,
+    "printed_last": 174,
+    "legacy_end_exclusive": 175,
+    "pdf_offset": 14,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B179-数学_1-128-047dc3f0d0"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

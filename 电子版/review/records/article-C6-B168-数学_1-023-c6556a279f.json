@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B168-数学_1-023-c6556a279f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:023",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c6556a279ff5a6850ca13ac068df24a8d7f0d23d0d09d66731210bf892759704",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:17.337227+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    67,
+    68,
+    69
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "姚人杰",
+      "after": "黄松年",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "在自然数中，2、3、5、7…•这些数，它们只能被1和自身整除，这种数叫做素数。4、6、8、9••这些数，它们除1和自身以外，还能被其他的数整除，这种数叫做合数。1既不是素数，又不是合数。",
+      "after": "在自然数中，2、3、5、7……这些数，它们只能被1和自身整除，这种数叫做素数。4、6、8、9……这些数，它们除1和自身以外，还能被其他的数整除，这种数叫做合数。1既不是素数，又不是合数。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "在自然数列中，究竟哪些是素数呢？公元前三百多年希腊学者埃拉多斯染尼（Eratasthenes），提出了一种方法他在一张纸上写上自然数列数字，把它贴在一个柜子上然后把其中的合数一个一个地挖去，得到一个有许多小孔的象筛子一样的东西，所有的合数，都好象被筛子筛去了一样，而把素数留了下来，得到了一张表，这张表叫做“埃拉多斯染尼筛子”。",
+      "after": "在自然数列中，究竟哪些是素数呢？公元前三百多年，希腊学者埃拉多斯染尼（Eratasthenes），提出了一种方法，他在一张纸上写上自然数列的数字，把它贴在一个柜子上，然后把其中的合数一个一个地挖去，得到一个有许多小孔的象筛子一样的东西，所有的合数，都好象被筛子筛去了一样，而把素数留了下来，得到了一张表，这张表叫做“埃拉多斯染尼筛子”。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "埃拉多斯染尼是怎样筛法呢？例如，他造一张1到50的素数表，首先写上1到50的这50个自然数，然后先划去1，把2留下。再划去其他所有2的倍数，把3留下。再划去其他所有3的倍数，把5留下。又划去其他所有5的倍数•••，以此类推，可以得到50以内的所有素数。这就是著名“筛法”。",
+      "after": "埃拉多斯染尼是怎样筛法呢？例如，他造一张1到50的素数表，首先写上1到50的这50个自然数，然后先划去1，把2留下。再划去其他所有2的倍数，把3留下。再划去其他所有3的倍数，把5留下。又划去其他所有5的倍数……，以此类推，可以得到50以内的所有素数。这就是著名的“筛法”。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "我们也可以按这个方法，在纸上写出1～100的自然数把素数筛出来。",
+      "after": "我们也可以按这个方法，在纸上写出1～100自然数，把素数筛出来。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "按照埃拉多斯染尼的筛法，会不会划到最后都是合数呢？也就是素数的个数到底是不是有限的呢？公元前约275年，希腊著名数学家欧几里德（Euclid）用巧妙方法证明了素数的个数是无限的。",
+      "after": "按照埃拉多斯染尼的筛法，会不会划到最后都是合数呢？也就是素数的个数到底是不是有限的呢？公元前约275年，希腊著名数学家欧几里德（Euclid）用巧妙的方法证明了素数的个数是无限的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "欧几里德是运用反证法来证明的。他首先假定素数的个数是有限的，并列出所有的素数2、3、5、7.户，其中最大的是中，然后构成一个数2•3•5•7.••カ十1，显然它大于ゆ，其中2、3、5、7.♪能被任何素数整除，而巾＋1被任何素数除所得的余数为1。因此，2•3•5•7.•中+1被任何素数除所得的余数为1，即它不能被2、3、5、7..中任何一个整除，也就是它要被大于中的素数整除，这就与假定相矛盾。因此，素数的个数是无限的。",
+      "after": "欧几里德是运用反证法来证明的。他首先假定素数的个数是有限的，并列出所有的素数2、3、5、7……p，其中最大的是p，然后构成一个数2·3·5·7……·p+1，显然它大于p，其中2、3、5、7……p能被任何素数整除，而p+1被任何素数除所得的余数为1。因此，2·3·5·7……·p+1被任何素数除所得的余数为1，即它不能被2、3、5、7……p中任何一个整除，也就是它要被大于p的素数整除，这就与假定相矛盾。因此，素数的个数是无限的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "fig-sieve",
+      "before": "",
+      "after": "assets/restored/数学_1/023-sieve.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Full PDF page 67, printed 53, including the part of article 023 and its figures."
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Full PDF page 68, printed 54, including the part of article 023 and its figures."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Full PDF page 69, printed 55, including the part of article 023 and its figures."
+    }
+  ],
+  "images": []
+}

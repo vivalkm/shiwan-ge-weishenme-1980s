@@ -4,37 +4,68 @@
   "volume_id": "数学_1",
   "legacy_n": 97,
   "title": "不搬动池塘四角的大树，能使池塘扩大一倍后还是正方形吗？",
-  "author": "张一鸣",
+  "author": "路明",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
       "text": "有一正方形池塘，在它的四角上有四棵大树，现在为了扩大池塘养鱼植藕，要把原有池塘扩大一倍，但是，这四棵树不便搬动，也不能使它们淹在水里，而且扩大后的池塘还是正方形，这该怎么办呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        264
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "看来这问题有些难，可是如果你动动脑筋，按照左图中a'B'c'd'虚线开掘池塘，就能使池塘的面积增大一倍后仍是正方形的，大树也不要搬动。",
-      "pdf_pages": null
+      "text": "看来这问题有些难，可是如果你动动脑筋，按照左图中的a′b′c′d′虚线开掘池塘，就能使池塘的面积增大一倍后仍是正方形的，大树也不要搬动。",
+      "pdf_pages": [
+        264
+      ]
+    },
+    {
+      "id": "fig-pond-proof-diagram",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        264
+      ],
+      "asset": "assets/restored/数学_1/097-pond-proof-diagram.png",
+      "asset_sha256": "4ab038750f67533add868d8ae86f0ca20bcc349be0026fbddba77e07bcc15428"
+    },
+    {
+      "id": "p003a",
+      "kind": "paragraph",
+      "text": "为什么呢？你能不能证明一下？",
+      "pdf_pages": [
+        264
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "为什么呢？你能不能证明一下？让我们把面对面的两棵大树连起来，就得到ac和ba两条线，它们也就是原来池塘abca的对角线。再在a和c两点作平行于ba的线a'd和Bc'；",
-      "pdf_pages": null
+      "text": "让我们把面对面的两棵大树连起来，就得到ac和bd两条线，它们也就是原来池塘abcd的对角线。再在a和c两点作平行于bd的线a′d′和b′c′；在b和d两点作平行于ac的线d′c′和a′b′。因为ac垂直于bd，所以a′d′和c′b′也就和a′b′及c′d′垂直了。因此，这新四边形的四条边和原来的旧正方形池塘的两条对角线都相等，所以，新四边形的每一条边自己也都相等。这样，a′b′c′d′就是一个正方形了。",
+      "pdf_pages": [
+        264,
+        265
+      ]
     },
     {
-      "id": "p004",
-      "kind": "paragraph",
-      "text": "在6和&两点作平行于ac线d'c'和alb'。因为ac垂直于ba，所以ala'和c'b'也就和a'b'及ca'垂直了。因此这新四边形的四条边和原来的旧正方形池塘的两条对角线都相等，所以，新四边形的每一条边自己也都相等。这样a'b'ca就是一个正方形了。",
-      "pdf_pages": null
+      "id": "fig-pond-and-trees",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        265
+      ],
+      "asset": "assets/restored/数学_1/097-pond-and-trees.png",
+      "asset_sha256": "cea0d987077e4ac2f54f3f704a4b2f64ff7f3405abe7d849d3951f5b2b5babc7"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "由于新正方形又被ac和ba分为4个小正方形，而4个小正方形中的一半刚好凑成了旧的正方形abcd，另一半是新掘的，所以，新正方形面积刚好等于旧正方形的2倍。",
-      "pdf_pages": null
+      "text": "由于新正方形又被ac和bd分为4个小正方形，而4个小正方形中的一半刚好凑成了旧的正方形abcd，另一半是新掘的，所以，新正方形面积刚好等于旧正方形的2倍。",
+      "pdf_pages": [
+        265
+      ]
     }
   ],
   "source": {
@@ -72,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B187-数学_1-097-004b0a6a67"
+    ]
   },
   "publication": {
     "cids": [

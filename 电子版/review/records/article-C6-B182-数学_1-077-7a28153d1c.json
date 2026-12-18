@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B182-数学_1-077-7a28153d1c",
+  "kind": "article_transcription",
+  "article_id": "数学_1:077",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "7a28153d1cf3ac62143835ce84ca25eb2456f28d7c9de4fb31d5b6b5453d9495",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:44.641077+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 204; observed fragments: 数学_1:077. Printed 205; observed fragments: 数学_1:077, 数学_1:078.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    218,
+    219
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么铺地的美术砖总是正方形或正六边形？",
+      "after": "为什么铺地的美术砖总是正方形的或正六边形的？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "美术砖的花色品种很多，可是，它们不是正方形的就是正六边形的。这是什么缘故在正多边形中，只有三种能用来铺满一个平面，而中间没有空隙，这就是正三角形正方形和正六边形。因为正三角形一个角等于60°，六个正三角形拼在一起时，在公共顶点上六个角之和等于360°。正方形的一个角等于90°，所以四个正方形拼在一起时在公共顶点上的四个角之和刚好等于360°。正六边形的一个角等于120°，三个正六边形拼在一起时，在公共顶点上的三个角之和刚好等于360°。",
+      "after": "美术砖的花色品种很多，可是，它们不是正方形的就是正六边形的。这是什么缘故呢？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "在正多边形中，只有三种能用来铺满一个平面，而中间没有空隙，这就是正三角形、正方形和正六边形。因为正三角形的一个角等于60°，六个正三角形拼在一起时，在公共顶点上的六个角之和等于360°。正方形的一个角等于90°，所以四个正方形拼在一起时，在公共顶点上的四个角之和刚好等于360°。正六边形的一个角等于120°，三个正六边形拼在一起时，在公共顶点上的三个角之和刚好等于360°。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002",
+      "before": "如果用别的正多边形，就不能达到这一要求。例如正五边形的一只角等于108°，把三个正五边形拼在一起，在公共点上的三个角和是3x108°=324°，小于360°，有空隙。而空处又放不下第四个正五边形，因为4x108°=432°，大于360°六个正三角形拼在一起，虽然没有空隙，但是它不及正方形和正六边形好看。所以在艺术设计上，一般用正方形和正六边形的美术砖较多。",
+      "after": "如果用别的正多边形，就不能达到这一要求。例如正五边形的一只角等于108°，把三个正五边形拼在一起，在公共点上的三个角的和是3×108°=324°，小于360°，有空隙。而空隙处又放不下第四个正五边形，因为4×108°=432°，大于360°。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "六个正三角形拼在一起，虽然没有空隙，但是它不及正方形和正六边形好看。所以在艺术设计上，一般用正方形和正六边形的美术砖较多。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p204_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-regular-polygon-angles",
+      "before": "",
+      "after": "assets/restored/数学_1/077-regular-polygon-angles.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-floor-tile-pattern",
+      "before": "",
+      "after": "assets/restored/数学_1/077-floor-tile-pattern.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Full PDF page 218, printed 204, including the part of article 077 and its figures."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Full PDF page 219, printed 205, including the part of article 077 and its figures."
+    }
+  ],
+  "images": []
+}

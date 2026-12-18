@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B192-数学_1-116-a9d877b049",
+  "kind": "article_transcription",
+  "article_id": "数学_1:116",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "a9d877b049e865ad60ed6be6ec4ad4483fccf5264905442165ddeb478d931ada",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:25.631333+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 309; observed fragments: 数学_1:115, 数学_1:116. Printed 310; observed fragments: 数学_1:116. Printed 311; observed fragments: 数学_1:116. Printed 312; observed fragments: 数学_1:116. Printed 313; observed fragments: 数学_1:116. Printed 314; observed fragments: 数学_1:116, 数学_1:117.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    323,
+    324,
+    325,
+    326,
+    327,
+    328
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "（一）我们先看看十进位制的整数，是怎样转换成二进位制的整数？（整数10—>2）",
+      "after": "（一）我们先看看十进位制的整数，是怎样转换成二进位制的整数的？（整数10→2）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003",
+      "before": "1.将一个十进位制的整数，转换成二进位制时，只要不断地“用2来除”，每次所得的余数（必为0或1）挨次排列起来，就是自低位到高位的二进位制的整数。",
+      "after": "1．将一个十进位制的整数，转换成二进位制时，只要不断地“用2来除”，每次所得的余数（必为0或1）挨次排列起来，就是自低位到高位的二进位制的整数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "例如：十进位制的23，相当于二进位制多少？",
+      "after": "例如：十进位制的23，相当于二进位制的多少？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-23-division-layout",
+      "before": "",
+      "after": "2 │23   −22=1\n2 │11   −10=1\n2 │ 5   − 4=1\n2 │ 2   − 2=0\n    1\n    10111",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-23-binary-result",
+      "before": "",
+      "after": "∴ 23（十进）=10111（二进）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "2.利用2”及其十进位制数的对照，也可以转换，下面是2”及其对应的十进数表假设要化的数为S，我们只要拿S与表中的十进数相比，凡是大于S那些位上的二进位制值必为0；找到小于S又最接近S时，该位上的二进位制值必为1，再将S减去这个十进数，得出的差再按上述规则去算。这样一直比下去，就能求出S二进位制的数了。",
+      "after": "2．利用2ⁿ及其十进位制数的对照，也可以转换。下面是2ⁿ及其对应的十进数表：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-powers-of-two",
+      "before": "",
+      "after": "                0    0    0    0   0   0   1   0   1   1   1 = 23\n2ⁿ        ……  2¹⁰   2⁹   2⁸   2⁷  2⁶  2⁵  2⁴  2³  2²  2¹  2⁰\n十进数    …… 1024  512  256  128  64  32  16   8   4   2   1",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006a",
+      "before": "",
+      "after": "假设要化的数为S，我们只要拿S与表中的十进数相比，凡是大于S的那些位上的二进位制值必为0；找到小于S又最接近S时，该位上的二进位制值必为1，再将S减去这个十进数，得出的差再按上述规则去算。这样一直比下去，就能求出S的二进位制的数了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "例如：23+进相当于二进位制多少？",
+      "after": "例如：23（十进）相当于二进位制的多少？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "因为23<32，在2位以上的二进数必为0，而16<23又最接近23，所以2‘位上的二进数为1；再求出23-16=7。",
+      "after": "因为23<32，在2⁵位以上的二进数必为0，而16<23，又最接近23，所以2⁴位上的二进数为1；再求出23−16=7。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p009",
+      "before": "因为4<7又最接近7，所以22位上二进数也为1；再求出7-4=3。",
+      "after": "因为4<7又最接近7，所以2²位上的二进数也为1；再求出7−4=3。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p010",
+      "before": "因为2<3又最接近3，所以2'位上二进数也是1。",
+      "after": "因为2<3又最接近3，所以2¹位上的二进数也是1。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p011",
+      "before": "3-2=1，正好是2，所以2°位上的二进数也是1。拼起来就得到000010111，也就是10111。",
+      "after": "3−2=1，正好是2⁰，所以2⁰位上的二进数也是1。拼起来就得到000010111，也就是10111。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-23-binary-result-repeat",
+      "before": "",
+      "after": "∴ 23（十进）=10111（二进）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p012",
+      "before": "23+进=10111二进。用惯以后，这个方法对于换算庞大的十进数是很方便的，而这一表格又可以随时列出来。",
+      "after": "用惯以后，这个方法对于换算庞大的十进数是很方便的，而这一表格又可以随时列出来。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p013",
+      "before": "（二）十进位制的小数怎样化成二进位制的小数呢？（小数10->2）",
+      "after": "（二）十进位制的小数怎样化成二进位制的小数呢？（小数10→2）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p014",
+      "before": "1.将一个十进位制小数，要化成二进位制的小数时，只要不断以2去乘，每次所得的整数（必为0或1）挨次排列起来，就是从高位到低位的二进位制的小数。（注意每次以？去乘时，必须只乘小数部分。）",
+      "after": "1．将一个十进位制的小数，要化成二进位制的小数时，只要不断以2去乘，每次所得的整数（必为0或1）挨次排列起来，就是从高位到低位的二进位制的小数。（注意：每次以2去乘时，必须只乘小数部分。）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p015",
+      "before": "例如：0.8125+进等于二进数多少？",
+      "after": "例如：0.8125（十进）等于二进数多少？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-08125-multiplication-layout",
+      "before": "",
+      "after": "0.8125×2=1.6250\n 0.6250×2=1.2500\n 0.2500×2=0.5000\n 0.5000×2=1.0000\n0.1101",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-08125-binary-result",
+      "before": "",
+      "after": "∴ 0.8125（十进）=0.1101（二进）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p017",
+      "before": "上面这个例子，是个化得尽的特例。事实上，极大多数十进位制小数，要化成二进位制小数是化不尽-—永远算不完（每次乘2以后所得“积”小数部分不等于“零”），这时候只能取近似值。那么，究竟取多少位呢？这就要根据需要来决定了。但是，不论怎样，都能满足我们所要求的精度。这与十进位制中，除不尽的除法很相似（例如：1-3=0.3333••），这时只能取近似值。取近似值时十进位制是采用4舍5入；在二进位制中则采用0舍1入的办法。",
+      "after": "上面这个例子，是个化得尽的特例。事实上，极大多数的十进位制小数，要化成二进位制小数是化不尽的——永远算不完（每次乘2以后所得的“积”的小数部分不等于“零”），这时候只能取近似值。那么，究竟取多少位呢？这就要根据需要来决定了。但是，不论怎样，都能满足我们所要求的精度。这与十进位制中，除不尽的除法很相似（例如：1÷3=0.3333……），这时只能取近似值。取近似值时，十进位制是采用4舍5入；在二进位制中则采用0舍1入的办法。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p018",
+      "before": "2.利用2-“及其对应的十进数表（即下表）的对照，也可以转换，具体方法与整数转换第二种方法完全一样。十进数0.50.250.1250.06250.031250.0156250.0078125（三）二进位制的整数，怎样转换成十进位制的数呢？（整数2->10）",
+      "after": "2．利用2⁻ⁿ及其对应的十进数表（即下表）的对照，也可以转换，具体方法与整数转换的第二种方法完全一样。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-fractional-powers-of-two",
+      "before": "",
+      "after": "2⁻ⁿ       2⁻¹   2⁻²   2⁻³    2⁻⁴     2⁻⁵      2⁻⁶       2⁻⁷   ……\n十进数    0.5  0.25 0.125  0.0625  0.03125  0.015625  0.0078125 ……",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p018a",
+      "before": "",
+      "after": "（三）二进位制的整数，怎样转换成十进位制的数呢？（整数2→10）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p019",
+      "before": "1.上面介绍了十进位制整数换算成二进位制整数的方法（整数10->2），用它的逆运算，就可得到由二进位制整数换算成十进位制整数（整数2—>10）的方法，其步骤如下将要转换的二进位制的数，自高位开始，不断地“乘以2，将它的积加在低一位的数上”，最后所得数，就是这个二进位制数所对应的十进位制的数。",
+      "after": "1．上面介绍了十进位制整数换算成二进位制整数的方法（整数10→2），用它的逆运算，就可得到由二进位制整数换算成十进位制整数（整数2→10）的方法，其步骤如下：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p019a",
+      "before": "",
+      "after": "将要转换的二进位制的数，自高位开始，不断地“乘以2，将它的积加在低一位的数上”，最后所得的数，就是这个二进位制数所对应的十进位制的数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p020",
+      "before": "例如：1101二进等于十进数多少？",
+      "after": "例如：1101（二进）等于十进数多少？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-1101-multiply-and-add",
+      "before": "",
+      "after": "        1   1   0   1\n+           2   6  12\n       ──────────────\n        1   3   6  13",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-1101-decimal",
+      "before": "",
+      "after": "∴ 1101（二进）=13（十进）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p022",
+      "before": "2.以2”所对应的十进数（见第310页的表）相加，就可得到十进位制的数。",
+      "after": "2．以2ⁿ所对应的十进数（见第310页的表）相加，就可得到十进位制的数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-1101-by-powers",
+      "before": "",
+      "after": "例如：1101=1×2³+1×2²+0×2¹+1×2⁰\n          =8+4+0+1\n          =13。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p023",
+      "before": "例如：1101=1x28+1×22+0x2'+1x2°（四）二进位制的小数，怎样转换成十进位制的小数呢？（小数2—>10）",
+      "after": "（四）二进位制的小数，怎样转换成十进位制的小数呢？（小数2→10）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p024",
+      "before": "1.前面讲了十进位制小数，换算成二进位制小数的方法（小数10—>2），它的逆运算就是二进位制小数化成十进位制小数方法（小数2-10）",
+      "after": "1．前面讲了十进位制小数，换算成二进位制小数的方法（小数10→2），它的逆运算就是二进位制小数化成十进位制小数的方法（小数2→10）：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p025",
+      "before": "先把要化的二进位制小数，自低位开始，不断地“除以2，将它的商加到高一位数上”，最后再除以2，所得之数就是十进位制的小数。",
+      "after": "先把要化的二进位制小数，自低位开始，不断地“除以2，将它的商加到高一位的数上”，最后再除以2，所得之数就是十进位制的小数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p026",
+      "before": "例如：0.1101二进等于十进数多少？",
+      "after": "例如：0.1101（二进）等于十进数多少？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-fraction-add-and-divide",
+      "before": "",
+      "after": "               1       1       0       1\n+ 0.8125    0.625    0.25     0.5\n───────────────────────────────────────\n          1.625÷2  1.25÷2   0.5÷2     1÷2",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-fraction-decimal",
+      "before": "",
+      "after": "∴ 0.1101（二进）=0.8125（十进）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p028",
+      "before": "2.以2-\"所对应的十进数（见第312页的表）相加，也可得到十进位制小数。",
+      "after": "2．以2⁻ⁿ所对应的十进数（见第312页的表）相加，也可得到十进位制的小数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-fraction-by-powers",
+      "before": "",
+      "after": "例如：0.1101=1×2⁻¹+1×2⁻²+0×2⁻³+1×2⁻⁴\n            =0.5+0.25+0+0.0625\n            =0.8125。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p029",
+      "before": "例如：0.1101=1x2-1+1×2-+0x2-3+1×2-电子计算机在运算时，要把十进位制转换成二进位制最后又要把二进位制化成十进位制，这岂不麻烦吗？事实上，这个反译工作是由电子计算机自己去完成，因此，使用起来非常方便。",
+      "after": "电子计算机在运算时，要把十进位制转换成二进位制，最后又要把二进位制化成十进位制，这岂不麻烦吗？事实上，这个反译工作是由电子计算机自己去完成的，因此，使用起来非常方便。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "23+进=10111二选。",
+      "after": "",
+      "why": "Removed displaced prose."
+    },
+    {
+      "target": "p016",
+      "before": "0.8125+进=0.1101二进。",
+      "after": "",
+      "why": "Removed displaced prose."
+    },
+    {
+      "target": "p021",
+      "before": "1101二进=13+迷。",
+      "after": "",
+      "why": "Removed displaced prose."
+    },
+    {
+      "target": "p027",
+      "before": "0.1101二进=0.8125+进。",
+      "after": "",
+      "why": "Removed displaced prose."
+    },
+    {
+      "target": "fig-division-arrow-example",
+      "before": "",
+      "after": "assets/restored/数学_1/116-division-arrow-example.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-multiplication-arrow-example",
+      "before": "",
+      "after": "assets/restored/数学_1/116-multiplication-arrow-example.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-integer-accumulation-example",
+      "before": "",
+      "after": "assets/restored/数学_1/116-integer-accumulation-example.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fraction-accumulation-example",
+      "before": "",
+      "after": "assets/restored/数学_1/116-fraction-accumulation-example.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 323,
+      "view": "full_page",
+      "note": "Full PDF page 323, printed 309, including the part of article 116 and its figures."
+    },
+    {
+      "pdf_page": 324,
+      "view": "full_page",
+      "note": "Full PDF page 324, printed 310, including the part of article 116 and its figures."
+    },
+    {
+      "pdf_page": 325,
+      "view": "full_page",
+      "note": "Full PDF page 325, printed 311, including the part of article 116 and its figures."
+    },
+    {
+      "pdf_page": 326,
+      "view": "full_page",
+      "note": "Full PDF page 326, printed 312, including the part of article 116 and its figures."
+    },
+    {
+      "pdf_page": 327,
+      "view": "full_page",
+      "note": "Full PDF page 327, printed 313, including the part of article 116 and its figures."
+    },
+    {
+      "pdf_page": 328,
+      "view": "full_page",
+      "note": "Full PDF page 328, printed 314, including the part of article 116 and its figures."
+    }
+  ],
+  "images": []
+}

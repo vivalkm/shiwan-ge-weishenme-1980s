@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B164-数学_1-008-c0b4d3ca10",
+  "kind": "article_transcription",
+  "article_id": "数学_1:008",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c0b4d3ca1068758d4525ad3c8e159109ba0297cdabb71f22ca688c22ad34f22c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:26:36.172011+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    31,
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "在数学里我们学过最大公约数和最小公倍数。也许你会提出问题，为什么公约数要讲最大，而公倍数却又讲最小呢？有没有最小公约数和最大公倍数呢？如果有话，那么为什么不讲呢？",
+      "after": "在数学里我们学过最大公约数和最小公倍数。也许你会提出问题，为什么公约数要讲最大，而公倍数却又讲最小呢？有没有最小公约数和最大公倍数呢？如果有的话，那么为什么不讲呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "我们先从一个具体情况来看譬如有正整数16和24，它们有许多公约数，就是：1、2、4、8，它们最大公约数是8，最小公约数是1。",
+      "after": "我们先从一个具体情况来看：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "譬如有正整数16和24，它们有许多公约数，就是：1、2、4、8，它们的最大公约数是8，最小公约数是1。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "从这里可以看出，任何两个正整数，总有公约数1而且1总是它们的最小公约数（公约数总是只讲整数）。两个或两个以上的数，它们最小公约数既然总是1当然不必讨论了。这就是我们不谈最小公约数的一个道理。但这还不是主要的道理。主要的道理在哪里呢？",
+      "after": "从这里可以看出，任何两个正整数，总有公约数1，而且1总是它们的最小公约数（公约数总是只讲整数的）。两个或两个以上的数，它们的最小公约数既然总是1，当然不必讨论了。这就是我们不谈最小公约数的一个道理。但这还不是主要的道理。主要的道理在哪里呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p007",
+      "before": "譬如48x2=96,48x3=144,48✕4=192,48x1000=48000等都是16和24的公倍数。因为自然数没有最大的数，所以也就没有最大的公倍数。",
+      "after": "譬如48×2=96，48×3=144，48×4=192，48×1000=48000等都是16和24的公倍数。因为自然数没有最大的数，所以也就没有最大的公倍数。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p008",
+      "before": "事实上，在分数通分的时候，也只需用到最小公倍数。如果用较大的公倍数，反而不方便。既然没有最大公倍数也不需要任何较大的公倍数，这就是我们只研究最小公倍数的理由。",
+      "after": "事实上，在分数通分的时候，也只需用到最小公倍数。如果用较大的公倍数，反而不方便。既然没有最大公倍数，也不需要任何较大的公倍数，这就是我们只研究最小公倍数的理由。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p018_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-gcd",
+      "before": "",
+      "after": "assets/restored/数学_1/008-gcd.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-lcm",
+      "before": "",
+      "after": "assets/restored/数学_1/008-lcm.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Full PDF page 31, printed 17, including the part of article 008 and its figures."
+    },
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Full PDF page 32, printed 18, including the part of article 008 and its figures."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Full PDF page 33, printed 19, including the part of article 008 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B171-数学_1-033-a3b88e2dc5",
+  "kind": "article_transcription",
+  "article_id": "数学_1:033",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "a3b88e2dc5dc3e7b0d9995869756d94e73599821321798289a0fbc41759bb7c6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:00.088516+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 72. Independent heading, all four opening examples, and first rules through the broken algebraic parenthesis. Printed 73. End of the parenthesis, decimal examples, rules illustration, and divisibility by 3, 5, 9 and 11. Printed 74. Rules for 4 and 7, then the coprime-factor examples. Printed 75. First paragraph finishes the article and is signed 余介石 above the independent Gauss question.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    86,
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "怎样判断一个数能不能被2、3、5、9或|1整除？",
+      "after": "怎样判断一个数能不能被2、3、5、9或11整除？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "个位数是O或偶效",
+      "after": "余介石",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "77",
+      "after": "75",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "老师在黑板上出了几个算术题1.312212能不能被2整除？2.215412能不能被3或9整除？3.5712能不能被5整除？4.412632能不能被11整除？你不用笔算，能把结果正确地说出来吗？也许你认为被除数的位数多了，心算就不可能。其实要算出一个数能不能被某些数整除，不在乎被除数的位数，也不需要有心算训练，主要的关键在于我们是不是已经掌握了整除规律。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "1.因为偶数能被2整除，所以，个位数是0或偶数都能被2整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "312212是偶数，所以能被2整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "2.由于10、102、10..除以3或9的余数都是1，因此，10C,102,10°a••除以3或9的余数分别是c，6，a……比如说，一个四位数，它可以写成10°a+10°+10c+d。它能不能被3或9整除，就看各个位数相加和（a+6+c+a）能不能被3或9整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "215412各位数字和是2+1+5+4+1+2=15，再把15两位数字相加为1+5=6。6能被3整除，而不能被9整除，因此，215412这个数能被3整除，但不能被9整各位数字的和是9前倍数如果一个数目各位数字的和奇数位数字之和与偶餐位数能被9整除，这个数目就能被9整除。能被9整除数，一定能被3整除。但是，反过来说并不一定成立，以上举215412就是一个例子。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "3.10、1010°...都能够被5整除，一个数能不能被5整除，在于这个数的个位数。因此，个位数是0或5的数就能被5整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "4.10、10°、10..••除以11余数，分别是-1、1-1、1、-1.⋯因而一个数的个位、百位、万位⋯⋯数和如果与十位、千位、十万位••••数和相同，或它们的差能被11整除，就可以断定这个数能被11整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "由于412632这个数的个位、百位、万位数字的和是2+6+1=9，而十位、千位、十万位数字和是8+2+4=9。这两个和是相同的，因此，412632这个数能被11整至于其他一些除数能不能整除被除数，并不象2、3、95、11那样容易看出来。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "我们看看除数是4或？的情况怎么样？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "除数是4的时候，由于102、10”.都能被4整除，因此，一个被除数能不能被4整除，要看这个被除数的个位数与十位数，能不能被4整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "例如7324能被4整除，而7322只能被2整除，而不能被4整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p012",
+      "before": "除数是7的时候，由于10、102、10...除以7的余数分别是3、2、-1、-3、-2、1、3、2、-1•因此，一个被除数，比如说一个五位数10‘a+108+10°c+10d+e能不能被7整除，要看（e-6）+3（d-a）+20能否被7整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p013",
+      "before": "35532这个数能不能被7整除呢？因为（2-5）+3x（3-3）+2x5=-3+10=7，所以，这个数能被7整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p014",
+      "before": "如果除数分解成几个互素的因数，比如12=3×4，14=2×7,15=3×5、18=2x9,21=3x7，那么，它们能不能整除一个被除数呢？就要看这个被除数能不能被这些因数同时整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p015",
+      "before": "35532是偶数，它又能被7整除，因此，它能被2x7=14整除。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p016",
+      "before": "73512是偶数，又能被9整除，所以，73512这个数能被2x9=18整除，其余可以类推。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p017",
+      "before": "任何一件事，只要分析了它的原因，总结出规律来，就能很好地解答它。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p018",
+      "before": "怎样计算1+2+3+⋯•＋1002传说德国数学家卡尔•弗里得利希•高斯（CarlFrie-drichGauss1777—1855年）在很小的时候，就表现出非凡的数学才能。他10岁那一年，还是一个小学生。在一次算术课上，老师给他们出了一个题目：1+2+3+⋯+100一共等于多少？看谁算得快。老师刚把题目说完，小卡尔就举起了手发言：这一百个数的和是5050。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p019",
+      "before": "同学们听到小卡尔这样快的得出结果，都带着惊异与怀疑的目光看着他。只有老师心中明白，这个答案是对的。小卡尔是怎样算出来的呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p020",
+      "before": "小卡尔告诉大家，他发现从1到100这一百个数，有一个特性，那就是挨次把头尾两个数加起来都等于101，而这样的数刚好有50对，那么，也就是在1到100这一百个数中共有50对101。因此，这一百个数的总和就是101x50那就让我们看看这一百个数吧不正是小卡尔所发现的情形吗？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p021",
+      "before": "小卡尔从小就爱细心观察，爱动脑筋。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p022",
+      "before": "据说，有一次他站在爸爸旁边看爸爸算账，爸爸算完后，他一本正经地对爸爸说：“爸爸，算错了，总数应该是⋯••”，爸爸惊讶不止。于是复核计算结果，证明孩子的答案是对的。是小卡尔学过算术吗？不是，要知道，这时他还不满三岁，只是由于他从小就爱“数”和“算”，是自己在大人不注意当中学到的。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p023",
+      "before": "后来，高斯专门学习数学，青年时就成为著名数学家了。他有多方面的兴趣，对古代语言、天文、物理都有钻研发现和发明，所以，他也是一位了不起的天文学家和物理学家。他的成就是多方面的，在数学领域中，他对复数有很深的研究，象a+bi的形式就被称为高斯整数；在天文学领域中，高斯创造了一种计算轨道诸分量的方法，这个方法的一部分就称为高斯分布；在物理学领域中，磁通量密度单位高斯，就是纪念高斯对磁学的贡献。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p024",
+      "before": "高斯和很多有名的科学家一样，他们都是从小就非常细心地观察和注意周围发生的一切现象，往往从这些现象里得到启发，而做出了伟大的贡献。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "老师在黑板上出了几个算术题：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "1．312212能不能被2整除？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "2．215412能不能被3或9整除？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "3．5712能不能被5整除？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "4．412632能不能被11整除？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "你不用笔算，能把结果正确地说出来吗？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "也许你认为被除数的位数多了，心算就不可能。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "其实要算出一个数能不能被某些数整除，不在乎被除数的位数，也不需要有心算的训练，主要的关键在于我们是不是已经掌握了整除的规律。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "1．因为偶数能被2整除，所以，个位数是0或偶数的都能被2整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "312212是偶数，所以能被2整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "2．由于10、10²、10³……除以3或9的余数都是1，因此，10c，10²b，10³a……除以3或9的余数分别是 c，b，a……比如说，一个四位数，它可以写成10³a＋10²b＋10c＋d。它能不能被3或9整除，就看各个位数相加的和（a＋b＋c＋d）能不能被3或9整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "215412各位数字的和是2＋1＋5＋4＋1＋2＝15，再把15的两位数字相加为1＋5＝6。6能被3整除，而不能被9整除，因此，215412这个数能被3整除，但不能被9整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "如果一个数目的各位数字的和能被9整除，这个数目就能被9整除。能被9整除的数，一定能被3整除。但是，反过来说并不一定成立，以上举的215412就是一个例子。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "3．10、10²、10³……都能够被5整除，一个数能不能被5整除，在于这个数的个位数。因此，个位数是0或5的数，就能被5整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "4．10、10²、10³……除以11的余数，分别是−1、1、−1、1、−1……因而一个数的个位、百位、万位……数的和，如果与十位、千位、十万位……数的和相同，或它们的差能被11整除，就可以断定这个数能被11整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "由于412632这个数的个位、百位、万位数字的和是2＋6＋1＝9，而十位、千位、十万位数字的和是3＋2＋4＝9。这两个和是相同的，因此，412632这个数能被11整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "至于其他一些除数能不能整除被除数，并不象2、3、9、5、11那样容易看出来。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "我们看看除数是4或7的情况怎么样？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "除数是4的时候，由于10²、10³……都能被4整除，因此，一个被除数能不能被4整除，要看这个被除数的个位数与十位数，能不能被4整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p020",
+      "before": "",
+      "after": "例如7324能被4整除，而7322只能被2整除，而不能被4整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p021",
+      "before": "",
+      "after": "除数是7的时候，由于10、10²、10³……除以7的余数分别是3、2、−1、−3、−2、1、3、2、−1……因此，一个被除数，比如说一个五位数10⁴a＋10³b＋10²c＋10d＋e能不能被7整除，要看（e−b）＋3（d−a）＋2c能否被7整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p022",
+      "before": "",
+      "after": "35532这个数能不能被7整除呢？因为（2−5）＋3×（3−3）＋2×5＝−3＋10＝7，所以，这个数能被7整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p023",
+      "before": "",
+      "after": "如果除数分解成几个互素的因数，比如12＝3×4，14＝2×7，15＝3×5，18＝2×9，21＝3×7，那么，它们能不能整除一个被除数呢？就要看这个被除数能不能被这些因数同时整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p024",
+      "before": "",
+      "after": "35532是偶数，它又能被7整除，因此，它能被2×7＝14整除。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p025",
+      "before": "",
+      "after": "73512是偶数，又能被9整除，所以，73512这个数能被2×9＝18整除，其余可以类推。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p026",
+      "before": "",
+      "after": "任何一件事，只要分析了它的原因，总结出规律来，就能很好地解答它。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p076_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-divisibility-rules",
+      "before": "",
+      "after": "assets/restored/数学_1/033-divisibility-rules.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Full PDF page 86, printed 72, including the part of article 033 and its figures."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Full PDF page 87, printed 73, including the part of article 033 and its figures."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Full PDF page 88, printed 74, including the part of article 033 and its figures."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Full PDF page 89, printed 75, including the part of article 033 and its figures."
+    }
+  ],
+  "images": []
+}

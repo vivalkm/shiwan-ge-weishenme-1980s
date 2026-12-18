@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B181-数学_1-072-35436b4ec5",
+  "kind": "article_transcription",
+  "article_id": "数学_1:072",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "35436b4ec517eae9d5369594e2441fdd9a31e285315542ea5353eb2e345a9020",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:27.018232+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 195. Distinct π/2 title follows 茅以升, and second paragraph continues during 每个. Printed 196. Two drawings and all three displayed fraction calculations; final opening line continues immediately. Printed 197. Complete closing prose and 赵宪初. The next folio starts independent trapezoid article.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    209,
+    210,
+    211
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "一条永远等于a的工倍的曲线，会变成线段a吗？",
+      "after": "一条永远等于a的π/2倍的曲线，会变成线段a吗？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "198",
+      "after": "197",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "这是一个有趣的问题，假设有一条线段AB的长是a我们把a分成几个等分，譬如说分成四个等分；然后以每一等分的长当作直径，向同侧画一个半圆。把这四个半圆首尾连接起来，就是一条曲线。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "由于圆周长等于直径乘周率艹（即7•4），那么，每个半圆的长是而四个半圆接起来所组成的曲线的总长度是如果把AB分成8个等分，仍旧以每一等分的长度作直径画一半圆，这8个半圆所组成的曲线的总长度就是多奇怪，两个答案竟是一样的。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "如果我们再把AB线段分成16等分、32等分、64等分、128等分••每一次以一个等分长度作为直径，画出许多半圆，那么，每一次这些半圆接起来所组成的曲线的总长度都是T8。但是，从图上我们可以看出，这些半圆所组成的曲线，当AB被分成越来越多的等分时，这些曲线越来越靠近AB线段。我们可以想象，如果把AB分成无限多等分时，因为这时半圆的直径是异，当”无限增大，爰就无限缩小，这样，这些半圆的高度越来越缩小，几乎完全靠近AB线段了。然而，根据刚才的计算，这些半圆的总长度却永远是T4，约等于1.570。既然4B线段的长度是a，怎么可以想象，一条永远等于。的1.57倍曲线，会越来越靠近这线段，最后变成一条直线呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "这是什么道理呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "这由于我们只凭想象来判断问题，是不可靠的。当AB被分成越来越多的等分，而作越来越多的半圆时，这条曲线看起来好象越来越靠近AB直线了，但是实际上它“曲折”越来越多。因此，这是一条“曲折”愈来愈多的曲线，它不可能变成一条直线，也不能说几乎变成一条直线。它的长度永远是1.574。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "这个例子告诉我们，凭直观和想象都是很重要的，但是，在直观和想象的基础上得出结论，还必须寻求理论证明，才能真正可靠。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "这是一个有趣的问题，假设有一条线段 AB 的长是 a，我们把 a 分成几个等分，譬如说分成四个等分；然后以每一等分的长当作直径，向同侧画一个半圆。把这四个半圆首尾连接起来，就是一条曲线。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "由于圆周长等于直径乘圆周率 π（即 π·a/4），那么，每个半圆的长是",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "[π·(a/4)]/2＝πa/8，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "而四个半圆接起来所组成的曲线的总长度是",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "(πa/8)×4＝πa/2。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "如果把 AB 分成8个等分，仍旧以每一等分的长度作直径画一半圆，这8个半圆所组成的曲线的总长度就是",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "8×[π·(a/8)]/2＝πa/2。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "多奇怪，两个答案竟是一样的。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "如果我们再把 AB 线段分成16等分、32等分、64等分、128等分……每一次以一个等分的长度作为直径，画出许多半圆，那么，每一次这些半圆接起来所组成的曲线的总长度都是 πa/2。但是，从图上我们可以看出，这些半圆所组成的曲线，当 AB 被分成越来越多的等分时，这些曲线越来越靠近 AB 线段。我们可以想象，如果把 AB 分成无限多的等分时，因为这时半圆的直径是 a/n，当 n 无限增大，a/n 就无限缩小，这样，这些半圆的高度越来越缩小，几乎完全靠近 AB 线段了。然而，根据刚才的计算，这些半圆的总长度却永远是 πa/2，约等于1.57a。既然 AB 线段的长度是 a，怎么可以想象，一条永远等于 a 的1.57倍的曲线，会越来越靠近这线段，最后变成一条直线呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "这是什么道理呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "这由于我们只凭想象来判断问题，是不可靠的。当 AB 被分成越来越多的等分，而作越来越多的半圆时，这条曲线看起来好象越来越靠近 AB 直线了，但是实际上它的“曲折”越来越多。因此，这是一条“曲折”愈来愈多的曲线，它不可能变成一条直线，也不能说几乎变成一条直线。它的长度永远是1.57a。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "这个例子告诉我们，凭直观和想象都是很重要的，但是，在直观和想象的基础上得出的结论，还必须寻求理论的证明，才能真正可靠。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p196_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-semicircles-on-a-segment",
+      "before": "",
+      "after": "assets/restored/数学_1/072-semicircles-on-a-segment.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-semicircle-limit-chalkboard",
+      "before": "",
+      "after": "assets/restored/数学_1/072-semicircle-limit-chalkboard.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Full PDF page 209, printed 195, including the part of article 072 and its figures."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Full PDF page 210, printed 196, including the part of article 072 and its figures."
+    },
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "Full PDF page 211, printed 197, including the part of article 072 and its figures."
+    }
+  ],
+  "images": []
+}

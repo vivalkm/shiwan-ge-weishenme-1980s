@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B177-数学_1-057-20afa1440f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:057",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "20afa1440f834102cab03df7d71c36e070045d81be85156059a16d53610be8fa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:35:21.314121+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 142; observed fragments: 数学_1:057. Printed 143; observed fragments: 数学_1:057. Printed 144; observed fragments: 数学_1:057. Printed 145; observed fragments: 数学_1:057, 数学_1:058.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    156,
+    157,
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "何绍庚",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p002",
+      "before": "在两千年前中国一部古老的数学著作《九章算术》里有专门一章讲述多元一次方程组的问题，这一章的标题就叫做“方程”。其中第一道题的题意是这样：已知上等稻子3捆、中等稻子2捆、下等稻子1捆，能打出稻谷39斗。上等稻子2捆、中等稻子3捆、下等稻子1捆，能打出稻谷34斗。上等稻子1捆、中等稻子2捆、下等稻子3捆，能打出稻谷26斗。问各等稻子每1捆能打出稻谷多少斗？",
+      "after": "在两千年前中国一部古老的数学著作《九章算术》里，有专门一章讲述多元一次方程组的问题，这一章的标题就叫做“方程”。其中第一道题的题意是这样：已知上等稻子3捆、中等稻子2捆、下等稻子1捆，能打出稻谷39斗。上等稻子2捆、中等稻子3捆、下等稻子1捆，能打出稻谷34斗。上等稻子1捆、中等稻子2捆、下等稻子3捆，能打出稻谷26斗。问各等稻子每1捆能打出稻谷多少斗？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003",
+      "before": "我们学过了代数，很容易列出一个三元一次方程组。设上等稻子每捆可出稻谷。斗，中等稻子每捆可出稻谷y斗下等稻子每捆可出稻谷。斗。于是有用加减消元法和代入法解这个方程组，不难得到《九章算术》中给出的答案与这组答案完全一致。",
+      "after": "我们学过了代数，很容易列出一个三元一次方程组。设上等稻子每捆可出稻谷x斗，中等稻子每捆可出稻谷y斗，下等稻子每捆可出稻谷z斗。于是有：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-juzhang-system",
+      "before": "",
+      "after": "⎧ 3x+2y+z=39，       （1）\n⎨ 2x+3y+z=34，       （2）\n⎩ x+2y+3z=26。       （3）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "用加减消元法和代入法解这个方程组，不难得到：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-juzhang-solution",
+      "before": "",
+      "after": "x=9¼，     y=4¼，     z=2¾。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "《九章算术》中给出的答案与这组答案完全一致。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "但在《九章算术》时代，尚未产生这些较先进的方法特别是当时还不知道用*，Y“等字母来代替未知数，从而列出上述方程组。那么，古代怎样解决这类问题呢？我们从《九章算术》中可以看到，那里提供了一种独特的方法，非常适应于中国古代筹算的特点，就是根据已知条件摆出一种固定的格式上等稻子捆数中等稻子捆数下等稻子捆数三川二T三冊（用阿拉伯数字代替左图筹算数字）",
+      "after": "但在《九章算术》的时代，尚未产生这些较先进的方法，特别是当时还不知道用x，y，z等字母来代替未知数，从而列出上述方程组。那么，古代怎样解决这类问题呢？我们从《九章算术》中可以看到，那里提供了一种独特的方法，非常适应于中国古代筹算的特点，就是根据已知条件摆出一种固定的格式：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-counting-rod-equations",
+      "before": "",
+      "after": "               左行  中行  右行\n上等稻子捆数      3     2     1\n中等稻子捆数      2     3     2\n下等稻子捆数      1     1     3\n                 39    34    26\n（用阿拉伯数字代替左图的筹算数字）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "左行中行右行我们看到，这种列方程的方法，虽然不象现在代数里那样用字母代替未知数。但是，其中每一未知项的系数都放在一定地位，这与代数里的“分离系数法”是很类似的。图中左行相当于（1）式，中行相当于（2）式，右行相当于（3）式。求解这个方程组时，用其中一个方程首项系数［如（1）式中的3］，遍乘其他两个方程，然后再累加（或累减），逐步消去一些未知项，最后求出未知数，这种方法与现在的加减消元法稍有不同，在古代叫做“直除法”。“直除法”的演算步骤，很适合于我国古代用筹算进行计算，而所得结果当然也是完全正确的。",
+      "after": "我们看到，这种列方程的方法，虽然不象现在代数里那样用字母代替未知数。但是，其中每一未知项的系数都放在一定的地位，这与代数里的“分离系数法”是很类似的。图中的左行相当于（1）式，中行相当于（2）式，右行相当于（3）式。求解这个方程组时，用其中一个方程的首项系数［如（1）式中的3］，遍乘其他两个方程，然后再累加（或累减），逐步消去一些未知项，最后求出未知数，这种方法与现在的加减消元法稍有不同，在古代叫做“直除法”。“直除法”的演算步骤，很适合于我国古代用筹算进行计算，而所得结果当然也是完全正确的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "不仅如此，因为在《九章算术》方程章的某些问题中，有收款数目和付款数目，粮谷计算有加有减；方程计算时由于累加或累减结果，也难免出现负数情况。所以中国古代数学家们引进了负数概念和正负数加减法则，在筹算中用斜摆的筹或者用黑色的或方形的筹来表示负数，而用正摆筹或者用红色的或三角形的筹表示正数。在世界数学史上公元7世纪印度婆罗门发多的著作中才出现负数概念，而欧洲则迟至16、17世纪才对负数有比较正确的认识。负数概念的引进，有力地扩充了数的领域，使人们对于数的认识前进了重要的一步，这是中国古代数学的一项杰出贡献。",
+      "after": "不仅如此，因为在《九章算术》方程章的某些问题中，有收款数目和付款数目，粮谷计算有加有减；方程计算时由于累加或累减结果，也难免出现负数情况。所以中国古代的数学家们引进了负数概念和正负数加减法则，在筹算中用斜摆的筹或者用黑色的或方形的筹来表示负数，而用正摆的筹或者用红色的或三角形的筹表示正数。在世界数学史上，公元7世纪印度婆罗门笈多的著作中才出现负数概念，而欧洲则迟至16、17世纪才对负数有比较正确的认识。负数概念的引进，有力地扩充了数的领域，使人们对于数的认识前进了重要的一步，这是中国古代数学的一项杰出贡献。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p009",
+      "before": "《九章算术》里的方程概念，当时只是专指多元一次方程组的问题，与现在的意义有所不同。随着数学的发展，方程的内容也日益丰富起来，“方程”逐渐成为含有未知量等式的专有名称，如高次方程、三角方程、对数方程、指数方程，等等。在数学的两大门类代数与几何统一起来，产生了解析几何之后，“方程”又与曲线、曲面联系在一起，作为在所建立的坐标系中描述空间图形的代数式，如曲线方程、曲面方程，等等。当未知量是函数时，又出现了含有未知函数的微分或积分的等式，这就是微分方程、积分方程。“方程”概念的发展，从一个侧面反映了人们对于现实世界量的关系的认识，不断丰富、深入和提高的发展过程。（何绍庚）",
+      "after": "《九章算术》里的方程概念，当时只是专指多元一次方程组的问题，与现在的意义有所不同。随着数学的发展，方程的内容也日益丰富起来，“方程”逐渐成为含有未知量的等式的专有名称，如高次方程、三角方程、对数方程、指数方程，等等。在数学的两大门类代数与几何统一起来，产生了解析几何之后，“方程”又与曲线、曲面联系在一起，作为在所建立的坐标系中描述空间图形的代数式，如曲线方程、曲面方程，等等。当未知量是函数时，又出现了含有未知函数的微分或积分的等式，这就是微分方程、积分方程。“方程”概念的发展，从一个侧面反映了人们对于现实世界量的关系的认识，不断丰富、深入和提高的发展过程。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "fig-traditional-and-modern-table",
+      "before": "",
+      "after": "assets/restored/数学_1/057-traditional-and-modern-table.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Full PDF page 156, printed 142, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Full PDF page 157, printed 143, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Full PDF page 158, printed 144, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Full PDF page 159, printed 145, including the part of article 057 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -3,75 +3,157 @@
   "id": "数学_1:101",
   "volume_id": "数学_1",
   "legacy_n": 101,
-  "title": "如何做好“巧裁缝？",
+  "title": "如何做好“巧裁缝”？",
   "author": "金志华",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "在过去，一个普通身材的人做一套衣服，需用布1.5丈，而现在，经过了“巧裁缝”的精心安排，做一套衣服只需用布1.25丈。为了节约这两尺五寸布巧裁缝们曾花费了多少心血啊！他们想了一切办法，把能用的布料都利用起来，最大限度地压缩了边角料。事实上不仅是做衣服如此，在工农业生产的许多场合，也都要发扬“巧裁缝”的精神，以做到物尽其用，尽可能节约原材料。在这些问题中，就需要我们利用数学知识去计算一番。",
-      "pdf_pages": null
+      "text": "在过去，一个普通身材的人做一套衣服，需用布1.5丈，而现在，经过了“巧裁缝”的精心安排，做一套衣服只需用布1.25丈。为了节约这两尺五寸布，巧裁缝们曾花费了多少心血啊！他们想了一切办法，把能用的布料都利用起来，最大限度地压缩了边角料。事实上不仅是做衣服如此，在工农业生产的许多场合，也都要发扬“巧裁缝”的精神，以做到物尽其用，尽可能节约原材料。在这些问题中，就需要我们利用数学知识去计算一番。",
+      "pdf_pages": [
+        272,
+        273
+      ]
+    },
+    {
+      "id": "fig-clever-allocation-factory",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        272
+      ],
+      "asset": "assets/restored/数学_1/101-clever-allocation-factory.png",
+      "asset_sha256": "6d234c50add1d340d1bed2be94e2d5edaf7331e163176cd115013f8d35207f31"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "比如有一块矩形的薄板，它的长为53厘米，宽为32厘米，要用它来切取长7厘米、宽5厘米的小矩形，问应该怎样切法？你可能要说，这有什么难，只要一块一块紧挨着切过去就行了。其实这里面大有研究呢！比如，把所有的小矩形按照同一方向排列，如下面的左图把5厘米一边放在大矩形的长边上，7厘米一边放在大矩形的短边上，则在长边上可排列10个，在短边上可排列4个，总共排列了10x4=40个，还留下一条宽为3厘米和另一条宽为4厘米的残料。",
-      "pdf_pages": null
+      "text": "比如有一块矩形的薄板，它的长为53厘米，宽为32厘米，要用它来切取长7厘米、宽5厘米的小矩形，问应该怎样切法？你可能要说，这有什么难，只要一块一块紧挨着切过去就行了。其实这里面大有研究呢！比如，把所有的小矩形按照同一方向排列，如下面的左图把5厘米的一边放在大矩形的长边上，7厘米的一边放在大矩形的短边上，则在长边上可排列10个，在短边上可排列4个，总共排列了10×4＝40个，还留下一条宽为3厘米和另一条宽为4厘米的残料。",
+      "pdf_pages": [
+        273
+      ]
+    },
+    {
+      "id": "fig-same-direction-rectangle-layouts",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        273
+      ],
+      "asset": "assets/restored/数学_1/101-same-direction-rectangle-layouts.png",
+      "asset_sha256": "c029c2efbd590944ba396af31b53e6c614bf3cf3a94fb4956479ed3110b5511e"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "如果我们把小矩形都换一个方向排列，如右上图，那么，长边上可排7个小矩形，短边上可排6个，总共可排7×6=42个小矩形，还留下一条宽为4厘米和另一条宽为2厘米的两条残料。",
-      "pdf_pages": null
+      "text": "如果我们把小矩形都换一个方向排列，如右上图，那么，长边上可排7个小矩形，短边上可排6个，总共可排7×6＝42个小矩形，还留下一条宽为4厘米和另一条宽为2厘米的两条残料。",
+      "pdf_pages": [
+        273
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "现在让我们来动动脑筋计算一下，怎样才能安排更多的小矩形。因为53=5×5+7✕4，如果沿原材料的53厘米一边上竖里放5列，横里放4列，那么，原材料的短边上就没有残料留下来了，如上左图，这样，总共可以切出44个小矩形。",
-      "pdf_pages": null
+      "text": "现在让我们来动动脑筋计算一下，怎样才能安排更多的小矩形。因为53＝5×5＋7×4，如果沿原材料的53厘米一边上竖里放5列，横里放4列，那么，原材料的短边上就没有残料留下来了，如上左图，这样，总共可以切出44个小矩形。",
+      "pdf_pages": [
+        274
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "同样，因为32=5×5+7x1，因此，可以沿原材料短边上横里放5行，竖里放1行，于是，原材料的长边上就没有残料留下来，如上右图，这样，总共可安排45个小矩形。",
-      "pdf_pages": null
+      "text": "同样，因为32＝5×5＋7×1，因此，可以沿原材料的短边上横里放5行，竖里放1行，于是，原材料的长边上就没有残料留下来，如上右图，这样，总共可安排45个小矩形。",
+      "pdf_pages": [
+        274
+      ]
+    },
+    {
+      "id": "fig-mixed-direction-rectangle-layouts",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        274
+      ],
+      "asset": "assets/restored/数学_1/101-mixed-direction-rectangle-layouts.png",
+      "asset_sha256": "ce49abce8641b44c9da97ae636c537b2e8503368be90f12acd40e746e8b266fe"
     },
     {
       "id": "p006",
       "kind": "paragraph",
       "text": "最后，还可以把上面两种安排方法巧妙地结合起来，得到如下图的安排方法，使小矩形增加到46个和47个。这样，最后一种安排方法最好，它比第一种方法多安排7个小矩形，即增加了17.5%。",
-      "pdf_pages": null
+      "pdf_pages": [
+        274
+      ]
+    },
+    {
+      "id": "fig-combined-rectangle-layouts",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        274
+      ],
+      "asset": "assets/restored/数学_1/101-combined-rectangle-layouts.png",
+      "asset_sha256": "83ce041aa26727e1c8c12acf97f4febe13c216dd7f14cd0c3ef61bcd74168ac8"
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "如果我们在同样大小的矩形上切下半径为4厘米的圆形，如果把这些圆正规地一个一个排下去，一共可排4行6列，总共可切取24个圆形，如下面的左图。",
-      "pdf_pages": null
+      "text": "如果我们在同样大小的矩形上切下半径为4厘米的圆形，如果把这些圆正规地一个一个排下去，一共可排4行，6列，总共可切取24个圆形，如下面的左图。",
+      "pdf_pages": [
+        274,
+        275
+      ]
     },
     {
       "id": "p008",
       "kind": "paragraph",
       "text": "我们很容易发现，这样的排列法使得中间留下的空隙太大，我们改用一种交错的排列法，如下面的右图，使列与列之间挨得更紧，就可以由原来6列增加到7列，但其中有3列比原来减少了1个。总的来说，可以排25个，比原来增加了1个。",
-      "pdf_pages": null
+      "pdf_pages": [
+        275
+      ]
+    },
+    {
+      "id": "fig-two-circular-stock-layouts",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        275
+      ],
+      "asset": "assets/restored/数学_1/101-two-circular-stock-layouts.png",
+      "asset_sha256": "2b8f85698d06b4590b6ddc0f49065734e26e54270713f09dc5be8cd9fee65da4"
     },
     {
       "id": "p009",
       "kind": "paragraph",
       "text": "按照下面右图的排法，一方面有三列各少排了1个，另一方面右边还有一条空位置，因此，可以把最后一列向右拉，而在前一列里再挤一个进去，如下图，就可以排26个。",
-      "pdf_pages": null
+      "pdf_pages": [
+        275
+      ]
+    },
+    {
+      "id": "fig-twenty-six-circle-layout",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        275
+      ],
+      "asset": "assets/restored/数学_1/101-twenty-six-circle-layout.png",
+      "asset_sha256": "3d742e36762d34a299fd53bfdadc7c908ddd6cb5928b82a2f8dfabc94317b8ef"
     },
     {
       "id": "p010",
       "kind": "paragraph",
-      "text": "由此可见，解决这一类下料问题并不是单靠拼拼凑凑来解决。它一定要根据原材料尺寸以及所要切的图形的形状和大小，好好地思考一番计算一番，才能得到最好的下料方案。当然，这个计算过程并不简单，有些问题还没有得到完满的解决，有待你们去研究啦。",
-      "pdf_pages": null
+      "text": "由此可见，解决这一类下料问题并不是单靠拼拼凑凑来解决。它一定要根据原材料的尺寸以及所要切的图形的形状和大小，好好地思考一番，计算一番，才能得到最好的下料方案。当然，这个计算过程并不简单，有些问题还没有得到完满的解决，有待你们去研究啦。",
+      "pdf_pages": [
+        275
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》数学_1.pdf",
     "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
     "printed_start": 258,
-    "printed_last": 262,
+    "printed_last": 261,
     "legacy_end_exclusive": 262,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -102,8 +184,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B188-数学_1-101-13f71a4df6"
+    ]
   },
   "publication": {
     "cids": [

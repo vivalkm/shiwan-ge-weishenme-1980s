@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B191-数学_1-130-7d887aec8c",
+  "kind": "article_transcription",
+  "article_id": "数学_1:130",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "7d887aec8c9095a2a91276e4c40507f01c0ba6724787a4455922c22792c7072d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:06.188745+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 289 begins with this article title; introduction and one-line diagram. Printed 290: induction proof and two diagrams. Printed 291: concluding paragraph and 杨荣祥 credit; next title below.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    303,
+    304,
+    305
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "",
+      "after": "什么叫做区域？直观地说，就是用曲线或者直线划分平面所成的各个部分。譬如在平面上画一个圆，把平面分成圆内和圆外两个部分，圆内和圆外就叫做不同的两个区域。在绘制地图时，如果需要把相互相邻的省（或区）着上不同的颜色，我们从绘制地图的经验得知，只要用4种不同的颜色就可以了。但是，在下面的特殊情况下，只需用2种颜色，就可以在相互相邻的区域里着上不同的颜色。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "问题是这样的：在平面上有n条直线，一共把平面分成若干区域，现在用黑白两种颜色，要使所有相邻区域，能着上不同的颜色。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "如果给我们一个若干条直线所划分区域的具体图形，用黑白两色按照上述要求进行着色，是不会发生任何困难的。但是，要我们说明当直线是n条时，上述要求的着色一定可能的道理，恐怕就不容易说得清楚了。现在让我们一边作图，一边分析，问题就容易说明了。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "先画上第一条直线l₁，平面被分为两个区域，只需把一边涂上黑色，另一边再涂上白色就可以了。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "所以，当n＝1时成立。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "如果再画上直线l₂，只要在l₂的任何一侧，把所有的区域改变原来的着色，就是把白的改黑，黑的改白就可以了。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "所以，当n＝2时也成立。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "我们依上法画下去，并假定当n＝k时仍然成立。就在这个图上，再添上第k＋1条直线lₖ₊₁，然后把直线lₖ₊₁的一侧所有的区域改变原来的着色，即黑的改白，白的改黑；照这样改变着色以后，就能与直线lₖ₊₁的另一侧所有相邻的区域，具有不同的着色。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "而且直线lₖ₊₁的改变着色那一侧的区域，本来是黑白两色相间的，现在全部改变它们的颜色后，显然仍是黑白两色相间的。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "所以，当n＝k＋1时仍然成立。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "因此可以说明，当n是任何自然数时，n条直线划分平面所成的区域，用黑白两色区别着色，是完全可能的。",
+      "why": "Restored as an independent separately headed scan article."
+    },
+    {
+      "target": "fig-two-color-one-line",
+      "before": "",
+      "after": "assets/restored/数学_1/130-two-color-one-line.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-two-color-second-line",
+      "before": "",
+      "after": "assets/restored/数学_1/130-two-color-second-line.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-two-color-induction",
+      "before": "",
+      "after": "assets/restored/数学_1/130-two-color-induction.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 303,
+      "view": "full_page",
+      "note": "Full PDF page 303, printed 289, including the part of article 130 and its figures."
+    },
+    {
+      "pdf_page": 304,
+      "view": "full_page",
+      "note": "Full PDF page 304, printed 290, including the part of article 130 and its figures."
+    },
+    {
+      "pdf_page": 305,
+      "view": "full_page",
+      "note": "Full PDF page 305, printed 291, including the part of article 130 and its figures."
+    }
+  ],
+  "images": []
+}

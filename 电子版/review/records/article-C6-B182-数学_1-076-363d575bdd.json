@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B182-数学_1-076-363d575bdd",
+  "kind": "article_transcription",
+  "article_id": "数学_1:076",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "363d575bddd82af6f5f75c68c741e6a67b5829273e8eeadb86fdc114ccd91c49",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:42.966436+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 202; observed fragments: 数学_1:075, 数学_1:076. Printed 203; observed fragments: 数学_1:076.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    216,
+    217
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么三角形结构有稳定作用？",
+      "after": "为什么三角形的结构有稳定作用？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "204",
+      "after": "203",
+      "why": "Verified original folios."
+    },
+    {
+      "target": "p001",
+      "before": "如果你坐的椅子或者凳子坏了，准备用几根木条固定一下，那么，该怎样钉法最牢固呢？",
+      "after": "如果你坐的椅子或者凳子坏了，准备拿几根木条固定一下，那么，该怎样钉法最牢固呢？",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "现在你一定还能够想起来，为什么在郊外野营的时候少先队员们常常把三根木棍扎在一起撑起来，就能搭成一个稳固的架子。这是因为他们除了利用三角形的稳定性以外，还根据不在一条直线上的三个点，可以而且只能确定一个平面位置的道理，使三脚架的重垂线正好落在三根木棍底端所确定的三角形内的缘故。",
+      "after": "现在你一定还能够想起来，为什么在郊外野营的时候，少先队员们常常把三根木棍扎在一起撑起来，就能搭成一个稳固的架子。这是因为他们除了利用三角形的稳定性以外，还根据不在一条直线上的三个点，可以而且只能确定一个平面位置的道理，使三脚架的重垂线正好落在三根木棍底端所确定的三角形内的缘故。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p202_0.jpg, assets/illus/数学_1/p203_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-stool-bracing",
+      "before": "",
+      "after": "assets/restored/数学_1/076-stool-bracing.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-roof-and-gate-bracing",
+      "before": "",
+      "after": "assets/restored/数学_1/076-roof-and-gate-bracing.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "Full PDF page 216, printed 202, including the part of article 076 and its figures."
+    },
+    {
+      "pdf_page": 217,
+      "view": "full_page",
+      "note": "Full PDF page 217, printed 203, including the part of article 076 and its figures."
+    }
+  ],
+  "images": []
+}

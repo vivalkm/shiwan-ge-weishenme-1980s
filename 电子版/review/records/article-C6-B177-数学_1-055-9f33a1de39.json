@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B177-数学_1-055-9f33a1de39",
+  "kind": "article_transcription",
+  "article_id": "数学_1:055",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9f33a1de39b24876b42fd0cdfc65bbc8c18c7f8ca8a97d1702c8e9d2e76038c9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:35:18.093753+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 137; observed fragments: 数学_1:054, 数学_1:055. Printed 138; observed fragments: 数学_1:055. Printed 139; observed fragments: 数学_1:055, 数学_1:056.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "什么是“百鸡问题？",
+      "after": "什么是“百鸡问题”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "何绍庚",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "在公元5世纪，我国一部数学著作《张邱建算经》里，有一个著名数学问题：设公鸡每只价5元，母鸡每只价3元，小鸡3只价1元。今用100元钱买鸡100只，问买公鸡、母鸡、小鸡各多少只？在数学史上这类问题就叫做“百鸡问题”。",
+      "after": "在公元5世纪，我国一部数学著作《张邱建算经》里，有一个著名的数学问题：设公鸡每只价5元，母鸡每只价3元，小鸡3只价1元。今用100元钱买鸡100只，问买公鸡、母鸡、小鸡各多少只？在数学史上，这类问题就叫做“百鸡问题”。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002",
+      "before": "“百鸡问题”怎样解决呢？设买公鸡x只，买母鸡y只，买小鸡z只，那么，根据已知条件列方程，有：在代数里，我们学过了多元一次方程组的解法。但在那里方程的个数与未知数的个数是相同的，方程组通常只有唯一的一组解。而“百鸡问题”则不同，它所含的方程个数少于未知数的个数。象这种方程个数少于未知数个数的问题，叫做不定方程问题。因此，“百鸡问题”就是一个一次不定方程求整数解的问题。一般地说，不定方程有无穷多组解。《张邱建算经》没有记载“百鸡问题”的具体解法，只是给出了三组答案并且说：公鸡每增加4只，母鸡要减少7只，小鸡增加3只。我们来看一看这些结论是怎样得到的。或者在（3）式中，4y和100都是4的倍数，或者因此，7x也是4的倍数，也就是说，x必须是4的倍数。我们可以顺次设x=4,8,12，并且相应地求出y=18,11,12=78,81,84。因为根据题意，x、y、2必须是小于100的正整数，所以，不定方程尽管可以有无穷多组解，但在“百鸡问题”中只能取上述三种答案。",
+      "after": "“百鸡问题”怎样解决呢？设买公鸡x只，买母鸡y只，买小鸡z只，那么，根据已知条件列方程，有：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-hundred-chicken-system",
+      "before": "",
+      "after": "⎧ x+y+z=100             （1）\n⎩ 5x+3y+(1/3)z=100      （2）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "在代数里，我们学过了多元一次方程组的解法。但在那里方程的个数与未知数的个数是相同的，方程组通常只有唯一的一组解。而“百鸡问题”则不同，它所含的方程个数少于未知数的个数。象这种方程个数少于未知数个数的问题，叫做不定方程问题。因此，“百鸡问题”就是一个一次不定方程求整数解的问题。一般地说，不定方程有无穷多组解。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "《张邱建算经》没有记载“百鸡问题”的具体解法，只是给出了三组答案：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-hundred-chicken-solutions",
+      "before": "",
+      "after": "⎧ x=4，    ⎧ x=8，    ⎧ x=12，\n⎨ y=18，   ⎨ y=11，   ⎨ y=4，\n⎩ z=78；   ⎩ z=81；   ⎩ z=84。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002c",
+      "before": "",
+      "after": "并且说：公鸡每增加4只，母鸡要减少7只，小鸡增加3只。我们来看一看这些结论是怎样得到的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002d",
+      "before": "",
+      "after": "（2）×3−（1），得",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-hundred-chicken-elimination",
+      "before": "",
+      "after": "14x+8y=200，\n或者    7x+4y=100。     （3）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002e",
+      "before": "",
+      "after": "在（3）式中，4y和100都是4的倍数，或者",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-hundred-chicken-factor",
+      "before": "",
+      "after": "7x=100−4y=4(25−y)，",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002f",
+      "before": "",
+      "after": "因此，7x也是4的倍数，也就是说，x必须是4的倍数。我们可以顺次设x=4，8，12，并且相应地求出y=18，11，4，z=78，81，84。因为根据题意，x、y、z必须是小于100的正整数，所以，不定方程尽管可以有无穷多组解，但在“百鸡问题”中只能取上述三种答案。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p137_0.jpg, assets/illus/数学_1/p137_1.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-hundred-chicken-students",
+      "before": "",
+      "after": "assets/restored/数学_1/055-hundred-chicken-students.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-hundred-chicken-price-panels",
+      "before": "",
+      "after": "assets/restored/数学_1/055-hundred-chicken-price-panels.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Full PDF page 151, printed 137, including the part of article 055 and its figures."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Full PDF page 152, printed 138, including the part of article 055 and its figures."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Full PDF page 153, printed 139, including the part of article 055 and its figures."
+    }
+  ],
+  "images": []
+}

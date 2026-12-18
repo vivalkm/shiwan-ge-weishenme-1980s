@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B176-数学_1-053-5e86d5bc53",
+  "kind": "article_transcription",
+  "article_id": "数学_1:053",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5e86d5bc53f721fe303ccd44d2ca1c36e0c57aa8f9a2bcf68d7b5c0d8a29404a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:57.347597+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 131. Independent heading and partial opening paragraph below 谈祥柏 credit for the preceding article. Printed 132. First diagram, procedure steps and full worked computation; final paragraph crosses the folio. Printed 133. All four relationships and every term of the expanded proof for the remainder modulo 3. Printed 134. Continued remainder reasoning, coprime conditions and exact ending of the setup for alternate moduli. Printed 135. Second full diagram, alternate modulus example and equations, finishes with 姚人杰 before independent weaving article.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谈祥柏",
+      "after": "姚人杰",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "在“韩信点兵”里为什么用3、5、7这三个数？用其他数可以吗？要回答这个问题，必须研究韩信点兵问题的解我们把韩信点兵的问题写成纯粹的数学问题，就是有一个数被3除余a，被5除余b，被7除余。。问这个数最小等于多少？（这里a、6、G是可以任意选取的）",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "按照韩信点兵的计算方法，这个数应等于70a+216+15C。那么第一步：求d=T0a+216+156。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "第二步：如果d比105大，就减去105；或者减去105若干倍，直到使所得的结果比105小。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "这就是韩信点兵问题的纯粹数学化。如果取a=1,6=2,C=2，就得到上面“什么叫做韩信点兵”一文中的例子。这个例子可以这样解37就是所求的得数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "现在我们就用这个例子，来分析一下韩信点兵问题为什么可以这样解。这里的关键问题是70、21、15、105这四个数和3、57中间的关系（1）因为70=2×5×7所以，70是5与7的公倍数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "又因为所以，70被3除后余数是1（商是23）。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "因此，70是5与7的一个公倍数，它被3除后余数是（2）同样的道理，21是3与7的一个公倍数，它被5除后余数是1。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "（3）15是3与5的一个公倍数，它被7除后余数是1。（4）105是3、5、7最小公倍数。根据上面的这些关系，d-105确实是所求的得数。理由如下，因为所以，d-105被3除的余数是1。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "同样的道理，可以看出，d-105被5除后余数是2；被7除后的余数是2。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "也许你会问：在这样的问题中，5与7的公倍数里为什么一定有一个被3除余数是1呢？如果没有这样的数，是不是就不能解了呢？同样，为什么3与7的公倍数里一定有一个被5除余1的呢？为什么3与5的公倍数里一定有一个被7除余1的呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "这个问题，提得很好。这就是“韩信点兵”里为什么要用3、5、7这三个数的理由。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p012",
+      "before": "我们知道，3、5、7中的任意两个数都是互素的。也就是说3、5；3、7；5、7的最大公约数都是1。这样三个数称为是两两互素的。在“韩信点兵”里采用的三个数，只要是两两互素的就可以，不是两两互素的就不可以。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p013",
+      "before": "譬如4、6、7三个数不是两两互素的，其中4与6都是偶数，它们的最大公约数等于2。那么，6与7任何一个公倍数都是偶数，被偶数4除得到的余数，也一定是偶数，而不可能等于1，所以，在这种情况下就找不到和70、21、15、105相当的四个数，因此，4、6、7这三个数在韩信点兵里就不能用又如2、3、11是两两互素，因此，在这三个数之间一定可以找到与70、21、15、105相当的四个数，这就是：33因为33是3与11的一个公倍数，它被2除后，余数是1；",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p014",
+      "before": "22是2与11的一个公倍数它被3除后余数是1；",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p015",
+      "before": "12是2与3的一个公倍数，它被11除后余数是1；",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p016",
+      "before": "66是2、3、11的最小公倍数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p017",
+      "before": "因此，在“韩信点兵”问题里也可以用2、3、11这三个数来数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p018",
+      "before": "例如：有一个数，被2除余1，被3除余1，被11除余8。问这个数最小等于多少？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p019",
+      "before": "根据2、3、11与33、22、12和66的关系，可得所以，这个数最小等于19。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "在“韩信点兵”里为什么用3、5、7这三个数？用其他的数可以吗？要回答这个问题，必须研究韩信点兵问题的解法。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "我们把韩信点兵的问题写成纯粹的数学问题，就是：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "有一个数被3除余 a，被5除余 b，被7除余 c。问这个数最小等于多少？（这里 a、b、c，是可以任意选取的）",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "按照韩信点兵的计算方法，这个数应等于70a＋21b＋15c。那么，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "第一步：求 d＝70a＋21b＋15c。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "第二步：如果 d 比105大，就减去105；或者减去105的若干倍，直到使所得的结果比105小。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "这就是韩信点兵问题的纯粹数学化。如果取 a＝1，b＝2，c＝2，就得到上面“什么叫做韩信点兵”一文中的例子。这个例子可以这样解：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "d＝70×1＋21×2＋15×2\n ＝142。\n142−105＝37。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "37就是所求的得数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "现在我们就用这个例子，来分析一下韩信点兵问题为什么可以这样解。这里的关键问题是70、21、15、105这四个数和3、5、7中间的关系：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "（1）因为70＝2×5×7，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "所以，70是5与7的公倍数。又因为",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "70＝3×23＋1，",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "所以，70被3除后余数是1（商是23）。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "因此，70是5与7的一个公倍数，它被3除后余数是1。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "（2）同样的道理，21是3与7的一个公倍数，它被5除后余数是1。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "（3）15是3与5的一个公倍数，它被7除后余数是1。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "（4）105是3、5、7的最小公倍数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "105＝3×5×7。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "根据上面的这些关系，d−105确实是所求的得数。理由如下，因为",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq004",
+      "before": "",
+      "after": "d−105＝(3×23＋1)×1＋(3×7×2)＋(3×5×2)−(3×5×7)\n　　 ＝3×23×1＋1×1＋3×7×2＋3×5×2−3×5×7\n　　 ＝3×(23×1＋7×2＋5×2−5×7)＋1。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "所以，d−105被3除的余数是1。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "同样的道理，可以看出，d−105被5除后的余数是2；被7除后的余数是2。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p020",
+      "before": "",
+      "after": "也许你会问：在这样的问题中，5与7的公倍数里为什么一定有一个被3除余数是1呢？如果没有这样的数，是不是就不能解了呢？同样，为什么3与7的公倍数里一定有一个被5除余1的呢？为什么3与5的公倍数里一定有一个被7除余1的呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p021",
+      "before": "",
+      "after": "这个问题，提得很好。这就是“韩信点兵”里为什么要用3、5、7这三个数的理由。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p022",
+      "before": "",
+      "after": "我们知道，3、5、7中的任意两个数都是互素的。也就是说3、5；3、7；5、7的最大公约数都是1。这样三个数称为是两两互素的。在“韩信点兵”里采用的三个数，只要是两两互素的就可以，不是两两互素的就不可以。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p023",
+      "before": "",
+      "after": "譬如4、6、7三个数不是两两互素的，其中4与6都是偶数，它们的最大公约数等于2。那么，6与7的任何一个公倍数都是偶数，被偶数4除得到的余数，也一定是偶数，而不可能等于1，所以，在这种情况下就找不到和70、21、15、105相当的四个数，因此，4、6、7这三个数在韩信点兵里就不能用。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p024",
+      "before": "",
+      "after": "又如2、3、11是两两互素的，因此，在这三个数之间一定可以找到与70、21、15、105相当的四个数，这就是：33、22、12和66。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p025",
+      "before": "",
+      "after": "因为33是3与11的一个公倍数，它被2除后，余数是1；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p026",
+      "before": "",
+      "after": "22是2与11的一个公倍数，它被3除后余数是1；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p027",
+      "before": "",
+      "after": "12是2与3的一个公倍数，它被11除后余数是1；",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p028",
+      "before": "",
+      "after": "66是2、3、11的最小公倍数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p029",
+      "before": "",
+      "after": "因此，在“韩信点兵”问题里也可以用2、3、11这三个数来数。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p030",
+      "before": "",
+      "after": "例如：有一个数，被2除余1，被3除余1，被11除余8。问这个数最小等于多少？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p031",
+      "before": "",
+      "after": "根据2、3、11与33、22、12和66的关系，可得：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq005",
+      "before": "",
+      "after": "33×1＋22×1＋12×8＝151。\n151−66×2＝19。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p032",
+      "before": "",
+      "after": "所以，这个数最小等于19。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p131_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-crt-3-5-7",
+      "before": "",
+      "after": "assets/restored/数学_1/053-crt-3-5-7.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-crt-2-3-11",
+      "before": "",
+      "after": "assets/restored/数学_1/053-crt-2-3-11.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Full PDF page 145, printed 131, including the part of article 053 and its figures."
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Full PDF page 146, printed 132, including the part of article 053 and its figures."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Full PDF page 147, printed 133, including the part of article 053 and its figures."
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Full PDF page 148, printed 134, including the part of article 053 and its figures."
+    },
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Full PDF page 149, printed 135, including the part of article 053 and its figures."
+    }
+  ],
+  "images": []
+}

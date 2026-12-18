@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B165-数学_1-014-c939361d97",
+  "kind": "article_transcription",
+  "article_id": "数学_1:014",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c939361d9745a0c3f03815dc5696473ee84f6790390f217318df086f7f32f70f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:27:00.814303+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 31: new heading after 钱行, then three opening paragraphs. Printed 32: chalkboard and fractional/multiple diagrams; surrounding prose compared with figures excluded from prose. Printed 33: continued prose and closing 俞乐 before independent integers/numbering heading.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    45,
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "钱行",
+      "after": "俞乐",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "如果你今年15岁，你的爸爸今年是45岁。别人问你你爸爸的年龄比你大几倍，你怎样回答？",
+      "after": "如果你今年15岁，你的爸爸今年是45岁。别人问你，你爸爸的年龄比你大几倍，你怎样回答？",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p002",
+      "before": "也许你会说：爸爸的年龄比我大3倍。或者说：他年龄比我大2倍。那么，哪一个回答是正确的？",
+      "after": "也许你会说：爸爸的年龄比我大3倍。或者说：他的年龄比我大2倍。那么，哪一个回答是正确的？",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p004",
+      "before": "大三倍是三倍直肉（うう象在前面那个问题里，如果因为45被15去除所得的商正好等于3，你就说：“爸爸的年龄比我大3倍。”这样说恰好错了，因为45是15的3倍，而比15再大3倍的数是60，可是你爸爸只有45岁呀！",
+      "after": "象在前面那个问题里，如果因为45被15去除所得的商正好等于3，你就说：“爸爸的年龄比我大3倍。”这样说，恰好错了，因为45是15的3倍，而比15再大3倍的数是60，可是你爸爸只有45岁呀！",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p006",
+      "before": "当然，有时候你也会听到“小几倍”、“低几倍”的说法尽管他的原意是指应当拿“几”去除，可是，实际上这样的讲法往往会弄不清楚。譬如说，去年村子里生某种疾病的有10人，今年只有5人，你能说今年生病的人比去年“少”2倍吗？如果说可以，那么，减少1倍将是什么意思呢？",
+      "after": "当然，有时候你也会听到“小几倍”、“低几倍”的说法，尽管他的原意是指应当拿“几”去除，可是，实际上这样的讲法往往会弄不清楚。譬如说，去年村子里生某种疾病的有10人，今年只有5人，你能说今年生病的人比去年“少”2倍吗？如果说可以，那么，减少1倍将是什么意思呢？",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "p007",
+      "before": "所以，碰到这种情况，还是说今年生病的人“等于”去年的“几分之几”的好，例如说，今年生病的人只有去年二分之一，那是谁也不会误解的。",
+      "after": "所以，碰到这种情况，还是说今年生病的人“等于”去年的“几分之几”的好，例如说，今年生病的人只有去年的二分之一，那是谁也不会误解的。",
+      "why": "Restored printed text and formulas."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p032_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-three-times-versus-three-times-more",
+      "before": "",
+      "after": "assets/restored/数学_1/014-three-times-versus-three-times-more.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fraction-and-multiples-diagram",
+      "before": "",
+      "after": "assets/restored/数学_1/014-fraction-and-multiples-diagram.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 45,
+      "view": "full_page",
+      "note": "Full PDF page 45, printed 31, including the part of article 014 and its figures."
+    },
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Full PDF page 46, printed 32, including the part of article 014 and its figures."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Full PDF page 47, printed 33, including the part of article 014 and its figures."
+    }
+  ],
+  "images": []
+}

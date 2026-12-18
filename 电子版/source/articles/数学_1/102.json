@@ -4,55 +4,158 @@
   "volume_id": "数学_1",
   "legacy_n": 102,
   "title": "为什么数一数堆垛的底层就能算出它的总数？",
-  "author": "",
+  "author": "赵宪初",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "在工厂的仓库或堆栈中钢管或木材等材料，都是很整齐地堆放着的。这样不仅整齐美观，而且统计起来非常便利。譬如一堆长短粗细相同的钢管，工人同志只要数一数底层有多少根，就立刻知道这一堆钢管有多少根。",
-      "pdf_pages": null
+      "text": "在工厂的仓库或堆栈中，钢管或圆木材等材料，都是很整齐地堆放着的。这样不仅整齐美观，而且统计起来非常便利。譬如一堆长短粗细相同的钢管，工人同志只要数一数底层有多少根，就立刻知道这一堆钢管有多少根。",
+      "pdf_pages": [
+        276
+      ]
+    },
+    {
+      "id": "fig-triangular-pipe-stack-with-crane",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        276
+      ],
+      "asset": "assets/restored/数学_1/102-triangular-pipe-stack-with-crane.png",
+      "asset_sha256": "00f80027651d8cd8bfe5ff2aaa5ba8b6699a8e8b61e03ef9909211f8766c19a3"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "如果底层是20根，那么，倒数第二层就是19根，第三层是18根，••最上面的一层（也就是第20层）只有1根。因此，不必一根一根地数，只要把底层的根数加顶层的根数、乘以层数、再除以2，即（20+1根×20.=21根×20就得到这一堆钢管的数目是210根。",
-      "pdf_pages": null
+      "text": "如果底层是20根，那么，倒数第二层就是19根，第三层是18根，……最上面的一层（也就是第20层）只有1根。因此，不必一根一根地数，只要把底层的根数加顶层的根数、乘以层数、再除以2，即：",
+      "pdf_pages": [
+        276
+      ]
+    },
+    {
+      "id": "eq-pipe-stack-20",
+      "kind": "equation",
+      "text": "（20＋1）根×20/2＝21根×20/2＝210根。",
+      "pdf_pages": [
+        276
+      ]
+    },
+    {
+      "id": "p002-result",
+      "kind": "paragraph",
+      "text": "就得到这一堆钢管的数目是210根。",
+      "pdf_pages": [
+        276
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "如果底层是50根，那么，总数就是（50+1）根×50_51根×50=1275根。",
-      "pdf_pages": null
+      "text": "如果底层是50根，那么，总数就是：",
+      "pdf_pages": [
+        276
+      ]
+    },
+    {
+      "id": "eq-pipe-stack-50",
+      "kind": "equation",
+      "text": "（50＋1）根×50/2＝51根×50/2＝1275根。",
+      "pdf_pages": [
+        276
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
       "text": "为什么这么一算就对了呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        277
+      ]
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "其实道理也很简单。假如你在这一堆钢管旁边，再并排地放上同样一堆，只是上下倒置，那么每一层的根数恰巧是底层同顶层根数的和。譬如底层是20根，第一层是1根，这两层相加是21根；倒数第二层是19根，第二层是2根，这两层相加也是21根；这样，所有各层的总数都是21根，层数仍旧是20层。21x20所得420，就是这两堆的总数。而原来一堆钢管的根数就是这两堆总数的一半。得算式（20+1）根×20_21根×20-210根。",
-      "pdf_pages": null
+      "text": "其实道理也很简单。假如你在这一堆钢管旁边，再并排地放上同样的一堆，只是上下倒置，那么每一层的根数恰巧是底层同顶层根数的和。譬如底层是20根，第一层是1根，这两层相加是21根；倒数第二层是19根，第二层是2根，这两层相加也是21根；这样，所有各层的总数都是21根，层数仍旧是20层。21×20所得的420，就是这两堆的总数。而原来一堆钢管的根数就是这两堆总数的一半。得算式",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "id": "fig-two-triangular-pipe-stacks",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        277
+      ],
+      "asset": "assets/restored/数学_1/102-two-triangular-pipe-stacks.png",
+      "asset_sha256": "70f1360aa402bbbec8928df8c4d1ea61e093f50dabbed354ea20802ce94cfe00"
+    },
+    {
+      "id": "eq-pipe-stack-check",
+      "kind": "equation",
+      "text": "（20＋1）根×20/2＝21根×20/2＝210根。",
+      "pdf_pages": [
+        277
+      ]
     },
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "一般计算公式是总数=（底层根数+顶层根数）✕层数。",
-      "pdf_pages": null
+      "text": "一般的计算公式是：",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "id": "eq-stack-general",
+      "kind": "equation",
+      "text": "总数＝[（底层根数＋顶层根数）×层数]/2。",
+      "pdf_pages": [
+        277
+      ]
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "如果这堆材料的第一层不是一根，而是几根，又该怎样计算呢？譬如：第一层是7根，底层是20根每层仍是挨次减少1根总数是多少根？",
-      "pdf_pages": null
+      "text": "如果这堆材料的第一层不是一根，而是几根，又该怎样计算呢？譬如：第一层是7根，底层是20根，每层仍是挨次减少1根，总数是多少根？",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "id": "fig-two-truncated-pipe-stacks",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        277
+      ],
+      "asset": "assets/restored/数学_1/102-two-truncated-pipe-stacks.png",
+      "asset_sha256": "f3b746698f532bd4af082237da1bf3333a5bc8f58cf51c3ee216ac0c67b6fb5b"
     },
     {
       "id": "p008",
       "kind": "paragraph",
-      "text": "我们仍然可以用前面的公式来计算（底层根数＋顶层根数）×层数铅笔厂里装运铅笔，往往把运载车上的盛器做成倒置的等边三角形，这样，就很容易地计算出铅笔的枝数。",
-      "pdf_pages": null
+      "text": "我们仍然可以用前面的公式来计算：",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "id": "eq-truncated-stack",
+      "kind": "equation",
+      "text": "[（底层根数＋顶层根数）×层数]/2\n＝（20＋7）根×14/2\n＝27根×14/2\n＝189根。",
+      "pdf_pages": [
+        277,
+        278
+      ]
+    },
+    {
+      "id": "p008-pencils",
+      "kind": "paragraph",
+      "text": "铅笔厂里装运铅笔，往往把运载车上的盛器做成倒置的等边三角形，这样，就很容易地计算出铅笔的枝数。",
+      "pdf_pages": [
+        278
+      ]
     }
   ],
   "source": {
@@ -90,8 +193,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B188-数学_1-102-7f1fcbbc6d"
+    ]
   },
   "publication": {
     "cids": [

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B176-数学_1-052-56b98f67e9",
+  "kind": "article_transcription",
+  "article_id": "数学_1:052",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "56b98f67e9775060a81d287dfd76356517a4a1d56c712f9ecd83659c636c21f8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:55.470398+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 129. Independent title begins below preceding signature, and opening paragraph continues at the folio break. Printed 130. Full discussion and four-line historical mnemonic, then the calculation explanation crosses the next folio. Printed 131. Complete bean-counting illustration, display equation, concluding prose and 谈祥柏; next title is independent.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "什么叫做“韩信点兵？",
+      "after": "什么叫做“韩信点兵”？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "朱思良",
+      "after": "谈祥柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "韩信点兵也是一个很有趣的猜数游戏，如果你随便拿一把蚕豆（数目约在100粒左右），先3粒3粒地数，直到不满3粒时，把余数记下来；第二次再5粒5粒地数，最后把余数记下来；第三次是7粒一数，把余数也记下来。然后根据每次的余数，就可以知道你原来拿了多少蚕豆。不信的话，你还可以实地试验一下。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "例如：假若3个一数余1粒，5个一数余2粒，7个一数余2粒，那么，原有蚕豆多少？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "这类题目看起来是很难计算，可是我国古时却流传着一种算法，它的名称也很多，宋朝周密叫它“鬼谷算”，又名“隔墙算”；杨辉叫它“剪管术”；而比较通行的名称是“韩信点兵”。最初记述这类算法的是一本名叫《孙子算经》的书，后来在宋朝经过数学家秦九韶的推广，又发现了一种算法，叫做“大衍求一术”。这在数学史上是极有名的问题，外国人一般把它称为“中国剩余定理”。至于它的算法，在《孙子算经》上就已经有了说明，而且后来还流传着这么一首歌三人同行七十稀五树梅花廿一枝七子团圆正半月除百零五便得知。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "这就是韩信点兵的计算方法，它的意思是说：凡是用3个一数剩下的余数，将它用70去乘（因为70是5与7的倍数，而又是以3去除余1的），5个一数剩下的余数，将它用21去乘（因为21是3与7的倍数，又是以5去除余1的）7个一数剩下余数，将它用15去乘（因为15是3与5的倍数，又是以7去除余1），将这些数加起来，若超过105就减掉105；如果剩下来数目还是比105大，就再减去105直到得数比105小为止，这样，所得数就是原来的数了。根据这个道理，你可以很容易地把前面一个题目列成算式因此，你可以知道，原来这一堆豆有37粒。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "1900年，德国大数学家大卫•希尔伯特归纳了当时世界上尚未解决的最困难23个难题。后来，其中第十问题在七十年代被解决了，这是近代数学一项重大成就。据证明的人说，在解决问题的过程中，他是受到了“中国剩余定理”的启发。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "韩信点兵也是一个很有趣的猜数游戏，如果你随便拿一把蚕豆（数目约在100粒左右），先3粒3粒地数，直到不满3粒时，把余数记下来；第二次再5粒5粒地数，最后把余数记下来；第三次是7粒一数，把余数也记下来。然后根据每次的余数，就可以知道你原来拿了多少蚕豆。不信的话，你还可以实地试验一下。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "例如：假若3个一数余1粒，5个一数余2粒，7个一数余2粒，那么，原有蚕豆多少？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "这类题目看起来是很难计算的，可是我国古时却流传着一种算法，它的名称也很多，宋朝周密叫它“鬼谷算”，又名“隔墙算”；杨辉叫它“剪管术”；而比较通行的名称是“韩信点兵”。最初记述这类算法的是一本名叫《孙子算经》的书，后来在宋朝经过数学家秦九韶的推广，又发现了一种算法，叫做“大衍求一术”。这在数学史上是极有名的问题，外国人一般把它称为“中国剩余定理”。至于它的算法，在《孙子算经》上就已经有了说明，而且后来还流传着这么一首歌诀：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "三人同行七十稀，\n五树梅花廿一枝，\n七子团圆正半月，\n除百零五便得知。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "这就是韩信点兵的计算方法，它的意思是说：凡是用3个一数剩下的余数，将它用70去乘（因为70是5与7的倍数，而又是以3去除余1的），5个一数剩下的余数，将它用21去乘（因为21是3与7的倍数，又是以5去除余1的），7个一数剩下的余数，将它用15去乘（因为15是3与5的倍数，又是以7去除余1的），将这些数加起来，若超过105，就减掉105；如果剩下来的数目还是比105大，就再减去105，直到得数比105小为止，这样，所得的数就是原来的数了。根据这个道理，你可以很容易地把前面一个题目列成算式：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "1×70＋2×21＋2×15−105\n＝142−105\n＝37。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "因此，你可以知道，原来这一堆豆有37粒。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "1900年，德国大数学家大卫·希尔伯特归纳了当时世界上尚未解决的最困难的23个难题。后来，其中的第十问题在七十年代被解决了，这是近代数学的一项重大成就。据证明的人说，在解决问题的过程中，他是受到了“中国剩余定理”的启发的。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "fig-counting-beans",
+      "before": "",
+      "after": "assets/restored/数学_1/052-counting-beans.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Full PDF page 143, printed 129, including the part of article 052 and its figures."
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Full PDF page 144, printed 130, including the part of article 052 and its figures."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Full PDF page 145, printed 131, including the part of article 052 and its figures."
+    }
+  ],
+  "images": []
+}

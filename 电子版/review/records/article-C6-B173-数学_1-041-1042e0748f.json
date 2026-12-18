@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B173-数学_1-041-1042e0748f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:041",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "1042e0748fda13d5f1863e587480ffb6144d9d3323e855b3dee64ec6b92ec2bf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:50.145526+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    117,
+    118,
+    119
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "谈祥柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p003",
+      "before": "这个公式是这里，“是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［*-表示为“-上的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
+      "after": "这个公式是：这里，x是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［（x−1）/4］表示为（x−1）/4的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p006",
+      "before": "按上面的公式，可得余数是5。所以，1921年7月1日是星期五。",
+      "after": "按上面的公式，可得：",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p007",
+      "before": "例2:1949年10月1日是伟大的中华人民共和国成立的日子，这一天是星期几？",
+      "after": "例2：1949年10月1日是伟大的中华人民共和国成立的日子，这一天是星期几？",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p008",
+      "before": "按上面公式计算，可以知道余数是6。所以，1949年10月1日是星期六。",
+      "after": "按上面公式计算，可以知道：",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p010",
+      "before": "按上面公式可得没有余数。所以，1984年元旦是星期日。",
+      "after": "按上面公式可得：",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p003",
+      "before": "这个公式是：这里，x是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［（x−1）/4］表示为（x−1）/4的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
+      "after": "这个公式是：\n\n这里，x是公元的年数，C是从这一年的元旦算到这天为止（连这一天也在内）的日数，越往后的月份日数也就越大。［（x−1）/4］表示为（x−1）/4的整数部分，也就是说，三个分数式只取商数的整数部分，余数略去不计，再把其他几项依次加减，就可得到S。",
+      "why": "Restored original paragraph boundary."
+    },
+    {
+      "target": "eq-calendar-weekday",
+      "before": "",
+      "after": "S＝x−1＋［（x−1）/4］−［（x−1）/100］＋［（x−1）/400］＋C。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-1921",
+      "before": "",
+      "after": "S＝1921−1＋［（1921−1）/4］−［（1921−1）/100］\n　＋［（1921−1）/400］＋（31＋28＋31＋30＋31＋30＋1）\n　＝1920＋480−19＋4＋182\n　＝2567。\n2567÷7＝366……5。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "p006-result",
+      "before": "",
+      "after": "余数是5。所以，1921年7月1日是星期五。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-1949",
+      "before": "",
+      "after": "S＝1949−1＋［（1949−1）/4］−［（1949−1）/100］\n　＋［（1949−1）/400］＋（31＋28＋31＋30＋31＋30＋31\n　　＋31＋30＋1）\n　＝1948＋487−19＋4＋274\n　＝2694。\n2694÷7＝384……6。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "p008-result",
+      "before": "",
+      "after": "余数是6。所以，1949年10月1日是星期六。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "eq-1984",
+      "before": "",
+      "after": "S＝1984−1＋［（1984−1）/4］−［（1984−1）/100］\n　＋［（1984−1）/400］＋1\n　＝1983＋495−19＋4＋1\n　＝2464。\n2464÷7＝352。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "p010-result",
+      "before": "",
+      "after": "没有余数。所以，1984年元旦是星期日。",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "fig-july-1921-calendar-leaf",
+      "before": "",
+      "after": "assets/restored/数学_1/041-july-1921-calendar-leaf.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-october-1949-calendar-leaf",
+      "before": "",
+      "after": "assets/restored/数学_1/041-october-1949-calendar-leaf.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "Full PDF page 117, printed 103, including the part of article 041 and its figures."
+    },
+    {
+      "pdf_page": 118,
+      "view": "full_page",
+      "note": "Full PDF page 118, printed 104, including the part of article 041 and its figures."
+    },
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Full PDF page 119, printed 105, including the part of article 041 and its figures."
+    }
+  ],
+  "images": []
+}

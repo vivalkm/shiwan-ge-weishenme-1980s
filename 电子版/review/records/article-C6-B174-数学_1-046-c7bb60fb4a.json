@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B174-数学_1-046-c7bb60fb4a",
+  "kind": "article_transcription",
+  "article_id": "数学_1:046",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c7bb60fb4a570731ac46d26f379185ee00ed691609c8fcf136f8e2f0535d9b12",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:10.729406+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    131,
+    132,
+    133
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "姚人杰",
+      "after": "谈祥柏",
+      "why": "Verified printed heading and byline."
+    },
+    {
+      "target": "p001",
+      "before": "有个表演者取出了一些简单的道具：24根火柴和三样小东西，例如铅笔、橡皮与钥匙。请出三个观众：甲、乙、丙。表演者给了甲1根火柴，乙2根火柴，丙3根火柴。这时，桌面上还剩下18根火柴，表演者对这三个观众说：“把这三样小东西分别叫做A、B、C；谁拿A的，同时要从火柴堆中取走与他手中所有火柴数相同的火柴；谁拿B的，就要取走他手中所有火柴数的二倍；谁拿C的就要取走他手中所有火柴数的四倍。”说完，就走出室外去了。",
+      "after": "有个表演者取出了一些简单的道具：24根火柴和三样小东西，例如铅笔、橡皮与钥匙。请出三个观众：甲、乙、丙。表演者给了甲1根火柴，乙2根火柴，丙3根火柴。这时，桌面上还剩下18根火柴，表演者对这三个观众说：“把这三样小东西分别叫做A、B、C；谁拿A的，同时要从火柴堆中取走与他手中所有火柴数相同的火柴；谁拿B的，就要取走他手中所有火柴数的二倍；谁拿C的，就要取走他手中所有火柴数的四倍。”说完，就走出室外去了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "三个观众就各自拿去了一种小东西并按照表演者的规定在火柴堆中取走了火柴。表演者一回来，向桌上剩下的火柴略微瞥了一眼，就马上作出了正确的判断：谁拿了什么东西。真是分毫不差。",
+      "after": "三个观众就各自拿去了一种小东西，并按照表演者的规定在火柴堆中取走了火柴。表演者一回来，向桌上剩下的火柴略微瞥了一眼，就马上作出了正确的判断：谁拿了什么东西。真是分毫不差。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p006",
+      "before": "甲、乙、丙三人拿三样东西，一共只有六种拿法，而每种拿法与剩下来火柴数具有严格的一一对应关系剩下一根火柴时，甲、乙、丙依次拿是A、B、C；剩下二根火柴时，甲、乙、丙依次拿的是B、A、C；剩下三根火柴时，甲、乙、丙依次拿的是A.C、B；剩下五根火柴时，甲、乙、丙依次拿的是B.C.A；剩下六根火柴时，甲、乙、丙依次拿是.C、A.B；剩下七根火柴时，甲、乙、丙依次拿是C、B、A。容易证明，剩下的火柴不可能是四根。因此，如果出现这种情况，就一定是谁拿错了。",
+      "after": "甲、乙、丙三人拿三样东西，一共只有六种拿法，而每种拿法与剩下来的火柴数具有严格的一一对应关系：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p007",
+      "before": "如果把拿火柴这个动作看作是一种函数规律的话，那么，剩下的火柴数就是各个人拿法的一个单值函数。这是解释函数和一一对应的一个很生动的例子。（谈祥柏）",
+      "after": "剩下一根火柴时，甲、乙、丙依次拿的是A、B、C；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "剩下二根火柴时，甲、乙、丙依次拿的是B、A、C；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "剩下三根火柴时，甲、乙、丙依次拿的是A、C、B；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "剩下五根火柴时，甲、乙、丙依次拿的是B、C、A；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "剩下六根火柴时，甲、乙、丙依次拿的是C、A、B；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "剩下七根火柴时，甲、乙、丙依次拿的是C、B、A。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "容易证明，剩下的火柴不可能是四根。因此，如果出现这种情况，就一定是谁拿错了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "如果把拿火柴这个动作看作是一种函数规律的话，那么，剩下的火柴数就是各个人拿法的一个单值函数。这是解释函数和一一对应的一个很生动的例子。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "fig-performers-and-matches",
+      "before": "",
+      "after": "assets/restored/数学_1/046-performers-and-matches.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-three-objects",
+      "before": "",
+      "after": "assets/restored/数学_1/046-three-objects.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Full PDF page 131, printed 117, including the part of article 046 and its figures."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Full PDF page 132, printed 118, including the part of article 046 and its figures."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Full PDF page 133, printed 119, including the part of article 046 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-123-428a0165fe",
+  "kind": "article_transcription",
+  "article_id": "数学_1:123",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "428a0165fe8401675664c7d1ac192c168376a2cbc81a9ba836f3bdc2f7fb03cf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:23.680992+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 89; observed fragments: 数学_1:new:number-guessing. Printed 90; observed fragments: 数学_1:new:number-guessing, 数学_1:038.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "87",
+      "after": "89",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "如果你任意写下一个三位数（二位数或一位数也可以），再把这个数乘以91，乘好后，将乘积的末三位告诉我，我只要想一想，就能将你所写的三位数说出来。你知道这是什么道理吗？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "譬如你写的三位数是235，将235乘以91，得21385。你告诉我末三位是385。我只要想一想，就知道你最初所写的三位数是235。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "这是用什么方法猜中的呢？这很简单，只须把你说出的385乘以11就知道了。而乘以11，又只要做一个加法就行了，比如：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-385",
+      "before": "",
+      "after": "  3850\n+  385\n──────\n  4235",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p007a",
+      "before": "",
+      "after": "我们从最后的答数4235中，马上可以看出末三位就是你原来所写的235。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "我们可以再作一个试验，比如你写出47，然后写成47×91=4277，你将277说出来，那么，按照上面所说的办法，做一个加法：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-277",
+      "before": "",
+      "after": "  2770\n+  277\n──────\n  3047",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p008a",
+      "before": "",
+      "after": "结果，末三位是047。由于百位上的数字是0，当然你写的是一个两位数47。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "为什么这样一来，就能猜中呢？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "因为91×11的积是1001，将1001乘任意一个三位数，乘积的末三位仍是原来的三位数。事实上是双方合作，你用91来乘，我用11来乘，也就是大家一共乘以1001，当然就能得出原来的数了。又因乘积中第四位以上的数字不影响原来的三位数，所以可以略去。同时，也增加了神秘性。但一说明它的道理，就没有什么神秘了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "fig-number-guessing-cartoon",
+      "before": "",
+      "after": "assets/restored/数学_1/123-number-guessing-cartoon.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Full PDF page 103, printed 89, including the part of article 123 and its figures."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full PDF page 104, printed 90, including the part of article 123 and its figures."
+    }
+  ],
+  "images": []
+}

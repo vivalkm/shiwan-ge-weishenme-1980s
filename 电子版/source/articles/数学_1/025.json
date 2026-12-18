@@ -3,63 +3,175 @@
   "id": "数学_1:025",
   "volume_id": "数学_1",
   "legacy_n": 25,
-  "title": "为什么四个连续数相乘再加！，就是一个完全平方数？",
+  "title": "为什么四个连续数相乘再加1，就是一个完全平方数？",
   "author": "朱思良",
   "blocks": [
     {
-      "id": "p001",
       "kind": "paragraph",
       "text": "随便你挑选哪四个连续的自然数，把它们乘起来，然后再加1，不问其结果是什么，但是可以断定，那个数一定是个完全平方数。",
-      "pdf_pages": null
+      "pdf_pages": [
+        72
+      ],
+      "id": "p001"
     },
     {
-      "id": "p002",
       "kind": "paragraph",
-      "text": "可不是吗？你瞧越往后，计算越麻烦了，但是不管怎样，我们可以断定算出来的结果一定也是个完全平方数。",
-      "pdf_pages": null
+      "text": "可不是吗？你瞧：",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p002"
     },
     {
-      "id": "p003",
+      "kind": "equation",
+      "format": "plain",
+      "text": "1·2·3·4+1=25（=5²），\n2·3·4·5+1=121（=11²），\n3·4·5·6+1=361（=19²），\n4·5·6·7+1=841（=29²），\n…………",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p003"
+    },
+    {
+      "kind": "paragraph",
+      "text": "越往后，计算越麻烦了，但是不管怎样，我们可以断定算出来的结果一定也是个完全平方数。",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p004"
+    },
+    {
       "kind": "paragraph",
       "text": "为什么会有这样的结果呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        72
+      ],
+      "id": "p005"
     },
     {
-      "id": "p004",
       "kind": "paragraph",
-      "text": "四个相邻自然数中，设最小的一个是a，那么，我们就来研究下面的数究竟是不是一个完全平方数我们知道好了，a是一个自然数，（a2+3a+1）”不就是个自然数的完全平方么？",
-      "pdf_pages": null
+      "text": "四个相邻自然数中，设最小的一个是a，那么，我们就来研究下面的数究竟是不是一个完全平方数：",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p006"
     },
     {
-      "id": "p005",
+      "kind": "equation",
+      "format": "plain",
+      "text": "a(a+1)(a+2)(a+3)+1。",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p007"
+    },
+    {
+      "kind": "paragraph",
+      "text": "我们知道",
+      "pdf_pages": [
+        72
+      ],
+      "id": "p008"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "a(a+1)(a+2)(a+3)+1\n=a(a+3)(a+1)(a+2)+1\n=(a²+3a)(a²+3a+2)+1\n=(a²+3a)²+2(a²+3a)+1\n=(a²+3a+1)²。",
+      "pdf_pages": [
+        72,
+        73
+      ],
+      "id": "p009"
+    },
+    {
+      "kind": "paragraph",
+      "text": "好了，a是一个自然数，(a²+3a+1)²不就是个自然数的完全平方么？",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p010"
+    },
+    {
+      "id": "fig-square-blackboard",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        73
+      ],
+      "asset": "assets/restored/数学_1/025-square-blackboard.png",
+      "asset_sha256": "283a8ba51e0fa84291629f5ca976446878918a0b96fb31e8596b9a474f1e0570"
+    },
+    {
       "kind": "paragraph",
       "text": "通过上面的演算，不仅知道a（a+1）（a+2）（a+3）+1是个平方数，而且也可以很快地算出它到底是什么数的平方来。",
-      "pdf_pages": null
+      "pdf_pages": [
+        73
+      ],
+      "id": "p011"
     },
     {
-      "id": "p006",
       "kind": "paragraph",
-      "text": "比方这里，最小的一个数a=10，于是你也可以算算：15•16•17•18+1=？",
-      "pdf_pages": null
+      "text": "比方：",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p012"
     },
     {
-      "id": "p007",
+      "kind": "equation",
+      "format": "plain",
+      "text": "10·11·12·13+1=？",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p013"
+    },
+    {
+      "kind": "paragraph",
+      "text": "这里，最小的一个数a=10，于是",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p014"
+    },
+    {
+      "kind": "equation",
+      "format": "plain",
+      "text": "a²+3a+1=131，\n∴ 10·11·12·13+1=131²。",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p015"
+    },
+    {
+      "kind": "paragraph",
+      "text": "你也可以算算：15·16·17·18+1=？",
+      "pdf_pages": [
+        73
+      ],
+      "id": "p016"
+    },
+    {
       "kind": "paragraph",
       "text": "根据同样的道理，我们也可以知道四个连续偶数（或奇数）相乘，再加16，也是一个完全平方数。",
-      "pdf_pages": null
+      "pdf_pages": [
+        73
+      ],
+      "id": "p017"
     },
     {
-      "id": "p008",
       "kind": "paragraph",
       "text": "你试试看。",
-      "pdf_pages": null
+      "pdf_pages": [
+        73
+      ],
+      "id": "p018"
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》数学_1.pdf",
     "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
     "printed_start": 58,
-    "printed_last": 60,
+    "printed_last": 59,
     "legacy_end_exclusive": 60,
     "pdf_offset": 14,
     "mapping_status": "unverified"
@@ -90,8 +202,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B168-数学_1-025-7357391ecd"
+    ]
   },
   "publication": {
     "cids": [

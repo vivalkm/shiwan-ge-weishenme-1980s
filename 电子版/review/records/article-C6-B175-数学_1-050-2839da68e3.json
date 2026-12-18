@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B175-数学_1-050-2839da68e3",
+  "kind": "article_transcription",
+  "article_id": "数学_1:050",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "2839da68e3bb2faf7fba9464def3c70f4a13b696c85fa1a3a7b40886c3e884dc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:36.286276+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "邱调梅",
+      "after": "路明",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "table001",
+      "before": "",
+      "after": "比赛场次／马的等级　│　下马　│　中马　│　上马　│　得分　│　比分\n第一场　│　田　│　　│　王　│　王　│　\n第二场　│　　│　王　│　田　│　田　│　2∶1\n第三场　│　王　│　田　│　　│　田　│　",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "上马下马中马第三场这样，除了在下马对上马的第一场比赛中田忌输了以外，其余两场比赛都胜利了。结果是2:1。",
+      "after": "这样，除了在下马对上马的第一场比赛中田忌输了以外，其余两场比赛都胜利了。结果是2∶1。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "田忌的朋友出这个好主意，在今天看来也是一个数学问题。这里问题的关键是田忌在第二次赛马时，采取了好的对策。其实在现实生活中，如各种体育竞赛或两军交战等过程中，都要制订好的对策以求战胜对方，而且某些对策的制订还必须通过数学运算。研究这类问题的新兴数学，称为“对策论”。",
+      "after": "田忌的朋友出的这个好主意，在今天看来也是一个数学问题。这里问题的关键是田忌在第二次赛马时，采取了好的对策。其实在现实生活中，如各种体育的竞赛或两军交战等过程中，都要制订好的对策以求战胜对方，而且某些对策的制订还必须通过数学运算。研究这类问题的新兴数学，称为“对策论”。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "fig-horse-matchup",
+      "before": "",
+      "after": "assets/restored/数学_1/050-horse-matchup.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Full PDF page 140, printed 126, including the part of article 050 and its figures."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Full PDF page 141, printed 127, including the part of article 050 and its figures."
+    }
+  ],
+  "images": []
+}

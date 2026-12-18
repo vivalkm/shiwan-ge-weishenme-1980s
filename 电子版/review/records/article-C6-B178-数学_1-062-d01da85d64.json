@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B178-数学_1-062-d01da85d64",
+  "kind": "article_transcription",
+  "article_id": "数学_1:062",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "d01da85d64c7d8165630ca706693f0abf5259a3755b899d85d01acdbabad95a8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:35:44.772236+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. All numbered examples and diagrams were visually checked.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    170,
+    171,
+    172,
+    173,
+    174
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "读祥柏",
+      "after": "谈祥柏",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "传说，我国远在夏禹治水时（公元前二十三世纪），在洛水里浮出来一只大乌龟，背上有一个九种花纹的图，后来人们把这个图称为“洛书”，并且被有些人附会到了封建迷信方面上去。实际上用近代符号来表示，就是从1到9的九个连续自然数排成九格三行的图。我们不妨试验一下，把任一横行、任一纵列及两条对角线上的三个数加起来，就会发现它们都等于15。而且，图里的九个数又恰好是从1到9的九个连续自然数，既不重复，又没有遗漏。可见，这种排列方法确实是非常奥妙的。后来研究家们又进一步发现，具有这种奇妙性质的图形不仅限于洛书。于是把从1到m2的连续自然数所排成的方阵而具有类似性质的，统称为“纵横图”，西方称为“幻方”。所以洛书就是一种3阶纵横图，也是最简单的一种纵横图，没有再比它阶数更小的纵横图了。",
+      "after": "传说，我国远在夏禹治水时（公元前二十三世纪），在洛水里浮出来一只大乌龟，背上有一个九种花纹的图，后来人们把这个图称为“洛书”，并且被有些人附会到了封建迷信方面上去。实际上用近代符号来表示，就是从1到9的九个连续自然数排成九格三行的图。我们不妨试验一下，把任一横行、任一纵列及两条对角线上的三个数加起来，就会发现它们都等于15。而且，图里的九个数又恰好是从1到9的九个连续自然数，既不重复，又没有遗漏。可见，这种排列方法确实是非常奥妙的。后来研究家们又进一步发现，具有这种奇妙性质的图形不仅限于洛书。于是把从1到n²的连续自然数所排成的方阵而具有类似性质的，统称为“纵横图”，西方称为“幻方”。所以洛书就是一种3阶纵横图，也是最简单的一种纵横图，没有再比它阶数更小的纵横图了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p005",
+      "before": "如果比赛时采用循环赛，一个队的每名棋手与另一个队的三名棋手都要进行一番较量。那么，按照这种比赛规则，两个队比赛时，就得赛九场才能定出胜负。现在看一看甲队与乙队的比赛情况，从图上可知，甲队可胜四场，乙队可胜五场，乙队的实力强于甲队。根据同样的道理，可知丙队比乙队强。按照数学中的不等量公理，既然乙>甲、丙＞乙，当然丙＞甲，这好象是毫无疑问的了。可是，如果按照形式逻辑来推理，有时往往导致错误的结论。现在，我们参照前面的“洛书”来分析一下，就不难看到：在丙队与甲队比赛时，丙队只能胜四场，而甲队则能胜五场，所以甲队要比丙队强。综合起来看，竟是乙比甲强，丙比乙强，而甲比丙强，好象推磨一样，不等量公理竟然不适用了。",
+      "after": "如果比赛时采用循环赛，一个队的每名棋手与另一个队的三名棋手都要进行一番较量。那么，按照这种比赛规则，两个队比赛时，就得赛九场才能定出胜负。现在看一看甲队与乙队的比赛情况，从图上可知，甲队可胜四场，乙队可胜五场，乙队的实力强于甲队。根据同样的道理，可知丙队比乙队强。按照数学中的不等量公理，既然乙＞甲、丙＞乙，当然丙＞甲，这好象是毫无疑问的了。可是，如果按照形式逻辑来推理，有时往往导致错误的结论。现在，我们参照前面的“洛书”来分析一下，就不难看到：在丙队与甲队比赛时，丙队只能胜四场，而甲队则能胜五场，所以甲队要比丙队强。综合起来看，竟是乙比甲强，丙比乙强，而甲比丙强，好象推磨一样，不等量公理竟然不适用了。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "p006",
+      "before": "最早见于记载的四阶纵横图，是在印度卡俱拉霍地方发现的一个十一世纪的碑文上。它是一个极不平凡的四阶纵横图，有着十分玄妙的性质。除了具有纵横图的通性外，在“折断了的对角线”上所有四个数字（即图中相同符号的四个数）之和也全部等于四阶纵横图常数34。而在通常的纵横图中，仅仅只有两条主对角线（即四方形的两对角）上各个数字之和才能等于纵横图常数［n阶纵横图常数是当x（ポ+1）］。由此可见，只有在这种奇异的纵横图中，对角线的地位才真正和行、列的地位完全平等，因此，它被称为“泛对角线纵横图”。",
+      "after": "最早见于记载的四阶纵横图，是在印度卡俱拉霍地方发现的一个十一世纪的碑文上。它是一个极不平凡的四阶纵横图，有着十分玄妙的性质。除了具有纵横图的通性外，在“折断了的对角线”上所有四个数字（即图中相同符号的四个数）之和也全部等于四阶纵横图常数34。而在通常的纵横图中，仅仅只有两条主对角线（即四方形的两对角）上各个数字之和才能等于纵横图常数［n阶纵横图常数是n/2×（n²＋1）］。由此可见，只有在这种奇异的纵横图中，对角线的地位才真正和行、列的地位完全平等，因此，它被称为“泛对角线纵横图”。",
+      "why": "Restored printed wording or notation."
+    },
+    {
+      "target": "table-luo-shu",
+      "before": "",
+      "after": "4\t9\t2\n3\t5\t7\n8\t1\t6",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "table-fourth-order-magic-square",
+      "before": "",
+      "after": "7\t12\t1\t14\n2\t13\t8\t11\n16\t3\t10\t5\n9\t6\t15\t4",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "table-counter-diagonals-symbols",
+      "before": "",
+      "after": "■\t★\t▲\t●\n●\t▲\t★\t■\n▲\t●\t■\t★\n★\t■\t●\t▲",
+      "why": "Restored original equation or prose missing from OCR."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p156_0.jpg, assets/illus/数学_1/p157_0.jpg, assets/illus/数学_1/p159_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-luo-shu-tortoise",
+      "before": "",
+      "after": "assets/restored/数学_1/062-luo-shu-tortoise.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Full PDF page 170, printed 156, including the part of article 062 and its figures."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Full PDF page 171, printed 157, including the part of article 062 and its figures."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Full PDF page 172, printed 158, including the part of article 062 and its figures."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Full PDF page 173, printed 159, including the part of article 062 and its figures."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Full PDF page 174, printed 160, including the part of article 062 and its figures."
+    }
+  ],
+  "images": []
+}

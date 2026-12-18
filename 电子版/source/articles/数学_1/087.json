@@ -4,25 +4,94 @@
   "volume_id": "数学_1",
   "legacy_n": 87,
   "title": "怎样计算黄浦江的宽度？",
-  "author": "梅荣照",
+  "author": "张永祺",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "黄浦江是上海水路运输的重要河道，也是上海人民的饮水水源。为了保护人民的健康，使污水能穿过黄浦江输送到郊区农村中去，就要在江底敷设一条过江管，这就要计算黄浦江有多宽。如何比较精确地测量算出黄浦江的宽度呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        245,
+        246
+      ],
+      "text": "黄浦江是上海水路运输的重要河道，也是上海人民的饮水水源。为了保护人民的健康，使污水能穿过黄浦江输送到郊区农村中去，就要在江底敷设一条过江管，这就要计算黄浦江有多宽。如何比较精确地测量算出黄浦江的宽度呢？"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "假设要计算从A点到B点的距离，怎么算呢？",
-      "pdf_pages": null
+      "pdf_pages": [
+        246
+      ],
+      "text": "假设要计算从A点到B点的距离，怎么算呢？"
+    },
+    {
+      "id": "fig-huangpu-triangulation",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        246
+      ],
+      "asset": "assets/restored/数学_1/087-huangpu-triangulation.png",
+      "asset_sha256": "8b74435d641230ab76d65080495b645f191087c4bdd76cafae327cbdda2a6d36"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "测量计算同志在B岸可以再选一点C，使A、B、C三点组成一个三角形，设BC两点都在浦东岸边，那么，BC长度就可以直接测量出来，如测量得BC=521.12米LA和LC也可以用精密的经纬仪比较精确的测出来，如测得在三角形ABC中，LA、LC、BC都测量出来，利用正弦定理就能计算出AB的长度。日正弦定理所以这样，测量计算所得到的黄浦江的宽度是比较精确的其误差一般在3厘米之内。",
-      "pdf_pages": null
+      "pdf_pages": [
+        246
+      ],
+      "text": "测量计算的同志在B岸可以再选一点C，使A、B、C三点组成一个三角形，设B、C两点都在浦东岸边，那么，BC的长度就可以直接测量出来，如测量得BC=521.12米，∠A和∠C也可以用精密的经纬仪比较精确的测出来，如测得"
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "pdf_pages": [
+        246
+      ],
+      "text": "∠A=45°16′42″，　　∠C=46°43′12″",
+      "format": "plain"
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "pdf_pages": [
+        246
+      ],
+      "text": "在三角形ABC中，∠A、∠C、BC都测量出来，利用正弦定理就能计算出AB的长度。"
+    },
+    {
+      "id": "eq002",
+      "kind": "equation",
+      "pdf_pages": [
+        246
+      ],
+      "text": "由正弦定理　sin ∠C/AB = sin ∠A/BC",
+      "format": "plain"
+    },
+    {
+      "id": "p005",
+      "kind": "paragraph",
+      "pdf_pages": [
+        246
+      ],
+      "text": "所以"
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "pdf_pages": [
+        246,
+        247
+      ],
+      "text": "AB = (sin ∠C/sin ∠A) × BC\n= (sin 46°43′12″/sin 45°16′42″) × 521.12\n≈ (0.72801211/0.71053343) × 521.12\n≈ 1.0246 × 521.12\n≈ 533.94（米）",
+      "format": "plain"
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "pdf_pages": [
+        247
+      ],
+      "text": "这样，测量计算所得到的黄浦江的宽度是比较精确的，其误差一般在3厘米之内。"
     }
   ],
   "source": {
@@ -60,8 +129,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B185-数学_1-087-94a10ff4d4"
+    ]
   },
   "publication": {
     "cids": [

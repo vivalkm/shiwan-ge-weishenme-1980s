@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B174-数学_1-044-7babe70981",
+  "kind": "article_transcription",
+  "article_id": "数学_1:044",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "7babe70981439726c7183d03983518e355b3d6392943fea844697eb9c2fff4f6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:34:06.696855+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    127,
+    128,
+    129
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "116",
+      "after": "115",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "有这样一个问题有一个装满8斤油的油坛，另外还有两个瓶，一个装满刚好是5斤，一个装满是3斤。我们要用这两个瓶作为量器把油坛里的8斤油平分为两个4斤，应该怎样分法？",
+      "after": "有这样一个问题：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p002",
+      "before": "在这里，你不妨先自己设计一下怎样分法，然后再看下面的方法跟你所想的是不是一致。",
+      "after": "有一个装满8斤油的油坛，另外还有两个瓶，一个装满刚好是5斤，一个装满是3斤。我们要用这两个瓶作为量器把油坛里的8斤油平分为两个4斤，应该怎样分法？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p003",
+      "before": "下面是一种分法的步骤1．先从油坛里倒5斤油装满大瓶；",
+      "after": "在这里，你不妨先自己设计一下怎样分法，然后再看下面的方法跟你所想的是不是一致。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p004",
+      "before": "2.再把大瓶里的油倒3斤装满小瓶，这时大瓶里还剩2斤。3.把小瓶里的3斤油倒回油坛，这时油坛里共有6斤。4.然后把大瓶里剩下的2斤油倒入小瓶；",
+      "after": "下面是一种分法的步骤：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p005",
+      "before": "5.再一次从油坛里倒5斤油装满大瓶，油坛里就只剩下1斤了；",
+      "after": "1．先从油坛里倒5斤油装满大瓶；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p006",
+      "before": "6.这时，小瓶里已有2斤油，再从大瓶里倒入1斤就装满了小瓶，大瓶里就有了4斤油；",
+      "after": "2．再把大瓶里的油倒3斤装满小瓶，这时大瓶里还剩2斤；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p007",
+      "before": "7.最后把小瓶里的3斤油倒回油坛，油坛里也就有4斤油了。",
+      "after": "3．把小瓶里的3斤油倒回油坛，这时油坛里共有6斤油；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p008",
+      "before": "也许，你以为这样的分法是偶然凑巧的事吧！实际上这里包含着数学道理。",
+      "after": "4．然后把大瓶里剩下的2斤油倒入小瓶；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p009",
+      "before": "因为任意两个互素的数①，通过许多次的加法和减法以后，会得到一个结果1。",
+      "after": "5．再一次从油坛里倒5斤油装满大瓶，油坛里就只剩下1斤了；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p010",
+      "before": "譬如两个互素的数17与10，通过几次加减以后，能不能得到1呢？",
+      "after": "6．这时，小瓶里已有2斤油，再从大瓶里倒入1斤就装满了小瓶，大瓶里就有了4斤油；",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p011",
+      "before": "可以的在上面这个问题的分法的步骤里，第5步得到油坛里剩下1斤油，这是一个关键。这个“1”就是利用两个互素的数3与5通过许多次加法和减法以后得来得到了这个“”，下面的步骤就没有多大的困难根据同样的道理，下面的问题，你可试试看有一个装满10斤油的油坛，另外还有两个瓶一个装满刚刚是3斤，还有一个装满是7斤。现在用这两个瓶作为量器，把油坛里的10斤油平均分成两个5斤，应该怎样分法？",
+      "after": "7．最后把小瓶里的3斤油倒回油坛，油坛里也就有4斤油了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p012",
+      "before": "这些有趣的数学问题可以加深我们对数学的理解，如果我们学到代数时，一定会发现这些问题是和二元一次方程的整数解有密切关联。",
+      "after": "也许，你以为这样的分法是偶然凑巧的事吧！实际上，这里包含着数学道理。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "因为任意两个互素的数①，通过许多次的加法和减法以后，会得到一个结果1。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "譬如两个互素的数17与10，通过几次加减以后，能不能得到1呢？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "可以的：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "    17+17+17−10−10−10−10−10\n    =51−50\n    =1，\n即  3×17−5×10=1。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "在上面这个问题的分法的步骤里，第5步得到油坛里剩下1斤油，这是一个关键。这个“1”就是利用两个互素的数3与5通过许多次加法和减法以后得来的：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "    3+3−5=1。\n即  2×3−1×5=1。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "得到了这个“1”，下面的步骤就没有多大的困难了。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p020",
+      "before": "",
+      "after": "根据同样的道理，下面的问题，你可试试看：",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p021",
+      "before": "",
+      "after": "有一个装满10斤油的油坛，另外还有两个瓶，一个装满刚刚是3斤，还有一个装满是7斤。现在用这两个瓶作为量器，把油坛里的10斤油平均分成两个5斤，应该怎样分法？",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "p022",
+      "before": "",
+      "after": "这些有趣的数学问题可以加深我们对数学的理解，如果我们学到代数时，一定会发现这些问题是和二元一次方程的整数解有密切关联的。",
+      "why": "Restored original text or math."
+    },
+    {
+      "target": "footnote-01",
+      "before": "",
+      "after": "① 两个正整数，除了1以外没有其他公约数的，称为互素。",
+      "why": "Restored the original printed footnote."
+    },
+    {
+      "target": "fig-oil-vessels",
+      "before": "",
+      "after": "assets/restored/数学_1/044-oil-vessels.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-oil-puzzle",
+      "before": "",
+      "after": "assets/restored/数学_1/044-oil-puzzle.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Full PDF page 127, printed 113, including the part of article 044 and its figures."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Full PDF page 128, printed 114, including the part of article 044 and its figures."
+    },
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Full PDF page 129, printed 115, including the part of article 044 and its figures."
+    }
+  ],
+  "images": []
+}

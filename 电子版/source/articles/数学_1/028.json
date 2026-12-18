@@ -3,38 +3,150 @@
   "id": "数学_1:028",
   "volume_id": "数学_1",
   "legacy_n": 28,
-  "title": "怎样计算222？",
-  "author": "姚人杰",
+  "title": "怎样计算2^(2²)？",
+  "author": "赵宪初",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "怎样计算22？是把它作为（2）呢？还是把它作为2q2号）呢？不妨算算看。两种计算结果是相同的。是不是两种方法都可以呢？且慢作结论。再换一个类似题目试试。计算计算23°看。如果是这样算：（2°）3=8”=512如果是这样算两种方法的答案相差很大。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77
+      ],
+      "text": "怎样计算2^(2²)？"
+    },
+    {
+      "id": "p006",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "是把它作为(2²)²呢？还是把它作为2^(2²)呢？"
+    },
+    {
+      "id": "p007",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "不妨算算看。"
+    },
+    {
+      "id": "eq001",
+      "kind": "equation",
+      "pdf_pages": [
+        77
+      ],
+      "text": "(2²)²=4²=16，\n2^(2²)=2⁴=16。",
+      "format": "plain"
+    },
+    {
+      "id": "p008",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "两种计算结果是相同的。"
+    },
+    {
+      "id": "p009",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "是不是两种方法都可以呢？"
+    },
+    {
+      "id": "p010",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "且慢作结论。再换一个类似的题目试试。"
+    },
+    {
+      "id": "p011",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "计算计算2^(3³)看。"
+    },
+    {
+      "id": "eq002",
+      "kind": "equation",
+      "pdf_pages": [
+        77
+      ],
+      "text": "如果是这样算：(2³)³=8³=512",
+      "format": "plain"
+    },
+    {
+      "id": "p012",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "如果是这样算："
+    },
+    {
+      "id": "eq003",
+      "kind": "equation",
+      "pdf_pages": [
+        77
+      ],
+      "text": "2^(3³)=2²⁷=134217728",
+      "format": "plain"
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "pdf_pages": [
+        77
+      ],
+      "text": "两种方法的答案相差很大。"
+    },
+    {
+      "id": "fig-exponents-board",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        77
+      ],
+      "asset": "assets/restored/数学_1/028-exponents-board.png",
+      "asset_sha256": "82114b0240b02c6e4b1e5296cf4619da3fa3139af5dcdb4c2a29ace536f00ba1"
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "哪一种对呢？是后面一种做法对。",
-      "pdf_pages": null
+      "pdf_pages": [
+        77,
+        78
+      ],
+      "text": "哪一种对呢？是后面一种做法对。"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "因此，把2“作为4=16的计算方法是错误的，虽然答数16是不错的。",
-      "pdf_pages": null
+      "pdf_pages": [
+        78
+      ],
+      "text": "因此，把2^(2²)作为4²=16的计算方法是错误的，虽然答数16是不错的。"
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "我们可以知道，凡是指数里面是一个又有指数的幂时应该先进行指数里面的运算，也不必另加括号。也就是说遇到这种情况，计算时由上而下，先算出上面的指数。",
-      "pdf_pages": null
+      "pdf_pages": [
+        78
+      ],
+      "text": "我们可以知道，凡是指数里面是一个又有指数的幂时，应该先进行指数里面的运算，也不必另加括号。也就是说，遇到这种情况，计算时由上而下，先算出上面的指数。"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "根据这一原则，算算82看。",
-      "pdf_pages": null
+      "pdf_pages": [
+        78
+      ],
+      "text": "根据这一原则，算算2^(2^(2²))看。"
     }
   ],
   "source": {

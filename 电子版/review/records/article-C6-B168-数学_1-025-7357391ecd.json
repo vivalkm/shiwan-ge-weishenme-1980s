@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B168-数学_1-025-7357391ecd",
+  "kind": "article_transcription",
+  "article_id": "数学_1:025",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "7357391ecdee3a96de2b59ce46cb7a3bf5712a8c9330f90466c5e433613387f3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:21.576769+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么四个连续数相乘再加！，就是一个完全平方数？",
+      "after": "为什么四个连续数相乘再加1，就是一个完全平方数？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "60",
+      "after": "59",
+      "why": "Verified the final printed folio."
+    },
+    {
+      "target": "p002",
+      "before": "可不是吗？你瞧越往后，计算越麻烦了，但是不管怎样，我们可以断定算出来的结果一定也是个完全平方数。",
+      "after": "可不是吗？你瞧：",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "为什么会有这样的结果呢？",
+      "after": "1·2·3·4+1=25（=5²），\n2·3·4·5+1=121（=11²），\n3·4·5·6+1=361（=19²），\n4·5·6·7+1=841（=29²），\n…………",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "四个相邻自然数中，设最小的一个是a，那么，我们就来研究下面的数究竟是不是一个完全平方数我们知道好了，a是一个自然数，（a2+3a+1）”不就是个自然数的完全平方么？",
+      "after": "越往后，计算越麻烦了，但是不管怎样，我们可以断定算出来的结果一定也是个完全平方数。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "通过上面的演算，不仅知道a（a+1）（a+2）（a+3）+1是个平方数，而且也可以很快地算出它到底是什么数的平方来。",
+      "after": "为什么会有这样的结果呢？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "比方这里，最小的一个数a=10，于是你也可以算算：15•16•17•18+1=？",
+      "after": "四个相邻自然数中，设最小的一个是a，那么，我们就来研究下面的数究竟是不是一个完全平方数：",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "根据同样的道理，我们也可以知道四个连续偶数（或奇数）相乘，再加16，也是一个完全平方数。",
+      "after": "a(a+1)(a+2)(a+3)+1。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "你试试看。",
+      "after": "我们知道",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "a(a+1)(a+2)(a+3)+1\n=a(a+3)(a+1)(a+2)+1\n=(a²+3a)(a²+3a+2)+1\n=(a²+3a)²+2(a²+3a)+1\n=(a²+3a+1)²。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "好了，a是一个自然数，(a²+3a+1)²不就是个自然数的完全平方么？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "通过上面的演算，不仅知道a（a+1）（a+2）（a+3）+1是个平方数，而且也可以很快地算出它到底是什么数的平方来。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "比方：",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "10·11·12·13+1=？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "这里，最小的一个数a=10，于是",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "a²+3a+1=131，\n∴ 10·11·12·13+1=131²。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "你也可以算算：15·16·17·18+1=？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "根据同样的道理，我们也可以知道四个连续偶数（或奇数）相乘，再加16，也是一个完全平方数。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "你试试看。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p059_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-square-blackboard",
+      "before": "",
+      "after": "assets/restored/数学_1/025-square-blackboard.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Full PDF page 72, printed 58, including the part of article 025 and its figures."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Full PDF page 73, printed 59, including the part of article 025 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-037-9e43c52229",
+  "kind": "article_transcription",
+  "article_id": "数学_1:037",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9e43c52229ca56f0e7174f66eba40e875b3f1e90e032f1dbf98c75b8a5d275f9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:33.666920+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 87; observed fragments: 数学_1:new:near-base-product, 数学_1:037. Printed 88; observed fragments: 数学_1:037.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    101,
+    102
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "90",
+      "after": "88",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.legacy_end_exclusive",
+      "before": "90",
+      "after": "89",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "除法是四则运算中最麻烦的一种方法，甚至电子计算机做起除法来，也比其他三种基本运算要慢些，但经过研究，下面是一种收效很显著的除法的速算方法：如果除数是比100、1000、10000等等略小的数，可照下列步骤来做：（1）用一虚线把被除数分成左右两部分，如果除数比100略小，这条虚线就划在被除数的十位数的左边；如果除数比1000略小，这条虚线就划在被除数的百位数的左边，依此类推，总之，右边部分位数应与除数位数一致；",
+      "after": "除法是四则运算中最麻烦的一种方法，甚至电子计算机做起除法来，也比其他三种基本运算要慢些，但经过研究，下面是一种收效很显著的除法的速算方法：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001a",
+      "before": "",
+      "after": "如果除数是比100、1000、10000等等略小的数，可照下列步骤来做：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p001b",
+      "before": "",
+      "after": "（1）用一虚线把被除数分成左右两部分，如果除数比100略小，这条虚线就划在被除数的十位数的左边；如果除数比1000略小，这条虚线就划在被除数的百位数的左边，依此类推，总之，右边部分位数应与除数的位数一致；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p002",
+      "before": "（2）用除数的补数，乘被除数的左边部分，把所得积写在被除数的下面（被除数是第一列，这个积是第二列），这时，两列数的相同数位须上下对齐；再用除数的补数乘第二列数的左边部分（虚线的左边），把所得的积写作第三列，其余的可类推；",
+      "after": "（2）用除数的补数，乘被除数的左边部分，把所得的积写在被除数的下面（被除数是第一列，这个积是第二列），这时，两列数的相同数位须上下对齐；再用除数的补数乘第二列数的左边部分（虚线的左边），把所得的积写作第三列，其余的可类推；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "（3）把各列数相加，在虚线左边的部分的和，就是商数，右边部分的和为余数；如果所得的余数大于除数，就用除数去除这余数（使所得的余数小于除数），把除得的数加入左边部分，作为商数，这样，虚线左边部分所得的数就是商数，右边部分的数是余数。",
+      "after": "（3）把各列数相加，在虚线左边的部分的和，就是商数，右边部分的和为余数；如果所得的余数大于除数，就用除数去除这余数（使所得的余数小于除数），把除得的数加入左边部分，作为商数，这样，虚线的左边部分所得的数就是商数，右边部分的数是余数。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-division",
+      "before": "",
+      "after": "例：591991÷989=?\n           左 │    右\n（1）     591 │   991 │ 989\n（2）       6 │   501 │ 补数11\n              │    66\n      ─────────────────\n（3）     597 │  1558\n         +  1 │ − 989\n      ─────────────────\n          598 │   569\n∴ 591991÷989=598……余569。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004",
+      "before": "补数11你会猜数吗？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p005",
+      "before": "如果你任意写下一个三位数（二位数或一位数也可以），再把这个数乘以91，乘好后，将乘积的末三位告诉我，我只要想一想，就能将你所写的三位数说出来。你知道这是什么道理吗？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p006",
+      "before": "譬如你写的三位数是235，将235乘以91，得21385。你告诉我末三位是385。我只要想一想，就知道你最初所写三位数是235。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p007",
+      "before": "这是用什么方法猜中的呢？这很简单，只须把你说出的385乘以11就知道了。而乘以11，又只要做一个加法就行了，比如：我们从最后的答数4235中，马上可以看出末三位就是你原来所写的235。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p008",
+      "before": "我们可以再作一个试验，比如你写出47，然后写成47×91=4277，你将277说出来，那么，按照上面所说的办法，做一个加法结果，末三位是047。由于百位上数字是0，当然你写的是一个两位数47。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p009",
+      "before": "为什么这样一来，就能猜中呢？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p010",
+      "before": "因为91×11的积是1001，将1001乘任意一个三位数，乘积的末三位仍是原来的三位数。事实上是双方合作，你用91来乘，我用11来乘，也就是大家一共乘以1001，当然就能得出原来的数了。又因乘积中第四位以上的数字不影响原来三位数，所以可以略去。同时，也增加了神秘性。但一说明它的道理，就没有什么神秘了。（邱调梅）",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Full PDF page 101, printed 87, including the part of article 037 and its figures."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Full PDF page 102, printed 88, including the part of article 037 and its figures."
+    }
+  ],
+  "images": []
+}

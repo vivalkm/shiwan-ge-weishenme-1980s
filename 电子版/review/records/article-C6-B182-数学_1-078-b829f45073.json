@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B182-数学_1-078-b829f45073",
+  "kind": "article_transcription",
+  "article_id": "数学_1:078",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "b829f450732321f13d081d3a0d1a47008c669b80273a9175d66df5f31d7cf963",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:46.329413+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 205; observed fragments: 数学_1:077, 数学_1:078. Printed 206; observed fragments: 数学_1:078. Printed 207; observed fragments: 数学_1:078.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    219,
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "赵宪初",
+      "after": "路明",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "208",
+      "after": "207",
+      "why": "Verified original folios."
+    },
+    {
+      "target": "p001",
+      "before": "蜜蜂的窝都是六角形小房，排列得整整齐齐。",
+      "after": "蜜蜂的窝都是六角形的小房，排列得整整齐齐。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "有人说，六角形构造是一种自然法则。凡圆筒形的物体，左右前后受压时，它的截面就成六角形；从力学方面看六角形是最稳定的了。由于造窝时，彼此互相挤压，致使蜂窝变成六角形。",
+      "after": "有人说，六角形构造是一种自然法则。凡圆筒形的物体，左右前后受压时，它的截面就成六角形；从力学方面看，六角形是最稳定的了。由于造窝时，彼此互相挤压，致使蜂窝变成六角形。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "这个说法对不对呢？只有前面一半对，因为蜂窝的六角形巢是连成一片的，不能互相挤压干选。所以一开始蜂窝就是造成六角形的。",
+      "after": "这个说法对不对呢？只前面一半对，因为蜂窝的六角形巢是连成一片的，不能互相挤压干涉。所以一开始蜂窝就是造成六角形的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "有趣的是，十八世纪初，法国学者马拉尔琪曾测量过蜂窝的六个角，发现了一个有趣的规律，就是所有蜂窝的钝角等于109°28，锐角等于70°32。这个现象给法国物理学家列奥缪拉一个启发：蜂窝这种特定的形状，是不是为了使用材料最节省而容积又最大呢？他就去请教瑞士数学家克尼格，从理论上计算的结果，要消耗最少材料，制成最大的菱形容器，它的角度应该是109°26'和70°34，这与蜂窝实际角度仅差二分。这个结果，使人非常震惊。后来经过苏格兰数学家马克洛林又重新计算了一次，得出的结果竟和蜂窝的角度完全一样。不久就发现，原来是克尼格计算时用的对数表的数据印错了。",
+      "after": "有趣的是，十八世纪初，法国学者马拉尔琪曾测量过蜂窝的六个角，发现了一个有趣的规律，就是所有蜂窝的钝角等于109°28′，锐角等于70°32′。这个现象给法国物理学家列奥缪拉一个启发：蜂窝这种特定的形状，是不是为了使用材料最节省而容积又最大呢？他就去请教瑞士数学家克尼格，从理论上计算的结果，要消耗最少的材料，制成最大的菱形容器，它的角度应该是109°26′和70°34′，这与蜂窝的实际角度仅差二分。这个结果，使人非常震惊。后来经过苏格兰数学家马克洛林又重新计算了一次，得出的结果竟和蜂窝的角度完全一样。不久就发现，原来是克尼格计算时用的对数表的数据印错了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "更有趣的是，如果从正面看，蜂房是由一些正六边形组成的，既然是正六边形，每一角都应是120°，为什么会产生角度问题呢？我们看一看实际的蜂房结构吧，蜂房并不是六棱柱，它的底部都是由三个菱形拼成的，好象一支铅笔那样，铅笔的一端是正六角形ABCDEF，在AC、AE、EC处向铅心P削三刀，都切下一角，经过这三刀一削，铅笔一端就变成了由三个菱形拼成的尖顶，和蜂房底部的构造完全一样，这就初步地解决了角度的问题。",
+      "after": "更有趣的是，如果从正面看，蜂房是由一些正六边形组成的，既然是正六边形，每一角都应是120°，为什么会产生角度问题呢？我们看一看实际的蜂房结构吧，蜂房并不是六棱柱，它的底部都是由三个菱形拼成的，好象一支铅笔那样，铅笔的一端是正六角形ABCDEF，在AC、AE、EC处向铅心P削三刀，都切下一角，经过这三刀一削，铅笔的一端就变成了由三个菱形拼成的尖顶，和蜂房底部的构造完全一样，这就初步地解决了角度的问题。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "蜂窝不仅给了数学家以启发，而且也使材料工艺师、特别是飞机结构工艺师得到启发。曾经为了节省材料，减轻飞机重量，创造了“蜂窝式夹层”结构。这种结构中间充满了孔洞，在两端面上有两层金属板固定，这样的结构要比实心的强度高，而重量只有实心的几分之一，而隔音隔热的性能又好。当然，在其他工程应用上，蜂窝式夹层也同样表现出巨大的优越性。",
+      "after": "蜂窝不仅给了数学家以启发，而且也使材料工艺师、特别是飞机结构工艺师得到启发。曾经为了节省材料，减轻飞机重量，创造了“蜂窝式夹层”结构。这种结构的中间充满了孔洞，在两端面上有两层金属板固定，这样的结构要比实心的强度高，而重量只有实心的几分之一，而隔音隔热的性能又好。当然，在其他工程应用上，蜂窝式夹层也同样表现出巨大的优越性。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p205_0.jpg, assets/illus/数学_1/p207_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-bees-and-honeycomb",
+      "before": "",
+      "after": "assets/restored/数学_1/078-bees-and-honeycomb.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-honeycomb-and-pencil-diagrams",
+      "before": "",
+      "after": "assets/restored/数学_1/078-honeycomb-and-pencil-diagrams.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Full PDF page 219, printed 205, including the part of article 078 and its figures."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Full PDF page 220, printed 206, including the part of article 078 and its figures."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Full PDF page 221, printed 207, including the part of article 078 and its figures."
+    }
+  ],
+  "images": []
+}

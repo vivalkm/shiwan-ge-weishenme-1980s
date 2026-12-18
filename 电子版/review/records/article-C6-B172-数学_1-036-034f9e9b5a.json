@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-036-034f9e9b5a",
+  "kind": "article_transcription",
+  "article_id": "数学_1:036",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "034f9e9b5a3e968654d5c6d9695b06a1c8b3c59ece8c5661f0d1b8ee97ec7d1e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:31.896142+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 80; observed fragments: 数学_1:035, 数学_1:036. Printed 81; observed fragments: 数学_1:036. Printed 82; observed fragments: 数学_1:036. Printed 83; observed fragments: 数学_1:036, 数学_1:new:near-base-product.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    94,
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "87",
+      "after": "83",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "source.legacy_end_exclusive",
+      "before": "87",
+      "after": "83",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p001",
+      "before": "有些善于快速计算的人，对一些复杂计算题，能够很快地算出正确的答案。数学家们研究过，这些人除了有很好的记忆力和高度心算本领以外，还必须有一些窍门，也就是说，他们掌握了一些速算规则。",
+      "after": "有些善于快速计算的人，对一些复杂的计算题，能够很快地算出正确的答案。数学家们研究过，这些人除了有很好的记忆力和高度心算本领以外，还必须有一些窍门，也就是说，他们掌握了一些速算规则。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-74-times-76",
+      "before": "",
+      "after": "例如：74×76=?",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003",
+      "before": "例如：74×76=？我们可以用十位数字，乘以比十位数字大1的数，就是再用两个数个位数字相乘，即4×6=24。最后把两个乘积写在一起，即5624，这个得数就是74x76的乘积。",
+      "after": "我们可以用十位数字，乘以比十位数字大1的数，就是",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-7-times-8",
+      "before": "",
+      "after": "7×8=56。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "再用两个数的个位数字相乘，即4×6=24。最后把两个乘积写在一起，即5624。这个得数就是74×76的乘积。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004",
+      "before": "这是什么道理呢？因为这个办法也可以推广到多位数。譬如我们就可以用上面的简捷办法因此速算方法与规则很多，不过，这些方法都必须对数字要有非常敏锐观察力。否则，光有这些规则，如果临时盘算到底用哪一个，算起来的速度可能并不比普通方法快多再举一个例子，譬如我们要求如果你注意到37的三倍是111，因此，用37来乘一个数时，可以先用111来乘，然后再用3除。当然，乘111是极为简易。",
+      "after": "这是什么道理呢？因为",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-product-derivation",
+      "before": "",
+      "after": "(10a+b)(10a+c)\n=100a²+10ab+10ac+bc\n=100a²+10ab+10a(10−b)+bc    （∵ b+c=10）\n=100a²+10ab+100a−10ab+bc\n=100a(a+1)+bc。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004a",
+      "before": "",
+      "after": "这个办法也可以推广到多位数。譬如：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-497-times-493-query",
+      "before": "",
+      "after": "497×493=?",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004b",
+      "before": "",
+      "after": "我们就可以用上面的简捷办法：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-497-times-493",
+      "before": "",
+      "after": "49×50=2450\n  7×3=21\n因此    497×493=245021。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004c",
+      "before": "",
+      "after": "速算的方法与规则很多，不过，这些方法都必须对数字要有非常敏锐的观察力。否则，光有这些规则，如果临时盘算到底用哪一个，算起来的速度可能并不比普通方法快多少。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004d",
+      "before": "",
+      "after": "再举一个例子，譬如我们要求",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-72548-query",
+      "before": "",
+      "after": "72548×37=?",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p004e",
+      "before": "",
+      "after": "如果你注意到37的三倍是111，因此，用37来乘一个数时，可以先用111来乘，然后再用3除。当然，乘111是极为简易的。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "算草如下：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-72548-work",
+      "before": "",
+      "after": "   72548\n    72548\n+    72548\n──────────\n3 │8052828\n  └───────\n   2684276\n∴ 72548×37=2684276。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p005",
+      "before": "算草如下记忆力在速算方面也起了巨大的作用。历史上有些速算奇人，能够全部记住1000以内的数字的平方，这样，六位数乘六位数，对他们说来，也是一件轻而易举的事。",
+      "after": "记忆力在速算方面也起了巨大的作用。历史上有些速算奇人，能够全部记住1000以内的数字的平方，这样，六位数乘六位数，对他们说来，也是一件轻而易举的事。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p006",
+      "before": "其实，各种算题都可以速算，并不限于上面所说的一些方法，可是，我们必须先对基本的算法相当熟练了以后，才能从中找到速算的途径。刻苦锻炼也是掌握速算的一个重要因素。许多速算天才，往往都是会计、出纳、营业员等等因为他们经常接触数目字，每天都有大量的练习机会。我们学了很多速算技巧，如果不经常练习，也会很快地忘掉。",
+      "after": "其实，各种算题都可以速算，并不限于上面所说的一些方法，可是，我们必须先对基本的算法相当熟练了以后，才能从中找到速算的途径。刻苦锻炼也是掌握速算的一个重要因素。许多速算天才，往往都是会计、出纳、营业员等等，因为他们经常接触数目字，每天都有大量的练习机会。我们学了很多速算技巧，如果不经常练习，也会很快地忘掉。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p008",
+      "before": "接近于10、100、1000的两数相乘，为什么可以进行速算？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p009",
+      "before": "各类题目速算规则是不相同的，光拿乘法来说，就有二十几种。但是要经常使用才能熟练。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p010",
+      "before": "下面三种速算法，在实际应用中，是很有用的方法，你会计算吗？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p011",
+      "before": "一、在两个数相乘时，如果它们都是比10、100、1000等等略大的数，那么，可以采用下面的简捷乘法（1）先将一个乘数的最左边1划去，然后与另一乘数相加；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p012",
+      "before": "（2）在所得之和数码后面添上一些0（如果两个乘数都略大于100，就添上两个0；如果它们都略大于1000就添上三个0等等）；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p013",
+      "before": "（3）再将两个数的零头相乘；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p014",
+      "before": "（4）把（2）和（3）两步所得数相加，就得到了答案。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p015",
+      "before": "为什么可以这样进行速算呢？",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p016",
+      "before": "这样作法的理由如下设两个乘数为10°+h和10°+h，这里a,h，A都是正整数，则二、在两个数相乘时，如果一个乘数比100、100010000等等数略大，而另一乘数略小，就可以用下面的简捷乘法来速算（1）先将较大的乘数的最左端数码1划去，然后与另一乘数相加；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p017",
+      "before": "（2）在所得的和的后面添上一些0（如果乘数略大或略小于100，就添上两个0；如果略大或略小于1000，就添上三个0等等）；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p018",
+      "before": "（3）将较大乘数的零头数，与较小乘数的补数相乘；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p019",
+      "before": "（4）把（2）和（3）两步的得数相减，即得所求的结果。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p020",
+      "before": "（6x5，因为较小的乘数995的补数是5）",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p021",
+      "before": "这样作法的理由是耐括弧中的三、两个数相乘，如果它们都是比100、1000、10000等等略小的数，可以按照下面的步骤进行速算（1）先将两个乘数相加，并划去所得的和的最左面数字1；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p022",
+      "before": "（2）在所求得数后面添上0（如果两乘数都略小于100，就添上二个0；如果它们都略小于1000，就添上三个0等等）；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p023",
+      "before": "（3）把两个补数相乘2X13起来；",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p024",
+      "before": "（4）把（2）和（3）两步的得数相加，即得所要求结果。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p025",
+      "before": "这样作法的理由是这个题目，拿普通乘法与它对比一下，就可以知道速算的便利了。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    },
+    {
+      "target": "p026",
+      "before": "我们曾经做了一个实地试验，用速算法与不用速算法所花费的时间，大约为1与5之比。",
+      "after": "",
+      "why": "Removed displaced prose or reallocated to the standalone source article."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Full PDF page 94, printed 80, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Full PDF page 95, printed 81, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Full PDF page 96, printed 82, including the part of article 036 and its figures."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Full PDF page 97, printed 83, including the part of article 036 and its figures."
+    }
+  ],
+  "images": []
+}

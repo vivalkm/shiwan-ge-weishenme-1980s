@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B172-数学_1-122-8438c0f5f7",
+  "kind": "article_transcription",
+  "article_id": "数学_1:122",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "8438c0f5f74841dd7899f4c1798057fe58a7144eb71e6e349e0f2bbabfc9489f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:22.131554+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 83; observed fragments: 数学_1:036, 数学_1:new:near-base-product. Printed 84; observed fragments: 数学_1:new:near-base-product. Printed 85; observed fragments: 数学_1:new:near-base-product. Printed 86; observed fragments: 数学_1:new:near-base-product. Printed 87; observed fragments: 数学_1:new:near-base-product, 数学_1:037.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    97,
+    98,
+    99,
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_start",
+      "before": "80",
+      "after": "83",
+      "why": "Verified original folios and boundaries."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "各类题目速算的规则是不相同的，光拿乘法来说，就有二十几种。但是要经常使用才能熟练。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p010",
+      "before": "",
+      "after": "下面三种速算法，在实际应用中，是很有用的方法，你会计算吗？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p011a",
+      "before": "",
+      "after": "一、在两个数相乘时，如果它们都是比10、100、1000等等略大的数，那么，可以采用下面的简捷乘法：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p011",
+      "before": "",
+      "after": "（1）先将一个乘数的最左边的1划去，然后与另一乘数相加；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p012",
+      "before": "",
+      "after": "（2）在所得之和的数码后面添上一些0（如果两个乘数都略大于100，就添上两个0；如果它们都略大于1000，就添上三个0等等）；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p013",
+      "before": "",
+      "after": "（3）再将两个数的零头相乘；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p014",
+      "before": "",
+      "after": "（4）把（2）和（3）两步所得的数相加，就得到了答案。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-108-103-query",
+      "before": "",
+      "after": "例：108×103=?",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-108-103-steps",
+      "before": "",
+      "after": "（1）    1̶08\n       +103\n       ─────\n（2）   11100\n（3） +    24……（3×8）\n      ───────\n（4）   11124\n∴ 108×103=11124。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p015",
+      "before": "",
+      "after": "为什么可以这样进行速算呢？",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p016a",
+      "before": "",
+      "after": "这样作法的理由如下：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p016b",
+      "before": "",
+      "after": "设两个乘数为10ᵃ+h和10ᵃ+k，这里a，h，k都是正整数，则",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-plus-plus",
+      "before": "",
+      "after": "(10ᵃ+h)(10ᵃ+k)=10ᵃ×(10ᵃ+h+k)+hk，\n而\n10ᵃ+h+k=(10ᵃ+h)+(10ᵃ+k)−10ᵃ。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p016c",
+      "before": "",
+      "after": "二、在两个数相乘时，如果一个乘数比100、1000、10000等等的数略大，而另一乘数略小，就可以用下面的简捷乘法来速算：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p016",
+      "before": "",
+      "after": "（1）先将较大的乘数的最左端的数码1划去，然后与另一乘数相加；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p017",
+      "before": "",
+      "after": "（2）在所得的和的后面添上一些0（如果乘数略大或略小于100，就添上两个0；如果略大或略小于1000，就添上三个0等等）；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p018",
+      "before": "",
+      "after": "（3）将较大乘数的零头数，与较小乘数的补数相乘；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p019",
+      "before": "",
+      "after": "（4）把（2）和（3）两步的得数相减，即得所求的结果。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-1006-995",
+      "before": "",
+      "after": "例：1006×995=?\n（1）    1̶006\n       +  995\n       ──────\n（2）   1001000\n（3）  −     30……（6×5，因为较小的乘数995的补数是5）\n       ────────\n（4）   1000970\n∴ 1006×995=1000970。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p020a",
+      "before": "",
+      "after": "这样作法的理由是：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-plus-minus",
+      "before": "",
+      "after": "(10ᵃ+h)(10ᵃ−k)=10ᵃ(10ᵃ+h−k)−hk，\n而括弧中的\n10ᵃ+h−k=(10ᵃ+h)+(10ᵃ−k)−10ᵃ。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p021a",
+      "before": "",
+      "after": "三、两个数相乘，如果它们都是比100、1000、10000等等略小的数，可以按照下面的步骤进行速算：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p021",
+      "before": "",
+      "after": "（1）先将两个乘数相加，并划去所得的和的最左面的数字1；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p022",
+      "before": "",
+      "after": "（2）在所求得的数的后面添上0（如果两乘数都略小于100，就添上二个0；如果它们都略小于1000，就添上三个0等等）；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p023",
+      "before": "",
+      "after": "（3）把两个补数相乘起来；",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p024",
+      "before": "",
+      "after": "（4）把（2）和（3）两步的得数相加，即得所要求的结果。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-998-987-steps",
+      "before": "",
+      "after": "例：998×987=?\n（1）     998\n        +987\n        ─────\n（2）   1̶985000\n（3）  +     26……（2×13）\n       ────────\n（4）    985026\n∴ 998×987=985026。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p025a",
+      "before": "",
+      "after": "这样作法的理由是：",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-minus-minus",
+      "before": "",
+      "after": "(10ᵃ−h)(10ᵃ−k)=10ᵃ(10ᵃ−h−k)+hk，\n而 10ᵃ−h−k=(10ᵃ−h)+(10ᵃ−k)−10ᵃ。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p025",
+      "before": "",
+      "after": "这个题目，拿普通乘法与它对比一下，就可以知道速算的便利了。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "eq-long-product",
+      "before": "",
+      "after": "      998\n×     987\n─────────\n     6986\n    7984\n   8982\n─────────\n   985026",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "p026",
+      "before": "",
+      "after": "我们曾经做了一个实地试验，用速算法与不用速算法所花费的时间，大约为1与5之比。",
+      "why": "Restored printed prose and mathematics."
+    },
+    {
+      "target": "fig-case-one-areas",
+      "before": "",
+      "after": "assets/restored/数学_1/122-case-one-areas.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-case-two-areas",
+      "before": "",
+      "after": "assets/restored/数学_1/122-case-two-areas.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-case-three-areas",
+      "before": "",
+      "after": "assets/restored/数学_1/122-case-three-areas.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Full PDF page 97, printed 83, including the part of article 122 and its figures."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Full PDF page 98, printed 84, including the part of article 122 and its figures."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Full PDF page 99, printed 85, including the part of article 122 and its figures."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Full PDF page 100, printed 86, including the part of article 122 and its figures."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Full PDF page 101, printed 87, including the part of article 122 and its figures."
+    }
+  ],
+  "images": []
+}

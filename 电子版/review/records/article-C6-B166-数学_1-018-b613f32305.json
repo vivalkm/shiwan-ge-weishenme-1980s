@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B166-数学_1-018-b613f32305",
+  "kind": "article_transcription",
+  "article_id": "数学_1:018",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "b613f323059e6c167dae109b6565e9fe935c6205ee7fbf9ac664cc2d3345eae0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:27:20.351642+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 40; article(s) 018. Printed 41; article(s) 018. Printed 42; article(s) 018. Printed 43; article(s) 018. Printed 44; article(s) 018, 019.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    54,
+    55,
+    56,
+    57,
+    58
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "赵宪初",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "如果你桌子上有四本书，一本是政治书，一本是语文书，一本是数学书，一本是英语书，我们可以说：这四本书就是你书桌上书的一个集合。这四本书，都叫做这个集合的元素。",
+      "after": "如果你桌子上有四本书，一本是政治书，一本是语文书，一本是数学书，一本是英语书，我们可以说：这四本书就是你书桌上的书的一个集合。这四本书，都叫做这个集合的元素。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "在数学里，我们还常常要讲到数的集合，简称数集。譬如，我们可以将大于零而小于5的整数组成一个集合，它有四个元素，1,2,3和4。",
+      "after": "在数学里，我们还常常要讲到数的集合，简称数集。譬如，我们可以将大于零而小于5的整数组成一个集合，它有四个元素，1，2，3和4。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "在数学里，我们常常要运用一些符号，使我们的叙述简单些。集合的符号是｛｝。譬如，1,2,3，4这四个整数组成的集合，就写做｛1,2,3,4｝。当然，也可以写做｛2,1,3,4｝或其他形式，只要指出这个集合里有这四个元素就行了，它们的前后次序是没有关系的。",
+      "after": "在数学里，我们常常要运用一些符号，使我们的叙述简单些。集合的符号是{ }。譬如，1，2，3，4这四个整数组成的集合，就写做{1,2,3,4}。当然，也可以写做{2,1,3,4}或其他形式，只要指出这个集合里有这四个元素就行了，它们的前后次序是没有关系的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "因为｛1，2，3，4｝这个集合，说起来还不很方便，有时可以用一个字母来表示，如4=〔1,2,3，4｝来表示这个集合，可以叫做集合A，它有四个元素，1,2,3和4。",
+      "after": "因为{1,2,3,4}这个集合，说起来还不很方便，有时可以用一个字母来表示，如A={1,2,3,4}来表示这个集合，可以叫做集合A，它有四个元素，1，2，3和4。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "为了表示一个数是一个数集的元素，我们用符号∈，记作2∈A，读做2属于集合4。（也可以用符号432，这两个符号的意义是相同的。）",
+      "after": "为了表示一个数是一个数集的元素，我们用符号∈，记作2∈A，读做2属于集合A。（也可以用符号A∋2，这两个符号的意义是相同的。）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "譬如，我们把班里不戴眼镜同学组成一个集合，叫B。那么，这个班里的一个不戴眼镜的张小俊就是集合B的一个元素，记作张小俊∈B，意思说张小俊属于集合B。或B∋张小俊，意思说集合B里有张小俊。李英戴眼镜，就不是这个集合的元素，我们用符号记作李英∉B，或B∌李英。",
+      "after": "譬如，我们把班里不戴眼镜的同学组成一个集合，叫B。那么，这个班里的一个不戴眼镜的张小俊就是集合B的一个元素，记作张小俊∈B，意思说张小俊属于集合B。或B∋张小俊，意思说集合B里有张小俊。李英戴眼镜，就不是这个集合的元素，我们用符号∉记作李英∉B，或B∌李英。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p010",
+      "before": "譬如，我们在数学中学到过自然数、整数、有理数、无理数、实数等等。所有的自然数也组成一个自然数集合，叫自然数集。自然数集的元素个数是无限多的。同样，整数集、有理数集、无理数集、实数集等等，也都是有无限多个元素的集合。无限数集虽然不能一一列举它的元素，但任意举出一个数来，它是不是某一个数集的元素，应该是非常明确的。譬如，一个数一3，它不是自然数集的元素，是整数集的元素，也是有理数集元素、实数集元素，但又不是无理数集的元素。",
+      "after": "譬如，我们在数学中学到过自然数、整数、有理数、无理数、实数等等。所有的自然数也组成一个自然数集合，叫自然数集。自然数集的元素个数是无限多的。同样，整数集、有理数集、无理数集、实数集等等，也都是有无限多个元素的集合。无限数集虽然不能一一列举它的元素，但任意举出一个数来，它是不是某一个数集的元素，应该是非常明确的。譬如，一个数−3，它不是自然数集的元素，是整数集的元素，也是有理数集的元素、实数集的元素，但又不是无理数集的元素。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p013",
+      "before": "此外，两个集合或两个以上集合之间的关系，也是很有如果一个集合A的所有元素都是集合B的元素，集合A就叫做集合B的子集。譬如，集合A=｛3,5，T｝，集合B=｛1,3,5,6,7｝.集合A三个元素3,57都是集合B的元素，所以集合A就是集合B的子集，符号是A⊆B，意思是说A被包含在B中。这个符号很象数学中表示数大小的“＜”号，意义也有相似之处，所以是比较好记的。",
+      "after": "此外，两个集合或两个以上集合之间的关系，也是很有趣的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p013a",
+      "before": "",
+      "after": "如果一个集合A的所有元素都是集合B的元素，集合A就叫做集合B的子集。譬如，集合A={3,5,7}，集合B={1,3,5,6,7}。集合A的三个元素3，5，7都是集合B的元素，所以集合A就是集合B的子集，符号是A⊆B，意思是说A被包含在B中。这个符号很象数学中表示数的大小的“≤”号，意义也有相似之处，所以是比较好记的。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p015",
+      "before": "如果集合A是A=｛3,5,7,9｝，集合B是B=｛1,2,34，5了。两个集合中有相同的元素3，5，还有不同的元素79，和1,2,4。如果把所有相同的元素和不同元素组成一个集合（相同元素只算一个，不要重复）；那么，新的集合C=｛3,5,7,9,1，&，4｝就叫做集合A和集合B的并集。用符号U来表示，就是A和B这两个集合之间关系，还可以发生另外一个情况，如这两个集合有两个相同的元素3，和5。我们可以把两个集合的所有相同的元素组成一个集合，那么，这个集合D=｛3,5｝，就叫做集合A和集合B的交集。用符号n来表示，就是如果集合A和B没有共同的元素，那么，这两个集合的交集就是空集了。",
+      "after": "如果集合A是A={3,5,7,9}，集合B是B={1,2,3,4,5}。两个集合中有相同的元素3，5，还有不同的元素7，9，和1，2，4。如果把所有相同的元素和不同的元素组成一个集合（相同元素只算一个，不要重复）；那么，新的集合C={3,5,7,9,1,2,4}就叫做集合A和集合B的并集。用符号∪来表示，就是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-set-union",
+      "before": "",
+      "after": "A∪B=C",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p015a",
+      "before": "",
+      "after": "A和B这两个集合之间的关系，还可以发生另外一个情况，如",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-set-examples",
+      "before": "",
+      "after": "A={3,5,7,9}\nB={1,2,3,4,5}",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p015b",
+      "before": "",
+      "after": "这两个集合有两个相同的元素3，和5。我们可以把两个集合的所有相同的元素组成一个集合，那么，这个集合D={3,5}，就叫做集合A和集合B的交集。用符号∩来表示，就是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-set-intersection",
+      "before": "",
+      "after": "A∩B=D。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p015c",
+      "before": "",
+      "after": "如果集合A和B没有共同的元素，那么，这两个集合的交集就是空集了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p016",
+      "before": "在我们实际生活的例子中，也可以举出交集和并集的例子的。譬如张老师在一段时期内看了五部电影，李老师在同一时期内看了6部电影，他们所看的电影，有相同的也有不相同的。有一位王老师说，我也要看电影，我要看哪些电影呢？要看你们两位都看过的电影。这就是交集意思了。还有一位同学小陆，他说我也要看电影，我要看哪些电影呢？凡是张老师看过的，我都要看，凡是李老师看过的，我也要看，当然你们两位都看过的，我只要看一次。这样，小陆所要看的电影就是张老师和李老师所看的电影的两个集合的并集了。",
+      "after": "在我们实际生活的例子中，也可以举出交集和并集的例子的。譬如张老师在一段时期内看了五部电影，李老师在同一时期内看了6部电影，他们所看的电影，有相同的也有不相同的。有一位王老师说，我也要看电影，我要看哪些电影呢？要看你们两位都看过的电影。这就是交集的意思了。还有一位同学小陆，他说我也要看电影，我要看哪些电影呢？凡是张老师看过的，我都要看，凡是李老师看过的，我也要看，当然你们两位都看过的，我只要看一次。这样，小陆所要看的电影就是张老师和李老师所看的电影的两个集合的并集了。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p041_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-student-set",
+      "before": "",
+      "after": "assets/restored/数学_1/018-student-set.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-subset-diagram",
+      "before": "",
+      "after": "assets/restored/数学_1/018-subset-diagram.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-union-diagram",
+      "before": "",
+      "after": "assets/restored/数学_1/018-union-diagram.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-intersection-diagram",
+      "before": "",
+      "after": "assets/restored/数学_1/018-intersection-diagram.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Full PDF page 54, printed 40, including the part of article 018 and its figures."
+    },
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Full PDF page 55, printed 41, including the part of article 018 and its figures."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Full PDF page 56, printed 42, including the part of article 018 and its figures."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Full PDF page 57, printed 43, including the part of article 018 and its figures."
+    },
+    {
+      "pdf_page": 58,
+      "view": "full_page",
+      "note": "Full PDF page 58, printed 44, including the part of article 018 and its figures."
+    }
+  ],
+  "images": []
+}

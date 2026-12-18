@@ -3,26 +3,124 @@
   "id": "数学_1:096",
   "volume_id": "数学_1",
   "legacy_n": 96,
-  "title": "为什么園柱形氨水池底的直径要与高相等？",
-  "author": "赵宪动",
+  "title": "为什么圆柱形氨水池底的直径要与高相等？",
+  "author": "张一鸣",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "有一个生产队要建造一只能效150担氨水的圆柱形有盖子的氨水池。",
-      "pdf_pages": null
+      "text": "有一个生产队要建造一只能放150担氨水的圆柱形有盖子的氨水池。",
+      "pdf_pages": [
+        262
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "设圆柱形氨水池的底半径是「，高为h，这个氨水池上下底的面积与侧面积的总和是想一想，用哪一种形状能使用料最省呢？也就是说当r与h取怎样的值时，才能使用料最省，也就是要求S为最小因为所要建造的氨水池的体积是固定的，用V来表示这个体积，那么手是因为括号中三项都是大于零的数，我们知道当它们的积为定值时，要使它们的和为最小，只有当三项彼此相等4元是个定值，所以当时才可能。现在好。。2mr时S最小。代入（I）得到由此可见，在建造氨水池时，取底面的直径与高相等可以使用料最省。",
-      "pdf_pages": null
+      "text": "设圆柱形氨水池的底半径是r，高为h，这个氨水池上下底的面积与侧面积的总和是",
+      "pdf_pages": [
+        262
+      ]
+    },
+    {
+      "id": "eq-cylinder-area",
+      "kind": "equation",
+      "text": "S=2πr²+2πr·h",
+      "pdf_pages": [
+        262
+      ]
+    },
+    {
+      "id": "p002a",
+      "kind": "paragraph",
+      "text": "想一想，用哪一种形状能使用料最省呢？也就是说当r与h取怎样的值时，才能使用料最省，也就是要求S为最小。因为所要建造的氨水池的体积是固定的，用V来表示这个体积，那么",
+      "pdf_pages": [
+        262,
+        263
+      ]
+    },
+    {
+      "id": "fig-cylinder-proportions",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        263
+      ],
+      "asset": "assets/restored/数学_1/096-cylinder-proportions.png",
+      "asset_sha256": "bd52bad09e17e092d51f7a6580077e7e8461db9ba0012fe0dc68bb493fbfce80"
+    },
+    {
+      "id": "eq-cylinder-volume",
+      "kind": "equation",
+      "text": "πr²h=V    （Ⅰ）",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "eq-cylinder-area-fixed-volume",
+      "kind": "equation",
+      "text": "于是  S=2π(r²+rh)=2π(r²+V/(πr))\n      =2π(r²+V/(2πr)+V/(2πr))。",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "p002b",
+      "kind": "paragraph",
+      "text": "因为括号中三项都是大于零的数，我们知道当它们的积为定值时，要使它们的和为最小，只有当三项彼此相等时才可能。现在r²·V/(2πr)·V/(2πr)=V²/(4π²)是个定值，所以当r²=V/(2πr)时S最小。代入（Ⅰ）得到",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "eq-cylinder-optimum",
+      "kind": "equation",
+      "text": "h=2r",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "p002c",
+      "kind": "paragraph",
+      "text": "由此可见，在建造氨水池时，取底面的直径与高相等可以使用料最省。",
+      "pdf_pages": [
+        263
+      ]
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "因为已知氨水的比重是0.925吨/米多所以将h=2r代入从而解得氨水池是有盖的，如果另要造一个无盖的圆柱形粪池要求用料最省，那么，这个无盖的粪池的高和底的半径有怎样的关系呢？是不是和有盖的一样算法呢？请你想想看。",
-      "pdf_pages": null
+      "text": "因为已知氨水的比重是0.925吨/米³，所以",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "eq-cylinder-density",
+      "kind": "equation",
+      "text": "0.925πr²h=7.5",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "id": "eq-cylinder-worked-result",
+      "kind": "equation",
+      "text": "将h=2r代入从而解得  r≈1.1米，\n                    h≈2.2米。",
+      "pdf_pages": [
+        263,
+        264
+      ]
+    },
+    {
+      "id": "p003a",
+      "kind": "paragraph",
+      "text": "氨水池是有盖的，如果另要造一个无盖的圆柱形粪池，要求用料最省，那么，这个无盖的粪池的高和底的半径有怎样的关系呢？是不是和有盖的一样算法呢？请你想想看。",
+      "pdf_pages": [
+        264
+      ]
     }
   ],
   "source": {
@@ -60,8 +158,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B187-数学_1-096-badf595d5b"
+    ]
   },
   "publication": {
     "cids": [],

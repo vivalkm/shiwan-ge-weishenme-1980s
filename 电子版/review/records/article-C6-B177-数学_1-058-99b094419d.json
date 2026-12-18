@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B177-数学_1-058-99b094419d",
+  "kind": "article_transcription",
+  "article_id": "数学_1:058",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "99b094419dd96ae0a9b0c2da408b9d627ba43259b43b8bdc2ecf058c8170c3f7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:35:22.952087+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 145; observed fragments: 数学_1:057, 数学_1:058. Printed 146; observed fragments: 数学_1:058. Printed 147; observed fragments: 数学_1:058. Printed 148; observed fragments: 数学_1:058, 数学_1:059.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    159,
+    160,
+    161,
+    162
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "王梓坤",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "科学研究贵在有新的发现和发明。许多发现都是由观察客观事物开始的。我国宋代著名科学家沈括就是一个善于观察、善于总结的人。他经过太行山麓时，发现那里有大量的螺蚌壳和卵石，而这些东西一般常见于海滨，于是他想到这里的陆地原来是由古代的海洋演化而来的。数学中有许多发现，也起源于观察。把观察到的大量事实，归纳总结成数学式子；然后对它进行严格的论证，证明无误的式子就上升为数学公式或定理。这是一种重要的数学发现的方法，我们应该早些学会。下面举两个具体例子。",
+      "after": "科学研究贵在有新的发现和发明。许多发现都是由观察客观事物开始的。我国宋朝著名的科学家沈括就是一个善于观察、善于总结的人。他经过太行山麓时，发现那里有大量的螺蚌壳和卵石，而这些东西一般常见于海滨，于是他想到这里的陆地原来是由古代的海洋演化而来的。数学中有许多发现，也起源于观察。把观察到的大量事实，归纳总结成数学式子；然后对它进行严格的论证，证明无误的式子就上升为数学公式或定理。这是一种重要的数学发现的方法，我们应该早些学会。下面举两个具体的例子。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "h-example-one",
+      "before": "",
+      "after": "例1",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002",
+      "before": "例1第一步，观察到下列事实第二步、总结出一般的式子。对任何正整数n，，有第三步，试用数学归纳法证明（1）。当1=1时，（1）式化为1=1，这当然是对的。设n=h时（1）式正确，即设那么，当亿二R十1时，我们有以（2）代入此式右方，即得因此，当n=尾+1时，（1）式也正确，于是（1）式得以完全证明。这样，我们便发现了一个数学公式（I）。",
+      "after": "第一步．观察到下列事实：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-alternating-square-examples",
+      "before": "",
+      "after": "1=1\n1−4=−(1+2)\n1−4+9=1+2+3\n1−4+9−16=−(1+2+3+4)\n…………",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "第二步．总结出一般的式子。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "对任何正整数n，有",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-alternating-square-identity",
+      "before": "",
+      "after": "1²−2²+3²−⋯+(−1)^(n+1)n²\n=(−1)^(n+1)(1+2+3+⋯+n)   （1）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002c",
+      "before": "",
+      "after": "第三步．试用数学归纳法证明（1）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002d",
+      "before": "",
+      "after": "当n=1时，（1）式化为1=1，这当然是对的。设n=k时（1）式正确，即设",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-alternating-square-assumption",
+      "before": "",
+      "after": "1²−2²+3²−⋯+(−1)^(k+1)k²=(−1)^(k+1)(1+2+⋯+k)\n=(−1)^(k+1)·k(k+1)/2   （2）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002e",
+      "before": "",
+      "after": "那么，当n=k+1时，我们有",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-alternating-square-expand",
+      "before": "",
+      "after": "1²−2²+3²−⋯+(−1)^(k+2)(k+1)²\n=[1²−2²+3²−⋯+(−1)^(k+1)k²]+(−1)^(k+2)(k+1)²",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002f",
+      "before": "",
+      "after": "以（2）代入此式右方，即得",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-alternating-square-finish",
+      "before": "",
+      "after": "1²−2²+3²−⋯+(−1)^(k+2)(k+1)²\n=(−1)^(k+1)·k(k+1)/2+(−1)^(k+2)(k+1)³\n=(−1)^(k+1)(k+1)[k/2−(k+1)]\n=(−1)^(k+1)(k+1)(−k−2)/2\n=(−1)^(k+2)(k+1)(k+2)/2",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002g",
+      "before": "",
+      "after": "因此，当n=k+1时，（1）式也正确，于是（1）式得以完全证明。这样，我们便发现了一个数学公式（1）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "h-example-two",
+      "before": "",
+      "after": "例2",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003",
+      "before": "例2第一步.有下列事实能被9除尽；能被9除尽；能被9除尽；能被9除尽；",
+      "after": "第一步．有下列事实：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-cubed-examples",
+      "before": "",
+      "after": "8+1+0=9         能被9除尽；\n27+8+1=36       能被9除尽；\n64+27+8=99      能被9除尽；\n125+64+27=216   能被9除尽；\n…………         …………",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "第二步，这四件事可以合并成一个结论（n+1）3+n8+（n-1）3能被9除尽。",
+      "after": "第二步．这四件事可以合并成一个结论：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cubed-conjecture",
+      "before": "",
+      "after": "(n+1)³+n³+(n−1)³能被9除尽。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p006",
+      "before": "第三步，我们用归纳法来证明：确实是这样。当“=1时，我们已知上面的结论是正确的。现在设当n=h时它也正确，即设（た＋1）3+を＋（た-1）8=9m（m是某个正整数）（3）",
+      "after": "第三步．我们用归纳法来证明：确实是这样。当n=1时，我们已知上面的结论是正确的。现在设当n=k时它也正确，即设",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cubed-assumption",
+      "before": "",
+      "after": "(k+1)³+k³+(k−1)³=9m    （m是某个正整数） （3）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "那么，当n二尾+1时，得（石+2）3+（石+1）3473=（2-1+3）3+（た+1）3+73=9［M+（R-1）+3（R-1）+3］［用到（3）式］这最后一式也是9的倍数。因此，当n二飞+2，上面的结论也正确。于是，根据数学归纳法我们发现了：对任意正整数n，（n+1）3+代3+（n-1）：都能被9除尽。",
+      "after": "那么，当n=k+1时，得",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cubed-induction",
+      "before": "",
+      "after": "(k+2)³+(k+1)³+k³=(k−1+3)³+(k+1)³+k³\n=(k+1)³+k³+(k−1)³+9(k−1)²+27(k−1)+27\n=9[m+(k−1)²+3(k−1)+3]     ［用到（3）式］",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007a",
+      "before": "",
+      "after": "这最后一式也是9的倍数。因此，当n=k+2，上面的结论也正确。于是，根据数学归纳法我们发现了：对任意正整数n，(n+1)³+n³+(n−1)³都能被9除尽。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "附带的发现：由于所以，3（n2+2m）能被9除尽。这样，我们便又发现了一条新规则：对任意正整数n,n3+2n都能被3除尽。（王梓坤）",
+      "after": "附带的发现：由于",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cubed-corollary",
+      "before": "",
+      "after": "(n+1)³+n³+(n−1)³\n=n³+3n²+3n+1+n³+n³−3n²+3n−1\n=3(n³+2n)，",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008a",
+      "before": "",
+      "after": "所以，3(n³+2n)能被9除尽。这样，我们便又发现了一条新规则：对任意正整数n，n³+2n都能被3除尽。",
+      "why": "Restored printed prose, table or equations."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Full PDF page 159, printed 145, including the part of article 058 and its figures."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Full PDF page 160, printed 146, including the part of article 058 and its figures."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Full PDF page 161, printed 147, including the part of article 058 and its figures."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Full PDF page 162, printed 148, including the part of article 058 and its figures."
+    }
+  ],
+  "images": []
+}

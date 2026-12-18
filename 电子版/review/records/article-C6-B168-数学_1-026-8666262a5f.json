@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B168-数学_1-026-8666262a5f",
+  "kind": "article_transcription",
+  "article_id": "数学_1:026",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "8666262a5f7061a040df63a119cd11cf96deb229e54fc03cf64e9bb4db86cec7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:29:23.699811+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    74,
+    75
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么｜会等于2，错在哪里？",
+      "after": "为什么1会等于2，错在哪里？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "张元书、路明",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "1就是1,2就是2，1和2怎么会相等呢？但是看看下面这个演算，好象又可以是相等的，你看问题到底错在哪设a和b是两个相等的正数那么你仔细检查这道题目每一步的变换过程，是不是都有根据，都是合理的？由于a=a。（这是根据等量公理）2ー8＝a6ー6。（这也是根据等量公理）（a+6）（aー6）=6（a_6）。（根据因式分解法则）",
+      "after": "1就是1，2就是2，1和2怎么会相等呢？但是看看下面这个演算，好象又可以是相等的，你看问题到底错在哪里？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p002",
+      "before": "这一步是约分，是等号的两边各除以a一6。哟！毛病就出在这里了。因为这个问题的假设是a=b，也就是说a-b=0。笭是不能做除数的，怎么能在等式两边都以零除呢？所以就得出了错误的结果。",
+      "after": "设a和b是两个相等的正数",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p003",
+      "before": "0，为什么不能做除数呢？我们可以再来看看，如果0能够做除数，那么，5-0等于什么？这就是说，你能不能找出一个数来，使它跟0相乘正好等于5？",
+      "after": "      a=b，\n那么  a²=ab，\n      a²−b²=ab−b²，\n      (a+b)(a−b)=b(a−b)，\n      a+b=b，\n但    a=b，\n即    2b=b，\n∴     2=1。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p004",
+      "before": "大家都清楚，任何数跟0相乘，只能得到0，而决不会等于别的什么数。这就是说，除数是0的话，商是不存在的也许有人想，0-0是不是可以有无穷个商呢？正是这样。我们知道，四则运算结果应该保证是唯一的。所以说，0-0是没有意义能，也就是说，除数是不可以为0",
+      "after": "你仔细检查这道题目每一步的变换过程，是不是都有根据，都是合理的？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "由于  a=b，\n得    a²=ab。（这是根据等量公理）\n      a²−b²=ab−b²。（这也是根据等量公理）\n      (a+b)(a−b)=b(a−b)。（根据因式分解法则）\n∴     a+b=b。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "这一步是约分，是等号的两边各除以a−b。哟！毛病就出在这里了。因为这个问题的假设是a=b，也就是说，a−b=0。零是不能做除数的，怎么能在等式的两边都以零除呢？所以就得出了错误的结果。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p007",
+      "before": "",
+      "after": "0，为什么不能做除数呢？我们可以再来看看，如果0能够做除数，那么，5÷0等于什么？这就是说，你能不能找出一个数来，使它跟0相乘正好等于5？",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p008",
+      "before": "",
+      "after": "大家都清楚，任何数跟0相乘，只能得到0，而决不会等于别的什么数。这就是说，除数是0的话，商是不存在的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    },
+    {
+      "target": "p009",
+      "before": "",
+      "after": "也许有人想，0÷0是不是可以有无穷个商呢？正是这样。我们知道，四则运算的结果应该保证是唯一的。所以说，0÷0是没有意义的，也就是说，除数是不可以为0的。",
+      "why": "Restored printed prose, numerals or paragraph boundaries."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Full PDF page 74, printed 60, including the part of article 026 and its figures."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Full PDF page 75, printed 61, including the part of article 026 and its figures."
+    }
+  ],
+  "images": []
+}

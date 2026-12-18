@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B187-数学_1-096-badf595d5b",
+  "kind": "article_transcription",
+  "article_id": "数学_1:096",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "badf595d5bbd6602537a588647cd7e8edf494ab3124f356b7e76e136188961df",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:55:31.749063+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 248; observed fragments: 数学_1:095, 数学_1:096. Printed 249; observed fragments: 数学_1:096. Printed 250; observed fragments: 数学_1:096, 数学_1:097.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    262,
+    263,
+    264
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么園柱形氨水池底的直径要与高相等？",
+      "after": "为什么圆柱形氨水池底的直径要与高相等？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "赵宪动",
+      "after": "张一鸣",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "有一个生产队要建造一只能效150担氨水的圆柱形有盖子的氨水池。",
+      "after": "有一个生产队要建造一只能放150担氨水的圆柱形有盖子的氨水池。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002",
+      "before": "设圆柱形氨水池的底半径是「，高为h，这个氨水池上下底的面积与侧面积的总和是想一想，用哪一种形状能使用料最省呢？也就是说当r与h取怎样的值时，才能使用料最省，也就是要求S为最小因为所要建造的氨水池的体积是固定的，用V来表示这个体积，那么手是因为括号中三项都是大于零的数，我们知道当它们的积为定值时，要使它们的和为最小，只有当三项彼此相等4元是个定值，所以当时才可能。现在好。。2mr时S最小。代入（I）得到由此可见，在建造氨水池时，取底面的直径与高相等可以使用料最省。",
+      "after": "设圆柱形氨水池的底半径是r，高为h，这个氨水池上下底的面积与侧面积的总和是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-area",
+      "before": "",
+      "after": "S=2πr²+2πr·h",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002a",
+      "before": "",
+      "after": "想一想，用哪一种形状能使用料最省呢？也就是说当r与h取怎样的值时，才能使用料最省，也就是要求S为最小。因为所要建造的氨水池的体积是固定的，用V来表示这个体积，那么",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-volume",
+      "before": "",
+      "after": "πr²h=V    （Ⅰ）",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-area-fixed-volume",
+      "before": "",
+      "after": "于是  S=2π(r²+rh)=2π(r²+V/(πr))\n      =2π(r²+V/(2πr)+V/(2πr))。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "因为括号中三项都是大于零的数，我们知道当它们的积为定值时，要使它们的和为最小，只有当三项彼此相等时才可能。现在r²·V/(2πr)·V/(2πr)=V²/(4π²)是个定值，所以当r²=V/(2πr)时S最小。代入（Ⅰ）得到",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-optimum",
+      "before": "",
+      "after": "h=2r",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002c",
+      "before": "",
+      "after": "由此可见，在建造氨水池时，取底面的直径与高相等可以使用料最省。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003",
+      "before": "因为已知氨水的比重是0.925吨/米多所以将h=2r代入从而解得氨水池是有盖的，如果另要造一个无盖的圆柱形粪池要求用料最省，那么，这个无盖的粪池的高和底的半径有怎样的关系呢？是不是和有盖的一样算法呢？请你想想看。",
+      "after": "因为已知氨水的比重是0.925吨/米³，所以",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-density",
+      "before": "",
+      "after": "0.925πr²h=7.5",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-cylinder-worked-result",
+      "before": "",
+      "after": "将h=2r代入从而解得  r≈1.1米，\n                    h≈2.2米。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "氨水池是有盖的，如果另要造一个无盖的圆柱形粪池，要求用料最省，那么，这个无盖的粪池的高和底的半径有怎样的关系呢？是不是和有盖的一样算法呢？请你想想看。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "fig-cylinder-proportions",
+      "before": "",
+      "after": "assets/restored/数学_1/096-cylinder-proportions.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "Full PDF page 262, printed 248, including the part of article 096 and its figures."
+    },
+    {
+      "pdf_page": 263,
+      "view": "full_page",
+      "note": "Full PDF page 263, printed 249, including the part of article 096 and its figures."
+    },
+    {
+      "pdf_page": 264,
+      "view": "full_page",
+      "note": "Full PDF page 264, printed 250, including the part of article 096 and its figures."
+    }
+  ],
+  "images": []
+}

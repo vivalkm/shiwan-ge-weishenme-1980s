@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B171-数学_1-034-8ddb45201d",
+  "kind": "article_transcription",
+  "article_id": "数学_1:034",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "8ddb45201d5bd91d43dee2c74fb0d8febf51190b73388e0d46b45e46912f8930",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:31:01.918409+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 77. Independent heading, full opening sum, classroom figure and all seven printed example rows with underlined pivots. Printed 78: closing paragraph through 路明 above the independent question about two-digit squares ending in 5.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    91,
+    92
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "从I加到n再返回加到I的数怎样速算？",
+      "after": "从1加到n再返回加到1的数怎样速算？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "79",
+      "after": "78",
+      "why": "Verified printed folio."
+    },
+    {
+      "target": "p001",
+      "before": "在一个数学俱乐部游艺牌上写着这样一道题：1+2+3+4+5+4+3+2+1=？你能很快地答出来吗？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "有的人老老实实地加起来，当然也得到了结果，但是这不符合要求啊。那么，怎样来速算呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "先看看下面的例子不用多写了，你就可以发现，凡是从1加到某一个数（即n），再反过来加到1，结果都等于到头那个数（n）的平方。如果你记住了这个有趣的关系，那么，对于任意的这样相加法，都可以很快答上来了。我们不是谈到过大数学家高斯的故事吗？老师出了从1加到100等于多少的题目，小高斯很快答出来是5050。如果把这个题目再变得难一点同从1加到100，再加回到1，一共是多少？你也很容易知道这一定是1002=10000了。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "为什么末位数是5的两位数的平方可以速算？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "如果你不用笔算，能很快地说出一个末位数是5的两位数的平方数吗？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "例如：35的平方是多少呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p007",
+      "before": "这类题目，我们利用代数知识，就可以进行速算。末位数是5的两位数平方，就等于用比十位数大1的数乘十位数，再在所得的积后加25。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p008",
+      "before": "请看：35的平方，等于十位数3加1后，乘以十位数3再在这乘积12的后面写上25就行了，也就是1225。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p009",
+      "before": "为什么这样速算是对的呢？原来，任何一个末位数是5的两位数都可以写成10a+5,a代表十位数。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p010",
+      "before": "有一个代数公式：（a+b）2=a2+2a6+68。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p011",
+      "before": "因此，末位数是5的两位数的平方都可以写成也就是用a乘上比a大1的数（a+1），然后在它的后面写上25，就得到它的平方数了。这也就是我们所说的速算法的根据。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "在一个数学俱乐部的游艺牌上写着这样一道题：1＋2＋3＋4＋5＋6＋7＋8＋9＋8＋7＋6＋5＋4＋3＋2＋1＝？你能很快地答出来吗？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "有的人老老实实地加起来，当然也得到了结果，但是这不符合要求啊。那么，怎样来速算呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "先看看下面的例子：",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "1＋2̲＋1＝4＝2²\n1＋2＋3̲＋2＋1＝9＝3²\n1＋2＋3＋4̲＋3＋2＋1＝16＝4²\n1＋2＋3＋4＋5̲＋4＋3＋2＋1＝25＝5²\n1＋2＋3＋4＋5＋6̲＋5＋4＋3＋2＋1＝36＝6²\n⋮\n1＋2＋3＋4＋5＋6＋7＋8＋9̲＋8＋7＋\n6＋5＋4＋3＋2＋1＝81＝9²\n⋮\n1＋2＋3＋4＋5＋6＋7＋8＋9＋10＋11＋12＋1̲3̲＋12＋\n11＋10＋9＋8＋7＋6＋5＋4＋3＋2＋1＝169＝13²\n⋮",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "不用多写了，你就可以发现，凡是从1加到某一个数（即 n），再返过来加到1，结果都等于到头那个数（n）的平方。如果你记住了这个有趣的关系，那么，对于任意的这样相加法，都可以很快答上来了。我们不是谈到过大数学家高斯的故事吗？老师出了从1加到100等于多少的题目，小高斯很快答出来是5050。如果把这个题目再变得难一点，问从1加到100，再加回到1，一共是多少？你也很容易知道这一定是100²＝10000了。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p077_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-palindromic-sum-chalkboard",
+      "before": "",
+      "after": "assets/restored/数学_1/034-palindromic-sum-chalkboard.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Full PDF page 91, printed 77, including the part of article 034 and its figures."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Full PDF page 92, printed 78, including the part of article 034 and its figures."
+    }
+  ],
+  "images": []
+}

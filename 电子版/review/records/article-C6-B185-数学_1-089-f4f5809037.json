@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B185-数学_1-089-f4f5809037",
+  "kind": "article_transcription",
+  "article_id": "数学_1:089",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "f4f5809037fab1e41e711f5165b2acb737d61a86fb20d54d4b4277e304b9c22b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:40:55.721132+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans.  \nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    248,
+    249,
+    250
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么直径增大|倍，球的体积就增大到8倍？",
+      "after": "为什么直径增大1倍，球的体积就增大到8倍？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "赵宪初",
+      "after": "赵易林",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "一碗糯米粉可以搓100只汤团；如果要搓直径比原来大1倍的100只汤团，该用几碗糯米粉？也许你会说：要用两碗糯米粉：不，太少了。那么四碗？还是少！告诉你，要用八碗糯米粉。",
+      "after": "一碗糯米粉可以搓100只汤团；如果要搓直径比原来大1倍的100只汤团，该用几碗糯米粉？也许你会说：要用两碗糯米粉！不，太少了。那么四碗？还是少！告诉你，要用八碗糯米粉。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002",
+      "before": "两个铅球，左边一个的直径比右边一个大1倍。倘若右边一个铅球重5斤左边一个铅球重多少斤？如果你猜它重40斤，那就猜对了。因为40斤是5斤的8倍。",
+      "after": "两个铅球，左边一个的直径比右边一个大1倍。倘若右边一个铅球重5斤，左边一个铅球重多少斤？如果你猜它重40斤，那就猜对了。因为40斤是5斤的8倍。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p002b",
+      "before": "",
+      "after": "为什么直径增大1倍，球的体积就增大到8倍呢？",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p003",
+      "before": "我们通常说这和那相差1倍，在数学上就是指这样东西是那样东西的2倍。如果甲球直径比乙球大1倍，也就是甲球直径是乙球的2倍。设乙球的直径是d，那么甲球直径就该是2d。",
+      "after": "我们通常说这和那相差1倍，在数学上就是指这样东西是那样东西的2倍。如果甲球的直径比乙球大1倍，也就是甲球的直径是乙球的2倍。设乙球的直径是d，那么，甲球的直径就该是2d。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004",
+      "before": "球的体积公式是其中，V就是球的体积，d是球的直径。",
+      "after": "球的体积公式是：",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq001",
+      "before": "",
+      "after": "V = (1/6)πd³，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p004b",
+      "before": "",
+      "after": "其中，V就是球的体积，d是球的直径。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p005",
+      "before": "这样，我们可以求出甲、乙两球的体积来了。V甲ー言が（2の）＝8言なな。",
+      "after": "这样，我们可以求出甲、乙两球的体积来了。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq002",
+      "before": "",
+      "after": "∴ V甲 = (1/6)π(2d)³ = 8·(1/6)πd³，\nV乙 = (1/6)πd³，",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "eq003",
+      "before": "",
+      "after": "可见，　V甲 = 8V乙。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006",
+      "before": "可见因此，搓直径比原来大1倍的汤团，就要用8倍数量的米粉。至于铅球，它的重量是和它的体积成比例的。铅球甲的体积是乙的8倍，因此，甲球的重量也是乙球8事实上，不只是球有这样的性质。一切相似多面体，只要对应的边长（或棱长）增大1倍，体积就要增到8倍。例如，立方体就有这种关系。",
+      "after": "因此，搓直径比原来大1倍的汤团，就要用8倍数量的糯米粉。至于铅球，它的重量是和它的体积成比例的。铅球甲的体积是乙的8倍，因此，甲球的重量也是乙球的8倍。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "p006b",
+      "before": "",
+      "after": "事实上，不只是球有这样的性质。一切相似的多面体，只要对应的边长（或棱长）增大1倍，体积就要增到8倍。例如，立方体就有这种关系。",
+      "why": "Restored printed prose or equations."
+    },
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/数学_1/p235_0.jpg",
+      "after": "replaced with source blocks",
+      "why": "Avoid duplicates and remove misread legacy captions."
+    },
+    {
+      "target": "fig-balance",
+      "before": "",
+      "after": "assets/restored/数学_1/089-balance.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-cubes",
+      "before": "",
+      "after": "assets/restored/数学_1/089-cubes.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Full PDF page 248, printed 234, including the part of article 089 and its figures."
+    },
+    {
+      "pdf_page": 249,
+      "view": "full_page",
+      "note": "Full PDF page 249, printed 235, including the part of article 089 and its figures."
+    },
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "Full PDF page 250, printed 236, including the part of article 089 and its figures."
+    }
+  ],
+  "images": []
+}

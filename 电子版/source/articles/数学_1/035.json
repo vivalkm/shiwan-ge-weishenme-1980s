@@ -4,19 +4,71 @@
   "volume_id": "数学_1",
   "legacy_n": 35,
   "title": "任何两位数的平方都可以速算吗？",
-  "author": "",
+  "author": "邱调梅",
   "blocks": [
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "末位数是5的两位数的平方可以速算，那么，末位数不可以。譬如：272、98”…都有办法速算。我们从代数公式上面的各数，用（2）式右边的式子运算都比较快，因为对于某些两位以上的数，也可用这方法进行速算。",
-      "pdf_pages": null
+      "text": "末位数是5的两位数的平方可以速算，那么，末位数不是5的任何两位数的平方，都可以速算吗？",
+      "pdf_pages": [
+        93
+      ]
+    },
+    {
+      "id": "p001a",
+      "kind": "paragraph",
+      "text": "可以的。譬如：27²、98²……都有办法速算。我们从代数公式：",
+      "pdf_pages": [
+        93
+      ]
+    },
+    {
+      "id": "eq-difference",
+      "kind": "equation",
+      "text": "a²−b²=(a+b)(a−b)。    （1）\n得\n a²=(a+b)(a−b)+b²。    （2）",
+      "pdf_pages": [
+        93
+      ]
+    },
+    {
+      "id": "p001b",
+      "kind": "paragraph",
+      "text": "上面的各数，用（2）式右边的式子运算都比较快，因为",
+      "pdf_pages": [
+        93
+      ]
+    },
+    {
+      "id": "eq-27-98",
+      "kind": "equation",
+      "text": "27²=(27+3)(27−3)+9\n   =30×24+9\n   =720+9\n   =729。\n98²=(98+2)(98−2)+4\n   =100×96+4\n   =9600+4\n   =9604。",
+      "pdf_pages": [
+        94
+      ]
+    },
+    {
+      "id": "p001c",
+      "kind": "paragraph",
+      "text": "对于某些两位以上的数，也可用这方法进行速算。",
+      "pdf_pages": [
+        94
+      ]
+    },
+    {
+      "id": "eq-104",
+      "kind": "equation",
+      "text": "例如：104²=(104−4)(104+4)+16\n          =100×108+16\n          =10800+16\n          =10816。",
+      "pdf_pages": [
+        94
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "例如如果你熟练以后，把中间的步骤省掉，就可以很快地算出来了。",
-      "pdf_pages": null
+      "text": "如果你熟练以后，把中间的步骤省掉，就可以很快地算出来了。",
+      "pdf_pages": [
+        94
+      ]
     }
   ],
   "source": {
@@ -54,8 +106,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C6-B172-数学_1-035-33f23609c4"
+    ]
   },
   "publication": {
     "cids": [

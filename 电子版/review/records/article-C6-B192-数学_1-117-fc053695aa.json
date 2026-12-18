@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B192-数学_1-117-fc053695aa",
+  "kind": "article_transcription",
+  "article_id": "数学_1:117",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "fc053695aa6fa36fd3cb9b4e0733692ceabe713f43143ee3714f443edde7af07",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:57:27.488494+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 314; observed fragments: 数学_1:116, 数学_1:117. Printed 315; observed fragments: 数学_1:117. Printed 316; observed fragments: 数学_1:117. Printed 317; observed fragments: 数学_1:117. Printed 318; observed fragments: 数学_1:117.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    328,
+    329,
+    330,
+    331,
+    332
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "十进位制与二进位制是怎样换算的。为什么电子计算机要把数表示为二进制浮点数？",
+      "after": "为什么电子计算机要把数表示为二进制浮点数？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "319",
+      "after": "318",
+      "why": "Verified original folios."
+    },
+    {
+      "target": "p001",
+      "before": "我们在日常生活中遇到的许多数，它们有一个共同的特点，就是小数点的位置都是固定的。例如，圆周率“=3.1416，它的小数点固定在3与1之间。V3=1.7321，它的小数点固定在1与7之间。光在真空中传播的速度C=299792.4562公里/秒，它的小数点固定在2与4之间。这种小数点具有固定位置的数，我们就称为定点数。",
+      "after": "我们在日常生活中遇到的许多数，它们有一个共同的特点，就是小数点的位置都是固定的。例如，圆周率π=3.1416，它的小数点固定在3与1之间。√3=1.7321，它的小数点固定在1与7之间。光在真空中传播的速度C=299792.4562公里/秒，它的小数点固定在2与4之间。这种小数点具有固定位置的作用，我们就称为定点数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p002",
+      "before": "为方便起见，光的速度可以近似地取为300000公里/秒，或写成3x10°公里/秒，也就是说，把原来数写成一个数再乘上一个10的乘幂的形式。当然，我们还可以把原来的数写成一个10的乘幂乘上一个纯小数的形式，例如10°x0.3、10°x0.003等等，这些数的小数点是浮动的但它们都表示同一个数。又例如，-32.147可以写成-10+2x0.32147或-10+3x0.032147等等。-0.0027可以写成-10-2x0.27或-10-1x0.027等等。",
+      "after": "为方便起见，光的速度可以近似地取为300000公里/秒，或写成3×10⁵公里/秒，也就是说，把原来的数写成一个数再乘上一个10的乘幂的形式。当然，我们还可以把原来的数写成一个10的乘幂乘上一个纯小数的形式，例如10⁶×0.3、10⁸×0.003等等，这些数的小数点是浮动的，但它们都表示同一个数。又例如，−32.147可以写成−10⁺²×0.32147或−10⁺³×0.032147等等。−0.0027可以写成−10⁻²×0.27或−10⁻¹×0.027等等。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003",
+      "before": "一般地，任何一个十进制数，都可以表示成下列形式的浮点数野符-X（+）二土10紧靠等号“土”表示X（+）的正负号，称为数符。中称为阶数，它是十进制表示的零和正整数。♪前面的“士”表示阶数的正负号，称为阶符。q称为尾数，它是十进制表示的零和正小数，即根据这一规定，我们只讨论尾数是纯小数的浮点数，例+10-1x0.027等等，而不讨论-10+1x3.2147、+10-1x27等形式的数。虽然这样，当我们把一个十进制数化成浮点数时，结果并不是唯一的。如果我们要求即要求尾数第一位小数不为零时，那么，一个十进制数就能化成唯一确定的浮点数，这个数就称为十进制浮点规格化数。例如，-10+2x0.32147就是浮点规格化数，而-10+3x0.032147、—10+x0.0032147等都是浮点非规格化数。因为它们尾数的第一位小数是零。",
+      "after": "一般地，任何一个十进制数，都可以表示成下列形式的浮点数：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-decimal-floating-format",
+      "before": "",
+      "after": "X（十）=±10^(±p)×q\n等号后的±：数符；指数的±：阶符；p：阶数；q：尾数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "紧靠等号的“±”表示X（十）的正负号，称为数符。p称为阶数，它是十进制表示的零和正整数。p前面的“±”表示阶数的正负号，称为阶符。q称为尾数，它是十进制表示的零和正小数，即",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-decimal-mantissa-range",
+      "before": "",
+      "after": "0≤q<1。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003b",
+      "before": "",
+      "after": "根据这一规定，我们只讨论尾数是纯小数的浮点数，例如，−10⁺²×0.32147、+10⁻²×0.27、−10⁺³×0.032147、+10⁻¹×0.027等等，而不讨论−10⁺¹×3.2147、+10⁻⁴×27等形式的数。虽然这样，当我们把一个十进制数化成浮点数时，结果并不是唯一的。如果我们要求",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-decimal-normalized-range",
+      "before": "",
+      "after": "1/10≤q<1。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p003c",
+      "before": "",
+      "after": "即要求尾数的第一位小数不为零时，那么，一个十进制数就能化成唯一确定的浮点数，这个数就称为十进制浮点规格化数。例如，−10⁺²×0.32147就是浮点规格化数，而−10⁺³×0.032147、−10⁺⁴×0.0032147等都是浮点非规格化数。因为它们尾数的第一位小数是零。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p004",
+      "before": "同理，二进制数0.0011（二）可以写成2-1x0.011（二）或2-10x0.11（二）等，－1101.011（=）可以写成-2+100x0.1101011（二）或-2+101x0.01101011（二）等。",
+      "after": "同理，二进制数0.0011（二）可以写成2⁻¹×0.011（二）或2⁻¹⁰×0.11（二）等，−1101.011（二）可以写成−2⁺¹⁰⁰×0.1101011（二）或−2⁺¹⁰¹×0.01101011（二）等。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005",
+      "before": "一般地，任何一个二进制数都可以表示成下列形式的浮点数紧靠等号“土”表示x（二）的正负号，称为数符。阶数↑是二进制表示的零和正整数。♪前面的“士”表示阶数正负号，称为阶符。尾数q是二进制表示的零和正小数，閉如果我们要求即要求尾数的第一位小数不为零时，那么，一个二进制数就能化成唯一确定的浮点数，这个数就称为二进制浮点规格化数。例如，-2+10x0.1001就是一个浮点规格化数，而-2+11x0.01001.或-2+100x0.001001等都是浮点非规格化数。因为它们尾数的第一位小数是零。",
+      "after": "一般地，任何一个二进制数都可以表示成下列形式的浮点数：",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-binary-floating-format",
+      "before": "",
+      "after": "X（二）=±2^(±p)×q\n等号后的±：数符；指数的±：阶符；p：阶数；q：尾数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "紧靠等号的“±”表示x（二）的正负号，称为数符。阶数p是二进制表示的零和正整数。p前面的“±”表示阶数的正负号，称为阶符。尾数q是二进制表示的零和正小数，即",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-binary-mantissa-range",
+      "before": "",
+      "after": "0≤q<1。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005b",
+      "before": "",
+      "after": "如果我们要求",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-binary-normalized-range",
+      "before": "",
+      "after": "1/2≤q<1，",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p005c",
+      "before": "",
+      "after": "即要求尾数的第一位小数不为零时，那么，一个二进制数就能化成唯一确定的浮点数，这个数就称为二进制浮点规格化数。例如，−2⁺¹⁰×0.1001就是一个浮点规格化数，而−2⁺¹¹×0.01001或−2⁺¹⁰⁰×0.001001等都是浮点非规格化数。因为它们尾数的第一位小数是零。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p007",
+      "before": "参与运算的各个数，存放在计算机的存贮器各个单元里，各个单元由许多小元件构成，单元里的小元件个数就是这个单元的长度，称作“字长”。不同的计算机，字长也往往不同，有16位，有42位、48位，等等。",
+      "after": "参与运算的各个数，存放在计算机的存贮器各个单元里，各个单元由许多小元件构成，单元里的小元件个数就是这个单元的长度，称作“字长”。不同的计算机，字长也往往不同，有的16位，有的42位、48位，等等。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p008",
+      "before": "假使有一个单元的字长为10位，可以把第10位（自左至右）定作数符号位（用0代表正，1代表负），又规定小数点在第9、10位之间。这样，一个单元里所表示的二进制定点数W（ニ）=士o.S.SzS…",
+      "after": "假使有一个单元的字长为10位，可以把第10位（自左至右）定作数的符号位（用0代表正，1代表负），又规定小数点在第9、10位之间。这样，一个单元里所表示的二进制定点数x（二）=±0.S₁S₂S₃……S₉，形式就是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-fixed-point-word",
+      "before": "",
+      "after": " ± │ S₁ │ S₂ │ S₃ │ S₄ │ S₅ │ S₆ │ S₇ │ S₈ │ S₉\n符号位；小数点在符号位和S₁之间。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p009",
+      "before": "…••Sg，形式就是容易看出，这个单元所能表示的二进制定点数的范围是由此可见，对于字长是10位的计算机单元，只能表示具有9个二进制数字的小数。",
+      "after": "容易看出，这个单元所能表示的二进制定点数的范围是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "eq-fixed-point-range",
+      "before": "",
+      "after": "−0.111111111≤x（二）≤0.111111111。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p009a",
+      "before": "",
+      "after": "由此可见，对于字长是10位的计算机单元，只能表示具有9个二进制数字的小数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p010",
+      "before": "为了扩大一个单元所能表示的数的范围，我们可以将字长为10位的单元来表示一个浮点规格化数。例如把第10位定为阶符（0代表正，1代表负），第9、8、7位定为阶数Pipafa，第6位为数符，第5～1位为尾数的各位数字。那么，二进制浮点规格数*（二）=土2+38t•0.9192989:95在单元中的形式是数符它能表示的最大绝对值为2111.0.11111（二）=27•（1-2-5）（4）最小绝对值为2-11.0.10000（二）=2-7.0.5（+）。",
+      "after": "为了扩大一个单元所能表示的数的范围，我们可以将字长为10位的单元来表示一个浮点规格化数。例如把第10位定为阶符（0代表正，1代表负），第9、8、7位定为阶数p₁p₂p₃，第6位为数符，第5～1位为尾数的各位数字。那么，二进制浮点规格数x（二）=±2^(±p₁p₂p₃)·0.q₁q₂q₃q₄q₅在单元中的形式是",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "table-floating-point-word",
+      "before": "",
+      "after": " ± │ p₁ │ p₂ │ p₃ │ ± │ q₁ │ q₂ │ q₃ │ q₄ │ q₅\n阶符    阶数       数符            尾数",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p010a",
+      "before": "",
+      "after": "它能表示的最大绝对值为2¹¹¹·0.11111（二）=2⁷·(1−2⁻⁵)（十），最小绝对值为2⁻¹¹¹·0.10000（二）=2⁻⁷·0.5（十）。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "p011",
+      "before": "由此可见，对同样字长的计算机，用浮点数表示的数值范围比用定点数表示的数值范围大得多。电子计算机要算的题目，数值范围往往很大，特别是科学计算、天文计算等等，如果用定点数，计算机的字长就要很长，这样，计算机设备就要很庞大，这不但不经济，而且也影响可靠性。所以，通用电子计算机往往采用浮点数。",
+      "after": "由此可见，对同样字长的计算机，用浮点数表示的数值范围比用定点数表示的数值范围大得多。电子计算机要算的题目，数值范围往往很大，特别是科学计算、天文计算等等，如果用定点数，计算机的字长就要很长，这样，计算机的设备就要很庞大，这不但不经济，而且也影响可靠性。所以，通用电子计算机往往采用浮点数。",
+      "why": "Restored printed prose, table or equations."
+    },
+    {
+      "target": "fig-annotated-decimal-format",
+      "before": "",
+      "after": "assets/restored/数学_1/117-annotated-decimal-format.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-annotated-binary-format",
+      "before": "",
+      "after": "assets/restored/数学_1/117-annotated-binary-format.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-fixed-point-bit-fields",
+      "before": "",
+      "after": "assets/restored/数学_1/117-fixed-point-bit-fields.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-floating-point-bit-fields",
+      "before": "",
+      "after": "assets/restored/数学_1/117-floating-point-bit-fields.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 328,
+      "view": "full_page",
+      "note": "Full PDF page 328, printed 314, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 329,
+      "view": "full_page",
+      "note": "Full PDF page 329, printed 315, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 330,
+      "view": "full_page",
+      "note": "Full PDF page 330, printed 316, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 331,
+      "view": "full_page",
+      "note": "Full PDF page 331, printed 317, including the part of article 117 and its figures."
+    },
+    {
+      "pdf_page": 332,
+      "view": "full_page",
+      "note": "Full PDF page 332, printed 318, including the part of article 117 and its figures."
+    }
+  ],
+  "images": []
+}

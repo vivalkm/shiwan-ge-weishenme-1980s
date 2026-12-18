@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "article-C6-B181-数学_1-073-000e3a8827",
+  "kind": "article_transcription",
+  "article_id": "数学_1:073",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "000e3a88271371f7621e617957215eccbf41510474c75e0f940bb89a88f8cd62",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-17T23:39:28.703666+00:00",
+  "method": "Full scan transcription comparison by independent reviewers.\ntitle_author: Printed heading and closing byline compared.\nbody: All paragraphs compared on the full original scans. Printed 198. Separate title, balance picture and first trapezoid construction; continued text crosses after 连. Printed 199. Completes first method, includes second diagram and method, concludes at 陈恕行 before the separate flooring heading.\nformulas_tables: Compared in-text symbols and numbers; no standalone tables.\nfigures_captions: Cropped original figures and preserved printed labels or separate captions.\nomissions_duplicates: Verified line/paragraph flow and removed duplicate legacy figures.\narticle_boundaries: Checked first heading, folios and end byline against adjacent questions.",
+  "pdf_pages": [
+    212,
+    213
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "怎样用简单的方法求出棉形的重心？",
+      "after": "怎样用简单的方法求出梯形的重心？",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "陈恕行",
+      "why": "Restored from full scan."
+    },
+    {
+      "target": "p001",
+      "before": "如果拿一块厚薄均匀的硬纸板任意剪一个图形，并把它搁在针尖上，一般情况下这块纸板很快就掉下来，但是，如果针尖位置选得恰当，这块纸板可以在针尖上保持平衡，这个位置就是平面图形的重心。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p002",
+      "before": "圆的重心就在圆心上，三角形（薄板）的重心在其中线的交点上，平行四边形的重心是在其对角线的交点上。这些是大家都很熟悉的。但是，能不能用一个简单的办法来求得梯形的重心呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p003",
+      "before": "图里，梯形ABCD，我们把AD中点P，和BC中点Q连结起来，梯形的重心G就应该在PQ的连线上。但是究竟在线段PQ上的哪一点呢？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p004",
+      "before": "我们知道，既然样形是由两个三角形拼合而成的，那么，就有可能把样形的问题转化为三角形的问题，利用这两个三角形的重心去找出样形的重心。于是，连结梯形的对角线BD，把样形分成两个三角形ABD和BCD，找出这两个三角形的重心Gi和Gz，再连结G,G，则样形的重心G应该在线段G,Gz上，因此，PO和GiGa的交点G就是棉形的重心。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p005",
+      "before": "还有一个求梯形ABCD的重心的更为简便的方法。这就是，先把AD延长到E，使DE=BC，把CB延长到F，使BF=AD，连结EF；再连结AD中点P和BC的中点Q。那么，EF和PQ的交点G就是棉形的重心。",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p006",
+      "before": "你不妨做个实验试一试，再想一想，究竟什么道理？",
+      "after": "",
+      "why": "Restored printed paragraph structure."
+    },
+    {
+      "target": "p001",
+      "before": "",
+      "after": "如果拿一块厚薄均匀的硬纸板任意剪一个图形，并把它搁在针尖上，一般情况下这块纸板很快就掉下来，但是，如果针尖位置选得恰当，这块纸板可以在针尖上保持平衡，这个位置就是平面图形的重心。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p002",
+      "before": "",
+      "after": "圆的重心就在圆心上，三角形（薄板）的重心在其中线的交点上，平行四边形的重心是在其对角线的交点上。这些是大家都很熟悉的。但是，能不能用一个简单的办法来求得梯形的重心呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "",
+      "after": "图里，梯形 ABCD，我们把 AD 的中点 P，和 BC 的中点 Q 连结起来，梯形的重心 G 就应该在 PQ 的连线上。但是究竟在线段 PQ 上的哪一点呢？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "",
+      "after": "我们知道，既然梯形是由两个三角形拼合而成的，那么，就有可能把梯形的问题转化为三角形的问题，利用这两个三角形的重心去找出梯形的重心。于是，连结梯形的对角线 BD，把梯形分成两个三角形 ABD 和 BCD，找出这两个三角形的重心 G₁ 和 G₂，再连结 G₁G₂，则梯形的重心 G 应该在线段 G₁G₂ 上，因此，PQ 和 G₁G₂ 的交点 G 就是梯形的重心。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "",
+      "after": "还有一个求梯形 ABCD 的重心的更为简便的方法。这就是，先把 AD 延长到 E，使 DE＝BC，把 CB 延长到 F，使 BF＝AD，连结 EF；再连结 AD 的中点 P 和 BC 的中点 Q。那么，EF 和 PQ 的交点 G 就是梯形的重心。",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "",
+      "after": "你不妨做个实验试一试，再想一想，究竟什么道理？",
+      "why": "Restored missing original equation or paragraph."
+    },
+    {
+      "target": "fig-cardboard-centroid-balance",
+      "before": "",
+      "after": "assets/restored/数学_1/073-cardboard-centroid-balance.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-trapezoid-two-centroids",
+      "before": "",
+      "after": "assets/restored/数学_1/073-trapezoid-two-centroids.png",
+      "why": "Retained directly from the original scan."
+    },
+    {
+      "target": "fig-trapezoid-centroid-extension",
+      "before": "",
+      "after": "assets/restored/数学_1/073-trapezoid-centroid-extension.png",
+      "why": "Retained directly from the original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Full PDF page 212, printed 198, including the part of article 073 and its figures."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Full PDF page 213, printed 199, including the part of article 073 and its figures."
+    }
+  ],
+  "images": []
+}
