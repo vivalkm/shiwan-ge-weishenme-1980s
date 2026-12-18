@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-044-17b3978a20",
+  "kind": "article_transcription",
+  "article_id": "气象_1:044",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "17b3978a2018360d812c259ff97158950f25b8220de7443294c411a638120254",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:36:50.703186+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈世训.\nbody: Complete original drought explanation and terms checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered both original insets and embedded air labels while excluding adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-north-china-spring-drought-map",
+      "before": "assets/restored/气象_1/044-north-china-spring-drought-map.png",
+      "after": "assets/restored/气象_1/044-north-china-spring-drought-map-full.png",
+      "why": "Original complete figure PDF 108, normalized box ((0.157, 0.546, 0.747, 0.887), (0.157, 0.546, 0.391, 0.613), (0.157, 0.613, 0.546, 0.721), (0.157, 0.721, 0.747, 0.887))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Original PDF 108 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 109,
+      "view": "full_page",
+      "note": "Original PDF 109 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Original PDF 110 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

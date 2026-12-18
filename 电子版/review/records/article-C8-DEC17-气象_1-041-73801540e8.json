@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-041-73801540e8",
+  "kind": "article_transcription",
+  "article_id": "气象_1:041",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "73801540e83bec21476a6a82838e56dd9f6f76ca7db97ac3424a309fb37d7601",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:36:40.329918+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 蒋德隆.\nbody: Complete original descriptive meteorology, folios and credited author checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored full rain lines and original foreground.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    103,
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-spring-rain-on-crops",
+      "before": "assets/restored/气象_1/041-spring-rain-on-crops.png",
+      "after": "assets/restored/气象_1/041-spring-rain-on-crops-full.png",
+      "why": "Original complete figure PDF 104, normalized box (0.221, 0.14, 0.835, 0.439)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Original PDF 103 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Original PDF 104 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Original PDF 105 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

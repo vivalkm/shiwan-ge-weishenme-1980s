@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-043-95365060df",
+  "kind": "article_transcription",
+  "article_id": "气象_1:043",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "95365060dfcd12758ad89e98bc31f6aa763645cdbc023313552c1ddb5eedce7b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T03:36:47.224673+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 杨炎明.\nbody: Complete original forest and upland meteorology prose compared.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered complete figure, excluding adjoining prose at left.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-forest-evapotranspiration-and-uplift",
+      "before": "assets/restored/气象_1/043-forest-evapotranspiration-and-uplift.png",
+      "after": "assets/restored/气象_1/043-forest-evapotranspiration-and-uplift-full.png",
+      "why": "Original complete figure PDF 107, normalized box ((0.091, 0.616, 0.804, 0.883), (0.578, 0.616, 0.804, 0.649), (0.491, 0.649, 0.804, 0.685), (0.091, 0.685, 0.804, 0.883))."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Original PDF 106 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Original PDF 107 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Original PDF 108 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

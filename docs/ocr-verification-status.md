@@ -51,7 +51,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r30`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r31`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -331,6 +331,12 @@ Neighboring historical holds and unsafe scopes were not reopened. For reader
 integration, stable-ID URLs/search remain the first change. Verify visible scan
 captions as well: the structured-image renderer currently places standalone
 caption text in a screen-reader-only span.
+
+Next safe scan pass recovered two clipped source labels in Earth I 116 and
+the complete original figures in Meteorology I 041–044. Article prose in those
+ranges and Meteorology I 045 matched the original. Continue with separate safe
+scan-review ranges; the existing browser baseline is still the app handoff
+reference, not a reason to delay text and figure corrections.
 
 ## Offline release preflight
 
