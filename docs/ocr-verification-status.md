@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r5`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r6`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -67,8 +67,19 @@ position 38 as inferred (F174). Earth Science I 017 remains text-verified.
 The visual/whole-page counts therefore each fall by one, without removing
 any verified articles.
 
-Next audit: Math I 039–041, Earth Science I 016/018/019, and Plant I
-017–019 after checking the findings queue; do not reopen held procedures.
+Two consecutive follow-up waves checked Math I 039–045, Earth Science I
+016/018–022, Plant I 017–022, Plant II 067–073, and Meteorology I 109–114.
+Applied scan-confirmed corrections to 13 articles: Math I 040/043/044,
+Earth Science I 016, Plant I 017–020/022, Plant II 070/073, and Meteorology I
+113/114. Replaced ten clipped figures, retained the printed pronunciation
+in Plant II 070, and removed the misplaced duplicate illustration from
+Plant I 022 (its complete original remains under 021). Plant II 072
+remains on editorial hold and was not reopened. The verified article
+total remains 1,620; the other 282 entries are excluded from the local reader.
+
+Next audit: Math I 046–048, Earth Science I 023–025, Plant I 023–025,
+Plant II 063–066, and Meteorology I 115–118. Screen titles and the
+findings queue before rendering; keep existing editorial holds intact.
 
 ## Offline release preflight
 

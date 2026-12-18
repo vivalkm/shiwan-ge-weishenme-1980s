@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-020-5ee2a21915",
+  "kind": "article_transcription",
+  "article_id": "植物_1:020",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "5ee2a219152f8c72847948221d8b0867a2e2af7d49213dbc0b910735b6fef554",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:34:21.882536+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Full prose and folios independently checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored missing ground strokes at lower edge of original grove illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bamboo-grove-and-foresters",
+      "before": "assets/restored/植物_1/020-bamboo-grove-and-foresters.png",
+      "after": "assets/restored/植物_1/020-bamboo-grove-and-foresters-full.png",
+      "why": "Original complete figure PDF 56, normalized box (0.535, 0.612, 0.89, 0.884)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Printed 41 opens the bamboo article after the previous credit; complete grove figure."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Printed 42 body through signed 汪嘉熙 ending."
+    }
+  ],
+  "images": []
+}

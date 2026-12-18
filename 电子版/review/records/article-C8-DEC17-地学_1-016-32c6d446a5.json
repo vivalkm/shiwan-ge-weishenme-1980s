@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-地学_1-016-32c6d446a5",
+  "kind": "article_transcription",
+  "article_id": "地学_1:016",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "32c6d446a54e17ad6ae614b05159abd8427205b9df8f960d6a2339b2a4c450be",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:32:36.363029+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 石工.\nbody: Independent complete scan comparison; no prose changes.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recropped complete map panels to retain rightmost Australia labels and exclude adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    47,
+    48,
+    49,
+    50
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig002",
+      "before": "assets/restored/地学_1/016-p049-ocr-02.svg",
+      "after": "assets/restored/地学_1/016-p049-ocr-02-full.png",
+      "why": "Original complete figure PDF 49, normalized box (0.061, 0.126, 0.554, 0.582)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed 34 opens heading and discussion."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed 35 intact first map illustration."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Printed 36 second map figure restored in full, including 澳大利亚 labels."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Printed 37 concluded at 石工 before 017."
+    }
+  ],
+  "images": []
+}

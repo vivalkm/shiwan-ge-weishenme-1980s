@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-040-6f45fc48ed",
+  "kind": "article_transcription",
+  "article_id": "数学_1:040",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "6f45fc48ed592ec92968ddb44b87c8290ed0b2822b1542a7689fe2e182abe67f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:32:32.987757+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 赵宪初.\nbody: Complete original prose and mathematical expressions checked; restored 的.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No case-specific illustration.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    114,
+    115,
+    116
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "用循环制进行比赛场数该怎样计算呢？",
+      "after": "用循环制进行的比赛场数该怎样计算呢？",
+      "why": "PDF115 visually prints 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Printed 100 opens article after previous credit."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Printed 101 original wording and full formula sequence."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Printed 102 closes at 赵宪初."
+    }
+  ],
+  "images": []
+}

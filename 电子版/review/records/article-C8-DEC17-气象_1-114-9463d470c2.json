@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-气象_1-114-9463d470c2",
+  "kind": "article_transcription",
+  "article_id": "气象_1:114",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "9463d470c25ae69cc707a5f7275fb64bedca76d38ae150c6e9100fc17bb33684",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:34:28.151686+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 李叔廷.\nbody: Compared exact prose and seam; no wording edits.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recropped original apparatus drawing, preserving ground and stool while excluding neighboring prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    232,
+    233
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-white-stevenson-screen",
+      "before": "assets/restored/气象_1/114-white-stevenson-screen.png",
+      "after": "assets/restored/气象_1/114-white-stevenson-screen-full.png",
+      "why": "Original complete figure PDF 232, normalized box (0.534, 0.479, 0.841, 0.836)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed 217 heading, opening prose and complete white instrument screen artwork."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed 218 closing paragraphs and 李叔廷 credit."
+    }
+  ],
+  "images": []
+}

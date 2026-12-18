@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-022-1b87e59567",
+  "kind": "article_transcription",
+  "article_id": "植物_1:022",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1b87e59567137beb4e760e818d29f9a57444d576ed46f7766f66f4f7d23dee71",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:34:02.335997+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 严德庆.\nbody: Complete prose checked with one omitted character restored.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: No original article illustration. Removed a duplicate legacy overlay that belonged to 021.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    59,
+    60
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "厚可达到三寸",
+      "after": "厚的可达到三寸",
+      "why": "PDF60 visibly includes 的 after 厚."
+    },
+    {
+      "target": "figure ownership",
+      "before": "assets/illus/植物_1/p044_0.jpg",
+      "after": "No illustration in 022; full source image is in 021",
+      "why": "The PDF59 illustration is in the article above 022, with no newly headed illustration under 022."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 59,
+      "view": "full_page",
+      "note": "Printed 44 heading after the end of 021; the diagram at the top belongs to 021."
+    },
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Printed 45 exact p003 and signed 严德庆 ending."
+    }
+  ],
+  "images": []
+}

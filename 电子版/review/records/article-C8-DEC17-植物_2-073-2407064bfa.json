@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-073-2407064bfa",
+  "kind": "article_transcription",
+  "article_id": "植物_2:073",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "2407064bfa73a6ab7ec312762f147253ed2f7f946080c05fdcf47419ac45b292",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:33:24.681180+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈曾逸.\nbody: Independent scan reading found no text differences.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored the lower leaf cluster and complete vine without surrounding prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-woody-climbing-sugar-plant",
+      "before": "assets/restored/植物_2/073-woody-climbing-sugar-plant.png",
+      "after": "assets/restored/植物_2/073-woody-climbing-sugar-plant-full.png",
+      "why": "Original complete figure PDF 157, normalized box (0.06409, 0.096711, 0.403866, 0.354605)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed 141 heading and opening prose."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed 142 original whole vine illustration and 陈曾逸 credit."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_2-070-7dec314e8f",
+  "kind": "article_transcription",
+  "article_id": "植物_2:070",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "7dec314e8f96b9682d5b34a9ff71f2514925d70f61d1d537e5b698bb2a464371",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:33:21.276007+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 陈忠毅.\nbody: Full article scan comparison including original pronunciation gloss.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Verified all three complete figures and printed 叶/果实/花 annotations.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    149,
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "夏天当蒴果成熟",
+      "after": "夏天当蒴〔shuò〕果成熟",
+      "why": "PDF150 original prints the pronunciation shuò immediately after 蒴."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed 134 original heading and opening."
+    },
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Printed 135 continuation, original pronunciation gloss and illustrations."
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Printed 136 closing prose and 陈忠毅 credit."
+    }
+  ],
+  "images": []
+}

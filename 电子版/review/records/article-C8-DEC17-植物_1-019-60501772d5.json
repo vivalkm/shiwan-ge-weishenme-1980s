@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-019-60501772d5",
+  "kind": "article_transcription",
+  "article_id": "植物_1:019",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "60501772d5904e980879f4243653c3fe0aba61c801ad2456515981e2b7827472",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:33:59.213172+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Rechecked exact simile at enlargement; otherwise full original prose matches.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Two already corrected structured figure assets are complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    55,
+    56
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "箭在马上",
+      "after": "箭在弓上",
+      "why": "PDF56 enlarged glyph shows 弓, not 马."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Printed 40 heading and complete two original bamboo panels."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Printed 41 continuation, corrected simile and 汪嘉熙 credit."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-数学_1-043-5b758040ca",
+  "kind": "article_transcription",
+  "article_id": "数学_1:043",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5b758040ca9278575bdbc5053ca8dd47337e4c285dffd097bc5dd437a93f4600",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:33:53.244975+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 谈祥柏.\nbody: All prose, row values and formulas matched original historical wording.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Replaced clipped receipt crop; retained second figure intact.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    121,
+    122,
+    123,
+    124,
+    125
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-damaged-receipt",
+      "before": "assets/restored/数学_1/043-damaged-receipt.png",
+      "after": "assets/restored/数学_1/043-damaged-receipt-full.png",
+      "why": "Original complete figure PDF 122, normalized box (0.1, 0.543, 0.263, 0.787)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed 107 heading and opening paragraphs."
+    },
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Printed 108 original damaged-receipt figure with restored bottom edge."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed 109 original equation-based reasoning."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Printed 110 continuation."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Printed 111 closing 谈祥柏 credit."
+    }
+  ],
+  "images": []
+}

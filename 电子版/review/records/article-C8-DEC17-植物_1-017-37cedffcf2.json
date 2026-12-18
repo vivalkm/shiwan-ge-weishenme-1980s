@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-植物_1-017-37cedffcf2",
+  "kind": "article_transcription",
+  "article_id": "植物_1:017",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "37cedffcf230ea9c5330a9a4b8b976732b5ea7dadffc9dd636d8b0b9705893d3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T02:32:39.617745+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 许定发.\nbody: All paragraphs and page seams match original; restored omitted 的 in title.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored lower diagram extent and excluded adjacent body text.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    51,
+    52,
+    53
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么树干是圆柱形？",
+      "after": "为什么树干是圆柱形的？",
+      "why": "PDF51 original heading includes 的."
+    },
+    {
+      "target": "fig-wind-and-cylindrical-trunk",
+      "before": "assets/restored/植物_1/017-wind-and-cylindrical-trunk.png",
+      "after": "assets/restored/植物_1/017-wind-and-cylindrical-trunk-full.png",
+      "why": "Original complete figure PDF 51, normalized box (0.143, 0.49, 0.429, 0.864)."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Printed 36 title, opening and complete restored trunk diagram."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Printed 37 continuation."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed 38 final text and 许定发 credit."
+    }
+  ],
+  "images": []
+}
