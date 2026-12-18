@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-039-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:039",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ae0acf0ef312ab7dde6eaa3929f513633a9671bc389eb3916297aef6fb2a3a01",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:48:19.513964+00:00",
+  "method": "Compared the complete bounded article against native scans, including title, five paragraphs, exact page seam, signed close, visible folios, and original artwork. The native comparison required replacing only the two incomplete uncaptioned figure crops.",
+  "pdf_pages": [
+    91,
+    92
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-corn-ears-missing-kernels",
+      "before": "assets/restored/植物_2/039-corn-ears-missing-kernels-full.png",
+      "after": "assets/restored/植物_2/039-corn-ears-missing-kernels-e3e64afba1db.png",
+      "why": "Recover the entire second corn ear below the previously clipped lower line and exclude stray running prose at top."
+    },
+    {
+      "target": "fig-hand-pollinating-corn",
+      "before": "assets/restored/植物_2/039-hand-pollinating-corn-full.png",
+      "after": "assets/restored/植物_2/039-hand-pollinating-corn-6e333f0864e9.png",
+      "why": "Recover the lower portions of both original uncaptioned workers and corn plants; exclude the prior top strip of prose."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Visible printed 76. Checked title and p001–p003, original stacked ear drawings, and the complete pair illustrating ordinary hand pollination. Both native figure crops are free from running text."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Visible printed 77. Checked p004–p005 and signed close 吴国芳 before the next independent heading; no additional figure belongs to this article."
+    }
+  ]
+}

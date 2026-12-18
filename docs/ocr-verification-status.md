@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Corn illustrations and a printed lake reference
+
+Restored both original corn illustrations in 植物_2:039 (PDF 91, printed 76)
+without changing the text. The related-reading list of 地学_1:125 now links
+the lake-lifespan article it explicitly cites to 地学_1:056 (printed 138),
+without changing the original paragraph or either article’s scan review.
+
 ### Targeted OCR and illustration rechecks
 
 Corrected five scan-visible character differences in 化学_1:096, 化学_2:093,
