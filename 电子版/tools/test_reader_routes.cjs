@@ -26,8 +26,8 @@ const D={
 const rows=[[A,140,'exact row','',2,'动物_1:143'],[A,140,'old positional row','',3],
  [A,140,'old page row',''],[A,140,'wrong volume row','',3,'化学_1:001'],[U,12,'scan-only row','']];
 const idle=()=>new Promise(r=>setImmediate(r));
-class El{
- constructor(tag='div'){this.tagName=tag.toUpperCase();this.style={};this.options=[];this.children=[];
+class El extends EventTarget{
+ constructor(tag='div'){super();this.tagName=tag.toUpperCase();this.style={};this.options=[];this.children=[];
  this.classList={add(){},remove(){},toggle(){}};this.dataset={};this._html='';this.map=new Map();this.value='';this.scrollTop=0;this.clientHeight=800;}
  set innerHTML(s){this._html=String(s);this.map.clear();this.children=[];}
  get innerHTML(){return this._html;}
@@ -35,7 +35,6 @@ class El{
  appendChild(e){this.children.push(e);if(e.tagName==='OPTION')this.options.push(e);return e;}
  prepend(e){this.children.unshift(e);}
  setAttribute(key,value){this[key]=value;}
- addEventListener(){}
  getBoundingClientRect(){return {top:0,bottom:100,height:100};}
  blur(){}
  focus(){this.focused=true;}
@@ -125,9 +124,12 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   async locateResult(q){const field=el('search');field.value=q;field.oninput();
     const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();return el('toc-list').innerHTML;},
   async clearSearch(){el('search').onkeydown({key:'Escape'});await idle();},
-  async startComposing(q){const f=el('search');f.oncompositionstart();f.value=q;f.oninput({isComposing:true});
+  async startComposing(q){const f=el('search');f.dispatchEvent(new Event('compositionstart'));f.value=q;
+    f.oninput({isComposing:true});
+    // The registered start event must guard even an input lacking the composition flag.
+    f.oninput({isComposing:false});
     const fn=[...timers.values()];timers.clear();fn.forEach(cb=>cb());await idle();},
-  async finishComposing(){el('search').oncompositionend();const fn=[...timers.values()];
+  async finishComposing(){el('search').dispatchEvent(new Event('compositionend'));const fn=[...timers.values()];
     timers.clear();fn.forEach(cb=>cb());await idle();},
   get searchHtml(){return el('toc-list').innerHTML;},
   get modern(){return {toggle:el('modern-notes-toggle'),section:el('modern-notes'),status:el('modern-notes-status').textContent};},
