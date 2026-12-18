@@ -82,6 +82,35 @@ editable baseline from regenerated output after proofreading begins.
   reconstruction, and a partial legacy build can remove other generated volumes.
 - Keep the existing pause on generating combined PDFs unless explicitly requested.
 
+## General guidance for reviewing context
+
+**Start from inclusion.** This project is a faithful digital edition of a
+historical elementary-school science series, written for roughly ages 8–12.
+Preserve each independently titled article, its scientific question, historical
+examples, wording, and figures where they can be included responsibly. Do not
+silently rewrite the book into a modern textbook.
+
+1. **Verify facts about the source, not reactions to the subject.** Compare the
+   whole article, including surrounding sentences and figures, with the PDF.
+   Ask what the author actually says, whether it is a claim, illustration,
+   description, or instruction, and whether OCR changed its meaning. A topic
+   being uncomfortable, controversial, or sensitive is not a transcription
+   defect or a reason to withhold it.
+2. **Separate source fidelity from today's science.** A statement can be
+   faithfully transcribed and scientifically outdated. Keep it as historical
+   wording; use a clearly labeled, sourced modern note to explain what is
+   wrong or uncertain and why. Place a meaningful correction adjacent to the
+   claim if readers might otherwise act on it. Do not add a precautionary
+   callout where the scan shows only ordinary facts or a historical example.
+3. **Require evidence for a continuing hold.** Recheck the actual passage rather
+   than inheriting a title-based or category-level flag. Note the stable
+   identity, page and block, reason, and review evidence; distinguish a
+   faithfully described application from an actionable procedure. A legacy
+   hold without supporting evidence is a recheck task, not a new verdict.
+   Clear mistaken flags and restore the full text once the scan comparison
+   supports it. When material genuinely cannot be shown responsibly, preserve
+   the archive and record the narrow exception without hiding the reason.
+
 ## Editorial practice for risky historical wording
 
 Default to an accurate digital edition, not a silently modernized one. Preserve

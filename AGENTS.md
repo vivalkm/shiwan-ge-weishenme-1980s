@@ -4,6 +4,8 @@ For work on OCR, proofreading, or the ebook build, read
 `docs/ocr-verification-plan.md` and `docs/ocr-verification-status.md` first.
 They record the agreed design, completed work, and the next resumable chunk.
 
+For contextual review, follow [General guidance for reviewing context](docs/ocr-verification-plan.md#general-guidance-for-reviewing-context).
+
 Before preparing a reader-facing article with risky historical wording or art,
 follow [Editorial practice for risky historical wording](docs/ocr-verification-plan.md#editorial-practice-for-risky-historical-wording).
 
