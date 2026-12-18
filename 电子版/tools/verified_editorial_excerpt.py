@@ -108,14 +108,21 @@ body {{ margin:0; overflow:auto; }}
 .excerpt {{ max-width:46rem;margin:0 auto;padding:1.5rem;line-height:1.85; }}
 .excerpt h1 {{ line-height:1.3; }}
 .excerpt section,.excerpt aside {{ margin:1.25rem 0; }}
-.excerpt .warning {{ border:2px solid currentColor;border-radius:.4rem;padding:1rem; }}
+.excerpt .warning {{ background:#fff4d6;color:#352100;border:1px solid #9a5200;
+  border-inline-start:.4rem solid #9a5200;border-radius:.4rem;padding:1rem 1.15rem; }}
+.excerpt .warning h2 {{ margin:0;color:inherit;font-size:1.12rem;line-height:1.45; }}
+.excerpt .warning p {{ margin:.55rem 0 0; }}
+.excerpt .warning a {{ color:#563000;text-decoration:underline;text-underline-offset:.14em; }}
+@media print {{
+  .excerpt .warning {{ background:white;color:black;border-color:black; }}
+}}
 .excerpt .omission {{ border-inline-start:3px solid currentColor;padding-inline-start:.75rem; }}
 </style></head>
 <body><main class="excerpt">
 <nav><a href="index.html">返回阅读器</a></nav>
 <header><p>天文第一册 · 编辑节选（非全文）</p><h1>{escape(e['title'])}</h1>
 <p>{escape(e['author'])} · 原书第{first}–{last}页（PDF第{pdf1}–{pdf2}页）。原图未随本节选呈现。</p></header>
-<aside class="warning" aria-labelledby="warning"><h2 id="warning">安全提示 · 非原书内容</h2>
+<aside class="warning" role="note" aria-labelledby="warning"><h2 id="warning">安全提示 · 非原书内容</h2>
 <p>{escape(e['warning'])}</p><p>{safety}</p></aside>
 <section aria-labelledby="original"><h2 id="original">原书节选</h2>{''.join(body)}</section>
 <aside aria-labelledby="modern"><h2 id="modern">现代补注 · 非原书内容</h2>

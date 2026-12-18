@@ -94,7 +94,7 @@ and the existing full-article gate was not broadened.
   distinct. Next tranche: assess 087 (PDF 205–207) for a safe standalone
   excerpt and identify benign excluded entries that can be made readable with a
   specific scan-gap notice. Do not bulk-admit procedural holds.
-- Latest local build: `电子版/.work/verified-reader-editorial-notes/index.html`,
+- Latest local build: `电子版/.work/verified-reader-editorial-current/index.html`,
   with 1,611 full verified entries, two editorial companions, 11 modern
   notes and nine candidate cross-links. No app script or existing copy replaced.
 
@@ -102,7 +102,8 @@ and the existing full-article gate was not broadened.
   the separate “现代补注 · 非原书内容” heading. New builds include the notes
   registry by default. Articles with no modern note show no empty panel.
   The historical paragraphs, search index and print behavior remain unchanged.
-  The always-visible safety warnings in editorial excerpts remain independent.
+  Safety is a distinct, labeled annotation with a high-contrast bordered callout
+  before each excerpt. It stays visible independently of ordinary modern notes.
 
 ## Product handoff: verified content feeds the existing webapp
 
