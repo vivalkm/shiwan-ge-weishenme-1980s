@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC17-动物_1-139-676f368725",
+  "kind": "article_transcription",
+  "article_id": "动物_1:139",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "676f368725639351b05278bb2c383cadfda828ed8261239ffda1c9b22ecdc021",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-18T04:23:01.150931+00:00",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 梁传诗.\nbody: Complete original non-procedural natural-history prose and signed boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Existing complete original artwork retained.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.",
+  "pdf_pages": [
+    258,
+    259,
+    260
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "得从它的生活环境说起。浅海",
+      "after": "得从它的生活环境说起，浅海",
+      "why": "PDF259 prints a comma at this transition."
+    },
+    {
+      "target": "p004",
+      "before": "产卵竟达千万粒鳕鱼",
+      "after": "产卵竟达千万粒的鳕鱼",
+      "why": "PDF259 prints 的 before 鳕鱼."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Original PDF 258 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Original PDF 259 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "Original PDF 260 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
