@@ -10,7 +10,7 @@ PDF pages are inventoried, durable review validation exists, and 46 page-number
 mappings initially had visual evidence. C5 is complete: P01-P07 are done
 (40 unique viewed pages). F001, F002 and F003 are resolved. Current review
 totals are 1,902 sources, 1,618 verified articles, 3,371 directly confirmed folios,
-3 inferred locations, 2,886 pages covered by known verified articles and 2,841
+3 inferred locations, 2,887 pages covered by known verified articles and 2,842
 pages meeting the stricter whole-page completeness rule.
 
 **C7 checkpoint** — the source verification pass and validation are complete with documented exceptions.
@@ -29,7 +29,7 @@ hold is unchanged. This pass found no text or figure discrepancies in Math I
 028/029; PDF 78 had no readable folio, later resolved below.
 
 Generate the corrected reading copy in a new local directory with
-`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r13`.
+`python 电子版/tools/local_c7_preview.py --illustrated --output 电子版/.work/accurate-ebook-dec17-r14-corrected`.
 Only the verified subset is included; the older generated reader and export
 files are not modified.
 
@@ -148,8 +148,8 @@ live review evidence: 1,618 articles included, 284 excluded.
 The subsequent pass corrected Math I 080/082 and Plant I 048, restored the
 complete Physics II 025 figure, and confirmed unchanged companions in these
 ranges. Math I 082 follows the printed exponent and explains the correct algebra
-in a separate note. Plant I 052 remains scan-verified under the earlier pass, but a legacy figure
-was found assigned to it incorrectly; see the follow-up below.
+in a separate note. Plant I 052 remains scan-verified; its misplaced legacy figure was restored to
+the separately signed successor below.
 
 The next pass restored a missing phonetic gloss in Math I 083, fixed Earth I 047
 and Plant II 031–033, restored Math I 084's full ray and six Physics II figures
@@ -164,13 +164,22 @@ Math I 087–091 and Earth Science I 049–053 matched the scans; the neighborin
 Earth Science splits were also verified as separate headings. Plant II 023/024/027
 and Physics II 031–033 now match the checked source text and figure bounds.
 Plant II 021/022/025/026/028/029 and Physics II 035 needed no changes; Physics II
-034 remains on its previous hold. Plant I 052's legacy figure belongs to the
-next titled article, not 052. Restore that missing first essay separately and
-remove the misplaced duplicate without changing 052's original wording.
+034 remains on its previous hold. Plant I 138 is the existing stable entry for
+《为什么植物会有各种不同的味道？》 by 叶永烈, printed pages 111–112
+(PDF 126–127). It now includes two previously omitted 的 characters and the
+complete original illustration. Do not create a duplicate entry.
+Plant I 052's wording was unchanged; only the wrongly assigned figure was
+removed. Plant I 053 retains its ID and its untouched body; its original
+separate title and signature were restored as metadata on printed pages
+112–114 (PDF 127–129). Its existing F011 editorial hold stays open.
+The updated local illustrated ebook includes 1,618 verified articles and
+continues to exclude 284 unverified articles.
 
-Continue without an approval checkpoint: Math I 092–096, Earth Science I
-054–058, Plant I 053 restoration and 054/056/057 safe scope, Plant II 016–020,
-and Physics II 036–040. Continue consecutive non-overlapping reviews.
+Continue without an approval checkpoint: integrate scan-proven deltas from
+Math I 092–096, Earth Science I 054–058, and Plant II 016–020, then continue
+their next ranges. Plant I 054/056/057 layout-only findings are not full-text
+reviews. Review Plant I 058–062 and Physics II 036–045 only in safe scope.
+Continue consecutive non-overlapping reviews.
 Use the fallback only if the active review session is interrupted.
 
 
