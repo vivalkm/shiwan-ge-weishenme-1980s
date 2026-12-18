@@ -42,6 +42,27 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Evidence maintenance: folio crops and original illustrations
+
+- Checked the remaining six Physics II legacy single-folio crops of the type
+  already flagged above. Their original printed numbers are all legible and
+  were directly recropped. This concludes that specific crop family in
+  Physics II, not a review of every evidence image.
+- All eight sampled Medicine II legacy crops missed their numerals. Seven
+  values are now directly supported by new crops; the damaged printed folio 4
+  on PDF 18 is inferred from newly inspected neighboring folios 3 and 5.
+  No ownership or whole-page transcription decision changed.
+- Restored the complete chive-harvest artwork in 植物_2:109; the old crop cut
+  off part of the illustration and duplicated a line of prose. Its nine
+  original paragraphs, title and attribution were unchanged.
+- In a second sample, ten Medicine II and six Physics I crops again missed
+  the digits; all were directly re-read and recropped from the original PDFs.
+  Four Plant II crops were tightened because they clipped digits or included
+  nearby prose or art. All four Meteorology I and six sampled Plant I crops
+  already showed their complete digits.
+- These repairs leave the reader count at 1,634 verified articles plus two
+  contextual Astronomy entries.
+
 ## Scan continuation: why MSG tastes savory
 
 - Restored the complete scan-verified 化学_2:110, preserving its original

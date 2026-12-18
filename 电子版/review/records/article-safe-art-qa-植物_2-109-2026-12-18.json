@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-109-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:109",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "869a2eb29dca62ec77dd46a97cc1c9e3d7135a6de53dc16e13d2ccf93a7ae97d",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:21:46.037261+00:00",
+  "method": "Compared the complete bounded original with the native scan. Checked all nine paragraphs, printed folios, the page seam and signed close. Restored the single complete uncaptioned illustration and excluded nearby printed prose and folio.",
+  "pdf_pages": [
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-chives-being-harvested",
+      "before": "assets/restored/植物_2/109-chives-being-harvested.png",
+      "after": "assets/restored/植物_2/109-chives-being-harvested-da116cbcd6e2.png",
+      "why": "Recover the lower field and the complete harvesting worker and basket while removing the adjacent prose included in the historical crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Visible printed 205. Verified main heading, seven paragraphs and the complete uncaptioned harvest drawing."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Visible printed 206. Verified the final two paragraphs and signature 汪嘉熙 before the next distinct question."
+    }
+  ],
+  "images": []
+}
