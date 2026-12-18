@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-054-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_1:054",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "d216434b614eb9b88ca962821d6e388dc6759f8971ffa4fdf17e4afe3c710385",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:40:03.786085+00:00",
+  "method": "Compared the complete bounded original with the native scan, including the printed folios, page seams, signed close, and complete original figures. Corrected figure crops; kept prose, separately encoded captions, and older image evidence unchanged.",
+  "pdf_pages": [
+    130,
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-smelling-flower-garden",
+      "before": "assets/restored/植物_1/054-smelling-flower-garden.png",
+      "after": "assets/restored/植物_1/054-smelling-flower-garden-524726261cde.png",
+      "why": "Restores lower flowers and removes running prose in the upper-left part of the source composite."
+    },
+    {
+      "target": "fig-rose-volatile-oils",
+      "before": "assets/restored/植物_1/054-rose-volatile-oils.png",
+      "after": "assets/restored/植物_1/054-rose-volatile-oils-88f11301792c.png",
+      "why": "Restores the whole botanical stem; printed 玫瑰 remains the separately encoded caption."
+    },
+    {
+      "target": "fig-jasmine-volatile-oils",
+      "before": "assets/restored/植物_1/054-jasmine-volatile-oils.png",
+      "after": "assets/restored/植物_1/054-jasmine-volatile-oils-360fdcc4556b.png",
+      "why": "Restores the whole botanical stem and excludes the previous 玫瑰 caption; the correct 茉莉 caption stays encoded separately."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Visible printed 115. Checked the heading, first two paragraphs and start of p003. Complete uncaptioned garden illustration includes foreground flowers; excluded the two adjacent prose fragments using the empty upper-left notch."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Visible printed 116. Checked p003 continuation, p004–p006 and opening of p007 across the native folio."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Visible printed 117. Checked p007 continuation, p008–p009 and the signed close. Complete rose and jasmine artwork above their printed captions; captions already exist as separate text."
+    }
+  ],
+  "images": []
+}

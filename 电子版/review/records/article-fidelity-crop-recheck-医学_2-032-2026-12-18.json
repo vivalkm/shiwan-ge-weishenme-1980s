@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-fidelity-crop-recheck-医学_2-032-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "医学_2:032",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "aab2e8383f8f34192c1e8e59a1fbf6d83b6c4de64fba3e3cb7924133645d4601",
+  "result": "verified",
+  "reviewer": "Independent native scan and artwork recheck",
+  "reviewed_at": "2026-12-18T19:40:27.412976+00:00",
+  "method": "Art-only recheck against original PDF 62, printed 48. Other fields sourced to independent full scan comparison in article-C6-B399-医学_2-032-3c019337bc; unaltered.",
+  "pdf_pages": [
+    61,
+    62,
+    63,
+    64
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-child-and-dental-habits-display",
+      "before": "assets/restored/医学_2/032-child-and-dental-habits-display.png",
+      "after": "assets/restored/医学_2/032-child-and-dental-habits-display-full-recheck.png",
+      "why": "Restore standing child's clipped shoe sole. Both shoes and all three original in-art labels are complete; adjoining prose remains outside the artwork."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Printed 47. Scanned prose preserved unchanged from article-C6-B399-医学_2-032-3c019337bc."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Printed 48. Scanned prose preserved unchanged from article-C6-B399-医学_2-032-3c019337bc. Complete drawing visually checked from the original; source crops preserve original positions."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Printed 49. Scanned prose preserved unchanged from article-C6-B399-医学_2-032-3c019337bc."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Printed 50. Scanned prose preserved unchanged from article-C6-B399-医学_2-032-3c019337bc."
+    }
+  ],
+  "images": []
+}

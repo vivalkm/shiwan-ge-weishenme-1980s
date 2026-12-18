@@ -402,7 +402,7 @@
       "articleId": "医学_2:032",
       "articleTitle": "为什么有的人牙齿不整齐？",
       "title": "有些恒牙在出生前就开始发育",
-      "contentSha256": "3c019337bca4951d1220d27b7bd1bb7911640786ef05ab2f6574de2e4f51c336",
+      "contentSha256": "aab2e8383f8f34192c1e8e59a1fbf6d83b6c4de64fba3e3cb7924133645d4601",
       "asOf": "2026-12-18",
       "text": "原书说恒牙出生后才开始发育，其实有些恒牙在胎儿期就已开始发育。第一恒磨牙就是一个例子：出生前，颌骨里已经能看到它的牙胚。牙胚开始发育与牙齿后来萌出、在嘴里看得见，是两个不同的阶段。",
       "sources": [
@@ -435,6 +435,54 @@
         {
           "title": "MedlinePlus：寒战与发热",
           "url": "https://medlineplus.gov/ency/article/003091.htm"
+        }
+      ]
+    },
+    {
+      "id": "rain-smell-and-ground-level-ozone",
+      "articleId": "化学_1:010",
+      "articleTitle": "雷雨后，为什么空气格外新鲜？",
+      "title": "雨后的泥土气味不等于臭氧净化空气",
+      "contentSha256": "589c1c2be17d6aac8707f325ab902b2ebfb82d219c8a6986c2ccc5e91ca88381",
+      "asOf": "2026-12-18",
+      "text": "雨滴撞上土壤时，会释放带着土壤成分的微小液滴。这可能是雨后泥土气味的一个来源。地面附近的臭氧却是会刺激呼吸道的空气污染物；在高空，臭氧层则能挡住一部分太阳紫外线。闻起来清新，不等于空气更洁净。",
+      "sources": [
+        {
+          "title": "Joung 与 Buie：雨滴撞击土壤产生的气溶胶",
+          "url": "https://www.nature.com/articles/ncomms7083",
+          "published": "2015-01-14"
+        },
+        {
+          "title": "美国环境保护署：地面臭氧概述",
+          "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+        },
+        {
+          "title": "美国环境保护署：地面臭氧对呼吸道的影响",
+          "url": "https://www.epa.gov/ozone-pollution-and-your-patients-health/health-effects-ozone-general-population"
+        }
+      ]
+    },
+    {
+      "id": "shortwave-ionosphere-day-night",
+      "articleId": "物理_2:097",
+      "articleTitle": "为什么晚上收到的短波电台比白天多？",
+      "contentSha256": "6882a20fbba81b5e48017b819571bcf9e11f0456a15a52acc041c7125e11a01c",
+      "title": "短波夜间变强，不只是电台排班",
+      "asOf": "2026-12-18",
+      "text": "原书把夜间多收到节目主要归因于电台的广播时段。传播条件本身也会变：白天，太阳辐射使电离层较低的 D 区电离更强，通常会吸收更多频率较低的短波；夜间 D 区减弱，一些远方信号因此更容易收到。2024 年北美日全食期间，一处接收站就记录到同一个短波授时信号明显增强。实际能收到多少节目，还取决于频率、传播路径和电台时段，并不是晚上一定更多。",
+      "sources": [
+        {
+          "title": "NOAA Space Weather Prediction Center: Global D-Region Absorption Prediction Documentation",
+          "url": "https://www.spaceweather.gov/content/global-d-region-absorption-prediction-documentation"
+        },
+        {
+          "title": "NOAA JetStream Max: The Ionosphere",
+          "url": "https://www.noaa.gov/jetstream/ionosphere-max"
+        },
+        {
+          "title": "Usis et al.: Detecting changes in along-path HF propagation during the April 2024 total solar eclipse with radio amateurs and low-cost instrumentation",
+          "url": "https://doi.org/10.3389/fspas.2025.1720301",
+          "published": "2026-02-06"
         }
       ]
     }

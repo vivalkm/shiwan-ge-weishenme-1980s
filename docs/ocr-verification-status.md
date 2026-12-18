@@ -42,6 +42,14 @@ whole-page transcription decision changed.
 Two more exact related-article links connect the capsule-return article to
 meteors and the covered-head breathing article to diaphragm and rib movement.
 
+## Modern notes and complete source art: 23 notes
+
+Added sourced explanations of ground-level ozone and the smell of rain
+(化学_1:010), and nighttime shortwave propagation (物理_2:097).
+Restored complete scan-matched illustrations for 植物_1:054, 医学_2:032 and
+物理_1:112. Updated the existing dental note's source fingerprint to match
+the art-only correction. Original prose and article counts are unchanged.
+
 ## Modern source notes: 21 in the registry
 
 Added five separately labeled, source-hash-bound explanations: apparent
