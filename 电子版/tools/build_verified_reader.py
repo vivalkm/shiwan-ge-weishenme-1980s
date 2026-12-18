@@ -13,6 +13,13 @@ CJK=re.compile(r'[\u4e00-\u9fff]')
 RUNS=re.compile(r'[\u4e00-\u9fff]+')
 APPDATA='verified-reader-v1'
 SHELL_FILES=('index.html','assets/app.css','assets/app.js','assets/reader-routes.js')
+SEARCH_HELPER='assets/reader-search.js'
+SEARCH_FIELDS_VERSION=1
+
+
+def shell_names(index):
+    # Older selected revisions remain buildable without the optional search UI.
+    return (*SHELL_FILES, SEARCH_HELPER) if SEARCH_HELPER.encode('ascii') in index else SHELL_FILES
 
 
 def resolve_repo(repo):
@@ -47,7 +54,8 @@ def shell_blobs(root,g,shell):
     ext=under_work(root,shell) if shell is not None else None
     if ext is not None:
         require(ext.is_dir(),'--shell must be an existing verified-original reader shell directory')
-    for name in SHELL_FILES:
+    names = list(SHELL_FILES)
+    for name in names:
         if ext is None:
             require(PREFIX+name in g.objects,
                     'Selected revision lacks the integrated original-reader shell; use a newer --revision or a vetted --shell')
@@ -58,6 +66,8 @@ def shell_blobs(root,g,shell):
             require(p.is_file(),f'Staged shell missing {name}')
             raw=p.read_bytes()
         blobs[name]=raw
+        if name=='index.html' and SEARCH_HELPER in shell_names(raw):
+            names.append(SEARCH_HELPER)
     require(b'assets/reader-routes.js' in blobs['index.html'] and
             b'scanFilesIncluded' in blobs['assets/app.js'],
             'Original reader shell lacks the verified-route/scan guards')
@@ -71,6 +81,35 @@ def write_js(root,file,name,a):
     p=root/'data'/file
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text('window.'+name+'='+pack_json(a)+';\n',encoding='utf-8',newline='\n')
+
+def focused_fields(article, approved_gallery):
+    """Project original, proven text; no OCR, notes, tags, or normalization."""
+    by_kind = {'caption':'caption', 'illustration':'caption',
+               'equation':'formula', 'table':'table'}
+    out = {}
+    author = article['author']
+    if author and author.strip():
+        out['author'] = author
+    values = {'caption': [], 'formula': [], 'table': []}
+    for block in article['blocks']:
+        field = by_kind.get(block['kind'])
+        if field and block['text'].strip():
+            values[field].append(block['text'])
+    values['caption'].extend(f['caption'] for f in approved_gallery if f['caption'].strip())
+    for field, fragments in values.items():
+        if fragments:
+            out[field] = list(dict.fromkeys(fragments))
+    # Offsets use JavaScript UTF-16 code units, not Python Unicode scalars.
+    ends=[]
+    end=0
+    for block in article['blocks']:
+        if block['text']:
+            end += len(block['text'].encode('utf-16-le')) // 2
+            ends.append(end)
+    if len(ends)>1:
+        out['bodyEnds']=ends[:-1]
+    return out
+
 
 def pinyins(text):
     return ' '.join(x[0] for r in RUNS.findall(text) for x in pinyin(r,style=Style.TONE,heteronym=False))
@@ -171,6 +210,7 @@ def build(root,revision,output,shell=None):
         rare_set=common_characters()
         gallery={s:{} for s in catalog}
         search=[]
+        search_fields={}
         original_asset_paths={r['path']:(r['object_id'],r['sha256'],r['byte_count']) for r in d.execute('SELECT * FROM asset')}
         emitted_assets={}
         def copy_asset(path):
@@ -205,6 +245,8 @@ def build(root,revision,output,shell=None):
                 copy_asset(f['asset_path'])
                 imgs.append({'src':f['asset_path'],'caption':f['caption'] or '', 'page':f['printed_page'] or p})
             if imgs:gallery[stem][str(n)]=imgs
+            focused=focused_fields(canon,imgs)
+            search_fields[aid]=focused
             sy=[pinyins(t) for t in parts]
             require(all(len(CJK.findall(t))==len(z.split()) for t,z in zip(parts,sy)),'Original render pinyin alignment failed: '+aid)
             body=''.join(t for t,b in zip(parts,blocks) if b['kind']!='illustration')
@@ -253,6 +295,12 @@ def build(root,revision,output,shell=None):
         write_js(work,'concepts.js','SWHY_CONCEPTS',{'concepts':[],'subjects':{}})
         write_js(work,'illus.js','SWHY_ILLUS',gallery)
         write_js(work,'search.js','SWHY_SEARCH',search)
+        require(set(search_fields)==set(by_id), 'Unapproved focused search metadata')
+        write_js(work,'search-fields.js','SWHY_SEARCH_FIELDS',search_fields)
+        fields_report={'version':SEARCH_FIELDS_VERSION,'indexedArticles':len(search_fields),
+                       'fieldsByArticle':{kind:sum(kind in row for row in search_fields.values())
+                                          for kind in ('author','caption','formula','table','bodyEnds')},
+                       'bytes':(work/'data/search-fields.js').stat().st_size}
         write_js(work,'identity.js','SWHY_EDITORIAL_CASES',editorial)
         for name,raw in shell_files.items():
             hp=work/name
@@ -269,7 +317,7 @@ def build(root,revision,output,shell=None):
                            'digitizedPages':sum(len(v['pageMap'])-1 for v in vdata.values()),'concepts':0},
                   'verification':{'verifiedArticles':len(allowed),'totalArticles':len(allowed)+len(excluded),'identityOnly':len(excluded),
                                   'notesIncluded':False,'scanFilesIncluded':False},
-                  'commit':COMMIT,'private':True}
+                  'commit':COMMIT,'private':True,'searchFieldsVersion':SEARCH_FIELDS_VERSION}
         write_js(work,'manifest.js','SWHY_MANIFEST',manifest)
         require(g.body_reads=={article_path(aid) for aid in allowed},'Read-body audit differs from verified metadata gate')
         report={'commit':COMMIT,'tree':g.tree,'eligible_source_digest':meta['eligible_source_digest'],'mode':APPDATA,'counts':dict(
@@ -277,6 +325,7 @@ def build(root,revision,output,shell=None):
                 'approved_unique_body_blobs_opened':len(g.body_reads),'excluded_body_blobs_opened':0,
                 'pinyin_version':pinyin_version,'shell_source':'selected Git revision' if shell is None else 'explicit isolated original-reader shell',
                 'shell_sha256':{path:sha(raw) for path,raw in shell_files.items()},
+                'focused_search':fields_report,
                 'approved_notes_included':0,'scan_files_included':0,
                 'active_links':sum(len(a['links']) for a in by_id.values()),
                 'stable_only_candidates':sum(len(a['stableLinkCandidates']) for a in by_id.values()),

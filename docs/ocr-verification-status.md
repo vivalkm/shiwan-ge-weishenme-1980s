@@ -131,6 +131,36 @@ search. If those checks pass, commit only scoped reader code, tests, and
 this tracker. Leave existing generated files, the open preview, excluded
 content, and publication unchanged.
 
+## Search integration completed (2026-12-17, PT)
+
+The paused Stage 2 work above was resumed and checked in. The reader ranks
+across all matches before showing the first 18, prioritizes original titles,
+and can find exact bylines, figure captions, equations and tables. The
+optional verified-only search file loads on the first query. Original-body
+matches honor block boundaries; an explicit title-plus-body query is labeled
+separately and does not imply those words are contiguous. Matching preserves
+meaningful scientific characters, including the difference between x and ×.
+The legacy seven-column search data stayed byte-identical; older markerless
+data and stable bookmarks remain supported.
+
+All 1,611 eligible articles and 291 exclusions are unchanged. Validation:
+16 focused and 48 route Node checks, 31 desktop and 32 narrow Edge checks, and a full
+source/data repeat check (2,570 byte-identical files). The independent fit
+check found the expected item in the top five for all 13 policy-compatible
+queries and no match for either negative control. The approximately 198 KB
+supplemental file contains only existing source fields and block boundaries.
+
+Build a new isolated search copy with:
+
+```powershell
+python -B 电子版/tools/build_verified_reader.py --output 电子版/.work/verified-reader-search
+```
+
+Open that copy's `index.html` directly in Edge. The existing reader preview
+and generated files in the checkout are not changed. No publication was made.
+The next roadmap step is a small, optional concept and related-article pilot
+that remains distinct from the verified source text.
+
 ## C8 recheck: PDF-to-ebook accuracy
 
 2026-12-17: Resumed direct scan-to-text checks, not work on a landing page.

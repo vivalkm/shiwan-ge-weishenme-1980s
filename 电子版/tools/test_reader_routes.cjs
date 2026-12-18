@@ -3,6 +3,7 @@ const assert=require('node:assert/strict'), {test}=require('node:test'), vm=requ
 const helper='../assets/reader-routes.js', app='../assets/app.js';
 const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
 const appJS=fs.readFileSync(require.resolve(app),'utf8');
+const searchJS=fs.readFileSync(require.resolve('../assets/reader-search.js'),'utf8');
 const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const A='《十万个为什么》动物_1',P='《十万个为什么》物理_1',C='《十万个为什么》化学_1',U='《十万个为什么》目录_2';
 const id=s=>'id='+encodeURIComponent(s), H=(v,q)=>'#v='+encodeURIComponent(v)+'&'+q;
@@ -31,7 +32,13 @@ class El{
  setAttribute(key,value){this[key]=value;}
  addEventListener(){}
  getBoundingClientRect(){return {top:0,bottom:100,height:100};}
- querySelector(){return null;}
+ blur(){}
+ querySelector(selector){
+   if (selector!=='.global-head:last-child') return null;
+   const html=this._html, at=html.lastIndexOf('<div class="global-head">');
+   if(at<0 || html.indexOf('</div>',at)!==html.length-6)return null;
+   return {set textContent(value){this.set(value);}, set:value=>{this.innerHTML=html.slice(0,at)+'<div class="global-head">'+value+'</div>';}};
+ }
  querySelectorAll(s){
  if(this.map.has(s))return this.map.get(s);
  const cfg={'.link-row':[/class="link-row" data-i="(\d+)"/g,'i'],'.global-item':[/class="global-item" data-hit="(\d+)"/g,'hit'],
@@ -44,6 +51,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  const elements=new Map(),handlers={},loads=[],scans=[],delays=new Set(initialDelays),queued=new Map(),timers=new Map();
  const all=[P,A,C,U],M={builtIds:[P,A,C],volumes:all.map(id=>({id,name:id})),stamp:'fixture'};
  if(fixture.verified){M.sourceMode='verified-reader-v1';M.verification={scanFilesIncluded:false};}
+ if(fixture.fieldsVersion!=null)M.searchFieldsVersion=fixture.fieldsVersion;
  const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:v+'.pdf',subject:'fixture',offset:14}])),
  SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
  const loc={hash};
@@ -56,6 +64,10 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
    const src=s.src.split('?')[0];loads.push(src);
    const dispatch=()=>queueMicrotask(()=>{
      if(src==='data/search.js')window.SWHY_SEARCH=fixture.rows;
+     else if(src==='data/search-fields.js'){
+       if(fixture.fields===undefined){s.onerror();return;}
+       window.SWHY_SEARCH_FIELDS=fixture.fields;
+     }
      else if(src==='data/manifest.js')window.SWHY_MANIFEST=M;
      else {const k=Object.keys(fixture.data).find(v=>src.endsWith(v.split('》')[1]+'.js'));if(!k){s.onerror();return;}window.SWHY_VOL[k]=fixture.data[k];}
      s.onload();
@@ -66,6 +78,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  const ctx={window,document,location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;}},
  setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
  vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
+ vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});
  vm.runInContext(appJS,ctx,{filename:'app-preview.js'});await idle();
  return {
   async hash(h){loc.hash=h;handlers.hashchange();await idle();},
@@ -75,6 +88,12 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   async note(n,e){el('notes').querySelectorAll('.link-row')[n].onclick(e);await idle();},
   async locateResult(q){const field=el('search');field.value=q;field.oninput();
     const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();return el('toc-list').innerHTML;},
+  async clearSearch(){el('search').onkeydown({key:'Escape'});await idle();},
+  async startComposing(q){const f=el('search');f.oncompositionstart();f.value=q;f.oninput({isComposing:true});
+    const fn=[...timers.values()];timers.clear();fn.forEach(cb=>cb());await idle();},
+  async finishComposing(){el('search').oncompositionend();const fn=[...timers.values()];
+    timers.clear();fn.forEach(cb=>cb());await idle();},
+  get searchHtml(){return el('toc-list').innerHTML;},
   get exportLink(){return el('export-index');},
   async button(k){el(k).onclick();await idle();},
   release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
@@ -219,13 +238,16 @@ test('live scan-only hash preserves reader and same inline action without popup'
   assert.equal(a.title,'Shared exact');
  });
  const approved=structuredClone(f); approved.verified=true;
+ // The verified shell never reads raw four/five/six-column fallback rows.
+ approved.rows=[[A,140,'exact row','Approved synthetic text.',3,'动物_1:143',3]];
  const opening=approved.data[P].articles[0];
  opening.links[0].status='unique_title';opening.links[0].sourceId='动物_1:143';opening.links[0].historicalOrdinal=3;
  opening.links[1].status='pending_editorial';
  test('real index keeps archive UI inert before reader mode is known',()=>{
    assert.match(index,/<a id="export-index" hidden target="_blank" rel="noopener">/);
    assert.doesNotMatch(index,/href="export\/index\.html"/);
-   assert.ok(index.indexOf("'assets/reader-routes.js'")<index.indexOf("'assets/app.js'"));
+   assert.ok(index.indexOf("'assets/reader-routes.js'")<index.indexOf("'assets/reader-search.js'"));
+   assert.ok(index.indexOf("'assets/reader-search.js'")<index.indexOf("'assets/app.js'"));
  });
  test('legacy runtime keeps original scan and export catalogue',async()=>{
    const a=await setup(H(P,'n=1'));
@@ -262,5 +284,75 @@ test('live scan-only hash preserves reader and same inline action without popup'
      assert.deepEqual(a.blocked.children,[]);
    }
    await a.button('btn-prev');assert.equal(a.blocked,undefined);
+ });
+
+ const rankedFixture=()=>{
+   const candidate=structuredClone(approved);
+   candidate.fieldsVersion=1;
+   candidate.rows=[
+    [P,1,'早期查找夹具','甲段末尾接上乙段开头',1,'物理_1:121',1],
+    [A,140,'后期查找夹具','安全原文',3,'动物_1:143',3],
+   ];
+   candidate.fields={
+    '物理_1:121':{author:'作者甲',bodyEnds:['甲段末尾'.length]},
+    '动物_1:143':{author:'作者乙',caption:['图形标记 <script> & 符号']},
+   };
+   return candidate;
+ };
+ test('v1 companion is lazy and byline result is a native valid stable link',async()=>{
+   const a=await setup(H(P,'n=1'),[],rankedFixture());
+   assert.ok(!a.loads.includes('data/search.js')&&!a.loads.includes('data/search-fields.js'));
+   const out=await a.locateResult('作者乙');
+   assert.match(out,/data-match="author"/);
+   assert.match(out,/class="match-kind">· 作者/);
+   assert.match(out,/href="#v=[^"]+&amp;id=[^"]+/);
+   await a.search('作者乙');assert.equal(a.title,'Shared exact');
+   assert.equal(a.loads.filter(x=>x==='data/search-fields.js').length,1);
+ });
+ test('missing or partial declared sidecar fails gracefully without joined body fallback',async()=>{
+   for(const mode of ['missing','partial']){
+     const f=rankedFixture();if(mode==='missing')delete f.fields;
+     else delete f.fields['物理_1:121'];
+     const a=await setup(H(P,'n=1'),[],f);
+     const out=await a.locateResult('尾接');
+     assert.match(out,/检索数据暂不可用/);
+     assert.doesNotMatch(out,/class="global-item"|甲段末尾/);
+   }
+ });
+ test('complete v1 sidecar never invents a cross-paragraph phrase',async()=>{
+   const a=await setup(H(P,'n=1'),[],rankedFixture());
+   assert.match(await a.locateResult('尾接'),/没有找到相关内容/);
+   assert.doesNotMatch(a.searchHtml,/class="global-item"/);
+ });
+ test('verified shell refuses oversized scope or markerless raw rows, rather than showing a legacy snippet',async()=>{
+   const f=rankedFixture();f.rows.push([P,4,'额外未批准范围','不能显示',2]);delete f.fieldsVersion;
+   const a=await setup(H(P,'n=1'),[],f);
+   const out=await a.locateResult('额外未批准范围');
+   assert.match(out,/检索数据暂不可用/);assert.doesNotMatch(out,/class="global-item"/);
+ });
+ test('matched caption and snippet remain literal, escaped text',async()=>{
+   const a=await setup(H(P,'n=1'),[],rankedFixture());
+   const out=await a.locateResult('图形标记');
+   assert.match(out,/data-match="caption"/);
+   assert.match(out,/<em>图形标记<\/em> &lt;script&gt; &amp; 符号/);
+   assert.doesNotMatch(out,/<script>/);
+ });
+ test('first delayed index cannot render stale results after a more recent query',async()=>{
+   const a=await setup(H(P,'n=1'),['data/search-fields.js'],rankedFixture());
+   assert.match(await a.locateResult('作者甲'),/检索中/);
+   await a.locateResult('作者乙');a.release('data/search-fields.js');await idle();
+   assert.match(a.searchHtml,/后期查找夹具/);
+   assert.doesNotMatch(a.searchHtml,/data-match="author"[^<]*早期查找夹具/);
+   assert.equal(a.loads.filter(x=>x==='data/search-fields.js').length,1);
+ });
+ test('Escape cancels pending search and keeps delayed results off the page',async()=>{
+   const a=await setup(H(P,'n=1'),['data/search-fields.js'],rankedFixture());
+   await a.locateResult('作者乙');await a.clearSearch();a.release('data/search-fields.js');await idle();
+   assert.doesNotMatch(a.searchHtml,/class="global-item"|全库检索中/);
+ });
+ test('IME composition waits for committed input before loading ranked search',async()=>{
+   const a=await setup(H(P,'n=1'),[],rankedFixture());
+   await a.startComposing('作者甲');assert.ok(!a.loads.includes('data/search-fields.js'));
+   await a.finishComposing();assert.match(a.searchHtml,/data-match="author"/);
  });
 }

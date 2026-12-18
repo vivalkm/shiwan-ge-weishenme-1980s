@@ -3,7 +3,7 @@ from pathlib import Path
 from contextlib import closing
 import argparse,json,sqlite3,subprocess
 from verified_reader_scope import Frozen, article_path, dataset, project, require, resolve, safe_path, sha, trusted_tools
-from build_verified_reader import SHELL_FILES, resolve_repo, under_work
+from build_verified_reader import shell_names, resolve_repo, under_work
 
 OUT=None
 
@@ -46,6 +46,9 @@ def main():
         gallery=loadjs('illus.js','SWHY_ILLUS')
         editorial=loadjs('identity.js','SWHY_EDITORIAL_CASES')
         search=loadjs('search.js','SWHY_SEARCH')
+        version=manifest.get('searchFieldsVersion')
+        require(version in (None,1),'Unexpected focused-search schema version')
+        focused=loadjs('search-fields.js','SWHY_SEARCH_FIELDS') if version is not None else None
         require(cons=={'concepts':[],'subjects':{}},'Unexpected note data')
         vols=d.execute('SELECT * FROM volume ORDER BY ordinal').fetchall()
         stems=[v['stem'] for v in vols]
@@ -109,6 +112,34 @@ def main():
         require(set(all_a)==allowed and not reject&set(all_a),'Approved body scope mismatch')
         expected_search=[[s,a['page'],a['title'],''.join(a['paras']),a['n'],aid,a['historicalOrdinal']] for aid,(s,a) in all_a.items()]
         require(search==expected_search,'Search subjects, stable IDs, or dense/historical slots are not compatible')
+        if focused is not None:
+            expected={}
+            for aid,(stem,article) in all_a.items():
+                row={}
+                byline=d.execute('SELECT author FROM article WHERE id=?',(aid,)).fetchone()[0]
+                if byline and byline.strip():row['author']=byline
+                for field,kinds in (('caption',('caption','illustration')),('formula',('equation',)),('table',('table',))):
+                    texts=[v[0] for v in d.execute(
+                        'SELECT text FROM block WHERE article_id=? AND kind IN ('+','.join('?' for _ in kinds)+') ORDER BY ordinal',
+                        (aid,*kinds))]
+                    if field=='caption':
+                        texts.extend(v[0] for v in d.execute(
+                            "SELECT caption FROM reader_figure WHERE article_id=? AND kind='context' ORDER BY ordinal",(aid,)))
+                    exact=list(dict.fromkeys(t for t in texts if t and t.strip()))
+                    if exact:row[field]=exact
+                ends=[]
+                offset=0
+                for (part,) in d.execute('SELECT text FROM block WHERE article_id=? ORDER BY ordinal',(aid,)):
+                    if part:
+                        offset+=sum(1+(ord(char)>0xffff) for char in part)
+                        ends.append(offset)
+                if len(ends)>1:row['bodyEnds']=ends[:-1]
+                expected[aid]=row
+            require(focused==expected and not set(focused)&reject,'Focused search is not exact verified byline/caption/equation/table text')
+            counts={kind:sum(kind in row for row in focused.values()) for kind in ('author','caption','formula','table','bodyEnds')}
+            require(report['focused_search']=={'version':version,'indexedArticles':len(focused),
+                     'fieldsByArticle':counts,'bytes':(OUT/'data/search-fields.js').stat().st_size},
+                     'Focused-search build report disagrees with independently compared source')
         pending=0;active=0;stable=0
         for aid,(stem,a) in all_a.items():
             for l in a['links']+a['stableLinkCandidates']:
@@ -137,10 +168,12 @@ def main():
             require(q.is_file() and q.stat().st_size==count and sha(q.read_bytes())==digest,'Original art output mismatch '+path)
             assetfiles.add(path)
         abi_js={'data/'+n+'.js' for n in ('manifest','catalog','concepts','illus','search','identity')}
+        if focused is not None:abi_js.add('data/search-fields.js')
         abi_js.update('data/vols/'+v['id']+'.js' for v in vols)
+        shell_files=shell_names((OUT/'index.html').read_bytes())
         actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
-        require(actual==assetfiles|abi_js|{'pack-report.json',*SHELL_FILES},'Unexpected files in pack (archive/scan/notes not allowed)')
-        require(all(sha((OUT/name).read_bytes())==report['shell_sha256'][name] for name in SHELL_FILES),'Shell byte mismatch')
+        require(actual==assetfiles|abi_js|{'pack-report.json',*shell_files},'Unexpected files in pack (archive/scan/notes not allowed)')
+        require(all(sha((OUT/name).read_bytes())==report['shell_sha256'][name] for name in shell_files),'Shell byte mismatch')
         require(b'scanFilesIncluded' in (OUT/'assets/app.js').read_bytes(),'Shell does not safeguard missing scans')
         route_examples={
           ('动物_1',140):'动物_1:080',('动物_1',145):'动物_1:144',('动物_1',111):'动物_1:142',
@@ -156,6 +189,17 @@ const root=process.argv[1], w={SWHY_VOL:{}}, c=vm.createContext({window:w});
 const demand=(x,m)=>{if(!x)throw Error(m)};
 for (const n of ['manifest','catalog','concepts','illus','search','identity'])
  vm.runInContext(fs.readFileSync(path.join(root,'data',n+'.js'),'utf8'),c,{timeout:30000});
+if(w.SWHY_MANIFEST.searchFieldsVersion===1){
+ vm.runInContext(fs.readFileSync(path.join(root,'data','search-fields.js'),'utf8'),c,{timeout:30000});
+ const approved=new Set(w.SWHY_SEARCH.map(r=>r[5]));
+ const fields=Object.keys(w.SWHY_SEARCH_FIELDS);
+ demand(fields.length===approved.size&&fields.every(id=>approved.has(id)),'Focused metadata must cover exactly the admitted stable IDs');
+ const row=w.SWHY_SEARCH.find(r=>r[5]==='动物_1:001');
+ const needle='物门”。自然界动';
+ const at=row[3].indexOf(needle);
+ const ends=w.SWHY_SEARCH_FIELDS[row[5]].bodyEnds;
+ demand(at>=0&&ends.some(end=>at<end&&end<at+needle.length),'Known cross-block false match must be split');
+}
 for (const id of w.SWHY_MANIFEST.builtIds){
  const m=/《十万个为什么》(.+)_([12])/.exec(id);
  vm.runInContext(fs.readFileSync(path.join(root,'data','vols',m[1]+'_'+m[2]+'.js'),'utf8'),c,{timeout:30000});
@@ -182,7 +226,7 @@ process.stdout.write('Node verified all reader JavaScript data blocks and clicka
             'pinyin_aligned_blocks':pyblocks,'figure_placements':placements,'assets_sha256_verified':len(assetfiles),
             'printed_page_cases_checked':page_modes,'active_links':active,'stable_only_candidates':stable,
             'pending_unpinned':pending,'cases_including_withheld_source':len(editorial),
-            'exact_search_rows':len(search),'javascript':p.stdout,'byte_identical_repeat_files':repeat_files,'excluded_blob_probe_refused':True,'tracked_or_live_changes':False,
+            'exact_search_rows':len(search),'focused_search':report.get('focused_search'),'javascript':p.stdout,'byte_identical_repeat_files':repeat_files,'excluded_blob_probe_refused':True,'tracked_or_live_changes':False,
             'not_run':'Actual browser UI integration handled separately with isolated original-app shell; no PDF scan files or exports in this pack.'}
     report_path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))

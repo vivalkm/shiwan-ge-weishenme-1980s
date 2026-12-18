@@ -94,7 +94,7 @@ math_text=next(b['text'] for b in all_active['数学_1:116']['blocks'] if b['kin
 stable=next((x,link) for x in all_active.values() for link in x['stableLinkCandidates']
             if all(l['t']!=link['t'] for l in x['links']))
 stable_request=dict(source=slim(stable[0]['sourceId']), target=slim(stable[1]['sourceId']), title=stable[1]['t'])
-proof=dict(mobile=args.mobile,E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
+proof=dict(mobile=args.mobile,searchFieldsVersion=manifest.get('searchFieldsVersion'),E=expect, withheld=dict(id=held_id,n=held['historicalOrdinal'],p=held_page,v=vol(held_id)),
            ill=ill,mathAsset=math_asset,mathText=math_text,stable=stable_request,
            pending=all_active['动物_2:106']['pendingLinks'][0]['v'] if all_active['动物_2:106']['pendingLinks'] and
               'v' in all_active['动物_2:106']['pendingLinks'][0] else None)
@@ -104,7 +104,7 @@ need(index.count('</body>') == 1 and 'assets/reader-routes.js' in index, 'untrac
 index=index.replace('</body>','<script src="probe.js"></script>\n</body>',1)
 probe='window.PROBE='+js(proof)+';\n'+r'''
 (function () {
-  const {E,withheld,ill,mathAsset,mathText,stable,mobile}=window.PROBE;
+  const {E,withheld,ill,mathAsset,mathText,stable,mobile,searchFieldsVersion}=window.PROBE;
   const id=s=>'id='+encodeURIComponent(s);
   const make=(v,field)=>'#v='+encodeURIComponent(v)+'&'+field;
   const title=()=>document.getElementById('article-title').textContent;
@@ -155,6 +155,11 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
     await run('inline math equations and tables retain exact searchable text',()=>select(m2),
       ()=>original(m2)&&Array.from(content.querySelectorAll('pre')).some(e=>e.textContent===mathText));
     const search=document.getElementById('search');
+    if(searchFieldsVersion===1){
+      checks.push('search fields are absent before the first query');
+      if(window.SWHY_SEARCH_FIELDS || performance.getEntriesByType('resource')
+           .some(x=>new URL(x.name).pathname.endsWith('/data/search-fields.js'))) throw Error('focused fields loaded eagerly');
+    }
     await run('seven-column search returns actual restored Astronomy ID',()=>{
       search.value=a2.title;search.dispatchEvent(new Event('input',{bubbles:true}));
     },()=>Array.from(document.querySelectorAll('a.global-item')).some(
@@ -168,6 +173,36 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
     await run('reviewed stable-only link jumps to exact approved target',()=>{
       Array.from(document.querySelectorAll('.link-row .lt')).find(e=>e.textContent===stable.title).parentElement.click();
     },()=>hashHas(stable.target)&&title()===stable.target.title);
+    if(searchFieldsVersion===1){
+      if(!window.SWHY_SEARCH_FIELDS) throw Error('focused search fields were not loaded');
+      const query=q=>{search.value=q;search.dispatchEvent(new Event('input',{bubbles:true}));};
+      const hits=()=>Array.from(document.querySelectorAll('a.global-item[href]'));
+      const has=(e,sid)=>e.getAttribute('href').includes(id(sid));
+      const top=(sid)=>hits()[0]&&has(hits()[0],sid);
+      await run('matches across all volumes are ranked before the eighteen-result limit',()=>query('森林'),
+        ()=>hits().slice(0,3).every(e=>e.firstChild?.textContent.includes('森林')) &&
+        ['植物_2:135','植物_2:136','气象_1:043'].every(sid=>hits().slice(0,3).some(e=>has(e,sid))));
+      await run('an original byline returns a stable verified article',()=>query('张曼丽'),
+        ()=>hits().some(e=>has(e,fig.id)&&e.dataset.match==='author'&&e.querySelector('.match-kind')?.textContent.includes('作者')));
+      await run('an original figure caption returns its exact stable article',()=>query('地衣的诞生'),
+        ()=>top('植物_1:147')&&hits()[0].dataset.match==='caption'&&hits()[0].querySelector('.snip em')?.textContent==='地衣的诞生');
+      await run('literal mixed scientific symbols find the original scanned formula',()=>query('0.8125（十进）=0.1101（二进）'),
+        ()=>top(m2.id)&&hits()[0].dataset.match==='formula');
+      await run('space-separated terms prioritize a title containing both terms',()=>query('分子 原子'),
+        ()=>top(c1.id));
+      await run('split title and original body terms match without pretending to be a quote',()=>query('二进位制 10111'),
+        ()=>hits().slice(0,5).some(e=>has(e,m2.id)&&e.dataset.match==='context'));
+      await run('a no-match text search neither returns a stale result nor a body',()=>query('量子香蕉测试'),
+        ()=>hits().length===0&&document.getElementById('toc-list').textContent.includes('没有找到'));
+      await run('real title or body match returns before checking a false boundary phrase',()=>query('森林'),
+        ()=>hits().some(e=>has(e,'植物_2:135')));
+      await run('search does not invent a phrase across original paragraphs',()=>query('物门”。自然界动'),
+        ()=>hits().length===0&&document.getElementById('toc-list').textContent.includes('没有找到'));
+      await run('changing the input before debounce shows only the latest query',()=>{
+        query('森林');query(a2.title);
+      },()=>top(a2.id)&&!hits().some(e=>has(e,'植物_2:135')));
+      await run('clicking a ranked hit still renders the exact original article',()=>hits()[0].click(),()=>original(a2));
+    }
     await run('verified reader never advertises an unbuilt export or scan',()=>{},
       ()=>document.getElementById('export-index')?.hidden && !document.getElementById('export-index')?.hasAttribute('href') && !href());
     log.dataset.status='pass';log.textContent=JSON.stringify(checks);
@@ -175,7 +210,7 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
 })();
 ''';
 static = {'index.html':index.encode('utf8'),'probe.js':probe.encode('utf8')}
-shell = {'assets/app.css','assets/reader-routes.js','assets/app.js'}
+shell = {'assets/app.css','assets/reader-routes.js','assets/app.js','assets/reader-search.js'}
 data_files = {'data/'+f.relative_to(PACK/'data').as_posix() for f in (PACK/'data').rglob('*.js')}
 requests=[]
 class Handler(BaseHTTPRequestHandler):
@@ -224,6 +259,8 @@ if m is None:
     heading=re.search(r'<title>([^<>]{1,120})</title>',run.stdout)
     raise ValueError('no browser result marker; paths='+repr(requests[:25])+' heading='+str(heading[1] if heading else None))
 result=json.loads(html.unescape(m[2]))
+if manifest.get('searchFieldsVersion') == 1:
+    need(requests.count('data/search-fields.js') == 1,'focused index was not lazily fetched exactly once')
 need(not any(s.lower().endswith('.pdf') or s.startswith(('export/','source/','review/','corrections/')) for s in requests),'unexpected archive request')
 output={'status':m[1],'checks':result,'tested_committed_articles':targets,
         'withheld_fixture':{'id':held_id,'ordinal':held['historicalOrdinal'],'folio':held_page},

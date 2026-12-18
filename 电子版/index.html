@@ -12,7 +12,7 @@
   (function () {
     var v = window.SWHY_VER ? '?v=' + window.SWHY_VER : '';
     document.write('<link rel="stylesheet" href="assets/app.css' + v + '">');
-    ['data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js', 'assets/reader-routes.js', 'assets/app.js'].forEach(function (s) {
+    ['data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js', 'assets/reader-routes.js', 'assets/reader-search.js', 'assets/app.js'].forEach(function (s) {
       document.write('<script src="' + s + v + '"><\/script>');
     });
   })();
@@ -43,7 +43,7 @@
   <div class="layout" id="layout">
     <aside class="sidebar" id="sidebar">
       <div class="side-search">
-        <input id="search" type="search" placeholder="搜索本篇题目和全文" autocomplete="off">
+        <input id="search" type="search" placeholder="搜索标题、作者或原文" aria-label="全库检索" autocomplete="off">
       </div>
       <div class="toc-head"><span id="toc-count">— 篇</span><a id="export-index" hidden target="_blank" rel="noopener">全书目录 ↗</a></div>
       <div class="toc-list" id="toc-list"></div>

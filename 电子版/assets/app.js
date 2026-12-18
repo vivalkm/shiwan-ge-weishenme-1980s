@@ -4,7 +4,8 @@
   var M = window.SWHY_MANIFEST, C = window.SWHY_CONCEPTS, CAT = window.SWHY_CATALOG;
   var $ = function (id) { return document.getElementById(id); };
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
-  var routes = window.SWHY_ROUTES, navSerial = 0, routeMessage = null, scanNotice = null;
+  var routes = window.SWHY_ROUTES, readerSearch = window.SWHY_READER_SEARCH;
+  var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0;
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
   var archiveLinks = M.sourceMode !== 'verified-reader-v1' &&
     !(M.verification && M.verification.scanFilesIncluded === false);
@@ -160,7 +161,8 @@
   /* ---------- 渲染 ---------- */
   function renderToc(data, q) {
     var cur = currentArticle(data);
-    var list = data.toc.filter(function (t) { return !q || t[1].indexOf(q) >= 0; });
+    var parsed = q && readerSearch.query(q);
+    var list = data.toc.filter(function (t) { return !q || readerSearch.titleMatches(t[1], parsed); });
     $('toc-count').textContent = data.toc.length + ' 篇';
     $('toc-list').innerHTML = list.map(function (t) {
       return '<div class="toc-item' + (cur && cur.n === t[0] ? ' active' : '') + '" data-n="' + t[0] + '">' +
@@ -401,54 +403,90 @@
   }
 
   /* ---------- 全库检索 ---------- */
+  var matchLabels = {author:'作者', caption:'图注', formula:'公式', table:'表格', body:'原文', context:'标题＋原文'};
+  function usableSearchRow(row) {
+    if (!Array.isArray(row) || typeof row[0] !== 'string' || !Number.isSafeInteger(row[1]) ||
+        row[1] <= 0 || typeof row[2] !== 'string' || !row[2].trim()) return false;
+    var built = M.builtIds.indexOf(row[0]) >= 0;
+    if (archiveLinks) return built || !!pdfUrl(row[0], row[1]);
+    // Never use position-only/title-only archive data from a verified shell.
+    var hit = routes.fromHit(row);
+    return built && row.length === 7 && typeof row[3] === 'string' && hit.id &&
+      row[0] === '《十万个为什么》' + hit.id.split(':')[0] &&
+      Number.isSafeInteger(row[4]) && row[4] > 0 && Number.isSafeInteger(row[6]) && row[6] > 0;
+  }
   function ensureSearch() {
     if (searchData) return Promise.resolve(searchData);
     if (loadingSearch) return loadingSearch;
-    loadingSearch = loadScript('data/search.js').then(function () {
-      searchData = window.SWHY_SEARCH || []; return searchData;
+    var version = M.searchFieldsVersion;
+    if (version != null && version !== 1) return Promise.reject(new Error('unsupported search index'));
+    var companion = version === 1 ? loadScript('data/search-fields.js') : Promise.resolve(null);
+    loadingSearch = Promise.all([loadScript('data/search.js'), companion]).then(function () {
+      var raw = window.SWHY_SEARCH, fields = version === 1 ? window.SWHY_SEARCH_FIELDS : null;
+      if (!Array.isArray(raw) || (version === 1 && (!fields || typeof fields !== 'object' || Array.isArray(fields)))) {
+        throw new Error('incomplete reader search data');
+      }
+      var rows = raw.filter(usableSearchRow);
+      if (!archiveLinks) {
+        var expected = M.verification && M.verification.verifiedArticles;
+        if (rows.length !== raw.length || new Set(rows.map(function (r) { return r[5]; })).size !== rows.length ||
+            (Number.isSafeInteger(expected) && expected !== rows.length)) {
+          throw new Error('verified search scope mismatch');
+        }
+      }
+      searchData = readerSearch.prepare(rows, fields);
+      return searchData;
+    }).catch(function (error) {
+      loadingSearch = null;
+      throw error;
     });
     return loadingSearch;
   }
-  function snippet(text, q) {
-    var i = text.indexOf(q); if (i < 0) return '';
-    var s = text.slice(Math.max(0, i - 22), i + 46);
-    return esc(s).split(esc(q)).join('<em>' + esc(q) + '</em>');
+  function snippetHtml(match) {
+    var snippet = readerSearch.snippet(match);
+    return (snippet.before ? '…' : '') + snippet.parts.map(function (part) {
+      var content = esc(part.text);
+      return part.highlight ? '<em>' + content + '</em>' : content;
+    }).join('') + (snippet.after ? '…' : '');
   }
-  function globalSearch(q) {
+  function globalSearch(q, revision) {
     if (!q) { render(); return; }
-    var list = $('toc-list');
+    var list = $('toc-list'), parsed = readerSearch.query(q);
+    if (!parsed) {
+      list.insertAdjacentHTML('beforeend', '<div class="global-head">请使用不超过 160 个字符、8 个词的关键词</div>');
+      return;
+    }
     list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索中…</div>');
-    ensureSearch().then(function (rows) {
-      var hits = [];
-      for (var i = 0; i < rows.length && hits.length < 18; i++) {
-        var r = rows[i], built = M.builtIds.indexOf(r[0]) >= 0;
-        if (!built && !pdfUrl(r[0], r[1])) continue;
-        if (r[2].indexOf(q) >= 0) hits.push({ r: r, s: '' , k: 2 });
-        else if (r[3] && r[3].indexOf(q) >= 0) hits.push({ r: r, s: snippet(r[3], q), k: 1 });
-      }
-      hits.sort(function (x, y) { return y.k - x.k; });
-      var d = volCache[state.v];
-      renderToc(d, q);
-      list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条' +
+    function latest() { return revision === searchRevision && $('search').value.trim() === q; }
+    ensureSearch().then(function (indexed) {
+      if (!latest()) return;
+      var result = readerSearch.search(indexed, parsed, 18), hits = result.hits;
+      renderToc(volCache[state.v], q);
+      list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' +
+        (result.total > hits.length ? '显示前 ' + hits.length + ' / ' + result.total : result.total) + ' 条' +
         (archiveLinks ? '（含未上线册的篇名）' : '（已校对篇目）') + '</div>');
       list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
-        var hit = routes.fromHit(h.r), built = M.builtIds.indexOf(hit.v) >= 0;
+        var hit = routes.fromHit(h.row), built = M.builtIds.indexOf(hit.v) >= 0;
         var href = built ? articleHref(hit.v, hit.id, hit.n, hit.p) : pdfUrl(hit.v, hit.p);
-        return '<a class="global-item" data-hit="' + i + '" href="' + esc(href) + '"' +
+        var label = matchLabels[h.kind];
+        return '<a class="global-item" data-hit="' + i + '" data-match="' + h.kind + '" href="' + esc(href) + '"' +
           (built ? '' : ' target="_blank" rel="noopener"') + '>' +
-          esc(h.r[2]) + '<span class="meta">《' + esc(volName(hit.v)) + '》· 第 ' + h.r[1] + ' 页' +
-          (!built ? ' · 跳转扫描原页' : '') + '</span>' +
-          (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</a>';
+          esc(h.row[2]) + '<span class="meta">《' + esc(volName(hit.v)) + '》· 第 ' + hit.p + ' 页' +
+          (!built ? ' · 跳转扫描原页' : '') +
+          (label ? ' <span class="match-kind">· ' + label + '</span>' : '') + '</span>' +
+          (label ? '<span class="snip">' + snippetHtml(h.match) + '</span>' : '') + '</a>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
       Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
         el.onclick = function (event) {
           if (!followClick(event)) return;
-          var hit = routes.fromHit(hits[+el.dataset.hit].r);
+          var hit = routes.fromHit(hits[+el.dataset.hit].row);
           switchVol(hit.v, hit.p, hit.n == null ? undefined : hit.n, hit.id, hit);
         };
       });
     }).catch(function () {
-      var h = list.querySelector('.global-head:last-child'); if (h) h.textContent = '检索数据加载失败';
+      if (!latest()) return;
+      var h = list.querySelector('.global-head:last-child');
+      if (h) h.textContent = '检索数据暂不可用，请重试；仍可使用本册目录';
     });
   }
 
@@ -532,14 +570,27 @@
           function () { fallbackCopy(url); });
       } else fallbackCopy(url);
     };
-    var timer;
-    $('search').oninput = function () {
-      clearTimeout(timer); var q = this.value.trim();
-      timer = setTimeout(function () { renderToc(volCache[state.v], q); globalSearch(q); }, 180);
+    var timer, composing = false, input = $('search');
+    function scheduleSearch() {
+      clearTimeout(timer);
+      var revision = ++searchRevision, q = input.value.trim();
+      timer = setTimeout(function () {
+        renderToc(volCache[state.v], q);
+        globalSearch(q, revision);
+      }, 180);
+    }
+    input.oncompositionstart = function () {
+      composing = true;
+      clearTimeout(timer); searchRevision++;
     };
-    $('search').onkeydown = function (e) {
-      if (e.key !== 'Escape') return;
-      this.value = ''; renderToc(volCache[state.v], ''); globalSearch(''); this.blur();
+    input.oncompositionend = function () { composing = false; scheduleSearch(); };
+    input.oninput = function (event) {
+      if (!composing && !(event && event.isComposing)) scheduleSearch();
+    };
+    input.onkeydown = function (e) {
+      if (e.key !== 'Escape' || composing || e.isComposing) return;
+      clearTimeout(timer); ++searchRevision;
+      input.value = ''; render(); input.blur();
     };
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
