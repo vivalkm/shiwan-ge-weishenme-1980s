@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-114-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:114",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "01d84e7aa099a14464553a02eae956c42b53e06ec85d952c53ab61f9e874a3d5",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:50:54.817216+00:00",
+  "method": "Compared clipped live illustration to original PDF page 227. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-114-6d939e4b06.",
+  "pdf_pages": [
+    226,
+    227,
+    228
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-carrot-leaves-and-root",
+      "before": "assets/restored/植物_2/114-carrot-leaves-and-root-full.png",
+      "after": "assets/restored/植物_2/114-carrot-leaves-and-root-7004aa86e73e.png",
+      "why": "Restore the complete natural taper at the bottom of the carrot root with its closed tip, keeping the original leaves and adjacent prose outside the art. Direct PDF page 227 (printed 212) native rectangle [57, 136, 214, 420] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Original PDF 226 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Original PDF 227 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Original PDF 228 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

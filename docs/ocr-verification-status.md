@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the full rice, wheat, and carrot illustrations
+
+Plant II :017 restores both complete rice root cross sections; :023 restores
+the original fourth wheat anatomy label; :114 restores the native carrot tip.
+The original prose, captions, and link destinations are unchanged. The one
+existing rice-topic binding now points to the new verified illustration seal.
+
 ### Explain the published Everest elevation and its reference surface
 
 Earth I :009 now has a separate sourced note on the common gravity-based

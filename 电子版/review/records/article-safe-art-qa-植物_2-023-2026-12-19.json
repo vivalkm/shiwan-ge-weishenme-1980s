@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-023-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:023",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "1c4f7d325df369a1c74d231dc23bc469093dbb1260f0defd33211cc948d03705",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:50:54.616309+00:00",
+  "method": "Compared clipped live illustration to original PDF page 62. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-023-d238e61a35.",
+  "pdf_pages": [
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-wheat-tillering-anatomy",
+      "before": "assets/restored/植物_2/023-wheat-tillering-anatomy-full.png",
+      "after": "assets/restored/植物_2/023-wheat-tillering-anatomy-6e7f57a5fee2.png",
+      "why": "Restore the integrated printed 初生根 label beneath the roots; retain 主茎, 分蘖, 不定根 and every stem and root outline. Direct PDF page 62 (printed 47) native rectangle [442, 117, 665, 486] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Original PDF 61 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Original PDF 62 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

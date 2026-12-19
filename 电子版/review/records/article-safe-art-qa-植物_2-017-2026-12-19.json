@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-017-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:017",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a93ffb6ab5729674954863598468a77297bc5c22562642b08077cfda9bb7a226",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:50:54.410602+00:00",
+  "method": "Compared clipped live illustration to original PDF page 50. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-017-e083f0f5af.",
+  "pdf_pages": [
+    49,
+    50,
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rice-root-oxidation-ring",
+      "before": "assets/restored/植物_2/017-rice-root-oxidation-ring-full.png",
+      "after": "assets/restored/植物_2/017-rice-root-oxidation-ring-2b9f91ed065e.png",
+      "why": "Restore the complete lower semicircle around the left rice root and its lowest root marks. Preserve the original two root drawings side by side. Direct PDF page 50 (printed 35) native rectangle [285, 318, 651, 478] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Original PDF 49 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Original PDF 50 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Original PDF 51 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Original PDF 52 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
