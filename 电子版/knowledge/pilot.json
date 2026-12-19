@@ -180,6 +180,15 @@
       "aliases": [
         "月相和潮汐"
       ]
+    },
+    {
+      "id": "strata-and-fossil-evidence",
+      "type": "topic",
+      "label": "地层年代与化石",
+      "aliases": [
+        "地层对比",
+        "孢粉化石"
+      ]
     }
   ],
   "articleTags": [
@@ -692,6 +701,24 @@
       "contentSha256": "5749ed74d19481119e769c61cb65be5bdef41674a6d74ac64ed2140918ac2aa5",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "地学_1:003",
+      "conceptId": "strata-and-fossil-evidence",
+      "title": "地球的历史年代是怎样划分的？",
+      "printedPage": 5,
+      "contentSha256": "e26a13cb77070b91ee0631f533132b8e9184de8bfcab7d29b6555bb873a2564e",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_1:114",
+      "conceptId": "strata-and-fossil-evidence",
+      "title": "花粉粒的演变和测定地层有什么关系？",
+      "printedPage": 259,
+      "contentSha256": "ee877319ddff02932c315c4c5a390bb2e57a6c49528e2f3f4d44d924a7a17e21",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -962,6 +989,13 @@
       "targetId": "气象_1:064",
       "type": "same_topic_different_angle",
       "rationaleZh": "巷子里，墙壁把脚步声反射成回声；雷声一篇解释为什么地面和山体的回声有时会让雷鸣持续更久。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "地学_1:003",
+      "targetId": "植物_1:114",
+      "type": "background_for",
+      "rationaleZh": "地史分期利用生物演变；化石花粉和孢子的组合，是辨认与对比地层的具体线索。",
       "decision": "candidate"
     }
   ]
