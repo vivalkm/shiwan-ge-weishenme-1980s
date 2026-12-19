@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the full straw illustration and add a note on roots in orbit
+
+Physics I :037 now shows the complete original glass, drinking straws, and
+pressure diagrams (PDF 77 / printed 63), excluding adjacent prose. The old
+asset and review record remain archived. Plant I :015 now has a sourced note
+on observed root growth in microgravity under directional light. Both
+articles retain the original printed text.
+
 ### Explain chameleon color change beyond pigment movement
 
 Animal II :023 now includes a separate sourced note on research observing
