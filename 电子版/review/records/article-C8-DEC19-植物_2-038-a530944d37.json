@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_2-038-a530944d37",
+  "kind": "article_transcription",
+  "article_id": "植物_2:038",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a530944d379e978896ee57ff0f0a748d2a44ccc4ff3baa9e816fe597635bb072",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:33:15.783393+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C6-B237-植物_2-038-b6b1cb7575. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "有稃〔fú〕玉米",
+      "after": "有稃玉米",
+      "why": "Original paper prints 有稃〔fū〕玉米 with a horizontal macron, not the earlier inline OCR’s fú. Keep the printed fū here as scan evidence; generated pinyin supplies yǒu fū yù mǐ in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Full PDF page 89, printed 74, including the part of article 038 and its figures. Unchanged; evidence carried forward from article-C6-B237-植物_2-038-b6b1cb7575."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Focused scan reread; p002: native gloss 有稃〔fū〕玉米 at printed page 75, in the list of maize varieties; native PyMuPDF page index 89, unrotated Rect(400, 308, 496, 351) at 7× clearly shows 稃 and a horizontal macron over u. Previous inline OCR incorrectly read fú."
+    }
+  ],
+  "images": []
+}

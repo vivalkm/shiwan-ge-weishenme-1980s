@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-067-b8c1bed011",
+  "kind": "article_transcription",
+  "article_id": "植物_1:067",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b8c1bed0116f65c659c7870bd67c42f54474c6463f7720f1fba5505d504f88b2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:31:13.237085+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C6-B210-植物_1-067-adb99564f5. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002b",
+      "before": "叶褥〔rù〕",
+      "after": "叶褥",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies yè rù in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Focused scan reread; p002b: 叶褥〔rù〕 at printed page 147, native PyMuPDF page index 161, unrotated Rect(91, 536, 265, 581) at 4× shows the grave accent over u and the exact character 褥."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Full PDF page 163, printed 148, including the part of article 067 and its figures. Unchanged; evidence carried forward from article-C6-B210-植物_1-067-adb99564f5."
+    }
+  ],
+  "images": []
+}

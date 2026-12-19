@@ -2,6 +2,27 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 botany, table, and modern-note checkpoint
+
+- Plant I :052 (printed 111 / PDF 126) and :067 (printed 147 / PDF 162),
+  and Plant II :038 (printed 75 / PDF 90): preserve the printed `zāi`,
+  `rù`, and `fū` glosses in scan evidence and omit them from prose.
+  The corn gloss was misread as `fú` by OCR; the stock pinyin is correct.
+  The mimosa modern note was resealed without text changes. Matched
+  several adjacent batch pointers to already committed figure reviews.
+- Math I :064 (printed 165 / PDF 179): show the complete original ruled
+  chess-knight table so each exception remains paired with the correct
+  number of moves. Search and screen-reader text are unchanged.
+- Added sourced notes on the unconfirmed Planet Nine hypothesis and what
+  later coastal surveys found about the two different cordgrasses.
+  Current totals: 1,635 scan-verified originals, 1,637 searchable readings,
+  100 sourced modern notes, seven original errata, and 41 curated links.
+
+Next: selective scan-backed layout fixes where they prevent ambiguity,
+keeping exact original spelling, and only high-value sourced updates.
+No owner decision pending.
+
+
 ## December 19 reading-guide style and source-format checkpoint
 
 - The modern-note section uses the same green panel, border, spacing,
