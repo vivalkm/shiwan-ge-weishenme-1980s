@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-076-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:076",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d1e7b989153f51bd3e0b6cb98688bcf4322102fed25b19a2f38efc04b05f5f00",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:14:20.668421+00:00",
+  "method": "Compared the live clipped sugarcane sprout roots with the original native page. The complete native figure was restored without altering its pixels, and article prose, captions, extents and other evidence remain unchanged from article-C8-DEC17-植物_2-076-e8461b3942.",
+  "pdf_pages": [
+    161,
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sugarcane-cutting-sprouts",
+      "before": "assets/restored/植物_2/076-sugarcane-cutting-sprouts-full.png",
+      "after": "assets/restored/植物_2/076-sugarcane-cutting-sprouts-2d4816ccfd05.png",
+      "why": "Restore the complete lower root tips and dotted soil rooting zone beneath the sugarcane shoots without surrounding prose or folio. Native PDF 163 crop in points: [139, 126, 508, 262]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Printed 146 title and opening."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Printed 147 complete standing stalk illustration and body."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed 148 full sprouting illustration and 陆时万 signed ending. Complete native sugarcane rooting-zone drawing is now isolated from all running text and folio."
+    }
+  ],
+  "images": []
+}

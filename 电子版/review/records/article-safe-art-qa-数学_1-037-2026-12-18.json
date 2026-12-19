@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-037-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:037",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3236d56bbad9657c6139b0886ec7b1414c69dd8eda64411aad383648e435fed0",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:13:41.178505+00:00",
+  "method": "Reviewed both native article pages and the exact division example. Retained every existing searchable block including eq-division, and added the complete native source view to preserve the printed quotient/remainder columns, the typographically distinct dotted divider, and the separate divisor-complement bracket. The original source review remains in its historical record.",
+  "pdf_pages": [
+    101,
+    102
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-division-example-quotient-remainder",
+      "before": "",
+      "after": "assets/restored/数学_1/037-original-division-example-quotient-remainder-ad19cd05d916.png",
+      "why": "Preserve the original dotted divider, continuous divisor-complement bracket and numeral place-value alignment; the searchable division remains unchanged."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed 87: distinct article heading and opening instructions following the preceding author credit."
+    },
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed 88: completes all instructions and the full worked example. Native rectangle includes opening question, both column headings, dotted divider, divisor/complement bracket with horizontal rule, intermediate lines, and final quotient and remainder equation. Closing byline and folio are both outside the crop."
+    }
+  ]
+}
