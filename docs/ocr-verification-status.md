@@ -34,6 +34,18 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Add a sourced snow-crystal note and record the reading-link sample
+
+Weather I :079 now has a separate note distinguishing the molecular basis
+of common sixfold ice symmetry from differences in how crystals grow into
+plates, columns, and branches. The original article is unchanged.
+
+In a six-question editorial check, existing links exposed two exact targets.
+The curated links added two more (bat echoes and rice-root oxygen) without
+duplicating those targets. The other two questions, fermented tofu's savory
+taste and elevation measured from sea level, still lacked a direct link.
+This small diagnostic does not measure overall reader behavior or coverage.
+
 ### Add two evidence-based plant reading links and a bicycle note
 
 Plant I :042 now points to Plant II :017 for oxygen in flooded rice roots,
