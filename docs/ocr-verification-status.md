@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore three weather figures and add the Enceladus ocean note
+
+Restored the full thunderstorm convection drawing in Weather I :069 (PDF 152 /
+printed 137), and the ice-coated branches and lines photo and complete
+freezing-rain layer diagram in :085 (PDF 176 / printed 161). Captioning and
+original prose are unchanged. Astronomy I :081 now has a separate modern
+note about the Cassini evidence for a global ocean under Enceladus's ice.
+
 ### Restore the complete corn and sunflower drawings
 
 Restored the original corn stalk and lower leaf in Plant II :040 (PDF 93 /
