@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete prunella illustration and two chemistry notes
+
+Restored the lower stem and original 夏枯草 label in 植物_1:078 (PDF 189,
+printed 174). Added separate sourced notes on the atomic structure of
+metallic glass (化学_1:105) and YInMn blue pigment (化学_2:031). Existing
+original prose is unchanged. The reader now has 37 sourced notes.
+
 ### Three cross-volume reading connections
 
 Added curated connections for sunflower pollination and bees, astronomical

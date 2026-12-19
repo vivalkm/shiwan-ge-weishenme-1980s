@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-078-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:078",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "f712b5ec823ccad70e2a71b5fa40be8fe897d5dad5c6f53eb13dab6de72f216b",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:15:00.590993+00:00",
+  "method": "Compared the clipped image directly to the exact native scan and preserved the complete original illustration with its printed species name, without surrounding prose or the folio. All other evidence and source text remain from article-C6-B212-植物_1-078-432f9d6f89 without change.",
+  "pdf_pages": [
+    189,
+    190
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-prunella-life-cycle",
+      "before": "assets/restored/植物_1/078-prunella-life-cycle.png",
+      "after": "assets/restored/植物_1/078-prunella-life-cycle-08dbc0e5ac78.png",
+      "why": "Restore the full lower stem and original species label 夏枯草; remove the strip of running prose previously inside the crop. Native normalized PDF 189 crop [0.070, 0.497, 0.438, 0.859]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Full native PDF page 189, printed 174, with visible heading and illustration. The complete isolated crop restores the lower stem and printed 夏枯草 label."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Full PDF page 190, printed 175, including the part of article 078 and its figures."
+    }
+  ],
+  "images": []
+}
