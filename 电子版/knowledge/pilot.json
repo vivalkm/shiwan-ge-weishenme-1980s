@@ -527,6 +527,15 @@
       "conceptId": "sound-through-media",
       "decision": "approved",
       "evidence": "verified-title"
+    },
+    {
+      "articleId": "物理_2:130",
+      "conceptId": "crystal-shapes",
+      "title": "玻璃窗上结的冰，为什么会有各种各样的花纹？",
+      "printedPage": 37,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "c70495b4523a734e2f924aa5adafc4b6384dd55bdfd1cd2f9dcbc0350d1ad42f"
     }
   ],
   "edges": [
@@ -724,6 +733,13 @@
       "targetId": "物理_1:111",
       "type": "same_topic_different_angle",
       "rationaleZh": "声音在水里传得比在空气里快，但传得快不等于容易穿过水面。岸上的说话声遇到水面时会部分反射，传进水里的声音就弱了。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "气象_1:079",
+      "targetId": "物理_2:130",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "雪花和窗上的冰花都是冰晶。雪花常显出六角形；冰晶贴着玻璃生长时，又能长出像树枝和羽毛一样的花纹。",
       "decision": "candidate"
     }
   ]

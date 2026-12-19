@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-018-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:018",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "9344bf10f9e0736c40d3c857113a6e8114238ee1f2fc87d27287242fe77abc12",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:56:03.405902+00:00",
+  "method": "Compared each clipped figure directly to the native original and restored full content without adjacent prose or folio. Article prose, caption transcription, article boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-018-b9d3aab5fc.",
+  "pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-floating-plants",
+      "before": "assets/restored/植物_2/018-floating-plants-full.png",
+      "after": "assets/restored/植物_2/018-floating-plants-e7409f2d100b.png",
+      "why": "Restore the complete lower floating fern foliage and roots, including the full native 满江红 label. Native PDF 53 crop in points: [46, 139, 239, 453]."
+    },
+    {
+      "target": "fig-rice-growing-with-azolla",
+      "before": "assets/restored/植物_2/018-rice-growing-with-azolla-full.png",
+      "after": "assets/restored/植物_2/018-rice-growing-with-azolla-bc43ca33db43.png",
+      "why": "Restore the complete floating-plant mat and base of the rice shoots. Native PDF 53 crop in points: [43, 452, 241, 770]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Original PDF 52 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Original PDF 53 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes unrelated text and folio without changing article prose or captions."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Original PDF 54 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

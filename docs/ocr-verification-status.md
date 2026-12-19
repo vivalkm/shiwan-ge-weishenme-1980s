@@ -15,6 +15,30 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete Weather I instrument drawings
+
+Restored the full weather shelter and operator in :114 (PDF 232 / printed
+217), the two rain gauges including the original siphon label in :116
+(PDF 235 / printed 220), and the ceilometer tripod and observer in :120
+(PDF 243 / printed 228). Original wording and captions remain unchanged.
+The CALIPSO note is bound to the new image-only verified revision of :120.
+Restored the full weasel tail in Animal II :095 (PDF 170 / printed 156),
+keeping the original searchable caption and omitting the neighboring label.
+
+### Complete floating-fern, peanut, and oil-gourd drawings
+
+Restored four Plant II figures, including the floating-fern label and rice
+base in :018 (PDF 53 / printed 38), the complete underground peanut roots and
+pods in :053 (PDF 115 / printed 100), and the gourd fruit and detached seeds
+in :057 (PDF 125 / printed 110). No original text or captions changed.
+
+### Goosebumps note and an ice-crystal reading link
+
+Added a sourced note on what a mouse study found about hair-follicle signaling
+(医学_1:135) and a related-reading link between snowflakes and ice crystals
+on glass. These are separate from the scanned text. Totals: 52 notes and
+29 curated links.
+
 ### Full meiyu-front and pressure-system drawings
 
 Restored the lower rain, observers, and ground in both original front diagrams

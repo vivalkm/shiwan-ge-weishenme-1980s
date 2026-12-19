@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-动物_2-095-08b8f98e72",
+  "kind": "article_transcription",
+  "article_id": "动物_2:095",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "08b8f98e72fa0101b2222d1f533be2b7248d804b5b0daeed4b48ad843958ea07",
+  "result": "verified",
+  "reviewer": "Independent native zoology artwork quality check",
+  "reviewed_at": "2026-12-19T05:56:51.615577+00:00",
+  "method": "Compared the original yellow weasel silhouette and caption on PDF 170 (printed page 156) against the live reader. The previous crop omitted the terminal tail and included a fragment of the preceding animal label plus a duplicate of 黄鼬. The original figure is complete in the new native crop; only the two disjoint label-only rectangles were masked. 黄鼬 remains as the unchanged searchable reader figure caption. No artwork pixel outside those rectangles changed. All original prose, page mapping and other illustrations are unchanged.",
+  "pdf_pages": [
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig008",
+      "before": "assets/restored/动物_2/095-p170-ocr-08-full.png",
+      "after": "assets/restored/动物_2/095-weasel-complete-31ea1ad2ad03.png",
+      "why": "Source PDF 170 / printed 156, native 260 DPI crop XYWH [232,1839,796,683]. In crop coordinates, mask [421,3,169,62] only for the unrelated 小灵猫 label and [148,533,112,60] only for the duplicate raster 黄鼬. Searchable caption 黄鼬 stays once unchanged. Original complete tail and all art pixels preserved."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Printed 156: native weasel artwork, complete tail, and 黄鼬 caption. The adjacent animal label is outside this figure scope."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Native original PDF 171: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}

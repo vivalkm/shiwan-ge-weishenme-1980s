@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-053-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:053",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d38d2bb12f7e8ba8f21e87b973a7581c54807e81a1b46aa9bfc6063308b7981f",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:56:03.702249+00:00",
+  "method": "Compared each clipped figure directly to the native original and restored full content without adjacent prose or folio. Article prose, caption transcription, article boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-053-778ad9d6ce.",
+  "pdf_pages": [
+    114,
+    115,
+    116
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-peanut-fruit-underground",
+      "before": "assets/restored/植物_2/053-peanut-fruit-underground-full.png",
+      "after": "assets/restored/植物_2/053-peanut-fruit-underground-42306f348866.png",
+      "why": "Restore the complete underground root and pod system including the lowest root tip. Exclude the adjacent folio in the bottom-left blank margin at [61, 918, 128, 932] native points without changing any artwork pixels. Native PDF 115 crop in points: [61, 661, 349, 932]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Original PDF 114 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Original PDF 115 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes unrelated text and folio without changing article prose or captions."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Original PDF 116 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

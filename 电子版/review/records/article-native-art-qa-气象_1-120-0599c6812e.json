@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-120-0599c6812e",
+  "kind": "article_transcription",
+  "article_id": "气象_1:120",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "0599c6812e7684e3f35a1709a8e8dde05716eb82f5c26b85fc758ac99bdad7c0",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:56:07.819927+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision. Compared each old display crop with the complete original illustrations on PDF 243, printed 228. Paragraphs, titles, captions, original order and article boundaries remain unchanged.",
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-historical-cloud-ceilometer",
+      "before": "assets/restored/气象_1/120-historical-cloud-ceilometer-full.png",
+      "after": "assets/restored/气象_1/120-historical-cloud-ceilometer-32fc19dde013.png",
+      "why": "Restores the observer’s complete legs and feet, the tripod base, and the light-measuring equipment and cable. This rectangle contains only the original art, no surrounding prose, byline or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Original PDF 241 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Original PDF 242 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Restores the observer’s complete legs and feet, the tripod base, and the light-measuring equipment and cable."
+    }
+  ],
+  "images": []
+}

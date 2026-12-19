@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-114-3f69d21d6c",
+  "kind": "article_transcription",
+  "article_id": "气象_1:114",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "3f69d21d6c51e3a8bed405ed975283f8031c118c6417154885f800cc9efbd155",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:56:07.380395+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision. Compared each old display crop with the complete original illustrations on PDF 232, printed 217. Paragraphs, titles, captions, original order and article boundaries remain unchanged.",
+  "pdf_pages": [
+    232,
+    233
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-white-stevenson-screen",
+      "before": "assets/restored/气象_1/114-white-stevenson-screen-full.png",
+      "after": "assets/restored/气象_1/114-white-stevenson-screen-4a4bd15dc9d8.png",
+      "why": "Restores the observer’s entire step, the screen support and the complete ground/grass layer; excludes the adjacent text embedded in the prior crop. This rectangle contains only the original art, no surrounding prose, byline or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Restores the observer’s entire step, the screen support and the complete ground/grass layer; excludes the adjacent text embedded in the prior crop."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed 218 closing paragraphs and 李叔廷 credit."
+    }
+  ],
+  "images": []
+}
