@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain chameleon color change beyond pigment movement
+
+Animal II :023 now includes a separate sourced note on research observing
+rapid color shifts in male panther chameleons as the spacing between tiny
+skin crystals changes. It does not generalize the mechanism to every color
+shift. The original article is unchanged.
+
 ### Add sourced notes on Jupiter's rings and Pluto's small moons
 
 Astronomy I :079 now explains evidence from Galileo for the two faint outer
