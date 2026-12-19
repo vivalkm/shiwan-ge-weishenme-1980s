@@ -14,5 +14,10 @@ window.SWHY_PUBLIC_TITLE_CORRECTIONS = [
     volume: '《十万个为什么》动物_2', number: 32, page: 56,
     rawTitle: '乌类为什么会鸣叫？',
     title: '鸟类为什么会鸣叫？'
+  },
+  {
+    volume: '《十万个为什么》动物_2', number: 88, page: 142,
+    rawTitle: '为什么骤子不会生小骡子？',
+    title: '为什么骡子不会生小骡子？'
   }
 ];

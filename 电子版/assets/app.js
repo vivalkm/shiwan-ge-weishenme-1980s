@@ -260,15 +260,46 @@
       omitSheAt: start + original.indexOf('蛇')
     };
   }
+  function publicTextCorrectionHtml(data, a, text, paragraphIndex, py) {
+    var rows = window.SWHY_PUBLIC_TEXT_CORRECTIONS;
+    if (!Array.isArray(rows)) return null;
+    var matches = rows.filter(function (row) {
+      return row && row.volume === state.v && row.number === a.n &&
+        row.rawTitle === a.title && row.page === a.page && row.paragraph === paragraphIndex;
+    });
+    if (matches.length !== 1 || !matchingPublicEntry(data, a.n, a.title, a.page)) return null;
+    var row = matches[0], original = row.original, corrected = row.corrected;
+    if (typeof original !== 'string' || !original || typeof corrected !== 'string' || !corrected) return null;
+    var start = text.indexOf(original);
+    if (start < 0 || start !== text.lastIndexOf(original) || a.paras.some(function (p, i) {
+      return i !== paragraphIndex && p.indexOf(original) >= 0;
+    })) return null;
+    var before = text.slice(0, start), after = text.slice(start + original.length);
+    if (!py) return esc(before + corrected + after);
+
+    // Keep the generated ruby indexed to the source; reorder or add slots only inside the corrected phrase.
+    var hanCount = function (s) { return (s.match(/[\u4e00-\u9fff]/g) || []).length; };
+    var slots = py.split(' '), left = hanCount(before), right = left + hanCount(original);
+    var mapped = Array.isArray(row.pinyinMap) && row.pinyinMap.length === hanCount(corrected) &&
+      slots.length === right + hanCount(after) && row.pinyinMap.map(function (slot) {
+        if (slot === 'de') return slot; // the only inserted pronunciation in the verified patch
+        return Number.isInteger(slot) && slot >= 0 && slot < right - left ? slots[left + slot] : '';
+      });
+    return rich(before, slots.slice(0, left).join(' ')) +
+      (mapped && mapped.every(Boolean) ? rich(corrected, mapped.join(' ')) : esc(corrected)) +
+      rich(after, slots.slice(right).join(' '));
+  }
   function contentHtml(data, a) {
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
+      var py = pyOn && a.py ? a.py[i] : null;
+      var corrected = publicTextCorrectionHtml(data, a, txt, i, py);
+      if (corrected !== null) { out += '<p>' + corrected + '</p>'; return; }
       var gloss = publicPrintedGloss(data, a, txt, i);
-      out += '<p>' + rich(gloss ? gloss.text : txt, pyOn && a.py ? a.py[i] : null,
-        gloss ? gloss.omitSheAt : -1) + '</p>';
+      out += '<p>' + rich(gloss ? gloss.text : txt, py, gloss ? gloss.omitSheAt : -1) + '</p>';
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;

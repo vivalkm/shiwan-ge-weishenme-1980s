@@ -11,7 +11,7 @@ const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
 async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
-  legacyNotes, titleCorrections, articleOverrides, toc } = {}) {
+  legacyNotes, titleCorrections, textCorrections, articleOverrides, toc } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
@@ -60,6 +60,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   };
   if (publicNotes !== undefined) window.SWHY_PUBLIC_MODERN_NOTES = publicNotes;
   if (titleCorrections !== undefined) window.SWHY_PUBLIC_TITLE_CORRECTIONS = titleCorrections;
+  if (textCorrections !== undefined) window.SWHY_PUBLIC_TEXT_CORRECTIONS = textCorrections;
   const document = {
     getElementById: get, querySelectorAll() { return []; },
     createElement(tag) { return element(tag.toUpperCase()); },
@@ -383,4 +384,72 @@ test('the gloss correction ignores near-miss articles, TOC, text or paragraph po
     assert.ok(f.get('content').innerHTML.includes(expected));
     assert.doesNotMatch(f.get('content').innerHTML, /zhà/);
   }
+});
+
+function textRow(overrides = {}) {
+  return {
+    volume: 'synthetic', number: 1, rawTitle: '甲样本', page: 1, paragraph: 1,
+    original: '显著的', corrected: '的显著', pinyinMap: [2, 0, 1],
+    ...overrides
+  };
+}
+
+const ruby = (han, py) => '<ruby>' + han + '<rt>' + py + '</rt></ruby><wbr>';
+
+test('the exact body correction reorders ruby slots while source, print and neighbours stay intact', async () => {
+  const f = await fixture(['bié', 'qián xiǎn zhù de hòu'], {
+    articleOverrides: { paras: ['别', '前显著的后'] }, textCorrections: [textRow()]
+  });
+  assert.equal(f.get('content').innerHTML, '<p>' + ruby('别', 'bié') + '</p><p>' +
+    ruby('前', 'qián') + ruby('的', 'de') + ruby('显', 'xiǎn') + ruby('著', 'zhù') + ruby('后', 'hòu') + '</p>');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.get('content').innerHTML, '<p>别</p><p>前的显著后</p>');
+  assert.deepEqual(f.article.paras, ['别', '前显著的后']);
+  assert.deepEqual(f.article.py, ['bié', 'qián xiǎn zhù de hòu']);
+  f.get('btn-print').onclick();
+  assert.match(f.get('print-area').innerHTML, /<p>前显著的后<\/p>/);
+});
+
+test('the inserted 的 has its own pinyin without displacing the surrounding characters', async () => {
+  const f = await fixture(['qián huāng liáng jiǎo luò hòu'], {
+    articleOverrides: { paras: ['前荒凉角落后'] },
+    textCorrections: [textRow({ paragraph: 0, original: '荒凉角落', corrected: '荒凉的角落',
+      pinyinMap: [0, 1, 'de', 2, 3] })]
+  });
+  assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') +
+    ruby('荒', 'huāng') + ruby('凉', 'liáng') + ruby('的', 'de') +
+    ruby('角', 'jiǎo') + ruby('落', 'luò') + ruby('后', 'hòu') + '</p>');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.get('content').innerHTML, '<p>前荒凉的角落后</p>');
+});
+
+test('a body correction requires its exact tuple, paragraph, phrase and unique candidate', async () => {
+  const base = { articleOverrides: { paras: ['别', '前显著的后'] }, textCorrections: [textRow()] };
+  for (const options of [
+    { ...base, dataMeta: { id: 'other' } },
+    { ...base, toc: [[1, '甲样本', 2]] },
+    { ...base, toc: [[1, '甲样本', 1], [1, '甲样本', 1]] },
+    ...[{ number: 2 }, { page: 2 }, { rawTitle: '另一题名' }, { volume: 'other' }, { paragraph: 0 },
+      { original: '显著地' }].map(change => ({ ...base, textCorrections: [textRow(change)] })),
+    { ...base, textCorrections: [textRow(), textRow()] },
+    { ...base, articleOverrides: { paras: ['别', '显著的及显著的'] } },
+    { ...base, articleOverrides: { paras: ['显著的', '前显著的后'] } }
+  ]) {
+    const f = await fixture(undefined, options);
+    const visible = f.get('content').innerHTML;
+    assert.match(visible, /显著的/);
+    assert.doesNotMatch(visible, /的显著/);
+  }
+});
+
+test('unusable correction syllables render only the patched phrase without ruby', async () => {
+  const articleOverrides = { paras: ['前显著的后'] };
+  const f = await fixture(['qián xiǎn zhù  hòu'], {
+    articleOverrides, textCorrections: [textRow({paragraph: 0})]
+  });
+  assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') + '的显著' + ruby('后', 'hòu') + '</p>');
+  const noPinyin = await fixture(undefined, {
+    articleOverrides, textCorrections: [textRow({paragraph: 0})]
+  });
+  assert.equal(noPinyin.get('content').innerHTML, '<p>前的显著后</p>');
 });
