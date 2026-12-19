@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-019-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:019",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "0cb032e3be32f66814a54e163b09f072e06fdd6b118861729a0e3a4d984f418c",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:09:19.597476+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-019-84fecde107.",
+  "pdf_pages": [
+    54,
+    55
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-rice-leaf-guttation",
+      "before": "assets/restored/植物_2/019-rice-leaf-guttation-full.png",
+      "after": "assets/restored/植物_2/019-rice-leaf-guttation-312e6f565407.png",
+      "why": "Restore the entire bundle of terminal rice roots and retain all leaf ends and droplets. Native PDF 55 crop in points: [60, 170, 305, 561]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Original PDF 54 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Original PDF 55 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    }
+  ],
+  "images": []
+}

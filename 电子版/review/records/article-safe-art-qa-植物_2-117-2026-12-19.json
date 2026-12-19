@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-117-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:117",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3b9fc1044743da9415eafef080497deb4f8ea280e93ef43e1cc17ac3aa17c212",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:09:19.288257+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-117-605e1d594b.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bamboo-shoot-types",
+      "before": "assets/restored/植物_2/117-bamboo-shoot-types-full.png",
+      "after": "assets/restored/植物_2/117-bamboo-shoot-types-096449e9466e.png",
+      "why": "Restore complete specimen bases and the original 冬笋、冬笋纵切、春笋、鞭笋 labels; remove adjacent prose. Native PDF 231 crop in points: [63, 682, 329, 890]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Original PDF 231 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Original PDF 232 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Original PDF 233 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original PDF 234 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
