@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-plant-shade-split-植物_2-153-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "植物_2:153",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3f0586686470a13c40454ff636a6eeffc789a9cb45107e80829f7f8b5ac57596",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-18T19:51:13.187132+00:00",
+  "method": "Compared the complete independently headed shade-leaf original only: exact title, three paragraphs, folios, each uncropped original illustration, signed close and separate original printed TOC row. Article scope stops before the next independent heading; did not audit that body.",
+  "pdf_pages": [
+    243,
+    244
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "unresolved": [],
+  "images": [],
+  "changes": [
+    {
+      "target": "source identity and figures",
+      "before": "Independently listed and signed article was absorbed into the combined archive",
+      "after": "植物_2:153",
+      "why": "Preserve only the independently listed harmless botany original in the verified reader; retain the archival merged record."
+    },
+    {
+      "target": "p001",
+      "before": "放在黑暗地方叶子中",
+      "after": "放在黑暗的地方，叶子中",
+      "why": "Original PDF243."
+    },
+    {
+      "target": "p001",
+      "before": "出新叶绿素来",
+      "after": "出新的叶绿素来",
+      "why": "Original PDF243."
+    },
+    {
+      "target": "p002/p003",
+      "before": "Single OCR run-on block",
+      "after": "Separate p003 begins 至于种在阴暗处的蔬菜",
+      "why": "Printed paragraph break PDF244; exclude all subsequent original beyond signed close."
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Printed folio 228; this separately titled article begins after the distinct preceding question. The first paragraph and complete bean-sprout drawing are native to this article."
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Printed folio 229; second and third printed paragraphs and both potato drawings lead to the signed 罗士韦 close. The next distinct heading is outside this source transcription."
+    }
+  ]
+}

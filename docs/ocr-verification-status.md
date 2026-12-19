@@ -15,6 +15,25 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Restored standalone shade-leaf article
+
+Added 植物_2:153, 《为什么种在阴暗处的菜叶子颜色会发白？》, from PDF
+243–244 (printed 228–229). Its own contents entry, heading and 罗士韦
+signature confirm the boundaries. The reader includes all three original
+illustrations. Archived 植物_2:123 and F052 are unchanged. The two printed
+folios are verified independently; the shared leaves are not claimed as
+fully transcribed. Current total: 1,635 verified articles, two contextual
+Astronomy entries, and 277 legacy entries outside the reader.
+
+### Four more printed references
+
+Added links for the original references 天文_1:117 → 天文_1:116 (PDF 277 →
+273), 数学_1:110 → 数学_1:109 (PDF 300 → 293), and 化学_1:102 → 化学_1:095
+(PDF 217 → 201). Both ends match the scans in each case. No article text
+changed; the links are marked 原书参见 in the related-reading list.
+Also linked 天文_1:043 → 天文_1:042: both phrases recalled in the original
+PDF 102 opening occur together in the preceding article on PDF 101.
+
 ### Corn illustrations and a printed lake reference
 
 Restored both original corn illustrations in 植物_2:039 (PDF 91, printed 76)
