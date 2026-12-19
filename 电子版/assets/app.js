@@ -83,14 +83,14 @@
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
-  function rich(text, py, omitSheAt) {
+  function rich(text, py, omitSheAt, omitBlankRuby) {
     if (!py) return esc(text);
     var syl = py ? py.split(' ') : [], i = 0, out = '';
     for (var k = 0; k < text.length; k++) {
       var ch = text[k];
       if (/[\u4e00-\u9fff]/.test(ch)) {
         var rt = syl[i++] || '';
-        if (k === omitSheAt && rt === 'shé') { out += esc(ch); continue; }
+        if ((k === omitSheAt && rt === 'shé') || (omitBlankRuby && !rt)) { out += esc(ch); continue; }
         // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
       } else out += esc(ch);
@@ -277,16 +277,18 @@
     var before = text.slice(0, start), after = text.slice(start + original.length);
     if (!py) return esc(before + corrected + after);
 
-    // Keep the generated ruby indexed to the source; reorder or add slots only inside the corrected phrase.
+    // Reorder or add slots inside the corrected phrase; null marks an inline gloss in place of ruby.
     var hanCount = function (s) { return (s.match(/[\u4e00-\u9fff]/g) || []).length; };
     var slots = py.split(' '), left = hanCount(before), right = left + hanCount(original);
     var mapped = Array.isArray(row.pinyinMap) && row.pinyinMap.length === hanCount(corrected) &&
       slots.length === right + hanCount(after) && row.pinyinMap.map(function (slot) {
+        if (slot === null) return null;
         if (slot === 'de') return slot; // the only inserted pronunciation in the verified patch
         return Number.isInteger(slot) && slot >= 0 && slot < right - left ? slots[left + slot] : '';
       });
     return rich(before, slots.slice(0, left).join(' ')) +
-      (mapped && mapped.every(Boolean) ? rich(corrected, mapped.join(' ')) : esc(corrected)) +
+      (mapped && mapped.every(function (slot) { return slot === null || Boolean(slot); }) ?
+        rich(corrected, mapped.join(' '), -1, true) : esc(corrected)) +
       rich(after, slots.slice(right).join(' '));
   }
   function contentHtml(data, a) {

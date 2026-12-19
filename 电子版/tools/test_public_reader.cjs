@@ -453,3 +453,24 @@ test('unusable correction syllables render only the patched phrase without ruby'
   });
   assert.equal(noPinyin.get('content').innerHTML, '<p>前的显著后</p>');
 });
+
+test('a printed two-character gloss suppresses only the two corresponding generated ruby slots', async () => {
+  const articleOverrides = { paras: ['前学名叫桫椤〔suoluo］。后桫椤'] };
+  const textCorrections = [textRow({paragraph: 0, original: '学名叫桫椤〔suoluo］。',
+    corrected: '学名叫桫椤〔suō luó〕。', pinyinMap: [0, 1, 2, null, null]})];
+  const f = await fixture(['qián xué míng jiào suō luó hòu suō luó'], { articleOverrides, textCorrections });
+  assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') + ruby('学', 'xué') +
+    ruby('名', 'míng') + ruby('叫', 'jiào') + '桫椤〔suō luó〕。' + ruby('后', 'hòu') +
+    ruby('桫', 'suō') + ruby('椤', 'luó') + '</p>');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.get('content').innerHTML, '<p>前学名叫桫椤〔suō luó〕。后桫椤</p>');
+  f.get('btn-print').onclick();
+  assert.match(f.get('print-area').innerHTML, /前学名叫桫椤〔suoluo］。后桫椤/);
+  assert.equal(f.article.paras[0], '前学名叫桫椤〔suoluo］。后桫椤');
+
+  const nearMiss = await fixture(undefined, {
+    articleOverrides: {paras: ['前学名叫桫椤〔suoluo〕。后桫椤']}, textCorrections
+  });
+  assert.match(nearMiss.get('content').innerHTML, /suoluo〕/);
+  assert.doesNotMatch(nearMiss.get('content').innerHTML, /suō luó/);
+});
