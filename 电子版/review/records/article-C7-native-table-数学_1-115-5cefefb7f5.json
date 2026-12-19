@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-native-table-数学_1-115-5cefefb7f5",
+  "kind": "article_transcription",
+  "article_id": "数学_1:115",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5cefefb7f5da3b6cf797199beef053964a34de8c3123c0ede92bf613d9dc6565",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:44:14.067Z",
+  "method": "Reviewed native article boundaries and the boxed original table. Retained every existing searchable block including the exact table and added the complete native table view so printed headers, cell boundaries and row/column associations remain readable. The original source review remains in its historical record.\nC7 native-table spot review: compared only the introductory digit correspondence table on original PDF 321 (printed 307). The prior plain table and standalone cropped image represent one source grid; the latter is now the one native visual at table-digit-base-conversion. Every original label and both text rows are unchanged, retaining exact searchable and accessible digit pairs, existing provenance, and all neighboring content. Prior checks carry forward from article-safe-art-qa-数学_1-115-2026-12-18.",
+  "pdf_pages": [
+    320,
+    321,
+    322,
+    323
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-decimal-binary-digit-conversion-grid",
+      "before": "",
+      "after": "assets/restored/数学_1/115-original-decimal-binary-digit-conversion-grid-7c1ad8c1776b.png",
+      "why": "Restore the original table geometry and exact cell associations; preserve the searchable table as is."
+    },
+    {
+      "target": "table-digit-base-conversion.asset",
+      "before": "fig-original-decimal-binary-digit-conversion-grid → assets/restored/数学_1/115-original-decimal-binary-digit-conversion-grid-7c1ad8c1776b.png",
+      "after": "table-digit-base-conversion → assets/restored/数学_1/115-original-decimal-binary-digit-conversion-grid-7c1ad8c1776b.png",
+      "why": "Display the same verified original grid once with its paired columns, avoiding a duplicate plain table whose independently wrapped lines lose the one-to-one alignment. No textual or numeric content changed."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 320,
+      "view": "full_page",
+      "note": "Printed 306: article heading and historical decimal place-value introduction before the continuation."
+    },
+    {
+      "pdf_page": 321,
+      "view": "full_page",
+      "note": "Printed 307: exact compact original boxed conversion grid with both row headings and all ten decimal/binary digit pairs. The direct crop excludes all adjacent equations, prose and the folio. Rechecked both exact row labels, all ten digit pairs, and complete outer ruled boundary. Reused original verified PNG bytes; no new crop, redraw or transcription change."
+    },
+    {
+      "pdf_page": 322,
+      "view": "full_page",
+      "note": "Printed 308: text continuation explaining two states and basic binary operations."
+    },
+    {
+      "pdf_page": 323,
+      "view": "full_page",
+      "note": "Printed 309: closing prose and 王诗刚 byline before the separately headed next article."
+    }
+  ]
+}
