@@ -2,6 +2,26 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 bird, marine-life, and seed-name readings
+
+- Moved eight native pronunciation glosses from reader prose into exact
+  scan-review evidence in seven articles: Animal I :007/:018,
+  Animal II :029/:030/:036/:046, and Plant I :031. The generator still
+  supplies the printed readings; no Han, punctuation, drawings, or
+  article boundaries were changed.
+- Refreshed only the exact scan seal of the existing ancient-date-seed
+  note after the Plant I :031 cleanup. Its explanation and primary
+  citations remain unchanged.
+- Added a sourced Earth Science I :003 note explaining the present three
+  formal Cenozoic periods and how the historical term Third Period
+  roughly maps to the first two. The original wording remains as printed.
+
+Totals: 1,635 verified originals, 1,637 searchable readings, 2,591
+figures, 105 sourced modern notes, seven original errata, and 41 links.
+Next: scan-confirmed ordinary natural-history glosses and high-value
+original-illustration fixes only. No owner decision pending.
+
+
 ## December 19 animal readings and historical pronunciation variants
 
 - Moved eight standalone printed glosses into their exact review records:

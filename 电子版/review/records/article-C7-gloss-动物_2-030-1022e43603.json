@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-动物_2-030-1022e43603",
+  "kind": "article_transcription",
+  "article_id": "动物_2:030",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "1022e4360306421f43c3f2e355b6e9a293a12cf30440bb685a3f3e78e7ae9e33",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:49:14.775Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王家骏.\nbody: Complete original benign wildlife text and byline checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both existing original art and captions retained.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 gloss recheck: on original PDF 67 (printed 53), p004 prints 湟[huáng]鱼， The paragraph begins on PDF 66 (printed 52). Only the first of the two occurrences has the printed gloss. This retains the earlier checked historical gloss in evidence rather than searchable reader prose. Only the bracketed pronunciation was removed; its Han and punctuation are unchanged. Stock full-paragraph pinyin preserves huáng. Other checks carry forward from article-C8-DEC17-动物_2-030-001a6b1bf0.",
+  "pdf_pages": [
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "又出产极其丰富的湟鱼",
+      "after": "又出产极其丰富的湟〔huáng〕鱼",
+      "why": "PDF67 only glosses the first occurrence in the paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "湟〔huáng〕鱼，",
+      "after": "湟鱼，",
+      "why": "Original PDF 67 (printed 53) confirms a standalone pronunciation gloss for 湟. Its original reading and earlier evidence remain here while the reader keeps the original word and punctuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Original PDF 66 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Original PDF 67 in the complete target article; corresponding text and artwork checked. Magnified original at 218 dpi: 湟[huáng]鱼， The paragraph begins on PDF 66 (printed 52). Only the first of the two occurrences has the printed gloss."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-动物_2-029-9dc62a2973",
+  "kind": "article_transcription",
+  "article_id": "动物_2:029",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "9dc62a29734a885a5cdaf262f07ee2638dffd69fd0090de3512c4df5da6c0d82",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:49:14.775Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 劳伯勋.\nbody: Complete original benign cultural and wildlife prose and signature checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original figures retained after native comparison.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 gloss recheck: on original PDF 65 (printed 51), p005 prints “鹍[kūn]鸡”、 The quoted name and following enumeration mark are unchanged. This retains the earlier checked historical gloss in evidence rather than searchable reader prose. Only the bracketed pronunciation was removed; its Han and punctuation are unchanged. Stock full-paragraph pinyin preserves kūn. Other checks carry forward from article-C8-DEC17-动物_2-029-a4d4abeb5e.",
+  "pdf_pages": [
+    64,
+    65,
+    66
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "“风”字",
+      "after": "“凤”字",
+      "why": "PDF65 uses the 凤 character in the quoted etymology."
+    },
+    {
+      "target": "p005",
+      "before": "鹍鸡",
+      "after": "鹍〔kūn〕鸡",
+      "why": "PDF65 prints a bracketed kūn pronunciation after 鹍."
+    },
+    {
+      "target": "p005",
+      "before": "“鹍〔kūn〕鸡”、",
+      "after": "“鹍鸡”、",
+      "why": "Original PDF 65 (printed 51) confirms a standalone pronunciation gloss for 鹍. Its original reading and earlier evidence remain here while the reader keeps the original word and punctuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Original PDF 65 in the complete target article; corresponding text and artwork checked. Magnified original at 218 dpi: “鹍[kūn]鸡”、 The quoted name and following enumeration mark are unchanged."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Original PDF 66 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
