@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain deep-diving whales and hydrogen beyond lunar orbit
+
+Animal II :118 now distinguishes separate observed extreme dives of a
+Cuvier's beaked whale from the original sperm whale account. Weather I :002
+now distinguishes the observed hydrogen signal beyond lunar orbit from a
+hard edge of the atmosphere. The original articles remain unchanged.
+
 ### Add sourced notes on temperature records and Yellow River sediment
 
 Weather I :022 now distinguishes the WMO's 2025 air-temperature records
