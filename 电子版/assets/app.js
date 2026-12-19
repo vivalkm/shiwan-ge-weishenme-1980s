@@ -312,7 +312,23 @@
     if (b && b.asset) {
       return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
     }
-    if (kind === 'equation' || kind === 'table') return '<pre class="body-structured">' + esc(txt) + '</pre>';
+    if (kind === 'equation' || kind === 'table') {
+      if (readerView && kind === 'table' && a.sourceId === '数学_1:060' && b.id === 'table-rabbit-months') {
+        var rows = txt.split('\n').map(function (line) { return line.split('\t'); });
+        if (rows.length === 2 && rows[0].length > 1 && rows[0].length === rows[1].length) {
+          var head = rows[0].map(function (cell) { return '<th scope="col">' + esc(cell) + '</th>'; }).join('');
+          var rest = '<th scope="row">' + esc(rows[1][0]) + '</th>' +
+            rows[1].slice(1).map(function (cell) { return '<td>' + esc(cell) + '</td>'; }).join('');
+          return '<div class="body-table-scroll" tabindex="0" role="region" aria-label="可横向滚动的月份与兔子对数表">' +
+            '<table><thead><tr>' + head + '</tr></thead><tbody><tr>' + rest + '</tr></tbody></table></div>';
+        }
+      }
+      var addition = kind === 'equation' && a.sourceId === '数学_1:120' && b.id === 'eq001';
+      var triangle = kind === 'table' && a.sourceId === '数学_1:031' && b.id === 'table001';
+      var aligned = readerView && (addition || triangle);
+      return '<pre class="body-structured' + (aligned ? ' body-structured-aligned" tabindex="0" role="region" aria-label="可横向滚动的数学排式"' : '"') +
+        '>' + esc(txt) + '</pre>';
+    }
     var tag = kind === 'heading' ? 'h3' : 'p';
     // Printed pronunciation glosses are a verified on-screen presentation only.
     // Originals, saved text, typed evidence and the print path remain untouched.

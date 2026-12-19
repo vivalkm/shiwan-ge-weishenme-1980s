@@ -94,6 +94,10 @@ button{font-family:inherit;cursor:pointer}
 .content.kids{--body-size:30px;line-height:2.25}
 .content p{margin:0 0 .75em;text-indent:2em;white-space:pre-wrap}
 .body-structured{white-space:pre-wrap;overflow-x:auto;font-family:monospace;text-align:left}
+.body-structured-aligned{white-space:pre;max-width:100%;font-family:Consolas,"Courier New",monospace}
+.body-table-scroll{max-width:100%;overflow-x:auto;margin:1em 0}
+.body-table-scroll table{border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+.body-table-scroll th,.body-table-scroll td{padding:4px 9px;border:1px solid var(--line);text-align:center}
 .body-structured-asset{text-align:center;text-indent:0!important}
 .body-structured-asset img{max-width:90%;max-height:300px;object-fit:contain}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:pre}

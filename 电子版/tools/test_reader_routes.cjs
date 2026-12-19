@@ -876,6 +876,36 @@ test('verified screen converts recognized printed gloss to one ruby, toggle off 
  await a.button('btn-kids');
  assert.match(a.original,/<ruby>鳖<rt>biē<\/rt><\/ruby>/);
 });
+test('Math I vertical addition stays aligned in the scrollable reader without changing print text',async()=>{
+ const q=art(1,'数学_1:120',75,'Vertical arithmetic');
+ q.paras=['  1  50\n100  51','Other equation'];
+ q.py=['',''];
+ q.blocks=[{id:'eq001',kind:'equation'},{id:'eq002',kind:'equation'}];
+ const data={...D,[P]:vol([q])};
+ const a=await setup(H(P,'n=1'),[],{data,rows});
+ assert.match(a.original,/<pre class="body-structured body-structured-aligned" tabindex="0" role="region"[^>]*>  1  50\n100  51<\/pre>/);
+ assert.match(a.original,/<pre class="body-structured">Other equation<\/pre>/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/<pre class="body-structured">  1  50\n100  51<\/pre>/);
+ assert.doesNotMatch(a.printHtml,/body-structured-aligned/);
+});
+test('monthly rabbit counts keep the original column pairs at narrow widths',async()=>{
+ const row=art(1,'数学_1:060',151,'Rabbit count');
+ row.paras=['月份\t12（去年）\t1\t12\n兔子的对数\t1\t1\t233'];
+ row.py=[''];row.blocks=[{id:'table-rabbit-months',kind:'table'}];
+ const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
+ assert.match(a.original,/<th scope="col">12（去年）<\/th><th scope="col">1<\/th><th scope="col">12<\/th>/);
+ assert.match(a.original,/<th scope="row">兔子的对数<\/th><td>1<\/td><td>1<\/td><td>233<\/td>/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/<pre class="body-structured">/);
+ assert.doesNotMatch(a.printHtml,/body-table-scroll/);
+});
+test('Jia Xian’s triangle keeps its centered preformatted rows in the reader',async()=>{
+ const row=art(1,'数学_1:031',67,'Triangle');
+ row.paras=['    1\n  1   1'];row.py=[''];row.blocks=[{id:'table001',kind:'table'}];
+ const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
+ assert.match(a.original,/<pre class="body-structured body-structured-aligned"[^>]*>    1\n  1   1<\/pre>/);
+});
 test('verified print preserves historical inline pronunciation while legacy display is unchanged',async()=>{
  const a=await setup(H(A,id('动物_1:079')+'&py=0'),[],pinyinFixture());
  assert.doesNotMatch(a.original,/〔biē〕/);
