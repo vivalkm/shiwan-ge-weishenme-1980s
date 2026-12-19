@@ -17,9 +17,10 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Curated related-reading links | 42 |
 | Review-index entries without a standard article route | 277 |
 
-The baseline scanning pass is complete with documented exceptions; the **277**
-are not a count of unread pages or routine OCR fixes. None in the latest audit
-was held for the byline alone. No owner decision is pending for routine work.
+The baseline scan pass is complete with documented exceptions. The 277 entries
+are 166 with active findings and 111 earlier partial reviews, not unread pages
+or routine OCR fixes. The latest recheck found no byline-only cases or clear
+scan-only restorations. No owner decision is pending for routine work.
 
 ## Work queue
 
