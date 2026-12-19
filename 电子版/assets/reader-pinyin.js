@@ -51,7 +51,7 @@
   ]);
   // A different generated base is not proof of an OCR error or of the
   // immediately preceding glyph's intended reading. These two audited
-  // ambiguities remain literal; the unpinned 朒（róu） remains literal too.
+  // ambiguities remain literal and use the ordinary generated reading.
   const AMBIGUOUS = new Map([
     ['动物_1:006', ['蛇','zhà']],
     ['化学_2:074', ['柏','jiù']]
@@ -137,21 +137,29 @@
 
   // Null means the caller should use its unchanged ordinary rendering path.
   function render(text, py, show, articleId) {
-    if (typeof text !== 'string' ||
-        (!text.includes('〔') && !text.includes(DELIMITED.get(articleId)?.[2] || '〔'))) return null;
+    if (typeof text !== 'string') return null;
+    // Math I :056, p003 (PDF 154 / printed 140): preserve the scanned
+    // gloss as inline evidence, without a conflicting generated ruby above it.
+    const literal = '“盈朒（róu）”';
+    const at = articleId === '数学_1:056' ? text.indexOf(literal) : -1;
+    const suppressedAt = at >= 0 && at === text.lastIndexOf(literal) ?
+      Array.from(text.slice(0, at)).length + 2 : -1;
+    if (suppressedAt < 0 &&
+        !text.includes('〔') && !text.includes(DELIMITED.get(articleId)?.[2] || '〔')) return null;
     const points = Array.from(text);
     // The generator only emits slots for U+4E00–U+9FFF. Treat supplementary
     // Han as a whole code point without shifting the next generated slot.
     const generated = typeof py === 'string' && py ? py.split(' ') : null;
     const {skip, readings} = printedGlosses(points, articleId, generated);
-    if (!skip.size) return null;
+    if (!skip.size && suppressedAt < 0) return null;
     let out = '', slot = 0;
     for (let i = 0; i < points.length; i++) {
       if (skip.has(i)) { i = skip.get(i); continue; }
       const ch = points[i], basic = BASIC_HAN.test(ch);
       const index = basic ? slot++ : -1;
       const reading = readings.get(i);
-      if (show && (reading != null || (generated && index >= 0))) {
+      const suppress = i === suppressedAt && generated?.[index] === 'nǜ';
+      if (show && !suppress && (reading != null || (generated && index >= 0))) {
         const rt = reading == null ? (generated[index] || '') : reading;
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
       } else out += esc(ch);

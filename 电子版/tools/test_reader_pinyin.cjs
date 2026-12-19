@@ -78,3 +78,13 @@ test('the Animal II :088 printed gloss covers two quoted supplementary character
    assert.equal(R.render(literal,'',true,id),null);
  }
 });
+
+test('Math I :056 retains the printed gloss and suppresses only its conflicting generated slot',()=>{
+  const text='𩽾称“盈朒（róu）”，另有朒。',py='chēng yíng nǜ lìng yǒu nǜ',id='数学_1:056';
+  assert.equal(R.render(text,py,true,id),
+    '𩽾'+rt('称','chēng')+'“'+rt('盈','yíng')+'朒（róu）”，'+rt('另','lìng')+rt('有','yǒu')+rt('朒','nǜ')+'。');
+  assert.equal(R.render(text,py,false,id),text);
+  assert.equal(R.render(text,py,true,'数学_1:055'),null);
+  assert.equal(R.render('盈朒（róu）','yíng nǜ',true,id),null);
+  assert.equal(R.render('“盈朒（nǜ）”','yíng nǜ',true,id),null);
+});
