@@ -10,7 +10,7 @@ const vm = require('node:vm');
 const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
-async function fixture(py) {
+async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacyNotes } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
@@ -44,7 +44,8 @@ async function fixture(py) {
 
   const a = { n: 1, page: 1, title: '甲样本', paras: ['字 < 值'], core: [] };
   if (py !== undefined) a.py = py;
-  const data = { toc: [[1, a.title, 1]], articles: [a] };
+  if (legacyNotes !== undefined) a.notes = legacyNotes;
+  const data = { meta: dataMeta, toc: [[1, a.title, 1]], articles: [a] };
   const window = {
     SWHY_MANIFEST: { builtIds: ['synthetic'], volumes: [{ id: 'synthetic', name: '测试卷' }] },
     SWHY_CONCEPTS: { concepts: [], subjects: {} },
@@ -54,6 +55,7 @@ async function fixture(py) {
     addEventListener() {},
     print() { prints++; }
   };
+  if (publicNotes !== undefined) window.SWHY_PUBLIC_MODERN_NOTES = publicNotes;
   const document = {
     getElementById: get, querySelectorAll() { return []; },
     createElement(tag) { return element(tag.toUpperCase()); },
@@ -71,7 +73,7 @@ async function fixture(py) {
     }
   };
   vm.runInNewContext(app, {
-    window, document, location: { hash: '' }, history: { replaceState() {} },
+    window, document, URL, location: { hash: '' }, history: { replaceState() {} },
     setTimeout(fn) { const id = ++nextTimer; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
@@ -202,4 +204,90 @@ test('supplied pinyin still renders on screen and in print', async () => {
   f.get('btn-print').onclick();
   await f.runTimers();
   assert.match(f.get('print-area').innerHTML, /<ruby>值<rt>zhí<\/rt><\/ruby>/);
+});
+
+function noteRow(overrides = {}) {
+  return {
+    volume: 'synthetic', number: 1, articleTitle: '甲样本',
+    title: '补注 <新>', text: '解释 & 例子', asOf: '2026-12-19',
+    sources: [{ title: '来源 <一>', url: 'https://example.test/note?a=1&b=2' }],
+    ...overrides
+  };
+}
+async function checkHidden(options) {
+  const f = await fixture(undefined, options);
+  assert.equal(f.get('public-modern-note').hidden, true);
+  assert.equal(f.get('public-modern-note').innerHTML, '');
+  return f;
+}
+
+test('an exact authored note stays visible with plain original text and independent legacy toggle', async () => {
+  const f = await fixture(undefined, { publicNotes: [noteRow()] });
+  const section = f.get('public-modern-note'), shown = section.innerHTML;
+  assert.equal(section.hidden, false);
+  assert.match(shown, /现代补注 · 非原书内容/);
+  assert.match(shown, /补注 &lt;新&gt;/);
+  assert.match(shown, /解释 &amp; 例子/);
+  assert.match(shown, /2026-12-19/);
+  assert.match(shown, /href="https:\/\/example\.test\/note\?a=1&amp;b=2"/);
+  assert.match(shown, /rel="noopener noreferrer">来源 &lt;一&gt;<\/a>/);
+  const original = f.get('content').innerHTML;
+  assert.match(original, /<p>字 &lt; 值<\/p>/);
+  assert.doesNotMatch(original, /现代补注/);
+  assert.match(f.get('notes').innerHTML, /知识导读|当代科学进展/);
+  f.get('btn-notes').onclick();
+  assert.equal(f.get('notes').innerHTML, '');
+  assert.equal(section.hidden, false);
+  assert.equal(section.innerHTML, shown);
+  assert.equal(f.get('content').innerHTML, original);
+  f.get('btn-notes').onclick();
+  assert.match(f.get('notes').innerHTML, /知识导读/);
+  assert.equal(section.innerHTML, shown);
+  f.get('btn-print').onclick();
+  assert.doesNotMatch(f.get('print-area').innerHTML, /现代补注|补注 &lt;新&gt;/);
+});
+
+test('authored notes fail closed on wrong metadata, wrong exact keys or duplicate rows', async () => {
+  const row = noteRow();
+  await checkHidden({ publicNotes: [row], dataMeta: {} });
+  await checkHidden({ publicNotes: [row], dataMeta: { id: 'other-volume' } });
+  await checkHidden({ publicNotes: [noteRow({ volume: 'other-volume' })] });
+  await checkHidden({ publicNotes: [noteRow({ number: '1' })] });
+  await checkHidden({ publicNotes: [noteRow({ number: 2 })] });
+  await checkHidden({ publicNotes: [noteRow({ articleTitle: '甲样本 ' })] });
+  await checkHidden({ publicNotes: [row, noteRow({ title: '重复记录' })] });
+});
+
+test('missing, malformed or unsourced authored notes do not change the legacy reader', async () => {
+  await checkHidden({});
+  await checkHidden({ publicNotes: {} });
+  await checkHidden({ publicNotes: [null] });
+  await checkHidden({ publicNotes: [noteRow({ text: '' })] });
+  await checkHidden({ publicNotes: [noteRow({ sources: [] })] });
+  const f = await checkHidden({
+    publicNotes: [noteRow()],
+    legacyNotes: [{ title: '已有补注', text: '此前的说明' }]
+  });
+  assert.match(f.get('notes').innerHTML, /已有补注/);
+  f.get('btn-notes').onclick();
+  assert.equal(f.get('public-modern-note').hidden, true);
+});
+
+test('unsafe sources never become anchors and a valid HTTPS source is retained', async () => {
+  const unsafe = [
+    { title: 'script', url: 'javascript:alert(1)' },
+    { title: 'cleartext', url: 'http://example.test/' },
+    { title: 'protocol relative', url: '//example.test/' },
+    { title: 'credential', url: 'https://user:password@example.test/' },
+    { title: 'malformed', url: 'https://' },
+    { title: 'control', url: 'https://example.test/a\nb' }
+  ];
+  const f = await fixture(undefined, {
+    publicNotes: [noteRow({ sources: [...unsafe, ...noteRow().sources] })]
+  });
+  const rendered = f.get('public-modern-note').innerHTML;
+  assert.equal((rendered.match(/<a /g) || []).length, 1);
+  assert.match(rendered, /href="https:\/\/example\.test\/note\?a=1&amp;b=2"/);
+  assert.doesNotMatch(rendered, /javascript:|http:|credential|protocol relative|malformed|control/);
+  await checkHidden({ publicNotes: [noteRow({ sources: unsafe })] });
 });

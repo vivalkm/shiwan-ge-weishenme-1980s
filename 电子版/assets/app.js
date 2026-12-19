@@ -232,6 +232,37 @@
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;
   }
+  function publicModernNoteHtml(data, a) {
+    var rows = window.SWHY_PUBLIC_MODERN_NOTES;
+    if (!a || !data.meta || data.meta.id !== state.v || !Number.isInteger(a.n) ||
+        typeof a.title !== 'string' || (a.notes && a.notes.length) || !Array.isArray(rows)) return '';
+    var matches = rows.filter(function (row) {
+      return row && row.volume === state.v && row.number === a.n && row.articleTitle === a.title;
+    });
+    if (matches.length !== 1) return '';
+    var note = matches[0];
+    if (typeof note.title !== 'string' || !note.title.trim() ||
+        typeof note.text !== 'string' || !note.text.trim() ||
+        typeof note.asOf !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(note.asOf) ||
+        !Array.isArray(note.sources)) return '';
+    var sources = note.sources.map(function (source) {
+      if (!source || typeof source.title !== 'string' || !source.title.trim() ||
+          typeof source.url !== 'string' || !/^https:\/\//i.test(source.url) ||
+          /[\x00-\x20\x7f]/.test(source.url)) return '';
+      try {
+        var url = new URL(source.url);
+        if (url.protocol !== 'https:' || !url.hostname || url.username || url.password) return '';
+        return '<a href="' + esc(url.href) + '" target="_blank" rel="noopener noreferrer">' +
+          esc(source.title) + '</a>';
+      } catch (_) { return ''; }
+    }).filter(Boolean);
+    if (!sources.length) return '';
+    return '<div class="progress-card"><div class="note-head"><span>现代补注 · 非原书内容</span></div>' +
+      '<div class="progress-item own"><div><span class="yr">' + esc(note.asOf) +
+      '</span><span class="pt">' + esc(note.title) + '</span></div>' +
+      '<div class="ptext">' + esc(note.text) + '</div><div class="src">来源：' +
+      sources.join(' · ') + '</div></div></div>';
+  }
   function render() {
     var v = state.v, data = volCache[v];
     if (!data) return;
@@ -270,6 +301,12 @@
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
+    var publicNote = $('public-modern-note');
+    if (publicNote) {
+      var authored = publicModernNoteHtml(data, a);
+      publicNote.innerHTML = authored;
+      publicNote.hidden = !authored;
+    }
     var pages = a ? '印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') : '';
     $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· 第 ' + state.n + ' 篇 · ' + pages + '</span>' +
       (a ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
