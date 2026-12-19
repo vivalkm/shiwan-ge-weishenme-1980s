@@ -34,6 +34,12 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the complete corn and sunflower drawings
+
+Restored the original corn stalk and lower leaf in Plant II :040 (PDF 93 /
+printed 78), and both complete sunflower root comparisons in :062 (PDF 135 /
+printed 120). The original prose and uncaptioned presentation are unchanged.
+
 ### Restore the instruction-memory grid and melon harvest foreground
 
 Restored the complete original boxed Table Two in Math I :118 (PDF 339 /

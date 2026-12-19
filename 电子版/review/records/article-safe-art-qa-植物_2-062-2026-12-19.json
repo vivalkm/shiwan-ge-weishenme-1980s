@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-062-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:062",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "96409e8b4d03f215c1356dbc842ab08ad1aadd67f38f1bed33ce1d087f970aea",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:32:37.445616+00:00",
+  "method": "Compared clipped live article artwork with native PDF page 135. Re-rendered complete native art without neighboring prose or folio. The exact original wording, all caption fields and other evidence are inherited unchanged from article-C8-DEC17-植物_2-062-a0f268b072.",
+  "pdf_pages": [
+    135,
+    136
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sunflower-before-old-leaf-removal",
+      "before": "assets/restored/植物_2/062-sunflower-before-old-leaf-removal-full.png",
+      "after": "assets/restored/植物_2/062-sunflower-before-old-leaf-removal-a499e6a71661.png",
+      "why": "Restore the complete root fan and seedbed contours of the original right-hand plant with leaves; no adjacent prose is present. Direct original PDF page 135 (printed 120) native rectangle [418, 270, 580, 658] points; no mask or pixel retouching."
+    },
+    {
+      "target": "fig-sunflower-after-old-leaf-removal",
+      "before": "assets/restored/植物_2/062-sunflower-after-old-leaf-removal-full.png",
+      "after": "assets/restored/植物_2/062-sunflower-after-old-leaf-removal-86fb275cd35f.png",
+      "why": "Restore the complete root fan and seedbed contours of the original lower-left plant with old leaves removed, while excluding prose above the flower head. Direct original PDF page 135 (printed 120) native rectangle [42, 511, 191, 908] points; no mask or pixel retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Original PDF 135 within the full target article; text, seam and relevant artwork checked."
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Original PDF 136 within the full target article; text, seam and relevant artwork checked."
+    }
+  ],
+  "images": []
+}
