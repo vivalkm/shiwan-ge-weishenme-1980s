@@ -78,12 +78,12 @@ test('same-topic candidate is symmetric; background links do not imply an invers
 
 test('pilot admits the bounded topic and edge sample but rejects one beyond',()=>{
  const f=raw();
- for (let i=1;i<21;i++){
+ for (let i=1;i<24;i++){
   const id='topic-extra-'+i;
   f.concepts.push({id,type:'topic',label:'主题'+i,aliases:[]});
   f.articleTags.push({...f.articleTags[0],conceptId:id});
  }
- assert.equal(K.read(f,[A,B]).concepts.size,21);
+ assert.equal(K.read(f,[A,B]).concepts.size,24);
  f.concepts.push({id:'over-limit',type:'topic',label:'额外主题',aliases:[]});
  f.articleTags.push({...f.articleTags[0],conceptId:'over-limit'});
  assert.throws(()=>K.read(f,[A,B]),/pilot size or shape/);
@@ -97,8 +97,8 @@ test('pilot admits the bounded topic and edge sample but rejects one beyond',()=
    edges.push({...e.edges[0],sourceId:e.articleTags[i].articleId,targetId:e.articleTags[j].articleId});
   }
  }
- e.edges=edges.slice(0,32);
- assert.equal(K.read(e,[A,B]).edges.length,32);
- e.edges=edges.slice(0,33);
+ e.edges=edges.slice(0,35);
+ assert.equal(K.read(e,[A,B]).edges.length,35);
+ e.edges=edges.slice(0,36);
  assert.throws(()=>K.read(e,[A,B]),/pilot size or shape/);
 });

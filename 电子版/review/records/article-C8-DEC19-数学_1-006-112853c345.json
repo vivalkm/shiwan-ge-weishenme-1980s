@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-数学_1-006-112853c345",
+  "kind": "article_transcription",
+  "article_id": "数学_1:006",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "112853c3455c23b64dc46dd3c17182a004f9c6d5cbd5fb14588fc35059ad648f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T18:27:36Z",
+  "method": "Targeted glyph reread against original PDF 28 / printed page 14. Reused the complete check and article extent from article-C6-B163-数学_1-006-ea47fb949f; only the quoted second character changed. Other prose, symbols, headings, captions, figures and boundaries are unchanged.",
+  "pdf_pages": [
+    27,
+    28,
+    29
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "另一个是“筹”",
+      "after": "另一个是“筭”",
+      "why": "The printed second character has a bamboo top over 弄, not the lower 寸 of 筹. Ordinary 筹算 occurrences are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Full PDF page 27, printed 13, including the part of article 006 and its figures. Unchanged; evidence carried forward from article-C6-B163-数学_1-006-ea47fb949f."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Printed page 14. Inspected the glyph in the original scan at PyMuPDF page index 27, clip Rect(35, 360, 220, 525) at 4× scale."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Full PDF page 29, printed 15, including the part of article 006 and its figures. Unchanged; evidence carried forward from article-C6-B163-数学_1-006-ea47fb949f."
+    }
+  ],
+  "images": []
+}

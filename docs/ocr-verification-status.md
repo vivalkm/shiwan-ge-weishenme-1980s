@@ -1,6 +1,30 @@
 # OCR verification status
 
-Last checkpoint: 2026-12-18 (America/Los_Angeles).
+Last checkpoint: 2026-12-19 (America/Los_Angeles).
+
+## December 19 content review
+
+- C6-B163, Math I :006 (PDF 28 / printed 14): restored the printed glyph
+  筭 in the quotation distinguishing two historical forms of 算. Ordinary
+  筹算 spellings remain unchanged. Retained the previous full scan review
+  and added a targeted correction record and updated seal.
+- C6-B163, Math I :003 (PDF 20 / printed 6): restored the missing 的 in
+  the right-addition rule for Roman numerals. The adjacent left-subtraction
+  rule was already correct and is unchanged.
+- Astronomy I :072 and :017 gained sourced modern notes about Venus's
+  cloud composition and the first observed neutron-star merger. Earth
+  Science I :035 gained an always-visible explanation of why reported
+  earthquake signs are unreliable and how instrumented early warning
+  differs from prediction. The original wording is unchanged in all three.
+- Added three verified cross-volume links: compass and aurora, ocean
+  color and underwater photosynthesis, and ship buoyancy and fish
+  buoyancy. The original citations have not been retargeted.
+- Rechecked the 277 no-route records. None has only an unresolved
+  byline or missing paperwork; eight already have positive historical
+  scan checks but a separate editorial hold. No route was promoted from
+  metadata alone. Plant I :092 is not the clean split suggested by its
+  metadata. Earth Science I :118 has a confirmed civilian diagram on
+  PDF 283 / printed 270, but that finding does not clear its separate hold.
 
 ## Working offline reader
 

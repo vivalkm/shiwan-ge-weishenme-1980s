@@ -11,8 +11,9 @@ from verified_reader_scope import PREFIX, require, sha
 REGISTRY = PREFIX + 'knowledge/pilot.json'
 VERSION = 1
 LIMIT = 32768
-MAX_TOPICS = 21
+MAX_TOPICS = 24
 MAX_ARTICLE_TAGS = 60
+MAX_EDGES = 35
 EDGE_TYPES = {'same_topic_different_angle', 'background_for'}
 PROVENANCE = {
     'origin': 'assistant',
@@ -101,7 +102,7 @@ def validated_payload(raw, verified, is_ancestor):
     require(appearances==topics,'Knowledge pilot topic has no approved tags')
 
     edges = set()
-    for edge in items(payload['edges'], 'edge', 0, 32):
+    for edge in items(payload['edges'], 'edge', 0, MAX_EDGES):
         shape(edge, 'sourceId targetId type rationaleZh decision', 'edge')
         a,b,kind = edge['sourceId'],edge['targetId'],edge['type']
         require(isinstance(a,str) and isinstance(b,str) and a in endpoints and b in endpoints and a!=b,

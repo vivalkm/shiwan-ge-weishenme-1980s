@@ -153,7 +153,10 @@
       "type": "topic",
       "label": "光照与植物生长",
       "aliases": []
-    }
+    },
+    {"id":"geomagnetism","type":"topic","label":"地磁场","aliases":["地磁"]},
+    {"id":"ocean-light","type":"topic","label":"海水中的光","aliases":["水下光照"]},
+    {"id":"buoyancy","type":"topic","label":"浮力与浮沉","aliases":["阿基米德原理"]}
   ],
   "articleTags": [
     {
@@ -587,7 +590,13 @@
       "contentSha256": "476376150132897f36bc127de91165df63babb2625b58b631fa8e1f78fd1d2e2",
       "evidence": "verified-title",
       "decision": "approved"
-    }
+    },
+    {"articleId":"地学_1:013","conceptId":"geomagnetism","title":"指南针为什么能指示方向？","printedPage":28,"decision":"approved","evidence":"verified-title","contentSha256":"06f4a05b697e0671f44349e7ee95033ff76cd8a095e584b8ef5f9e7b427251c6"},
+    {"articleId":"气象_1:011","conceptId":"geomagnetism","title":"极光是怎样形成的，为什么多在南北两极附近的上空出现？","printedPage":24,"decision":"approved","evidence":"verified-title","contentSha256":"f93ee79a98e13e63fe864a0fa62bc6ee860820cd3042e1dc719decf8c5e0b9cd"},
+    {"articleId":"物理_2:045","conceptId":"ocean-light","title":"海水为什么是蓝色的？","printedPage":66,"decision":"approved","evidence":"verified-title","contentSha256":"f5e70c58ef67563cbeed2a9687b4ac3b9cb63bc92a17afbab7fd28c713f56cbe"},
+    {"articleId":"植物_1:040","conceptId":"ocean-light","title":"深海里的植物怎样进行光合作用？","printedPage":84,"decision":"approved","evidence":"verified-title","contentSha256":"b24d60424978d9e5209337786cb134405fc2472c2d72320e4b9ff3463094aebf"},
+    {"articleId":"物理_1:029","conceptId":"buoyancy","title":"为什么很重的大轮船能浮在水面上？","printedPage":49,"decision":"approved","evidence":"verified-title","contentSha256":"6ee194635c4945e23d0e4eaa3270d5371e696dcd995376376b66e62997ef1d06"},
+    {"articleId":"动物_1:116","conceptId":"buoyancy","title":"鱼为什么能浮沉？","printedPage":200,"decision":"approved","evidence":"verified-title","contentSha256":"7cf3e44b492d3eb482493d818acee1ee274b4e87d174d99841347c7604957fdf"}
   ],
   "edges": [
     {
@@ -813,6 +822,9 @@
       "type": "background_for",
       "rationaleZh": "幼苗篇讲植物为什么会向光弯曲。向日葵篇的补注进一步分清：幼株会跟着太阳转，成熟花盘却通常朝东。",
       "decision": "candidate"
-    }
+    },
+    {"sourceId":"地学_1:013","targetId":"气象_1:011","type":"same_topic_different_angle","rationaleZh":"指南针显示地磁场的方向；极光一篇从带电粒子的运动解释为什么极光多出现在磁极附近。","decision":"candidate"},
+    {"sourceId":"物理_2:045","targetId":"植物_1:040","type":"same_topic_different_angle","rationaleZh":"一篇从海水的颜色谈起，另一篇说明不同颜色的光在水下如何影响藻类利用光能。","decision":"candidate"},
+    {"sourceId":"物理_1:029","targetId":"动物_1:116","type":"same_topic_different_angle","rationaleZh":"轮船一篇说明排开水怎样产生浮力；鱼一篇接着说明许多鱼怎样用鳔调节在水中的浮沉。","decision":"candidate"}
   ]
 }

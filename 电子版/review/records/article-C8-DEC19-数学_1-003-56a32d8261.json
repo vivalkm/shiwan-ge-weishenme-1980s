@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-数学_1-003-56a32d8261",
+  "kind": "article_transcription",
+  "article_id": "数学_1:003",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "56a32d82615693328cf705ad6f17bc4f605bc93d6dce57bd6cb25bc55eb8092e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T18:30:00Z",
+  "method": "Targeted reread of the right-addition rule in PDF 20 / printed page 6. Reused the complete article check and extent from article-C6-B163-数学_1-003-29fbb120a9; only the missing 的 was restored. The separate left-subtraction rule and all other source material are unchanged.",
+  "pdf_pages": [
+    20,
+    21,
+    22
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "在一个数字的右边附着一个较小数字",
+      "after": "在一个数字的右边附着一个较小的数字",
+      "why": "The scan prints 一个较小的 at the end of one line and 数字 at the beginning of the next."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed page 6; the bottom lines of rule (2) were checked at PyMuPDF page index 19, approximately Rect(38, 858, 610, 958)."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Full PDF page 21, printed 7, including the part of article 003 and its figures. Unchanged; evidence carried forward from article-C6-B163-数学_1-003-29fbb120a9."
+    },
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Full PDF page 22, printed 8, including the part of article 003 and its figures. Unchanged; evidence carried forward from article-C6-B163-数学_1-003-29fbb120a9."
+    }
+  ],
+  "images": []
+}

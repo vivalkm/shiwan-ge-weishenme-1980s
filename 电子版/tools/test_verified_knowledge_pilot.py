@@ -34,9 +34,9 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(21))['concepts']),21)
+        self.assertEqual(len(validate(with_topics(24))['concepts']),24)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(22))
+            validate(with_topics(25))
 
     def test_article_tag_cap(self):
         p=copy.deepcopy(GOOD)
@@ -60,12 +60,12 @@ class PilotTest(unittest.TestCase):
             approved[aid]=APPROVED['v:001']
             p['articleTags'].append(dict(A,articleId=aid))
         edges=[dict(E,sourceId=a,targetId=b) for a,b in itertools.combinations(approved,2)]
-        p['edges']=edges[:32]
+        p['edges']=edges[:35]
         raw=json.dumps(p).encode()
-        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),32)
+        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),35)
         with self.assertRaisesRegex(ValueError,'registry size'):
             validated_payload(raw.ljust(LIMIT+1),approved,lambda v:v==BASE)
-        p['edges']=edges[:33]
+        p['edges']=edges[:36]
         with self.assertRaisesRegex(ValueError,'edge count'):
             validated_payload(json.dumps(p).encode(),approved,lambda v:v==BASE)
 
