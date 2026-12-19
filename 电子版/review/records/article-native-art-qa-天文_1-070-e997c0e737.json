@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-天文_1-070-e997c0e737",
+  "kind": "article_transcription",
+  "article_id": "天文_1:070",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "e997c0e737267ced1a94bc52e5cb0ea691b460616a4d561a23c2729fa808d571",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:21:15.260860+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.\nNative visual follow-up: compared the complete Mercury crater photograph on printed page 148 with the current crop, recovered the clipped foreground and bottom frame, and confirmed that all article text, figure labels, other art, and mapped pages are unchanged.",
+  "pdf_pages": [
+    161,
+    162,
+    163,
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "周志强",
+      "after": "文天",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "水星与地球最靠近时的距离是7700万公里，比起月亮与地球的距离38万公里来是远得多了，再加上它是一颗内行星，与太阳角距不超过28度，因此，水星几乎经常被黄昏或黎明的太阳光辉所掩没，要观测水星是很困难的。据说哥白尼在1543年临终前，曾叹息他一生终究没有看到过水星。在地球上，用目前最好的望远镜观测水星时，只能分辨出水星上比750公里大的区域。换句话说，在地面上是看不清水星表面的细节的。只有依靠航天探测器才能飞往水星附近，辨认它的表面的细节。由于空间技术进展，人类在1974年果然已经派遣“使者”去登门拜访过水星了。",
+      "after": "水星与地球最靠近时的距离是7700万公里，比起月亮与地球的距离38万公里来是远得多了，再加上它是一颗内行星，与太阳角距不超过28度，因此，水星几乎经常被黄昏或黎明的太阳光辉所掩没，要观测水星是很困难的。据说哥白尼在1543年临终前，曾叹息他一生终究没有看到过水星。在地球上，用目前最好的望远镜观测水星时，只能分辨出水星上比750公里大的区域。换句话说，在地面上是看不清水星表面的细节的。只有依靠航天探测器才能飞往水星附近，辨认它的表面的细节。由于空间技术的进展，人类在1974年果然已经派遣“使者”去登门拜访过水星了。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/天文_1/070-p162-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig010",
+      "before": "",
+      "after": "assets/restored/天文_1/070-p163-ocr-10.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p005",
+      "before": "另一个有趣的发现是水星表面的大气非常稀薄，水星上的大气压力还不到地球大气压力的100万亿分之一。由于没有大气起调节温度的作用，所以水星上的日夜温差极大，白天的温度最高400°C以上，夜晚却冷到-173°C。水星的直径只有4878公里，它的体积只有地球体积的5%，所以它比地球小得多，而密度却与地球的差不多，因此天文学家估计水星具有一个巨大的铁质内核，这个内核有一部分是液体状态物质组成的。由此可见，水星的表面具有与月球极为相似的形态，而它的内核却是与我们的地球相似的液态核心，它真是一颗多么有趣的与众不同的行星啊！",
+      "after": "另一个有趣的发现是水星表面的大气非常稀薄，水星上的大气压力还不到地球大气压力的100万亿分之一。由于没有大气起调节温度的作用，所以水星上的日夜温差极大，白天的温度最高400°C以上，夜晚却冷到-173°C。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p005a",
+      "before": "",
+      "after": "水星的直径只有4878公里，它的体积只有地球体积的5%，所以它比地球小得多，而密度却与地球的差不多，因此天文学家估计水星具有一个巨大的铁质内核，这个内核有一部分是液体状态物质组成的。由此可见，水星的表面具有与月球极为相似的形态，而它的内核却是与我们的地球相似的液态核心，它真是一颗多么有趣的与众不同的行星啊！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig009",
+      "before": "assets/restored/天文_1/070-p162-ocr-09.svg",
+      "after": "assets/restored/天文_1/070-mercury-crater-photo-full-449786c49489.png",
+      "why": "Restored the clipped lower edge of the printed crater photograph and its bottom frame; existing reader label unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Printed page 147; original scan shows 天文_1:069 then 天文_1:070."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Printed page 148; original scan shows 天文_1:070. Full photograph checked within PDF point bounds [61, 712, 342, 938] at 3.1x. All four original bordered edges and the surrounding margin are present without including prose or folio."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed page 149; original scan shows 天文_1:070."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Printed page 150; original scan shows 天文_1:070 then 天文_1:071."
+    }
+  ],
+  "images": []
+}

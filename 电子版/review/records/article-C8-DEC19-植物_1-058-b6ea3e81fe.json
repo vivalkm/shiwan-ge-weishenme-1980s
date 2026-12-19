@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-058-b6ea3e81fe",
+  "kind": "article_transcription",
+  "article_id": "植物_1:058",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b6ea3e81fe094ceae67f9563a0dfd4456b48107f29feae94a5f7742514f2ea88",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:18:38.455323+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C8-DEC17-植物_1-058-22af3572e3. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    139,
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003a",
+      "before": "柽〔chēng〕柳",
+      "after": "柽柳",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies chēng liǔ in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Original PDF 139 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-058-22af3572e3."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Focused scan reread; p003a: 柽〔chēng〕柳 at printed page 125, in the paragraph immediately beneath the three-specimen illustration; its separate central printed label 柽柳 remains unchanged."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Original PDF 141 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-058-22af3572e3."
+    }
+  ],
+  "images": []
+}

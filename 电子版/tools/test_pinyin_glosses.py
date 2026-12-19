@@ -43,6 +43,15 @@ class PrintedGlossPinyinTests(unittest.TestCase):
         self.assertNotIn('〔', html)
         self.assertEqual(E.rich(text, ''), text)
 
+    def test_pinned_plant_reading_does_not_change_other_articles(self):
+        text = '萎蔫、萎蔫。'
+        pinyin = self.both(text, '植物_1:001')
+        self.assertEqual(pinyin, 'wěi niān wěi niān')
+        self.assertEqual(self.both(text, '植物_1:002'), 'wēi niān wēi niān')
+        html = E.rich(text, pinyin)
+        self.assertEqual(html.count('<ruby>萎<rt>wěi</rt></ruby>'), 2)
+        self.assertEqual(E.rich(text, ''), text)
+
 
 if __name__ == '__main__':
     unittest.main()

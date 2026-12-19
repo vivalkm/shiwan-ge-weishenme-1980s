@@ -2,6 +2,27 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 following source and cross-link checkpoint
+
+- Plant I :001 and :058: removed the standalone `wěi niān` and
+  `chēng` glosses from prose while preserving exact printed evidence.
+  `萎蔫` uses the original reading only in :001; unrelated readings
+  are unchanged. Compared both publishers and preserved historical C5-P07.
+- Astronomy I :070 (PDF 162 / printed 148): restored the full original
+  Mercury photograph including the bottom frame and crater foreground.
+  Original wording, captions, and article page references are unchanged.
+- Added two curated cross-volume paths: Moon phases and tidal ranges,
+  and alley echoes and thunder. Added three sourced notes on optical
+  fiber wavelengths, segmented telescope mirrors, and deep-sea fish
+  bioluminescence. No original cross-reference was retargeted.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable
+readings, 2,589 displayed figures, 98 sourced notes, and 41 curated links.
+Next: verify the remaining Plant source candidates and design a distinct
+display for existing scan-backed typesetting errata without rewriting or
+duplicating the prose. No owner decision pending.
+
+
 ## December 19 plant gloss and cross-link checkpoint
 
 - Plant I :009, :023, and :046: recorded five standalone printed

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-001-bd39f84d72",
+  "kind": "article_transcription",
+  "article_id": "植物_1:001",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "bd39f84d72711ef758ec0fc6b6d5f7988176481a47ff15d468ca8421ea95d430",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:19:53.417266+00:00",
+  "method": "Targeted scan reread of the printed standalone pronunciation gloss in p004. Reused the complete article check and extent from article-C5-P07-植物_1-001-a9faa2f286. Only the inline gloss is removed from the reading text; the earlier pilot record, original prose, figure, and boundaries remain unchanged. The book explicitly prints wěi niān for 萎蔫 here.",
+  "pdf_pages": [
+    16,
+    17,
+    18
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "萎蔫〔wěi niān〕",
+      "after": "萎蔫",
+      "why": "The original scan here prints wěi niān, with a caron over e and a macron over a. Keep that pronunciation and its paragraph context in evidence, separate from the canonical prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked. Unchanged; evidence carried forward from article-C5-P07-植物_1-001-a9faa2f286."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Printed page 2. The final line of p004 prints 植物的茎叶就萎蔫〔wěi niān〕下来了。 Confirmed at PyMuPDF page index 16, unrotated Rect(95, 495, 500, 549), 3×. The original second occurrence in p005 on this page is unglossed and unchanged."
+    },
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Article text/boundaries and applicable figures, captions, quantities and formulas visually checked. Unchanged; evidence carried forward from article-C5-P07-植物_1-001-a9faa2f286."
+    }
+  ],
+  "images": []
+}

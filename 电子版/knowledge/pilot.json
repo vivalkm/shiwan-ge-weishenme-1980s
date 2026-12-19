@@ -172,6 +172,14 @@
       "aliases": [
         "气压"
       ]
+    },
+    {
+      "id": "lunar-phases-and-tides",
+      "type": "topic",
+      "label": "月相与潮汐",
+      "aliases": [
+        "月相和潮汐"
+      ]
     }
   ],
   "articleTags": [
@@ -657,6 +665,33 @@
       "contentSha256": "32412e53cb1f181afc40b72b5c8e18967872b2464e5d998652ec6c693e971264",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:044",
+      "conceptId": "lunar-phases-and-tides",
+      "title": "月亮为什么会发生圆缺的变化？",
+      "printedPage": 89,
+      "contentSha256": "d00b27c91ccb924740105d0c2297b8625291d631989821088fe67ee0e0101efd",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "地学_1:076",
+      "conceptId": "lunar-phases-and-tides",
+      "title": "为什么海水每天要涨落两次，每月有两次大潮？",
+      "printedPage": 181,
+      "contentSha256": "2b0251d931935bcfb4c067d82b5ac7aeb3002801406e960b05d19c8817be816b",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:064",
+      "conceptId": "sound-through-media",
+      "title": "为什么总是先看见闪电，后听到雷声？",
+      "printedPage": 127,
+      "contentSha256": "5749ed74d19481119e769c61cb65be5bdef41674a6d74ac64ed2140918ac2aa5",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -913,6 +948,20 @@
       "targetId": "气象_1:126",
       "type": "same_topic_different_angle",
       "rationaleZh": "飞机高度表用气压随高度的变化估算高度；气象站则看同一地点的气压怎样随时间变化，作为判断天气的线索之一。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "天文_1:044",
+      "targetId": "地学_1:076",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "同样是日、地、月的相对位置：月相篇解释我们能看见多少受光的月面，潮汐篇解释为什么朔望附近容易有大潮，而上下弦附近潮差较小。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:112",
+      "targetId": "气象_1:064",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "巷子里，墙壁把脚步声反射成回声；雷声一篇解释为什么地面和山体的回声有时会让雷鸣持续更久。",
       "decision": "candidate"
     }
   ]

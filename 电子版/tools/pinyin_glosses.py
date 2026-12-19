@@ -6,7 +6,11 @@ HAN_RUN = re.compile(r'[\u4e00-\u9fff]+')
 
 # Weather I :086, p001, PDF 177 / printed 162: 霿〔mèng〕淞.
 # The standalone gloss stays in the review record, not the reading text.
-PROSE_GLOSSES = {'气象_1:086': (('霿淞', ('mèng', 'sōng')),)}
+# Plant I :001, p004, PDF 17 / printed 2: 萎蔫〔wěi niān〕.
+PROSE_GLOSSES = {
+    '气象_1:086': (('霿淞', ('mèng', 'sōng')),),
+    '植物_1:001': (('萎蔫', ('wěi', 'niān')),),
+}
 
 
 def syllables(text, pinyin, tone_style, article_id=None):
