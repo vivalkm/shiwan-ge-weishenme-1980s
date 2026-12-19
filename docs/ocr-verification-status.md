@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Add sourced notes on temperature records and Yellow River sediment
+
+Weather I :022 now distinguishes the WMO's 2025 air-temperature records
+table from satellite observations of snow surface temperature. Earth I
+:120 now explains the decline in sediment in a long-term Yellow River study,
+without implying a current sediment total. Both original articles are unchanged.
+
 ### Explain the gravity evidence for large lunar impacts
 
 Astronomy I :041 now has a separate note explaining how GRAIL gravity
