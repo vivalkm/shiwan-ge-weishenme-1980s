@@ -339,7 +339,7 @@ test('exact title correction reaches headings and local search without changing 
     assert.match(f.results(), /校正样本 &lt;新&gt;/);
   }
   f.get('btn-print').onclick();
-  assert.match(f.get('print-area').innerHTML, /<h1>甲样本<\/h1>/);
+  assert.match(f.get('print-area').innerHTML, /<h1>校正样本 &lt;新&gt;<\/h1>/);
 });
 
 test('title corrections require matching article and TOC identity and one exact row', async () => {
@@ -362,6 +362,8 @@ test('title corrections require matching article and TOC identity and one exact 
     const f = await fixture(undefined, options);
     assert.equal(f.get('article-title').textContent, f.article.title);
     assert.doesNotMatch(f.results(), /校正样本|重复题名/);
+    f.get('btn-print').onclick();
+    assert.ok(f.get('print-area').innerHTML.includes('<h1>' + f.article.title + '</h1>'));
   }
 });
 
@@ -382,10 +384,13 @@ test('the one verified gloss displays as printed with no conflicting ruby or shi
   assert.equal((on.match(/<ruby>蛇<rt>shé<\/rt><\/ruby>/g) || []).length, 1);
   assert.doesNotMatch(on, /zha］/);
   assert.equal(f.article.paras[0], '前' + rawGloss + '后蛇');
+  f.get('btn-print').onclick();
+  assert.ok(f.get('print-area').innerHTML.includes(on));
   f.get('btn-pinyin').onclick();
   assert.equal(f.get('content').innerHTML, '<p>前' + printedGloss + '后蛇</p>');
   f.get('btn-print').onclick();
-  assert.match(f.get('print-area').innerHTML, /〔zha］/);
+  assert.ok(f.get('print-area').innerHTML.includes('<p>前' + printedGloss + '后蛇</p>'));
+  assert.doesNotMatch(f.get('print-area').innerHTML, /〔zha］/);
 });
 
 test('the gloss correction ignores near-miss articles, TOC, text or paragraph positions', async () => {
@@ -422,12 +427,14 @@ test('the exact body correction reorders ruby slots while source, print and neig
   });
   assert.equal(f.get('content').innerHTML, '<p>' + ruby('别', 'bié') + '</p><p>' +
     ruby('前', 'qián') + ruby('的', 'de') + ruby('显', 'xiǎn') + ruby('著', 'zhù') + ruby('后', 'hòu') + '</p>');
+  f.get('btn-print').onclick();
+  assert.ok(f.get('print-area').innerHTML.includes(f.get('content').innerHTML));
   f.get('btn-pinyin').onclick();
   assert.equal(f.get('content').innerHTML, '<p>别</p><p>前的显著后</p>');
   assert.deepEqual(f.article.paras, ['别', '前显著的后']);
   assert.deepEqual(f.article.py, ['bié', 'qián xiǎn zhù de hòu']);
   f.get('btn-print').onclick();
-  assert.match(f.get('print-area').innerHTML, /<p>前显著的后<\/p>/);
+  assert.match(f.get('print-area').innerHTML, /<p>前的显著后<\/p>/);
 });
 
 test('the inserted 的 has its own pinyin without displacing the surrounding characters', async () => {
@@ -446,6 +453,7 @@ test('the inserted 的 has its own pinyin without displacing the surrounding cha
 test('a body correction requires its exact tuple, paragraph, phrase and unique candidate', async () => {
   const base = { articleOverrides: { paras: ['别', '前显著的后'] }, textCorrections: [textRow()] };
   for (const options of [
+    { ...base, dataMeta: { id: 'other' }, textCorrections: [textRow({volume: 'other'})] },
     { ...base, dataMeta: { id: 'other' } },
     { ...base, toc: [[1, '甲样本', 2]] },
     { ...base, toc: [[1, '甲样本', 1], [1, '甲样本', 1]] },
@@ -459,6 +467,8 @@ test('a body correction requires its exact tuple, paragraph, phrase and unique c
     const visible = f.get('content').innerHTML;
     assert.match(visible, /显著的/);
     assert.doesNotMatch(visible, /的显著/);
+    f.get('btn-print').onclick();
+    assert.ok(f.get('print-area').innerHTML.includes(visible));
   }
 });
 
@@ -468,6 +478,8 @@ test('unusable correction syllables render only the patched phrase without ruby'
     articleOverrides, textCorrections: [textRow({paragraph: 0})]
   });
   assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') + '的显著' + ruby('后', 'hòu') + '</p>');
+  f.get('btn-print').onclick();
+  assert.ok(f.get('print-area').innerHTML.includes(f.get('content').innerHTML));
   const noPinyin = await fixture(undefined, {
     articleOverrides, textCorrections: [textRow({paragraph: 0})]
   });
@@ -482,10 +494,13 @@ test('a printed two-character gloss suppresses only the two corresponding genera
   assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') + ruby('学', 'xué') +
     ruby('名', 'míng') + ruby('叫', 'jiào') + '桫椤〔suō luó〕。' + ruby('后', 'hòu') +
     ruby('桫', 'suō') + ruby('椤', 'luó') + '</p>');
+  f.get('btn-print').onclick();
+  assert.ok(f.get('print-area').innerHTML.includes(f.get('content').innerHTML));
   f.get('btn-pinyin').onclick();
   assert.equal(f.get('content').innerHTML, '<p>前学名叫桫椤〔suō luó〕。后桫椤</p>');
   f.get('btn-print').onclick();
-  assert.match(f.get('print-area').innerHTML, /前学名叫桫椤〔suoluo］。后桫椤/);
+  assert.match(f.get('print-area').innerHTML, /前学名叫桫椤〔suō luó〕。后桫椤/);
+  assert.doesNotMatch(f.get('print-area').innerHTML, /suoluo］/);
   assert.equal(f.article.paras[0], '前学名叫桫椤〔suoluo］。后桫椤');
 
   const nearMiss = await fixture(undefined, {

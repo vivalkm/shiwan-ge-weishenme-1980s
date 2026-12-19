@@ -102,30 +102,32 @@
   }
 
   /* ---------- 渲染 ---------- */
-  function matchingPublicEntry(data, number, rawTitle, page) {
-    if (!data.meta || data.meta.id !== state.v || !Number.isInteger(number) ||
-        !Number.isInteger(page) || typeof rawTitle !== 'string') return false;
-    var articles = data.articles.filter(function (a) { return a.n === number; });
-    var rows = data.toc.filter(function (row) { return row[0] === number; });
+  function matchingPublicEntry(data, volume, number, rawTitle, page) {
+    if (!data || !data.meta || data.meta.id !== volume || typeof volume !== 'string' ||
+        !Number.isInteger(number) || !Number.isInteger(page) || typeof rawTitle !== 'string' ||
+        !Array.isArray(data.articles) || !Array.isArray(data.toc)) return false;
+    var articles = data.articles.filter(function (a) { return a && a.n === number; });
+    var rows = data.toc.filter(function (row) { return row && row[0] === number; });
     return articles.length === 1 && articles[0].title === rawTitle && articles[0].page === page &&
       rows.length === 1 && rows[0][1] === rawTitle && rows[0][2] === page;
   }
-  // Keep these sourced display aliases separate from the legacy article keys.
-  function publicDisplayTitle(data, number, rawTitle, page) {
-    var corrections = window.SWHY_PUBLIC_TITLE_CORRECTIONS;
-    if (!Array.isArray(corrections)) return rawTitle;
-    var matches = corrections.filter(function (entry) {
-      return entry && entry.volume === state.v && entry.number === number &&
-        entry.rawTitle === rawTitle && entry.page === page;
+  function publicCorrection(data, volume, number, rawTitle, page, rows, paragraphIndex) {
+    if (!Array.isArray(rows)) return null;
+    var matches = rows.filter(function (row) {
+      return row && row.volume === volume && row.number === number && row.rawTitle === rawTitle &&
+        row.page === page && (paragraphIndex === undefined || row.paragraph === paragraphIndex);
     });
-    if (matches.length !== 1 || typeof matches[0].title !== 'string' ||
-        !matches[0].title.trim() || !matchingPublicEntry(data, number, rawTitle, page)) return rawTitle;
-    return matches[0].title;
+    return matches.length === 1 && matchingPublicEntry(data, volume, number, rawTitle, page) ? matches[0] : null;
+  }
+  // Keep these sourced display aliases separate from the legacy article keys.
+  function publicDisplayTitle(data, volume, number, rawTitle, page) {
+    var correction = publicCorrection(data, volume, number, rawTitle, page, window.SWHY_PUBLIC_TITLE_CORRECTIONS);
+    return correction && typeof correction.title === 'string' && correction.title.trim() ? correction.title : rawTitle;
   }
   function renderToc(data, q) {
     var cur = currentArticle(data);
     var list = data.toc.map(function (t) {
-      return { row: t, title: publicDisplayTitle(data, t[0], t[1], t[2]) };
+      return { row: t, title: publicDisplayTitle(data, state.v, t[0], t[1], t[2]) };
     }).filter(function (item) {
       return !q || item.title.indexOf(q) >= 0 || item.row[1].indexOf(q) >= 0;
     });
@@ -250,10 +252,10 @@
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
-  function publicPrintedGloss(data, a, text, paragraphIndex) {
-    if (paragraphIndex !== 0 || state.v !== '《十万个为什么》动物_1' ||
+  function publicPrintedGloss(data, volume, a, text, paragraphIndex) {
+    if (paragraphIndex !== 0 || volume !== '《十万个为什么》动物_1' ||
         a.n !== 6 || a.page !== 15 || a.title !== '为什么海蜇会螫人？' ||
-        !matchingPublicEntry(data, a.n, a.title, a.page)) return null;
+        !matchingPublicEntry(data, volume, a.n, a.title, a.page)) return null;
     var original = '“四月八，一哺雨，一葡蛇〔zha］”';
     var start = text.indexOf(original);
     if (start < 0 || text.indexOf(original, start + original.length) >= 0) return null;
@@ -263,15 +265,10 @@
       omitSheAt: start + original.indexOf('蛇')
     };
   }
-  function publicTextCorrectionHtml(data, a, text, paragraphIndex, py) {
-    var rows = window.SWHY_PUBLIC_TEXT_CORRECTIONS;
-    if (!Array.isArray(rows)) return null;
-    var matches = rows.filter(function (row) {
-      return row && row.volume === state.v && row.number === a.n &&
-        row.rawTitle === a.title && row.page === a.page && row.paragraph === paragraphIndex;
-    });
-    if (matches.length !== 1 || !matchingPublicEntry(data, a.n, a.title, a.page)) return null;
-    var row = matches[0], original = row.original, corrected = row.corrected;
+  function publicTextCorrectionHtml(data, volume, a, text, paragraphIndex, py) {
+    var row = publicCorrection(data, volume, a.n, a.title, a.page, window.SWHY_PUBLIC_TEXT_CORRECTIONS, paragraphIndex);
+    if (!row) return null;
+    var original = row.original, corrected = row.corrected;
     if (typeof original !== 'string' || !original || typeof corrected !== 'string' || !corrected) return null;
     var start = text.indexOf(original);
     if (start < 0 || start !== text.lastIndexOf(original) || a.paras.some(function (p, i) {
@@ -296,20 +293,20 @@
         rich(corrected, mapped.join(' '), -1, true) : esc(corrected)) +
       rich(after, slots.slice(right).join(' '));
   }
-  function contentHtml(data, a) {
-    if (!a || !a.paras || !a.paras.length)
-      return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
-    var pyOn = state.py || state.kids;
-    var out = '';
-    a.paras.forEach(function (txt, i) {
-      var py = pyOn && a.py ? a.py[i] : null;
-      var corrected = publicTextCorrectionHtml(data, a, txt, i, py);
-      if (corrected !== null) { out += '<p>' + corrected + '</p>'; return; }
-      var gloss = publicPrintedGloss(data, a, txt, i);
-      out += '<p>' + rich(gloss ? gloss.text : txt, py, gloss ? gloss.omitSheAt : -1) + '</p>';
-    });
-    if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
-    return out;
+  function bodyParagraphsHtml(data, volume, a, pyOn) {
+    if (!a || !Array.isArray(a.paras)) return '';
+    return a.paras.map(function (txt, i) {
+      var py = pyOn && a.py && typeof a.py[i] === 'string' ? a.py[i] : null;
+      var corrected = publicTextCorrectionHtml(data, volume, a, txt, i, py);
+      if (corrected !== null) return '<p>' + corrected + '</p>';
+      var gloss = publicPrintedGloss(data, volume, a, txt, i);
+      return '<p>' + rich(gloss ? gloss.text : txt, py, gloss ? gloss.omitSheAt : -1) + '</p>';
+    }).join('');
+  }
+  function contentHtml(data, volume, a, pyOn) {
+    var out = bodyParagraphsHtml(data, volume, a, pyOn);
+    if (!out) return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
+    return out + (a.author ? '<div class="author">（' + esc(a.author) + '）</div>' : '');
   }
   function publicModernNoteHtml(data, a) {
     var rows = window.SWHY_PUBLIC_MODERN_NOTES;
@@ -391,7 +388,7 @@
     sel.value = v;
     document.title = '十万个为什么 · ' + cat.name + ' · 第 ' + state.n + ' 篇';
     renderToc(data, searchQuery);
-    var displayTitle = a ? publicDisplayTitle(data, a.n, a.title, a.page) : '';
+    var displayTitle = a ? publicDisplayTitle(data, v, a.n, a.title, a.page) : '';
     $('page-title').textContent = a ? '第 ' + a.n + ' 篇 · ' + displayTitle : cat.name;
     $('article-title').textContent = displayTitle;
     $('article-title').style.display = a ? '' : 'none';
@@ -403,7 +400,7 @@
     $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
-    content.innerHTML = contentHtml(data, a);
+    content.innerHTML = contentHtml(data, v, a, state.py || state.kids);
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
@@ -503,15 +500,12 @@
 
   /* ---------- 打印本篇 ---------- */
   function printArticle() {
-    var d = volCache[state.v], a = currentArticle(d);
+    var volume = state.v, d = volCache[volume], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
-    var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
+    var html = '<div class="meta">十万个为什么 · 《' + esc(volName(volume)) + '》 · 第 ' + a.n +
       ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
-      '<h1>' + esc(a.title) + '</h1>' +
-      '<h2>正文</h2>';
-    a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) && a.py ? a.py[i] : null) + '</p>';
-    });
+      '<h1>' + esc(publicDisplayTitle(d, volume, a.n, a.title, a.page)) + '</h1>' +
+      '<h2>正文</h2>' + bodyParagraphsHtml(d, volume, a, state.py || state.kids);
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);
     if (imgs.length) {
