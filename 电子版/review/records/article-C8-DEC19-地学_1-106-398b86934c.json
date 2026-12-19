@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-地学_1-106-398b86934c",
+  "kind": "article_transcription",
+  "article_id": "地学_1:106",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "398b86934c91b65288eea1788e1326946df870698e9e5962269ef2a05ff5a99d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T22:28:17.111Z",
+  "method": "Targeted independent rereads of p004 on PDF 256 / printed page 243. Carried forward the complete article checks and extent from article-C6-B131-地学_1-106-abe656d26d; only the position of 的 was corrected.",
+  "pdf_pages": [
+    255,
+    256,
+    257,
+    258
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "这是和岩浆岩显著的区别。",
+      "after": "这是和岩浆岩的显著区别。",
+      "why": "The original prints 的 before 显著, with 区别 beginning on the next line."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Printed page 242; original scan shows 地学_1:105 then 地学_1:106. Unchanged; evidence carried forward from article-C6-B131-地学_1-106-abe656d26d."
+    },
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Printed page 243; exact line-break fragment checked independently on the native scan. PyMuPDF page index 255, Rect(90,650,454,725) and Rect(77,570,476,838)."
+    },
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Printed page 244; original scan shows 地学_1:106. Unchanged; evidence carried forward from article-C6-B131-地学_1-106-abe656d26d."
+    },
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Printed page 245; original scan shows 地学_1:106 then 地学_1:107. Unchanged; evidence carried forward from article-C6-B131-地学_1-106-abe656d26d."
+    }
+  ],
+  "images": []
+}
