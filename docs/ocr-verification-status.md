@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Add sourced notes on Jupiter's rings and Pluto's small moons
+
+Astronomy I :079 now explains evidence from Galileo for the two faint outer
+ring components and their dust sources. Astronomy I :086 now distinguishes
+Charon from the four smaller moons observed by New Horizons, including
+their shapes and faster rotations. The original articles are unchanged.
+
 ### Restore the full rice, wheat, and carrot illustrations
 
 Plant II :017 restores both complete rice root cross sections; :023 restores
