@@ -1,14 +1,22 @@
 # 《十万个为什么》1980 年代版 · 电子化项目
 
-OCR 校验与可编辑正文迁移的已确认方案见 [工作计划](docs/ocr-verification-plan.md)；
-分块进度、暂停检查点与下次继续位置见 [状态追踪](docs/ocr-verification-status.md)。
-已完成 1,828 篇正文的无损导入；当前发布流水线读取 `电子版/source/` 中的可编辑正文，
-不再重复 OCR 清理或应用旧校对替换。已完成 40 页的试点校对，修复了物理与化学卷首
-的缺篇和并篇问题。逐篇校对从状态追踪中的批次继续。
+将 14 册扫描本整理为按篇阅读、检索的电子版。校对以原始 PDF 为准，核对正文、图表、公式、图注和原书注音。原书文字、原书勘误与有来源的现代补注分别保存。阅读器提供全文拼音开关和相关篇目链接。
 
-## 当前发布工作流
+- **在线阅读**可打开 [公开网页阅读器](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/)。公开版只纳入已选定的阅读器更新。
+- **本地校对预览**请打开 `电子版/.work/verified-reader-current/index.html`。同目录的 `review-index.html` 汇总待复核条目。
+- **继续校对**请从 [状态与下一步](docs/ocr-verification-status.md) 开始。基础对照工作已完成一轮，待复核条目及原因仍有单独记录。
 
-在项目根目录运行：
+## 校对正文
+
+1. 按 [对照校验流程](docs/migration/page-mapping-and-review.md) 打开原始 PDF，核对篇名、正文、图文及边界。PDF 页序与印刷页码分别记录。
+2. 直接编辑 `电子版/source/articles/<册>/<篇号>.json`。普通插图的图注在 `电子版/source/context/illus.json`。保留已有篇目 ID，并把原书的独立注音记在校对证据中。
+3. 将页码、证据和待解问题写入 `电子版/review/`。每个批次结束时，更新状态与下一条可继续的操作。
+
+现行构建从可编辑 JSON 生成阅读器数据、拼音、搜索索引和静态 HTML。旧 `corrections/` 中的 `from` / `to` 规则用于迁移前的 OCR 流程，留作历史查证。构建和测试通过只说明数据与输出一致，逐篇核对以扫描件及证据记录为准。
+
+## 构建与预览
+
+在仓库根目录运行以下命令。Windows 可用 `py` 代替 `python`，macOS 和 Linux 可用 `python3`。
 
 ```powershell
 python 电子版/tools/swhy.py setup
@@ -17,115 +25,27 @@ python 电子版/tools/swhy.py export
 python 电子版/tools/swhy.py smoke
 ```
 
-直接修改 `电子版/source/articles/<册>/<篇号>.json`，图注在
-`电子版/source/context/illus.json`。构建只生成阅读器数据、拼音、检索与 HTML，
-不会改写正文源。当前发布仅需 Python 与 pypinyin；不需要 macOS OCR 环境。
-详见 [发布说明、验证方法与当前限制](docs/migration/publishing.md)。
-扫描页覆盖、校验记录和待处理问题见 [对照校验工作流](docs/migration/page-mapping-and-review.md)。
+`setup` 会准备工作目录和构建所需的拼音依赖。以上命令生成当前工作树的 `电子版/data/` 和 `电子版/export/`。如需查看这些输出，可从仓库根目录运行 `python -m http.server 8765`，打开 <http://localhost:8765/>。
 
-下文保留迁移前的 OCR 流水线说明作为历史参考；其中的 `next`、校对任务与依赖要求
-已由上述新流程取代，不应再作为当前正文编辑步骤。
+离线校对预览从指定的 Git 提交构建。提交校对更改后，从仓库根目录刷新同一个离线副本：
 
-把 14 册扫描 PDF 电子化为「可按篇检索的网页阅读器 + 打印导向的静态站」，并可选合成带书签的合订本 PDF。全书按篇重排，正文带逐字拼音、插图、概念/跨学科关联与注记分层。
-
-在线阅读：https://mazingyu.github.io/shiwan-ge-weishenme-1980s/ （GitHub Pages 发布 `master` 根目录；根 `index.html` 为站点入口，`.nojekyll` 用于跳过 Jekyll 处理，站内相对链接与本地预览一致）。
-
-工作目录路径含两个连续空格，命令里务必给路径加引号；所有流水线命令都在 `电子版/` 下运行。
-
-## 快速开始
-
-```bash
-cd "/Users/mazingwang/Downloads/1980年代版  共14册/电子版"
-python3 tools/swhy.py setup     # 首次：编译 OCR 二进制、安装 pypinyin、检查依赖
-python3 tools/swhy.py status    # 查看 14 册的 OCR / 构建 / 插图 / 质检 / 校对进度
-python3 tools/swhy.py next      # 日常推进：它告诉你下一步做什么
+```powershell
+python -B 电子版/tools/update_verified_reader.py --revision HEAD
 ```
 
-依赖：macOS + Xcode 命令行工具（`swiftc`）、poppler（`pdftoppm`、`pdfimages`、`pdfinfo`，`brew install poppler`）、Python 的 `numpy`/`Pillow`（`pip3 install --user numpy pillow`）；`setup` 会自动把 `pypinyin` 装进 `.work/vendor` 并编译 `.work/bin/ocr`。合成 PDF 另需 Chrome 与 `pypdf`。OCR 用 macOS Vision 识别中文。
+构建所需依赖、只读一致性检查和静态导出见 [构建说明](docs/migration/publishing.md)。安装 PDF 渲染组件及生成校对用页图见 [对照校验流程](docs/migration/page-mapping-and-review.md#commands)。
 
-预览（在项目**上级目录**启动静态服务）：
+## 代码与数据
 
-```bash
-cd "/Users/mazingwang/Downloads/1980年代版  共14册"
-python3 -m http.server 8765
-# 打开 http://localhost:8765/电子版/index.html
-```
+| 路径 | 用途 |
+| --- | --- |
+| 根目录的 14 册 PDF | 原书扫描件，供校对引用 |
+| `电子版/source/` | 可编辑篇目、册清单、图注及来源信息 |
+| `电子版/review/` | 批次、页覆盖、证据及待解问题 |
+| `电子版/knowledge/` | 现代补注、原书勘误及人工整理的相关篇目关系 |
+| `电子版/index.html`、`电子版/assets/` | 浏览器阅读器与原书插图资源 |
+| `电子版/data/`、`电子版/export/` | 生成的阅读器数据与打印用静态页面 |
+| `电子版/tools/` | 构建、导出、校对、离线阅读器更新与回归测试 |
+| `电子版/.work/` | 本地依赖、缓存和离线阅读器，Git 忽略 |
 
-`电子版/index.html` 也能直接以 `file://` 打开；它给数据脚本加时间戳版本号，避免浏览器缓存旧数据。
-
-## 唯一的工作方式：循环执行 `next`
-
-`python3 tools/swhy.py next [--tier low|strong] [--batch N]` 按册检查状态并只给出一条指令，看输出前缀：
-
-- `RUN:` 原样执行给出的命令，再回到 `next`。`ocr` 耗时约 2～6 分钟，超时设为 600 秒，中断后重跑同一命令会自动续跑。
-- `TASK:` 逐个打开列出的题面 `.md`，按题面要求写结果 JSON 到指定路径，执行给出的 `submit` 命令，再回到 `next`。
-- `STOP:` 立即停止，把 STOP 后的内容原样转告用户，不要自行修复。
-- `DONE:` 运行 `status` 汇报后结束。
-
-`--tier low`（默认）派发 OCR、构建、插图、质检、校对（proof）、标注（annotate）等；`--tier strong` 额外派发质检规则修复、待审项审核、科学补注（notes）及发布审批。低阶模型不得修改 `tools/`、`data/`、`assets/`、`index.html`，`corrections/` 只能经 `submit` 写入。
-
-完整操作手册在 `电子版/swhy-digitize.skill`（zip 包，内含 `SKILL.md` 与 `references/reviewer.md`），同名的 CodeBuddy skill 已安装；强模型/人工流程见 `reviewer.md`。包内 `scripts/swhy` 会自动进入项目目录再调用 `swhy.py`。
-
-## 目录结构
-
-| 路径 | 内容 |
-|---|---|
-| `《十万个为什么》*.pdf` | 14 册原始扫描件（根目录） |
-| `电子版/index.html` | 阅读器入口页 |
-| `电子版/assets/` | `app.css`、`app.js` 阅读器前端；`illus/<册>/` 裁剪出的插图 |
-| `电子版/data/` | 由 `build.py` 生成的发布数据（`window.SWHY_*` 的 JS 文件）；`vols/<册>.js` 为单册正文 |
-| `电子版/corrections/<册>/` | `proof.json`、`annotate.json`、`notes.json`：经校验合入的修正，属数据资产，勿删 |
-| `电子版/export/` | 打印版静态站：`<册>/NNN.html` 篇页、`<册>/index.html` 册目录、`index.html` 全书总目录、`books/<册>.html` 整册审阅版 |
-| `电子版/tools/` | 流水线脚本（见下表）与 `pipeline.json`、`concepts.json` |
-| `电子版/.work/` | 中间产物：`ocr/` 缓存、`pages/` 原页图、`tasks/` 题面、`results/` 结果、`review/` 待审、`audit/` 与 `diag/` 报告、`illus/`、`pdf/` 篇页缓存、`prompts/` 并行提示词、`bin/`、`vendor/`、`smoke.ok` |
-| `电子版/swhy-digitize.skill` | 操作手册 skill 包 |
-
-`data/` 各文件的职责：`manifest.js` 已上线册与数据指纹 `stamp`；`catalog.js` 册信息、目录条目与页码偏移；`vols/*.js` 每篇正文、拼音、链接、注记；`concepts.js` 概念与学科导读；`illus.js` 插图索引与图注；`search.js` 全文检索索引。`export/` 与 `data/` 均可由脚本随时重建，不应手改。
-
-## 工具脚本
-
-多数由 `tools/swhy.py` 调用，一般不直接运行；`toc_fix.py`、`audit.py`、`export_pdf.py` 等也支持按需单独运行。
-
-| 脚本 | 作用 |
-|---|---|
-| `swhy.py` | 唯一入口：`next`/`status`/`setup`/`ocr`/`build`/`illus`/`audit`/`tasks`/`submit`/`review`/`approve`/`reset`/`sample`/`export`/`pdf`/`smoke` |
-| `ocr.swift`、`ocr_all.py` | Vision 中文 OCR；渲染 PDF 页（正文 220dpi、目录 300dpi）产出 `.work/ocr/<册>/`，断点续跑 |
-| `toc_fix.py` | 补识别目录页右侧页码列，只写 `toc_hi.json` |
-| `build.py` | OCR 缓存 → 按篇正文、逐字拼音、目录、关联、检索数据；合入 `corrections/` |
-| `illus.py` | 用文字掩膜从扫描页裁出插图，生成 `data/illus.js` 与 `assets/illus/` |
-| `tasks.py` | 生成题面包、校验结果 JSON 并合入 `corrections/`；任务类型 `proof`/`annotate`/`notes` |
-| `audit.py` | 质检闸门；`--preflight` 只看目录与页码；退出码 2 表示 FAIL |
-| `export_html.py` | 生成打印版三级目录与整册审阅版 HTML |
-| `export_pdf.py` | 把 `export/` 合成带「册 → 篇」两级书签的合订本 PDF |
-| `pipeline.json` | 发布清单、跳过任务、最低 DPI、质检阈值、校对宽容词表 |
-| `concepts.json` | 概念 id、名称与关键词表 |
-
-常用命令：
-
-```bash
-python3 tools/swhy.py status                 # 各册进度（--all 含清单外册）
-python3 tools/swhy.py next --tier strong     # 强模型/人工推进
-python3 tools/swhy.py audit --vol 动物_1 --preflight
-python3 tools/swhy.py tasks proof --vol 动物_1
-python3 tools/swhy.py submit proof --vol 动物_1 --n 22
-python3 tools/swhy.py review list              # 或 review accept ID / reject ID
-python3 tools/swhy.py sample proof --vol 动物_1 --k 10
-python3 tools/swhy.py export                 # 重建 export/ 的 HTML
-python3 tools/swhy.py smoke                 # 发布前静态自检（写 .work/smoke.ok）
-```
-
-## 配置与约定
-
-`tools/pipeline.json` 是发布策略的唯一来源，改清单或阈值需用户同意：
-
-- `volumes`：发布清单中的 14 册 id（`动物_1` … `物理_2`）；新增册先 `audit --preflight` 再写入。
-- `skip_kinds`：暂不派发的任务类型；当前跳过 `annotate`，恢复时删掉该项。
-- `min_dpi`：OCR 最低 DPI（200）；`gates`：目录页距、锚点命中率、空篇数、拼音错位等质检阈值。
-- `proof.keep_variants` / `max_edits_per_100_chars`：校对保留原书老写法（象、粘、那末…），并限制改字密度——只改 OCR 错字，不润色、不改写。
-
-其他约定：
-
-- 篇内顺序固定为「标题 → 正文（默认逐字拼音）→ 插图 → 知识导读 → 当代科学进展 → 出处/导航」，注记后置；篇页与整册页共用 `export_html.py` 的 `article_html()`。
-- `export` 会先清空再生成篇页，不要与 `pdf` 同时运行；用户已要求暂停生成合订本 PDF，仅在明确要求时运行 `python3 tools/swhy.py pdf`（`--vol`、`--limit`、`--pinyin`、`--print-only`、`--merge-only` 等）。
-- 题面结果只写到题面指定路径，且必须是严格 JSON（无代码块标记、无注释、双引号键名）；`submit` 连续 3 次不通过自动转人工。
-- 按册并行时提示词模板在 `.work/prompts/`，子 Agent 只跑按册隔离的命令，`build`/`export`/`pdf`/`smoke`/`next` 由主 Agent 串行执行。
+[校对计划](docs/ocr-verification-plan.md)记录各阶段的验收依据。[知识库路线图](docs/knowledge-library-plan.md)记录基于稳定篇目 ID 的主题、搜索和关联设计。现有阅读器使用静态数据。
