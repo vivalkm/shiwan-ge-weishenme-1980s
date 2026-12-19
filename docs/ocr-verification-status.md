@@ -2,6 +2,25 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 reading-guide style and source-format checkpoint
+
+- The modern-note section uses the same green panel, border, spacing,
+  heading, and body type as `知识导读`. Attributions and citations remain
+  legible, links stay underlined, and inline yellow safety warnings and
+  their pronunciation behavior are unchanged. The comparison article
+  is Plant II :063, the sunflower note shown in the reader.
+- Plant I :027 (PDF 69 / printed 54): preserved `小蘗〔bò〕` in exact
+  scan evidence; the reader body keeps `小蘗` and generates `xiǎo bò`.
+- Math I :059 (PDF 164 / printed 150): restored the original underbrace
+  grouping the 64 repeated factors of two. The native equation image
+  retains the exact accessible and searchable equation text. Reconciled
+  the existing native-figure review for adjacent :060, without editing it.
+- Seven existing original-errata cards were verified in desktop and
+  narrow Edge layouts. Their separate presentation and exact scan
+  locators preserve original prose and exclude the cards from search
+  and print. Modern-note and related-link totals remain 98 and 41.
+
+
 ## December 19 scan-backed original-errata checkpoint
 
 - Math I :026, :032, :037, :038, :071, :082, and :109: surfaced seven
