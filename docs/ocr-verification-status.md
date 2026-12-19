@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore original place-value grids and full occultation sequence
+
+Restored the boxed integer and fractional place-value tables in Math I :116
+(PDF 324/326, printed 310/312), including the aligned integer bit line.
+All searchable tables and existing worked examples are unchanged. Restored
+all three lunar-occultation panels and the full final border in Astronomy I
+:063 (PDF 149 / printed 135); original caption and text are unchanged.
+
 ### Restore the complete wheat-root comparison
 
 Restored both water-depth panels and the mature wheat's complete deep roots

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-116-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:116",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "fe38211452d2025a1edf93b8e862bdc4d3e54c3dedb28ca93338367b79b7edf3",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:19:09.102347+00:00",
+  "method": "Checked the six native pages, title/byline and original place-value tables. Added exact native views of the two boxed place-value grids, including the aligned integer bit line, while leaving all prior searchable blocks, four existing worked-example assets and existing article metadata unchanged. Prior full source review remains in its historical record.",
+  "pdf_pages": [
+    323,
+    324,
+    325,
+    326,
+    327,
+    328
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-integer-place-value-table",
+      "before": "",
+      "after": "assets/restored/数学_1/116-original-integer-place-value-table-db68b780f449.png",
+      "why": "Preserve the original place-value grid and aligned rows without changing any existing searchable table or worked example."
+    },
+    {
+      "target": "fig-original-fractional-place-value-table",
+      "before": "",
+      "after": "assets/restored/数学_1/116-original-fractional-place-value-table-9d1de3664229.png",
+      "why": "Preserve the original place-value grid and aligned rows without changing any existing searchable table or worked example."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 323,
+      "view": "full_page",
+      "note": "Printed 309: separate article heading and first integer conversion question."
+    },
+    {
+      "pdf_page": 324,
+      "view": "full_page",
+      "note": "Printed 310: integer place-value grid with its fully aligned 11-bit line and =23; the earlier separately restored division-arrow example is outside this crop."
+    },
+    {
+      "pdf_page": 325,
+      "view": "full_page",
+      "note": "Printed 311: integer continuation and distinct existing fractional worked example."
+    },
+    {
+      "pdf_page": 326,
+      "view": "full_page",
+      "note": "Printed 312: fractional place-value grid, powers through 2⁻⁷ and corresponding decimal cells; both boxed rows included with outer rules, no adjacent prose or folio."
+    },
+    {
+      "pdf_page": 327,
+      "view": "full_page",
+      "note": "Printed 313: existing integer conversion worked example and transition to the fractional form."
+    },
+    {
+      "pdf_page": 328,
+      "view": "full_page",
+      "note": "Printed 314: existing fractional conversion worked example, ending paragraph and author credit before a separate heading."
+    }
+  ]
+}
