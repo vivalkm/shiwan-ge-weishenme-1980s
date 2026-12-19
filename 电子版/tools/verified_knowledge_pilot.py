@@ -11,7 +11,8 @@ from verified_reader_scope import PREFIX, require, sha
 REGISTRY = PREFIX + 'knowledge/pilot.json'
 VERSION = 1
 LIMIT = 32768
-MAX_TOPICS = 16
+MAX_TOPICS = 20
+MAX_ARTICLE_TAGS = 60
 EDGE_TYPES = {'same_topic_different_angle', 'background_for'}
 PROVENANCE = {
     'origin': 'assistant',
@@ -81,7 +82,7 @@ def validated_payload(raw, verified, is_ancestor):
     tags = set()
     appearances = set()
     endpoints = set()
-    for tag in items(payload['articleTags'], 'article tag', 1, 32):
+    for tag in items(payload['articleTags'], 'article tag', 1, MAX_ARTICLE_TAGS):
         shape(tag, 'articleId conceptId title printedPage decision evidence contentSha256', 'article tag')
         aid, cid = tag['articleId'], tag['conceptId']
         require(isinstance(aid, str) and aid in verified, 'Knowledge pilot article ID is not verified')

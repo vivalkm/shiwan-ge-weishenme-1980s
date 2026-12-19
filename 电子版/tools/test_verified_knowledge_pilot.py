@@ -33,9 +33,23 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(16))['concepts']),16)
+        self.assertEqual(len(validate(with_topics(20))['concepts']),20)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(17))
+            validate(with_topics(21))
+
+    def test_article_tag_cap(self):
+        p=copy.deepcopy(GOOD)
+        approved=dict(APPROVED)
+        for i in range(3,62):
+            aid=f'v:{i:03d}'
+            approved[aid]=APPROVED['v:001']
+            p['articleTags'].append(dict(A,articleId=aid))
+        def check():
+            return validated_payload(json.dumps(p).encode(),approved,lambda v:v==BASE)
+        with self.assertRaisesRegex(ValueError,'article tag count'):
+            check()
+        p['articleTags'].pop()
+        self.assertEqual(len(check()['articleTags']),60)
 
     def test_tag_edits(self):
         for field, value in [('title','wrong'),('printedPage',True),('printedPage',2),('contentSha256','d'*64),

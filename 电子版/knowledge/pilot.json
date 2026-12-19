@@ -114,6 +114,15 @@
       "type": "topic",
       "label": "呼吸与空气交换",
       "aliases": []
+    },
+    {
+      "id": "elevation-datums",
+      "type": "topic",
+      "label": "高度的基准",
+      "aliases": [
+        "海拔",
+        "离地高度"
+      ]
     }
   ],
   "articleTags": [
@@ -404,6 +413,33 @@
       "contentSha256": "8e4268a8745294131d9d980675e54b19719af2d1b92d5abb6fb3c4b26f65e9e2",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "数学_1:087",
+      "conceptId": "triangulation-and-parallax",
+      "title": "怎样计算黄浦江的宽度？",
+      "printedPage": 231,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "94a10ff4d4558fd286b2d1657fd4d07679ed48e5fd1725d0576f2add5a0298f3"
+    },
+    {
+      "articleId": "地学_1:009",
+      "conceptId": "elevation-datums",
+      "title": "为什么测量山的高度要以海平面为标准？",
+      "printedPage": 19,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "69601f3edb11120c30d580e2c2278660aa5e67a2b550274515a65cc431b85a34"
+    },
+    {
+      "articleId": "物理_1:079",
+      "conceptId": "elevation-datums",
+      "title": "为什么飞机驾驶员能知道飞机在空中的高度？",
+      "printedPage": 150,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "6e5d1cb8f778938c1a471da003560307f252c207761d4d2de7be534edc0f8029"
     }
   ],
   "edges": [
@@ -545,6 +581,20 @@
       "targetId": "物理_1:129",
       "type": "background_for",
       "rationaleZh": "热水瓶篇的补注讲空间站怎样以热辐射向真空散热；返回舱进入大气时，迎面的空气受到压缩而升温。两篇对照着读，就能分清两种环境中的热量变化。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "数学_1:087",
+      "targetId": "地学_1:007",
+      "type": "background_for",
+      "rationaleZh": "黄浦江一篇用已知岸上基线和角度算出不能直接量的江宽；地球一篇再看怎样把同类的三角测量用于估算地球的大小。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "地学_1:009",
+      "targetId": "物理_1:079",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "山高从海平面算起；飞机的海拔和到脚下地面的距离却是两回事。对照着读，就知道说“多高”之前要先说从哪里算。",
       "decision": "candidate"
     }
   ]

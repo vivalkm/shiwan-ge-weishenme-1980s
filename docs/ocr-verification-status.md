@@ -15,6 +15,14 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Argo ocean-current note and two cross-volume links
+
+Added a sourced Argo note for 地学_1:059 and two related-reading links:
+Huangpu River triangulation to measuring Earth, and mountain elevation to
+aircraft altitude. These are editorial links, not references printed in the
+book. Aligned the generator's topic and tag bounds with the reader to allow
+17 topics and 35 bound tags in this batch. Totals: 41 notes and 22 links.
+
 ### Original math errata and Gaia white dwarfs
 
 Added three sourced notes: original printing errors in the Jia Xian triangle
