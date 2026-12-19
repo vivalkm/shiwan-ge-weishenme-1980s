@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-009-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:009",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c5cb0879f880998a8b5b43b1a5ecd1771f65b86ac3b96d5765fab6a6e2cd01d9",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T05:48:17.313576+00:00",
+  "method": "Rechecked the article opening, close and six native pages, focusing on the printed layout of the worked multiplication-of-powers example. Retained all verified article text and equations including eq009, and added the complete native scan view of its three explanatory overbraces. Prior full source review remains in the historical record.",
+  "pdf_pages": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-order-of-operations-original-overbraces",
+      "before": "",
+      "after": "assets/restored/数学_1/009-order-of-operations-overbraces-89139fd3d4c5.png",
+      "why": "The working equation copy preserves all characters but omits the three original graphical grouping braces; the scan adds their exact visual grouping while the existing equation remains searchable."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Printed p.19: independent opening title and first worked example."
+    },
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Printed p.20: first example continues and order of operations examples follow."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Printed p.21: higher-order operations and distributive law lead-in."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Printed p.22: the complete worked example adjoining eq009 shows three native overbraces spanning their labeled factor groups; crop excludes numbered equations and surrounding prose."
+    },
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed p.23: fractional powers and related operation examples."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed p.24: final paragraph and 姚人杰 byline before the next article; the next article’s illustration is not part of this article."
+    }
+  ]
+}

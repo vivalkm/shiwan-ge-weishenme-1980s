@@ -15,6 +15,21 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Original grouping marks in Math I
+
+Restored the printed three overbraces in the worked example in 数学_1:009
+(PDF 36, printed 22). The original crop follows the existing searchable
+equation. No text, formulas, or other figures changed.
+
+### Complete Plant II seed-storage box and clearer links
+
+Restored the missing alternating layers and base of the original seed-storage
+box diagram in 植物_2:081 (PDF 171, printed 156). The second figure and
+article text are unchanged. Clarified the reading links on typhoon observations
+and base-60 time notation without changing their endpoints. Corrected a NOAA
+source label to distinguish its update date from publication. Added a modern
+note on how oxidized cellulose contributes to paper yellowing (49 notes).
+
 ### Plant I resurrection-plant illustrations and two reading links
 
 Restored the root tip, leaves, and jar base in the two original illustrations
