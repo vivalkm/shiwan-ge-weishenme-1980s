@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-056-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:056",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "f6244d8ee2b809f6a33ea506f4a3883153a26dd98f646bbd44cb1f818469d9d6",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:58:40.330242+00:00",
+  "method": "Compared the live clipped seedling/root figure to its full native original on PDF 136. Prose, title, captions, article extents and other evidence remain unchanged from article-C6-B207-植物_1-056-1fb4ebc79b.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-seedling-root-electrical-polarity",
+      "before": "assets/restored/植物_1/056-seedling-root-electrical-polarity.png",
+      "after": "assets/restored/植物_1/056-seedling-root-electrical-polarity-d02ff2265aff.png",
+      "why": "Restore the complete circular enlargement, lower seedling-root tip and polarity marks; preserve the printed vessel label and remove adjacent prose. Native PDF 136 crop in points: [388, 552, 610, 881]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Full PDF page 136, printed 121, including the part of article 056 and its figures. Complete original seedling and labeled polarity enlargement now isolated from running text and folio."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Full PDF page 137, printed 122, including the part of article 056 and its figures."
+    }
+  ],
+  "images": []
+}

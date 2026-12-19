@@ -536,6 +536,24 @@
       "decision": "approved",
       "evidence": "verified-title",
       "contentSha256": "c70495b4523a734e2f924aa5adafc4b6384dd55bdfd1cd2f9dcbc0350d1ad42f"
+    },
+    {
+      "articleId": "物理_1:112",
+      "title": "为什么夜晚在小巷里走路时会发出回声？",
+      "printedPage": 210,
+      "contentSha256": "33772a352f9045577576dfa5d6fe8dddfd84a0e993b4e9e5ab974fcea200259b",
+      "conceptId": "sound-through-media",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "动物_2:107",
+      "title": "蝙蝠为什么能在夜间捕到食物？",
+      "printedPage": 174,
+      "contentSha256": "84219db24e9e8f5dcd3fbadda34aca4159dd2a36c96481bb3fb16e363c61500e",
+      "conceptId": "sound-through-media",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -740,6 +758,13 @@
       "targetId": "物理_2:130",
       "type": "same_topic_different_angle",
       "rationaleZh": "雪花和窗上的冰花都是冰晶。雪花常显出六角形；冰晶贴着玻璃生长时，又能长出像树枝和羽毛一样的花纹。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:112",
+      "targetId": "动物_2:107",
+      "type": "background_for",
+      "rationaleZh": "小巷里的墙把脚步声反射回来，让我们听见回声。蝙蝠也会听回声，不过声波是它自己发出的，反射回来后能帮它找到猎物。",
       "decision": "candidate"
     }
   ]

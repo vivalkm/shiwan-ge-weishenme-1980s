@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-107-6e3c11233d",
+  "kind": "article_transcription",
+  "article_id": "气象_1:107",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6e3c11233df582e8efc8d2a8221e8f351781ec75650c0dd8634bfec1238911c9",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:59:32.809161+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision. Compared both old display crops with the original winter and summer illustrations on PDF 219/printed 204 and PDF 220/printed 205. Paragraphs, titles, captions, sequence and bounds stay unchanged.",
+  "pdf_pages": [
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-winter-weather-front",
+      "before": "assets/restored/气象_1/107-winter-weather-front-full.png",
+      "after": "assets/restored/气象_1/107-winter-weather-front-ff7bb452e3e5.png",
+      "why": "Restores the complete winter ground profile, rain, settlement and water, as well as the original 北、南、（冬） marks. Removes duplicated body prose above the old illustration. The new rectangle excludes surrounding prose and folios."
+    },
+    {
+      "target": "fig-summer-weather-front",
+      "before": "assets/restored/气象_1/107-summer-weather-front-full.png",
+      "after": "assets/restored/气象_1/107-summer-weather-front-b92fc82be4b1.png",
+      "why": "Retains the complete summer front, original 冷空气、北、南 marks and restores （夏） beneath the baseline. The new rectangle excludes surrounding prose and folios."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Restores the complete winter ground profile, rain, settlement and water, as well as the original 北、南、（冬） marks. Removes duplicated body prose above the old illustration."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Retains the complete summer front, original 冷空气、北、南 marks and restores （夏） beneath the baseline."
+    }
+  ],
+  "images": []
+}

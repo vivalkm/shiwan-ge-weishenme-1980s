@@ -15,6 +15,25 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete seasonal weather fronts
+
+Restored the original winter baseline and orientation and season labels, and
+the original summer label, in Weather I :107 (PDF 219–220 / printed 204–205).
+The lettering retains its original faintness. Original prose and captions
+are unchanged.
+
+### Echoes and echolocation
+
+Added a curated reading link from the physics of an echo in an alley to
+bat echolocation. This brings the pilot to 30 links.
+
+### Complete original seedling root detail
+
+Restored the complete circular root enlargement, polarity marks, and vessel
+label in 植物_1:056 (PDF 136 / printed 121). The original book text is
+unchanged. Clarified the separate fingerprint note to distinguish spreading
+ridge-formation fronts from concentric rings.
+
 ### Full math constraints and a blended-textile note
 
 Restored the original full grouping brace, seven constraints, and shared
