@@ -758,6 +758,57 @@
         }
       ],
       "asOf": "2026-12-18"
+    },
+    {
+      "id": "jia-xian-triangle-print-erratum",
+      "articleId": "数学_1:031",
+      "articleTitle": "什么叫做贾宪三角形？",
+      "contentSha256": "1e3b46a2a0f60c95a157eddcc0a611520fb0fb41e9ab74d4f210974ae0ac8609",
+      "title": "勘误：三角形中间的数是 252",
+      "text": "原书第69页的插图中，最下方一行有数字的中间一项印成了 250。按贾宪三角形的规则，这个数等于正上方相邻两项之和：126＋126＝252。原书插图照录。",
+      "sources": [
+        {
+          "title": "OpenStax College Algebra 2e §9.6: Binomial Theorem",
+          "url": "https://openstax.org/books/college-algebra-2e/pages/9-6-binomial-theorem"
+        }
+      ],
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "mathematical-induction-print-errata",
+      "articleId": "数学_1:058",
+      "articleTitle": "怎样发现新的数学公式？",
+      "contentSha256": "99b094419dd96ae0a9b0c2da408b9d627ba43259b43b8bdc2ecf058c8170c3f7",
+      "title": "勘误：归纳法的两处排印错误",
+      "text": "原书第146页例1末行的（k＋1）³应为（k＋1）²，因为新添的一项仍然是平方项。第148页例2的“因此，当 n＝k＋2”应为“因此，当 n＝k＋1”，与页首代入的值一致。原文照录。",
+      "sources": [
+        {
+          "title": "Oscar Levin, Discrete Mathematics: An Open Introduction §4.5: Induction",
+          "url": "https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html"
+        }
+      ],
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "white-dwarf-core-crystallization",
+      "articleId": "天文_1:107",
+      "articleTitle": "白矮星是什么星？",
+      "contentSha256": "a03a090b8d342f1ea31bf1dbfab9852c5f44065c776983239d86d4af73831b04",
+      "title": "白矮星的内部会慢慢结晶",
+      "text": "原书介绍了白矮星个头小、密度大的特点。白矮星是许多恒星演化到最后留下的致密星核，并不单凭颜色辨认。2019年，科学家把盖亚卫星测得的距离、亮度和颜色放在一起分析，找到了白矮星内部结晶的证据。在冷却过程中，星核中的碳和氧可以排成晶体，结晶时放出的热量使白矮星降温慢一些。",
+      "sources": [
+        {
+          "title": "Core crystallization and pile-up in the cooling sequence of evolving white dwarfs",
+          "url": "https://doi.org/10.1038/s41586-018-0791-x",
+          "published": "2019-01-09"
+        },
+        {
+          "title": "ESA: Gaia reveals how Sun-like stars turn solid after their demise",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_reveals_how_Sun-like_stars_turn_solid_after_their_demise",
+          "published": "2019-01-09"
+        }
+      ],
+      "asOf": "2026-12-18"
     }
   ]
 }

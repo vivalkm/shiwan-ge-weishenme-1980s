@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Original math errata and Gaia white dwarfs
+
+Added three sourced notes: original printing errors in the Jia Xian triangle
+(数学_1:031) and mathematical induction examples (数学_1:058), plus Gaia
+evidence for white-dwarf crystallization (天文_1:107). Original text and figures
+are unchanged. This brings the modern-note registry to 40.
+
 ### Original wing illustration and arithmetic figure check
 
 Restored the complete bird head and feathered wing in 动物_2:106 (PDF 187,
