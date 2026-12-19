@@ -139,6 +139,14 @@
       "aliases": [
         "飞行原理"
       ]
+    },
+    {
+      "id": "sound-through-media",
+      "type": "topic",
+      "label": "声音与介质",
+      "aliases": [
+        "声音传播"
+      ]
     }
   ],
   "articleTags": [
@@ -501,6 +509,24 @@
       "decision": "approved",
       "evidence": "verified-title",
       "contentSha256": "6bf9f6adcc6e457664dfb7a104620698c300d5d204bdbb458138cad5f933d521"
+    },
+    {
+      "articleId": "医学_1:086",
+      "title": "游泳时在水里为什么听不见岸上人的声音？",
+      "printedPage": 139,
+      "contentSha256": "485eb4ed039c1d34401009936ec435d6e964365c547e28c004d86800908f98aa",
+      "conceptId": "sound-through-media",
+      "decision": "approved",
+      "evidence": "verified-title"
+    },
+    {
+      "articleId": "物理_1:111",
+      "title": "为什么声音在水中传播的速度，比空气中快？",
+      "printedPage": 208,
+      "contentSha256": "fde090cd53f5fcd2cafa3ce5579e762ed9cd0da95b582126530184611d581a00",
+      "conceptId": "sound-through-media",
+      "decision": "approved",
+      "evidence": "verified-title"
     }
   ],
   "edges": [
@@ -691,6 +717,13 @@
       "targetId": "物理_1:075",
       "type": "same_topic_different_angle",
       "rationaleZh": "动物篇从羽毛、体形等身体特点解释鸟为什么能飞；物理篇再比较鸟拍翅和飞机固定翼为什么都能飞。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "医学_1:086",
+      "targetId": "物理_1:111",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "声音在水里传得比在空气里快，但传得快不等于容易穿过水面。岸上的说话声遇到水面时会部分反射，传进水里的声音就弱了。",
       "decision": "candidate"
     }
   ]

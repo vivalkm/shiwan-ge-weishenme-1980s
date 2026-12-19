@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-058-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:058",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "fcc453a9734978754693087b518fa729d822b60c4b63911b17078bec9bbe6ecd",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:52:10.969278+00:00",
+  "method": "Compared the prior clipped olive branch image and the complete native original on PDF 128. Original prose, extents, and all non-art evidence remain unchanged from article-C8-DEC17-植物_2-058-e3960412e8.",
+  "pdf_pages": [
+    128,
+    129
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-olive-branch-and-fruit",
+      "before": "assets/restored/植物_2/058-olive-branch-and-fruit-full.png",
+      "after": "assets/restored/植物_2/058-olive-branch-and-fruit-2b556c4c3282.png",
+      "why": "Restore the complete lower branch, basal leaves and both cut-fruit drawings. Remove unrelated upper running text without altering the printed artwork or watermark. Native PDF 128 crop in points: [398, 644, 629, 926]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF 128 in the complete target article; corresponding text and artwork checked. Full original olive branch and both fruit drawings now isolated from running prose and folio."
+    },
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Original PDF 129 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

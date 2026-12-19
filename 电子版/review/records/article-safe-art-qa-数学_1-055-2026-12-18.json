@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-055-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:055",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "5767446ef7d09779ddcb72a5c1ec9be35bd7bff41d2c1d9d2815842c1666073c",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T05:51:33.355453+00:00",
+  "method": "Checked all three native source pages for the article opening, closing and solution labels. Retained all article text, equations and existing art, and added a tightly bounded view of the three original brace-delimited answer groups to preserve visual grouping. Prior full source review remains in the historical record.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hundred-chicken-original-solution-braces",
+      "before": "",
+      "after": "assets/restored/数学_1/055-hundred-chicken-original-solution-braces-63fe4d16ed5d.png",
+      "why": "The equation still supplies every character as searchable text, while the native crop preserves the three answer columns and their braces when the plain-text columns would otherwise wrap."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Printed 137: opening title, pricing problem, and both opening illustrations."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Printed 138: three original braced solution columns below the introductory sentence. Tight crop preserves all three columns without preceding or following prose and without the separate equation system."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed 139: final paragraph and 何绍庚 byline before the next separate heading."
+    }
+  ]
+}

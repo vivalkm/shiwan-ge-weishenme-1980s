@@ -15,6 +15,20 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete mathematical grouping marks and new science context
+
+Added the original three braced answer groups next to the unchanged searchable
+equation in 数学_1:055 (PDF 152 / printed 138). Added a CALIPSO satellite lidar
+note and a cross-volume link comparing sound speed with transmission across
+the water surface. Corrected the type of date shown for the Nobel lecture.
+Current totals: 51 modern notes and 28 curated links.
+
+### Complete olive-branch illustration
+
+Restored the basal leaves and both fruit drawings from the verified native
+illustration for 植物_2:058 (PDF 128 / printed 113). The original text
+and caption are unchanged.
+
 ### Complete Weather I thunderstorm and morning-fog figures
 
 Restored the east/west labels, ground line, and foreground in the moving
