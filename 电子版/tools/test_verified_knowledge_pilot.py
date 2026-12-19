@@ -34,14 +34,14 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(28))['concepts']),28)
+        self.assertEqual(len(validate(with_topics(31))['concepts']),31)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(29))
+            validate(with_topics(32))
 
     def test_article_tag_cap(self):
         p=copy.deepcopy(GOOD)
         approved=dict(APPROVED)
-        for i in range(3,66):
+        for i in range(3,73):
             aid=f'v:{i:03d}'
             approved[aid]=APPROVED['v:001']
             p['articleTags'].append(dict(A,articleId=aid))
@@ -50,23 +50,23 @@ class PilotTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'article tag count'):
             check()
         p['articleTags'].pop()
-        self.assertEqual(len(check()['articleTags']),64)
+        self.assertEqual(len(check()['articleTags']),71)
 
     def test_edge_cap_and_registry_byte_budget(self):
         p=copy.deepcopy(GOOD)
         approved=dict(APPROVED)
-        for i in range(3,11):
+        for i in range(3,12):
             aid=f'v:{i:03d}'
             approved[aid]=APPROVED['v:001']
             p['articleTags'].append(dict(A,articleId=aid))
         edges=[dict(E,sourceId=a,targetId=b) for a,b in itertools.combinations(approved,2)]
-        self.assertEqual(LIMIT,40 * 1024)
-        p['edges']=edges[:44]
+        self.assertEqual(LIMIT,42 * 1024)
+        p['edges']=edges[:46]
         raw=json.dumps(p).encode()
-        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),44)
+        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),46)
         with self.assertRaisesRegex(ValueError,'registry size'):
             validated_payload(raw.ljust(LIMIT+1),approved,lambda v:v==BASE)
-        p['edges']=edges[:45]
+        p['edges']=edges[:47]
         with self.assertRaisesRegex(ValueError,'edge count'):
             validated_payload(json.dumps(p).encode(),approved,lambda v:v==BASE)
 
@@ -77,6 +77,16 @@ class PilotTest(unittest.TestCase):
                 p=copy.deepcopy(GOOD)
                 p['articleTags'][0][field]=value
                 with self.assertRaises(ValueError):validate(p)
+
+    def test_stale_linked_endpoint_fingerprint(self):
+        raw=json.dumps(GOOD).encode()
+        for endpoint in (E['sourceId'],E['targetId']):
+            with self.subTest(endpoint=endpoint):
+                known=dict(APPROVED)
+                title,printed,_=known[endpoint]
+                known[endpoint]=(title,printed,'e'*64)
+                with self.assertRaisesRegex(ValueError,'reviewed fingerprint is stale'):
+                    validated_payload(raw,known,lambda revision:revision==BASE)
 
     def test_require_version_provenance_and_ancestor(self):
         for field,value in [('schemaVersion',True),('sourceRevision','b'*40),('sourceRevision','HEAD'),

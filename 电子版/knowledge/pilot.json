@@ -189,6 +189,24 @@
         "地层对比",
         "孢粉化石"
       ]
+    },
+    {
+      "id": "light-shadow-geometry",
+      "type": "topic",
+      "label": "本影与半影",
+      "aliases": []
+    },
+    {
+      "id": "dew-and-guttation",
+      "type": "topic",
+      "label": "露水与吐水",
+      "aliases": []
+    },
+    {
+      "id": "rising-air-and-soaring",
+      "type": "topic",
+      "label": "上升气流",
+      "aliases": []
     }
   ],
   "articleTags": [
@@ -719,6 +737,69 @@
       "contentSha256": "ee877319ddff02932c315c4c5a390bb2e57a6c49528e2f3f4d44d924a7a17e21",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "物理_2:061",
+      "conceptId": "light-shadow-geometry",
+      "title": "为什么电灯下面的影子很清楚，日光灯下的影子却不太清楚？",
+      "printedPage": 94,
+      "contentSha256": "b8a7e241eb894359b11013a558091f131931244ff156b0a012f428edba6109c4",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:057",
+      "conceptId": "light-shadow-geometry",
+      "title": "为什么会发生日食和月食？",
+      "printedPage": 118,
+      "contentSha256": "6cdf00e2574aa070d1c2e62ccea4e0f59adced3172c418c8deb0a51c227264bd",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:111",
+      "conceptId": "dew-and-guttation",
+      "title": "为什么有露水时一般是晴天？",
+      "printedPage": 212,
+      "contentSha256": "66939abdc52773959f16f22b02280610441c2c52a43e364a34d4e84bd1950280",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_2:019",
+      "conceptId": "dew-and-guttation",
+      "title": "为什么“吊露水”的水稻长得好？",
+      "printedPage": 39,
+      "contentSha256": "0cb032e3be32f66814a54e163b09f072e06fdd6b118861729a0e3a4d984f418c",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "地学_1:096",
+      "conceptId": "buoyancy",
+      "title": "冰川和冰山是怎样形成的？",
+      "printedPage": 221,
+      "contentSha256": "26909d8cfcbd19e2472c3295d28efe6ce8dd4d7478228c8ff696a1aa9ff65db4",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:099",
+      "conceptId": "rising-air-and-soaring",
+      "title": "山谷风是怎样形成的？",
+      "printedPage": 193,
+      "contentSha256": "06572f115d6a7f7a766855e68bbcbf098f3119211f2b4cd8426a05a6db74f94f",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "动物_2:044",
+      "conceptId": "rising-air-and-soaring",
+      "title": "老鹰有时不扇动翅膀，为什么仍能飞翔？",
+      "printedPage": 76,
+      "contentSha256": "028b8b62798d6361191f882f2dc864f5b35a9a3dbfefbe213476f9a0f75c964c",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -996,6 +1077,34 @@
       "targetId": "植物_1:114",
       "type": "background_for",
       "rationaleZh": "地史分期利用生物演变；化石花粉和孢子的组合，是辨认与对比地层的具体线索。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_2:061",
+      "targetId": "天文_1:057",
+      "type": "background_for",
+      "rationaleZh": "从灯下的本影和半影出发，就能看懂日食图中月球怎样全部或部分遮住太阳。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "气象_1:111",
+      "targetId": "植物_2:019",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "同是叶上的水珠，露水来自空气中的水汽凝结；水稻叶尖的“吊露水”则是水从叶尖水孔排出的吐水现象。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:029",
+      "targetId": "地学_1:096",
+      "type": "background_for",
+      "rationaleZh": "轮船和冰山都靠排开水获得浮力；这能解释为什么漂浮的冰山大部分仍在水下。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "气象_1:099",
+      "targetId": "动物_2:044",
+      "type": "background_for",
+      "rationaleZh": "日照使山坡附近的空气沿坡上升；老鹰能利用上升气流盘旋爬高，离开后再滑翔。",
       "decision": "candidate"
     }
   ]

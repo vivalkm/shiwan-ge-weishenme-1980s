@@ -14,7 +14,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Figures in the reader | 2,591 |
 | Sourced modern notes | 110 |
 | Original errata shown alongside the text | 7 |
-| Curated related-reading links | 42 |
+| Curated related-reading links | 46 |
 | Review-index entries without a standard article route | 277 |
 
 The baseline scan pass is complete with documented exceptions. The 277 entries
