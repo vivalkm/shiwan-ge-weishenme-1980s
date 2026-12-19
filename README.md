@@ -25,7 +25,9 @@ python3 -m http.server 8765
 
 `电子版/index.html` 也能直接以 `file://` 打开；它给数据脚本加时间戳版本号，避免浏览器缓存旧数据。
 
-## 唯一的工作方式：循环执行 `next`
+交互阅读器的公开现代补注由 `电子版/assets/public-modern-notes.js` 单独维护，不改原书正文或静态导出。从仓库根目录运行 `node --test 电子版/tools/test_public_reader.cjs` 可验证读者端功能，测试只使用合成数据。
+
+## 旧版 OCR 与静态导出流程：循环执行 `next`
 
 `python3 tools/swhy.py next [--tier low|strong] [--batch N]` 按册检查状态并只给出一条指令，看输出前缀：
 
