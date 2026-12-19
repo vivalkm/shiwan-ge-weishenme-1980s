@@ -2,6 +2,27 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 scan-backed original-errata checkpoint
+
+- Math I :026, :032, :037, :038, :071, :082, and :109: surfaced seven
+  previously approved notes about wording or notation printed in the book.
+  Each appears in the existing modern-note section labeled
+  `原书勘误 · 正文照录`, with its exact printed and PDF pages. The original
+  blocks, search text, and print output remain unchanged. Existing :031
+  and :058 modern notes are not duplicated. The restricted profile admits
+  only exact active scan-reviewed Math articles and exact approved notes.
+- Plant I :025, :065, and :077: moved the printed `sǎn`, `hú`, and
+  `qī` glosses to exact review evidence. The maple scan uses a level
+  tone `qī`; the older inline `qì` was an OCR error. The stock pinyin
+  generator is correct for all three. Reconciled the already committed
+  native-figure review of :078 in its shared batch, without changing its source.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable readings,
+2,589 displayed figures, 98 sourced modern notes, seven separate original
+errata, and 41 curated links. Continue with verified Plant I :027 and the
+remaining safe scan and illustration candidates; no owner decision pending.
+
+
 ## December 19 following source and cross-link checkpoint
 
 - Plant I :001 and :058: removed the standalone `wěi niān` and

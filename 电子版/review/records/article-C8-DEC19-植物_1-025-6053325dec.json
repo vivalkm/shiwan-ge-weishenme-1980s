@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-025-6053325dec",
+  "kind": "article_transcription",
+  "article_id": "植物_1:025",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "6053325dec2af85f56ef76191d1431f14a61d516c9c243988d1452addbc16f81",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:24:27.557918+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C8-DEC17-植物_1-025-04d190bb16. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    64,
+    65,
+    66
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "聚伞〔sǎn〕花序",
+      "after": "聚伞花序",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies jù sǎn huā xù in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 within the full target article; text, seam and relevant artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-025-04d190bb16."
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Original PDF 65 within the full target article; text, seam and relevant artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-025-04d190bb16."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Focused scan reread; p004: 聚伞〔sǎn〕花序 at printed page 51, first body line, native PyMuPDF page index 65, unrotated Rect(354, 101, 492, 143) at 4×; the caron over a is clear."
+    }
+  ],
+  "images": []
+}

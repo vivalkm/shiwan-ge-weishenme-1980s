@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-065-c81602d56d",
+  "kind": "article_transcription",
+  "article_id": "植物_1:065",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "c81602d56d71b4400b0fbe116752a0bb6408f13de53faab3b688ad948c8f7a42",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:21:59.209297+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C8-DEC17-植物_1-065-a92c2347cd. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    157,
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "槲〔hú〕寄生",
+      "after": "槲寄生",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies hú jì shēng in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Original PDF 157 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-065-a92c2347cd."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Focused scan reread; p004: 槲〔hú〕寄生 at printed page 143, in the first line of the paragraph on parasitic trees; PyMuPDF page index 157, unrotated Rect(330, 487, 585, 547) at 3× shows the acute accent."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Original PDF 159 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-065-a92c2347cd."
+    }
+  ],
+  "images": []
+}

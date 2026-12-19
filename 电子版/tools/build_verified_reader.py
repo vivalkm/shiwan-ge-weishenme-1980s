@@ -194,6 +194,10 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if modern_notes is True or (modern_notes is None and PREFIX+'knowledge/modern-notes.json' in g.objects):
             from verified_modern_notes import read_modern_notes
             notes,notes_report=read_modern_notes(g,d)
+        source_errata={}; source_errata_report=None
+        if modern_notes is not False and PREFIX+'knowledge/source-errata.json' in g.objects:
+            from verified_source_errata import read_source_errata
+            source_errata,source_errata_report=read_source_errata(g,d,notes)
         from verified_context_notes import read_context_notes
         context_notes,context_report=read_context_notes(g,d)
         excerpts={}; excerpt_report=None
@@ -370,6 +374,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                 rowout['editorialModernNote']['warningPy']=warning_py
                 rowout['blocks']=[dict(b,notice=correction['warning'],noticePy=warning_py)
                                   if b['id'] in affected else b for b in blocks]
+            if aid in source_errata:
+                rowout['sourceErrata']=source_errata[aid]
             by_id[aid]=rowout
             vdata[vid]['articles'].append(rowout)
             search.append([stem,p,rowout['title'],''.join(b['text'] for b in searchable),n,aid,historical])
@@ -406,6 +412,10 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             h.update(bytes.fromhex(excerpt_report['registry_sha256']))
         if context_report is not None:
             h.update(bytes.fromhex(context_report['registry_sha256']))
+        if source_errata_report is not None:
+            h.update(b'source-errata-v1')
+            h.update(bytes.fromhex(source_errata_report['registry_sha256']))
+            h.update(Path(__file__).with_name('verified_source_errata.py').read_bytes())
         h.update(pinyin_version.encode('ascii'))
         manifest={'stamp':h.hexdigest()[:16],'sourceFingerprint':h.hexdigest(),'sourceMode':APPDATA,
                   'volumes':volumes_meta,'built':list(c['name'] for c in catalog.values()),'builtIds':list(catalog),
@@ -450,6 +460,9 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if notes is not None:
             report['modern_notes']=notes_report
             report['guards'][1]='no legacy annotations; modern notes use a separate file'
+        if source_errata_report is not None:
+            report['source_errata']=source_errata_report
+            report['guards'][1]='legacy annotations excluded; approved modern notes and pinned original errata are separate'
         if context_report is not None:
             report['contextual_safety_notes']=context_report
         if excerpt_report is not None:

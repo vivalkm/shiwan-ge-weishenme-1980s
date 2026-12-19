@@ -695,6 +695,50 @@ test('modern notes follow exact approved IDs only, unavailable/unknown fallback 
  await a.hash(H(P,id('物理_1:121')));assert.equal(a.modern.section.hidden,false);
  assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
 });
+test('verified source errata stay in one always-on note section without leaking to original, search or print',async()=>{
+ const f=modernFixture({modernVersion:undefined});
+ const row={title:'排印勘误',text:'Source-only errata <b>fixture</b>',printedPage:53,pdfPage:67};
+ const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
+ x.sourceErrata=[row,{...row},{...row,printedPage:0},{...row,pdfPage:'67'}];
+ const a=await setup(H(C,id(x.sourceId)+'&notes=0'),[],f);
+ assert.equal(a.modern.section.hidden,false);
+ assert.equal((a.modern.section.innerHTML.match(/<h2 /g)||[]).length,1);
+ assert.equal((a.modern.section.innerHTML.match(/排印勘误/g)||[]).length,1);
+ assert.match(a.modern.section.innerHTML,/原书勘误 · 正文照录 · 原书第 53 页（PDF 第 67 页）/);
+ assert.match(a.modern.section.innerHTML,/Source-only errata &lt;b&gt;fixture&lt;\/b&gt;/);
+ assert.doesNotMatch(a.modern.section.innerHTML,/<a /);
+ assert.equal(a.notes,'');
+ const original=a.original;
+ const notes=a.modern.section.innerHTML;
+ await a.button('btn-notes');await a.button('btn-notes');
+ assert.equal(a.original,original);
+ assert.equal(a.modern.section.innerHTML,notes);
+ assert.doesNotMatch(a.original,/排印勘误|Source-only errata/);
+ assert.doesNotMatch(await a.locateResult('Source-only errata'),/化学_1:136|errata &lt;b/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/Synthetic harmless fixture/);
+ assert.doesNotMatch(a.printHtml,/排印勘误|Source-only errata/);
+ for(const query of [id('化学_1:001'),id('化学_1:099'),id('化学_1:999')+'&n=2','p=777']){
+  await a.hash(H(C,query));assert.equal(a.modern.section.hidden,true,query);
+  assert.doesNotMatch(a.modern.section.innerHTML,/排印勘误|Source-only errata/);
+ }
+});
+test('archive and annotated excerpt routes do not receive verified source errata',async()=>{
+ const erratum={title:'不应显示的原书勘误',text:'hidden correction',printedPage:53,pdfPage:67};
+ const archive=modernFixture({verified:false,modernVersion:undefined});
+ const archiveArticle=archive.data[C].articles[1];
+ archiveArticle.sourceErrata=[erratum];
+ const legacy=await setup(H(C,id(archiveArticle.sourceId)),[],archive);
+ assert.equal(legacy.modern.section.hidden,true);
+ const f=modernFixture({modernVersion:undefined});
+ const x=f.data[C].articles[1];
+ x.sourceErrata=[erratum];
+ x.verification.status='editorial_excerpt';
+ x.editorialModernNote={placement:'progress',text:'Normal excerpt note',sources:[]};
+ const excerpt=await setup(H(C,id(x.sourceId)),[],f);
+ assert.match(excerpt.modern.section.innerHTML,/Normal excerpt note/);
+ assert.doesNotMatch(excerpt.modern.section.innerHTML,/原书勘误|hidden correction/);
+});
 test('modern notes are not searchable or coupled to bookmark or topic controls',async()=>{
  const f=modernFixture();f.pilotVersion=1;
  const a=await setup(H(C,id('化学_1:136')),[],f);

@@ -446,6 +446,22 @@
     });
     return modernNotesLoading;
   }
+  function sourceErratumCards(verified) {
+    if (!verified || verified.verification.status !== 'verified' || !Array.isArray(verified.sourceErrata)) return [];
+    var seen = new Set(), cards = [];
+    verified.sourceErrata.forEach(function (row) {
+      if (!row || typeof row.title !== 'string' || !row.title.trim() ||
+          typeof row.text !== 'string' || !row.text.trim() ||
+          !Number.isSafeInteger(row.printedPage) || row.printedPage < 1 ||
+          !Number.isSafeInteger(row.pdfPage) || row.pdfPage < 1) return;
+      var key = JSON.stringify([row.title.trim(), row.text.trim(), row.printedPage, row.pdfPage]);
+      if (seen.has(key)) return;
+      seen.add(key);
+      cards.push({title:row.title, text:row.text, meta:'原书勘误 · 正文照录 · 原书第 ' +
+        row.printedPage + ' 页（PDF 第 ' + row.pdfPage + ' 页）'});
+    });
+    return cards;
+  }
   function renderModernNotes() {
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
@@ -455,6 +471,7 @@
       (data && !bookmarkPendingNav && !routeMessage && !scanNotice ? currentArticle(data) : null);
     var cards = a ? legacyModernNotes(a, state.v) : [];
     if (a && a.editorialModernNote) cards.unshift(editorialModernNote(a.editorialModernNote));
+    cards.push.apply(cards, sourceErratumCards(verified));
     var sourced = modernNotesData && verified ?
       window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, verified) : [];
     sourced.forEach(function (note) {
