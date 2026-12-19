@@ -15,6 +15,12 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Modern notes: touch and flowering in plants
+
+Added two primary-research notes: touch signaling in mimosa (植物_1:067)
+and the sunflower florets’ daily clock and pollinator visits (植物_2:063).
+The originals are unchanged. The reader now has 30 sourced modern notes.
+
 ### Modern notes: floating point and three-dimensional precipitation
 
 Added sourced notes on IEEE 754 floating point (数学_1:117) and GPM radar
