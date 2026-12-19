@@ -50,11 +50,17 @@
     ['植物_1:118', ['银装素裹','guǒ','［','］']]
   ]);
   // A different generated base is not proof of an OCR error or of the
-  // immediately preceding glyph's intended reading. These two audited
-  // ambiguities remain literal and use the ordinary generated reading.
+  // immediately preceding glyph's intended reading. These audited
+  // ambiguities stay literal instead of being interpreted as ruby.
   const AMBIGUOUS = new Map([
     ['动物_1:006', ['蛇','zhà']],
     ['化学_2:074', ['柏','jiù']]
+  ]);
+  // Suppress only the conflicting generated slot at each confirmed phrase.
+  // The source's inline gloss and punctuation are always kept.
+  const LITERAL_WITHOUT_CONFLICT = new Map([
+    ['数学_1:056', ['“盈朒（róu）”', 2, 'nǜ']], // PDF 154, printed 140
+    ['动物_1:006', ['葡蛇〔zhà〕”', 1, 'shé']] // PDF 30, printed 16
   ]);
   const BASIC_HAN = /^[\u4e00-\u9fff]$/;
   const HAN = /^(?:\p{Unified_Ideograph}|〇)$/u;
@@ -138,12 +144,10 @@
   // Null means the caller should use its unchanged ordinary rendering path.
   function render(text, py, show, articleId) {
     if (typeof text !== 'string') return null;
-    // Math I :056, p003 (PDF 154 / printed 140): preserve the scanned
-    // gloss as inline evidence, without a conflicting generated ruby above it.
-    const literal = '“盈朒（róu）”';
-    const at = articleId === '数学_1:056' ? text.indexOf(literal) : -1;
-    const suppressedAt = at >= 0 && at === text.lastIndexOf(literal) ?
-      Array.from(text.slice(0, at)).length + 2 : -1;
+    const literal = LITERAL_WITHOUT_CONFLICT.get(articleId);
+    const at = literal ? text.indexOf(literal[0]) : -1;
+    const suppressedAt = at >= 0 && at === text.lastIndexOf(literal[0]) ?
+      Array.from(text.slice(0, at)).length + literal[1] : -1;
     if (suppressedAt < 0 &&
         !text.includes('〔') && !text.includes(DELIMITED.get(articleId)?.[2] || '〔')) return null;
     const points = Array.from(text);
@@ -158,7 +162,7 @@
       const ch = points[i], basic = BASIC_HAN.test(ch);
       const index = basic ? slot++ : -1;
       const reading = readings.get(i);
-      const suppress = i === suppressedAt && generated?.[index] === 'nǜ';
+      const suppress = i === suppressedAt && generated?.[index] === literal[2];
       if (show && !suppress && (reading != null || (generated && index >= 0))) {
         const rt = reading == null ? (generated[index] || '') : reading;
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';

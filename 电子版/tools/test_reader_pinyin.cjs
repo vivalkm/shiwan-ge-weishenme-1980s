@@ -88,3 +88,11 @@ test('Math I :056 retains the printed gloss and suppresses only its conflicting 
   assert.equal(R.render('盈朒（róu）','yíng nǜ',true,id),null);
   assert.equal(R.render('“盈朒（nǜ）”','yíng nǜ',true,id),null);
 });
+
+test('Animal I :006 suppresses only the quoted proverb slot and preserves ordinary gloss handling',()=>{
+  const text='“葡蛇〔zhà〕”、鳖〔biē〕，蛇',py='pú shé bié shé',id='动物_1:006';
+  assert.equal(R.render(text,py,true,id),
+    '“'+rt('葡','pú')+'蛇〔zhà〕”、'+rt('鳖','biē')+'，'+rt('蛇','shé'));
+  assert.equal(R.render(text,py,false,id),'“葡蛇〔zhà〕”、鳖，蛇');
+  assert.equal(R.render('葡蛇〔zhà〕','pú shé',true,id),null);
+});
