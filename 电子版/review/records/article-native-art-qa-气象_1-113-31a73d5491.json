@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-113-31a73d5491",
+  "kind": "article_transcription",
+  "article_id": "气象_1:113",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "31a73d5491728cb7c67c7937c218fc8ac00ff172689a39d519035273284e0bd2",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:02:56.175827+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision; compared the old display crop with the entire source illustration on PDF 231, printed 216. Paragraphs, captions and article boundaries remain unchanged.",
+  "pdf_pages": [
+    230,
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-weather-station-instrument-layout",
+      "before": "assets/restored/气象_1/113-weather-station-instrument-layout-full.png",
+      "after": "assets/restored/气象_1/113-weather-station-instrument-layout-02e167b3021f.png",
+      "why": "Restores both original orientation labels 南 and 北 and the baseline of the foreground fence. No surrounding prose or folio is included."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Printed 215 original heading and opening."
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed 216: complete original diagram, preserving both orientation labels under the baseline: 南 on the left, 北 on the right."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed 217 continuation and 李叔廷 closing credit."
+    }
+  ],
+  "images": []
+}

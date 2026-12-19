@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-医学_2-042-f202bf6ac5",
+  "kind": "article_transcription",
+  "article_id": "医学_2:042",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f202bf6ac54c579bcaeff28a2a0e86395da76778c252ebf32357164f7c773a3e",
+  "result": "verified",
+  "reviewer": "Independent native anatomy artwork quality check",
+  "reviewed_at": "2026-12-19T05:03:32.432277+00:00",
+  "method": "Rechecked the complete original two-panel periodontal anatomy drawing on native PDF 81 (printed 67), directly beside the opening of the article. The earlier crop included adjacent prose and omitted some lower-panel supporting bone and its closing horizontal baseline. All wording, other content, page boundaries, and checks from the prior verified article remain unchanged.",
+  "pdf_pages": [
+    81,
+    82
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-periodontal-support-comparison",
+      "before": "assets/restored/医学_2/042-periodontal-support-comparison.png",
+      "after": "assets/restored/医学_2/042-periodontal-support-comparison-complete-ab599ed7a0e4.png",
+      "why": "Original PDF 81, printed 67: exact 260 DPI crop x=1697, y=2512, width=613, height=742, with both original panels complete. Source watermark is preserved; no neighboring prose or folio is included."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Printed 67: first page and complete pair of anatomy illustrations; both panels and original base lines visibly present."
+    },
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Original PDF page 82, printed 68; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}

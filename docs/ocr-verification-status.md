@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Restored counting-rod, weather-station, and dental figures
+
+Restored both original counting-rod grids in 数学_1:057 (printed 143),
+keeping the existing accessible table. Restored both direction labels and
+the fence in 气象_1:113 (printed 216) and the full periodontal comparison
+in 医学_2:042 (printed 67). No source prose or folio mapping changed.
+
 ### Astronomy notes and original illustration checks
 
 Added two separate sourced notes: Chang’e 6 lunar farside samples (天文_1:040)

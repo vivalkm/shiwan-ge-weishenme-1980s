@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-057-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:057",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "ccbf608942444c5031dba30b4871ef736dbd30f8d50875a4c7700413b548458e",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T05:03:57.546201+00:00",
+  "method": "Compared the complete bounded article against original PDF pages, including the heading, signature, equations, two facing grids, and page continuations. Restored the full original side-by-side figure, absent from the editable source. Existing text, equations and accessible numeric table remain unchanged.",
+  "pdf_pages": [
+    156,
+    157,
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-counting-rod-grids",
+      "before": "",
+      "after": "assets/restored/数学_1/057-original-counting-rod-grids-fd16943581ea.png",
+      "why": "Restore the missing original counting-rod grid and its Arabic-numeral counterpart, with row/column labels and the original figure caption."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed 142: independent heading, rice-bundle problem, displayed equations and mixed-number solution."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed 143: two complete original four-row grids, with rod and Arabic numerals, row and column labels, plus printed caption. No surrounding running prose in restoration."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Printed 144: confirms both exact paragraph continuations and no further figure."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Printed 145: final paragraph and 何绍庚 byline before the next separate heading."
+    }
+  ]
+}
