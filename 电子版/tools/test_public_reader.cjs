@@ -11,8 +11,8 @@ const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
 async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
-  legacyNotes, titleCorrections, textCorrections, articleOverrides, toc, volumes = [] } = {}) {
-  const elements = new Map(), timers = new Map(), indexLoads = [];
+  legacyNotes, titleCorrections, textCorrections, searchGuards, articleOverrides, toc, volumes = [] } = {}) {
+  const elements = new Map(), timers = new Map(), indexLoads = [], volumeLoads = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
     const events = new Map();
@@ -35,6 +35,10 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
       insertAdjacentHTML(_position, html) { this.innerHTML += html; },
       querySelector() { return null; },
       querySelectorAll(selector) {
+        if (selector === '.global-item') {
+          this.globalHits = Array.from(this.innerHTML.matchAll(/class="global-item"/g), () => ({}));
+          return this.globalHits;
+        }
         if (selector !== '[data-reader-volume]') return [];
         this.volumeLinks = Array.from(this.innerHTML.matchAll(/data-reader-volume="([^"]+)"/g), match =>
           ({dataset: {readerVolume: match[1]}}));
@@ -78,6 +82,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   if (publicNotes !== undefined) window.SWHY_PUBLIC_MODERN_NOTES = publicNotes;
   if (titleCorrections !== undefined) window.SWHY_PUBLIC_TITLE_CORRECTIONS = titleCorrections;
   if (textCorrections !== undefined) window.SWHY_PUBLIC_TEXT_CORRECTIONS = textCorrections;
+  if (searchGuards !== undefined) window.SWHY_PUBLIC_SEARCH_GUARDS = searchGuards;
   const document = {
     getElementById: get, querySelectorAll() { return []; },
     createElement(tag) { return element(tag.toUpperCase()); },
@@ -87,6 +92,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
         // Explicitly handle only the reader's existing paths; never fetch them.
         if (script.src === 'data/search.js') indexLoads.push(script);
         else if (/^data\/vols\/.+\.js$/.test(script.src) || /^data\/manifest\.js\?v=/.test(script.src)) {
+          if (script.src.startsWith('data/vols/')) volumeLoads.push(script.src);
           script.onload();
         } else {
           throw new Error('Unexpected script: ' + script.src);
@@ -105,7 +111,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   const input = get('search');
   assert.equal(typeof input.oninput, 'function', 'reader initialized');
   return {
-    input, indexLoads, get, timers, article: a,
+    input, indexLoads, volumeLoads, get, timers, article: a,
     hash() { return route; },
     async runTimers() {
       for (const [id, fn] of Array.from(timers)) {
@@ -113,13 +119,13 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
       }
       await flush();
     },
-    async resolveSearch() {
-      assert.equal(indexLoads.length, 1);
-      window.SWHY_SEARCH = [
+    async resolveSearch(rows, attempt = 0) {
+      assert.equal(indexLoads.length, attempt + 1);
+      window.SWHY_SEARCH = rows ?? [
         ['synthetic', 1, '甲样本', '恰当的甲'],
         ['synthetic', 2, '乙样本', '恰当的乙']
       ];
-      indexLoads[0].onload();
+      indexLoads[attempt].onload();
       await flush();
     },
     results() { return get('toc-list').innerHTML; },
@@ -370,9 +376,12 @@ test('title corrections require matching article and TOC identity and one exact 
 const rawGloss = '“四月八，一哺雨，一葡蛇〔zha］”';
 const printedGloss = '“四月八，一哺雨，一葡蛇〔zhà〕”';
 function glossFixture(paras = ['前' + rawGloss + '后蛇']) {
+  const volumeId = '《十万个为什么》动物_1', title = '为什么海蜇会螫人？';
   return {
-    volumeId: '《十万个为什么》动物_1',
-    articleOverrides: { n: 6, title: '为什么海蜇会螫人？', page: 15, paras }
+    volumeId,
+    articleOverrides: { n: 6, title, page: 15, paras },
+    textCorrections: [{volume: volumeId, number: 6, rawTitle: title, page: 15, paragraph: 0,
+      original: rawGloss, corrected: printedGloss, pinyinMap: [0,1,2,3,4,5,6,7,null]}]
   };
 }
 const glossPinyin = 'qián sì yuè bā yī bǔ yǔ yī pú shé hòu shé';
@@ -591,4 +600,126 @@ test('the native volume directory opens another volume in place, with scan-only 
   await f.runTimers();
   assert.equal(directory.hidden, true);
   assert.match(f.results(), /全库检索/);
+});
+
+function guardedSearchFixture(overrides = {}) {
+  const raw = '序😀拾起旧词然后第二旧词 < &';
+  const article = {n: 1, page: 6, title: '原题甲', paras: [raw.slice(0, raw.indexOf('第二')), raw.slice(raw.indexOf('第二'))], core: []};
+  const other = {n: 2, page: 6, title: '同页第二篇', paras: ['乙本文字'], core: []};
+  const identity = {volume: 'second', page: 6, number: 1, rawTitle: article.title};
+  const guard = {...identity, body: [{paragraph: 0, offset: raw.indexOf('拾起旧词')}, {paragraph: 1, offset: raw.indexOf('第二旧词')}], length: raw.length};
+  const data = {meta: {id:'second'}, articles:[article, other], toc:[[1, article.title, 6],[2, other.title, 6]]};
+  const options = {
+    searchGuards: [guard],
+    titleCorrections: [{...identity, title:'正题甲'}],
+    textCorrections: [
+      {...identity, paragraph: 0, original:'拾起旧词', corrected:'抬起新词及增补'},
+      {...identity, paragraph: 1, original:'第二旧词', corrected:'第二新词'}
+    ],
+    volumes: [{id: 'second', name: '第二卷', data}],
+    ...overrides
+  };
+  const index = [[identity.volume, identity.page, article.title, raw]];
+  return {options, guard, raw, index, article, data};
+}
+
+test('a guarded cross-volume result uses corrected title and snippets, and opens the exact same-page article', async () => {
+  const s = guardedSearchFixture();
+  const f = await fixture(undefined, s.options);
+  type(f, '第二新词');
+  await f.runTimers();
+  assert.deepEqual(f.volumeLoads, ['data/vols/synthetic.js']);
+  await f.resolveSearch(s.index);
+  assert.match(f.results(), /正题甲/);
+  assert.match(f.results(), /抬起新词及增补然后<em>第二新词<\/em> &lt; &amp;/);
+  assert.equal(s.index[0][2], '原题甲');
+  assert.equal(s.index[0][3], s.raw);
+  assert.equal(s.article.paras.join(''), s.raw);
+  assert.deepEqual(f.volumeLoads, ['data/vols/synthetic.js']);
+
+  for (const word of ['正题甲', '原题甲', '抬起新词']) {
+    type(f, word);
+    await f.runTimers();
+    assert.match(f.results(), /class="global-item"[^>]*>正题甲/);
+  }
+  assert.equal(f.indexLoads.length, 1);
+  f.get('toc-list').globalHits[0].onclick();
+  await flush();
+  assert.deepEqual(f.volumeLoads, ['data/vols/synthetic.js','data/vols/second.js']);
+  assert.match(f.hash(), /^#v=second&n=1&/);
+  assert.equal(f.get('article-title').textContent, '正题甲');
+});
+
+test('mismatched guard identity, lengths and offsets, duplicates, and overlapping edits leave the raw index intact', async () => {
+  const base = guardedSearchFixture();
+  const original = base.options.textCorrections;
+  const overlap = {...base.guard, body: [base.guard.body[0],
+    {paragraph:1, offset:base.raw.indexOf('旧词然后')}]};
+  for (const [s, index] of [
+    [guardedSearchFixture({searchGuards: [{...base.guard, page: 7}]}), base.index],
+    [guardedSearchFixture({searchGuards: [{...base.guard, length: base.raw.length + 1}]}), base.index],
+    [guardedSearchFixture({searchGuards: [{...base.guard, body: [{...base.guard.body[0], offset: 2}, base.guard.body[1]]}]}), base.index],
+    [guardedSearchFixture({searchGuards: [base.guard, base.guard]}), base.index],
+    [base, [...base.index, ...base.index]],
+    [guardedSearchFixture({searchGuards: [overlap], textCorrections: [
+      original[0], {...original[1], original:'旧词然后', corrected:'旧词并'}
+    ]}), base.index],
+    [guardedSearchFixture({textCorrections: [original[0], original[0]]}), base.index]
+  ]) {
+    const f = await fixture(undefined, s.options);
+    type(f, '拾起旧词');
+    await f.runTimers();
+    await f.resolveSearch(index);
+    assert.match(f.results(), /原题甲/);
+    assert.match(f.results(), /<em>拾起旧词<\/em>/);
+    assert.doesNotMatch(f.results(), /正题甲|抬起新词|第二新词/);
+  }
+});
+
+test('guarded search rechecks the legacy tuple and article slot after loading before using its ordinal', async () => {
+  for (const fault of ['toc','ordinal']) {
+    const s = guardedSearchFixture();
+    if (fault === 'toc') s.data.toc[0][2] = 5;
+    else s.data.articles.reverse();
+    const f = await fixture(undefined, s.options);
+    type(f, '正题甲');
+    await f.runTimers();
+    await f.resolveSearch(s.index);
+    assert.match(f.results(), /正题甲/);
+    s.data.pageMap = [];
+    s.data.pageMap[6] = 1; // legacy navigation would choose slot 2
+    f.get('toc-list').globalHits[0].onclick();
+    await flush();
+    assert.match(f.hash(), /^#v=second&n=2&/);
+  }
+});
+
+test('a lazy corrected-index projection does not publish an invalidated query', async () => {
+  const s = guardedSearchFixture();
+  const f = await fixture(undefined, s.options);
+  type(f, '正题甲');
+  await f.runTimers();
+  type(f, '无关');
+  await f.resolveSearch(s.index);
+  assert.doesNotMatch(f.results(), /正题甲|class="global-item"/);
+  await f.runTimers();
+  assert.doesNotMatch(f.results(), /正题甲|class="global-item"/);
+  type(f, '第二新词');
+  await f.runTimers();
+  assert.match(f.results(), /正题甲/);
+  assert.equal(f.indexLoads.length, 1);
+});
+
+test('a failed search script can be retried by the next query', async () => {
+  const s = guardedSearchFixture();
+  const f = await fixture(undefined, s.options);
+  type(f, '未找到');
+  await f.runTimers();
+  f.indexLoads[0].onerror();
+  await flush();
+  type(f, '正题甲');
+  await f.runTimers();
+  assert.equal(f.indexLoads.length, 2);
+  await f.resolveSearch(s.index, 1);
+  assert.match(f.results(), /正题甲/);
 });

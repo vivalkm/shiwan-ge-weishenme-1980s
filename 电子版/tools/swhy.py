@@ -24,7 +24,8 @@ PY = sys.executable
 READER_BOOTSTRAP = (
     'data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js',
     'assets/public-modern-notes.js', 'assets/public-title-corrections.js',
-    'assets/public-text-corrections.js', 'assets/app.js', 'assets/app.css',
+    'assets/public-text-corrections.js', 'assets/public-search-guards.js',
+    'assets/app.js', 'assets/app.css',
 )
 
 

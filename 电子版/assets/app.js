@@ -86,14 +86,14 @@
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
-  function rich(text, py, omitSheAt, omitBlankRuby) {
+  function rich(text, py, omitBlankRuby) {
     if (!py) return esc(text);
     var syl = py ? py.split(' ') : [], i = 0, out = '';
     for (var k = 0; k < text.length; k++) {
       var ch = text[k];
       if (/[\u4e00-\u9fff]/.test(ch)) {
         var rt = syl[i++] || '';
-        if ((k === omitSheAt && rt === 'shé') || (omitBlankRuby && !rt)) { out += esc(ch); continue; }
+        if (omitBlankRuby && !rt) { out += esc(ch); continue; }
         // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
       } else out += esc(ch);
@@ -252,19 +252,6 @@
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
-  function publicPrintedGloss(data, volume, a, text, paragraphIndex) {
-    if (paragraphIndex !== 0 || volume !== '《十万个为什么》动物_1' ||
-        a.n !== 6 || a.page !== 15 || a.title !== '为什么海蜇会螫人？' ||
-        !matchingPublicEntry(data, volume, a.n, a.title, a.page)) return null;
-    var original = '“四月八，一哺雨，一葡蛇〔zha］”';
-    var start = text.indexOf(original);
-    if (start < 0 || text.indexOf(original, start + original.length) >= 0) return null;
-    var corrected = '“四月八，一哺雨，一葡蛇〔zhà〕”';
-    return {
-      text: text.slice(0, start) + corrected + text.slice(start + original.length),
-      omitSheAt: start + original.indexOf('蛇')
-    };
-  }
   function publicTextCorrectionHtml(data, volume, a, text, paragraphIndex, py) {
     var row = publicCorrection(data, volume, a.n, a.title, a.page, window.SWHY_PUBLIC_TEXT_CORRECTIONS, paragraphIndex);
     if (!row) return null;
@@ -290,7 +277,7 @@
       });
     return rich(before, slots.slice(0, left).join(' ')) +
       (mapped && mapped.every(function (slot) { return slot === null || Boolean(slot); }) ?
-        rich(corrected, mapped.join(' '), -1, true) : esc(corrected)) +
+        rich(corrected, mapped.join(' '), true) : esc(corrected)) +
       rich(after, slots.slice(right).join(' '));
   }
   function bodyParagraphsHtml(data, volume, a, pyOn) {
@@ -299,8 +286,7 @@
       var py = pyOn && a.py && typeof a.py[i] === 'string' ? a.py[i] : null;
       var corrected = publicTextCorrectionHtml(data, volume, a, txt, i, py);
       if (corrected !== null) return '<p>' + corrected + '</p>';
-      var gloss = publicPrintedGloss(data, volume, a, txt, i);
-      return '<p>' + rich(gloss ? gloss.text : txt, py, gloss ? gloss.omitSheAt : -1) + '</p>';
+      return '<p>' + rich(txt, py) + '</p>';
     }).join('');
   }
   function contentHtml(data, volume, a, pyOn) {
@@ -442,23 +428,89 @@
     progressOpen = false;
     writeHash(); render(); $('main').scrollTop = 0;
   }
-  function switchVol(v, p, nOverride) {
+  function switchVol(v, p, nOverride, approvedHit) {
     if (M.builtIds.indexOf(v) < 0) { openPdf(v, p); return; }
     state.v = v; writeHash();
     getVol(v).then(function (d) {
-      state.n = nOverride === 0 ? d.articles.length :
-                (nOverride != null ? nOverride : articleAtPage(d, +p || 1));
+      if (state.v !== v) return;
+      var exact = approvedHit && Number.isInteger(approvedHit.number) &&
+        d.articles[approvedHit.number - 1] && d.articles[approvedHit.number - 1].n === approvedHit.number &&
+        matchingPublicEntry(d, v, approvedHit.number, approvedHit.rawTitle, p);
+      state.n = exact ? approvedHit.number : (nOverride === 0 ? d.articles.length :
+                (nOverride != null ? nOverride : articleAtPage(d, +p || 1)));
       progressOpen = false;
       writeHash(); render(); $('main').scrollTop = 0;
     }).catch(function (e) { toast(e.message); });
   }
 
   /* ---------- 全库检索 ---------- */
+  function searchKey(volume, page, rawTitle) {
+    return JSON.stringify([volume, page, rawTitle]);
+  }
+  function projectSearch(rows, guards, titleRows, textRows) {
+    if (!Array.isArray(rows)) return [];
+    var approved = new Map(), counts = new Map();
+    (Array.isArray(guards) ? guards : []).forEach(function (g) {
+      if (!g || typeof g.volume !== 'string' || !Number.isInteger(g.page) || typeof g.rawTitle !== 'string') return;
+      var key = searchKey(g.volume, g.page, g.rawTitle);
+      approved.set(key, approved.has(key) ? null : g);
+    });
+    var records = rows.filter(function (row) {
+      return Array.isArray(row) && typeof row[0] === 'string' &&
+        Number.isInteger(row[1]) && typeof row[2] === 'string';
+    });
+    records.forEach(function (row) {
+      var key = searchKey(row[0], row[1], row[2]);
+      if (approved.has(key)) counts.set(key, (counts.get(key) || 0) + 1);
+    });
+    return records.map(function (row) {
+      var item = {volume: row[0], page: row[1], rawTitle: row[2], title: row[2],
+        body: typeof row[3] === 'string' ? row[3] : '', number: null};
+      var key = searchKey(item.volume, item.page, item.rawTitle), guard = approved.get(key);
+      if (!guard || counts.get(key) !== 1 || !Number.isInteger(guard.number) || guard.number < 1 ||
+          !Number.isInteger(guard.length) || guard.length !== item.body.length || !Array.isArray(guard.body)) return item;
+
+      function sameArticle(entry) {
+        return entry && entry.volume === item.volume && entry.page === item.page &&
+          entry.rawTitle === item.rawTitle && entry.number === guard.number;
+      }
+      var titles = Array.isArray(titleRows) ? titleRows.filter(sameArticle) : [];
+      var texts = Array.isArray(textRows) ? textRows.filter(sameArticle) : [];
+      if (titles.length > 1 || texts.length !== guard.body.length || (!titles.length && !texts.length) ||
+          (titles.length && (typeof titles[0].title !== 'string' || !titles[0].title.trim()))) return item;
+      var ranges = [], paragraphs = new Set();
+      for (var i = 0; i < guard.body.length; i++) {
+        var anchor = guard.body[i];
+        if (!anchor || !Number.isInteger(anchor.paragraph) || anchor.paragraph < 0 ||
+            !Number.isInteger(anchor.offset) || anchor.offset < 0 || paragraphs.has(anchor.paragraph)) return item;
+        paragraphs.add(anchor.paragraph);
+        var edits = texts.filter(function (entry) { return entry.paragraph === anchor.paragraph; });
+        if (edits.length !== 1) return item;
+        var edit = edits[0], start = anchor.offset;
+        if (typeof edit.original !== 'string' || !edit.original || typeof edit.corrected !== 'string' || !edit.corrected ||
+            item.body.indexOf(edit.original) !== start || item.body.lastIndexOf(edit.original) !== start) return item;
+        ranges.push({start: start, end: start + edit.original.length, corrected: edit.corrected});
+      }
+      ranges.sort(function (x, y) { return y.start - x.start; });
+      for (var j = 1; j < ranges.length; j++) if (ranges[j].end > ranges[j - 1].start) return item;
+      ranges.forEach(function (range) {
+        item.body = item.body.slice(0, range.start) + range.corrected + item.body.slice(range.end);
+      });
+      if (titles.length) item.title = titles[0].title;
+      item.number = guard.number;
+      return item;
+    });
+  }
   function ensureSearch() {
     if (searchData) return Promise.resolve(searchData);
     if (loadingSearch) return loadingSearch;
     loadingSearch = loadScript('data/search.js').then(function () {
-      searchData = window.SWHY_SEARCH || []; return searchData;
+      searchData = projectSearch(window.SWHY_SEARCH, window.SWHY_PUBLIC_SEARCH_GUARDS,
+        window.SWHY_PUBLIC_TITLE_CORRECTIONS, window.SWHY_PUBLIC_TEXT_CORRECTIONS);
+      return searchData;
+    }).catch(function (error) {
+      loadingSearch = null;
+      throw error;
     });
     return loadingSearch;
   }
@@ -476,21 +528,22 @@
       var hits = [];
       for (var i = 0; i < rows.length && hits.length < 18; i++) {
         var r = rows[i];
-        if (r[2].indexOf(q) >= 0) hits.push({ r: r, s: '' , k: 2 });
-        else if (r[3] && r[3].indexOf(q) >= 0) hits.push({ r: r, s: snippet(r[3], q), k: 1 });
+        if (r.title.indexOf(q) >= 0 || r.rawTitle.indexOf(q) >= 0) hits.push({ r: r, s: '', k: 2 });
+        else if (r.body.indexOf(q) >= 0) hits.push({ r: r, s: snippet(r.body, q), k: 1 });
       }
       hits.sort(function (x, y) { return y.k - x.k; });
       var d = volCache[state.v];
       renderToc(d, q);
       list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条（含未上线册的篇名）</div>');
-      list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
-        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] + '">' +
-          esc(h.r[2]) + '<span class="meta">《' + esc(volName(h.r[0])) + '》· 第 ' + h.r[1] + ' 页' +
-          (M.builtIds.indexOf(h.r[0]) < 0 ? ' · 跳转扫描原页' : '') + '</span>' +
+      list.insertAdjacentHTML('beforeend', hits.map(function (h) {
+        return '<div class="global-item" data-v="' + esc(h.r.volume) + '" data-p="' + h.r.page + '">' +
+          esc(h.r.title) + '<span class="meta">《' + esc(volName(h.r.volume)) + '》· 第 ' + h.r.page + ' 页' +
+          (M.builtIds.indexOf(h.r.volume) < 0 ? ' · 跳转扫描原页' : '') + '</span>' +
           (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</div>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
-      Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
-        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p); };
+      Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el, index) {
+        var row = hits[index].r;
+        el.onclick = function () { switchVol(row.volume, row.page, undefined, row); };
       });
     }).catch(function () {
       if (revision !== searchRevision) return;

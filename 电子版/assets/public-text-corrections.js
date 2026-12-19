@@ -1,6 +1,16 @@
 // Display-only transcriptions compared with the printed scans. Keep stored articles unchanged.
 window.SWHY_PUBLIC_TEXT_CORRECTIONS = [
   {
+    volume: '《十万个为什么》动物_1',
+    number: 6,
+    page: 15,
+    rawTitle: '为什么海蜇会螫人？',
+    paragraph: 0,
+    original: '“四月八，一哺雨，一葡蛇〔zha］”',
+    corrected: '“四月八，一哺雨，一葡蛇〔zhà〕”',
+    pinyinMap: [0, 1, 2, 3, 4, 5, 6, 7, null]
+  },
+  {
     volume: '《十万个为什么》地学_1',
     number: 103,
     page: 235,
