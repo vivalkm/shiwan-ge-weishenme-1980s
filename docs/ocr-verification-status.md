@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain water-wave drift and evaporation of surface bubbles
+
+Physics I :088 now has a separate sourced note on measured particle motion
+during a wave train. Physics I :071 now explains evaporation's role in the
+observed lifetimes of bubbles resting on liquid. Both notes distinguish the
+observed conditions from general claims. Original article text is unchanged.
+
 ### Restore the full straw illustration and add a note on roots in orbit
 
 Physics I :037 now shows the complete original glass, drinking straws, and
