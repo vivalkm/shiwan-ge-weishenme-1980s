@@ -11,8 +11,10 @@ const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
 async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
-  legacyNotes, titleCorrections, textCorrections, searchGuards, articleOverrides, toc, volumes = [] } = {}) {
+  legacyNotes, titleCorrections, textCorrections, searchGuards, articleOverrides, toc, volumes = [],
+  initialHash, deferredVolumes = [] } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [], volumeLoads = [];
+  const windowEvents = new Map(), deferred = new Map(), historyCalls = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
     const events = new Map();
@@ -72,7 +74,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
     SWHY_CATALOG: { [volumeId]: { name: '测试卷', offset: 0 } },
     SWHY_VOL: { [volumeId]: data },
     innerWidth: 1024,
-    addEventListener() {},
+    addEventListener(type, fn) { windowEvents.set(type, fn); },
     print() { prints++; }
   };
   for (const v of volumes) {
@@ -93,6 +95,12 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
         if (script.src === 'data/search.js') indexLoads.push(script);
         else if (/^data\/vols\/.+\.js$/.test(script.src) || /^data\/manifest\.js\?v=/.test(script.src)) {
           if (script.src.startsWith('data/vols/')) volumeLoads.push(script.src);
+          if (deferredVolumes.some(v => script.src === 'data/vols/' + v + '.js')) {
+            const volume = script.src.slice('data/vols/'.length, -3);
+            assert.equal(deferred.has(volume), false, 'one script in flight per volume');
+            deferred.set(volume, script);
+            return;
+          }
           script.onload();
         } else {
           throw new Error('Unexpected script: ' + script.src);
@@ -100,10 +108,27 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
       }
     }
   };
-  let route = '';
+  const location = { hash: initialHash ?? '#n=' + a.n };
+  const entries = [location.hash];
+  let pointer = 0;
+  function push(hash) {
+    entries.splice(++pointer, entries.length, hash);
+    location.hash = hash;
+  }
+  function showHash(hash) {
+    if (location.hash === hash) return;
+    location.hash = hash;
+    windowEvents.get('hashchange')?.();
+  }
   vm.runInNewContext(app, {
-    window, document, URL, location: { hash: '#n=' + a.n },
-    history: { replaceState(_state, _title, url) { route = url; } },
+    window, document, URL, location,
+    history: {
+      replaceState(_state, _title, hash) {
+        historyCalls.push('replace');
+        entries[pointer] = location.hash = hash;
+      },
+      pushState(_state, _title, hash) { historyCalls.push('push'); push(hash); },
+    },
     setTimeout(fn) { const id = ++nextTimer; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
@@ -111,8 +136,28 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   const input = get('search');
   assert.equal(typeof input.oninput, 'function', 'reader initialized');
   return {
-    input, indexLoads, volumeLoads, get, timers, article: a,
-    hash() { return route; },
+    input, indexLoads, volumeLoads, get, timers, article: a, historyCalls,
+    hash() { return location.hash; },
+    async setHash(hash) {
+      if (hash === location.hash) return;
+      entries.splice(++pointer, entries.length, hash);
+      showHash(hash);
+      await flush();
+    },
+    async traverse(offset) {
+      pointer += offset;
+      assert.ok(pointer >= 0 && pointer < entries.length, 'in-document history entry exists');
+      showHash(entries[pointer]);
+      await flush();
+    },
+    async completeVolume(volume, succeeds = true) {
+      const script = deferred.get(volume);
+      assert.ok(script, 'a script is loading for ' + volume);
+      deferred.delete(volume);
+      if (succeeds) script.onload();
+      else script.onerror();
+      await flush();
+    },
     async runTimers() {
       for (const [id, fn] of Array.from(timers)) {
         if (timers.delete(id)) fn();
@@ -722,4 +767,100 @@ test('a failed search script can be retried by the next query', async () => {
   assert.equal(f.indexLoads.length, 2);
   await f.resolveSearch(s.index, 1);
   assert.match(f.results(), /正题甲/);
+});
+
+function navigationVolume(id, count) {
+  const articles = Array.from({ length: count }, (_, i) => ({
+    n: i + 1, page: (i + 1) * 10, title: id + ' article ' + (i + 1),
+    paras: ['synthetic text'], core: [],
+  }));
+  return {id, name: id, pdf: id + '.pdf',
+    data: {meta: {id}, articles, toc: articles.map(a => [a.n, a.title, a.page])}};
+}
+
+function selectVolume(f, volume) {
+  const selector = f.get('vol-select');
+  selector.value = volume;
+  selector.onchange();
+}
+
+test('a cold volume hash resolves its printed page after loading without discarding valid settings', async () => {
+  const f = await fixture(undefined, {volumes: [navigationVolume('cold', 3)], deferredVolumes: ['cold']});
+  await f.setHash('#v=cold&p=20&py=1&notes=%FF');
+  assert.equal(f.get('article-title').textContent, '甲样本');
+  assert.equal(f.get('vol-select').value, 'synthetic');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.hash(), '#v=cold&p=20&py=1&notes=%FF');
+  await f.completeVolume('cold');
+  assert.equal(f.get('article-title').textContent, 'cold article 2');
+  assert.match(f.hash(), /^#v=cold&n=2&py=0&.*notes=1/);
+  assert.ok(!f.historyCalls.includes('push'));
+});
+
+test('a malformed hash does not throw at startup or erase another valid field', async () => {
+  const f = await fixture(undefined, {initialHash: '#v=%E0%A4%A&n=%&size=2&py=0'});
+  assert.equal(f.get('article-title').textContent, '甲样本');
+  assert.match(f.hash(), /^#v=synthetic&n=1&py=0&size=2&/);
+  await f.setHash('#v=%FF&notes=%GG&py=1');
+  assert.match(f.hash(), /^#v=synthetic&n=1&py=1&size=2&notes=1&/);
+});
+
+test('Previous crosses to the prior volume end and Back and Forward restore without adding history', async () => {
+  const f = await fixture(undefined, {volumes: [navigationVolume('middle', 2), navigationVolume('last', 2)]});
+  selectVolume(f, 'last');
+  await flush();
+  assert.equal(f.get('article-title').textContent, 'last article 1');
+  f.get('btn-prev').onclick();
+  await flush();
+  assert.equal(f.get('article-title').textContent, 'middle article 2');
+  const pushes = f.historyCalls.filter(entry => entry === 'push').length;
+  assert.equal(pushes, 2);
+  await f.traverse(-1);
+  assert.equal(f.get('article-title').textContent, 'last article 1');
+  await f.traverse(-1);
+  assert.equal(f.get('article-title').textContent, '甲样本');
+  await f.traverse(1);
+  await f.traverse(1);
+  assert.equal(f.get('article-title').textContent, 'middle article 2');
+  assert.equal(f.historyCalls.filter(entry => entry === 'push').length, pushes);
+});
+
+test('a shared slow volume request cannot overwrite a newer volume or article', async () => {
+  const f = await fixture(undefined, {
+    volumes: [navigationVolume('slow', 3), navigationVolume('fast', 2)], deferredVolumes: ['slow'],
+  });
+  selectVolume(f, 'slow');
+  selectVolume(f, 'slow');
+  assert.equal(f.volumeLoads.filter(path => path === 'data/vols/slow.js').length, 1);
+  assert.match(f.hash(), /^#v=synthetic&n=1&/);
+  selectVolume(f, 'fast');
+  await flush();
+  f.get('btn-next').onclick();
+  await flush();
+  const displayedRoute = f.hash();
+  await f.completeVolume('slow');
+  assert.equal(f.get('article-title').textContent, 'fast article 2');
+  assert.equal(f.hash(), displayedRoute);
+  assert.equal(f.get('vol-select').value, 'fast');
+});
+
+test('failed navigation leaves the displayed route usable and the same script can be retried', async () => {
+  const f = await fixture(undefined, {
+    volumes: [navigationVolume('retry', 2), navigationVolume('good', 2)], deferredVolumes: ['retry'],
+  });
+  selectVolume(f, 'good');
+  await flush();
+  await f.setHash('#v=retry&p=20');
+  await f.completeVolume('retry', false);
+  assert.equal(f.get('article-title').textContent, 'good article 1');
+  assert.equal(f.get('vol-select').value, 'good');
+  assert.match(f.hash(), /^#v=good&n=1&/);
+  assert.match(f.get('toast').textContent, /无法加载/);
+  f.get('btn-next').onclick();
+  await flush();
+  assert.equal(f.get('article-title').textContent, 'good article 2');
+  await f.setHash('#v=retry&p=20');
+  assert.equal(f.volumeLoads.filter(path => path === 'data/vols/retry.js').length, 2);
+  await f.completeVolume('retry');
+  assert.equal(f.get('article-title').textContent, 'retry article 2');
 });
