@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-082-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:082",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b6125e3b9812dae1f641d32b5d946ce19a6453de0c938779f0caed9032255209",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:48:56.081565+00:00",
+  "method": "Compared both live clipped images directly to the native scans and restored the complete original drawings. Article prose, source extents, and other evidence remain unchanged from article-C8-DEC17-植物_2-082-b36e835eab.",
+  "pdf_pages": [
+    173,
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-peach-tree-with-fallen-fruit",
+      "before": "assets/restored/植物_2/082-peach-tree-with-fallen-fruit-full.png",
+      "after": "assets/restored/植物_2/082-peach-tree-with-fallen-fruit-752828d3a7f6.png",
+      "why": "Restore the lower tree trunk and all fallen fruit around its base; omit the unrelated text above. Native PDF 173 crop in points: [57, 699, 264, 921]."
+    },
+    {
+      "target": "fig-peach-tree-care",
+      "before": "assets/restored/植物_2/082-peach-tree-care-full.png",
+      "after": "assets/restored/植物_2/082-peach-tree-care-a839abd32678.png",
+      "why": "Restore the full watering basin and worker including lower legs and feet. Native PDF 174 crop in points: [386, 124, 673, 334]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Printed 158 heading and fallen-fruit original artwork. The complete native art is isolated from running prose and folio."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Printed 159 full second drawing and article continuation. The complete native art is isolated from running prose and folio."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Printed 160 article closes at 庄恩及."
+    }
+  ],
+  "images": []
+}

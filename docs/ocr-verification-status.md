@@ -15,6 +15,17 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Fingerprint development note
+
+Added a sourced modern note on how fingerprint patterns form before birth
+(医学_1:048). Total: 50 modern notes across all 14 volumes.
+
+### Complete Plant II fallen-peach and watering figures
+
+Restored the fallen peaches and base of the tree in the original illustration
+on PDF 173 (printed 158) and the full basin and gardener on PDF 174 (159).
+植物_2:082 remains verified with its text unchanged.
+
 ### Original grouping marks in Math I
 
 Restored the printed three overbraces in the worked example in 数学_1:009
