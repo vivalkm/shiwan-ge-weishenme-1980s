@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-植物_1-036-875fe46f46",
+  "kind": "article_transcription",
+  "article_id": "植物_1:036",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "875fe46f4661ed798e1270a8034a9c01f6cf8cb5a5e3d40a6dce5359bed4edb1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:40:59.152Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 叶永烈.\nbody: Literal botanical prose matched other than bracket typography.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Restored complete pots and 胶冻 label, excluding adjacent prose.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 printed gloss recheck: p006 begins on PDF 91 (printed 76) and continues on PDF 92 (printed 77). On PDF 92 one line ends β- and the next opens 吲哚[yǐn duǒ]乙酸（异生长素）。 Removed only the bracketed historical pronunciation gloss from editable reader prose, preserving β-, every Han character, and the parentheses and full stop. Stock full-paragraph pinyin reproduces yǐn duǒ for 吲哚. Other checks carry forward from article-C8-DEC17-植物_1-036-78c4836060.",
+  "pdf_pages": [
+    90,
+    91,
+    92,
+    93
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "吲哚［yǐn duǒ］",
+      "after": "吲哚〔yǐn duǒ〕",
+      "why": "PDF92 original uses the angled pronunciation brackets."
+    },
+    {
+      "target": "fig-phototropism-and-gel-block",
+      "before": "assets/restored/植物_1/036-phototropism-and-gel-block.png",
+      "after": "assets/restored/植物_1/036-phototropism-and-gel-block-full.png",
+      "why": "Original complete figure PDF 91, normalized box (0.14, 0.669, 0.85, 0.861)."
+    },
+    {
+      "target": "p006",
+      "before": "β-吲哚〔yǐn duǒ〕乙酸（异生长素）。",
+      "after": "β-吲哚乙酸（异生长素）。",
+      "why": "Original PDF 92 (printed 77) confirms a standalone pronunciation gloss following 吲哚. Kept β-, the whole historical name and its punctuation; retained the gloss in this record."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Original PDF 90 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Original PDF 91 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Original PDF 92 in the complete target article; corresponding text and artwork checked. Printed 77. Enlarged second half of p006: the former line ends β-, and the following line reads 吲哚[yǐn duǒ]乙酸（异生长素）。 The brackets delimit the pronunciation only."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Original PDF 93 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

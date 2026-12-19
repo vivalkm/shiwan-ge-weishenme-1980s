@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-植物_2-070-35fc7bbaf0",
+  "kind": "article_transcription",
+  "article_id": "植物_2:070",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "35fc7bbaf0782ef1b1fc4ef48019521123b5f92b92f7b241905d6e5ceeaaa44b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:41:13+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C8-DEC17-植物_2-070-7dec314e8f. Compared original PDF 150 (printed 135), locating the exact standalone reading in p005 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    149,
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005 (PDF 150, printed 135)",
+      "before": "蒴〔shuò〕果",
+      "after": "蒴果",
+      "why": "Move only the original standalone shuò gloss for 蒴 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed 134 original heading and opening."
+    },
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Full original PDF page 150 (printed 135), p005: printed wording contains 蒴〔shuò〕果. Only the bracketed pronunciation shuò is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Printed 136 closing prose and 陈忠毅 credit."
+    }
+  ],
+  "images": []
+}

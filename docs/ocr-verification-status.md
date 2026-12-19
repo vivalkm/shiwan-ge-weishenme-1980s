@@ -2,6 +2,27 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 remaining verified botanical gloss checkpoint
+
+- Moved eight standalone printed readings in seven articles into exact
+  scan evidence: Plant I :036/:140/:141, and Plant II
+  :070/:097/:115/:139. Preserved original Han, math/Latin punctuation,
+  layout, and all earlier restored artwork. The reader still produces
+  the checked stock readings for these removed glosses.
+- Plant I :036 now points its existing curated concept at the new full
+  scan seal. The topic, article, and link rationale are unchanged.
+- Plant I :141 retains its separately printed `收敛〔liàn〕` unchanged:
+  the current generator reads `liǎn`, so that gloss was not removed or
+  silently normalized. Only the scan-confirmed `蕨〔jué〕` was moved.
+- Reconciled already committed native-figure review pointers in the
+  affected neighboring Plant II batches without changing those sources.
+
+Totals remain 1,635 verified originals, 1,637 searchable readings,
+2,591 displayed figures, 102 sourced notes, seven original errata, and
+41 curated links. Continue with only scan-confirmed remaining candidates;
+no owner decision pending.
+
+
 ## December 19 reading-link provenance and printed-gloss checkpoint
 
 - The reading guide now says `延伸阅读 · 相关篇目`, since related

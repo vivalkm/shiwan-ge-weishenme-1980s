@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-植物_1-140-34d1e468be",
+  "kind": "article_transcription",
+  "article_id": "植物_1:140",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "34d1e468beec38bb99a63e349fbba4f8892450cf9e68eaf4775df0112e94c3cb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:39:50.412Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 汪嘉熙.\nbody: Complete original safe botanical article and signed evidence checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered the complete foreground shrub in the original roof-tile figure.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 gloss recheck: p005 continues from PDF 173 (printed 158) and prints 乌桕[jiù]树来， on PDF 174 (printed 159). The gloss follows the first 桕 only; both later instances are printed without a gloss. Preserved all original Han and punctuation in the reader and logged the first pronunciation form here. Stock full-paragraph pinyin returns jiù for all three occurrences. Other checks carry forward from article-C8-DEC17-植物_1-140-1721f115f0.",
+  "pdf_pages": [
+    172,
+    173,
+    174
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-roof-tile-plant-growth",
+      "before": "assets/restored/植物_1/140-roof-tile-plant-growth.png",
+      "after": "assets/restored/植物_1/140-roof-tile-plant-growth-full.png",
+      "why": "Original complete figure PDF 173, normalized box (0.106, 0.104, 0.495, 0.365)."
+    },
+    {
+      "target": "p005",
+      "before": "乌桕〔jiù〕树",
+      "after": "乌桕树",
+      "why": "PDF 174 (printed 159) confirms that jiù is a standalone pronunciation gloss for 桕. Removed the gloss only, retaining the word and the printed comma after 树来."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Original PDF 172 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Original PDF 173 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Original PDF 174 in the complete target article; corresponding text and artwork checked. Magnified the second body line at 218 dpi: 乌桕[jiù]树来，. The following two occurrences of 桕 do not repeat the gloss."
+    }
+  ],
+  "images": []
+}
