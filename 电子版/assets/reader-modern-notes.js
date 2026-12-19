@@ -9,7 +9,7 @@
   const NOTE = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
   const SHA = /^[0-9a-f]{64}$/;
   const REVISION = /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/;
-  const MAX_NOTES = 26;
+  const MAX_NOTES = 384;
   const PROVENANCE = '助手编写的现代补注，不是原书内容。';
   const NON_PUBLIC = new Set(['localhost','local','localdomain','internal','onion','test','invalid','example','lan','home']);
   function shape(record, required, optional = []) {

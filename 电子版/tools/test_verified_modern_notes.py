@@ -74,20 +74,28 @@ class ModernNotesTest(unittest.TestCase):
             with self.assertRaises(ValueError):validate(p)
         with self.assertRaisesRegex(ValueError,'Duplicate JSON key'):
             validated_payload(b'{"x":1,"x":2}',APPROVED,bool)
-        with self.assertRaisesRegex(ValueError,'size bound'):
-            validated_payload(b' '*32769,APPROVED,bool)
 
-    def test_note_count_ceiling_accepts_26_and_rejects_27(self):
+    def test_registry_byte_ceiling_accepts_exactly_512_kib(self):
+        # Include non-ASCII content to exercise the serialized UTF-8 byte bound.
+        payload=json.dumps(GOOD,ensure_ascii=False).encode('utf-8')
+        limit=512*1024
+        exact=payload+b' '*(limit-len(payload))
+        self.assertEqual(len(exact),524288)
+        self.assertEqual(validated_payload(exact,APPROVED,bool),GOOD)
+        with self.assertRaisesRegex(ValueError,'size bound'):
+            validated_payload(exact+b' ',APPROVED,bool)
+
+    def test_note_count_ceiling_accepts_384_and_rejects_385(self):
         approved={}
         entries=[]
-        for i in range(1,28):
+        for i in range(1,386):
             aid=f'v:{i:03d}'
             digest=f'{i:064x}'
             entries.append(dict(NOTE,id=f'sourced-note-{i}',articleId=aid,contentSha256=digest))
             approved[aid]=(NOTE['articleTitle'],digest)
-        payload=dict(GOOD,notes=entries[:26])
+        payload=dict(GOOD,notes=entries[:384])
         accepted=validated_payload(json.dumps(payload).encode(),approved,lambda s:s==BASE)
-        self.assertEqual(len(accepted['notes']),26)
+        self.assertEqual(len(accepted['notes']),384)
         payload['notes']=entries
         with self.assertRaisesRegex(ValueError,'Invalid modern note item count'):
             validated_payload(json.dumps(payload).encode(),approved,lambda s:s==BASE)

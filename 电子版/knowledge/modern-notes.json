@@ -547,6 +547,49 @@
           "published": "2012-11-29"
         }
       ]
+    },
+    {
+      "id": "ieee-binary-floating-point",
+      "articleId": "数学_1:117",
+      "articleTitle": "为什么电子计算机要把数表示为二进制浮点数？",
+      "contentSha256": "fc053695aa6fa36fd3cb9b4e0733692ceabe713f43143ee3714f443edde7af07",
+      "title": "从十位示意到浮点标准",
+      "asOf": "2026-12-18",
+      "text": "原书用十位字长举例，说明把有效数字和指数分开存放，可以扩大数值范围。后来制定的 IEEE 754 统一了常见的浮点格式和舍入规则。以二进制格式为例，binary32 和 binary64 分别占 32 位和 64 位，规格化数的有效精度分别为 24 位和 53 位（包括不单独存放的首位 1）。位数有限，常见小数也可能只能近似存储：0.125 就是 1/8，能用有限位二进制小数精确表示；0.1 的二进制小数无限循环，只能舍入成附近可表示的数。",
+      "sources": [
+        {
+          "title": "IEEE Standard for Floating-Point Arithmetic",
+          "url": "https://standards.ieee.org/ieee/754/6210/",
+          "published": "2019-07-22"
+        },
+        {
+          "title": "NIST DLMF §3.1: Special Notation",
+          "url": "https://dlmf.nist.gov/3.1"
+        },
+        {
+          "title": "Python: Floating-Point Arithmetic: Issues and Limitations",
+          "url": "https://docs.python.org/3/tutorial/floatingpoint.html"
+        }
+      ]
+    },
+    {
+      "id": "gpm-3d-precipitation",
+      "articleId": "气象_1:121",
+      "articleTitle": "为什么要放气象卫星？",
+      "contentSha256": "48ae5675c269a0cc23fa48ab39a792cf174893e0000118ed3c00987a6414303a",
+      "title": "从太空给雨和雪画一张立体图",
+      "asOf": "2026-12-18",
+      "text": "原书说，气象卫星可以从高处拍云图。2014年升空的全球降水测量任务核心卫星（GPM）还能用两种频率的雷达波，从太空测量云里的雨和雪。把回波按高度排起来，就像给云切一片，让我们看见哪里降水强、哪里降水弱。2014年3月10日，它就在日本近海测出了一幅约7公里高的降水剖面图。",
+      "sources": [
+        {
+          "title": "NASA/JAXA: First Images from GPM Dual-Frequency Precipitation Radar",
+          "url": "https://gpm.nasa.gov/image-gallery/first-images-gpm-dual-frequency-precipitation-radar"
+        },
+        {
+          "title": "JAXA: Precipitation climatology observed by GPM",
+          "url": "https://www.eorc.jaxa.jp/GPM/en/10y_rain/index.html"
+        }
+      ]
     }
   ]
 }

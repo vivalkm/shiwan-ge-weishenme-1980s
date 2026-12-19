@@ -15,6 +15,14 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Modern notes: floating point and three-dimensional precipitation
+
+Added sourced notes on IEEE 754 floating point (数学_1:117) and GPM radar
+profiles of rain and snow (气象_1:121). Original article wording is unchanged.
+Raised the bounded registry capacity to 384 records and 512 KiB so reviewed
+notes can be added without a validator change each time. Source, identity,
+citation, and per-note limits are unchanged. Both capacity boundaries are tested.
+
 ### Restored complete solstice and skin cross-section labels
 
 Restored both Earth globes, tilt, sunlight arrows and original labels in

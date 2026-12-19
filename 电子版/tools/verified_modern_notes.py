@@ -12,8 +12,8 @@ from verified_reader_scope import PREFIX, require, sha
 
 REGISTRY=PREFIX+'knowledge/modern-notes.json'
 VERSION=1
-LIMIT=32768
-MAX_NOTES=26
+LIMIT=512*1024
+MAX_NOTES=384
 PROVENANCE={'origin':'assistant','labelZh':'助手编写的现代补注，不是原书内容。'}
 DNS=re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}')
 PATH=re.compile(r'/(?:[A-Za-z0-9._~-]+/)*[A-Za-z0-9._~-]*')
