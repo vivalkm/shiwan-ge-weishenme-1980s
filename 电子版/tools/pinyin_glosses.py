@@ -20,6 +20,10 @@ PROSE_GLOSSES = {
 
 
 def syllables(text, pinyin, tone_style, article_id=None):
+    # Earth Science I :125, p001, PDF 139 / printed 126. The inline scan
+    # gloss divides the Han run, so join this one phrase for pronunciation only.
+    if article_id == '地学_1:125':
+        text = text.replace('浩浩汤〔shāng〕汤', '浩浩汤汤')
     readings = []
     overrides = PROSE_GLOSSES.get(article_id, ())
     for run in HAN_RUN.findall(text):

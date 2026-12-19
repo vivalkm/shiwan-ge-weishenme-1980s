@@ -66,6 +66,16 @@ class PrintedGlossPinyinTests(unittest.TestCase):
         self.assertEqual(self.both('嘬食。', '动物_1:011'), 'zuō shí')
         self.assertEqual(self.both('嘬食。', '动物_1:012'), 'chuài shí')
 
+    def test_inline_gloss_stays_in_text_and_does_not_split_reading(self):
+        text = '浩浩汤〔shāng〕汤，喝汤。'
+        pinyin = self.both(text, '地学_1:125')
+        self.assertEqual(pinyin, 'hào hào shāng shāng hē tāng')
+        self.assertEqual(self.both(text, '地学_1:124'), self.both(text))
+        self.assertEqual(E.rich(text, ''), text)
+        html = E.rich(text, pinyin)
+        self.assertEqual(html.count('<ruby>汤<rt>shāng</rt></ruby>'), 2)
+        self.assertIn('〔shāng〕', html)
+
 
 if __name__ == '__main__':
     unittest.main()

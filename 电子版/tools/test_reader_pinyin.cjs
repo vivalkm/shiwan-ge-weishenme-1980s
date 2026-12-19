@@ -61,3 +61,10 @@ test('independently flagged different-base OCR ambiguities keep printed literals
  assert.equal(R.render('蛇〔zhà〕、鳖〔biē〕','shé bié',true,'动物_1:006'),
   rt('蛇','shé')+'〔zhà〕、'+rt('鳖','biē'));
 });
+
+test('the inline printed gloss in the Dongting Lake quotation stays in source and both ruby slots read shāng',()=>{
+ const text='浩浩汤〔shāng〕汤，横';
+ const py='hào hào shāng shāng héng';
+ assert.equal(R.render(text,py,true,'地学_1:125'),rt('浩','hào')+rt('浩','hào')+rt('汤','shāng')+rt('汤','shāng')+'，'+rt('横','héng'));
+ assert.equal(R.render(text,py,false,'地学_1:125'),'浩浩汤汤，横');
+});
