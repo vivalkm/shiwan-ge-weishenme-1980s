@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-042-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:042",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "4dca5d16914ad8b7752d2e13be67cfb69a2c197fc1aec3bac6573510d2d02349",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:08:00.464231+00:00",
+  "method": "Reviewed native article boundaries and the boxed original table. Retained every existing searchable block including the exact table and added the complete native table view so printed headers, cell boundaries and row/column associations remain readable. The original source review remains in its historical record.",
+  "pdf_pages": [
+    119,
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-diophantus-epitaph-table",
+      "before": "",
+      "after": "assets/restored/数学_1/042-original-diophantus-epitaph-table-8a0ad2a98b6d.png",
+      "why": "Restore the original table geometry and exact cell associations; preserve the searchable table as is."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed 105: independent heading and introduction to the epitaph."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed 106: complete original two-column epitaph table (left and right headings, seven numbered clue rows, and bottom question plus complete equation row) and following prose. The crop stops at outer table rules without prose or folio."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed 107: closing algebra and 路明 byline before a new title."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-060-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:060",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "b56f93d9afc3919c1585ea51bea894b807c30fd35e2e8ae429f2e10913d44df5",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:08:00.517716+00:00",
+  "method": "Reviewed native article boundaries and the boxed original table. Retained every existing searchable block including the exact table and added the complete native table view so printed headers, cell boundaries and row/column associations remain readable. The original source review remains in its historical record.",
+  "pdf_pages": [
+    165,
+    166,
+    167,
+    168
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-rabbit-months-table",
+      "before": "",
+      "after": "assets/restored/数学_1/060-original-rabbit-months-table-2202bacfb58e.png",
+      "why": "Restore the original table geometry and exact cell associations; preserve the searchable table as is."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Printed 151: independent heading and complete source table of the mathematical model (two labeled rows and the thirteen month and count cells; each corresponding month and count remains in the same native column). The crop stops at outer rules without prose or folio."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Printed 152: existing labeled rabbit illustration plus first arithmetic sequence; not part of the restored crop."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed 153: identity and two worked Fibonacci examples."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed 154: second example carried from the prior page and closing 杨荣祥 byline above a separate title."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-动物_1-085-87d96f56e9",
+  "kind": "article_transcription",
+  "article_id": "动物_1:085",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "87d96f56e92213f41622011a518ff170ac4e76f9f945af849f15f75dd2a2309a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T06:06:48.324Z",
+  "method": "Carry forward the completed transcription and source mapping checks in article-C6-B017-动物_1-085-98bc0ecd3f. Compare the generic housefly drawing on PDF page 163 with the unchanged complete inline illustration and the legacy thumbnail only. Remove the clipped duplicate gallery reference: the original uncaptained drawing, original text, byline, order, stable ID and mapping are unchanged.",
+  "pdf_pages": [
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "context.illus.动物_1.85",
+      "before": "assets/illus/动物_1/p149_0.jpg",
+      "after": "",
+      "why": "The less complete, redundant gallery image clipped the upper left wing; the complete original drawing is already inline unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed page 149: original uncaptained drawing includes both flies and the full upper wing tips; the complete drawing remains in the unchanged inline illustration. Previous transcription evidence is carried forward."
+    }
+  ],
+  "images": []
+}

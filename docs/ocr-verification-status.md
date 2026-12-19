@@ -34,6 +34,24 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the original clue-and-equation and month-count table layouts
+
+Preserved the full boxed clue-to-algebra table in Math I :042 (PDF 120 /
+printed 106) and the aligned month-to-count grid in :060 (PDF 165 / printed
+151). The two searchable structured tables and article text are unchanged.
+
+### Complete original carrot-development sequence
+
+Restored the lower round carrot section, connecting arc, and exact label
+in Plant I :131 (PDF 308 / printed 293). Original running text and captions
+are unchanged.
+
+### Keep the complete fly drawing, omit its clipped duplicate
+
+Removed only the redundant clipped gallery reference for 动物_1:085. The
+complete original drawing and its searchable caption remain in the reader.
+The archived gallery image and all other gallery entries are unchanged.
+
 ### Original typhoon-origin map frame and caption leader
 
 Restored the lower frame, trajectory marks, and original caption leader in

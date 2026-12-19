@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-131-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:131",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "870e8a8b2bf5a7f864ed3e941989b405c0f490d577851dd1227763a4b4b31403",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:07:40.899397+00:00",
+  "method": "Compared the live clipped carrot development figure with the complete native original on PDF 308. Article prose, title, captions, extents and other evidence remain unchanged from article-C6-B226-植物_1-131-230ccbb9ae.",
+  "pdf_pages": [
+    306,
+    307,
+    308
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-carrot-cell-development",
+      "before": "assets/restored/植物_1/131-carrot-cell-development.png",
+      "after": "assets/restored/植物_1/131-carrot-cell-development-c608cf35f123.png",
+      "why": "Restore the full lower circular root section, its connected arc, the flowering plant label and all original visual stages, without surrounding prose. Native PDF 308 crop in points: [118, 109, 620, 401]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 306,
+      "view": "full_page",
+      "note": "Full PDF page 306, printed 291, including the part of article 131 and its figures."
+    },
+    {
+      "pdf_page": 307,
+      "view": "full_page",
+      "note": "Full PDF page 307, printed 292, including the part of article 131 and its figures."
+    },
+    {
+      "pdf_page": 308,
+      "view": "full_page",
+      "note": "Full PDF page 308, printed 293, including the part of article 131 and its figures. Complete native carrot-development drawing and lower labels now isolated from running text and folio."
+    }
+  ],
+  "images": []
+}
