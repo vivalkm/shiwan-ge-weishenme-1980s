@@ -12,7 +12,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
 
 async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
   legacyNotes, titleCorrections, textCorrections, searchGuards, articleOverrides, toc, volumes = [],
-  initialHash, deferredVolumes = [] } = {}) {
+  initialHash, deferredVolumes = [], headLoading = false } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [], volumeLoads = [];
   const windowEvents = new Map(), deferred = new Map(), historyCalls = [];
   let nextTimer = 0, prints = 0;
@@ -85,10 +85,14 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   if (titleCorrections !== undefined) window.SWHY_PUBLIC_TITLE_CORRECTIONS = titleCorrections;
   if (textCorrections !== undefined) window.SWHY_PUBLIC_TEXT_CORRECTIONS = textCorrections;
   if (searchGuards !== undefined) window.SWHY_PUBLIC_SEARCH_GUARDS = searchGuards;
+  const documentEvents = new Map();
   const document = {
-    getElementById: get, querySelectorAll() { return []; },
+    readyState: headLoading ? 'loading' : 'complete',
+    getElementById(id) { return this.readyState === 'loading' ? null : get(id); },
+    querySelectorAll() { return []; },
     createElement(tag) { return element(tag.toUpperCase()); },
-    body: element('BODY'), addEventListener() {},
+    body: headLoading ? null : element('BODY'),
+    addEventListener(type, fn, options) { documentEvents.set(type, {fn, options}); },
     head: {
       appendChild(script) {
         // Explicitly handle only the reader's existing paths; never fetch them.
@@ -132,6 +136,15 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
     setTimeout(fn) { const id = ++nextTimer; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
+  if (headLoading) {
+    assert.equal(document.getElementById('btn-prev'), null);
+    assert.equal(volumeLoads.length, 0, 'no reader request before the DOM exists');
+    const ready = documentEvents.get('DOMContentLoaded');
+    assert.equal(ready?.options?.once, true, 'startup listener is one-shot');
+    document.readyState = 'interactive';
+    document.body = element('BODY');
+    ready.fn();
+  }
   await flush();
   const input = get('search');
   assert.equal(typeof input.oninput, 'function', 'reader initialized');
@@ -185,6 +198,13 @@ function escape(f, props = {}) {
   f.input.emit('keydown', { key: 'Escape', ...props });
 }
 const countHits = html => (html.match(/class="global-item"/g) || []).length;
+
+test('startup from a synchronous head script waits for the reader DOM', async () => {
+  const f = await fixture(undefined, {headLoading: true});
+  assert.equal(f.get('article-title').textContent, '甲样本');
+  assert.equal(typeof f.get('btn-prev').onclick, 'function');
+  assert.deepEqual(f.volumeLoads, ['data/vols/synthetic.js']);
+});
 
 test('IME waits for the committed text and does not clear an active composition', async () => {
   const f = await fixture();

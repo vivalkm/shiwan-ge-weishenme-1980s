@@ -749,9 +749,17 @@
     catch (e) { toast('链接：' + text); } document.body.removeChild(t);
   }
 
-  if (window.innerWidth < 900) state.toc = 0;
-  bind();
-  navigate(readHash(), 'restore').then(function (ok) {
-    if (ok) checkUpdate();
-  });
+  function startReader() {
+    if (window.innerWidth < 900) state.toc = 0;
+    bind();
+    navigate(readHash(), 'restore').then(function (ok) {
+      if (ok) checkUpdate();
+    });
+  }
+  // The static shell loads this script synchronously in <head>.
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startReader, {once: true});
+  } else {
+    startReader();
+  }
 })();
