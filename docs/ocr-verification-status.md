@@ -34,6 +34,45 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Paused after the December 18, 2026 evening batch (Pacific time)
+
+Final batch: Physics I :115 gained a sourced note on pentaquark observations.
+The note distinguishes what was observed from how the components bind. It
+does not change the scan-verified wording of the book.
+
+Checkpoint: 14 volumes, 1,635 scan-verified originals, 1,637 searchable
+readings (including two separately annotated readings), 2,590 displayed
+figures, 75 sourced modern notes (134 citations), and 32 curated links.
+This evening's review restored 82 original figures and removed two clipped
+duplicate gallery references; archived assets remain intact. The stable
+offline reader is the same verified-reader-current/index.html under the
+edition's .work folder. All changes remain in local Git; nothing was pushed.
+
+Open items: 277 articles have no current offline route and remain in the
+review index. Seven imported references still carry ambiguous pre-split
+titles and remain inactive; a matching page alone does not establish which
+article was meant. The printed Math I :026 erratum remains in its existing
+source record. No duplicate or speculative note was added.
+
+When Lincoln asks to resume:
+
+1. Start from the current Git checkpoint and this tracker. Prioritize
+   identifiable scan-backed text, figures, and article boundaries over more
+   spot checks on the same pages. Screen remaining exceptions using review
+   metadata first; leave unclear or unsupported cases in review rather than
+   guessing. Unclear author credit alone does not block verified text.
+2. Keep original prose distinct from sourced modern notes. Add notes where
+   later observations materially correct or clarify a specific claim.
+3. Improve related reading only where the verified destination directly
+   answers a reader's question; distinguish editorial suggestions from the
+   book's own references. Keep the seven ambiguous pointers inactive unless
+   source evidence establishes the intended destination.
+4. Keep one stable offline build and local Git checkpoints. Leave reader
+   redesign and broad feature testing for after the content work.
+
+No decision pending. Do not start new batches or automatically resume during
+this pause.
+
 ### Explain the historical shape changes of Jupiter's Great Red Spot
 
 Astronomy I :078 now has a separate sourced comparison of the storm's
