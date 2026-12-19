@@ -15,6 +15,14 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Original wing illustration and arithmetic figure check
+
+Restored the complete bird head and feathered wing in 动物_2:106 (PDF 187,
+printed 173). No original wording changed. Checked diagrams/tables in nine
+Mathematics I articles; no OCR changes warranted. 数学_1:031 correctly
+preserves the book’s printed 250, although the two adjacent entries sum to
+252 (PDF 83, printed 69). Record as an original printing error, not OCR.
+
 ### Complete prunella illustration and two chemistry notes
 
 Restored the lower stem and original 夏枯草 label in 植物_1:078 (PDF 189,

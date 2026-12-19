@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-动物_2-106-01b5490143",
+  "kind": "article_transcription",
+  "article_id": "动物_2:106",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "01b5490143c76374be477092528f9439a984f4f314ed9f71579f27b92e3ccfe7",
+  "result": "verified",
+  "reviewer": "Independent native animal anatomy artwork quality check",
+  "reviewed_at": "2026-12-19T05:16:57.169427+00:00",
+  "method": "Compared the original bird-head and feathered-wing comparison drawing on native PDF 187 (printed 173) to the old figure crop. The earlier lower edge cut through the wing and the upper edge included adjacent prose. The complete two-part original illustration is now independently isolated. All wording, other figures, page boundaries and unaffected prior checks remain unchanged.",
+  "pdf_pages": [
+    186,
+    187,
+    188
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig002",
+      "before": "assets/restored/动物_2/106-p187-ocr-02-full.png",
+      "after": "assets/restored/动物_2/106-bird-head-and-wing-complete-b6430a8d8f5c.png",
+      "why": "Original PDF 187, printed 173: exact 260 DPI crop x=403, y=2546, width=519, height=728, retaining the bird head and whole wing feather span with no printed prose or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 186,
+      "view": "full_page",
+      "note": "Native original PDF 186: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Printed 173: the comparative bird head and feathered wing are both complete, isolated to the left of prose, and have no printed caption."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Native original PDF 188: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    }
+  ],
+  "images": []
+}
