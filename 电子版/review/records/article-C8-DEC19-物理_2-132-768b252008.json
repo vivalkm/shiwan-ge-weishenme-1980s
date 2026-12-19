@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-物理_2-132-768b252008",
+  "kind": "article_transcription",
+  "article_id": "物理_2:132",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "768b25200818dc62b56701c10183451e50bcc0d9f17443a0729a3f54b27e2b27",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:29:27.852Z",
+  "method": "Targeted native scan crop review of the single optical illustration. Carried forward complete unchanged text, source coverage, and second illustration review from article-C6-B345-物理_2-132-2f644e7f66. Compared the previous reader asset with the original scan, checked the replacement native crop at enlarged scale, and preserved original marks and scan texture.",
+  "pdf_pages": [
+    135,
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-infrared-spectrum-and-camera-comparison",
+      "before": "assets/restored/物理_2/132-infrared-spectrum-and-camera-comparison.png",
+      "after": "assets/restored/物理_2/132-infrared-spectrum-and-camera-comparison-full-669b1fc6ba02.png",
+      "why": "The old asset cut through the lower camera, meter and bottom spectrum notation. The native PNG crop restores the full original comparison and adjacent-light spectrum without nearby prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Original PDF page 135, printed 121; all text and figures belonging to this article checked. Focused visual review on printed page 121: the original complete two-camera/meter comparison and prism spectrum fit inside unrotated PDF point crop [356, 724, 663, 899], rendered at 2x (614 × 350 pixels) without masking or neighboring prose."
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Original PDF page 136, printed 122; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original PDF page 137, printed 123; all text and figures belonging to this article checked."
+    }
+  ],
+  "images": []
+}
