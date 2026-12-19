@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-141-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:141",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "3ec3364f8436ca82822c1b0041c7f8c65943de8115c74dca6f5e3984172f5b4e",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:45:31.019707+00:00",
+  "method": "Compared both clipped images directly to the native scans and restored the complete original before and after plant drawings. Article prose, source extents, and other evidence remain unchanged from article-C6-B211-植物_1-141-29c02dc1f0.",
+  "pdf_pages": [
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-resurrection-plant-dry",
+      "before": "assets/restored/植物_1/141-resurrection-plant-dry.png",
+      "after": "assets/restored/植物_1/141-resurrection-plant-dry-3d3ad943c9b6.png",
+      "why": "Restore the complete curled specimen and its lower root tip; omit the unrelated running prose above. Native PDF 174 crop in points: [466, 618, 627, 885]."
+    },
+    {
+      "target": "fig-resurrection-plant-rehydrated",
+      "before": "assets/restored/植物_1/141-resurrection-plant-rehydrated.png",
+      "after": "assets/restored/植物_1/141-resurrection-plant-rehydrated-116393f4c414.png",
+      "why": "Restore the complete spread specimen, lower roots and glass jar base that the old crop cut through. Native PDF 175 crop in points: [80, 83, 283, 427]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Full PDF page 174, printed 159, including the part of article 141 and its figures. The complete original artwork is now isolated from running prose and folio."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Full PDF page 175, printed 160, including the part of article 141 and its figures. The complete original artwork is now isolated from running prose and folio."
+    }
+  ],
+  "images": []
+}

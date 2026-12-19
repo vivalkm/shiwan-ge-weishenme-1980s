@@ -15,6 +15,20 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Plant I resurrection-plant illustrations and two reading links
+
+Restored the root tip, leaves, and jar base in the two original illustrations
+for 植物_1:141. Added related-reading links on crystal shapes and on
+bird flight versus airplane wings. Total: 27 curated links.
+
+### Graphene and odor-receptor notes
+
+Added sourced modern notes on the distinction between graphite and graphene
+(化学_1:106) and how receptor combinations distinguish odor molecules
+(医学_1:088). Medicine I now has its first modern science note; its existing
+separate contextual notes are unchanged. Also added a sourced note on how horses read attention from visible cues
+(动物_2:090). Total: 48 modern notes.
+
 ### Complete Plant II onion, tree, and runoff illustrations
 
 Restored nine original figures across 植物_2:110 (onion cutaway and labels),

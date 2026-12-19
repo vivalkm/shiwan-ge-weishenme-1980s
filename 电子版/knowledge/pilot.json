@@ -123,6 +123,22 @@
         "海拔",
         "离地高度"
       ]
+    },
+    {
+      "id": "crystal-shapes",
+      "type": "topic",
+      "label": "晶体的外形",
+      "aliases": [
+        "晶体形状"
+      ]
+    },
+    {
+      "id": "flight-and-wings",
+      "type": "topic",
+      "label": "翅膀与飞行",
+      "aliases": [
+        "飞行原理"
+      ]
     }
   ],
   "articleTags": [
@@ -449,6 +465,42 @@
       "decision": "approved",
       "evidence": "verified-title",
       "contentSha256": "f242c9871d4565a281f2083845a625f4e2def3bf17f32c12da206e0e925f972f"
+    },
+    {
+      "articleId": "化学_1:113",
+      "conceptId": "crystal-shapes",
+      "title": "水晶是什么东西？",
+      "printedPage": 226,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "6a899805bcb89fa34ddeb93648a48b8c4b9a52a6cab5df663b525c3e95f5bda5"
+    },
+    {
+      "articleId": "气象_1:079",
+      "conceptId": "crystal-shapes",
+      "title": "雪花为什么是六角形的？",
+      "printedPage": 152,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "b373d374f773674ba783f999113fcc202f8b04a4a9789d3409bcd42e30b51e12"
+    },
+    {
+      "articleId": "动物_2:035",
+      "conceptId": "flight-and-wings",
+      "title": "鸟为什么会飞？",
+      "printedPage": 60,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "16e1215f8f91bb723408accfaf858be3d94e8dec0008f29a2e06c9914f8bb820"
+    },
+    {
+      "articleId": "物理_1:075",
+      "conceptId": "flight-and-wings",
+      "title": "为什么鸟飞行时，翅膀要上下拍动，飞机的机翼却固定不动？",
+      "printedPage": 142,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "6bf9f6adcc6e457664dfb7a104620698c300d5d204bdbb458138cad5f933d521"
     }
   ],
   "edges": [
@@ -625,6 +677,20 @@
       "targetId": "天文_1:038",
       "type": "same_topic_different_angle",
       "rationaleZh": "地学篇从日影和地面测量估算地球大小；天文篇解释为什么跟踪卫星轨道能更精密地了解地球的形状。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "化学_1:113",
+      "targetId": "气象_1:079",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "水晶常长成六边形的柱子，雪花则常有六个角。不同晶体都能长出规则的外形，但外形相似不说明内部结构相同。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "动物_2:035",
+      "targetId": "物理_1:075",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "动物篇从羽毛、体形等身体特点解释鸟为什么能飞；物理篇再比较鸟拍翅和飞机固定翼为什么都能飞。",
       "decision": "candidate"
     }
   ]
