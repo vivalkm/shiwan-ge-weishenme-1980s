@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-141-dfeb625a94",
+  "kind": "article_transcription",
+  "article_id": "植物_1:141",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "dfeb625a94d1eb3ecb9c3605e858a7d0f787c8616080617d512ccf36b3d28ade",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T19:46:29.412845+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation gloss in p003. Carried forward the complete unchanged transcription and extent evidence from article-C8-DEC19-植物_1-141-5b58c7c0c9; the p002 jué proof remains in that historical record and in the full-page evidence. The scan prints the Mandarin variant liàn; preserving it in the reader requires an article-scoped pinyin override because the stock generator uses liǎn. No original prose characters, punctuation, artwork, placements, or article boundaries changed.",
+  "pdf_pages": [
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "收敛〔liàn〕",
+      "after": "收敛",
+      "why": "The original prints the standalone Mandarin pronunciation variant liàn; retain it as scan evidence and in the article-scoped reader pinyin instead of inline prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Full PDF page 174, printed 159, including the part of article 141 and its figures. The complete original artwork is now isolated from running prose and folio. Focused scan reread for p002: 蕨〔jué〕 at the end of its printed line, with 类 at the beginning of the next line, on printed page 159. Unrotated PDF point rectangle [495, 536, 619, 574] confirms the brackets and acute accent on e."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Full PDF page 175, printed 160, including the part of article 141 and its figures. The complete original artwork is now isolated from running prose and folio. Focused scan reread for p003: 收敛〔liàn〕 at the end of the printed line, 的 beginning the next line, printed page 160. Unrotated PDF point rectangle [498, 321, 637, 362] clearly shows the standalone brackets and grave accent on a; it is not the stock third-tone liǎn."
+    }
+  ],
+  "images": []
+}

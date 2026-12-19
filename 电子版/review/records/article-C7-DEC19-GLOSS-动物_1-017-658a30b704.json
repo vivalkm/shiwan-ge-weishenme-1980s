@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-动物_1-017-658a30b704",
+  "kind": "article_transcription",
+  "article_id": "动物_1:017",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "658a30b7047f4e7e2efb16985e3c7a9f70164e96ab264d186d8f2396495f2648",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:46:22+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C6-B003-动物_1-017-5e3b767632. Compared original PDF 47 (printed 33), locating the exact standalone reading in p001 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 47, printed 33)",
+      "before": "牡蛎〔lì〕",
+      "after": "牡蛎",
+      "why": "Move only the original standalone lì gloss for 蛎 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Full original PDF page 47 (printed 33), p001: printed wording contains 牡蛎〔lì〕. Only the bracketed pronunciation lì is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Only article 017, ending with 邵沅. The next article starts on PDF 49."
+    }
+  ],
+  "images": []
+}

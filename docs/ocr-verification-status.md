@@ -2,6 +2,25 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 animal readings and historical pronunciation variants
+
+- Moved eight standalone printed glosses into their exact review records:
+  Animal I :011/:014/:017/:101/:109, Plant I :141, and Plant II :079/:111.
+  No original Han, punctuation, figures, or article boundaries changed.
+- Added narrowly scoped generator readings for the original `嘬食`
+  (`zuō shí`), `收敛` (`shōu liàn`), and `栟柑` (`bīng gān`) in
+  just their respective articles. Other articles keep their default
+  readings. The earlier `蕨〔jué〕` evidence in Plant I :141 remains intact.
+- Added sourced modern notes explaining why Venus is hotter than
+  Mercury and why many insects circle lights rather than flying straight
+  at them. The original prose and scope are unchanged.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable
+readings, 2,591 figures, 104 sourced modern notes, seven original errata,
+and 41 curated links. Continue with the next independently verified
+bird/plant phrases and exact citations; no owner decision pending.
+
+
 ## December 19 remaining verified botanical gloss checkpoint
 
 - Moved eight standalone printed readings in seven articles into exact

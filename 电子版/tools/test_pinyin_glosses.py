@@ -52,6 +52,20 @@ class PrintedGlossPinyinTests(unittest.TestCase):
         self.assertEqual(html.count('<ruby>萎<rt>wěi</rt></ruby>'), 2)
         self.assertEqual(E.rich(text, ''), text)
 
+    def test_historical_word_variant_is_article_scoped(self):
+        text = '收敛。'
+        self.assertEqual(self.both(text, '植物_1:141'), 'shōu liàn')
+        self.assertEqual(self.both(text, '植物_1:142'), 'shōu liǎn')
+        self.assertEqual(E.rich(text, ''), text)
+
+    def test_printed_plant_name_is_article_scoped(self):
+        self.assertEqual(self.both('栟柑。', '植物_2:079'), 'bīng gān')
+        self.assertEqual(self.both('栟柑。', '植物_2:080'), 'bēn gān')
+
+    def test_printed_animal_gloss_is_article_scoped(self):
+        self.assertEqual(self.both('嘬食。', '动物_1:011'), 'zuō shí')
+        self.assertEqual(self.both('嘬食。', '动物_1:012'), 'chuài shí')
+
 
 if __name__ == '__main__':
     unittest.main()

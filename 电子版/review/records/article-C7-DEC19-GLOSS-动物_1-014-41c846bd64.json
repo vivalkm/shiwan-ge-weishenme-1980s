@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-动物_1-014-41c846bd64",
+  "kind": "article_transcription",
+  "article_id": "动物_1:014",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "41c846bd64f9b00cc8b1c3093f859013ba5efb48ff894c78fce57d4f28d6c60e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:46:22+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C6-B003-动物_1-014-d22a96b564. Compared original PDF 42 (printed 28), locating the exact standalone reading in p001 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    42,
+    43,
+    44
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 42, printed 28)",
+      "before": "黄蚬〔xiǎn〕",
+      "after": "黄蚬",
+      "why": "Move only the original standalone xiǎn gloss for 蚬 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Full original PDF page 42 (printed 28), p001: printed wording contains 黄蚬〔xiǎn〕. Only the bracketed pronunciation xiǎn is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 43,
+      "view": "full_page",
+      "note": "Aquarium and labeled water-opening diagrams, with paragraphs p002 through the first part of p005."
+    },
+    {
+      "pdf_page": 44,
+      "view": "full_page",
+      "note": "Ends with signed credit 胡振渊 before article 015. Checked 40 升."
+    }
+  ],
+  "images": []
+}

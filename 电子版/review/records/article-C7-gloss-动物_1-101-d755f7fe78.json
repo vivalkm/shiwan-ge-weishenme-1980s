@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-动物_1-101-d755f7fe78",
+  "kind": "article_transcription",
+  "article_id": "动物_1:101",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "d755f7fe7836ed4338efec5ee54d1d7431be6b0a33feb3f98c08f271aedd8897",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:45:26.598Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 施鼎均.\nbody: Complete original descriptive zoology and signed boundaries checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Both original illustrations already complete.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 printed gloss recheck: original PDF 187 (printed 173), p001: 鳖[biē] at line end; next line begins 叫甲鱼，. Removed only the bracketed pronunciation gloss from reader prose. Preserved the original Han, word segmentation by meaning, and punctuation. Stock full-paragraph pinyin preserves biē for 鳖. Other checks carry forward from article-C8-DEC17-动物_1-101-9ba169ddd7.",
+  "pdf_pages": [
+    187,
+    188,
+    189
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "鳖叫甲鱼",
+      "after": "鳖〔biē〕叫甲鱼",
+      "why": "Original PDF187 includes the first-tone pronunciation and original angled brackets."
+    },
+    {
+      "target": "p001",
+      "before": "鳖〔biē〕叫甲鱼，",
+      "after": "鳖叫甲鱼，",
+      "why": "Original PDF 187 (printed 173) confirms a standalone pronunciation gloss for 鳖; retained the word, neighboring text and punctuation, and recorded the original gloss here."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Original PDF 187 in the complete target article; corresponding text and artwork checked. Magnified original at 213 dpi: 鳖[biē] at line end; next line begins 叫甲鱼，."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Original PDF 188 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF 189 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

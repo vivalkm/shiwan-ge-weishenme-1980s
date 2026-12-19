@@ -10,6 +10,12 @@ HAN_RUN = re.compile(r'[\u4e00-\u9fff]+')
 PROSE_GLOSSES = {
     '气象_1:086': (('霿淞', ('mèng', 'sōng')),),
     '植物_1:001': (('萎蔫', ('wěi', 'niān')),),
+    # Plant I :141 p003, PDF 175 / printed 160: 收敛〔liàn〕.
+    '植物_1:141': (('收敛', ('shōu', 'liàn')),),
+    # Plant II :079 p005, PDF 169 / printed 154: 栟〔bīng〕柑.
+    '植物_2:079': (('栟柑', ('bīng', 'gān')),),
+    # Animal I :011 p001, PDF 37 / printed 23: 嘬〔zuō〕食.
+    '动物_1:011': (('嘬食', ('zuō', 'shí')),),
 }
 
 

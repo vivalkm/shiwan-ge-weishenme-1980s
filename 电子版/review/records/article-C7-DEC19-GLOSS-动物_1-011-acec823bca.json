@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-动物_1-011-acec823bca",
+  "kind": "article_transcription",
+  "article_id": "动物_1:011",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "acec823bcaf089ccec98fbac4762a1b3fa98dd9b1cd53bd202a79ae2cd2065d0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:46:43+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C6-B002-动物_1-011-e818e847ba. Compared original PDF 37 (printed 23), locating the exact standalone reading in p001 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 37, printed 23)",
+      "before": "嘬〔zuō〕食",
+      "after": "嘬食",
+      "why": "Move only the original standalone zuō gloss for 嘬 out of reader prose, with scan notation preserved here. The article-scoped reader pronunciation preserves the printed reading for 嘬食; adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Full original PDF page 37 (printed 23), p001: printed wording contains 嘬〔zuō〕食. Only the bracketed pronunciation zuō is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Uncaptioned pond snail drawing and paragraphs spanning the page. The printed 6～7 is in the prose."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "The article closes with 胡振渊 above the heading of 012."
+    }
+  ],
+  "images": []
+}
