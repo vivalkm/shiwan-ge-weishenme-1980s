@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-气象_1-086-92d8813156",
+  "kind": "article_transcription",
+  "article_id": "气象_1:086",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "92d8813156a526c7f18abf87c44e6e5889ef3ec80d6cfc550379996a52893837",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:08:51.892Z",
+  "method": "Independent complete scan-to-text comparison during correction pass.\ntitle_author: Compared the printed heading and closing credit 王鹏飞.\nbody: Complete original safe weather prose and signature checked.\nformulas_tables: Compared printed quantities, symbolic text and any structured content against the original.\nfigures_captions: Recovered original frames and tree bases without prose and moved the later PDF178 image after its source paragraph.\nomissions_duplicates: Independent read from heading through closing credit with original folio seams and paragraph order.\narticle_boundaries: Compared start and end against adjacent article headings and signed credits.\nC7 gloss recheck: On PDF 177 (printed 162), p001 prints 霿 at the end of one line, followed by [mèng]淞 on the next line. The transcribed original is 霿〔mèng〕淞. Retained the historical word 霿淞, removing only the pronunciation gloss from editable reader prose. Other checks carry forward from article-C8-DEC17-气象_1-086-1009f9ba4b.",
+  "pdf_pages": [
+    177,
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-fog-droplets-near-branch",
+      "before": "assets/restored/气象_1/086-fog-droplets-near-branch.png",
+      "after": "assets/restored/气象_1/086-fog-droplets-near-branch-full.png",
+      "why": "Original complete figure PDF 177, normalized box (0.101, 0.687, 0.438, 0.876)."
+    },
+    {
+      "target": "fig-rime-coated-trees",
+      "before": "assets/restored/气象_1/086-rime-coated-trees.png",
+      "after": "assets/restored/气象_1/086-rime-coated-trees-full.png",
+      "why": "Original complete figure PDF 178, normalized box (0.168, 0.571, 0.536, 0.89)."
+    },
+    {
+      "target": "fig-rime-coated-trees",
+      "before": "position 0",
+      "after": "after p002",
+      "why": "Restored the figure’s position relative to the original scan’s referencing prose."
+    },
+    {
+      "target": "p001",
+      "before": "霿〔mèng〕淞",
+      "after": "霿淞",
+      "why": "PDF 177 (printed 162) confirms that mèng is a standalone pronunciation gloss for the first character 霿, not part of the historical term. Preserved the word and logged the original gloss."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Original PDF 177 in the complete target article; corresponding text and artwork checked. The p001 gloss is at the lower right, next to the illustration: 霿 at line end, [mèng]淞 at the next line start."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Original PDF 178 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Original PDF 179 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

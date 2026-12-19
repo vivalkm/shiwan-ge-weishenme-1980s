@@ -17,11 +17,11 @@ from pathlib import Path
 import baseline as B
 from import_source import read_json, validate
 import review as R
+import pinyin_glosses as PG
 
 APP = Path(__file__).resolve().parents[1]
 SCHEMA = B.ROOT / 'docs/migration/article.schema.json'
 CJK = re.compile(r'[\u4e00-\u9fff]')
-CJK_RUN = re.compile(r'[\u4e00-\u9fff]+')
 
 
 def enabled(app=APP):
@@ -35,14 +35,13 @@ def local_path(root, relative):
     return path
 
 
-def syllables(text):
+def syllables(text, article_id=None):
     sys.path.insert(0, str(APP / '.work/vendor'))
     try:
         from pypinyin import pinyin, Style
     except ImportError as exc:
         raise ValueError('Edited text requires pypinyin; run tools/swhy.py setup') from exc
-    return ' '.join(x[0] for run in CJK_RUN.findall(text)
-                    for x in pinyin(run, style=Style.TONE, heteronym=False))
+    return PG.syllables(text, pinyin, Style.TONE, article_id)
 
 
 @lru_cache(maxsize=1)
@@ -62,7 +61,7 @@ def fingerprint(app=APP):
     paths += [Path(__file__), SCHEMA, app / 'requirements-publish.txt', app / 'tools/pipeline.json',
               app / 'tools/import_source.py', app / 'tools/export_html.py']
     paths += [Path(R.__file__), R.SCHEMA]
-    paths += [app / 'tools/body_blocks.py']
+    paths += [app / 'tools/body_blocks.py', Path(PG.__file__)]
     paths += list((app / 'review').rglob('*.json'))
     h = hashlib.sha256()
     for path in sorted(paths, key=str):
@@ -145,7 +144,8 @@ def generate(app=APP):
             out['blocks'] = copy.deepcopy(blocks)
             out['verification'] = effective_review
             if not unchanged or len(out.get('py', [])) != len(paras):
-                out['py'] = [syllables(p) for p in paras]
+                out['py'] = [syllables(b['text'], aid if b['kind'] == 'paragraph' else None)
+                             for b in blocks]
             if not unchanged or a['title'] != old.get('title'):
                 sentence = re.split(r'[。！？]', ''.join(paras), maxsplit=1)[0]
                 out['summary'] = sentence[:76] + ('…' if len(sentence) > 76 else '。')

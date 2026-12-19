@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-026-4f9a6db972",
+  "kind": "article_transcription",
+  "article_id": "气象_1:026",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "4f9a6db9722bd5a6997679f54a63621437f79dfb4381f12b1158fabf157b846e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:10:06+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C8-DEC17-气象_1-026-9f66c8b8bb. Directly compared p001 against the original PDF 69 (printed 54), confirming the standalone pronunciation gloss and adjacent original words and punctuation. The printed gloss is preserved in this record. All other reviewed text, title, author, figures, page extents, and boundaries are unchanged, so the prior full-page comparison still supports them.",
+  "pdf_pages": [
+    69,
+    70,
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 69, printed 54)",
+      "before": "若羌〔qiāng〕，",
+      "after": "若羌，",
+      "why": "Move only the original pronunciation gloss qiāng for 羌 out of the display transcription and preserve it here. Original Chinese characters and surrounding punctuation are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Full PDF page 69 (printed 54), p001: original wording contains 若羌〔qiāng〕，. The standalone printed reading qiāng follows 羌; preserve all original surrounding Chinese prose and punctuation."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Original PDF 70 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Original PDF 71 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Original PDF 72 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-111-66939abdc5",
+  "kind": "article_transcription",
+  "article_id": "气象_1:111",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "66939abdc52773959f16f22b02280610441c2c52a43e364a34d4e84bd1950280",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:10:00Z",
+  "method": "Checked the standalone printed pronunciation against the original scan at PDF 227 / printed page 212. Preserved the original gloss in evidence and the word in the reader; all other text and illustrations are unchanged. Complete scan checks and extent carried forward from article-C6-B291-气象_1-111-9ba5c98e81.",
+  "pdf_pages": [
+    227,
+    228,
+    229
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "祛〔qū〕病",
+      "after": "祛病",
+      "why": "Printed qū is a standalone pronunciation gloss for 祛. The reader’s pronunciation option handles the character separately."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Original PDF 227 / printed 212, paragraph p002. The printed reading qū follows 祛 and precedes 病; only this gloss is omitted from reader prose."
+    },
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "Full PDF page 228, printed 213, including the part of article 111 and its figures."
+    },
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Full PDF page 229, printed 214, including the part of article 111 and its figures."
+    }
+  ],
+  "images": []
+}

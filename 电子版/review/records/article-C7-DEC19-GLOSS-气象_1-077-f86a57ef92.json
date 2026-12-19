@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-077-f86a57ef92",
+  "kind": "article_transcription",
+  "article_id": "气象_1:077",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "f86a57ef92e4d0cefe0e229f6667807b0205d77cc63f5b3b36642354e9e7fa44",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:08:07+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C6-B283-气象_1-077-e92f99fe23. Directly compared p003 against the original PDF 166 (printed 151), confirming the standalone pinyin annotation and adjacent original words and punctuation. Preserved the scan reading in this record. All other reviewed text, title, author, figure, page extents, and boundaries are unchanged; the prior full-page review is retained.",
+  "pdf_pages": [
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003 (PDF 166, printed 151)",
+      "before": "雾翳〔yì〕完全消散，",
+      "after": "雾翳完全消散，",
+      "why": "Move only the original standalone pronunciation gloss for 翳 out of the display transcription and preserve the printed yì here. No Chinese character or original surrounding punctuation changes."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Full PDF page 165, printed 150, including the part of article 077 and its figures."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Full PDF page 166 (printed 151), p003 continuation near the top: original phrase 雾翳〔yì〕完全消散，. The standalone printed yì gloss follows 翳; keep the Chinese and following comma exactly."
+    }
+  ],
+  "images": []
+}

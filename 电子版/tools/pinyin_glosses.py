@@ -1,0 +1,25 @@
+"""Pinned article-level pronunciations preserved from the original scans."""
+import re
+
+
+HAN_RUN = re.compile(r'[\u4e00-\u9fff]+')
+
+# Weather I :086, p001, PDF 177 / printed 162: 霿〔mèng〕淞.
+# The standalone gloss stays in the review record, not the reading text.
+PROSE_GLOSSES = {'气象_1:086': (('霿淞', ('mèng', 'sōng')),)}
+
+
+def syllables(text, pinyin, tone_style, article_id=None):
+    readings = []
+    overrides = PROSE_GLOSSES.get(article_id, ())
+    for run in HAN_RUN.findall(text):
+        tokens = [item[0] for item in pinyin(run, style=tone_style, heteronym=False)]
+        for word, replacement in overrides:
+            start = run.find(word)
+            while start != -1:
+                if len(tokens) != len(run) or len(word) != len(replacement):
+                    raise ValueError(f'{article_id}: printed-gloss pinyin alignment failed')
+                tokens[start:start + len(word)] = replacement
+                start = run.find(word, start + len(word))
+        readings.extend(tokens)
+    return ' '.join(readings)

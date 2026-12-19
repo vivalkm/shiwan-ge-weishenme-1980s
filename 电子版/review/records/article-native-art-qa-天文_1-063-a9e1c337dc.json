@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-天文_1-063-a9e1c337dc",
+  "kind": "article_transcription",
+  "article_id": "天文_1:063",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "a9e1c337dc34684d47f76ccb359fded485ff01dae6478bf3d19e179b45ba4a19",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:11:38.481811+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.\nNative visual follow-up: inspected the printed page 135 original against the current reader crop, isolated all three complete lunar occultation panels, and compared all unchanged text, block positions, and source coverage with the preceding established transcription review.\nNative visual follow-up: compared the original motion-sequence illustration on printed page 135 with the legacy crop. Excluded adjacent prose using the blank source gutter while confirming both arrowheads, lunar outlines, stars, and line ends were retained. The three-panel illustration, article text, and source coverage are unchanged.",
+  "pdf_pages": [
+    148,
+    149,
+    150
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "南天",
+      "after": "李竞",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p002",
+      "before": "如果以角度来测量，月亮是个直径约半度的天体，在天上自西向东运动平均以每天13度的速率在星空穿行，用27天多的时间周天一圈。一个这么大的圆盘，掩遮背景上星星是经常有的现象。如果月亮是个有大气圈的天体，当月掩星之前，将要被掩的星星的亮度会逐渐减弱，接着再消失在月亮东边缘；过一会儿，被掩的星隐约地从西边缘探出头来，一点点变亮，当月亮向东远去后，星星才完全复原。然而，早在几百年前，天文学家用望远镜观测月掩星时就已发现，被掩的星是瞬息即逝地立即消失，而后又干净利落地复现。从那时起人们已知道，月亮上没有大气。这是月掩星现象对人类认识宇宙一个贡献。",
+      "after": "如果以角度来测量，月亮是个直径约半度的天体，在天上自西向东运动，平均以每天13度的速率在星空穿行，用27天多的时间周天一圈。一个这么大的圆盘，掩遮背景上星星是经常有的现象。如果月亮是个有大气圈的天体，当月掩星之前，将要被掩的星星的亮度会逐渐减弱，接着再消失在月亮东边缘；过一会儿，被掩的星隐约地从西边缘探出头来，一点点变亮，当月亮向东远去后，星星才完全复原。然而，早在几百年前，天文学家用望远镜观测月掩星时就已发现，被掩的星是瞬息即逝地立即消失，而后又干净利落地复现。从那时起人们已知道，月亮上没有大气。这是月掩星现象对人类认识宇宙的一个贡献。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig001",
+      "before": "",
+      "after": "assets/restored/天文_1/063-p149-ocr-01.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/天文_1/063-p149-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "p003",
+      "before": "为什么月掩星到今天仍是天文学家的研究课题，又是天文爱好者观测对象呢？总的来说，人类对月亮的运动规律，已有了很好的了解：月亮和地球在相互引力作用下，绕地球公转。然而，月亮在天上的视轨迹却是一幅十分复杂的图象，时快时慢，左摇右摆。难怪前人要用“月躔（chan］”一词来形容月亮的古怪轨迹了！造成这一事实的原因，除了太阳和行星都对月亮施加引力影响外，地球和月亮的本身结构并不是那么简单的、均匀的，也是一个重要原因，所以，仔细地观测月掩星，精确地记录掩星从开始（称为掩始）到结束（称为掩终）的时刻和方位，对比理论计算和实测差异，找出根源所在，就能够进而改善月亮运动理论和地球物质分布理论月亮还遮掩它视轨道附近的射电源、红外源和X射线源。五十年代，正是根据月掩金牛座强射电源的实测，才成功地指出，这是公元1054年超新星一—蟹状星云辐射出的光源的遗迹。",
+      "after": "为什么月掩星到今天仍是天文学家的研究课题，又是天文爱好者的观测对象呢？总的来说，人类对月亮的运动规律，已有了很好的了解：月亮和地球在相互引力作用下，绕地球公转。然而，月亮在天上的视轨迹却是一幅十分复杂的图象，时快时慢，左摇右摆。难怪前人要用“月躔〔chán〕”一词来形容月亮的古怪轨迹了！造成这一事实的原因，除了太阳和行星都对月亮施加引力影响外，地球和月亮的本身结构并不是那么简单的、均匀的，也是一个重要原因。所以，仔细地观测月掩星，精确地记录掩星从开始（称为掩始）到结束（称为掩终）的时刻和方位，对比理论计算和实测的差异，找出根源所在，就能够进而改善月亮运动理论和地球物质分布理论。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p003a",
+      "before": "",
+      "after": "月亮还遮掩它的视轨道附近的射电源、红外源和X射线源。五十年代，正是根据月掩金牛座强射电源的实测，才成功地指出，这是公元1054年超新星——蟹状星云辐射出的光源的遗迹。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig002",
+      "before": "assets/restored/天文_1/063-p149-ocr-02.svg",
+      "after": "assets/restored/天文_1/063-lunar-occultation-three-panels-e56e0aaf1025.png",
+      "why": "Restored the original lower portion of the third panel (lunar disk, star tips, and bottom frame) from the verified source scan. The printed panels have no separately typeset caption; unchanged descriptive caption retained as reader metadata."
+    },
+    {
+      "target": "fig001",
+      "before": "assets/restored/天文_1/063-p149-ocr-01.svg",
+      "after": "assets/restored/天文_1/063-lunar-occultation-sequence-full-a4980fae4ba2.png",
+      "why": "Removed fragments of neighboring printed prose without removing artwork. Retained the existing reader caption and archived the old crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Printed page 134; original scan shows 天文_1:062 then 天文_1:063."
+    },
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed page 135; original scan shows 天文_1:063. Native figure rectangle [145, 604, 235, 916] points was visually checked at 3.1x; it includes all three source panels and excludes the surrounding prose and printed folio. Motion sequence checked within PDF point bounds [320, 101, 659, 481] at 3.1x. The lower-left knockout [320, 234, 438, 481] excludes only adjacent printed prose, separated from the drawing by white margin."
+    },
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "Printed page 136; original scan shows 天文_1:063 then 天文_1:064."
+    }
+  ],
+  "images": []
+}

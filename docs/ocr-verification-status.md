@@ -2,6 +2,31 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 late-morning scan cleanup
+
+- Weather I :026, :027, :034, :077, :086 and :111: removed only standalone
+  printed pronunciation glosses from reader prose. The original Han
+  characters, full readings and page locators remain in the verification
+  records. Weather I :086 uses the scan's `mèng` for 霿淞 in both publishers;
+  the library's default tone is different. The override is scoped to this
+  article and phrase, with regression tests.
+- Astronomy I :001 (PDF 16 / printed 2): reunited two crops of a single
+  original orbit cartoon; no redrawing or original prose changes.
+  Astronomy I :063 (PDF 149 / printed 135): replaced the contaminated crop
+  with the complete lunar-occultation sequence. The other panel and labels
+  remain unchanged. Display count drops by one because the :001 artwork is
+  one figure, not two.
+- Added nine sourced notes: bowhead longevity, ancient date seed germination,
+  baleen whale consumption, two measured weather updates, Fermat's Last
+  Theorem, the planar honeycomb theorem, old Pacific ocean crust, and
+  a massive star. These stay separate from the scan-verified prose.
+
+Current checkpoint: 1,635 scan-verified originals, 1,637 searchable readings,
+2,589 displayed figures, 86 sourced modern notes, and 35 curated links.
+Keep going with the next non-overlapping scan and source-backed note tasks;
+report only real blockers and meaningful results.
+
+
 ## December 19 content review
 
 - C6-B163, Math I :006 (PDF 28 / printed 14): restored the printed glyph

@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse, collections, hashlib, json, os, re, sqlite3, subprocess, sys
 from contextlib import closing
 from pathlib import Path
+import pinyin_glosses as PG
 
 from verified_reader_scope import (
     PREFIX, SCHEMA_FILE, Frozen, article_path, dataset, project,
@@ -10,7 +11,6 @@ from verified_reader_scope import (
 )
 
 CJK=re.compile(r'[\u4e00-\u9fff]')
-RUNS=re.compile(r'[\u4e00-\u9fff]+')
 APPDATA='verified-reader-v1'
 SHELL_FILES=('index.html','assets/app.css','assets/app.js','assets/reader-routes.js')
 SEARCH_HELPER='assets/reader-search.js'
@@ -115,8 +115,8 @@ def focused_fields(article, approved_gallery):
     return out
 
 
-def pinyins(text):
-    return ' '.join(x[0] for r in RUNS.findall(text) for x in pinyin(r,style=Style.TONE,heteronym=False))
+def pinyins(text, article_id=None):
+    return PG.syllables(text, pinyin, Style.TONE, article_id)
 
 def warning_pinyins(text):
     syllables=pinyins(text)
@@ -332,7 +332,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             searchable=[b for b in blocks if b['id'] not in affected]
             focused=focused_fields(dict(canon,blocks=searchable),imgs)
             search_fields[aid]=focused
-            sy=[pinyins(t) for t in parts]
+            sy=[pinyins(b['text'], aid if b['kind'] == 'paragraph' else None) for b in blocks]
             require(all(len(CJK.findall(t))==len(z.split()) for t,z in zip(parts,sy)),'Original render pinyin alignment failed: '+aid)
             body=''.join(b['text'] for b in searchable if b['kind']!='illustration')
             first=re.split(r'[。！？]',body,maxsplit=1)[0]
@@ -379,6 +379,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         h.update(APPDATA.encode())
         h.update(COMMIT.encode())
         h.update(sha(Path(__file__).read_bytes()).encode())
+        h.update(sha(Path(PG.__file__).read_bytes()).encode())
         h.update(meta['eligible_source_digest'].encode())
         for vid in vdata:
             write_js(work,'vols/'+vid+'.js','SWHY_VOL['+json.dumps(vdata[vid]['meta']['id'],ensure_ascii=False)+']',vdata[vid])

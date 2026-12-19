@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-027-40740257fd",
+  "kind": "article_transcription",
+  "article_id": "气象_1:027",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "40740257fd00328a71ad5f1b7eeb4456ebe8f4cb3a8a093e0d989ac5fb35c3a9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:10:06+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C8-DEC17-气象_1-027-70fcd4faa2. Directly compared p002 against the original PDF 72 (printed 57), confirming the standalone pronunciation gloss and adjacent original words and punctuation. The printed gloss is preserved in this record. All other reviewed text, title, author, figures, page extents, and boundaries are unchanged, so the prior full-page comparison still supports them.",
+  "pdf_pages": [
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 (PDF 72, printed 57)",
+      "before": "盎〔àng〕然，",
+      "after": "盎然，",
+      "why": "Move only the original pronunciation gloss àng for 盎 out of the display transcription and preserve it here. Original Chinese characters and surrounding punctuation are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Full PDF page 72 (printed 57), p002: original wording contains 盎〔àng〕然，. The standalone printed reading àng follows 盎; preserve all original surrounding Chinese prose and punctuation."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Original PDF 73 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
