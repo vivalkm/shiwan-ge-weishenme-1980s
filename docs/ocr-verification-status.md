@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain the historical shape changes of Jupiter's Great Red Spot
+
+Astronomy I :078 now has a separate sourced comparison of the storm's
+measured widths during the 1979 Voyager flybys and 2014 Hubble observations,
+without asserting a present-day size or trend. The original article is
+unchanged.
+
 ### Explain deep-diving whales and hydrogen beyond lunar orbit
 
 Animal II :118 now distinguishes separate observed extreme dives of a
