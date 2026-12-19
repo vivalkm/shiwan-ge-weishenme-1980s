@@ -11,6 +11,12 @@ Last checkpoint: 2026-12-19 (America/Los_Angeles).
 - C6-B163, Math I :003 (PDF 20 / printed 6): restored the missing 的 in
   the right-addition rule for Roman numerals. The adjacent left-subtraction
   rule was already correct and is unchanged.
+- C6-B219, Plant I :103 (PDF 253 / printed 238): restored the missing 的
+  in the description of the southern forest's herbaceous layer. The original
+  tree-fern illustration already matched and is unchanged.
+- Astronomy I :015 (PDF 47 / printed 33): restored the complete star
+  chart and the full drawing of a reader holding it. Removed adjacent prose
+  fragments from the chart crop; original article text is unchanged.
 - Astronomy I :072 and :017 gained sourced modern notes about Venus's
   cloud composition and the first observed neutron-star merger. Earth
   Science I :035 gained an always-visible explanation of why reported
@@ -25,6 +31,21 @@ Last checkpoint: 2026-12-19 (America/Los_Angeles).
   metadata alone. Plant I :092 is not the clean split suggested by its
   metadata. Earth Science I :118 has a confirmed civilian diagram on
   PDF 283 / printed 270, but that finding does not clear its separate hold.
+
+Content totals for this checkpoint: 1,635 scan-verified originals across
+14 volumes, 1,637 searchable readings, 77 sourced modern notes, and 35
+curated related-reading links. Contextual safety notices are counted separately.
+
+
+### Reader note layout
+
+Use one always-visible `现代补注 · 非原书内容` section for legacy,
+contextual, and sourced additions. Keep their attribution and citations;
+inline safety warnings remain adjacent to the corresponding original text
+and keep their pinyin behavior. The reading-guide toggle does not hide
+modern notes. Remove `低频友好` / `低频提示` from the guide and static
+article exporter; the internal uncommon-character estimate was not a useful
+standalone reading recommendation.
 
 ## Working offline reader
 

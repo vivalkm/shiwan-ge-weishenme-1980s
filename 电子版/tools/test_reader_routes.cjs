@@ -732,12 +732,15 @@ test('an edited reading uses a regular route and displays a distinct safety note
  await a.button('btn-print');
  assert.ok(a.printHtml.indexOf('Do not imitate') >= 0);
  assert.ok(a.printHtml.indexOf('Do not imitate') < a.printHtml.indexOf('Synthetic harmless fixture'));
- assert.doesNotMatch(a.original,/Safety fixture/);
+ assert.match(a.original,/class="modern-note-safety article-safety-lead"[^>]*aria-label="安全提示"/);
+ assert.match(a.original,/Safety fixture &amp; context/);
+ assert.doesNotMatch(a.original,/Modern science fixture/);
  assert.equal(a.modern.section.hidden,false);
- assert.match(a.modern.section.innerHTML,/class="modern-note-safety"/);
- assert.match(a.modern.section.innerHTML,/Safety fixture &amp; context/);
- await a.hash(H(C,id('化学_1:001')));
+ assert.match(a.modern.section.innerHTML,/Modern science fixture/);
+ assert.match(a.modern.section.innerHTML,/href="https:\/\/science\.nasa\.gov\/test-page"/);
  assert.doesNotMatch(a.modern.section.innerHTML,/Safety fixture/);
+ await a.hash(H(C,id('化学_1:001')));
+ assert.doesNotMatch(a.modern.section.innerHTML,/Modern science fixture/);
 });
 
 
@@ -751,22 +754,23 @@ test('a footer-placed editorial note stays visible at notes=0 and leaves inline 
    sources:[{url:'https://science.nasa.gov/sun/sunspots/',label:'NASA science',role:'science'},
             {url:'https://eclipse.aas.org/eye-safety',label:'AAS eye safety',role:'safety'}]};
  const a=await setup(H(C,id('化学_1:136')+'&notes=0&py=1'),[],f);
- assert.equal(a.modern.section.hidden,true);
- assert.doesNotMatch(a.modern.section.innerHTML,/No duplicated top warning|Modern explanation/);
- assert.match(a.notes,/当代科学进展 · 按主题补注/);
- assert.match(a.notes,/Modern explanation unchanged &amp; plain/);
- assert.match(a.notes,/科学来源[^]*science.nasa.gov[^]*观测安全参考[^]*eclipse.aas.org/);
- assert.doesNotMatch(a.notes,/展开 0 条|No duplicated top warning/);
+ assert.equal(a.modern.section.hidden,false);
+ assert.match(a.modern.section.innerHTML,/现代补注 · 非原书内容/);
+ assert.match(a.modern.section.innerHTML,/Modern explanation unchanged &amp; plain/);
+ assert.match(a.modern.section.innerHTML,/科学来源[^]*science.nasa.gov[^]*观测安全参考[^]*eclipse.aas.org/);
+ assert.doesNotMatch(a.original+a.notes+a.modern.section.innerHTML,/当代科学进展 · 按主题补注|展开 0 条|No duplicated top warning/);
  assert.match(a.original,/<ruby>注<rt>zhù<\/rt><\/ruby>/);
  await a.button('btn-pinyin');
  assert.match(a.original,/<p>注意<\/p>/);
- assert.match(a.notes,/Modern explanation unchanged/);
+ assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
+ assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
  await a.button('btn-print');
  assert.match(a.printHtml,/<p>注意<\/p>/);
  await a.button('btn-notes');
- assert.match(a.notes,/Modern explanation unchanged/);
- await a.hash(H(C,id('化学_1:001')+'&notes=0'));
+ assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
  assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
+ await a.hash(H(C,id('化学_1:001')+'&notes=0'));
+ assert.doesNotMatch(a.modern.section.innerHTML,/Modern explanation unchanged/);
 });
 
 function pinyinFixture(options={}) {

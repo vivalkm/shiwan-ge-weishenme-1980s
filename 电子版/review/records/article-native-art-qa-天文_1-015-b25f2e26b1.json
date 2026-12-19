@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-天文_1-015-b25f2e26b1",
+  "kind": "article_transcription",
+  "article_id": "天文_1:015",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "b25f2e26b1183090a1911b0362419dbc70b3d076ad0d27f3d3c55e924e9b07bf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T18:30:59.096299+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.\nNative visual follow-up: compared both original figures on printed page 33 with the existing reader assets; rendered tighter/full crops while preserving all text, captions, block positions, and previously verified source coverage.",
+  "pdf_pages": [
+    47,
+    48
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么星图上方向和地图相反？",
+      "after": "为什么星图上的方向和地图相反？",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "author",
+      "before": "我们都见过地",
+      "after": "卞德培",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "图，也使用过地图。地图的方向，我们很熟悉，都是上北、下南、左西、右东外。把地图平摊在桌子上，它同实际生活中的方向完全一致。",
+      "after": "我们都见过地图，也使用过地图。地图的方向，我们很熟悉，都是上北、下南、左西、右东，没有一张地图是例外。把地图平摊在桌子上，它同实际生活中的方向完全一致。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig008",
+      "before": "",
+      "after": "assets/restored/天文_1/015-p047-ocr-08.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig009",
+      "before": "",
+      "after": "assets/restored/天文_1/015-p047-ocr-09.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig008",
+      "before": "assets/restored/天文_1/015-p047-ocr-08.svg",
+      "after": "assets/restored/天文_1/015-cardinal-star-chart-full-ffc69b3af83b.png",
+      "why": "Recropped the complete original star chart and its four directional labels without fragments of adjacent printed prose."
+    },
+    {
+      "target": "fig009",
+      "before": "assets/restored/天文_1/015-p047-ocr-09.svg",
+      "after": "assets/restored/天文_1/015-holding-star-chart-full-9a6402137bc9.png",
+      "why": "Restored the right tip of the original chart and complete outline of the child's head."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed page 33; original scan shows 天文_1:014 then 天文_1:015. Visually checked native rectangles [113, 378, 470, 738] (round chart) and [568, 751, 683, 933] (child holding chart) in PDF points at 3.1x."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed page 34; original scan shows 天文_1:015 then 天文_1:016."
+    }
+  ],
+  "images": []
+}

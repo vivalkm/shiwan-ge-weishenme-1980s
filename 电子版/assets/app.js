@@ -19,7 +19,7 @@
   var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
   var conceptMap = {};
   C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
-  var volCache = {}, searchData = null, loadingSearch = null, progressOpen = false;
+  var volCache = {}, searchData = null, loadingSearch = null;
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -131,7 +131,6 @@
       state.n = resolved.n;
       bookmarkPendingNav = false;
       bookmarkEligibleRoute = bookmarkExactRoute(request, resolved, d);
-      progressOpen = false;
       writeHash();
       if (starting) bind();
       render(); $('main').scrollTop = 0;
@@ -197,71 +196,63 @@
     return list.length;
   }
   function currentArticle(data) { return data.articles[state.n - 1] || null; }
-  function ownNotesHtml(a) {
-    return (a.notes || []).map(function (x) {
-      var host = (x.sources || []).map(function (u) {
-        var m = /^https?:\/\/([^/]+)/.exec(u); return m ? m[1] : u;
-      }).join('、');
-      return '<div class="progress-item own"><div><span class="yr">' + esc(x.year || '今天') + '</span>' +
-        '<span class="pt">' + (x.kind === 'correction' ? '今天的认识（更正）：' : '') + esc(x.title) + '</span></div>' +
-        (x.kind === 'correction' && x.quote ? '<div class="src">原文：「' + esc(x.quote) + '」</div>' : '') +
-        '<div class="ptext">' + esc(x.text) + '</div>' +
-        (state.kids ? '' : '<div class="src">来源：' + esc(host) + '</div>') + '</div>';
-    }).join('');
+  function modernNoteSources(sources) {
+    if (!sources.length) return '';
+    return '<p class="modern-note-meta">' + esc(sources.label || '参考来源') + '</p><ul>' + sources.map(function (source) {
+      return '<li>' + (source.href ? '<a class="modern-note-source" href="' + esc(source.href) +
+        '" target="_blank" rel="noopener noreferrer">' + esc(source.title) + '</a>' : esc(source.title)) +
+        (source.published ? '（发布日期：<time datetime="' + esc(source.published) + '">' +
+        esc(source.published) + '</time>）' : '') + '</li>';
+    }).join('') + '</ul>';
   }
-  function progressEditorialNote(a) {
-    var note = a && a.editorialModernNote;
-    return note && note.placement === 'progress' ? note : null;
+  function modernNoteCard(note) {
+    return '<div class="modern-note"><h3>' + esc(note.title) + '</h3>' +
+      (note.meta ? '<p class="modern-note-meta">' + esc(note.meta) + '</p>' : '') +
+      (note.asOf ? '<p class="modern-note-date">核对日期：<time datetime="' + esc(note.asOf) + '">' +
+        esc(note.asOf) + '</time></p>' : '') +
+      (note.quote ? '<p class="modern-note-meta">原文：「' + esc(note.quote) + '」</p>' : '') +
+      '<p class="modern-note-text">' + esc(note.text) + '</p>' +
+      (note.sourceGroups || []).map(modernNoteSources).join('') + '</div>';
   }
-  function editorialProgressHtml(note) {
-    function sources(role, title) {
-      var links = note.sources.filter(function (s) { return s.role === role; }).map(function (s) {
-        return '<li><a class="modern-note-source" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' +
-          esc(s.label) + '</a></li>';
-      }).join('');
-      return links ? '<div class="src">' + title + '</div><ul>' + links + '</ul>' : '';
-    }
-    return '<div class="progress-item own editorial-progress-note"><div class="src">非原书内容</div>' +
-      '<p class="ptext modern-note-text">' + esc(note.text) + '</p>' +
-      sources('science', '科学来源') + sources('safety', '观测安全参考') + '</div>';
+  function legacyModernSource(source) {
+    // Legacy sources also include plain-text publication names; keep them as text.
+    var href = '';
+    try {
+      var url = new URL(String(source));
+      if ((url.protocol === 'http:' || url.protocol === 'https:') && !url.username && !url.password) href = url.href;
+    } catch (_) {}
+    return {title: source, href: href};
   }
-  function progressHtml(a, v) {
-    var editorial = progressEditorialNote(a);
-    var items = state.notes ? (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean) : [];
-    var sub = state.notes && C.subjects[(CAT[v] || {}).subject];
-    var own = state.notes ? (a.notes || []).length : 0;
-    var total = own + items.length + ((sub && !state.kids) ? 1 : 0);
-    var html = '<div class="progress-card"><div class="note-head"><span>当代科学进展 · 按主题补注</span>' +
-      (editorial && !total ? '' : '<button class="prog-toggle" id="prog-toggle">' +
-        (progressOpen ? '收起' : '展开 ' + total + ' 条补注') + '</button>') + '</div>';
-    if (editorial) {
-      html += editorialProgressHtml(editorial);
-      if (!total) return html + '</div>';
-    }
-    if (!progressOpen) {
-      var c = items[0], n = own ? a.notes[0] : (c && c.note);
-      html += '<div class="progress-intro">本书成书于 1980 年代，此处按本篇主题补入此后确立的科学进展。</div>' +
-        (n ? '<div class="progress-item compact"><span class="yr">' + esc(n.year || '今天') + '</span>' +
-          '<span class="pt">' + esc(n.title) + '</span><span class="ptext"> ' +
-          esc((state.kids ? n.text.split('。')[0] + '。' : n.text).slice(0, 64)) + '…</span></div>' : '');
-      return html + '</div>';
-    }
-    html += '<div class="progress-intro">本书成书于 1980 年代，以下按本篇主题补入此后确立的科学与医学进展。</div>';
-    html += ownNotesHtml(a);
-    items.forEach(function (c) {
-      var n = c.note;
-      var text = state.kids ? n.text.split('。')[0] + '。' : n.text;
-      html += '<div class="progress-item"><div><span class="yr">' + esc(n.year) + '</span>' +
-        '<span class="pt">' + esc(n.title) + '</span> <span class="src">· ' + esc(c.name) + '</span></div>' +
-        '<div class="ptext">' + esc(text) + '</div>' +
-        (state.kids ? '' : '<div class="src">来源：' + esc(n.source) + '</div>') + '</div>';
+  function legacyModernNotes(a, v) {
+    var cards = (a.notes || []).map(function (note) {
+      return {title:(note.kind === 'correction' ? '今天的认识（更正）：' : '') + note.title,
+        text:note.text, meta:note.year || '今天', quote:note.kind === 'correction' && note.quote,
+        sourceGroups:[(note.sources || []).map(legacyModernSource)]};
     });
-    if (sub && !state.kids) {
-      html += '<div class="progress-item"><div><span class="yr">' + esc(sub.year) + '</span>' +
-        '<span class="pt">' + esc(sub.title) + '</span></div><div class="ptext">' + esc(sub.text) +
-        '</div><div class="src">来源：' + esc(sub.source) + '</div></div>';
+    function topical(note, name) {
+      if (!note) return;
+      cards.push({title:note.title, text:note.text, meta:[note.year, name].filter(Boolean).join(' · '),
+        sourceGroups:note.source ? [[legacyModernSource(note.source)]] : []});
     }
-    return html + '</div>';
+    (a.progress || []).forEach(function (cid) {
+      var concept = conceptMap[cid];
+      if (concept) topical(concept.note, concept.name);
+    });
+    topical(C.subjects[(CAT[v] || {}).subject]);
+    return cards;
+  }
+  function editorialModernNote(note) {
+    var refs = note.sources.map(function (s) { return {title:s.label, href:s.url, role:s.role}; });
+    var groups = [refs];
+    if (refs.some(function (s) { return s.role; })) {
+      groups = [refs.filter(function (s) { return s.role === 'science'; }),
+        refs.filter(function (s) { return s.role === 'safety'; }),
+        refs.filter(function (s) { return s.role !== 'science' && s.role !== 'safety'; })];
+      groups[0].label = '科学来源';
+      groups[1].label = '观测安全参考';
+    }
+    return {title:note.placement === 'progress' ? '当代科学进展' : '背景与说明',
+      text:note.text, sourceGroups:groups};
   }
   function relatedRoute(l) {
     return M.builtIds.indexOf(l.v) >= 0 &&
@@ -282,8 +273,7 @@
     if (!a) return '';
     var related = readerLinks(a);
     var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">第 ' +
-      a.n + ' 篇 · ' + esc(a.title) + '</span></span><span class="badge' + (a.easy ? '' : ' warn') + '">' +
-      (a.easy ? '低频友好' : '低频提示') + '</span></div>' +
+      a.n + ' 篇 · ' + esc(a.title) + '</span></span></div>' +
       '<p class="guide-text">' + esc(a.summary) + '</p>' +
       '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
       a.core.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span></div>';
@@ -307,7 +297,6 @@
           return '<span class="rare">' + esc(c) + '</span>';
         }).join('') + '（打开拼音就能读出它们）' : '') + '</div>';
     }
-    if (state.notes) html += progressHtml(a, state.v);
     return html;
   }
   function illusOf(a) {
@@ -355,7 +344,15 @@
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
     var pyOn = state.py || state.kids;
-    var out = '';
+    var out = '', editorial = a.editorialModernNote;
+    // Keep distinct article-wide safety guidance before the prose, without a second note section.
+    // Contextual records already repeat the same warning at their affected blocks.
+    if (editorial && editorial.placement !== 'progress' && editorial.warning &&
+        !(a.blocks || []).some(function (b) { return b.notice === editorial.warning; })) {
+      out = '<aside class="modern-note-safety article-safety-lead" role="note" aria-label="安全提示">' +
+        '<strong>' + rich('安全提示 · 非原书内容', pyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
+        '</strong><p>' + rich(editorial.warning, pyOn ? editorial.warningPy : null) + '</p></aside>';
+    }
     a.paras.forEach(function (txt, i) {
       out += bodyBlockHtml(a, txt, i, pyOn && a.py ? a.py[i] : null, {pronunciationOn:!!pyOn});
     });
@@ -396,8 +393,7 @@
     var i = M.builtIds.indexOf(v), nb = M.builtIds.length;
     $('btn-prev').disabled = $('btn-prev2').disabled = (state.n <= 1 && i <= 0);
     $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
-    $('notes').innerHTML = state.notes ? notesHtml(data, a) :
-      (progressEditorialNote(a) ? progressHtml(a, v) : '');
+    $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
@@ -426,8 +422,6 @@
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.classList.toggle('active', +b.dataset.size === state.size);
     });
-    var pt = $('prog-toggle');
-    if (pt) pt.onclick = function () { progressOpen = !progressOpen; render(); };
     Array.prototype.forEach.call($('notes').querySelectorAll('.link-row'), function (el) {
       el.onclick = function (event) {
         if (!followClick(event)) return;
@@ -455,43 +449,22 @@
   function renderModernNotes() {
     var box = $('modern-notes'), status = $('modern-notes-status');
     if (!box || !status) return;
-    var a = activeVerifiedArticle();
-    var note = a && !progressEditorialNote(a) && a.editorialModernNote;
-    var anchor = note ? $('content') : status;
-    if (anchor && box.parentNode && anchor.parentNode === box.parentNode && box.nextElementSibling !== anchor) {
-      anchor.parentNode.insertBefore(box, anchor);
-    }
-    if (note) {
-      var warningPyOn = state.py || state.kids;
-      var refs = note.sources.map(function (source) {
-        return '<li><a class="modern-note-source" href="' + esc(source.url) +
-          '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>';
-      }).join('');
-      box.hidden = false;
-      box.innerHTML = '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
-        '<aside class="modern-note-safety" role="note" aria-label="安全提示">' +
-        '<h3>' + rich('安全提示', warningPyOn ? 'ān quán tí shì' : null) +
-        '</h3><p>' + rich(note.warning, warningPyOn ? note.warningPy : null) + '</p></aside>' +
-        '<p class="modern-note-text">' + esc(note.text) + '</p><h4>参考来源</h4><ul>' + refs + '</ul>';
-      status.textContent = '';
-      return;
-    }
-    var rows = modernNotesData && a ?
-      window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, a) : [];
-    box.hidden = !rows.length;
-    box.innerHTML = rows.length ? '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
-      '<p class="modern-notes-provenance">' + esc(modernNotesData.provenance) + '</p>' +
-      rows.map(function (note) {
-        return '<div class="modern-note"><h3>' + esc(note.title) + '</h3><p class="modern-note-date">核对日期：<time datetime="' +
-          esc(note.asOf) + '">' + esc(note.asOf) + '</time></p><p class="modern-note-text">' + esc(note.text) +
-          '</p><h4>参考来源</h4><ul>' + note.sources.map(function (source) {
-            return '<li><a class="modern-note-source" href="' + esc(source.href) +
-              '" target="_blank" rel="noopener noreferrer">' + esc(source.title) + '</a>' +
-              (source.published ? '（发布日期：<time datetime="' + esc(source.published) + '">' +
-                esc(source.published) + '</time>）' : '') + '</li>';
-          }).join('') + '</ul></div>';
-      }).join('') : '';
-    status.textContent = modernNotesError ? '现代补注暂不可用。' : '';
+    var verified = activeVerifiedArticle();
+    var data = volCache[state.v];
+    var a = bookmarkEnabled ? verified :
+      (data && !bookmarkPendingNav && !routeMessage && !scanNotice ? currentArticle(data) : null);
+    var cards = a ? legacyModernNotes(a, state.v) : [];
+    if (a && a.editorialModernNote) cards.unshift(editorialModernNote(a.editorialModernNote));
+    var sourced = modernNotesData && verified ?
+      window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, verified) : [];
+    sourced.forEach(function (note) {
+      cards.push({title:note.title, text:note.text, meta:modernNotesData.provenance,
+        asOf:note.asOf, sourceGroups:[note.sources]});
+    });
+    box.hidden = !cards.length;
+    box.innerHTML = cards.length ? '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
+      cards.map(modernNoteCard).join('') : '';
+    status.textContent = a && modernNotesError ? (cards.length ? '部分现代补注暂不可用。' : '现代补注暂不可用。') : '';
   }
   function bindModernNotes() {
     if (!modernNotesEnabled) return;
@@ -864,7 +837,6 @@
     bookmarkPendingNav = false; bookmarkEligibleRoute = exactDense;
     routeMessage = scanNotice = null;
     state.n = Math.max(1, Math.min(d.articles.length, n));
-    progressOpen = false;
     writeHash(); render(); $('main').scrollTop = 0;
   }
   function switchVol(v, p, nOverride, id, hit) {

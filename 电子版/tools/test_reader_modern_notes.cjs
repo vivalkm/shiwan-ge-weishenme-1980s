@@ -61,3 +61,81 @@ test('modern registry accepts 384 unique article notes and rejects 385',()=>{
   assert.equal(M.read({...raw,notes:raw.notes.slice(0,384)},[V]).byArticle.size,384);
   assert.throws(()=>M.read(raw,[V]),/Invalid modern-note registry/);
 });
+
+// Exercise the actual app renderer without starting its navigation or requiring a browser.
+const fs=require('node:fs'), vm=require('node:vm');
+function appFixture({verified=true, legacyTopic=false}={}) {
+ const script=fs.readFileSync(require.resolve('../assets/app.js'),'utf8');
+ const boot=script.lastIndexOf('  if (window.innerWidth < 900) state.toc = 0;');
+ assert.ok(boot>0);
+ const nodes={'modern-notes':{},'modern-notes-status':{}};
+ const w={
+  SWHY_MANIFEST:{builtIds:[V],sourceMode:verified?'verified-reader-v1':'archive',
+   verification:{scanFilesIncluded:!verified},modernNotesVersion:verified?1:0},
+  SWHY_CONCEPTS:{concepts:legacyTopic?[{id:'test-topic',name:'专题',note:{year:'2019',title:'主题材料',
+   text:'主题补注全文。',source:'学术文献'}}]:[],subjects:{}},
+  SWHY_CATALOG:{[V]:{}},SWHY_READER_MODERN_NOTES:M
+ };
+ vm.runInNewContext(script.slice(0,boot)+`
+  window.renderNoteFixture = function(article, raw, options) {
+    volCache[state.v]={articles:[article],historicalRoutes:{byId:{[article.sourceId]:{n:1}}}};
+    state.n=1; state.py=options.py; state.notes=options.notes;
+    bookmarkEligibleRoute=!options.blocked;
+    routeMessage=options.blocked ? {} : null;
+    modernNotesData=raw ? window.SWHY_READER_MODERN_NOTES.read(raw,M.builtIds) : null;
+    renderModernNotes();
+    return {body:contentHtml(article),guide:state.notes?notesHtml(volCache[state.v],article):''};
+  };
+ })();`, {window:w,document:{getElementById:k=>nodes[k]},URL});
+ return (a,raw=null,options={})=>{
+  const rendered=w.renderNoteFixture(a,raw,{py:0,notes:1,...options});
+  return {...rendered,notes:nodes['modern-notes'].innerHTML,hidden:nodes['modern-notes'].hidden};
+ };
+}
+const shownArticle={...article,n:1,core:[],paras:['原文'],py:['yuán wén'],summary:'导读',blocks:[{kind:'paragraph'}]};
+const warningSource={label:'美国地质调查局',url:'https://www.usgs.gov/faqs/can-you-predict-earthquakes'};
+test('one always-on section for sourced, editorial and legacy notes, separate from inline warning',()=>{
+ const a={...shownArticle,notes:[{year:'2020',title:'旧版补注',kind:'correction',quote:'旧版引句',
+  text:'旧版补注全文没有截短。'.repeat(12),sources:['https://example.org/research','其他正式资料','javascript:alert(1)']}],
+  progress:['test-topic'],blocks:[{kind:'paragraph',notice:'警告',noticePy:'jǐng gào'}],
+  editorialModernNote:{warning:'警告',warningPy:'jǐng gào',text:'背景全文',sources:[warningSource]}};
+ const view=appFixture({legacyTopic:true})(a,make(),{py:1,notes:0});
+ assert.equal(view.hidden,false);
+ assert.equal((view.notes.match(/<h2 /g)||[]).length,1);
+ for(const x of ['背景全文','旧版引句',a.notes[0].text,'主题补注全文。','独立补注 &amp; 仅为测试。','第二行。',
+   '助手编写的现代补注，不是原书内容。','2026-02','其他正式资料','https://example.org/research',
+   'https://www.usgs.gov/faqs/can-you-predict-earthquakes']) assert.ok(view.notes.includes(x),x);
+ assert.doesNotMatch(view.notes,/href="javascript:/);
+ assert.equal(view.guide,'');
+ assert.match(view.body,/class="historical-context".*<ruby>警<rt>jǐng/);
+ assert.doesNotMatch(view.body,/article-safety-lead/);
+ assert.doesNotMatch(view.body,/现代补注 · 非原书内容|背景全文/);
+});
+test('sunspot editorial placement and separate safety lead retain provenance without extra note cards',()=>{
+ const fixture=appFixture();
+ const a={...shownArticle,sourceId:'天文_1:056',title:'太阳上的黑子是什么？',
+  verification:{status:'editorial_excerpt'},
+  blocks:[{kind:'paragraph',notice:'不要直视'}],
+  editorialModernNote:{placement:'progress',warning:'这里已有就地提示',text:'太阳黑子说明',
+   sources:[{label:'科学',url:'https://science.nasa.gov/sun/sunspots/',role:'science'},
+    {label:'安全',url:'https://eclipse.aas.org/eye-safety',role:'safety'}]}};
+ const view=fixture(a,null,{notes:0});
+ assert.match(view.notes,/太阳黑子说明/);
+ assert.match(view.notes,/科学来源/);
+ assert.match(view.notes,/观测安全参考/);
+ assert.doesNotMatch(view.body,/article-safety-lead/);
+ assert.match(view.body,/不要直视/);
+ const withLead=fixture({...a,editorialModernNote:{...a.editorialModernNote,placement:undefined,warning:'不要裸眼观察'}});
+ assert.match(withLead.body,/article-safety-lead.*不要裸眼观察.*historical-context/s);
+ assert.doesNotMatch(withLead.notes,/不要裸眼观察/);
+ assert.match(withLead.notes,/太阳黑子说明/);
+});
+test('legacy reader uses same section and verified fallback never receives the previous note',()=>{
+ const a={...shownArticle,notes:[{title:'旧补注',text:'旧说明'}]};
+ const legacy=appFixture({verified:false})(a);
+ assert.match(legacy.notes,/现代补注 · 非原书内容.*旧补注/s);
+ assert.doesNotMatch(legacy.guide,/低频友好|低频提示|旧补注/);
+ const fixture=appFixture();
+ assert.equal(fixture(shownArticle).hidden,true);
+ assert.equal(fixture(a,make(),{blocked:true}).hidden,true);
+});

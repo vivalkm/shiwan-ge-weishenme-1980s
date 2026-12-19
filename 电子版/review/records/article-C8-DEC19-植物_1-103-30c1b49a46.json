@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-103-30c1b49a46",
+  "kind": "article_transcription",
+  "article_id": "植物_1:103",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "30c1b49a46741cc0ffb53579372169abe80c459058db69f00b92f5e450cd20e2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T18:31:28.024455+00:00",
+  "method": "Targeted reread of p006 against original PDF 253 / printed page 238. Reused the complete article check and extent from article-C6-B219-植物_1-103-2dfbefc6d1; only the missing 的 was restored. Other text, the figure and the boundaries are unchanged.",
+  "pdf_pages": [
+    252,
+    253,
+    254
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "在南方林下草本层中也生长着",
+      "after": "在南方林下的草本层中也生长着",
+      "why": "The original scan prints 林下的草本层; the archived OCR omitted 的."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Full PDF page 252, printed 237, including the part of article 103 and its figures. Unchanged; evidence carried forward from article-C6-B219-植物_1-103-2dfbefc6d1."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Printed page 238. Rechecked the text immediately right of the tree fern at PyMuPDF page index 252, approximate unrotated Rect(339.7, 438.6, 615.8, 673.2)."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Full PDF page 254, printed 239, including the part of article 103 and its figures. Unchanged; evidence carried forward from article-C6-B219-植物_1-103-2dfbefc6d1."
+    }
+  ],
+  "images": []
+}

@@ -177,8 +177,7 @@ def article_html(art, cat, concepts, subj, illus, total, stamp, nav, img_prefix)
                      f'<figcaption>{(esc(cap) + " · ") if cap else ""}原页第 {x["page"]} 页</figcaption></figure>')
         h.append('</div>')
     # 3) 知识导读
-    h.append('<div class="card"><h2><span>知识导读</span><span class="badge">' +
-             ('低频友好' if art['easy'] else '低频提示') + '</span></h2>')
+    h.append('<div class="card"><h2><span>知识导读</span></h2>')
     h.append(f'<p style="font-size:14px;margin:0 0 10px">{esc(art["summary"])}</p>')
     h.append('<div>核心概念：' + ''.join(f'<span class="tag">{esc(t)}</span>' for t in art['core']) + '</div>')
     if art.get('links'):
