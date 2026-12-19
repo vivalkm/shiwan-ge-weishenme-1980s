@@ -68,3 +68,13 @@ test('the inline printed gloss in the Dongting Lake quotation stays in source an
  assert.equal(R.render(text,py,true,'地学_1:125'),rt('浩','hào')+rt('浩','hào')+rt('汤','shāng')+rt('汤','shāng')+'，'+rt('横','héng'));
  assert.equal(R.render(text,py,false,'地学_1:125'),'浩浩汤汤，横');
 });
+
+test('the Animal II :088 printed gloss covers two quoted supplementary characters without shifting adjacent pinyin',()=>{
+ const text='叫“𫘝𫘨”〔juétí〕。和',py='jiào hé',id='动物_2:088';
+ assert.equal(R.render(text,py,true,id),rt('叫','jiào')+'“'+rt('𫘝','jué')+rt('𫘨','tí')+'”。'+rt('和','hé'));
+ assert.equal(R.render(text,py,false,id),'叫“𫘝𫘨”。和');
+ assert.equal(R.render(text,py,true,'动物_2:089'),null);
+ for(const literal of ['𫘝𫘨”〔juétí〕','“𫘝𫘨”〔jué tí〕','“𫘨𫘝”〔juétí〕','“𫘝𫘨”〔juétí〕〔juétí〕']) {
+   assert.equal(R.render(literal,'',true,id),null);
+ }
+});

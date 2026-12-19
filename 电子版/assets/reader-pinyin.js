@@ -102,6 +102,16 @@
         if (!depth) start = i;
         depth++;
       } else if (ch === '〕' && depth && !--depth) {
+        // Animal II :088, p004 (PDF 156 / printed 142): the two rare
+        // characters have no generated slots, and the gloss follows the quote.
+        if (articleId === '动物_2:088' && start >= 4 && i - start === 6 &&
+            points.slice(start - 4, start).join('') === '“𫘝𫘨”' &&
+            points.slice(start + 1, i).join('') === 'juétí' && points[i + 1] !== '〔') {
+          readings.set(start - 3, 'jué');
+          readings.set(start - 2, 'tí');
+          skip.set(start, i);
+          continue;
+        }
         // Only an unambiguous single syllable on the immediately preceding Han.
         // Alternatives, nested/doubled brackets, joined multi-syllable tokens,
         // unmarked words, and labels never get removed or reassigned.
