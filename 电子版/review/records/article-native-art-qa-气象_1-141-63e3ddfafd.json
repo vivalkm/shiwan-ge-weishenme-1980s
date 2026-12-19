@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-141-63e3ddfafd",
+  "kind": "article_transcription",
+  "article_id": "气象_1:141",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "63e3ddfafd335a020fa01c5d2c0da051b78bb6ee27d0dab79de1786390815722",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T06:04:15.386511+00:00",
+  "method": "Existing exact text seal retained through an asset-only revision. Native PDF 190 (printed 175) was compared to the old crop. Only the left part of the whitespace strip below the frame is blanked to omit the duplicate raster caption; the map and leader pixels are unmodified. The archived crop records the original caption and its leader.",
+  "pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-path-fig01-pdf0190.webp",
+      "before": "assets/restored/气象_1/141-path-fig01-pdf0190.webp-full.png",
+      "after": "assets/restored/气象_1/141-typhoon-origin-map-f27842ae6bad.png",
+      "why": "Restores the lower trajectories, dotted origin field, full map frame, and original caption leader. The neighboring body line is excluded. The separately transcribed original caption 台风容易产生的地区 remains unchanged and is not duplicated in the display art."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Original PDF 189 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Restores the lower trajectories, dotted origin field, full map frame, and original caption leader. The neighboring body line is excluded. The separately transcribed original caption 台风容易产生的地区 remains unchanged and is not duplicated in the display art."
+    },
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Original PDF 191 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/followup/141-original-caption-and-leader-p0190-4d434776f0e7.png",
+      "sha256": "4d434776f0e7953fd11f2592e4ecb2a15117910641d2b01c282b361a303035dc",
+      "pdf_pages": [
+        190
+      ]
+    }
+  ]
+}

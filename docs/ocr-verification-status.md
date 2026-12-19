@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Original typhoon-origin map frame and caption leader
+
+Restored the lower frame, trajectory marks, and original caption leader in
+Weather I :141 (PDF 190 / printed 175). The unchanged searchable original
+caption appears once in the reader. The source caption and leader are also
+retained in separate scan evidence; original text is unchanged.
+
 ### Three exact layouts for quick multiplication
 
 Restored the original vertical columns and printed cancellation marks in all
