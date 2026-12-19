@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the instruction-memory grid and melon harvest foreground
+
+Restored the complete original boxed Table Two in Math I :118 (PDF 339 /
+printed 325), alongside its unchanged searchable text and single caption.
+Restored the full harvest illustration in Plant II :097 (PDF 199 /
+printed 184), excluding surrounding prose and folio. The separate fruit
+illustration and original captions are unchanged.
+
 ### Preserve the original conversion grid and transit instrument illustration
 
 Restored the boxed ten-cell decimal-to-binary grid in Math I :115 (PDF 321 /

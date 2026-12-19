@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-097-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:097",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "3da575261a92707268ba1c162982a93dffbc6fc4399bb9ed749239ff834ea1b6",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:27:40.048280+00:00",
+  "method": "Compared clipped live harvest illustration to original PDF page 199. Direct native render preserves complete art without neighboring prose or printed folio. Original title, author, prose, captions, distinct fruit figure, extents, links and other evidence remain from article-C8-DEC17-植物_2-097-d3d25533ea without change.",
+  "pdf_pages": [
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hami-melon-harvest",
+      "before": "assets/restored/植物_2/097-hami-melon-harvest-full.png",
+      "after": "assets/restored/植物_2/097-hami-melon-harvest-0744a327bb37.png",
+      "why": "Restore the full lower harvest, including foreground vines and melons and the large right-hand fruit cluster. PDF page 199 (printed p. 184), native crop [40, 630, 373, 928] points, no masks or retouching. Adjacent running text and the folio are outside the crop; original embedded drawing is unaltered."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Original PDF 198 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Original PDF 199 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

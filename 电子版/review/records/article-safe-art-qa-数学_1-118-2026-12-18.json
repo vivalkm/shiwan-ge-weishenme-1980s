@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-118-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:118",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "daef4f547598585e965263550db6d9e4c7ac0579d4f7e44e3a2e55e86cf3cb42",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:29:07.974450+00:00",
+  "method": "Compared original printed page 325 to the prior hash-bound review and retained all prior article blocks, including the exact searchable 表二 text and 表一. Added a direct tight native view of every grid cell and original brace, excluding the separate caption so it appears once in the existing readable table. Kept prior full-page review evidence for all other pages and retained the previous source record.",
+  "pdf_pages": [
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-instructions-and-memory-table-grid",
+      "before": "",
+      "after": "assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
+      "why": "Restore the original table regions, merged cells, scope brace, and cell associations; preserve the searchable table and its single caption as is."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 333,
+      "view": "full_page",
+      "note": "Full PDF page 333, printed 319, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 334,
+      "view": "full_page",
+      "note": "Full PDF page 334, printed 320, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 335,
+      "view": "full_page",
+      "note": "Full PDF page 335, printed 321, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 336,
+      "view": "full_page",
+      "note": "Full PDF page 336, printed 322, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 337,
+      "view": "full_page",
+      "note": "Full PDF page 337, printed 323, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 338,
+      "view": "full_page",
+      "note": "Full PDF page 338, printed 324, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 339,
+      "view": "full_page",
+      "note": "Printed 325: realigned native 表二 grid with complete outer rules, both regions, merged instruction heading and data cells, and 已知数 grouping brace. The direct crop ends after the bottom rule and before the printed caption, which remains exactly once as the first line of the unchanged searchable table. Prior full-page body evidence otherwise retained."
+    },
+    {
+      "pdf_page": 340,
+      "view": "full_page",
+      "note": "Full PDF page 340, printed 326, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 341,
+      "view": "full_page",
+      "note": "Full PDF page 341, printed 327, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 342,
+      "view": "full_page",
+      "note": "Full PDF page 342, printed 328, including the part of article 118 and its figures."
+    }
+  ]
+}

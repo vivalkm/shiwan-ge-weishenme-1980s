@@ -286,6 +286,16 @@
       ]
     },
     {
+      "id": "fig-original-instructions-and-memory-table-grid",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        339
+      ],
+      "asset": "assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
+      "asset_sha256": "8d4db242b15fbeceeefd7862f4284ebbbc551ea60a51c1bae4f4c2b5007ec365"
+    },
+    {
       "id": "p011",
       "kind": "paragraph",
       "text": "上面介绍的电子计算机是最简单的。目前，由于对大型电子计算机的运算速度要求越来越快，往往采用并行操作、先行流水作业、堆栈等先进技术。为了解决存贮器速度跟不上运算器速度的矛盾，就采取超前（先行）取指令、超前取数。也就是本条指令尚未执行完，下面的指令已预先从存贮器取出来放在“指令控制器”中，当本条指令执行完，马上能从“指令控制器”中取得下条指令，这比到时候再从存贮器去取要快得多。同样道理，也可实现超前取数。这些都由专门的“运算控制器”（简称“运控”）来进行控制。",
@@ -380,7 +390,7 @@
   "verification": {
     "status": "verified",
     "record_ids": [
-      "article-C6-B193-数学_1-118-6acec3a14d"
+      "article-safe-art-qa-数学_1-118-2026-12-18"
     ]
   },
   "publication": {
