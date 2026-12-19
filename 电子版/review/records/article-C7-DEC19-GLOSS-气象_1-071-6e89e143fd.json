@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-071-6e89e143fd",
+  "kind": "article_transcription",
+  "article_id": "气象_1:071",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6e89e143fd11f97a290a9a2c1a4bf14b5be6228349e51d88e90c9212b96c4337",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:13:14+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C6-B281-气象_1-071-bc3e71f405. Directly compared p001 against the original PDF 154 (printed 139), confirming the standalone pronunciation gloss and adjacent original words and punctuation. The printed gloss is preserved in this record. All other reviewed text, title, author, figures, page extents, and boundaries are unchanged, so the prior full-page comparison still supports them.",
+  "pdf_pages": [
+    154,
+    155,
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 154, printed 139)",
+      "before": "云绡〔xiāo〕，",
+      "after": "云绡，",
+      "why": "Move only the original pronunciation gloss xiāo for 绡 out of the display transcription and preserve it here. Original Chinese characters and surrounding punctuation are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Full PDF page 154 (printed 139), p001: original wording contains 云绡〔xiāo〕，. The standalone printed reading xiāo follows 绡; preserve all original surrounding Chinese prose and punctuation."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Full PDF page 155, printed 140, including the part of article 071 and its figures."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Full PDF page 156, printed 141, including the part of article 071 and its figures."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Full PDF page 157, printed 142, including the part of article 071 and its figures."
+    }
+  ],
+  "images": []
+}

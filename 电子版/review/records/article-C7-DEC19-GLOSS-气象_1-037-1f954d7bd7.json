@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-037-1f954d7bd7",
+  "kind": "article_transcription",
+  "article_id": "气象_1:037",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "1f954d7bd74ea0ea1a81c4f4b62f4690903fa967df8a3cd75a04407e5c834a76",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:13:14+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C6-B273-气象_1-037-213b6e17d5. Directly compared p007 against the original PDF 97 (printed 82), confirming the standalone pronunciation gloss and adjacent original words and punctuation. The printed gloss is preserved in this record. All other reviewed text, title, author, figures, page extents, and boundaries are unchanged, so the prior full-page comparison still supports them.",
+  "pdf_pages": [
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007 (PDF 97, printed 82)",
+      "before": "栓皮栎〔lì〕等。",
+      "after": "栓皮栎等。",
+      "why": "Move only the original pronunciation gloss lì for 栎 out of the display transcription and preserve it here. Original Chinese characters and surrounding punctuation are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Full PDF page 96, printed 81, including the part of article 037 and its figures."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Full PDF page 97 (printed 82), p007: original wording contains 栓皮栎〔lì〕等。. The standalone printed reading lì follows 栎; preserve all original surrounding Chinese prose and punctuation."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-天文_1-053-482f3964cc",
+  "kind": "article_transcription",
+  "article_id": "天文_1:053",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "482f3964cc78578e34d3f611a3b341f996b0a8fdd3c58c3673e4fc355b0b7a09",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:13:56.530791+00:00",
+  "method": "Compared complete original scan pages, headings, credits, text, data, illustrations and adjacent article boundaries.\nNative visual follow-up: compared the complete original conceptual solar illustration against the existing crop, restored its clipped right edge, and verified that the source text, reader label, and mapped pages remain unchanged.",
+  "pdf_pages": [
+    121,
+    122,
+    123
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "韩溥",
+      "why": "Checked printed heading or credit."
+    },
+    {
+      "target": "p001",
+      "before": "太阳象一个炽热的火球，光耀炫目。它每时每刻都在辐射出巨大的能量，给我们的地球带来光和热。可是，地球所接受到的太阳能，仅是太阳全部辐射能的二十二亿分之一。为了便于想象它的威力，我们可以说太阳表面的每平方米面积，就相当于一个85000马力的动力站，如果在整个太阳表面覆盖上一层12米厚的冰壳，那么只消1分钟太阳发出的热量，就能将这层冰壳完全融化。令人惊异的是，太阳已经这样辉煌地照耀了几十亿年了！",
+      "after": "太阳象一个炽热的火球，光耀炫目。它每时每刻都在辐射出巨大的能量，给我们的地球带来光和热。可是，地球所接受到的太阳能，仅是太阳全部辐射能的二十二亿分之一。为了便于想象它的威力，我们可以说太阳表面的每平方米面积，就相当于一个85000马力的动力站。如果在整个太阳表面覆盖上一层12米厚的冰壳，那么只消1分钟，太阳发出的热量，就能将这层冰壳完全融化。令人惊异的是，太阳已经这样辉煌地照耀了几十亿年了！",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "1854年，德国科学家亥姆霍兹第一个提出了太阳能源的科学理论。他认为由于太阳上气体物质不断发出热量因而不断地因冷却而收缩。收缩时物质向太阳中心下落产生热量，使太阳损失的热量不断地得到补充。根据计算太阳直径只要每年缩短100米，这样收缩所产生的热量，就足以补偿它的辐射损失了。可惜的是，即使太阳最初直径等于最远的行星的轨道直径，收缩到现在的大小，也只能维持太阳2000万年的消耗。",
+      "after": "1854年，德国科学家亥姆霍兹第一个提出了太阳能源的科学理论。他认为由于太阳上气体物质不断发出热量，因而不断地因冷却而收缩。收缩时物质向太阳中心下落，产生热量，使太阳损失的热量不断地得到补充。根据计算，太阳直径只要每年缩短100米，这样收缩所产生的热量，就足以补偿它的辐射损失了。可惜的是，即使太阳最初的直径等于最远的行星的轨道直径，收缩到现在的大小，也只能维持太阳2000万年的消耗。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "p006",
+      "before": "1938年，人们发现了原子核反应，终于解开了太阳能源之谜。太阳所发出的惊人能量，实际上是来自组成太阳的无数原子核的内部。原来在太阳上含有极为丰富的氢元素，在太阳中心的高温（摄氏一千五百万度）高压下，这些氢原子核互相作用，结合成氦原子核，同时释放出大量的光和热来。",
+      "after": "1938年，人们发现了原子核反应，终于解开了太阳能源之谜。太阳所发出的惊人的能量，实际上是来自组成太阳的无数原子核的内部。原来在太阳上含有极为丰富的氢元素，在太阳中心的高温（摄氏一千五百万度）高压下，这些氢原子核互相作用，结合成氦原子核，同时释放出大量的光和热来。",
+      "why": "Compared the scanned text, data, or paragraph boundary."
+    },
+    {
+      "target": "fig002",
+      "before": "",
+      "after": "assets/restored/天文_1/053-p122-ocr-02.svg",
+      "why": "Restored original scan figure and integral labels."
+    },
+    {
+      "target": "fig002",
+      "before": "assets/restored/天文_1/053-p122-ocr-02.svg",
+      "after": "assets/restored/天文_1/053-solar-element-diagram-full-f885f70f0da7.png",
+      "why": "Restored the clipped right edge from the original scan. Existing reader caption unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed page 107; original scan shows 天文_1:052 then 天文_1:053."
+    },
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "Printed page 108; original scan shows 天文_1:053. Complete illustrative diagram checked within PDF point bounds [45, 610, 271, 905] at 3.1x. The crop restores the rightmost drawn circle with its label, connecting arrow, and rays, without adjacent paragraph fragments or the printed folio."
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed page 109; original scan shows 天文_1:053 then 天文_1:054."
+    }
+  ],
+  "images": []
+}

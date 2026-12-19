@@ -2,6 +2,29 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 second late-morning checkpoint
+
+- Weather I :037, :040, :043, :071: moved four standalone printed
+  readings out of reader prose into their exact scan-evidence records.
+  The displayed pinyin still reads `lì`, `bèi`, `jǔ`, and `xiāo`
+  respectively. All four original articles remain scan-verified.
+- Math I :014 (PDF 46 / printed 32): restored the two printed 的 in
+  p005's previous-year and current-year production example. No other
+  text or notation changed.
+- Astronomy I :053 (PDF 122 / printed 108): replaced the clipped
+  conceptual solar diagram with the full native scan crop, preserving
+  the existing text and original artwork.
+- Astronomy I :046, :089, :097 gained three separately sourced notes:
+  light-scattering evidence for Earth–Moon dust, the scope of Rubin's
+  2025 trial asteroid detections, and the molecules identified in
+  returned Bennu samples. Original prose is unchanged.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable readings,
+2,589 displayed figures, 89 sourced modern notes, and 35 curated links.
+Next: verified Plant I pronunciation glosses, a further scan-figure check,
+and precise cross-volume reading links. No owner decision pending.
+
+
 ## December 19 late-morning scan cleanup
 
 - Weather I :026, :027, :034, :077, :086 and :111: removed only standalone

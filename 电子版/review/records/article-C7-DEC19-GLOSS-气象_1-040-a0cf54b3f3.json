@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-040-a0cf54b3f3",
+  "kind": "article_transcription",
+  "article_id": "气象_1:040",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "a0cf54b3f3e438705e9739cd07d4d4e2d9f62bddd61d4a4ee86dcdf0c8c06efc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:13:14+00:00",
+  "method": "Targeted C7 follow-up on complete independent scan review article-C6-B273-气象_1-040-4654939284. Directly compared p001 against the original PDF 102 (printed 87), confirming the standalone pronunciation gloss and adjacent original words and punctuation. The printed gloss is preserved in this record. All other reviewed text, title, author, figures, page extents, and boundaries are unchanged, so the prior full-page comparison still supports them.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 102, printed 87)",
+      "before": "北碚〔bèi〕（在重庆北面），",
+      "after": "北碚（在重庆北面），",
+      "why": "Move only the original pronunciation gloss bèi for 碚 out of the display transcription and preserve it here. Original Chinese characters, explanatory parentheses, and punctuation are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Full PDF page 102 (printed 87), p001: original wording contains 北碚〔bèi〕（在重庆北面），. The standalone printed reading bèi follows 碚; preserve the explanatory parentheses and all original surrounding Chinese prose and punctuation."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Full PDF page 103, printed 88, including the part of article 040 and its figures."
+    }
+  ],
+  "images": []
+}
