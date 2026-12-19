@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-native-table-数学_1-114-e905af431b",
+  "kind": "article_transcription",
+  "article_id": "数学_1:114",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "e905af431b21fde454d6f7865dc3014ad17b045180580e20650dcbaca8d3b0c8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:42:32.091Z",
+  "method": "Checked four native source pages, article boundaries, formulas and all four table or matrix figures. Retained every existing block, including exact searchable eq001, and added a tightly bounded native view of the original left brace grouping seven constraints and the nonnegativity condition. Prior full source review remains in its historical record.\nC7 native-table spot review: rechecked only the final allocation table on original PDF 317 (printed 303). The rendered duplicate plain table loses factory-to-cell correspondence at narrow widths. Reused the existing complete native table image at table002 and removed only its redundant illustration block; all searchable and accessible table text, neighboring prose, mathematical data, and other figures remain as previously verified. Prior exact source provenance and checks carry forward from article-safe-art-qa-数学_1-114-2026-12-18.",
+  "pdf_pages": [
+    315,
+    316,
+    317,
+    318
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-transport-original-constraint-brace",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-original-constraint-brace-d27be6fe3498.png",
+      "why": "The equation retains the searchable seven constraints and nonnegativity condition; the native figure preserves their common scope under the printed brace."
+    },
+    {
+      "target": "table002.asset",
+      "before": "fig-transport-solution-original → assets/restored/数学_1/114-transport-solution-original-full.png",
+      "after": "table002 → assets/restored/数学_1/114-transport-solution-original-full.png",
+      "why": "The two prior blocks represent the same source allocation table. One original view restores the warehouse-to-factory column relationships and separate small costs and quantities in each cell, while the full original table transcription remains accessible and searchable."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Printed 301: opening heading and complete input freight table, including caption and explanation."
+    },
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "Printed 302: the tight source crop contains all seven constraint rows, the complete left brace, and the nonnegativity statement at right; excludes the surrounding prose and the later matrix reduction."
+    },
+    {
+      "pdf_page": 317,
+      "view": "full_page",
+      "note": "Printed 303: four-column cost decomposition and final allocation table, with printed labels and captions. Targeted final allocation-table reread and comparison of existing image: complete corner key, columns B₁–B₄, warehouses A₁–A₃, stock, demand, and original cell placements. Confirmed the A₃/B₃ cell groups cost 0 and shipment 30, separately from stock 80. Existing unchanged image excludes the decomposition artwork and surrounding prose."
+    },
+    {
+      "pdf_page": 318,
+      "view": "full_page",
+      "note": "Printed 304: concluding prose and 王安琛 byline before a distinct following article."
+    }
+  ]
+}
