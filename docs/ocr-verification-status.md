@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore five plant illustrations and add four modern notes
+
+Restored the missing native details in Plant II :001, :073, :074, :075, and
+:112, retaining the original prose and both integrated sugarcane labels.
+Added four sourced notes on observable-universe age, Rosetta's comet nucleus,
+ice sheets and sea level, and zebra stripes. All notes are separate from the
+original book text.
+
 ### Restore three weather figures and add the Enceladus ocean note
 
 Restored the full thunderstorm convection drawing in Weather I :069 (PDF 152 /

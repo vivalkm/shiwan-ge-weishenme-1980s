@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-074-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:074",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "50c82ebc7209a156b0b779e4c2ccdb2de75c9d7be350b71f1df9d0658d438385",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:39:24.832512+00:00",
+  "method": "Compared clipped live illustration to original PDF page 158. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-074-f55156ce0f.",
+  "pdf_pages": [
+    157,
+    158,
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-stevia-flowering-plant",
+      "before": "assets/restored/植物_2/074-stevia-flowering-plant-full.png",
+      "after": "assets/restored/植物_2/074-stevia-flowering-plant-0ec6b03949e6.png",
+      "why": "Restore the stems and all original lower leaves, exclude running prose above the flowers and to the side. Direct PDF page 158 (printed 143) native rectangle [413, 619, 650, 908] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed 142 heading and opening."
+    },
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "Printed 143 full decorative stevia illustration and prose."
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Printed 144 continuation."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed 145 closes at 卞咏梅 before 075."
+    }
+  ],
+  "images": []
+}

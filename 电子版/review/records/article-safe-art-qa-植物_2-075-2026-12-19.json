@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-075-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:075",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "19ef8eb0b7fe42ad51584af5abc45260f6381ad6c59e455e9334537695e6c7a1",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:39:25.005362+00:00",
+  "method": "Compared clipped live illustration to original PDF page 160. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-075-9c6b3c081e.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sugarcane-sugar-and-water",
+      "before": "assets/restored/植物_2/075-sugarcane-sugar-and-water-full.png",
+      "after": "assets/restored/植物_2/075-sugarcane-sugar-and-water-019e54b1da87.png",
+      "why": "Restore the soil and root fan under the sugarcane; retain the sun, stalk and accurate original 糖分 and 水分 embedded labels. Direct PDF page 160 (printed 145) native rectangle [473, 456, 638, 919] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed 145 heading, opening and complete sugar/water plant diagram."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Printed 146 continuation and 混介 credit."
+    }
+  ],
+  "images": []
+}

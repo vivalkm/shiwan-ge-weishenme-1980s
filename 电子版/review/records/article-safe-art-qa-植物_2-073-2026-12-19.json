@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-073-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:073",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f9b462c816cc3ba11e62813be3b56523aa60857e2fbc09da65ac938e156b2c5f",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:39:24.651046+00:00",
+  "method": "Compared clipped live illustration to original PDF page 157. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-073-2407064bfa.",
+  "pdf_pages": [
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-woody-climbing-sugar-plant",
+      "before": "assets/restored/植物_2/073-woody-climbing-sugar-plant-full.png",
+      "after": "assets/restored/植物_2/073-woody-climbing-sugar-plant-2e069b8b8d41.png",
+      "why": "Restore the complete low fruit cluster, lower vine contours and broad right-hand leaf edge. Preserve all native art and no neighboring prose. Direct PDF page 157 (printed 142) native rectangle [43, 108, 288, 385] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed 141 heading and opening prose."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed 142 original whole vine illustration and 陈曾逸 credit."
+    }
+  ],
+  "images": []
+}

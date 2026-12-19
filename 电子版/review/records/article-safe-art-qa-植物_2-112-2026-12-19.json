@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-112-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:112",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a6f5cadd6f744ab3c6464981fb5811b36d685922135c601f1b014e2854a2f726",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:39:25.206146+00:00",
+  "method": "Compared clipped live illustration to original PDF page 224. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-112-d5e82c23e1.",
+  "pdf_pages": [
+    224,
+    225
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-scallion-and-garlic-composite",
+      "before": "assets/restored/植物_2/112-scallion-and-garlic-composite-full.png",
+      "after": "assets/restored/植物_2/112-scallion-and-garlic-composite-f9cbc9f24c0e.png",
+      "why": "Restore the full plates including the lower root fringe and both separate garlic cloves; remove the old fragment of neighboring running prose above. Direct PDF page 224 (printed 209) native rectangle [445, 385, 666, 904] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Original PDF 224 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 225,
+      "view": "full_page",
+      "note": "Original PDF 225 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

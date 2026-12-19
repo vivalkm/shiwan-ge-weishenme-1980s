@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-001-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:001",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "948173c333e9ad45a44aecea94e9ff0043405327dddbd93739d310563aaae2c8",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:39:24.469773+00:00",
+  "method": "Compared clipped live illustration to original PDF page 16. Direct native re-render without adjacent prose or folio; exact article wording, captions and other evidence remain from article-C8-DEC17-植物_2-001-a520de7bf1.",
+  "pdf_pages": [
+    16,
+    17
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-timely-rice-farming",
+      "before": "assets/restored/植物_2/001-timely-rice-farming-full.png",
+      "after": "assets/restored/植物_2/001-timely-rice-farming-7e0f13ee024f.png",
+      "why": "Restore the entire original rice-field foreground around the transplanting machine: both outer rows of seedlings, vehicle and background all visible; the previous running-prose fragment is outside this footprint. Direct PDF page 16 (printed 1) native rectangle [139, 631, 616, 914] points; no mask or retouching."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original PDF 16 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Original PDF 17 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
