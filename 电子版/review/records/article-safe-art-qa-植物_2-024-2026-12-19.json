@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-024-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:024",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "01d75da5aaeeba52aacfdf36ef82626792ef1a272cd893c5bc7c1bd542ea51f8",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:17:23.697571+00:00",
+  "method": "Compared the live clipped wheat comparison with the complete native original. Restored the full figure directly from PDF 63. Article text, caption fields, extents, links and all other evidence remain unchanged from article-C8-DEC17-植物_2-024-d55ae0af2a.",
+  "pdf_pages": [
+    63,
+    64
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-young-and-grown-wheat-flooding",
+      "before": "assets/restored/植物_2/024-young-and-grown-wheat-flooding-full.png",
+      "after": "assets/restored/植物_2/024-young-and-grown-wheat-flooding-f1d9ac14c7c8.png",
+      "why": "Restore the complete late-stage wheat root system and its soil and water contrast with young wheat; omit the unrelated upper prose. Native PDF 63 crop in points: [38, 450, 178, 906]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Original PDF 63 in the complete target article; corresponding text and artwork checked. Complete two-panel wheat water-depth and root contrast isolated from running prose and folio."
+    },
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "Original PDF 64 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

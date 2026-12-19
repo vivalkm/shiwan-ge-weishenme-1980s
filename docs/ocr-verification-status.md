@@ -34,6 +34,12 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore the complete wheat-root comparison
+
+Restored both water-depth panels and the mature wheat's complete deep roots
+in Plant II :024 (PDF 63 / printed 48). The source article, caption and links
+are unchanged.
+
 ### Restore the complete division example and sugarcane roots
 
 Preserved the original divisor and complement bracket with all quotient and
