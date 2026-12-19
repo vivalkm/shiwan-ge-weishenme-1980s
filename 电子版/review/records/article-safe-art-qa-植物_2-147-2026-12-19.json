@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-147-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:147",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "90eb8597848b56789bdb9d75cc36fb4477d9241cc6d609fbb998b624724fe09b",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:50:54.822707+00:00",
+  "method": "Compared each clipped figure directly to the native original and restored its full content without adjacent prose or folio. Article prose, caption transcription, article boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-147-3f994f378e.",
+  "pdf_pages": [
+    126,
+    127,
+    128
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-oil-palm-and-fruit-section",
+      "before": "assets/restored/植物_2/147-oil-palm-and-fruit-section-full.png",
+      "after": "assets/restored/植物_2/147-oil-palm-and-fruit-section-d56c875e81c3.png",
+      "why": "Restore the complete oil-palm trunk and ground, the workers and the entire fruit cross-section with its three printed labels. Native PDF 127 crop in points: [47, 132, 332, 514]."
+    },
+    {
+      "target": "fig-oil-crop-yield-chart",
+      "before": "assets/restored/植物_2/147-oil-crop-yield-chart-full.png",
+      "after": "assets/restored/植物_2/147-oil-crop-yield-chart-d7353e59aa6d.png",
+      "why": "Restore all five complete graphical columns with their original crop names, quantities, units and title. Native PDF 127 crop in points: [141, 774, 505, 937]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Original PDF 126 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Original PDF 127 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose or captions."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Original PDF 128 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

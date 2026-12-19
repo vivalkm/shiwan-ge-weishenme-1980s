@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-075-b02e719776",
+  "kind": "article_transcription",
+  "article_id": "气象_1:075",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "b02e719776b60c426dc637a870b11bea24143580035072873acba6ee12e62db7",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:50:31.406330+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision; compared the old display crop with the entire source illustration on PDF 163, printed 148. Paragraphs, captions and article boundaries remain unchanged.",
+  "pdf_pages": [
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-morning-ground-fog-panels",
+      "before": "assets/restored/气象_1/075-morning-ground-fog-panels.png",
+      "after": "assets/restored/气象_1/075-morning-ground-fog-panels-2caf04d461ca.png",
+      "why": "Restores the complete ground lines and radiating furrows in the third fog panel. All panels, directional labels and original artwork are retained, without surrounding prose or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Full PDF page 162, printed 147, including the part of article 075 and its figures."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed 148: Restores the complete ground lines and radiating furrows in the third fog panel. All panels, directional labels and original artwork are retained, without surrounding prose or folio."
+    }
+  ],
+  "images": []
+}

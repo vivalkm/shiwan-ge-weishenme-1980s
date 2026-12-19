@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-037-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:037",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "08e2949fc8a27b53c9d84cf46c7d100ea8bdf65b689b4aa4d84dce9df6386b1d",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:50:55.015031+00:00",
+  "method": "Compared each clipped figure directly to the native original and restored its full content without adjacent prose or folio. Article prose, caption transcription, article boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-037-052b056d04.",
+  "pdf_pages": [
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-soybean-root-nodules",
+      "before": "assets/restored/植物_2/037-soybean-root-nodules-full.png",
+      "after": "assets/restored/植物_2/037-soybean-root-nodules-7b2095689e33.png",
+      "why": "Restore the entire lower soybean root system, including the clipped root tips and lowest annotations/shapes, preserving the native 根瘤菌 label. Native PDF 89 crop in points: [415, 227, 585, 510]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Original PDF 88 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Original PDF 89 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose or captions."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-070-6bca0b18e3",
+  "kind": "article_transcription",
+  "article_id": "气象_1:070",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "6bca0b18e3e09be68a11be1741093ee2bbf18dd9238be66f4e521e82fc4ca975",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:50:31.208351+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision; compared the old display crop with the entire source illustration on PDF 154, printed 139. Paragraphs, captions and article boundaries remain unchanged.",
+  "pdf_pages": [
+    153,
+    154
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-storm-moving-east",
+      "before": "assets/restored/气象_1/070-storm-moving-east.png",
+      "after": "assets/restored/气象_1/070-storm-moving-east-93421ecbefa6.png",
+      "why": "Restores the original 西 and 东 labels, the full ground line and settlement silhouettes, including the two people beneath the cloud. No surrounding prose or folio is included."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Full PDF page 153, printed 138, including the part of article 070 and its figures."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Printed 139: Restores the original 西 and 东 labels, the full ground line and settlement silhouettes, including the two people beneath the cloud. No surrounding prose or folio is included."
+    }
+  ],
+  "images": []
+}

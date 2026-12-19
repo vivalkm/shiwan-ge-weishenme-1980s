@@ -15,6 +15,20 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete Weather I thunderstorm and morning-fog figures
+
+Restored the east/west labels, ground line, and foreground in the moving
+thunderstorm (气象_1:070, PDF 154 / printed 139), and the full foreground of
+the third morning-fog panel (气象_1:075, PDF 163 / printed 148).
+Both articles retain their exact original text.
+
+### Complete soybean and oil-palm diagrams
+
+Restored the missing lower roots in 植物_2:037 (PDF 89 / printed 74)
+and the complete palm and five-crop chart in 植物_2:147 (PDF 127 /
+printed 112), including the printed crop names and units. Original running
+text and figure captions are unchanged.
+
 ### Fingerprint development note
 
 Added a sourced modern note on how fingerprint patterns form before birth
