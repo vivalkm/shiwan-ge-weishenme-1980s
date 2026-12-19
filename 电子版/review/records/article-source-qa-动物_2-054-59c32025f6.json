@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-动物_2-054-59c32025f6",
+  "kind": "article_transcription",
+  "article_id": "动物_2:054",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "59c32025f655cfe3cf4e5323e43228fef7a4f46b94b587dc51653a26722b55f2",
+  "result": "verified",
+  "reviewer": "Independent native swallow artwork and boundaries QA",
+  "reviewed_at": "2026-12-19T05:01:27.630622+00:00",
+  "method": "Natively rechecked the independent title and article boundaries at PDF 106 and 108, 王敬东 byline, and the complete circular swallow panel on PDF 107. Confirmed and restored the one omitted printed character 的 at the start of p006 on PDF 107. Carried forward remaining verified original wording, other figures and page attribution without changes. The prior panel cut off the base of the circle and lower bird and included adjacent print.",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Printed 92: independent article heading, opening and first continuation."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Printed 93: two separate swallow illustrations, complete original circular panel isolated from neighboring print; no printed caption."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Printed 94: closing prose, independent signature 王敬东 and adjacent title boundary."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/followup/动物_2-054-p0107-printed-de.png",
+      "sha256": "72068717fe1411983eeed7d8e833786ef9fc819e8e95a0ebc281ca705820b957",
+      "pdf_pages": [
+        107
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "target": "fig008",
+      "before": "assets/restored/动物_2/054-p107-8-full.png",
+      "after": "assets/restored/动物_2/054-p107-8-native-complete-93951964edf2.png",
+      "why": "Original PDF 107, printed 93: native 260 DPI, x=467, y=2620, width=605, height=625. Restored original lower swallow and entire circular outline, with no adjacent prose."
+    },
+    {
+      "target": "p006",
+      "before": "燕子“食谱”花样极多，除蚊、蝇外，盲椿象、金龟子、蚜虫等农业害虫，都是它们爱吃的“山珍海味”。",
+      "after": "燕子的“食谱”花样极多，除蚊、蝇外，盲椿象、金龟子、蚜虫等农业害虫，都是它们爱吃的“山珍海味”。",
+      "why": "PDF 107 / printed 93 shows 燕子的“食谱”; restore only printed 的."
+    }
+  ]
+}

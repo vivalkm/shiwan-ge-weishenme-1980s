@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-地学_1-035-515abb1e01",
+  "kind": "article_transcription",
+  "article_id": "地学_1:035",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "515abb1e0127941f53d916a2ce130a406477cb9c21c31905c599949cd52b9f9d",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:00:53.990408+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision; compared the old display crop with the entire source illustration on PDF 96, printed 83. Paragraphs, historical wording, other figures, captions and article boundaries remain unchanged.",
+  "pdf_pages": [
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig025",
+      "before": "assets/restored/地学_1/035-p096-ocr-25.svg",
+      "after": "assets/restored/地学_1/035-fuziling-reservoir-full-16cdd12740bf.png",
+      "why": "The original source ink at the bottom of the river foreground reaches beyond the prior crop. The new scan crop retains the complete rock and water foreground and excludes nearby body text and the printed folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed page 80; original scan shows 地学_1:035."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed page 81; original scan shows 地学_1:035."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed page 82; original scan shows 地学_1:035."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Printed 83: retains the complete original Foziling reservoir illustration, including the previously cropped lower river foreground."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed page 84; original scan shows 地学_1:035 then 地学_1:036."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-118-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:118",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "66569605128dfb6b861c639da6edad8b8ea89532578a9a18090e9926d724a24f",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:01:00.563106+00:00",
+  "method": "Compared the prior crop with the original drawing on PDF 234 and restored the whole isolated figure. The exact article prose, source extents, printed pages, and other fields were carried over without change from article-C8-DEC17-植物_2-118-893e85ceee. Rechecked the printed heading and closing credit.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-daylily-anatomy",
+      "before": "assets/restored/植物_2/118-daylily-anatomy-full.png",
+      "after": "assets/restored/植物_2/118-daylily-anatomy-285f43fd0c48.png",
+      "why": "Restore the complete root system and both named root labels below the previous cutoff, together with the full above-ground drawing; omit the prior strip of running prose. Native normalized PDF 234 crop [0.679, 0.498, 0.907, 0.869]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Visible printed 219; the complete labeled original now includes the root tips, the two root labels, and the full above-ground plant. No running prose or folio is in the figure crop."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Original PDF 235 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Original PDF 236 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -15,6 +15,17 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Astronomy notes and original illustration checks
+
+Added two separate sourced notes: Chang’e 6 lunar farside samples (天文_1:040)
+and polar water ice on Mercury (天文_1:071). The original wording is unchanged;
+there are now 26 sourced notes and the 32 KiB registry limit is unchanged.
+Restored the lower roots and label in the original daylily drawing (植物_2:118).
+Also restored the full reservoir foreground in 地学_1:035 and the complete
+swallow illustration in 动物_2:054; restored one printed 的 in the latter.
+Mathematics I 058 follows the scan; two printed errors (exponent on printed
+146 and induction index on printed 148) are not OCR errors. No text changed.
+
 ### Restored standalone shade-leaf article
 
 Added 植物_2:153, 《为什么种在阴暗处的菜叶子颜色会发白？》, from PDF
