@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-native-table-数学_1-118-4a264129f3",
+  "kind": "article_transcription",
+  "article_id": "数学_1:118",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "4a264129f3d9cd300fd856d698c66fdac7c8a9902999a8439ed96a02c7e0acbe",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:55:59.425Z",
+  "method": "Compared original printed page 325 to the prior hash-bound review and retained all prior article blocks, including the exact searchable 表二 text and 表一. Added a direct tight native view of every grid cell and original brace, excluding the separate caption so it appears once in the existing readable table. Kept prior full-page review evidence for all other pages and retained the previous source record.\nC7 native-table and caption spot review: verified the historical arithmetic example's existing exact PNG against original PDF 339 (printed 325). The grid and text block describe the same original table, so reused the unchanged native grid in table-instructions-and-memory, removing only its duplicate image wrapper. The crop ends at the bottom grid rule; the original immediately below reads exactly （表二）. Moved that unchanged caption from the transcription's first line to a visible caption block directly below the grid. All remaining text and layout order, neighboring content, values and earlier evidence from article-safe-art-qa-数学_1-118-2026-12-18 are unchanged.",
+  "pdf_pages": [
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-instructions-and-memory-table-grid",
+      "before": "",
+      "after": "assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
+      "why": "Restore the original table regions, merged cells, scope brace, and cell associations; preserve the searchable table and its single caption as is."
+    },
+    {
+      "target": "table-instructions-and-memory.asset",
+      "before": "fig-original-instructions-and-memory-table-grid → assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
+      "after": "table-instructions-and-memory → assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
+      "why": "The same existing original PNG shows all row/column groupings, without rendering the duplicate plain layout. Its remaining exact text is retained for search and accessibility."
+    },
+    {
+      "target": "caption-instructions-and-memory-table",
+      "before": "table-instructions-and-memory first text line: （表二）",
+      "after": "caption-instructions-and-memory-table, below table-instructions-and-memory: （表二）",
+      "why": "Original PDF 339 places this caption once beneath the grid, not above it; moving only the exact caption uses the existing caption schema and keeps it visible and searchable."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 333,
+      "view": "full_page",
+      "note": "Full PDF page 333, printed 319, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 334,
+      "view": "full_page",
+      "note": "Full PDF page 334, printed 320, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 335,
+      "view": "full_page",
+      "note": "Full PDF page 335, printed 321, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 336,
+      "view": "full_page",
+      "note": "Full PDF page 336, printed 322, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 337,
+      "view": "full_page",
+      "note": "Full PDF page 337, printed 323, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 338,
+      "view": "full_page",
+      "note": "Full PDF page 338, printed 324, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 339,
+      "view": "full_page",
+      "note": "Printed 325: verified existing native Table 2 image includes both regions, the complete outer rules, merged instruction heading/data cells, and grouping brace. The PNG stops at the bottom rule. Immediately below it on the original is the caption （表二）, now in its own visible caption block. The rest of the exact transcription and all prior evidence remain unchanged."
+    },
+    {
+      "pdf_page": 340,
+      "view": "full_page",
+      "note": "Full PDF page 340, printed 326, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 341,
+      "view": "full_page",
+      "note": "Full PDF page 341, printed 327, including the part of article 118 and its figures."
+    },
+    {
+      "pdf_page": 342,
+      "view": "full_page",
+      "note": "Full PDF page 342, printed 328, including the part of article 118 and its figures."
+    }
+  ]
+}

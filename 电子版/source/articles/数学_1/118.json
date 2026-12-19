@@ -280,20 +280,20 @@
     {
       "id": "table-instructions-and-memory",
       "kind": "table",
-      "text": "（表二）\n区域\t存贮器单元号\t指令（操作码）\t指令（地址码）\t解释\n指令区\t1\t13\t101\t取被加数83.6\n\t2\t11\t102\t加38\n\t3\t11\t103\t加9.4\n\t4\t11\t104\t加8.22\n\t5\t10\t106\t除数＝139.22存入106号\n\t6\t13\t105\t取被除数173\n\t7\t14\t106\t除以139.22\n\t8\t10\t107\t答案存入107号\n\t9\t05\t107\t印刷答案\n\t10\t01\t000\t停止工作（计算完毕）\n\t11\t\t\t\n\t⋮\t\t\t\n\t⋮\t\t\t\n\t100\t\t\t\n数据区\t101\t83.6\t\t已知数（101—105）\n\t102\t38\t\t\n\t103\t9.4\t\t\n\t104\t8.22\t\t\n\t105\t173\t\t\n\t106\t139.22\t\t中间结果（除数）\n\t107\t1.24\t\t答案\n\t108\t\t\t\n\t⋮\t\t\t\n\t⋮\t\t\t\n\t200\t\t\t\n\t⋮\t\t\t",
-      "pdf_pages": [
-        339
-      ]
-    },
-    {
-      "id": "fig-original-instructions-and-memory-table-grid",
-      "kind": "illustration",
-      "text": "",
+      "text": "区域\t存贮器单元号\t指令（操作码）\t指令（地址码）\t解释\n指令区\t1\t13\t101\t取被加数83.6\n\t2\t11\t102\t加38\n\t3\t11\t103\t加9.4\n\t4\t11\t104\t加8.22\n\t5\t10\t106\t除数＝139.22存入106号\n\t6\t13\t105\t取被除数173\n\t7\t14\t106\t除以139.22\n\t8\t10\t107\t答案存入107号\n\t9\t05\t107\t印刷答案\n\t10\t01\t000\t停止工作（计算完毕）\n\t11\t\t\t\n\t⋮\t\t\t\n\t⋮\t\t\t\n\t100\t\t\t\n数据区\t101\t83.6\t\t已知数（101—105）\n\t102\t38\t\t\n\t103\t9.4\t\t\n\t104\t8.22\t\t\n\t105\t173\t\t\n\t106\t139.22\t\t中间结果（除数）\n\t107\t1.24\t\t答案\n\t108\t\t\t\n\t⋮\t\t\t\n\t⋮\t\t\t\n\t200\t\t\t\n\t⋮\t\t\t",
       "pdf_pages": [
         339
       ],
       "asset": "assets/restored/数学_1/118-original-instructions-and-memory-table-grid-8d4db242b15f.png",
       "asset_sha256": "8d4db242b15fbeceeefd7862f4284ebbbc551ea60a51c1bae4f4c2b5007ec365"
+    },
+    {
+      "id": "caption-instructions-and-memory-table",
+      "kind": "caption",
+      "text": "（表二）",
+      "pdf_pages": [
+        339
+      ]
     },
     {
       "id": "p011",
@@ -390,7 +390,7 @@
   "verification": {
     "status": "verified",
     "record_ids": [
-      "article-safe-art-qa-数学_1-118-2026-12-18"
+      "article-C7-native-table-数学_1-118-4a264129f3"
     ]
   },
   "publication": {

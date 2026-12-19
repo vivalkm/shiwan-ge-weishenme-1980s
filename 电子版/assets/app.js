@@ -983,6 +983,18 @@
   }
 
   /* ---------- 打印本篇 ---------- */
+  function historicalPrintPinyin(a, i, text, py) {
+    // This printed gloss is already inline; don't add a conflicting modern ruby.
+    if (archiveLinks || !py || !a.verification || a.verification.status !== 'verified' ||
+        a.sourceId !== '地学_1:043' || !a.blocks || !a.blocks[i] || a.blocks[i].id !== 'p006') return py;
+    var anchor = '沟壑〔huò〕', pos = text.indexOf(anchor);
+    if (pos < 0 || pos !== text.lastIndexOf(anchor)) return py;
+    var syllables = py.split(' '), count = (text.match(/[\u4e00-\u9fff]/g) || []).length;
+    var at = (text.slice(0, pos + 1).match(/[\u4e00-\u9fff]/g) || []).length;
+    if (syllables.length !== count || syllables[at] !== 'hè') return py;
+    syllables[at] = '';
+    return syllables.join(' ');
+  }
   function printArticle() {
     if (routeMessage) { toast('请先选择一篇已收录的文章'); return; }
     var d = volCache[state.v], a = currentArticle(d);
@@ -992,7 +1004,8 @@
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
     a.paras.forEach(function (txt, i) {
-      html += bodyBlockHtml(a, txt, i, (state.py || state.kids) ? a.py[i] : null);
+      var py = (state.py || state.kids) && a.py ? a.py[i] : null;
+      html += bodyBlockHtml(a, txt, i, historicalPrintPinyin(a, i, txt, py));
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);

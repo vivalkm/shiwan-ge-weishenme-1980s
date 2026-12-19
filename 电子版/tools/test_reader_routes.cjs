@@ -906,6 +906,20 @@ test('Jia Xian’s triangle keeps its centered preformatted rows in the reader',
  const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
  assert.match(a.original,/<pre class="body-structured body-structured-aligned"[^>]*>    1\n  1   1<\/pre>/);
 });
+test('print keeps the verified historical 壑 gloss without contradictory ruby',async()=>{
+ const q={...art(1,'地学_1:043',100,'Earth fixture'),verification:{status:'verified'}};
+ q.paras=['沟壑〔huò〕深。','沟壑〔huò〕深。'];
+ q.py=['gōu hè shēn','gōu hè shēn'];
+ q.blocks=[{id:'p006',kind:'paragraph'},{id:'p007',kind:'paragraph'}];
+ const a=await setup(H(P,'n=1&py=1'),[],{data:{...D,[P]:vol([q])},rows,verified:true});
+ await a.button('btn-print');
+ assert.match(a.printHtml,/<ruby>壑<rt><\/rt><\/ruby><wbr>〔huò〕<ruby>深<rt>shēn/);
+ assert.equal((a.printHtml.match(/〔huò〕/g)||[]).length,2);
+ assert.equal((a.printHtml.match(/<rt>hè<\/rt>/g)||[]).length,1);
+ await a.button('btn-pinyin');await a.button('btn-print');
+ assert.equal((a.printHtml.match(/沟壑〔huò〕深。/g)||[]).length,2);
+ assert.doesNotMatch(a.printHtml,/<rt>/);
+});
 test('verified print preserves historical inline pronunciation while legacy display is unchanged',async()=>{
  const a=await setup(H(A,id('动物_1:079')+'&py=0'),[],pinyinFixture());
  assert.doesNotMatch(a.original,/〔biē〕/);
