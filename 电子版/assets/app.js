@@ -269,28 +269,19 @@
     });
     return links.concat(verifiedLinks);
   }
-  function notesHtml(data, a) {
+  function relatedReadingHtml(a) {
     if (!a) return '';
-    var related = readerLinks(a);
-    var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">第 ' +
-      a.n + ' 篇 · ' + esc(a.title) + '</span></span></div>' +
-      '<p class="guide-text">' + esc(a.summary) + '</p>' +
-      '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
-      a.core.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span></div>';
-    if (related.length) {
-      html += '<div class="readmore"><div class="lab">延伸阅读 · 相关篇目</div>';
-      related.forEach(function (l, i) {
-        var internal = relatedRoute(l);
-        var href = internal ? articleHref(l.v, l.targetId || l.sourceId, l.historicalOrdinal, l.p) : pdfUrl(l.v, l.p);
-        if (!href) return;
-        html += '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
-          (internal ? '' : ' target="_blank" rel="noopener"') + '><span class="lt">' + esc(l.t) +
-          '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
-          ' 页 · ' + (l.c === '原书参见' ? '原书参见' : '关联「' + esc(l.c) + '」') + '</span></a>';
-      });
-      html += '</div>';
-    }
-    html += '</div>';
+    var rows = readerLinks(a).map(function (l, i) {
+      var internal = relatedRoute(l);
+      var href = internal ? articleHref(l.v, l.targetId || l.sourceId, l.historicalOrdinal, l.p) : pdfUrl(l.v, l.p);
+      if (!href) return '';
+      return '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
+        (internal ? '' : ' target="_blank" rel="noopener"') + '><span class="lt">' + esc(l.t) +
+        '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
+        ' 页 · ' + (l.c === '原书参见' ? '原书参见' : '关联「' + esc(l.c) + '」') + '</span></a>';
+    }).join('');
+    var html = rows ? '<section class="note-card related-reading" aria-labelledby="related-reading-heading">' +
+      '<h2 id="related-reading-heading">延伸阅读 · 相关篇目</h2>' + rows + '</section>' : '';
     if (state.kids) {
       html += '<div class="kids-card"><b>一句话说清：</b>' + esc(a.summary) +
         (a.rare && a.rare.length ? '<br><b>难字提示：</b>' + a.rare.slice(0, 6).map(function (c) {
@@ -393,7 +384,7 @@
     var i = M.builtIds.indexOf(v), nb = M.builtIds.length;
     $('btn-prev').disabled = $('btn-prev2').disabled = (state.n <= 1 && i <= 0);
     $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
-    $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
+    $('notes').innerHTML = state.notes ? relatedReadingHtml(a) : '';
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
@@ -418,6 +409,7 @@
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
     $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
     $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
+    $('btn-notes').setAttribute('aria-pressed', String(!!state.notes));
     $('btn-kids').className = 'tool' + (state.kids ? ' on' : '');
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.classList.toggle('active', +b.dataset.size === state.size);
@@ -995,12 +987,14 @@
           (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
-    html += '<h2>知识导读</h2><div class="pi">' + esc(a.summary) + '</div>' +
-      '<div class="pi">核心概念：' + a.core.map(esc).join(' / ') + '</div>' +
-      (a.links && a.links.length ? '<div class="pi">延伸阅读：' + a.links.map(function (l) {
-        return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) + '（关联「' + esc(l.c) + '」）';
-      }).join('；') + '</div>' : '') +
-      '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
+    var related = readerLinks(a);
+    if (related.length) {
+      html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + related.map(function (l) {
+        return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) +
+          (l.c === '原书参见' ? '（原书参见）' : '（关联「' + esc(l.c) + '」）');
+      }).join('；') + '</div>';
+    }
+    html += '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
         return '<div class="pi">' + esc(x.year || '') + ' ' + esc(x.title) + '：' + esc(x.text) +
           '（来源：' + (x.sources || []).map(esc).join('；') + '）</div>';
       }).join('') + (a.progress || []).map(function (cid) {

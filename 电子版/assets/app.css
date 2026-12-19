@@ -62,18 +62,12 @@ button{font-family:inherit;cursor:pointer}
 .rule{height:1px;background:var(--line);margin:16px 0 22px}
 #notes:not(:empty){margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
 .note-card,.modern-notes{background:#f7fbf9;border:1px solid #e2efe9;border-inline-start:4px solid var(--green);border-radius:4px;padding:15px 18px;margin-bottom:18px;font-size:13px;line-height:1.75}
-.note-head,.modern-notes h2{color:var(--green-d);font-weight:600;font-size:12.5px;margin:0 0 8px}
+.note-head,.related-reading h2,.modern-notes h2{color:var(--green-d);font-weight:600;font-size:12.5px;margin:0 0 8px}
 .note-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .note-head .who{font-weight:500;color:#5c7069}
 .badge{background:#e2f2ea;color:var(--green-d);border-radius:3px;padding:2px 8px;font-size:11px;font-weight:600;white-space:nowrap}
 .badge.warn{background:#fdf1e3;color:#a96a22}
-.guide-text,.modern-note-text{color:#2d3733;font-size:14px;line-height:1.85;margin:0 0 10px}
-.kv{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:12px;margin-top:4px}
-.kv .k{white-space:nowrap;min-width:52px}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{background:#eaf3f0;color:#357266;border-radius:3px;padding:2px 8px;font-size:11.5px}
-.readmore{margin-top:12px;border-top:1px solid #e4eee9;padding-top:8px}
-.readmore .lab{color:var(--muted);font-size:11.5px;margin-bottom:3px}
+.modern-note-text{color:#2d3733;font-size:14px;line-height:1.85;margin:0 0 10px}
 .link-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 8px;border:1px solid #e9f0ed;border-radius:3px;background:#fff;margin-bottom:5px;cursor:pointer}
 .link-row:hover{border-color:var(--green);background:#f3faf7}
 .link-row .lt{font-weight:600;color:#1f5f50;font-size:12.5px;flex:1;min-width:0}

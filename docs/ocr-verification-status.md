@@ -41,6 +41,8 @@ scan-only restorations. No owner decision is pending for routine work.
   Put prominent safety notes next to the relevant text and explain why.
   Reassess vague flags in the actual article context; keep distinct unresolved
   issues recorded rather than treating every old flag as an OCR error.
+- In the standard reader, show related articles only when there are usable links.
+  Do not recap the opening paragraph; keep modern notes separate and visible.
 - Use non-overlapping batches and one integration pass. Store precise evidence
   and findings in the review records, not as a running narrative here.
 

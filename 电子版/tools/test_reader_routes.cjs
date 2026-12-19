@@ -208,7 +208,7 @@ test('related exact ID and page-only link resolve distinctly',async()=>{
  const a=await setup(H(P,'n=1'));await a.note(0);assert.equal(a.title,'Shared exact');
  await a.hash(H(P,'n=1'));await a.note(1);assert.equal(a.title,'Shared first');
 });
-test('guide labels an exact printed reference separately from ordinary related reading',async()=>{
+test('related reading keeps printed provenance without repeating the article introduction',async()=>{
  const source=art(1,'物理_1:121',1,'Physics opening',[
   {v:P,p:4,sourceId:'物理_1:001',t:'Printed reference',c:'原书参见',status:'unique_title',built:true},
   {v:A,p:140,sourceId:'动物_1:143',t:'Related suggestion',c:'fixture',status:'unique_title',built:true}
@@ -216,11 +216,24 @@ test('guide labels an exact printed reference separately from ordinary related r
  const data={...D,[P]:vol([source,D[P].articles[1]])};
  const a=await setup(H(P,id(source.sourceId)),[],{data,rows,verified:true});
  assert.match(a.notes,/延伸阅读 · 相关篇目/);
+ assert.doesNotMatch(a.notes,/知识导读|核心概念|guide-text|Synthetic harmless fixture/);
+ const original=a.original;
+ await a.button('btn-notes');assert.equal(a.notes,'');assert.equal(a.original,original);
+ await a.button('btn-notes');assert.match(a.notes,/延伸阅读 · 相关篇目/);
+ await a.button('btn-print');
+ assert.match(a.printHtml,/延伸阅读 · 相关篇目/);
+ assert.doesNotMatch(a.printHtml,/知识导读|核心概念/);
+ assert.match(a.printHtml,/Printed reference（原书参见）/);
  assert.doesNotMatch(a.notes,/不同学科|关联「原书参见」/);
  assert.match(a.notes,/Printed reference<\/span><span class="lm">[^<]+ · 原书参见<\/span>/);
  assert.match(a.notes,/Related suggestion<\/span><span class="lm">[^<]+ · 关联「fixture」<\/span>/);
  await a.note(0);assert.equal(a.title,'Physics second');
  await a.hash(H(P,id(source.sourceId)));await a.note(1);assert.equal(a.title,'Shared exact');
+});
+test('verified article without related links has no empty guide panel',async()=>{
+ const a=await setup(H(P,id('物理_1:001')),[],{data:D,rows,verified:true});
+ assert.equal(a.notes,'');assert.match(a.original,/Synthetic harmless fixture/);
+ await a.button('btn-print');assert.doesNotMatch(a.printHtml,/延伸阅读 · 相关篇目|知识导读|核心概念/);
 });
 const scan='../'+encodeURIComponent(U+'.pdf')+'#page=26';
 test('legacy search row in non-built volume opens original scan',async()=>{
