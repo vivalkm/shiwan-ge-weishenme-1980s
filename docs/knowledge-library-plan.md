@@ -30,7 +30,8 @@ The other seven expose a more important problem.
 
 The frozen baseline placed the merged Chemistry 001 on printed page 2.
 After the split, `化学_1:001` begins on page 1 and `化学_1:136` begins on page 2.
-All seven links to page 2 now land on 136. For example, the link from
+A page-only lookup would send all seven legacy links to 136. The verified
+reader keeps them inactive until their targets are confirmed. For example, the link from
 `化学_2:028` about polymers and the one from `物理_1:115` about elementary
 particles may need different destinations. A successful lookup cannot
 establish the intended topic.
