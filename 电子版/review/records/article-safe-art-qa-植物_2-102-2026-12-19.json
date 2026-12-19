@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-102-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:102",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "0de6233c7c08aff333f1d4a0ab74b0d999d370f4cf006702f13cdf29e6f3c28a",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:21:16.993579+00:00",
+  "method": "Compared clipped live illustration with the native original. The temporary native crop removes only directly adjacent prose inside a documented rectangle; no artwork pixels outside that rectangle changed. Original title, author, prose, captions, extents, links and other evidence remain from article-C8-DEC17-植物_2-102-07b58fc9e9 without change.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-coconut-trees-on-coast",
+      "before": "assets/restored/植物_2/102-coconut-trees-on-coast-full.png",
+      "after": "assets/restored/植物_2/102-coconut-trees-on-coast-10d6fa994d06.png",
+      "why": "Restore the lower mainland rocks, shoreline and surf. White exclusion is only the paragraph column at upper right; it starts past every frond and ends above the open-water/horizon lines. PDF 209 native crop points [55, 123, 349, 499], prose-only white mask points [294, 123, 349, 385]; all pixels outside mask byte-identical to the native render."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Original PDF 208 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Original PDF 209 in the complete target article; corresponding text and artwork checked. Visually verified native ink boundaries exclude only unrelated running prose, while the complete original art and wording are preserved."
+    }
+  ],
+  "images": []
+}

@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Restore complete seed and coastal vegetation illustrations
+
+Restored Plant II :127 seed and basal plant art (PDF 253 / printed 238) and
+:102 coconut trees, shore and surf (PDF 209 / printed 194). Only prose-only
+areas at the upper right were excluded; all artwork within the original
+crops is unchanged. Captions and article text are retained in full.
+
 ### Restore original place-value grids and full occultation sequence
 
 Restored the boxed integer and fractional place-value tables in Math I :116
