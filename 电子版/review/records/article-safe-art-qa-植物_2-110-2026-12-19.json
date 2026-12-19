@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-110-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:110",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "316a44eab47fa1eb1625b0dcc73140eba8bde37e16e005f6c3c67b91239bf428",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:42:48.283877+00:00",
+  "method": "Compared each clipped image directly to the native original. Restored complete illustrations and printed labels without adjacent prose or folio. Article prose, caption transcription, article boundaries and earlier non-art evidence remain unchanged from article-C8-DEC17-植物_2-110-4228228bd7.",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-onion-section-and-bulb",
+      "before": "assets/restored/植物_2/110-onion-section-and-bulb-full.png",
+      "after": "assets/restored/植物_2/110-onion-section-and-bulb-65620cb81e44.png",
+      "why": "Restore the complete sectioned and whole bulb, lower roots, and original annotation labels 鳞片、芽、茎、侧芽; exclude all running text and folio. Native PDF 221 crop in points: [61.5, 708.9, 304.3, 916.9]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Original PDF 221 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Original PDF 222 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

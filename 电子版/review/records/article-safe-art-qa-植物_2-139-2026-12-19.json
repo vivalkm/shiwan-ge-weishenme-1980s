@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-139-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:139",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "35061cb5b1b139362782e4860bd1354f68e3f3cddb3d9e87cc68939ba817ca8d",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:42:48.636444+00:00",
+  "method": "Compared each clipped image directly to the native original. Restored complete illustrations and printed labels without adjacent prose or folio. Article prose, caption transcription, article boundaries and earlier non-art evidence remain unchanged from article-C8-DEC17-植物_2-139-53520ebcb6.",
+  "pdf_pages": [
+    274,
+    275,
+    276,
+    277,
+    278
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-black-locust",
+      "before": "assets/restored/植物_2/139-black-locust-full.png",
+      "after": "assets/restored/植物_2/139-black-locust-2e1cb6047339.png",
+      "why": "Restore the lower pinnate leaves and retain the original printed species caption. Native PDF 275 crop in points: [40, 552, 228, 831]."
+    },
+    {
+      "target": "fig-white-poplar",
+      "before": "assets/restored/植物_2/139-white-poplar-full.png",
+      "after": "assets/restored/植物_2/139-white-poplar-8c4636a3d9fd.png",
+      "why": "Restore the lower stem and leaf tip with the original species caption. Native PDF 276 crop in points: [449, 107, 651, 372]."
+    },
+    {
+      "target": "fig-weeping-willow",
+      "before": "assets/restored/植物_2/139-weeping-willow-full.png",
+      "after": "assets/restored/植物_2/139-weeping-willow-55e312094027.png",
+      "why": "Restore the lower leaf tips and retain the original species caption. Native PDF 276 crop in points: [94, 211, 248, 411]."
+    },
+    {
+      "target": "fig-white-elm",
+      "before": "assets/restored/植物_2/139-white-elm-full.png",
+      "after": "assets/restored/植物_2/139-white-elm-d53603475a94.png",
+      "why": "Restore the lower samara cluster and stem and retain the original species caption. Native PDF 276 crop in points: [409, 528, 640, 794]."
+    },
+    {
+      "target": "fig-paulownia",
+      "before": "assets/restored/植物_2/139-paulownia-full.png",
+      "after": "assets/restored/植物_2/139-paulownia-1726d2338e7f.png",
+      "why": "Restore the lower branch and retain the original species caption. Native PDF 277 crop in points: [79, 132, 289, 340]."
+    },
+    {
+      "target": "fig-dawn-redwood",
+      "before": "assets/restored/植物_2/139-dawn-redwood-full.png",
+      "after": "assets/restored/植物_2/139-dawn-redwood-92ba846ffdff.png",
+      "why": "Restore the lower twig and retain the original species caption. Native PDF 277 crop in points: [372, 391, 602, 655]."
+    },
+    {
+      "target": "fig-kapok",
+      "before": "assets/restored/植物_2/139-kapok-full.png",
+      "after": "assets/restored/植物_2/139-kapok-ce4ddbfa8643.png",
+      "why": "Restore the lower branch and the complete open flower with the original species caption. Native PDF 277 crop in points: [69, 690, 327, 875]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Original PDF 274 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Original PDF 275 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose."
+    },
+    {
+      "pdf_page": 276,
+      "view": "full_page",
+      "note": "Original PDF 276 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose."
+    },
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Original PDF 277 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose."
+    },
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

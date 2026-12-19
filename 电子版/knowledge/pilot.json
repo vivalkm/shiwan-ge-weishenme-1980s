@@ -440,6 +440,15 @@
       "decision": "approved",
       "evidence": "verified-title",
       "contentSha256": "6e5d1cb8f778938c1a471da003560307f252c207761d4d2de7be534edc0f8029"
+    },
+    {
+      "articleId": "天文_1:038",
+      "conceptId": "triangulation-and-parallax",
+      "title": "为什么人造卫星能测量地球的形状和大小？",
+      "printedPage": 80,
+      "decision": "approved",
+      "evidence": "verified-title",
+      "contentSha256": "f242c9871d4565a281f2083845a625f4e2def3bf17f32c12da206e0e925f972f"
     }
   ],
   "edges": [
@@ -595,6 +604,27 @@
       "targetId": "物理_1:079",
       "type": "same_topic_different_angle",
       "rationaleZh": "山高从海平面算起；飞机的海拔和到脚下地面的距离却是两回事。对照着读，就知道说“多高”之前要先说从哪里算。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "数学_1:084",
+      "targetId": "地学_1:007",
+      "type": "background_for",
+      "rationaleZh": "先看影长怎样随光线角度改变，再看为什么同一时刻比较两地的日影，就能估算地球有多大。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "数学_1:084",
+      "targetId": "气象_1:049",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "晴天太阳升得最高时，影子最短；气温却往往要到下午才最高，因为地面和空气还会继续积热。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "地学_1:007",
+      "targetId": "天文_1:038",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "地学篇从日影和地面测量估算地球大小；天文篇解释为什么跟踪卫星轨道能更精密地了解地球的形状。",
       "decision": "candidate"
     }
   ]

@@ -15,6 +15,21 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Complete Plant II onion, tree, and runoff illustrations
+
+Restored nine original figures across 植物_2:110 (onion cutaway and labels),
+植物_2:139 (seven tree drawings), and 植物_2:140 (the lower runoff panel).
+The articles remain scan-verified. Text, captions, original PDFs, and page
+coverage are unchanged.
+
+### Four sourced modern notes and three cross-volume links
+
+Added modern notes on giant water-lily ribs, Morpho wing colors, Perseverance
+at Jezero crater, and the first direct detection of gravitational waves.
+Added cross-volume links on shadow geometry, the timing of afternoon warmth,
+and how satellite observations refine measurements of Earth's shape. The
+original book text and images did not change. Totals: 45 notes and 25 links.
+
 ### Argo ocean-current note and two cross-volume links
 
 Added a sourced Argo note for 地学_1:059 and two related-reading links:

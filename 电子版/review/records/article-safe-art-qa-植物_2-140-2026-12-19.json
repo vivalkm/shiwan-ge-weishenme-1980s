@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-140-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:140",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "c9e1462d1d9ca335c6c165c2f1f2d05945a7d926202fc56716220a6543610381",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:42:48.764152+00:00",
+  "method": "Compared each clipped image directly to the native original. Restored complete illustrations and printed labels without adjacent prose or folio. Article prose, caption transcription, article boundaries and earlier non-art evidence remain unchanged from article-C8-DEC17-植物_2-140-69400eb4a2.",
+  "pdf_pages": [
+    278,
+    279,
+    280
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-forested-and-cleared-hillside-runoff",
+      "before": "assets/restored/植物_2/140-forested-and-cleared-hillside-runoff-full.png",
+      "after": "assets/restored/植物_2/140-forested-and-cleared-hillside-runoff-59c7e84679f0.png",
+      "why": "Restore the complete lower cleared-land runoff and both uninterrupted ground baselines. No running text or folio. Native PDF 279 crop in points: [57, 151, 382, 554]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Original PDF 278 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Original PDF 279 in the complete target article; corresponding text and artwork checked. Native figure restoration does not change the article prose."
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Original PDF 280 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
