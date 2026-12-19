@@ -45,10 +45,11 @@
   <div class="layout" id="layout">
     <aside class="sidebar" id="sidebar">
       <div class="side-search">
-        <input id="search" type="search" placeholder="搜索本篇题目和全文" autocomplete="off">
+        <input id="search" type="search" placeholder="搜索全书篇名和正文" autocomplete="off">
       </div>
-      <div class="toc-head"><span id="toc-count">— 篇</span><a href="export/index.html" target="_blank">全书目录 ↗</a></div>
+      <div class="toc-head"><span id="toc-count">— 篇</span><button class="tool" id="btn-volumes" type="button" aria-controls="volume-list" aria-expanded="false">全书目录</button></div>
       <div class="toc-list" id="toc-list"></div>
+      <nav class="toc-list" id="volume-list" aria-label="全书目录" hidden></nav>
       <div class="side-foot" id="side-foot">文本由扫描件识别生成 · 可对照原页</div>
     </aside>
 

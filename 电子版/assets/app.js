@@ -76,10 +76,13 @@
       else state[k] = /^\d+$/.test(v) ? +v : v;
     });
   }
+  function readerHash(overrides) {
+    var route = Object.assign({}, state, overrides), q = [];
+    for (var k in route) if (k !== 'toc') q.push(k + '=' + encodeURIComponent(route[k]));
+    return '#' + q.join('&');
+  }
   function writeHash() {
-    var q = [];
-    for (var k in state) if (k !== 'toc') q.push(k + '=' + encodeURIComponent(state[k]));
-    history.replaceState(null, '', '#' + q.join('&'));
+    history.replaceState(null, '', readerHash());
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
@@ -136,7 +139,7 @@
       el.onclick = function () { go(+el.dataset.n); };
     });
     // 目录跟随当前篇：只调整侧栏滚动，不动正文滚动位置
-    if (!q && state.toc) {
+    if (!q && state.toc && !$('toc-list').hidden) {
       var box = $('toc-list'), act = box.querySelector('.toc-item.active');
       if (act) {
         var r = act.getBoundingClientRect(), b = box.getBoundingClientRect();
@@ -339,6 +342,33 @@
       '<div class="ptext">' + esc(note.text) + '</div><div class="src">来源：' +
       sources.join(' · ') + '</div></div></div>';
   }
+  function setDirectory(open) {
+    var button = $('btn-volumes'), list = $('volume-list');
+    list.hidden = !open;
+    $('toc-list').hidden = open;
+    button.textContent = open ? '返回本册' : '全书目录';
+    button.setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    list.innerHTML = M.volumes.map(function (m) {
+      var label = '<span class="t">《' + esc(m.name) + '》</span>';
+      if (M.builtIds.indexOf(m.id) < 0) {
+        return '<a class="toc-item" href="' + esc(pdfUrl(m.id, 1)) +
+          '" target="_blank" rel="noopener noreferrer">' + label + '<span class="p">原书扫描</span></a>';
+      }
+      return '<a class="toc-item' + (state.v === m.id ? ' active' : '') +
+        '" data-reader-volume="' + esc(m.id) + '" href="' + esc(readerHash({v: m.id, n: 1})) + '">' +
+        label + '</a>';
+    }).join('');
+    Array.prototype.forEach.call(list.querySelectorAll('[data-reader-volume]'), function (el) {
+      el.onclick = function (event) {
+        if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        setDirectory(false);
+        $('btn-volumes').focus();
+        switchVol(el.dataset.readerVolume, 1, 1);
+      };
+    });
+  }
   function render() {
     var v = state.v, data = volCache[v];
     if (!data) return;
@@ -347,16 +377,15 @@
     var sel = $('vol-select');
     if (!sel.options.length) {
       M.volumes.forEach(function (m) {
+        if (M.builtIds.indexOf(m.id) < 0) return;
         var o = document.createElement('option');
         o.value = m.id;
-        o.textContent = '《' + m.name + '》' + (M.builtIds.indexOf(m.id) < 0 ? ' · 目录' : '');
+        o.textContent = '《' + m.name + '》';
         sel.appendChild(o);
       });
       sel.onchange = function () {
-        var v = sel.value;
-        if (M.builtIds.indexOf(v) >= 0) switchVol(v, 1, 1);
-        else { window.open('export/' + volFile(v).split('/').pop().replace('.js', '') + '/index.html', '_blank');
-               sel.value = state.v; toast('该册尚未电子化，已打开它的目录（可跳扫描原页）'); }
+        setDirectory(false);
+        if (M.builtIds.indexOf(sel.value) >= 0) switchVol(sel.value, 1, 1);
       };
     }
     sel.value = v;
@@ -527,6 +556,7 @@
     $('page-no').onchange = function () { go(+this.value); };
     $('page-no').onkeydown = function (e) { if (e.key === 'Enter') { go(+this.value); this.blur(); } };
     $('btn-toc').onclick = function () { setToc(!state.toc); };
+    $('btn-volumes').onclick = function () { setDirectory($('volume-list').hidden); };
     $('btn-pinyin').onclick = function () { state.py = state.py ? 0 : 1; writeHash(); render(); };
     $('btn-notes').onclick = function () { state.notes = state.notes ? 0 : 1; writeHash(); render(); };
     $('btn-kids').onclick = function () {
@@ -551,6 +581,7 @@
       return ++searchRevision;
     }
     function queueSearch() {
+      if (!$('volume-list').hidden) setDirectory(false);
       var revision = invalidateSearch(), q = input.value.trim();
       searchQuery = q;
       timer = setTimeout(function () {
@@ -615,6 +646,7 @@
     });
     window.addEventListener('hashchange', function () {
       var old = state.v; legacyPage = 0; parseHash();
+      if (!$('volume-list').hidden) setDirectory(false);
       if (legacyPage && volCache[state.v]) state.n = articleAtPage(volCache[state.v], legacyPage);
       if (old !== state.v) getVol(state.v).then(function () { render(); $('main').scrollTop = 0; });
       else render();

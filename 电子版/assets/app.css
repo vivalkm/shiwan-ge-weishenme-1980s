@@ -18,8 +18,6 @@ button{font-family:inherit;cursor:pointer}
 .vol-select{border:1px solid #dce4e0;background:#fff;border-radius:4px;padding:5px 8px;font-size:12.5px;
   color:#4b5654;max-width:150px;outline:none}
 .vol-select:focus{border-color:var(--green)}
-.toc-head a{color:var(--green);text-decoration:none}
-.toc-head a:hover{text-decoration:underline}
 .tool{background:transparent;border:0;color:#4b5654;font-size:14px;padding:7px 9px;border-radius:6px;white-space:nowrap;transition:.15s}
 .tool:hover{background:#f1f5f3;color:var(--green-d)}
 .toc-toggle .hamb{font-size:15px;margin-right:3px}
@@ -35,6 +33,8 @@ button{font-family:inherit;cursor:pointer}
 .side-search input{width:100%;border:1px solid #dfe7e3;border-radius:6px;padding:10px 12px;font-size:13px;background:#fff;outline:none;font-family:var(--ui)}
 .side-search input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(15,122,96,.08)}
 .toc-head{display:flex;justify-content:space-between;padding:6px 18px 10px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line)}
+#btn-volumes{padding:0;color:var(--green);font:inherit;cursor:pointer}
+#volume-list a{text-decoration:none}
 .toc-list{flex:1;overflow-y:auto;padding:8px 8px 24px;scrollbar-width:thin}
 .toc-item{display:flex;align-items:baseline;gap:8px;padding:7px 10px;border-radius:5px;font-size:13.5px;line-height:1.5;color:#394441;cursor:pointer;border-left:3px solid transparent}
 .toc-item:hover{background:#eef5f2}

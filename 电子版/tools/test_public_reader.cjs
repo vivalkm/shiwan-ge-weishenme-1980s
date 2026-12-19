@@ -11,7 +11,7 @@ const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
 async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
-  legacyNotes, titleCorrections, textCorrections, articleOverrides, toc } = {}) {
+  legacyNotes, titleCorrections, textCorrections, articleOverrides, toc, volumes = [] } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
@@ -34,12 +34,22 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
       },
       insertAdjacentHTML(_position, html) { this.innerHTML += html; },
       querySelector() { return null; },
-      querySelectorAll() { return []; },
+      querySelectorAll(selector) {
+        if (selector !== '[data-reader-volume]') return [];
+        this.volumeLinks = Array.from(this.innerHTML.matchAll(/data-reader-volume="([^"]+)"/g), match =>
+          ({dataset: {readerVolume: match[1]}}));
+        return this.volumeLinks;
+      },
+      setAttribute(name, value) { this[name] = value; },
       blur() { this.blurred = true; }, focus() {}, select() {}
     };
   }
   function get(id) {
-    if (!elements.has(id)) elements.set(id, element(id === 'search' ? 'INPUT' : 'DIV'));
+    if (!elements.has(id)) {
+      const el = element(id === 'search' ? 'INPUT' : 'DIV');
+      el.hidden = id === 'volume-list';
+      elements.set(id, el);
+    }
     return elements.get(id);
   }
 
@@ -50,7 +60,10 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   const articles = Array.from({ length: a.n }, (_, i) => i + 1 === a.n ? a : { n: i + 1 });
   const data = { meta: dataMeta, toc: toc ?? [[a.n, a.title, a.page]], articles };
   const window = {
-    SWHY_MANIFEST: { builtIds: [volumeId], volumes: [{ id: volumeId, name: '测试卷' }] },
+    SWHY_MANIFEST: {
+      builtIds: [volumeId, ...volumes.filter(v => v.data).map(v => v.id)],
+      volumes: [{id: volumeId, name: '测试卷'}, ...volumes]
+    },
     SWHY_CONCEPTS: { concepts: [], subjects: {} },
     SWHY_CATALOG: { [volumeId]: { name: '测试卷', offset: 0 } },
     SWHY_VOL: { [volumeId]: data },
@@ -58,6 +71,10 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
     addEventListener() {},
     print() { prints++; }
   };
+  for (const v of volumes) {
+    window.SWHY_CATALOG[v.id] = {name: v.name, offset: 0, pdf: v.pdf};
+    if (v.data) window.SWHY_VOL[v.id] = v.data;
+  }
   if (publicNotes !== undefined) window.SWHY_PUBLIC_MODERN_NOTES = publicNotes;
   if (titleCorrections !== undefined) window.SWHY_PUBLIC_TITLE_CORRECTIONS = titleCorrections;
   if (textCorrections !== undefined) window.SWHY_PUBLIC_TEXT_CORRECTIONS = textCorrections;
@@ -77,8 +94,10 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
       }
     }
   };
+  let route = '';
   vm.runInNewContext(app, {
-    window, document, URL, location: { hash: '#n=' + a.n }, history: { replaceState() {} },
+    window, document, URL, location: { hash: '#n=' + a.n },
+    history: { replaceState(_state, _title, url) { route = url; } },
     setTimeout(fn) { const id = ++nextTimer; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
@@ -87,6 +106,7 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
   assert.equal(typeof input.oninput, 'function', 'reader initialized');
   return {
     input, indexLoads, get, timers, article: a,
+    hash() { return route; },
     async runTimers() {
       for (const [id, fn] of Array.from(timers)) {
         if (timers.delete(id)) fn();
@@ -503,4 +523,57 @@ test('an inline one-character gloss preserves ruby on the neighbours and ignores
   assert.equal(f.get('content').innerHTML, '<p>聚伞〔sǎn〕花序伞</p>');
   const near = await fixture(undefined, {articleOverrides: {paras: ['聚伞〔san〕花序']}, textCorrections: [row]});
   assert.equal(near.get('content').innerHTML, '<p>聚伞〔san〕花序</p>');
+});
+
+test('site root redirects into the one reader, preserves route parameters and offers a fallback link', () => {
+  const html = fs.readFileSync(path.join(__dirname, '../../index.html'), 'utf8');
+  assert.match(html, /<a id="reader-entry" href="电子版\/index\.html">打开阅读器<\/a>/);
+  assert.doesNotMatch(html, /export\//);
+  const script = html.match(/<script>([\s\S]+?)<\/script>/)[1];
+  const link = { href: 'https://example.test/project/%E7%94%B5%E5%AD%90%E7%89%88/index.html' };
+  const location = { search: '?source=test', hash: '#v=sample&n=2&py=0', replace(url) { this.target = url; } };
+  vm.runInNewContext(script, { document: {getElementById() { return link; }}, location });
+  assert.equal(location.target, link.href);
+  assert.equal(location.target, 'https://example.test/project/%E7%94%B5%E5%AD%90%E7%89%88/index.html?source=test#v=sample&n=2&py=0');
+});
+
+test('the native volume directory opens another volume in place, with scan-only fallback and no export route', async () => {
+  const other = { n: 1, page: 1, title: '乙本第一篇', paras: ['乙本正文'], core: [] };
+  const f = await fixture(undefined, {volumes: [
+    {id: 'second', name: '第二卷', pdf: '第二卷.pdf', data: {meta: {id:'second'}, articles:[other], toc:[[1, other.title, 1]]}},
+    {id: 'scan', name: '只有原书的册', pdf: '原书.pdf'}
+  ]});
+  const toggle = f.get('btn-volumes'), directory = f.get('volume-list');
+  assert.equal(directory.hidden, true);
+  assert.equal(f.get('vol-select').options.length, 2);
+  toggle.onclick();
+  assert.equal(directory.hidden, false);
+  assert.equal(f.get('toc-list').hidden, true);
+  assert.equal(toggle['aria-expanded'], 'true');
+  assert.match(directory.innerHTML, /data-reader-volume="second" href="#v=second&amp;n=1&amp;py=1/);
+  assert.match(directory.innerHTML, /\.\.\/%E5%8E%9F%E4%B9%A6\.pdf#page=1/);
+  assert.doesNotMatch(directory.innerHTML, /export\//);
+
+  let intercepted = false;
+  directory.volumeLinks[1].onclick({ctrlKey: true, preventDefault() { intercepted = true; }});
+  assert.equal(intercepted, false);
+  directory.volumeLinks[1].onclick({preventDefault() { intercepted = true; }});
+  await flush();
+  assert.equal(intercepted, true);
+  assert.equal(directory.hidden, true);
+  assert.equal(toggle['aria-expanded'], 'false');
+  assert.equal(f.get('toc-list').hidden, false);
+  assert.match(f.results(), /乙本第一篇/);
+  assert.equal(f.get('article-title').textContent, '乙本第一篇');
+  assert.match(f.hash(), /^#v=second&n=1&py=1/);
+
+  f.get('vol-select').value = 'synthetic';
+  f.get('vol-select').onchange();
+  await flush();
+  assert.match(f.hash(), /^#v=synthetic&n=1/);
+  toggle.onclick();
+  type(f, '甲');
+  await f.runTimers();
+  assert.equal(directory.hidden, true);
+  assert.match(f.results(), /全库检索/);
 });

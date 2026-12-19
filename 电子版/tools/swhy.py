@@ -11,9 +11,7 @@
   python3 tools/swhy.py approve notes --vol V --n 22              （强模型/人工）
   python3 tools/swhy.py reset {proof|annotate|notes} --vol V --n 22（强模型/人工）
   python3 tools/swhy.py sample {proof|annotate} --vol V [--k 10]  抽查已合入结果（强模型/人工）
-  python3 tools/swhy.py export                                   生成每篇打印版 HTML 与全书/各册目录（export/）
-  python3 tools/swhy.py pdf [--vol V] [--limit N] [--pinyin]    合成带书签的合订本 PDF（人工/强模型）
-  python3 tools/swhy.py smoke                                    发布前静态自检
+  python3 tools/swhy.py smoke                                    发布前检查在线阅读器文件
 """
 import argparse, importlib.util, json, shutil, subprocess, sys
 from pathlib import Path
@@ -23,6 +21,11 @@ TOOLS = APP / 'tools'
 WORK = APP / '.work'
 sys.path.insert(0, str(TOOLS))
 PY = sys.executable
+READER_BOOTSTRAP = (
+    'data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js',
+    'assets/public-modern-notes.js', 'assets/public-title-corrections.js',
+    'assets/public-text-corrections.js', 'assets/app.js', 'assets/app.css',
+)
 
 
 def run(script, *args):
@@ -36,7 +39,7 @@ def mtime(p):
 
 
 def conf():
-    return json.loads((TOOLS / 'pipeline.json').read_text())
+    return json.loads((TOOLS / 'pipeline.json').read_text(encoding='utf-8'))
 
 
 # ---------------- 环境 ----------------
@@ -111,42 +114,9 @@ def audit_result(vol):
 
 
 def smoke_fresh():
-    newest = max([mtime(f) for f in (APP / 'data').rglob('*.js')] + [mtime(TOOLS / 'pipeline.json')])
-    return mtime(WORK / 'smoke.ok') >= newest
-
-
-def export_fresh():
-    man = T_load_manifest()
-    vols = [B().vol_key(s) for s in man['builtIds']]
-    newest = max([mtime(f) for f in (APP / 'data').glob('*.js')] +
-                 [mtime(f) for f in (APP / 'data' / 'vols').glob('*.js')] +
-                 [mtime(TOOLS / 'export_html.py')])
-    if not (APP / 'export' / 'index.html').exists() or mtime(APP / 'export' / 'index.html') < newest:
-        return False
-    for v in vols:
-        d = APP / 'export' / v
-        if not (d / 'index.html').exists() or mtime(d / 'index.html') < newest:
-            return False
-        if len(list(d.glob('[0-9][0-9][0-9].html'))) != len(T_load_vol(v)['articles']):
-            return False
-    # 14 册目录齐全，保证册与册之间导航不断
-    man = T_load_manifest()
-    books = APP / 'export' / 'books'
-    if not (books / 'index.html').exists() or mtime(books / 'index.html') < newest:
-        return False
-    if len(list(books.glob('*.html'))) - 1 < len(vols):
-        return False
-    return len(list((APP / 'export').glob('*/index.html'))) >= len(man['volumes']) and bool(vols)
-
-
-def T_load_manifest():
-    import tasks as T
-    return T.load_js(APP / 'data' / 'manifest.js')
-
-
-def T_load_vol(v):
-    import tasks as T
-    return T.load_js(APP / 'data' / 'vols' / f'{v}.js')
+    files = [Path(__file__), TOOLS / 'pipeline.json', APP / 'index.html', APP / 'data' / 'search.js']
+    files += [APP / ref for ref in READER_BOOTSTRAP] + list((APP / 'data').rglob('*.js'))
+    return all(f.is_file() for f in files) and mtime(WORK / 'smoke.ok') >= max(mtime(f) for f in files)
 
 
 def task_progress(kind, vol):
@@ -229,11 +199,9 @@ def cmd_next(a):
                 return say('TASK', f'（人工）审阅 {vol} 的 {len(drafts)} 篇草稿补注：核对来源链接与表述后运行',
                            f'python3 tools/swhy.py approve notes --vol {vol} --n {",".join(sorted(drafts, key=int))}',
                            f'  草稿在 {corr}')
-    if not export_fresh():
-        return say('RUN', 'python3 tools/swhy.py export', '（为每篇生成打印版静态 HTML）')
     if not smoke_fresh():
         return say('RUN', 'python3 tools/swhy.py smoke')
-    return say('DONE', '发布清单内的册已全部完成：阅读器数据与 export/ 打印版 HTML 都是最新。'
+    return say('DONE', '发布清单内的册已全部完成：在线阅读器数据已通过静态自检。'
                '新增册需由用户在 tools/pipeline.json 的 volumes 里加入。')
 
 
@@ -267,55 +235,77 @@ a_all = False
 # ---------------- smoke ----------------
 def cmd_smoke(_):
     import re
-    import tasks as T
+
     errs = []
-    load = T.load_js
-    man = load(APP / 'data' / 'manifest.js')
-    cat = load(APP / 'data' / 'catalog.js')
-    ill = load(APP / 'data' / 'illus.js') if (APP / 'data' / 'illus.js').exists() else {}
-    html = (APP / 'index.html').read_text()
-    for ref in ('data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js', 'assets/app.js', 'assets/app.css'):
+
+    def load(ref, name, kind):
+        try:
+            lhs, _, rhs = (APP / ref).read_text(encoding='utf-8').partition('=')
+            value = json.loads(rhs.strip().removesuffix(';'))
+            if lhs.strip() == f'window.{name}' and isinstance(value, kind):
+                return value
+        except (OSError, ValueError):
+            pass
+        errs.append(f'阅读器数据缺失或格式不符：{ref}')
+        return kind()
+
+    try:
+        html = (APP / 'index.html').read_text(encoding='utf-8')
+    except OSError:
+        html = ''
+        errs.append('缺文件 index.html')
+    for ref in READER_BOOTSTRAP:
         if ref not in html:
             errs.append(f'index.html 未引用 {ref}')
-        if not (APP / ref).exists():
+        if not (APP / ref).is_file():
             errs.append(f'缺文件 {ref}')
-    want = {stem_of(v) for v in conf()['volumes']}
-    if set(man['builtIds']) != {s for s in want if vol_js(B().vol_key(s)).exists()}:
-        errs.append(f'manifest 已发布册 {man["builtIds"]} 与发布清单不一致')
-    for stem in man['builtIds']:
-        vol = B().vol_key(stem)
-        v = load(vol_js(vol))
-        for a in v['articles']:
-            if not a['paras']:
+
+    man = load('data/manifest.js', 'SWHY_MANIFEST', dict)
+    cat = load('data/catalog.js', 'SWHY_CATALOG', dict)
+    ill = load('data/illus.js', 'SWHY_ILLUS', dict)
+    concepts = load('data/concepts.js', 'SWHY_CONCEPTS', dict)
+    load('data/search.js', 'SWHY_SEARCH', list)
+    if not isinstance(concepts.get('concepts'), list):
+        errs.append('概念目录缺失')
+    declared = {'《十万个为什么》' + v: v for v in conf()['volumes']}
+    want = {stem for stem, vol in declared.items() if vol_js(vol).is_file()}
+    built = man.get('builtIds')
+    if not isinstance(built, list) or any(not isinstance(stem, str) for stem in built):
+        built = []
+    if not built or len(set(built)) != len(built) or set(built) != want:
+        errs.append('manifest 已发布册与发布清单中的阅读器数据不一致')
+    for stem in built:
+        if stem not in declared:
+            continue
+        vol = declared[stem]
+        v = load(f'data/vols/{vol}.js', f'SWHY_VOL[{json.dumps(stem, ensure_ascii=False)}]', dict)
+        if stem not in cat or v.get('meta', {}).get('id') != stem or not v.get('toc') or not v.get('articles'):
+            errs.append(f'{vol} 阅读器正文或目录不完整')
+        for a in v.get('articles', []):
+            paras, pinyin = a.get('paras'), a.get('py')
+            if not paras:
                 errs.append(f'{vol} 第 {a["n"]} 篇正文为空')
-            for t, py in zip(a['paras'], a['py']):
-                if len(re.findall(r'[\u4e00-\u9fff]', t)) != len(py.split()):
-                    errs.append(f'{vol} 第 {a["n"]} 篇拼音错位'); break
-            for l in a.get('links', []):
-                if l['v'] not in cat:
-                    errs.append(f'{vol} 第 {a["n"]} 篇链接到未知册 {l["v"]}')
-        for n, items in ill.get(stem, {}).items():
-            for x in items:
-                if not (APP / x['src']).exists():
-                    errs.append(f'插图文件缺失 {x["src"]}')
-        rep = audit_result(vol)
-        if not rep or rep['status'] == 'FAIL':
-            errs.append(f'{vol} 质检未通过或已过期')
-        ed = APP / 'export' / vol
-        if not (ed / 'index.html').exists() or len(list(ed.glob('[0-9][0-9][0-9].html'))) != len(v['articles']):
-            errs.append(f'{vol} 打印版 HTML 缺失或篇数不符（运行 export）')
-        bf = APP / 'export' / 'books' / f'{vol}.html'
-        if not bf.exists() or bf.read_text().count('<section class="article"') != len(v['articles']):
-            errs.append(f'{vol} 分册审阅版 HTML 缺失或篇数不符（运行 export）')
-        for f in list(ed.glob('[0-9][0-9][0-9].html'))[:max(1, len(v['articles']) // 4)]:
-            for src in re.findall(r'img src="([^"]+)"', f.read_text()):
-                if not (ed / src).exists():
-                    errs.append(f'{f.name} 插图路径失效：{src}')
+            if (not isinstance(paras, list) or not isinstance(pinyin, list) or
+                    len(paras) != len(pinyin) or
+                    any(len(re.findall(r'[\u4e00-\u9fff]', t)) != len(py.split()) for t, py in zip(paras, pinyin))):
+                errs.append(f'{vol} 第 {a["n"]} 篇拼音错位')
+            for link in a.get('links', []):
+                if link['v'] not in cat:
+                    errs.append(f'{vol} 第 {a["n"]} 篇链接到未知册 {link["v"]}')
+        for items in ill.get(stem, {}).values():
+            for image in items:
+                src = Path(image['src'])
+                if src.is_absolute() or '..' in src.parts or not (APP / src).is_file():
+                    errs.append(f'插图路径失效：{src}')
+
     if errs:
-        print('自检失败：'); [print('  - ' + e) for e in errs[:40]]
+        print('自检失败：')
+        for err in errs[:40]:
+            print('  - ' + err)
         return 1
-    (WORK / 'smoke.ok').write_text('ok')
-    print(f'自检通过：{len(man["builtIds"])} 册可发布。预览：在上级目录运行 `python3 -m http.server 8765`，'
+    WORK.mkdir(parents=True, exist_ok=True)
+    (WORK / 'smoke.ok').write_text('ok', encoding='utf-8')
+    print(f'阅读器自检通过：{len(built)} 册。预览：在上级目录运行 `python3 -m http.server 8765`，'
           f'打开 http://localhost:8765/电子版/index.html')
     return 0
 
@@ -403,13 +393,7 @@ def main():
     p = sp.add_parser('next'); p.add_argument('--tier', choices=['low', 'strong'], default='low')
     p.add_argument('--batch', type=int, default=3)
     p = sp.add_parser('status'); p.add_argument('--all', action='store_true')
-    sp.add_parser('setup'); sp.add_parser('build'); sp.add_parser('smoke'); sp.add_parser('export')
-    p = sp.add_parser('pdf', help='合成带书签的合订本 PDF（耗时较长，人工/强模型运行）')
-    p.add_argument('--vol', default=''); p.add_argument('--limit', type=int, default=0)
-    p.add_argument('--pinyin', action='store_true'); p.add_argument('--force', action='store_true')
-    p.add_argument('--no-compact', action='store_true')
-    p.add_argument('--print-only', action='store_true')
-    p.add_argument('--merge-only', action='store_true')
+    sp.add_parser('setup'); sp.add_parser('build'); sp.add_parser('smoke')
     for name in ('ocr', 'illus'):
         p = sp.add_parser(name); p.add_argument('--vol', required=True)
         if name == 'ocr':
@@ -439,20 +423,9 @@ def main():
         'build': lambda: run('build.py'),
         'illus': lambda: run('illus.py', '--vol', a.vol),
         'audit': lambda: run('audit.py', '--vol', a.vol, *(['--preflight'] if a.preflight else [])),
-        'export': lambda: run('export_html.py'),
     }
     if a.cmd in simple:
         sys.exit(simple[a.cmd]())
-    if a.cmd == 'pdf':
-        args = []
-        if a.vol: args += ['--vol', a.vol]
-        if a.limit: args += ['--limit', str(a.limit)]
-        if a.pinyin: args.append('--pinyin')
-        if a.force: args.append('--force')
-        if a.no_compact: args.append('--no-compact')
-        if a.print_only: args.append('--print-only')
-        if a.merge_only: args.append('--merge-only')
-        sys.exit(run('export_pdf.py', *args))
     sys.exit({'next': cmd_next, 'status': cmd_status, 'setup': cmd_setup, 'smoke': cmd_smoke,
               'tasks': cmd_tasks, 'submit': cmd_submit, 'review': cmd_review, 'sample': cmd_sample,
               'approve': cmd_approve, 'reset': cmd_reset}[a.cmd](a))
