@@ -211,5 +211,113 @@ window.SWHY_PUBLIC_MODERN_NOTES = [
         "url": "https://www.caltech.edu/about/news/snowflake-science-2023"
       }
     ]
+  },
+  {
+    "volume": "《十万个为什么》物理_1",
+    "number": 17,
+    "articleTitle": "骑自行车转弯时，为什么要把身体向弯道里侧倾斜？",
+    "title": "转弯的向心力来自哪里？",
+    "text": "原书说，倾斜让重力产生了水平分力。其实，在水平路面上，重力始终竖直向下；让自行车向弯道内侧转弯的是路面对轮胎的静摩擦力的横向分量。把人和车看作一个整体，在稳定转弯的简化模型里，向内倾斜能让路面的支持力与摩擦力的合力通过共同重心，使车身不会继续向一侧倒下。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "伊利诺伊大学物理系：自行车转弯时为什么要倾斜？",
+        "url": "https://van.physics.illinois.edu/ask/listing/14948"
+      },
+      {
+        "title": "OpenStax《大学物理》：向心力与水平弯道",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force"
+      }
+    ]
+  },
+  {
+    "volume": "《十万个为什么》地学_1",
+    "number": 56,
+    "articleTitle": "为什么说许多湖泊的寿命是不长的？",
+    "title": "日内瓦湖有多大？泥沙又去了哪里？",
+    "text": "原书把日内瓦湖的容积写成了8亿9千万立方米。莱芒湖保护委员会公布的平均容积约为89立方千米，也就是890亿立方米。研究人员比较了湖东部两次测深资料，发现泥沙并没有均匀铺在湖底，而是主要堆积在河口和水下峡谷等地。原书的“两万一千年”把每年的来沙量当成固定不变，只是简化估算，不能当作这个湖何时消失的预报。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "莱芒湖保护委员会（CIPEL）：莱芒湖平均容积",
+        "url": "https://www.cipel.org/en/le-leman/"
+      },
+      {
+        "title": "Silva et al. (2018): The sediment budget and dynamics of the Rhone River delta, Lake Geneva",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/sed.12519"
+      }
+    ]
+  },
+  {
+    "volume": "《十万个为什么》动物_1",
+    "number": 23,
+    "articleTitle": "为什么螃蟹只会横爬？",
+    "title": "螃蟹并非只会横着走",
+    "text": "原书说螃蟹只能横爬，其实横着走只是许多螃蟹最常用的走法。2026年发表的一项研究观察了50种螃蟹：其中35种主要横着走，15种主要向前走，蛙形蟹就属于后者。有些螃蟹的腿关节在横向更灵活，有些则在前后方向活动得更自如。走得最顺的方向，并不是它们唯一能走的方向。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "Taniguchi, Inoue, Kohara et al. (2026): Evolution of sideways locomotion in crabs",
+        "url": "https://doi.org/10.7554/eLife.110015.3"
+      },
+      {
+        "title": "Vidal-Gadea et al. (2008): Skeletal adaptations for forwards and sideways walking in three species of decapod crustaceans",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1467803907000370"
+      }
+    ]
+  },
+  {
+    "volume": "《十万个为什么》地学_1",
+    "number": 93,
+    "articleTitle": "为什么石灰岩洞中的钟乳石往下长，而石笋往上长？",
+    "title": "钟乳石不必等水滴蒸干才会长",
+    "text": "原书说水分蒸发后会留下石灰质，但在许多石灰岩洞里，水滴还没蒸干，矿物就能沉淀下来。渗入洞里的水通常带着溶解的二氧化碳和钙；当二氧化碳从水里跑到洞内空气中，碳酸钙就更容易析出。它积在洞顶，钟乳石就往下长；水滴落到洞底后继续沉积，石笋便往上长。我国西南一处溶洞的四年观测也发现，洞内通风和二氧化碳浓度变化会影响这一过程。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "Lyu et al. (2024): The effect of cave ventilation on carbon and oxygen isotopic fractionation between calcite and drip water",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38211853/"
+      },
+      {
+        "title": "U.S. National Park Service: How Stalactites and Stalagmites Form",
+        "url": "https://www.nps.gov/ozar/learn/education/speleothems.htm"
+      }
+    ]
+  },
+  {
+    "volume": "《十万个为什么》天文_1",
+    "number": 28,
+    "articleTitle": "为什么地球的自转有时快有时慢？",
+    "title": "一天变长多少，要看哪段时间",
+    "text": "原书估计，一昼夜每百年加长约 1 毫秒。研究者利用公元前 720 年到公元 2015 年的日月食和月掩星等记录，估算出平均每百年加长约 1.8 毫秒。只算潮汐让地球转慢的作用，估计是每百年约 2.3 毫秒；冰期过后地表的缓慢回弹会抵消其中一部分。这是两千多年里的平均趋势，不是每个世纪都变长同样多。现代研究还发现，近几十年冰盖和冰川融化也会改变地球上水的分布，影响一天的长度。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "Stephenson 等：公元前 720 年至公元 2015 年的地球自转测量（2016）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28119545/"
+      },
+      {
+        "title": "Kiani Shahvandi 等：气候变化对日长的影响（2024）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39008671/"
+      }
+    ]
+  },
+  {
+    "volume": "《十万个为什么》天文_1",
+    "number": 105,
+    "articleTitle": "为什么有些恒星的亮度会变化？",
+    "title": "造父变星的收缩和膨胀，后来真的量到了",
+    "text": "原书说，有些变星的亮度变化可能是恒星收缩和膨胀造成的。天文学家把几台望远镜收到的光合在一起，量出造父一在天空中看起来有多宽，发现它的大小大约每五天多就改变一轮。原书提到的测距方法也还在用。2024 年发表的一项研究用韦布太空望远镜观测了六个星系中约一千颗造父变星。较清楚的红外图像能更好地区分它们和邻近的星；这组星系的平均测距结果与哈勃太空望远镜的结果没有显著差异。",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "title": "Mérand 等：造父一的角直径测量（2005）",
+        "url": "https://chara.gsu.edu/files/papers/2005_Merand_AA_438_L9.pdf"
+      },
+      {
+        "title": "Riess 等：韦布与哈勃的造父变星测距比较（2024）",
+        "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd"
+      }
+    ]
   }
 ];

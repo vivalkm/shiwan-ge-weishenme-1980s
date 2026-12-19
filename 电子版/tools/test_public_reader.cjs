@@ -10,7 +10,8 @@ const vm = require('node:vm');
 const app = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
 const flush = () => new Promise(resolve => setImmediate(resolve));
 
-async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacyNotes } = {}) {
+async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { id: volumeId },
+  legacyNotes, titleCorrections, articleOverrides, toc } = {}) {
   const elements = new Map(), timers = new Map(), indexLoads = [];
   let nextTimer = 0, prints = 0;
   function element(tagName = 'DIV') {
@@ -43,19 +44,22 @@ async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacy
   }
 
   const a = { n: 1, page: 1, title: '甲样本', paras: ['字 < 值'], core: [] };
+  Object.assign(a, articleOverrides);
   if (py !== undefined) a.py = py;
   if (legacyNotes !== undefined) a.notes = legacyNotes;
-  const data = { meta: dataMeta, toc: [[1, a.title, 1]], articles: [a] };
+  const articles = Array.from({ length: a.n }, (_, i) => i + 1 === a.n ? a : { n: i + 1 });
+  const data = { meta: dataMeta, toc: toc ?? [[a.n, a.title, a.page]], articles };
   const window = {
-    SWHY_MANIFEST: { builtIds: ['synthetic'], volumes: [{ id: 'synthetic', name: '测试卷' }] },
+    SWHY_MANIFEST: { builtIds: [volumeId], volumes: [{ id: volumeId, name: '测试卷' }] },
     SWHY_CONCEPTS: { concepts: [], subjects: {} },
-    SWHY_CATALOG: { synthetic: { name: '测试卷', offset: 0 } },
-    SWHY_VOL: { synthetic: data },
+    SWHY_CATALOG: { [volumeId]: { name: '测试卷', offset: 0 } },
+    SWHY_VOL: { [volumeId]: data },
     innerWidth: 1024,
     addEventListener() {},
     print() { prints++; }
   };
   if (publicNotes !== undefined) window.SWHY_PUBLIC_MODERN_NOTES = publicNotes;
+  if (titleCorrections !== undefined) window.SWHY_PUBLIC_TITLE_CORRECTIONS = titleCorrections;
   const document = {
     getElementById: get, querySelectorAll() { return []; },
     createElement(tag) { return element(tag.toUpperCase()); },
@@ -64,7 +68,7 @@ async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacy
       appendChild(script) {
         // Explicitly handle only the reader's existing paths; never fetch them.
         if (script.src === 'data/search.js') indexLoads.push(script);
-        else if (script.src === 'data/vols/synthetic.js' || /^data\/manifest\.js\?v=/.test(script.src)) {
+        else if (/^data\/vols\/.+\.js$/.test(script.src) || /^data\/manifest\.js\?v=/.test(script.src)) {
           script.onload();
         } else {
           throw new Error('Unexpected script: ' + script.src);
@@ -73,7 +77,7 @@ async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacy
     }
   };
   vm.runInNewContext(app, {
-    window, document, URL, location: { hash: '' }, history: { replaceState() {} },
+    window, document, URL, location: { hash: '#n=' + a.n }, history: { replaceState() {} },
     setTimeout(fn) { const id = ++nextTimer; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
@@ -81,7 +85,7 @@ async function fixture(py, { publicNotes, dataMeta = { id: 'synthetic' }, legacy
   const input = get('search');
   assert.equal(typeof input.oninput, 'function', 'reader initialized');
   return {
-    input, indexLoads, get, timers,
+    input, indexLoads, get, timers, article: a,
     async runTimers() {
       for (const [id, fn] of Array.from(timers)) {
         if (timers.delete(id)) fn();
@@ -290,4 +294,93 @@ test('unsafe sources never become anchors and a valid HTTPS source is retained',
   assert.match(rendered, /href="https:\/\/example\.test\/note\?a=1&amp;b=2"/);
   assert.doesNotMatch(rendered, /javascript:|http:|credential|protocol relative|malformed|control/);
   await checkHidden({ publicNotes: [noteRow({ sources: unsafe })] });
+});
+
+function titleRow(overrides = {}) {
+  return {
+    volume: 'synthetic', number: 1, page: 1, rawTitle: '甲样本',
+    title: '校正样本 <新>', ...overrides
+  };
+}
+
+test('exact title correction reaches headings and local search without changing raw keys or body', async () => {
+  const f = await fixture(undefined, { titleCorrections: [titleRow()], publicNotes: [noteRow()] });
+  assert.equal(f.get('article-title').textContent, '校正样本 <新>');
+  assert.match(f.get('page-title').textContent, /校正样本 <新>/);
+  assert.match(f.results(), /校正样本 &lt;新&gt;/);
+  assert.equal(f.article.title, '甲样本');
+  assert.match(f.get('content').innerHTML, /<p>字 &lt; 值<\/p>/);
+  assert.match(f.get('public-modern-note').innerHTML, /现代补注/);
+  for (const term of ['校正样本', '甲样本']) {
+    type(f, term);
+    await f.runTimers();
+    assert.match(f.results(), /class="toc-item active" data-n="1"/);
+    assert.match(f.results(), /校正样本 &lt;新&gt;/);
+  }
+  f.get('btn-print').onclick();
+  assert.match(f.get('print-area').innerHTML, /<h1>甲样本<\/h1>/);
+});
+
+test('title corrections require matching article and TOC identity and one exact row', async () => {
+  const correct = titleRow();
+  for (const options of [
+    { titleCorrections: undefined },
+    { titleCorrections: [titleRow({ volume: 'other-volume' })] },
+    { titleCorrections: [titleRow({ number: '1' })] },
+    { titleCorrections: [titleRow({ number: 2 })] },
+    { titleCorrections: [titleRow({ page: 2 })] },
+    { titleCorrections: [titleRow({ rawTitle: '甲样本 ' })] },
+    { titleCorrections: [correct, titleRow({ title: '重复题名' })] },
+    { titleCorrections: [correct], dataMeta: { id: 'other-volume' } },
+    { titleCorrections: [correct], toc: [[1, '甲样本', 2]] },
+    { titleCorrections: [correct], toc: [[1, '异文', 1]] },
+    { titleCorrections: [correct], toc: [[1, '甲样本', 1], [1, '异文', 1]] },
+    { titleCorrections: [correct], articleOverrides: { page: 2 }, toc: [[1, '甲样本', 1]] },
+    { titleCorrections: [correct], articleOverrides: { title: '异文' }, toc: [[1, '甲样本', 1]] }
+  ]) {
+    const f = await fixture(undefined, options);
+    assert.equal(f.get('article-title').textContent, f.article.title);
+    assert.doesNotMatch(f.results(), /校正样本|重复题名/);
+  }
+});
+
+const rawGloss = '“四月八，一哺雨，一葡蛇〔zha］”';
+const printedGloss = '“四月八，一哺雨，一葡蛇〔zhà〕”';
+function glossFixture(paras = ['前' + rawGloss + '后蛇']) {
+  return {
+    volumeId: '《十万个为什么》动物_1',
+    articleOverrides: { n: 6, title: '为什么海蜇会螫人？', page: 15, paras }
+  };
+}
+const glossPinyin = 'qián sì yuè bā yī bǔ yǔ yī pú shé hòu shé';
+
+test('the one verified gloss displays as printed with no conflicting ruby or shifted neighbours', async () => {
+  const f = await fixture([glossPinyin], glossFixture());
+  const on = f.get('content').innerHTML;
+  assert.match(on, /<ruby>葡<rt>pú<\/rt><\/ruby><wbr>蛇〔zhà〕”<ruby>后<rt>hòu<\/rt><\/ruby>/);
+  assert.equal((on.match(/<ruby>蛇<rt>shé<\/rt><\/ruby>/g) || []).length, 1);
+  assert.doesNotMatch(on, /zha］/);
+  assert.equal(f.article.paras[0], '前' + rawGloss + '后蛇');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.get('content').innerHTML, '<p>前' + printedGloss + '后蛇</p>');
+  f.get('btn-print').onclick();
+  assert.match(f.get('print-area').innerHTML, /〔zha］/);
+});
+
+test('the gloss correction ignores near-miss articles, TOC, text or paragraph positions', async () => {
+  const exact = glossFixture();
+  for (const [options, expected] of [
+    [{ ...exact, dataMeta: { id: 'other-volume' } }, rawGloss],
+    [{ ...exact, articleOverrides: { ...exact.articleOverrides, page: 16 } }, rawGloss],
+    [{ ...exact, articleOverrides: { ...exact.articleOverrides, n: 7 } }, rawGloss],
+    [{ ...exact, articleOverrides: { ...exact.articleOverrides, title: '另一题名' } }, rawGloss],
+    [{ ...exact, toc: [[6, exact.articleOverrides.title, 16]] }, rawGloss],
+    [glossFixture([rawGloss.replace('zha］', 'zha〕')]), 'zha〕'],
+    [glossFixture([rawGloss + rawGloss]), rawGloss],
+    [glossFixture(['另一段', rawGloss]), rawGloss]
+  ]) {
+    const f = await fixture(undefined, options);
+    assert.ok(f.get('content').innerHTML.includes(expected));
+    assert.doesNotMatch(f.get('content').innerHTML, /zhà/);
+  }
 });
