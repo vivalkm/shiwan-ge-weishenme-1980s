@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-动物_1-099-a15787888f",
+  "kind": "article_transcription",
+  "article_id": "动物_1:099",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "a15787888fc86655872de1dae6bdc6d9faa75c28572ea612b8f90b32218d9005",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:41:32.796Z",
+  "method": "Focused visual reread and native redraw-free crop of one L-shaped illustration. Carried forward complete unchanged text, printed coverage, second-page artwork and boundaries from article-C6-B020-动物_1-099-200bffb291. The p001-to-p002 position is unchanged; the adjacent continuation is represented once. No printed caption was present; the digital fragment descriptions were combined.",
+  "pdf_pages": [
+    183,
+    184
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig001",
+      "before": "assets/restored/动物_1/099-ant-trails-upright.svg",
+      "after": "assets/restored/动物_1/099-ant-trails-native-dcb589b07310.png",
+      "why": "The native crop shows both ant colonies and the two continuous dashed routes with the original converging arrows."
+    },
+    {
+      "target": "fig002",
+      "before": "assets/restored/动物_1/099-ant-trails-bottom.svg",
+      "after": "",
+      "why": "A separately cropped fragment of the same connected trail is no longer needed. The old assets and proof records stay intact."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "098 closes at 陈宁生; 099 begins below alongside the ant trails. Focused check of the art on printed page 169: native unrotated point bounds [178, 454, 635, 895], white only on prose mask [178, 454, 486, 783] (half-open); rendered 2x to 914 × 882 PNG. Both nests, ant drawings, continuous dashed corner and directional marks are unchanged native pixels outside the prose-only mask. Former editorial descriptions were 不同蚁巢的蚂蚁：右部 and 不同蚁巢的蚂蚁：下部, not printed captions."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Only 099, through 王世维."
+    }
+  ],
+  "images": []
+}

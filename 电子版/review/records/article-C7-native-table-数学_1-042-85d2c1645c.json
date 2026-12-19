@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-native-table-数学_1-042-85d2c1645c",
+  "kind": "article_transcription",
+  "article_id": "数学_1:042",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "85d2c1645c16b2a5018f4c4152f75a4126ef5e374fc623f3ca1fd4e167dd33a6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:40:35.926Z",
+  "method": "Reviewed native article boundaries and the boxed original table. Retained every existing searchable block including the exact table and added the complete native table view so printed headers, cell boundaries and row/column associations remain readable. The original source review remains in its historical record.\nC7 native-table spot review: rechecked the existing verified PDF 120 (printed 106) scan against the accessible transcription, including both column headers, seven clue-to-term rows, and the final question and summed equation. The original image and the plain-text table are two representations of the same source table. Moved the existing exact image bytes onto table-diophantus-epitaph and removed the redundant standalone figure block. Preserved all text, prose order, reading/search terms, and earlier full scan evidence from article-safe-art-qa-数学_1-042-2026-12-18.",
+  "pdf_pages": [
+    119,
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-diophantus-epitaph-table",
+      "before": "",
+      "after": "assets/restored/数学_1/042-original-diophantus-epitaph-table-8a0ad2a98b6d.png",
+      "why": "Restore the original table geometry and exact cell associations; preserve the searchable table as is."
+    },
+    {
+      "target": "table-diophantus-epitaph.asset",
+      "before": "fig-original-diophantus-epitaph-table → assets/restored/数学_1/042-original-diophantus-epitaph-table-8a0ad2a98b6d.png",
+      "after": "table-diophantus-epitaph → assets/restored/数学_1/042-original-diophantus-epitaph-table-8a0ad2a98b6d.png",
+      "why": "Reuse the one verified scan table at the table anchor, so both columns are shown together once while the unchanged complete clue and mathematical text remains accessible and searchable."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed 105: independent heading and introduction to the epitaph."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed 106: complete original two-column epitaph table (left and right headings, seven numbered clue rows, and bottom question plus complete equation row) and following prose. The crop stops at outer table rules without prose or folio. Rechecked the complete image and unchanged two-column transcription; each of seven clues stays with its exact algebra term and the bottom equation remains complete. No new crop or source wording change."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed 107: closing algebra and 路明 byline before a new title."
+    }
+  ]
+}
