@@ -8,6 +8,7 @@
   var conceptMap = {};
   C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
   var volCache = {}, searchData = null, loadingSearch = null, progressOpen = false;
+  var searchQuery = '', searchRevision = 0;
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -226,7 +227,7 @@
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
-      out += '<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>';
+      out += '<p>' + rich(txt, pyOn && a.py ? a.py[i] : null) + '</p>';
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;
@@ -253,7 +254,7 @@
     }
     sel.value = v;
     document.title = '十万个为什么 · ' + cat.name + ' · 第 ' + state.n + ' 篇';
-    renderToc(data, ($('search').value || '').trim());
+    renderToc(data, searchQuery);
     $('page-title').textContent = a ? '第 ' + a.n + ' 篇 · ' + a.title : cat.name;
     $('article-title').textContent = a ? a.title : '';
     $('article-title').style.display = a ? '' : 'none';
@@ -326,11 +327,12 @@
     var s = text.slice(Math.max(0, i - 22), i + 46);
     return esc(s).split(esc(q)).join('<em>' + esc(q) + '</em>');
   }
-  function globalSearch(q) {
-    if (!q) { render(); return; }
+  function globalSearch(q, revision) {
+    if (!q || revision !== searchRevision) return;
     var list = $('toc-list');
     list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索中…</div>');
     ensureSearch().then(function (rows) {
+      if (revision !== searchRevision || !volCache[state.v]) return;
       var hits = [];
       for (var i = 0; i < rows.length && hits.length < 18; i++) {
         var r = rows[i];
@@ -351,6 +353,7 @@
         el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p); };
       });
     }).catch(function () {
+      if (revision !== searchRevision) return;
       var h = list.querySelector('.global-head:last-child'); if (h) h.textContent = '检索数据加载失败';
     });
   }
@@ -364,7 +367,7 @@
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
     a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>';
+      html += '<p>' + rich(txt, (state.py || state.kids) && a.py ? a.py[i] : null) + '</p>';
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);
@@ -428,14 +431,42 @@
           function () { fallbackCopy(url); });
       } else fallbackCopy(url);
     };
-    var timer;
-    $('search').oninput = function () {
-      clearTimeout(timer); var q = this.value.trim();
-      timer = setTimeout(function () { renderToc(volCache[state.v], q); globalSearch(q); }, 180);
+    var timer, composing = false, input = $('search');
+    function invalidateSearch() {
+      clearTimeout(timer);
+      return ++searchRevision;
+    }
+    function queueSearch() {
+      var revision = invalidateSearch(), q = input.value.trim();
+      searchQuery = q;
+      timer = setTimeout(function () {
+        var data = volCache[state.v];
+        if (revision !== searchRevision || !data) return;
+        renderToc(data, q);
+        if (q) globalSearch(q, revision);
+      }, 180);
+    }
+    input.addEventListener('compositionstart', function () {
+      composing = true;
+      invalidateSearch();
+    });
+    input.addEventListener('compositionend', function () {
+      composing = false;
+      queueSearch();
+    });
+    input.oninput = function (e) {
+      if (composing || e.isComposing) {
+        invalidateSearch();
+        return;
+      }
+      queueSearch();
     };
-    $('search').onkeydown = function (e) {
-      if (e.key !== 'Escape') return;
-      this.value = ''; renderToc(volCache[state.v], ''); globalSearch(''); this.blur();
+    input.onkeydown = function (e) {
+      if (e.key !== 'Escape' || composing || e.isComposing || e.keyCode === 229) return;
+      invalidateSearch();
+      this.value = searchQuery = '';
+      if (volCache[state.v]) renderToc(volCache[state.v], '');
+      this.blur();
     };
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;

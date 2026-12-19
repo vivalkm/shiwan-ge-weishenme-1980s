@@ -2,14 +2,13 @@
 
 把 14 册扫描 PDF 电子化为「可按篇检索的网页阅读器 + 打印导向的静态站」，并可选合成带书签的合订本 PDF。全书按篇重排，正文带逐字拼音、插图、概念/跨学科关联与注记分层。
 
-在线阅读：https://mazingyu.github.io/shiwan-ge-weishenme-1980s/ （GitHub Pages 发布 `master` 根目录；根 `index.html` 为站点入口，`.nojekyll` 用于跳过 Jekyll 处理，站内相对链接与本地预览一致）。
-
-工作目录路径含两个连续空格，命令里务必给路径加引号；所有流水线命令都在 `电子版/` 下运行。
+上游演示：[《十万个为什么》网页阅读器](https://mazingyu.github.io/shiwan-ge-weishenme-1980s/)。本仓库的浏览入口是根目录的 `index.html`，也可以直接打开 `电子版/index.html`。在 GitHub Pages 上部署时，`.nojekyll` 用于跳过 Jekyll 处理。
 
 ## 快速开始
 
 ```bash
-cd "/Users/mazingwang/Downloads/1980年代版  共14册/电子版"
+# 从本仓库根目录进入电子版目录
+cd '电子版'
 python3 tools/swhy.py setup     # 首次：编译 OCR 二进制、安装 pypinyin、检查依赖
 python3 tools/swhy.py status    # 查看 14 册的 OCR / 构建 / 插图 / 质检 / 校对进度
 python3 tools/swhy.py next      # 日常推进：它告诉你下一步做什么
@@ -17,12 +16,11 @@ python3 tools/swhy.py next      # 日常推进：它告诉你下一步做什么
 
 依赖：macOS + Xcode 命令行工具（`swiftc`）、poppler（`pdftoppm`、`pdfimages`、`pdfinfo`，`brew install poppler`）、Python 的 `numpy`/`Pillow`（`pip3 install --user numpy pillow`）；`setup` 会自动把 `pypinyin` 装进 `.work/vendor` 并编译 `.work/bin/ocr`。合成 PDF 另需 Chrome 与 `pypdf`。OCR 用 macOS Vision 识别中文。
 
-预览（在项目**上级目录**启动静态服务）：
+本地预览：在**仓库根目录**启动静态服务（Windows 上也可用 `py -m http.server 8765`）：
 
 ```bash
-cd "/Users/mazingwang/Downloads/1980年代版  共14册"
 python3 -m http.server 8765
-# 打开 http://localhost:8765/电子版/index.html
+# 打开 http://localhost:8765/
 ```
 
 `电子版/index.html` 也能直接以 `file://` 打开；它给数据脚本加时间戳版本号，避免浏览器缓存旧数据。
