@@ -280,10 +280,12 @@
     // Reorder or add slots inside the corrected phrase; null marks an inline gloss in place of ruby.
     var hanCount = function (s) { return (s.match(/[\u4e00-\u9fff]/g) || []).length; };
     var slots = py.split(' '), left = hanCount(before), right = left + hanCount(original);
-    var mapped = Array.isArray(row.pinyinMap) && row.pinyinMap.length === hanCount(corrected) &&
-      slots.length === right + hanCount(after) && row.pinyinMap.map(function (slot) {
+    var correctedHan = corrected.match(/[\u4e00-\u9fff]/g) || [];
+    var literalRuby = {de: '的', 'tái': '抬', 'yīn': '因'};
+    var mapped = Array.isArray(row.pinyinMap) && row.pinyinMap.length === correctedHan.length &&
+      slots.length === right + hanCount(after) && row.pinyinMap.map(function (slot, i) {
         if (slot === null) return null;
-        if (slot === 'de') return slot; // the only inserted pronunciation in the verified patch
+        if (typeof slot === 'string') return literalRuby[slot] === correctedHan[i] ? slot : '';
         return Number.isInteger(slot) && slot >= 0 && slot < right - left ? slots[left + slot] : '';
       });
     return rich(before, slots.slice(0, left).join(' ')) +

@@ -474,3 +474,33 @@ test('a printed two-character gloss suppresses only the two corresponding genera
   assert.match(nearMiss.get('content').innerHTML, /suoluo〕/);
   assert.doesNotMatch(nearMiss.get('content').innerHTML, /suō luó/);
 });
+
+test('verified literal corrections update only the matching replacement glyph and keep neighbours in place', async () => {
+  for (const [old, replacement, py, map, correctedHtml] of [
+    ['拾起', '抬起', 'shí qǐ', ['tái', 1], ruby('抬', 'tái') + ruby('起', 'qǐ')],
+    ['门关', '门因关', 'mén guān', [0, 'yīn', 1], ruby('门', 'mén') + ruby('因', 'yīn') + ruby('关', 'guān')],
+    ['拾起', '抬起', 'shí qǐ', ['yīn', 1], '抬起']
+  ]) {
+    const f = await fixture(['qián ' + py + ' hòu'], {
+      articleOverrides: { paras: ['前' + old + '后'] },
+      textCorrections: [textRow({paragraph: 0, original: old, corrected: replacement, pinyinMap: map})]
+    });
+    assert.equal(f.get('content').innerHTML, '<p>' + ruby('前', 'qián') + correctedHtml + ruby('后', 'hòu') + '</p>');
+    f.get('btn-pinyin').onclick();
+    assert.equal(f.get('content').innerHTML, '<p>前' + replacement + '后</p>');
+  }
+});
+
+test('an inline one-character gloss preserves ruby on the neighbours and ignores a near match', async () => {
+  const row = textRow({paragraph: 0, original: '聚伞〔san］花序',
+    corrected: '聚伞〔sǎn〕花序', pinyinMap: [0, null, 2, 3]});
+  const f = await fixture(['jù sǎn huā xù sǎn'], {
+    articleOverrides: {paras: [row.original + '伞']}, textCorrections: [row]
+  });
+  assert.equal(f.get('content').innerHTML, '<p>' + ruby('聚', 'jù') + '伞〔sǎn〕' +
+    ruby('花', 'huā') + ruby('序', 'xù') + ruby('伞', 'sǎn') + '</p>');
+  f.get('btn-pinyin').onclick();
+  assert.equal(f.get('content').innerHTML, '<p>聚伞〔sǎn〕花序伞</p>');
+  const near = await fixture(undefined, {articleOverrides: {paras: ['聚伞〔san〕花序']}, textCorrections: [row]});
+  assert.equal(near.get('content').innerHTML, '<p>聚伞〔san〕花序</p>');
+});

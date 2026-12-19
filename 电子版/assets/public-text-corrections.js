@@ -39,5 +39,45 @@ window.SWHY_PUBLIC_TEXT_CORRECTIONS = [
     original: '学名叫桫椤〔suoluo］。',
     corrected: '学名叫桫椤〔suō luó〕。',
     pinyinMap: [0, 1, 2, null, null]
+  },
+  {
+    volume: '《十万个为什么》气象_1',
+    number: 79,
+    page: 152,
+    rawTitle: '雪花为什么是六角形的？',
+    paragraph: 0,
+    original: '拾起黑色的衣袖',
+    corrected: '抬起黑色的衣袖',
+    pinyinMap: ['tái', 1, 2, 3, 4, 5, 6]
+  },
+  {
+    volume: '《十万个为什么》地学_1',
+    number: 7,
+    page: 15,
+    rawTitle: '地球的总面积是怎样知道的？',
+    paragraph: 3,
+    original: '亚历山大港正午太阳',
+    corrected: '亚历山大港正午的太阳',
+    pinyinMap: [0, 1, 2, 3, 4, 5, 6, 'de', 7, 8]
+  },
+  {
+    volume: '《十万个为什么》地学_1',
+    number: 95,
+    page: 219,
+    rawTitle: '为什么南极的冰比北极的多？',
+    paragraph: 5,
+    original: '世界上一些缺乏淡水水源而感到苦恼的国家',
+    corrected: '世界上一些因缺乏淡水水源而感到苦恼的国家',
+    pinyinMap: [0, 1, 2, 3, 4, 'yīn', 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  },
+  {
+    volume: '《十万个为什么》植物_1',
+    number: 25,
+    page: 49,
+    rawTitle: '马蹄莲花和象牙红当真是花吗？',
+    paragraph: 3,
+    original: '聚伞〔san］花序',
+    corrected: '聚伞〔sǎn〕花序',
+    pinyinMap: [0, null, 2, 3]
   }
 ];
