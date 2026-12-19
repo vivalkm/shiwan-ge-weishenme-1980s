@@ -987,13 +987,6 @@
           (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
-    var related = readerLinks(a);
-    if (related.length) {
-      html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + related.map(function (l) {
-        return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) +
-          (l.c === '原书参见' ? '（原书参见）' : '（关联「' + esc(l.c) + '」）');
-      }).join('；') + '</div>';
-    }
     html += '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
         return '<div class="pi">' + esc(x.year || '') + ' ' + esc(x.title) + '：' + esc(x.text) +
           '（来源：' + (x.sources || []).map(esc).join('；') + '）</div>';
@@ -1001,6 +994,13 @@
         var c = conceptMap[cid]; return c ? '<div class="pi">' + esc(c.note.year) + ' ' +
           esc(c.note.title) + '：' + esc(c.note.text) + '（来源：' + esc(c.note.source) + '）</div>' : '';
       }).join('');
+    var related = readerLinks(a);
+    if (related.length) {
+      html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + related.map(function (l) {
+        return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) +
+          (l.c === '原书参见' ? '（原书参见）' : '（关联「' + esc(l.c) + '」）');
+      }).join('；') + '</div>';
+    }
     $('print-area').innerHTML = html;
     // 等插图加载完再打印，保证「另存为 PDF」时不丢图
     var pics = [].slice.call($('print-area').querySelectorAll('img'));

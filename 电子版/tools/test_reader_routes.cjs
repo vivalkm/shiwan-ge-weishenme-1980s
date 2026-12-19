@@ -208,6 +208,10 @@ test('related exact ID and page-only link resolve distinctly',async()=>{
  const a=await setup(H(P,'n=1'));await a.note(0);assert.equal(a.title,'Shared exact');
  await a.hash(H(P,'n=1'));await a.note(1);assert.equal(a.title,'Shared first');
 });
+test('modern notes appear before both related-reading sections in the reader shell',()=>{
+ const modern=index.indexOf('id="modern-notes"');
+ assert.ok(modern>=0&&modern<index.indexOf('id="notes"')&&modern<index.indexOf('id="pilot-related"'));
+});
 test('related reading keeps printed provenance without repeating the article introduction',async()=>{
  const source=art(1,'物理_1:121',1,'Physics opening',[
   {v:P,p:4,sourceId:'物理_1:001',t:'Printed reference',c:'原书参见',status:'unique_title',built:true},
@@ -222,6 +226,8 @@ test('related reading keeps printed provenance without repeating the article int
  await a.button('btn-notes');assert.match(a.notes,/延伸阅读 · 相关篇目/);
  await a.button('btn-print');
  assert.match(a.printHtml,/延伸阅读 · 相关篇目/);
+ assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')>=0);
+ assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')<a.printHtml.indexOf('<h2>延伸阅读 · 相关篇目</h2>'));
  assert.doesNotMatch(a.printHtml,/知识导读|核心概念/);
  assert.match(a.printHtml,/Printed reference（原书参见）/);
  assert.doesNotMatch(a.notes,/不同学科|关联「原书参见」/);
