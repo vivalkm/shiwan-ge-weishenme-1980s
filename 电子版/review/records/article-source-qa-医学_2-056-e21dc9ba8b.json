@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-医学_2-056-e21dc9ba8b",
+  "kind": "article_transcription",
+  "article_id": "医学_2:056",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "e21dc9ba8b26575c7abf27fc4fcc802acf20d1912b61fecbd66c20e5acf5940d",
+  "result": "verified",
+  "reviewer": "Independent native anatomy artwork quality check",
+  "reviewed_at": "2026-12-19T05:04:49.599197+00:00",
+  "method": "Compared the complete original skin/scar cross section on native PDF 104 (printed 90) to the old figure crop; the existing lower edge crossed the original connective-tissue label. All four labels and the figure itself now fit, with no neighboring prose, procedure, or folio. All wording, other content, page boundaries, and unaffected checks from the prior verified article remain unchanged.",
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-scar-tissue-cross-section",
+      "before": "assets/restored/医学_2/056-scar-tissue-cross-section.png",
+      "after": "assets/restored/医学_2/056-scar-tissue-cross-section-complete-b7ac8cbc7122.png",
+      "why": "Original PDF 104, printed 90: exact 260 DPI crop x=245, y=484, width=974, height=794, preserves the complete connective-tissue label and leader line with the other three original anatomical labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Original PDF page 103, printed 89; all text and figures belonging to this article checked."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed 90: complete original skin cross section with four native labels, including the lower connective-tissue label now fully present."
+    }
+  ],
+  "images": []
+}

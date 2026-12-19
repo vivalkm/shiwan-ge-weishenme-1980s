@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-天文_1-120-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "天文_1:120",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "ebc578362c9ed1b78192a8bc761ab52a7d9053db8a2c2eaa60fb2c23f02a32f7",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T05:05:46.013488+00:00",
+  "method": "Compared the old top-only crop with the complete original on PDF 285. The complete figure was re-cropped directly from the native PDF without including surrounding prose; prose, source extents, and all other content are unchanged from article-C6-B158-天文_1-120-1b0711d1f1.",
+  "pdf_pages": [
+    284,
+    285,
+    286
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-solstices",
+      "before": "assets/restored/天文_1/120-solstices.png",
+      "after": "assets/restored/天文_1/120-solstices-a1d5088ffde4.png",
+      "why": "Recover both full Earth globes, axial angles, the complete sunlight arrows and center label, and the summer and winter solstice labels. Native normalized PDF 285 crop [0.218, 0.112, 0.867, 0.303]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "Full PDF page 284, printed 270, including the part of article 120 and its figures."
+    },
+    {
+      "pdf_page": 285,
+      "view": "full_page",
+      "note": "Full PDF page 285, printed 271. The native isolated figure crop includes both complete globes, axial angles and arrows, and the printed sunlight and solstice labels."
+    },
+    {
+      "pdf_page": 286,
+      "view": "full_page",
+      "note": "Full PDF page 286, printed 272, including the part of article 120 and its figures."
+    }
+  ],
+  "images": []
+}

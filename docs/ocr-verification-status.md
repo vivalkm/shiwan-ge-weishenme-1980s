@@ -15,6 +15,12 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Restored complete solstice and skin cross-section labels
+
+Restored both Earth globes, tilt, sunlight arrows and original labels in
+天文_1:120 (printed 271), and the complete 结缔组织 label and pointer in
+医学_2:056 (printed 90). The original prose and mappings are unchanged.
+
 ### Restored counting-rod, weather-station, and dental figures
 
 Restored both original counting-rod grids in 数学_1:057 (printed 143),
