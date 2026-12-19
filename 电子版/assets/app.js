@@ -467,7 +467,7 @@
     var sourced = modernNotesData && verified ?
       window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, verified) : [];
     sourced.forEach(function (note) {
-      cards.push({title:note.title, text:note.text, meta:modernNotesData.provenance,
+      cards.push({title:note.title, text:note.text, meta:'助手编写',
         asOf:note.asOf, sourceGroups:[note.sources]});
     });
     box.hidden = !cards.length;

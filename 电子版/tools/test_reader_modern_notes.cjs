@@ -84,7 +84,7 @@ function appFixture({verified=true, legacyTopic=false}={}) {
     routeMessage=options.blocked ? {} : null;
     modernNotesData=raw ? window.SWHY_READER_MODERN_NOTES.read(raw,M.builtIds) : null;
     renderModernNotes();
-    return {body:contentHtml(article),guide:state.notes?notesHtml(volCache[state.v],article):''};
+    return {body:contentHtml(article),guide:state.notes?relatedReadingHtml(article):''};
   };
  })();`, {window:w,document:{getElementById:k=>nodes[k]},URL});
  return (a,raw=null,options={})=>{
@@ -103,8 +103,9 @@ test('one always-on section for sourced, editorial and legacy notes, separate fr
  assert.equal(view.hidden,false);
  assert.equal((view.notes.match(/<h2 /g)||[]).length,1);
  for(const x of ['背景全文','旧版引句',a.notes[0].text,'主题补注全文。','独立补注 &amp; 仅为测试。','第二行。',
-   '助手编写的现代补注，不是原书内容。','2026-02','其他正式资料','https://example.org/research',
+   '<p class="modern-note-meta">助手编写</p>','2026-02','其他正式资料','https://example.org/research',
    'https://www.usgs.gov/faqs/can-you-predict-earthquakes']) assert.ok(view.notes.includes(x),x);
+ assert.doesNotMatch(view.notes,/不是原书内容/);
  assert.doesNotMatch(view.notes,/href="javascript:/);
  assert.equal(view.guide,'');
  assert.match(view.body,/class="historical-context".*<ruby>警<rt>jǐng/);

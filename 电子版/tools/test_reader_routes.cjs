@@ -703,6 +703,9 @@ test('automatic notes stay separate from original and print, with citations and 
  assert.equal(a.modern.section.hidden,false);
  assert.match(a.modern.section.innerHTML,/现代补注 · 非原书内容/);
  assert.match(a.modern.section.innerHTML,/<h3>现代补注小标题<\/h3>/);
+ assert.match(a.modern.section.innerHTML,/<p class="modern-note-meta">助手编写<\/p>/);
+ assert.doesNotMatch(a.modern.section.innerHTML,/不是原书内容/);
+ assert.equal((a.modern.section.innerHTML.match(/非原书内容/g)||[]).length,1);
  assert.match(a.modern.section.innerHTML,/time datetime="2026-12-17"/);
  assert.match(a.modern.section.innerHTML,/time datetime="2024-03"/);
  assert.match(a.modern.section.innerHTML,/href="https:\/\/science\.nasa\.gov\/test-page" target="_blank" rel="noopener noreferrer"/);
