@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-009-e25b88c14d",
+  "kind": "article_transcription",
+  "article_id": "植物_1:009",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e25b88c14de68c6000d4a4e7cd3b8580b14ef130cc3cfb6caa5ef03096437c61",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:16:06.514067+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C6-B195-植物_1-009-2baf889ac1. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "茼蒿〔tóng hāo〕",
+      "after": "茼蒿",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies tóng hāo in the reader."
+    },
+    {
+      "target": "p003",
+      "before": "石斛〔hú〕",
+      "after": "石斛",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies shí hú in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Focused scan reread; p002: 茼蒿〔tóng hāo〕 at middle of printed page 19, in the list of examples in the 菊科 paragraph; p003: 石斛〔hú〕 at middle of printed page 19, in the 兰科 paragraph."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Full PDF page 35, printed 20, including the part of article 009 and its figures. Unchanged; evidence carried forward from article-C6-B195-植物_1-009-2baf889ac1."
+    }
+  ],
+  "images": []
+}

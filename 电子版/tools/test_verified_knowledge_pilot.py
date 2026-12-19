@@ -34,14 +34,14 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(24))['concepts']),24)
+        self.assertEqual(len(validate(with_topics(28))['concepts']),28)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(25))
+            validate(with_topics(29))
 
     def test_article_tag_cap(self):
         p=copy.deepcopy(GOOD)
         approved=dict(APPROVED)
-        for i in range(3,62):
+        for i in range(3,66):
             aid=f'v:{i:03d}'
             approved[aid]=APPROVED['v:001']
             p['articleTags'].append(dict(A,articleId=aid))
@@ -50,22 +50,23 @@ class PilotTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'article tag count'):
             check()
         p['articleTags'].pop()
-        self.assertEqual(len(check()['articleTags']),60)
+        self.assertEqual(len(check()['articleTags']),64)
 
     def test_edge_cap_and_registry_byte_budget(self):
         p=copy.deepcopy(GOOD)
         approved=dict(APPROVED)
-        for i in range(3,10):
+        for i in range(3,11):
             aid=f'v:{i:03d}'
             approved[aid]=APPROVED['v:001']
             p['articleTags'].append(dict(A,articleId=aid))
         edges=[dict(E,sourceId=a,targetId=b) for a,b in itertools.combinations(approved,2)]
-        p['edges']=edges[:35]
+        self.assertEqual(LIMIT,40 * 1024)
+        p['edges']=edges[:44]
         raw=json.dumps(p).encode()
-        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),35)
+        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),44)
         with self.assertRaisesRegex(ValueError,'registry size'):
             validated_payload(raw.ljust(LIMIT+1),approved,lambda v:v==BASE)
-        p['edges']=edges[:36]
+        p['edges']=edges[:45]
         with self.assertRaisesRegex(ValueError,'edge count'):
             validated_payload(json.dumps(p).encode(),approved,lambda v:v==BASE)
 

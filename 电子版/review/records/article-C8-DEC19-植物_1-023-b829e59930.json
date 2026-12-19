@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-023-b829e59930",
+  "kind": "article_transcription",
+  "article_id": "植物_1:023",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b829e5993042ac283cef645a911712705beb8fc22a120b09cc48fd329f278eb5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:16:06.514067+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C8-DEC17-植物_1-023-385baa6b17. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    60,
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "柔荑〔tí〕花序",
+      "after": "柔荑花序",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies róu tí huā xù in the reader."
+    },
+    {
+      "target": "p006",
+      "before": "杞〔qǐ〕柳",
+      "after": "杞柳",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies qǐ liǔ in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Original PDF 60 within the full target article; text, seam and relevant artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-023-385baa6b17."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Focused scan reread; p004: 柔荑〔tí〕花序 at lower body of printed page 46, in the paragraph below the two tree drawings."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Focused scan reread; p006: 杞〔qǐ〕柳 at end of the willow list on printed page 47, before the byline."
+    }
+  ],
+  "images": []
+}

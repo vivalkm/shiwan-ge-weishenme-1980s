@@ -156,7 +156,23 @@
     },
     {"id":"geomagnetism","type":"topic","label":"地磁场","aliases":["地磁"]},
     {"id":"ocean-light","type":"topic","label":"海水中的光","aliases":["水下光照"]},
-    {"id":"buoyancy","type":"topic","label":"浮力与浮沉","aliases":["阿基米德原理"]}
+    {"id":"buoyancy","type":"topic","label":"浮力与浮沉","aliases":["阿基米德原理"]},
+    {
+      "id": "optical-dispersion",
+      "type": "topic",
+      "label": "色散",
+      "aliases": [
+        "光的色散"
+      ]
+    },
+    {
+      "id": "air-pressure",
+      "type": "topic",
+      "label": "大气压",
+      "aliases": [
+        "气压"
+      ]
+    }
   ],
   "articleTags": [
     {
@@ -596,7 +612,52 @@
     {"articleId":"物理_2:045","conceptId":"ocean-light","title":"海水为什么是蓝色的？","printedPage":66,"decision":"approved","evidence":"verified-title","contentSha256":"f5e70c58ef67563cbeed2a9687b4ac3b9cb63bc92a17afbab7fd28c713f56cbe"},
     {"articleId":"植物_1:040","conceptId":"ocean-light","title":"深海里的植物怎样进行光合作用？","printedPage":84,"decision":"approved","evidence":"verified-title","contentSha256":"b24d60424978d9e5209337786cb134405fc2472c2d72320e4b9ff3463094aebf"},
     {"articleId":"物理_1:029","conceptId":"buoyancy","title":"为什么很重的大轮船能浮在水面上？","printedPage":49,"decision":"approved","evidence":"verified-title","contentSha256":"6ee194635c4945e23d0e4eaa3270d5371e696dcd995376376b66e62997ef1d06"},
-    {"articleId":"动物_1:116","conceptId":"buoyancy","title":"鱼为什么能浮沉？","printedPage":200,"decision":"approved","evidence":"verified-title","contentSha256":"7cf3e44b492d3eb482493d818acee1ee274b4e87d174d99841347c7604957fdf"}
+    {"articleId":"动物_1:116","conceptId":"buoyancy","title":"鱼为什么能浮沉？","printedPage":200,"decision":"approved","evidence":"verified-title","contentSha256":"7cf3e44b492d3eb482493d818acee1ee274b4e87d174d99841347c7604957fdf"},
+    {
+      "articleId": "物理_2:044",
+      "conceptId": "crystal-shapes",
+      "title": "水是无色的，为什么浪花和雪却是白色的？",
+      "printedPage": 65,
+      "contentSha256": "7be5a2bb43c61db05133ad931db359ec768c429a8598c1439af746b5fb1b4701",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "物理_2:040",
+      "conceptId": "optical-dispersion",
+      "title": "为什么阳光透过三棱镜后，会变成七色光带？",
+      "printedPage": 58,
+      "contentSha256": "0b2808bb9917b3b492cb853fbbeb05eee202d1b7dbba5bdc1cb28de9aac451bc",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:012",
+      "conceptId": "optical-dispersion",
+      "title": "天空为什么会出现虹？",
+      "printedPage": 26,
+      "contentSha256": "45f8eadcf6dcc2758c896eb613892c8a3ee97eea57621c38fb9e4bfd0ad9fe08",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "天文_1:120",
+      "conceptId": "seasons",
+      "title": "为什么冬天日短夜长，夏天日长夜短？",
+      "printedPage": 270,
+      "contentSha256": "ebc578362c9ed1b78192a8bc761ab52a7d9053db8a2c2eaa60fb2c23f02a32f7",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "气象_1:126",
+      "conceptId": "air-pressure",
+      "title": "为什么气压表能测晴雨？",
+      "printedPage": 244,
+      "contentSha256": "32412e53cb1f181afc40b72b5c8e18967872b2464e5d998652ec6c693e971264",
+      "evidence": "verified-title",
+      "decision": "approved"
+    }
   ],
   "edges": [
     {
@@ -825,6 +886,34 @@
     },
     {"sourceId":"地学_1:013","targetId":"气象_1:011","type":"same_topic_different_angle","rationaleZh":"指南针显示地磁场的方向；极光一篇从带电粒子的运动解释为什么极光多出现在磁极附近。","decision":"candidate"},
     {"sourceId":"物理_2:045","targetId":"植物_1:040","type":"same_topic_different_angle","rationaleZh":"一篇从海水的颜色谈起，另一篇说明不同颜色的光在水下如何影响藻类利用光能。","decision":"candidate"},
-    {"sourceId":"物理_1:029","targetId":"动物_1:116","type":"same_topic_different_angle","rationaleZh":"轮船一篇说明排开水怎样产生浮力；鱼一篇接着说明许多鱼怎样用鳔调节在水中的浮沉。","decision":"candidate"}
+    {"sourceId":"物理_1:029","targetId":"动物_1:116","type":"same_topic_different_angle","rationaleZh":"轮船一篇说明排开水怎样产生浮力；鱼一篇接着说明许多鱼怎样用鳔调节在水中的浮沉。","decision":"candidate"},
+    {
+      "sourceId": "物理_2:044",
+      "targetId": "气象_1:079",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "一篇从光线与冰晶的相互作用解释雪为什么白；另一篇从冰晶的形状解释单片雪花为什么常有六个角。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_2:040",
+      "targetId": "气象_1:012",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "三棱镜一篇解释白光怎样分成不同颜色；彩虹一篇接着说明雨滴里的折射和反射怎样把这些颜色送到眼前。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "天文_1:120",
+      "targetId": "气象_1:016",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "一篇解释二分二至时昼夜长短怎样变化，另一篇用二分二至划分天文季节，并对照按当地气温划分的办法。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_1:079",
+      "targetId": "气象_1:126",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "飞机高度表用气压随高度的变化估算高度；气象站则看同一地点的气压怎样随时间变化，作为判断天气的线索之一。",
+      "decision": "candidate"
+    }
   ]
 }

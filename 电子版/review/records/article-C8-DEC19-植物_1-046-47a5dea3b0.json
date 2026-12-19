@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-046-47a5dea3b0",
+  "kind": "article_transcription",
+  "article_id": "植物_1:046",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "47a5dea3b08f3b2b4cf6514314578cb0a18706a05a57ec2d060dc7ddfbb3de93",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:16:06.514067+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C8-DEC17-植物_1-046-ad9a3bd165. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    110,
+    111,
+    112
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "惊蛰〔zhé〕",
+      "after": "惊蛰",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies jīng zhé in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Focused scan reread; p003: 惊蛰〔zhé〕 at lower body of printed page 95, in the first planting-season paragraph."
+    },
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Original PDF 111 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-046-ad9a3bd165."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Original PDF 112 in the complete target article; corresponding text and artwork checked. Unchanged; evidence carried forward from article-C8-DEC17-植物_1-046-ad9a3bd165."
+    }
+  ],
+  "images": []
+}

@@ -2,6 +2,28 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 plant gloss and cross-link checkpoint
+
+- Plant I :009, :023, and :046: recorded five standalone printed
+  pronunciation glosses in renewed scan evidence and removed only those
+  glosses from prose. The generated pinyin matches all five readings;
+  original Han characters and captions remain unchanged.
+- Added four verified cross-volume reading links: snow color and crystal
+  shape, prism dispersion and rainbows, daylight and seasonal definitions,
+  and atmospheric pressure for altitude versus weather. Existing
+  connections and original “see also” references were not altered.
+- Added six sourced notes on Challenger Deep, ice ages, distance units
+  and Andromeda, estimated cosmic composition, quasar light, and the
+  different optics of small coronas and large ice-crystal halos.
+- Reconciled two older Weather batch checkpoints with three already
+  committed figure reviews. Their original article files are unchanged.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable
+readings, 2,589 displayed figures, 95 sourced notes, 39 curated links.
+Next: confirm more Plant and Mathematics scan candidates, choose only
+non-redundant related readings, and continue source-backed notes.
+
+
 ## December 19 second late-morning checkpoint
 
 - Weather I :037, :040, :043, :071: moved four standalone printed

@@ -78,17 +78,17 @@ test('same-topic candidate is symmetric; background links do not imply an invers
 
 test('pilot admits the bounded topic and edge sample but rejects one beyond',()=>{
  const f=raw();
- for (let i=1;i<24;i++){
+ for (let i=1;i<28;i++){
   const id='topic-extra-'+i;
   f.concepts.push({id,type:'topic',label:'主题'+i,aliases:[]});
   f.articleTags.push({...f.articleTags[0],conceptId:id});
  }
- assert.equal(K.read(f,[A,B]).concepts.size,24);
+ assert.equal(K.read(f,[A,B]).concepts.size,28);
  f.concepts.push({id:'over-limit',type:'topic',label:'额外主题',aliases:[]});
  f.articleTags.push({...f.articleTags[0],conceptId:'over-limit'});
  assert.throws(()=>K.read(f,[A,B]),/pilot size or shape/);
  const e=raw();
- for(let i=1;i<=7;i++){
+ for(let i=1;i<=8;i++){
   e.articleTags.push({...e.articleTags[0],articleId:'天文_1:'+String(i).padStart(3,'0')});
  }
  const edges=[];
@@ -97,8 +97,18 @@ test('pilot admits the bounded topic and edge sample but rejects one beyond',()=
    edges.push({...e.edges[0],sourceId:e.articleTags[i].articleId,targetId:e.articleTags[j].articleId});
   }
  }
- e.edges=edges.slice(0,35);
- assert.equal(K.read(e,[A,B]).edges.length,35);
- e.edges=edges.slice(0,36);
+ e.edges=edges.slice(0,44);
+ assert.equal(K.read(e,[A,B]).edges.length,44);
+ e.edges=edges.slice(0,45);
  assert.throws(()=>K.read(e,[A,B]),/pilot size or shape/);
+});
+
+test('pilot admits exactly 64 approved tags and rejects the 65th',()=>{
+ const f=raw();
+ for (let i=1;i<=62;i++){
+  f.articleTags.push({...f.articleTags[0],articleId:'天文_1:'+String(i).padStart(3,'0')});
+ }
+ assert.equal(K.read(f,[A,B]).refs.size,64);
+ f.articleTags.push({...f.articleTags[0],articleId:'天文_1:063'});
+ assert.throws(()=>K.read(f,[A,B]),/pilot size or shape/);
 });
