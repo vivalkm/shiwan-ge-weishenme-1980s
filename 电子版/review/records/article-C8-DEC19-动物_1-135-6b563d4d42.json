@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-动物_1-135-6b563d4d42",
+  "kind": "article_transcription",
+  "article_id": "动物_1:135",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "6b563d4d42baaab38bf3f19fc52581d6fe8d0932a980781aa3731c6d58005ce3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T20:38:56.061Z",
+  "method": "Focused visual reread and native redraw-free crop of one L-shaped illustration. Carried forward complete unchanged text, printed coverage and boundaries from article-C6-B027-动物_1-135-6a083fdd00. All prose blocks stay in place; the adjacent figure continuation is represented once. No printed caption was present; the digital fragment descriptions were combined.",
+  "pdf_pages": [
+    251,
+    252,
+    253
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig005",
+      "before": "assets/restored/动物_1/135-deepwater-fish-right.svg",
+      "after": "assets/restored/动物_1/135-deepwater-fish-native-3340f6448c73.png",
+      "why": "Restored the original continuous illustration, including the water strokes and whole fish at the old seam."
+    },
+    {
+      "target": "fig006",
+      "before": "assets/restored/动物_1/135-deepwater-fish-bottom.svg",
+      "after": "",
+      "why": "A second overlapping continuation of the same illustration is no longer needed. Both old figure assets remain preserved in repository history and at their old paths."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "134 ends at 邵沅 below the lungfish illustration; 135 heading and first paragraphs follow."
+    },
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Only 135, continuing around the L-shaped fish illustration. Focused check, printed page 238: native unrotated PDF point bounds [224, 487, 612, 937]. Mask only prose at [224, 487, 464, 835] (half-open); rendered 2x to 776 × 900 PNG. All fish, water and printed scan marks outside the prose-only mask are preserved. Former editorial descriptions were 深水鱼插图右部 and 深水鱼插图下部, not printed captions."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "135 ends above the 136 heading and ear-stone illustration."
+    }
+  ],
+  "images": []
+}
