@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-130-07a01295a1",
+  "kind": "article_transcription",
+  "article_id": "气象_1:130",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "07a01295a1aca14cfdda1951408c5db585860e5e26060d0d1e5011d33936400a",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:52:41.347324+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision. Compared each old display crop with the complete original illustrations on PDF 265, printed 250, PDF 266, printed 251. Paragraphs, titles, captions, original order and article boundaries remain unchanged.",
+  "pdf_pages": [
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-high-pressure-subsidence",
+      "before": "assets/restored/气象_1/130-high-pressure-subsidence-full.png",
+      "after": "assets/restored/气象_1/130-high-pressure-subsidence-5fd8228c7e55.png",
+      "why": "Restores the whole lower forest and field layer under the arrows; excludes adjoining prose from the previous crop. The original high pressure label and arrows are retained. The new crop contains only the standalone illustration, no prose or folio."
+    },
+    {
+      "target": "fig-low-pressure-rise",
+      "before": "assets/restored/气象_1/130-low-pressure-rise-full.png",
+      "after": "assets/restored/气象_1/130-low-pressure-rise-8d40c569e1a2.png",
+      "why": "Restores the entire lower fields and people below the arrows. The original low pressure label, cloud and rainfall remain intact. The new crop contains only the standalone illustration, no prose or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "Restores the whole lower forest and field layer under the arrows; excludes adjoining prose from the previous crop. The original high pressure label and arrows are retained."
+    },
+    {
+      "pdf_page": 266,
+      "view": "full_page",
+      "note": "Restores the entire lower fields and people below the arrows. The original low pressure label, cloud and rainfall remain intact."
+    }
+  ],
+  "images": []
+}

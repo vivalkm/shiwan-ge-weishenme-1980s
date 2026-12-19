@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Full meiyu-front and pressure-system drawings
+
+Restored the lower rain, observers, and ground in both original front diagrams
+for 气象_1:108 (PDF 221 / printed 206), and the forest and foreground
+in both original pressure-system drawings for 气象_1:130 (PDF 265–266 /
+printed 250–251). Original text and captions are unchanged.
+
 ### Complete mathematical grouping marks and new science context
 
 Added the original three braced answer groups next to the unchanged searchable

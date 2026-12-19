@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-native-art-qa-气象_1-108-109013b030",
+  "kind": "article_transcription",
+  "article_id": "气象_1:108",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "109013b030d3345c350522131b9c0f9f18985ce36d195d3205109812714d520e",
+  "result": "verified",
+  "reviewer": "Native source figure recheck",
+  "reviewed_at": "2026-12-19T05:52:41.064188+00:00",
+  "method": "Existing exact text seal retained through a figure-only revision. Compared each old display crop with the complete original illustrations on PDF 221, printed 206. Paragraphs, titles, captions, original order and article boundaries remain unchanged.",
+  "pdf_pages": [
+    220,
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-meiyu-warm-air-over-cold-front",
+      "before": "assets/restored/气象_1/108-meiyu-warm-air-over-cold-front-full.png",
+      "after": "assets/restored/气象_1/108-meiyu-warm-air-over-cold-front-b15117244ad9.png",
+      "why": "Restores the original ground line, settlement silhouettes and falling rain at the front. The original warm and cold air mass labels and arrow are retained. The new crop contains only the standalone illustration, no prose or folio."
+    },
+    {
+      "target": "fig-meiyu-late-season-front",
+      "before": "assets/restored/气象_1/108-meiyu-late-season-front-full.png",
+      "after": "assets/restored/气象_1/108-meiyu-late-season-front-e65b0f44af08.png",
+      "why": "Restores the original rain, small clouds, ground line and two human figures; excludes the duplicate neighboring prose from the previous crop. Both original air mass labels and all arrows are retained. The new crop contains only the standalone illustration, no prose or folio."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed 205 heading and opening before the two weather diagrams."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Restores the original ground line, settlement silhouettes and falling rain at the front. The original warm and cold air mass labels and arrow are retained. Restores the original rain, small clouds, ground line and two human figures; excludes the duplicate neighboring prose from the previous crop. Both original air mass labels and all arrows are retained."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed 207 exact p010 dating and 钱自强 credit."
+    }
+  ],
+  "images": []
+}
