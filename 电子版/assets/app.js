@@ -278,7 +278,7 @@
       '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
       a.core.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span></div>';
     if (related.length) {
-      html += '<div class="readmore"><div class="lab">延伸阅读 · 不同学科的相关篇目</div>';
+      html += '<div class="readmore"><div class="lab">延伸阅读 · 相关篇目</div>';
       related.forEach(function (l, i) {
         var internal = relatedRoute(l);
         var href = internal ? articleHref(l.v, l.targetId || l.sourceId, l.historicalOrdinal, l.p) : pdfUrl(l.v, l.p);
@@ -286,7 +286,7 @@
         html += '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
           (internal ? '' : ' target="_blank" rel="noopener"') + '><span class="lt">' + esc(l.t) +
           '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
-          ' 页 · 关联「' + esc(l.c) + '」</span></a>';
+          ' 页 · ' + (l.c === '原书参见' ? '原书参见' : '关联「' + esc(l.c) + '」') + '</span></a>';
       });
       html += '</div>';
     }

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-041-8338128882",
+  "kind": "article_transcription",
+  "article_id": "气象_1:041",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "83381288823ae06baaed5890bc45002477221aa606d361516897f0e22e6c63ac",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:38:48+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C8-DEC17-气象_1-041-73801540e8. Compared original PDF 104 (printed 89), locating the exact standalone reading in p001 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    103,
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 104, printed 89)",
+      "before": "抽薹〔tái〕开花",
+      "after": "抽薹开花",
+      "why": "Move only the original standalone tái gloss for 薹 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Original PDF 103 in the complete target article; corresponding text and artwork checked."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Full original PDF page 104 (printed 89), p001: printed wording contains 抽薹〔tái〕开花. Only the bracketed pronunciation tái is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Original PDF 105 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_2-067-f296cf8c4f",
+  "kind": "article_transcription",
+  "article_id": "植物_2:067",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f296cf8c4f71bdca8ffffdddf04d0011ea2aa1d099821cc25909b625f612df78",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:38:11.837566+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C6-B244-植物_2-067-1cebc9ef7b. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "桑椹〔shèn〕",
+      "after": "桑椹",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies sāng shèn in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "Focused scan reread; p001: 桑椹〔shèn〕 at printed page 127, opening paragraph below the heading; PyMuPDF page index 141, around Rect(422, 675, 575, 714)."
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Full PDF page 143, printed 128, including the part of article 067 and its figures. Unchanged; evidence carried forward from article-C6-B244-植物_2-067-1cebc9ef7b."
+    }
+  ],
+  "images": []
+}

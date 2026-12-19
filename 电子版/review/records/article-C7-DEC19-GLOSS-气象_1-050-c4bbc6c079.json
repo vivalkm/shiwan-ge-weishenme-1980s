@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-气象_1-050-c4bbc6c079",
+  "kind": "article_transcription",
+  "article_id": "气象_1:050",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "c4bbc6c07975352b09f7ccacb21a3c08ad200f220b3fbf8f04c70fc9012110b8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:38:48+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C6-B276-气象_1-050-f3e94804d1. Compared original PDF 120 (printed 105), locating the exact standalone reading in p002 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 (PDF 120, printed 105)",
+      "before": "鄱〔pó〕阳平原",
+      "after": "鄱阳平原",
+      "why": "Move only the original standalone pó gloss for 鄱 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Full original PDF page 120 (printed 105), p002: printed wording contains 鄱〔pó〕阳平原. Only the bracketed pronunciation pó is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Full PDF page 121, printed 106, including the part of article 050 and its figures."
+    }
+  ],
+  "images": []
+}

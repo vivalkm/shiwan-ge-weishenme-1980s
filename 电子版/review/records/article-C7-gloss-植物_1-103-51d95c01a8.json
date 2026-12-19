@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-植物_1-103-51d95c01a8",
+  "kind": "article_transcription",
+  "article_id": "植物_1:103",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "51d95c01a8007ae4b133469964ea43b430ab56cf565d6dac88d900417eca7845",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:37:34.048Z",
+  "method": "Targeted reread of p006 against original PDF 253 / printed page 238. Reused the complete article check and extent from article-C6-B219-植物_1-103-2dfbefc6d1; only the missing 的 was restored. Other text, the figure and the boundaries are unchanged.\nC7 gloss recheck: original PDF 254 (printed 239), p007, prints 学名叫桫椤[suō luó]。 The typeset period immediately follows the closing gloss bracket. The book places the gloss on PDF 254, not PDF 253 where this paragraph begins. The transcribed original is 桫椤〔suō luó〕; retained all original Han and punctuation, removing only the standalone pronunciation gloss from reader prose. Stock prose pinyin reproduces the printed reading after cleanup. Other checks carry forward from article-C8-DEC19-植物_1-103-30c1b49a46.",
+  "pdf_pages": [
+    252,
+    253,
+    254
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "在南方林下草本层中也生长着",
+      "after": "在南方林下的草本层中也生长着",
+      "why": "The original scan prints 林下的草本层; the archived OCR omitted 的."
+    },
+    {
+      "target": "p007",
+      "before": "桫椤〔suō luó〕",
+      "after": "桫椤",
+      "why": "PDF 254 (printed 239) confirms a standalone pronunciation gloss, not part of the historical word. Preserved the full word and logged the original gloss."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Full PDF page 252, printed 237, including the part of article 103 and its figures. Unchanged; evidence carried forward from article-C6-B219-植物_1-103-2dfbefc6d1."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Printed page 238. Rechecked the text immediately right of the tree fern at PyMuPDF page index 252, approximate unrotated Rect(339.7, 438.6, 615.8, 673.2)."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Full PDF page 254, printed 239, including the part of article 103 and its figures. Unchanged; evidence carried forward from article-C6-B219-植物_1-103-2dfbefc6d1. Targeted gloss zoom confirmed 学名叫桫椤[suō luó]。 The typeset period immediately follows the closing gloss bracket. The book places the gloss on PDF 254, not PDF 253 where this paragraph begins."
+    }
+  ],
+  "images": []
+}

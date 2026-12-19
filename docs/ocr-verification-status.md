@@ -2,6 +2,27 @@
 
 Last checkpoint: 2026-12-19 (America/Los_Angeles).
 
+## December 19 reading-link provenance and printed-gloss checkpoint
+
+- The reading guide now says `延伸阅读 · 相关篇目`, since related
+  reading can stay within the same volume. All five directly confirmed
+  printed references display `原书参见` as provenance. Editorial suggestions
+  keep their topic labels; no route or original reference was retargeted.
+- Moved ten scan-confirmed standalone readings to review evidence:
+  Weather I :041/:046/:050, Plant I :103/:113/:121/:122, and
+  Plant II :023/:033/:067. Printed Han, punctuation, pages, illustrations,
+  and prior approved meanings remain unchanged. Stock pinyin matched
+  each reading, including the two-character `suō luó` in Plant I :103.
+- Added sourced notes on the measured thickness of Saturn’s main rings
+  and the sizes of Titan and Ganymede. No original text was rewritten.
+
+Checkpoint totals: 1,635 scan-verified originals, 1,637 searchable
+readings, 2,591 figures, 102 sourced modern notes, seven original errata,
+and 41 curated related-reading links. Next batch continues with the
+specific verified Plant gloss candidates, including one curated-link
+seal refresh. No owner decision pending.
+
+
 ## December 19 botany, table, and modern-note checkpoint
 
 - Plant I :052 (printed 111 / PDF 126) and :067 (printed 147 / PDF 162),

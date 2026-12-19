@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-植物_1-113-57e758c495",
+  "kind": "article_transcription",
+  "article_id": "植物_1:113",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "57e758c495f98d81733d56a538dcb65294d98075c470edb293a7be94034d8419",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:40:36.564276+00:00",
+  "method": "Targeted scan reread of one standalone pronunciation gloss. Carried forward the complete unchanged transcription and extent evidence from article-C6-B221-植物_1-113-f60603e45a. Verified the stock reader pinyin in the complete updated paragraph. No original prose characters, punctuation, figures, attributes, or article boundaries changed.",
+  "pdf_pages": [
+    272,
+    273,
+    274
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "栉〔zhì〕",
+      "after": "栉",
+      "why": "The PDF confirms a standalone pronunciation gloss; recorded here while the reader supplies the equivalent contextual pinyin lín cì zhì bǐ."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 272,
+      "view": "full_page",
+      "note": "Full PDF page 272, printed 257, including the part of article 113 and its figures."
+    },
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Full PDF page 273, printed 258, including the part of article 113 and its figures. Focused scan reread for p004: 鳞次栉〔zhì〕比 on printed page 258; unrotated PDF point rectangle [370, 786, 573, 822] confirms the standalone brackets and the reading zhì."
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Full PDF page 274, printed 259, including the part of article 113 and its figures."
+    }
+  ],
+  "images": []
+}
