@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain the gravity evidence for large lunar impacts
+
+Astronomy I :041 now has a separate note explaining how GRAIL gravity
+measurements helped researchers infer patterns of crustal thickness around
+large impact basins. The note distinguishes the measurements from what they
+reveal about the crust. The original article is unchanged.
+
 ### Explain water-wave drift and evaporation of surface bubbles
 
 Physics I :088 now has a separate sourced note on measured particle motion
