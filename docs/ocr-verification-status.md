@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Complete root drawings and preserve the five age-table boxes
+
+Restored complete verified Plant II root drawings in :003 (PDF 20 / printed 5),
+:041 (PDF 94 / printed 79), and :148 (PDF 136 / printed 121), including the
+original root branches and labels. Preserved the original five-box layout in
+Math I :038 (PDF 106 / printed 92) next to the unchanged searchable table.
+
 ### Complete bamboo-shoot and rice-root illustrations
 
 Restored the four native shoot labels and full lower specimens in Plant II

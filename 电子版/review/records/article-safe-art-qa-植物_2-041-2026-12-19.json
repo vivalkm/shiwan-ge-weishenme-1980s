@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-041-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:041",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b00a145133b00ed5efb409300d857240a5433660e51476b49ea23b76b6aa13f0",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:12:09.205645+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-041-6e73f2463e.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sorghum-wax-and-roots",
+      "before": "assets/restored/植物_2/041-sorghum-wax-and-roots-full.png",
+      "after": "assets/restored/植物_2/041-sorghum-wax-and-roots-a2976153998d.png",
+      "why": "Restore the complete deep root fan while preserving the whole sorghum plant, its two insets and printed 蜡层、蜡质粉状物、支持根 labels. Native PDF 94 crop in points: [446, 373, 663, 905]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Original PDF 94 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Original PDF 95 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

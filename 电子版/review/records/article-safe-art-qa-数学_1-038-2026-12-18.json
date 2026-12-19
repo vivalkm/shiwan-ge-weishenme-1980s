@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-038-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:038",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "9400022e5d4a3941f93459899c8846c74390cfe392f6de1d5b1a992308319ccd",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:11:38.022287+00:00",
+  "method": "Reviewed native article boundaries and the boxed original table. Retained every existing searchable block including the exact table and added the complete native table view so printed headers, cell boundaries and row/column associations remain readable. The original source review remains in its historical record.",
+  "pdf_pages": [
+    104,
+    105,
+    106
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-age-table-five-boxes",
+      "before": "",
+      "after": "assets/restored/数学_1/038-original-age-table-five-boxes-1cdcc55c3d72.png",
+      "why": "Restore the original table geometry and exact cell associations; preserve the searchable table as is."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed 90: independent title, opening text, and existing opening cartoon."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Printed 91: worked two-digit examples and separate explanation introducing the five tables."
+    },
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Printed 92: complete five independent outlined boxes (表一 through 表五, sixteen digits or numbers in each); tight crop excludes the prose below and folio. Closing 邱调梅 byline remains outside the crop."
+    }
+  ]
+}

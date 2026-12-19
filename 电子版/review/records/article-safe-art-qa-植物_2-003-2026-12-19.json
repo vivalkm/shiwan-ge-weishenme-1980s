@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-003-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:003",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "7e353ce7d737e585849da089400c40cc0d2097aca2b59387a1d1c483a6a01848",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:12:08.854749+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-003-483d9a09b9.",
+  "pdf_pages": [
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-seed-embryo-and-seedling-anatomy",
+      "before": "assets/restored/植物_2/003-seed-embryo-and-seedling-anatomy-full.png",
+      "after": "assets/restored/植物_2/003-seed-embryo-and-seedling-anatomy-f191eef20cdc.png",
+      "why": "Restore all lower seedling root branches and preserve the original four upper seed anatomy labels, without surrounding prose. Native PDF 20 crop in points: [503, 531, 631, 907]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Original PDF 20 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Original PDF 21 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

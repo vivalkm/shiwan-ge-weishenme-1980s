@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_2-148-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_2:148",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "d963a0aa8d5a34e11602475e916ddbab3cb5a0fdbbba90a2c084daef6a5312e3",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:12:09.442066+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C8-DEC17-植物_2-148-13d7795b79.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sunflower-seedling-cotyledons",
+      "before": "assets/restored/植物_2/148-sunflower-seedling-cotyledons-full.png",
+      "after": "assets/restored/植物_2/148-sunflower-seedling-cotyledons-3cdb2cd5e289.png",
+      "why": "Restore the complete root system below the visible soil line and capture both full cotyledons and leaves; omit the stray page prose. Native PDF 136 crop in points: [516, 745, 668, 913]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Original PDF 136 in the complete target article; corresponding text and artwork checked. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original PDF 137 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}
