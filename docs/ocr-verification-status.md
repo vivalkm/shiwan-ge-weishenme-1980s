@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Three cross-volume reading connections
+
+Added curated connections for sunflower pollination and bees, astronomical
+days and modern timekeeping, and heat transfer in orbit versus ordinary
+civilian reentry. These are related-reading suggestions, not references
+printed in the book. Existing 16 categories are unchanged; 20 links total.
+
 ### Modern notes: white LEDs, Earth measurements, and animals
 
 Added five sourced notes on white LEDs (物理_2:085), Antarctic ice mapping

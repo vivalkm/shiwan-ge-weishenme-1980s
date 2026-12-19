@@ -386,6 +386,24 @@
       "contentSha256": "664ceb2ac148371c0eadc501fdcd16529d0b3a2c74499c579c30141a2866ff6e",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "植物_2:063",
+      "conceptId": "pollination-and-fruit-set",
+      "title": "为什么向日葵会有秕籽？",
+      "printedPage": 122,
+      "contentSha256": "ea924fd8cf78a82dcdcc3d02103ffdf52340d80ccf546ba5ed8aff7d891d9fe4",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "物理_1:127",
+      "conceptId": "earth-rotation-day",
+      "title": "为什么火车站的钟，每隔半分钟才跳动一格？",
+      "printedPage": 137,
+      "contentSha256": "8e4268a8745294131d9d980675e54b19719af2d1b92d5abb6fb3c4b26f65e9e2",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -506,6 +524,27 @@
       "targetId": "医学_1:030",
       "type": "same_topic_different_angle",
       "rationaleZh": "一篇问蒙头时周围空气的交换，另一篇讲肋骨和膈肌怎样让空气进出肺。对照着读，可以分清空气如何到达身边，又如何进入肺里。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "植物_2:063",
+      "targetId": "动物_1:095",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "向日葵篇讲一圈圈开放的小花错过授粉就可能结不成籽；蜜蜂篇解释蜜蜂怎样把花粉带到柱头，以及为什么这会影响结实。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "天文_1:121",
+      "targetId": "物理_1:127",
+      "type": "same_topic_different_angle",
+      "rationaleZh": "天文篇区分恒星日和太阳日；钟表篇的补注说明现代计时怎样用原子来定义秒。一个解释怎样认出一天，另一个解释怎样精密地量时间。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "物理_2:003",
+      "targetId": "物理_1:129",
+      "type": "background_for",
+      "rationaleZh": "热水瓶篇的补注讲空间站怎样以热辐射向真空散热；返回舱进入大气时，迎面的空气受到压缩而升温。两篇对照着读，就能分清两种环境中的热量变化。",
       "decision": "candidate"
     }
   ]
