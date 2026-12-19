@@ -34,6 +34,14 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Preserve the original conversion grid and transit instrument illustration
+
+Restored the boxed ten-cell decimal-to-binary grid in Math I :115 (PDF 321 /
+printed 307), keeping the exact searchable table. Restored the full observer,
+chair, scope and mount in Astronomy I :119 (PDF 283 / printed 269). The
+distinct quartz-clock drawing and original caption are unchanged. The
+native transit-instrument caption is retained as separate review evidence.
+
 ### Restore complete seed and coastal vegetation illustrations
 
 Restored Plant II :127 seed and basal plant art (PDF 253 / printed 238) and
