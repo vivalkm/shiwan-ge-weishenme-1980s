@@ -114,8 +114,17 @@ of the OCR tracker.
 
 ## Delivery sequence
 
-All stages below are pending. Start with the split Chemistry pair, restored
-Physics opening and an illustrated Animals article as regression cases.
+**Current delivery.** The private, article-only offline reader uses stable
+article IDs, an in-memory SQLite build projection, and static search. It has
+local bookmarks, a limited concept and related-reading pilot, and sourced
+modern notes that stay visible and separate from the original text. See the
+[verification tracker](ocr-verification-status.md) for live counts and issues.
+Seven ambiguous legacy pointers remain inactive. The broader search comparison,
+discovery features, navigation redesign, and publication are not complete.
+
+The original sequence below records planned scope, including proposals superseded
+by the current delivery decisions above. Regression cases include the split
+Chemistry pair, restored Physics opening, and an illustrated Animals article.
 
 1. **Identity and database.** Generate a read-only SQLite prototype from
    manifests, articles, figures and effective review records. Translate legacy
