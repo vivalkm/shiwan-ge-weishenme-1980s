@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Modern notes: white LEDs, Earth measurements, and animals
+
+Added five sourced notes on white LEDs (物理_2:085), Antarctic ice mapping
+(地学_1:027), groundwater and polar motion (地学_1:006), learning the honeybee
+dance (动物_1:093), and barn-swallow migration (动物_2:054). These are separate
+from the original text. Current reader total: 35 sourced notes.
+
 ### Modern notes: touch and flowering in plants
 
 Added two primary-research notes: touch signaling in mimosa (植物_1:067)
