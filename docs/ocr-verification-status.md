@@ -15,6 +15,13 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Full math constraints and a blended-textile note
+
+Restored the original full grouping brace, seven constraints, and shared
+nonnegativity condition in 数学_1:114 (PDF 316 / printed 302), next to the
+unchanged searchable equation. Added a separate sourced note on recycling
+cotton–polyester blends (化学_2:006). Total: 53 modern notes.
+
 ### Complete Weather I instrument drawings
 
 Restored the full weather shelter and operator in :114 (PDF 232 / printed

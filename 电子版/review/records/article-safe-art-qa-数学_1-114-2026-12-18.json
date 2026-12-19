@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-114-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:114",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "4a7fe328afa1a28a5a5f1d528ecc409f72b70152aeb85c641167914bce4bf121",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T05:58:01.977549+00:00",
+  "method": "Checked four native source pages, article boundaries, formulas and all four table or matrix figures. Retained every existing block, including exact searchable eq001, and added a tightly bounded native view of the original left brace grouping seven constraints and the nonnegativity condition. Prior full source review remains in its historical record.",
+  "pdf_pages": [
+    315,
+    316,
+    317,
+    318
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-transport-original-constraint-brace",
+      "before": "",
+      "after": "assets/restored/数学_1/114-transport-original-constraint-brace-d27be6fe3498.png",
+      "why": "The equation retains the searchable seven constraints and nonnegativity condition; the native figure preserves their common scope under the printed brace."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "Printed 301: opening heading and complete input freight table, including caption and explanation."
+    },
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "Printed 302: the tight source crop contains all seven constraint rows, the complete left brace, and the nonnegativity statement at right; excludes the surrounding prose and the later matrix reduction."
+    },
+    {
+      "pdf_page": 317,
+      "view": "full_page",
+      "note": "Printed 303: four-column cost decomposition and final allocation table, with printed labels and captions."
+    },
+    {
+      "pdf_page": 318,
+      "view": "full_page",
+      "note": "Printed 304: concluding prose and 王安琛 byline before a distinct following article."
+    }
+  ]
+}
