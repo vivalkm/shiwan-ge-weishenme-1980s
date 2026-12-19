@@ -75,3 +75,30 @@ test('same-topic candidate is symmetric; background links do not imply an invers
  assert.equal(K.related(m,first)[0].article.id,second);
  assert.deepEqual(K.related(m,second),[]);
 });
+
+test('pilot admits the bounded topic and edge sample but rejects one beyond',()=>{
+ const f=raw();
+ for (let i=1;i<21;i++){
+  const id='topic-extra-'+i;
+  f.concepts.push({id,type:'topic',label:'主题'+i,aliases:[]});
+  f.articleTags.push({...f.articleTags[0],conceptId:id});
+ }
+ assert.equal(K.read(f,[A,B]).concepts.size,21);
+ f.concepts.push({id:'over-limit',type:'topic',label:'额外主题',aliases:[]});
+ f.articleTags.push({...f.articleTags[0],conceptId:'over-limit'});
+ assert.throws(()=>K.read(f,[A,B]),/pilot size or shape/);
+ const e=raw();
+ for(let i=1;i<=7;i++){
+  e.articleTags.push({...e.articleTags[0],articleId:'天文_1:'+String(i).padStart(3,'0')});
+ }
+ const edges=[];
+ for(let i=0;i<e.articleTags.length;i++){
+  for(let j=i+1;j<e.articleTags.length;j++){
+   edges.push({...e.edges[0],sourceId:e.articleTags[i].articleId,targetId:e.articleTags[j].articleId});
+  }
+ }
+ e.edges=edges.slice(0,32);
+ assert.equal(K.read(e,[A,B]).edges.length,32);
+ e.edges=edges.slice(0,33);
+ assert.throws(()=>K.read(e,[A,B]),/pilot size or shape/);
+});

@@ -147,6 +147,12 @@
       "aliases": [
         "声音传播"
       ]
+    },
+    {
+      "id": "plant-growth-and-light",
+      "type": "topic",
+      "label": "光照与植物生长",
+      "aliases": []
     }
   ],
   "articleTags": [
@@ -554,6 +560,33 @@
       "conceptId": "sound-through-media",
       "evidence": "verified-title",
       "decision": "approved"
+    },
+    {
+      "articleId": "植物_1:042",
+      "conceptId": "root-oxygen",
+      "title": "植物为什么也进行呼吸？",
+      "printedPage": 88,
+      "contentSha256": "2cb0bb0350c04389fdb2f3abcee99dfbe376f5a19b90f1f5d3f6ff8fa5c9556b",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_1:036",
+      "conceptId": "plant-growth-and-light",
+      "title": "植物的幼苗为什么朝太阳方向弯曲？",
+      "printedPage": 75,
+      "contentSha256": "78c4836060c84c99c2bbabc97b0edc896e83f3e650e9adf4315139fa0b603895",
+      "evidence": "verified-title",
+      "decision": "approved"
+    },
+    {
+      "articleId": "植物_2:151",
+      "conceptId": "plant-growth-and-light",
+      "title": "为什么葵花会朵朵向太阳？",
+      "printedPage": 118,
+      "contentSha256": "476376150132897f36bc127de91165df63babb2625b58b631fa8e1f78fd1d2e2",
+      "evidence": "verified-title",
+      "decision": "approved"
     }
   ],
   "edges": [
@@ -765,6 +798,20 @@
       "targetId": "动物_2:107",
       "type": "background_for",
       "rationaleZh": "小巷里的墙把脚步声反射回来，让我们听见回声。蝙蝠也会听回声，不过声波是它自己发出的，反射回来后能帮它找到猎物。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "植物_1:042",
+      "targetId": "植物_2:017",
+      "type": "background_for",
+      "rationaleZh": "植物篇讲植物怎样用氧气从有机物中获得能量；水稻篇解释通气组织怎样给根送氧，以及淹水时根为什么仍可能缺氧。",
+      "decision": "candidate"
+    },
+    {
+      "sourceId": "植物_1:036",
+      "targetId": "植物_2:151",
+      "type": "background_for",
+      "rationaleZh": "幼苗篇讲植物为什么会向光弯曲。向日葵篇的补注进一步分清：幼株会跟着太阳转，成熟花盘却通常朝东。",
       "decision": "candidate"
     }
   ]

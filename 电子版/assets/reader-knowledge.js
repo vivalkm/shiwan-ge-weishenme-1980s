@@ -20,9 +20,9 @@
     const p = raw.provenance;
     must(object(p) && p.origin === 'assistant' && p.basis === 'verified-title' &&
       text(p.labelZh, 220), 'invalid pilot provenance');
-    must(Array.isArray(raw.concepts) && raw.concepts.length > 0 && raw.concepts.length <= 20 &&
+    must(Array.isArray(raw.concepts) && raw.concepts.length > 0 && raw.concepts.length <= 21 &&
       Array.isArray(raw.articleTags) && raw.articleTags.length > 0 && raw.articleTags.length <= 60 &&
-      Array.isArray(raw.edges) && raw.edges.length <= 30, 'pilot size or shape');
+      Array.isArray(raw.edges) && raw.edges.length <= 32, 'pilot size or shape');
     const built = new Set(builtIds), concepts = new Map(), tags = new Map(), refs = new Map(), volumes = new Set();
     const edges = [], seenEdges = new Set();
     for (const c of raw.concepts) {

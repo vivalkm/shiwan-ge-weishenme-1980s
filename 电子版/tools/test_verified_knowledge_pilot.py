@@ -1,9 +1,10 @@
 """Synthetic tests for the pilot schema; contains no book or held article data."""
 import copy
+import itertools
 import json
 import unittest
 
-from verified_knowledge_pilot import PROVENANCE, validated_payload
+from verified_knowledge_pilot import LIMIT, PROVENANCE, validated_payload
 
 BASE='a'*40
 APPROVED={'v:001':('甲？',1,'b'*64),'v:002':('乙？',2,'c'*64)}
@@ -33,9 +34,9 @@ class PilotTest(unittest.TestCase):
                 p['concepts'].append(dict(id=cid,type='topic',label=f'主题{i}',aliases=[]))
                 p['articleTags'].append(dict(A,conceptId=cid))
             return p
-        self.assertEqual(len(validate(with_topics(20))['concepts']),20)
+        self.assertEqual(len(validate(with_topics(21))['concepts']),21)
         with self.assertRaisesRegex(ValueError,'concept count'):
-            validate(with_topics(21))
+            validate(with_topics(22))
 
     def test_article_tag_cap(self):
         p=copy.deepcopy(GOOD)
@@ -50,6 +51,23 @@ class PilotTest(unittest.TestCase):
             check()
         p['articleTags'].pop()
         self.assertEqual(len(check()['articleTags']),60)
+
+    def test_edge_cap_and_registry_byte_budget(self):
+        p=copy.deepcopy(GOOD)
+        approved=dict(APPROVED)
+        for i in range(3,10):
+            aid=f'v:{i:03d}'
+            approved[aid]=APPROVED['v:001']
+            p['articleTags'].append(dict(A,articleId=aid))
+        edges=[dict(E,sourceId=a,targetId=b) for a,b in itertools.combinations(approved,2)]
+        p['edges']=edges[:32]
+        raw=json.dumps(p).encode()
+        self.assertEqual(len(validated_payload(raw.ljust(LIMIT),approved,lambda v:v==BASE)['edges']),32)
+        with self.assertRaisesRegex(ValueError,'registry size'):
+            validated_payload(raw.ljust(LIMIT+1),approved,lambda v:v==BASE)
+        p['edges']=edges[:33]
+        with self.assertRaisesRegex(ValueError,'edge count'):
+            validated_payload(json.dumps(p).encode(),approved,lambda v:v==BASE)
 
     def test_tag_edits(self):
         for field, value in [('title','wrong'),('printedPage',True),('printedPage',2),('contentSha256','d'*64),

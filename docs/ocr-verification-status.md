@@ -34,6 +34,16 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Add two evidence-based plant reading links and a bicycle note
+
+Plant I :042 now points to Plant II :017 for oxygen in flooded rice roots,
+and Plant I :036 points to Plant II :151 for sunflower tracking. Both are
+labeled editorial reading links; all 30 earlier links remain unchanged. The
+build and browser accept this bounded pilot of 21 topics and 32 links.
+
+Physics I :044 has a separate sourced note on bicycle self-stability. The
+original article and its verification evidence are unchanged.
+
 ### Restore five plant illustrations and add four modern notes
 
 Restored the missing native details in Plant II :001, :073, :074, :075, and
