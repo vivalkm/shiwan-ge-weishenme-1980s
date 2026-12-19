@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-gloss-动物_2-093-8261239439",
+  "kind": "article_transcription",
+  "article_id": "动物_2:093",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "82612394393bc85b51955e16f8cc3dbf1e29f5df8d39ded9fc8dbe355d93c1bf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:51:20.629Z",
+  "method": "Independent full benign native scan-to-text and original-art comparison.\ntitle_author: Title and signed author checked against original.\nbody: Complete benign wording, punctuation and printed readings compared.\nformulas_tables: Original scanned table/formula content checked where present.\nfigures_captions: Original figure placement, labels and captions checked.\nomissions_duplicates: Source sequence checked for gaps and repetitions.\narticle_boundaries: Both original article boundaries checked.\nC7 targeted gloss recheck: original PDF 166 (printed 152) p005 lists the natural-history names with printed pronunciation brackets. A targeted 236 dpi view (PyMuPDF zero-based page 165, rect 275,319,463,359) confirms 獐[zhāng]、麋[mí]、. Removed those two standalone pronunciation glosses only from reader prose and kept the animals' names, list punctuation, and all other text unchanged. Stock full-paragraph pinyin reproduces both readings. Prior additions and other checks carry forward from article-C8-DEC17-动物_2-093-e776aae2b2.",
+  "pdf_pages": [
+    164,
+    165,
+    166
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "狼、獴、狮",
+      "after": "狼、獴〔měng〕、狮",
+      "why": "Original on PDF165 prints the bracketed reading after 獴."
+    },
+    {
+      "target": "p005",
+      "before": "鹿、麂、獐、麋、麝以及",
+      "after": "鹿、麂、獐〔zhāng〕、麋〔mí〕、麝〔shè〕以及",
+      "why": "PDF166 prints the three bracketed glosses."
+    },
+    {
+      "target": "p005",
+      "before": "獐〔zhāng〕",
+      "after": "獐",
+      "why": "Original PDF 166 (printed 152) confirms this standalone pronunciation gloss. Kept 獐 and its neighboring punctuation unchanged; the original gloss remains in evidence."
+    },
+    {
+      "target": "p005",
+      "before": "麋〔mí〕",
+      "after": "麋",
+      "why": "Original PDF 166 (printed 152) confirms this standalone pronunciation gloss. Kept 麋 and its neighboring punctuation unchanged; the original gloss remains in evidence."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Native original PDF 164: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Native original PDF 165: full benign article with source layout, byline, boundaries and existing or restored art independently checked."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Native original PDF 166: full benign article with source layout, byline, boundaries and existing or restored art independently checked. Targeted 236 dpi crop p005 confirms 獐[zhāng]、麋[mí]、; no neighboring gloss change."
+    }
+  ],
+  "images": []
+}

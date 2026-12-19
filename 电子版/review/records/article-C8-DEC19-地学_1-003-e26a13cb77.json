@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-地学_1-003-e26a13cb77",
+  "kind": "article_transcription",
+  "article_id": "地学_1:003",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e26a13cb77070b91ee0631f533132b8e9184de8bfcab7d29b6555bb873a2564e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:57:24.802045+00:00",
+  "method": "Targeted scan reread of the standalone pronunciation glosses only. Reused the complete article check and extent from article-C6-B110-地学_1-003-5c135f6eb0. Original prose characters, punctuation, figures, metadata, and boundaries are otherwise unchanged. Verified the existing pinyin generator on each changed full prose block.",
+  "pdf_pages": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "白垩〔è〕纪",
+      "after": "白垩纪",
+      "why": "The original scan confirms this standalone pronunciation gloss. Its wording stays here as evidence; generated pinyin supplies bái è jì in the reader."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Printed page 5; original scan shows 地学_1:002 then 地学_1:003. Unchanged; evidence carried forward from article-C6-B110-地学_1-003-5c135f6eb0."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Focused scan reread; p008: 白垩〔è〕纪 at printed page 6, last body line; native PyMuPDF page index 18, unrotated Rect(62, 858, 235, 907) at 5× shows exact 垩 and the grave accent over e."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed page 7; original scan shows 地学_1:003. Unchanged; evidence carried forward from article-C6-B110-地学_1-003-5c135f6eb0."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Printed page 8; original scan shows 地学_1:003 then 地学_1:004. Unchanged; evidence carried forward from article-C6-B110-地学_1-003-5c135f6eb0."
+    }
+  ],
+  "images": []
+}

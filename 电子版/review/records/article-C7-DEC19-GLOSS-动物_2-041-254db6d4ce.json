@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C7-DEC19-GLOSS-动物_2-041-254db6d4ce",
+  "kind": "article_transcription",
+  "article_id": "动物_2:041",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "254db6d4ced64a751316b333ffd69a55ff7cd58b2967d62766e4d9c63979cb45",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:51:15+00:00",
+  "method": "Targeted C7 follow-up on the complete independent scan review article-C8-DEC17-动物_2-041-8474908c12. Compared original PDF 86 (printed 72), locating the exact standalone reading in p001 and checking the adjacent Chinese characters. The printed gloss remains in this evidence record. All other reviewed content, figures and folio extents are unchanged, so the prior complete comparison still supports the rest of the article.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 (PDF 86, printed 72)",
+      "before": "鹭鸶〔lùsī〕、",
+      "after": "鹭鸶、",
+      "why": "Move only the original standalone lùsī gloss for 鹭鸶 out of reader prose, with scan notation preserved here. The stock reader generates the same reading and adjacent Chinese text is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Full original PDF page 86 (printed 72), p001: printed wording contains 鹭鸶〔lùsī〕、. Only the bracketed pronunciation lùsī is omitted in display prose; retain the original annotation in this record."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Original PDF 87 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

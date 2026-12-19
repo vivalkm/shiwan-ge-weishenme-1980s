@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-DEC19-动物_2-011-e52a93ee8f",
+  "kind": "article_transcription",
+  "article_id": "动物_2:011",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "e52a93ee8f3b31133f55138b1c8db6375fded01b6419343c6b48d9d20b27c6c7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T19:51:47.514Z",
+  "method": "Targeted scan reread of the standalone pronunciation gloss only. Carried forward the complete unchanged transcription, source coverage, and artwork review from article-C8-DEC17-动物_2-011-8b51543df8. Verified the stock pinyin using the full modified paragraph. Original prose and punctuation, figures, and article boundaries are otherwise unchanged.",
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "颞〔niè〕",
+      "after": "颞",
+      "why": "The original prints this standalone pronunciation gloss; retain it here while the reader supplies the confirmed full-context reading shàng niè gǔ."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Original PDF 32 in the complete target article; corresponding text and artwork checked. Focused reread of p003 on printed page 18: 上颞〔niè〕骨. Unrotated PDF point crop [379, 724, 543, 761] shows the original bracketed fourth tone."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Original PDF 33 in the complete target article; corresponding text and artwork checked."
+    }
+  ],
+  "images": []
+}

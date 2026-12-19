@@ -1,6 +1,6 @@
 # OCR verification status
 
-**Last checked:** 2026-12-19 (Pacific). **Installed reader:** `139662f2`.
+**Last checked:** 2026-12-19 (Pacific). The installed reader’s exact source revision is in its build marker.
 
 The goal is a faithful digital edition of the 14 scanned books in the existing
 reader. OCR verification, modern context, and publication are separate decisions.
@@ -25,9 +25,9 @@ was held for the byline alone. No owner decision is pending for routine work.
 
 | Workstream | Next action |
 | --- | --- |
-| Source fidelity | Finish the current Animal I/II pronunciation batch, then check remaining high-value text and figure discrepancies against the scans. Record original glosses and exact page references in the evidence, and check the reader renders the same pronunciation. |
+| Source fidelity | Check remaining high-value text, figure, and pronunciation discrepancies against the scans. Record original glosses and exact page references in the evidence, and check the reader renders the same pronunciation. |
 | Unresolved entries | Use the review index and live findings. Revisit specific, solvable scan or article-boundary gaps; do not clear a separate hold from a title, category, or metadata alone. |
-| Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Distinguish printed references from editorial recommendations. Keep both separate from the original text. |
+| Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Distinguish printed references from editorial recommendations. Seven ambiguous editorial pointers stay inactive until their destinations are proven. Keep both separate from the original text. |
 | Reader redesign and release | Deferred. Keep using the existing local reader; do not publish. |
 
 ## Review rules
