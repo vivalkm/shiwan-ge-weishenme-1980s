@@ -34,6 +34,13 @@ Added a sourced note separating image magnification from resolution for
 物理_2:115. The cited 2021 study found lattice vibrations limited fine
 detail in its crystal images. Total: 54 modern notes.
 
+### Explain the published Everest elevation and its reference surface
+
+Earth I :009 now has a separate sourced note on the common gravity-based
+height reference and the snow-surface elevation jointly announced in 2020.
+The note does not imply that changing the reported number measures mountain
+growth. The original article remains unchanged.
+
 ### Add a sourced snow-crystal note and record the reading-link sample
 
 Weather I :079 now has a separate note distinguishing the molecular basis
