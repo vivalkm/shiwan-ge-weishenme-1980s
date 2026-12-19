@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-source-qa-动物_1-088-66b2182b53",
+  "kind": "article_transcription",
+  "article_id": "动物_1:088",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "66b2182b53c0e905c297046a250046badb28e0bbef661cd4193d6ba1011c40b1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-19T06:03:17.952Z",
+  "method": "Carry forward the complete transcription and scope checks from article-C6-B017-动物_1-088-d2a16b09be. Compared PDF pages 166–167 with both unchanged inline original figures and the separate historical gallery thumbnail. Removed only the clipped duplicate male-head gallery reference; both printed labels remain within the complete inline drawing. Original body, captions, figure pixels, stable ID, and source mapping unchanged.",
+  "pdf_pages": [
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "context.illus.动物_1.88",
+      "before": "assets/illus/动物_1/p152_0.jpg",
+      "after": "",
+      "why": "Clipped duplicate rendered in screen and print; complete original panel and both labels already appear inline in fig001."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Printed page 152: original two-panel mouthparts montage including 雌蚊 and 雄蚊, both present in unchanged fig001. Legacy gallery image is an incomplete crop of its male panel only."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed page 153: plant illustration matches unchanged fig002. No gallery or prose change for this page."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-146-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:146",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "a18007825f96866894a329b78b749a73d3e030727ab54ed11eb6aefed9167539",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:03:07.483762+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C6-B216-植物_1-146-1da8e4d5b4.",
+  "pdf_pages": [
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-lingzhi-fruiting-bodies",
+      "before": "assets/restored/植物_1/146-lingzhi-fruiting-bodies.png",
+      "after": "assets/restored/植物_1/146-lingzhi-fruiting-bodies-f4f5466e16dc.png",
+      "why": "Restore the complete lower fruiting bodies, stalks and smaller base specimens, excluding unrelated prose. Native PDF 231 crop in points: [57, 672, 263, 887]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Full PDF page 231, printed 216, including the part of article 146 and its figures. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Full PDF page 232, printed 217, including the part of article 146 and its figures."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-132-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:132",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b0acf2b9727c59d33979cbc4d5822baad21d7aede701f13bb4d5c673867690ea",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:00:56.804033+00:00",
+  "method": "Compared the live clipped developmental figure with the complete native original on PDF 309. Prose, title, caption transcription, extents and other evidence remain unchanged from article-C6-B226-植物_1-132-3db69db914.",
+  "pdf_pages": [
+    308,
+    309,
+    310
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-pollen-cell-development",
+      "before": "assets/restored/植物_1/132-pollen-cell-development.png",
+      "after": "assets/restored/植物_1/132-pollen-cell-development-b4041b096e88.png",
+      "why": "Restore the full lower label band beneath the two plant stages and the three vessel stages, and the complete far-right annotation. Preserve all original arrows and labels without adjoining prose. Native PDF 309 crop in points: [78, 107, 594, 404]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 308,
+      "view": "full_page",
+      "note": "Full PDF page 308, printed 293, including the part of article 132 and its figures."
+    },
+    {
+      "pdf_page": 309,
+      "view": "full_page",
+      "note": "Full PDF page 309, printed 294, including the part of article 132 and its figures. The complete original developmental schematic and its lower stage labels are now isolated from running text and folio."
+    },
+    {
+      "pdf_page": 310,
+      "view": "full_page",
+      "note": "Full PDF page 310, printed 295, including the part of article 132 and its figures."
+    }
+  ],
+  "images": []
+}

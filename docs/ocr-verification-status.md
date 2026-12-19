@@ -15,6 +15,37 @@ python -B 电子版/tools/update_verified_reader.py --revision HEAD
 The updater validates a temporary build before replacing the single managed
 reader. It does not change older offline copies or publish anything.
 
+### Keep the complete mosquito drawings, omit the clipped duplicate
+
+Removed only an obsolete clipped gallery reference for 动物_1:088. Both
+complete original inline figures and their captions remain in the reader.
+The legacy image file stays in the source archive; original body text,
+captions, and all other figure references are unchanged.
+
+### Complete willow-stump scene and fruiting-body drawings
+
+Restored the original ground foreground and willow stumps in Plant I :057
+(PDF 137 / printed 122), and the full lower stalks and small specimens in
+:146 (PDF 231 / printed 216). No original text or figure captions changed.
+
+### Seeing atoms with electron microscopy
+
+Added a sourced note separating image magnification from resolution for
+物理_2:115. The cited 2021 study found lattice vibrations limited fine
+detail in its crystal images. Total: 54 modern notes.
+
+### Three exact layouts for quick multiplication
+
+Restored the original vertical columns and printed cancellation marks in all
+three worked examples in 数学_1:122 (PDF 98–100 / printed 84–86). The existing
+searchable equations remain unchanged and precede their matching scans.
+
+### Complete pollen-development stages
+
+Restored the lower original stage labels and complete arrows in Plant I :132
+(PDF 309 / printed 294), including the plantlet, rooting, and sprouting stages.
+The prose, heading, and recorded scan scope remain unchanged.
+
 ### Complete seasonal weather fronts
 
 Restored the original winter baseline and orientation and season labels, and

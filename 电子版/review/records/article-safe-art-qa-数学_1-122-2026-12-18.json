@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-数学_1-122-2026-12-18",
+  "kind": "article_transcription",
+  "article_id": "数学_1:122",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "c944fd1be821baa02228af38130a02215e5673e6599f72e98bbfdf9ea08b597f",
+  "result": "verified",
+  "reviewer": "Independent native source scan fidelity recheck",
+  "reviewed_at": "2026-12-19T06:03:48.281047+00:00",
+  "method": "Checked the five native scan pages and the exact article boundaries. Added tight source views for the three vertical examples to show printed place-value alignment and cancellation marks while leaving all previous blocks including equations unchanged. At the upper-right of the first two crops, unrelated adjacent illustration fragments are excluded using stepped crop bounds; retained arithmetic pixels are unchanged. Prior full source review remains in its historical record.",
+  "pdf_pages": [
+    97,
+    98,
+    99,
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-original-vertical-108-103",
+      "before": "",
+      "after": "assets/restored/数学_1/122-original-vertical-108-103-d605528bed9f.png",
+      "why": "Preserve the original vertical place-value alignment and diagonal cancellation mark; retain its exact searchable equation block."
+    },
+    {
+      "target": "fig-original-vertical-1006-995",
+      "before": "",
+      "after": "assets/restored/数学_1/122-original-vertical-1006-995-d2875102db9a.png",
+      "why": "Preserve the original vertical place-value alignment and diagonal cancellation mark; retain its exact searchable equation block."
+    },
+    {
+      "target": "fig-original-vertical-998-987",
+      "before": "",
+      "after": "assets/restored/数学_1/122-original-vertical-998-987-8168cf1e26a4.png",
+      "why": "Preserve the original vertical place-value alignment and diagonal cancellation mark; retain its exact searchable equation block."
+    }
+  ],
+  "unresolved": [],
+  "images": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed 83: open title, case-one description and the first example question at the bottom of the page."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Printed 84: case-one vertical computation, including all four lines, original diagonal stroke, arithmetic note and final result. The separate opening question remains on printed 83."
+    },
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "Printed 85: case-two vertical computation including its question, complete two-line note and final result; the separate area illustration is not part of this crop."
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "Printed 86: case-three vertical computation including its question, diagonal cancellation of the intermediate first digit, correction and full final result."
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "Printed 87: final comparison, distinct closing byline and following article boundary. The ordinary long multiplication comparison is not one of the three restored crops."
+    }
+  ]
+}

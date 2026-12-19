@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-safe-art-qa-植物_1-057-2026-12-19",
+  "kind": "article_transcription",
+  "article_id": "植物_1:057",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "1b7375d43eb0206fcd4f0ac747d235fa0437df272f57d0fcf6079255bc1190d0",
+  "result": "verified",
+  "reviewer": "Independent native illustration comparison",
+  "reviewed_at": "2026-12-19T06:03:07.241985+00:00",
+  "method": "Compared the clipped figure with the complete native original. Restored full artwork without adjacent prose or folio; article prose, captions, boundaries and other evidence remain unchanged from article-C6-B207-植物_1-057-35c4643caf.",
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-luminous-willow-stumps",
+      "before": "assets/restored/植物_1/057-luminous-willow-stumps.png",
+      "after": "assets/restored/植物_1/057-luminous-willow-stumps-66852ce9c45e.png",
+      "why": "Restore the foreground stumps, their bases, lower tree trunk and original ground lines, excluding unrelated prose. Native PDF 137 crop in points: [86, 700, 316, 879]."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Full PDF page 137, printed 122, including the part of article 057 and its figures. Native figure restoration excludes surrounding prose and folio without changing text or caption transcription."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Full PDF page 138, printed 123, including the part of article 057 and its figures."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Full PDF page 139, printed 124, including the part of article 057 and its figures."
+    }
+  ],
+  "images": []
+}
