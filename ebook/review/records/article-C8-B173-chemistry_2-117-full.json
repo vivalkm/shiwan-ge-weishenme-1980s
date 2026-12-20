@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B173-化学_2-117-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:117",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "883311592b4d0ffc3b582428a8f4fbd6cf50d1d10155d27a8da374d3d9ff06d0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:46:55.541865+00:00",
+  "method": "Visually compared complete historical article on PDF 238–241 / printed 225–228: full native title, body, all three art groups, numerical typography, paragraph and neighboring heading boundaries, and original signed author. Scan verification does not endorse the printed historical chemistry or advice.",
+  "pdf_pages": [
+    238,
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "水或肥皂水就可减轻痛痒？",
+      "after": "被蚊子、蚂蚁或蜜蜂叮螫后，为什么涂点氨水或肥皂水就可减轻痛痒？",
+      "why": "Original complete heading on PDF 238 spans two lines; OCR lost the first line and part of the second."
+    },
+    {
+      "target": "fig-insect-washing",
+      "before": "omitted historical artwork",
+      "after": "assets/restored/化学_2/117-insect-washing.png",
+      "why": "Original scanned drawing returned to the nearby paragraph, without new caption or altered drawn labels."
+    },
+    {
+      "target": "fig-formic-neutralization",
+      "before": "omitted historical artwork",
+      "after": "assets/restored/化学_2/117-formic-neutralization.png",
+      "why": "Original scanned drawing returned to the nearby paragraph, without new caption or altered drawn labels."
+    },
+    {
+      "target": "p004",
+      "before": "蒸馏的结果得到",
+      "after": "蒸馏的结果，得到",
+      "why": "Native punctuation or an independently indented original paragraph."
+    },
+    {
+      "target": "p012",
+      "before": "既不是酸也不是碱",
+      "after": "既不是酸，也不是碱",
+      "why": "Native punctuation or an independently indented original paragraph."
+    },
+    {
+      "target": "p015",
+      "before": "原料之一。工业上",
+      "after": "原料之一。 工业上",
+      "why": "Native punctuation or an independently indented original paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "Printed 225: original two-line title, p001 and opening of p002."
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Printed 226: p002 continuation and existing original mosquito drawing, p003–opening of p008."
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "Printed 227: p008 continuation and p009–opening of p014, original wash and metaphor drawings with integral labels; no standalone captions."
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Printed 228: p014 continuation and p015–p017, independently indented industrial paragraph p015b and signed 王缉民, distinct next title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b173-insect-bites-byline.png",
+      "sha256": "95d187f6601a189839049945b71a40b9df67a76c7e89553f78ca1c7f93621612",
+      "pdf_pages": [
+        241
+      ]
+    }
+  ]
+}

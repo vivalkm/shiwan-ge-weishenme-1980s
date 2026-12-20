@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B170-化学_2-108-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:108",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "9d325b17cf445ca546485c0a2256abd6df6894108d722a81d65845bc127f223a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:48:29.488Z",
+  "method": "Compared the full article against original PDF 218–221 / printed 205–208, including title, all paragraph transitions and original lettering, existing complete bottle and yeast-film illustrations, 王缉民 credit, and following heading. Historical ways of preparing or keeping condiments describe conventional food and spoilage practice; retain the original reading apart from current food handling guidance.",
+  "pdf_pages": [
+    218,
+    219,
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005 / p007",
+      "before": "Question lost 的 and fermentation terminology was damaged by OCR.",
+      "after": "Original 的, 霉菌, 曲, and the printed pressing term reinstated.",
+      "why": "All are visible in native PDF 219."
+    },
+    {
+      "target": "p012",
+      "before": "The printed 的 in 中的温度 was missing.",
+      "after": "Original particle restored without modernizing the historical claim.",
+      "why": "Native PDF 220 shows the descriptor."
+    },
+    {
+      "target": "p022 / p023",
+      "before": "Damaged end of the quoted 白浮 and collapsed final paragraph boundary.",
+      "after": "Restored original closing quote, sentence stop and separate final paragraph at p023.",
+      "why": "PDF 221 uses a clear paragraph indent and preserves the closing author credit after the final paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Printed 205: prior credit followed by title and p001–p003 opening, native bottle illustration with 酱油 caption."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Printed 206: p003 continuation and p004–p008, full yeast and film schematic, and original terms for traditional fermentation."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed 207: p009–p017, historical preservation context and subsequent vinegar introduction."
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Printed 208: p018–p023, exact final paragraph boundary, 王缉民 credit and next heading 豆浆加了酱油，为什么会凝成白花花？."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b170-soy-question-particle.png",
+      "sha256": "450142a0d729434f005143a99f4571009a63f1773668cb25490ab8e1dfcfa7df",
+      "pdf_pages": [
+        219
+      ]
+    }
+  ]
+}

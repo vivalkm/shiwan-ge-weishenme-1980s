@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B172-化学_2-115-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:115",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "794fd8e8f7d33eb907b29137b77f1f1626399b4e6aec47acbdf0f0e2edfa1625",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:46:31.934Z",
+  "method": "Compared native title, thirteen paragraphs, printed 桃脯〔fǔ〕 gloss, one original illustration with its embedded labels, 王缉民 credit, and adjacent headings on PDF 234–236 / printed 221–223. Historical osmosis and preservation explanations and the agricultural analogy are original context, not contemporary sanitation or food-preservation guidelines.",
+  "pdf_pages": [
+    234,
+    235,
+    236
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "浓厚糖浆",
+      "after": "浓厚的糖浆",
+      "why": "Native 的 is clear on PDF 234."
+    },
+    {
+      "target": "p004",
+      "before": "装入糖水密封；囊外水进入",
+      "after": "装入糖水，密封；囊外的水进入",
+      "why": "Both the comma and original particle are visible on PDF 235."
+    },
+    {
+      "target": "p001 scan gloss",
+      "before": "Running reader prose has no original pronunciation bracket.",
+      "after": "Retained the native printed 桃脯〔fǔ〕 in scan evidence without duplicating the pronunciation in running prose.",
+      "why": "Original gate uses a unified pinyin layer; native gloss is visible in PDF 234, printed 221."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed 221: preceding credit then native title and p001–p003 opening; Rect(58,205,667,945). Original 桃脯〔fǔ〕 at Rect(70,671,340,724), observed at 2×."
+    },
+    {
+      "pdf_page": 235,
+      "view": "full_page",
+      "note": "Printed 222, Rect(57,108,672,929): p003 continues, p004–p007, native illustration beside p007 with 糖液 and 蜜饯 labels, matching the existing inline asset."
+    },
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Printed 223, Rect(52,91,670,852): p008–p013, exact 王缉民 credit (confirmed at Rect(508,536,651,594), 3×), and separate next heading 《为什么罐头食品可以长久贮放？》."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B171-化学_2-112-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:112",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "cd4a2e875b52b13bd44485b7265b483d3d871b61d7cfce07fa74586350dc94c9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:46:51.501Z",
+  "method": "Native full-page layout and high-resolution crops confirmed the complete text, pagination, two original drawings, their internal labels, the heading and credit. Confirmed the next independent article heading on PDF 231. The existing figure PNG bytes match their declared SHA-256 and the full original art (no standalone captions, tables or formulas). The source is historical food fermentation, not a modern home-food procedure or a supplement-equivalence claim.",
+  "pdf_pages": [
+    229,
+    230
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "OCR lost commas and used two false sentence stops",
+      "after": "Restored scan punctuation",
+      "why": "Native PDF 229–230 shows the original pauses and sentence boundaries."
+    },
+    {
+      "target": "p005",
+      "before": "桃红色色素； omitted punctuation and a grammatical particle",
+      "after": "桃红色的色素； restored printed punctuation and particle",
+      "why": "Native PDF 230 confirms the exact pigment wording and printed punctuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "Printed p216: checked title, p001–003 and start of p004. Verified the existing uncaptained diner drawing and the complete printed food illustration, including its two internal labels. Both art positions remain near the associated paragraphs."
+    },
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "Printed p217: compared p004 continuation, p005–p006, and 胡学智 credit. Article ends before the distinct heading on PDF 231."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b171-red-curd-heading.png",
+      "sha256": "8f734e1204b35344b84ba716c50e349473b61827ed04c8556821cbec1fe965a7",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b171-red-curd-byline.png",
+      "sha256": "11d52efaf2328f65b74c94d504b15a2997cd26e9ab15484ae56403ff64639e27",
+      "pdf_pages": [
+        230
+      ]
+    }
+  ]
+}

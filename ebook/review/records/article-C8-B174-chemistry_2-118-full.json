@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B174-化学_2-118-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:118",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "bc0e778abf5fa15d740b23ba104575fe4b8fa4b0b0e3b254a4e2d9708c6bdd38",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:47:45.807Z",
+  "method": "原 PDF 两页全文逐段核对字词、原印注音、署名、篇界及原位插图。",
+  "pdf_pages": [
+    241,
+    242
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003/p005",
+      "before": "皂角苷脾气；引起红血球分解",
+      "after": "皂角苷的脾气；引起红血球的分解",
+      "why": "印刷第229页两处原文有「的」。"
+    },
+    {
+      "target": "p007",
+      "before": "「蹲鸱」原印注音未记录",
+      "after": "原印鸱 chī 记录在扫描证据，正文不添加重复拼音",
+      "why": "PDF242 扫描直接核实。"
+    },
+    {
+      "target": "fig-historic-fire-remedy",
+      "before": "缺第二幅原书插图",
+      "after": "补原图于原有对应段落，非现代建议",
+      "why": "PDF242 有两幅原图，既有清洗图保留。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "印刷页228，核对前篇署名后的篇名、篇首和跨页位置。"
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "印刷页229；核对剩余正文、原印鸱 chī、（叶永烈）；第二幅图坐标 [139,689,286,895]，SHA-256 3ce06062cff5690d42ed83976ce04f939447fe40ce6ad365f538c28800a6b4d7。"
+    }
+  ],
+  "images": []
+}
