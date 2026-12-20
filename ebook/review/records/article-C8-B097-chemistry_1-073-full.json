@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B097-化学_1-073-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:073",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "f86b4fc5c5ae86698c008df5b1154823e7971e9a35f35648717863550bab0bf0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:03:03.312Z",
+  "method": "Compared complete original on PDF 161–163 (printed 147–149), including the printed heading and credit 刘有常, archaeological drawing and label, separate following heading 铅为什么总是灰溜溜的？, and wording for the two distinct finds. General archaeological and corrosion discussion, not weapon manufacturing or use.",
+  "pdf_pages": [
+    161,
+    162,
+    163
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003–p005",
+      "before": "OCR loses 的 and misreads chemical terminology.",
+      "after": "Restored scan wording including 宝剑的成分, 硫化物, 铬盐氧化法, 剑的表面 and 很好的外衣.",
+      "why": "All characters and preserved authorship checked directly in original scan."
+    },
+    {
+      "target": "fig-archaeological-sword-surface",
+      "before": "Original artifact drawing missing.",
+      "after": "Restored source illustration showing the archaeological sword with printed 表面硫化 label.",
+      "why": "Full art-only PDF 161 Rect(186,704,583,904), grayscale 3×. The depicted label relates to the Goujian example, distinct from the Qin chrome claim."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Checked printed title, opening archaeological evidence, and original figure."
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "Checked all historical materials-science paragraphs and the transition to the Qin swords discussion."
+    },
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Closing prose, original 刘有常 credit and next title verified."
+    }
+  ],
+  "images": []
+}

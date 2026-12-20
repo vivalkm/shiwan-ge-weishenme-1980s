@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B096-化学_1-069-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:069",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "2bb88065c3f2a703ffc96491491938e0f55d1f01cfcae2b4a4e01cd7b330d7cd",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:02:35.882Z",
+  "method": "Compared title and introductory p001–p002 to PDF 154 / printed 140, grayscale 1.55x Rect(75,151,647,378). Restored the original uncaptioned external camera and flash-lamp drawing alongside p004 (PDF 154 grayscale 2x Rect(52,696,236,897)); the figure shows the equipment exterior only. Reviewed actual original flash-material passages for editorial classification without copying those passages into evidence or editing them.",
+  "pdf_pages": [
+    154
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002 punctuation",
+      "before": "金属一—镁或铝",
+      "after": "金属——镁或铝",
+      "why": "The original prints a double dash, not the character 一."
+    },
+    {
+      "target": "fig-camera-and-flash after p004",
+      "before": "Original camera-and-flash illustration missing.",
+      "after": "assets/restored/chemistry_1/069-camera-and-flash.png",
+      "why": "The external camera and lamp appear beside p004, without standalone caption or hardware section labels."
+    }
+  ],
+  "unresolved": [
+    "PDF 154–155 p005–p007 still contain specific flash-powder manufacture, combustible-material preparation and design details. The unchanged historical source remains withheld and no whole-article verification is claimed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b096-camera-flash-opening.png",
+      "sha256": "2cb64c06610331484d83517551bdb9c01accb05c4f4c049548bfff95583b28ee",
+      "pdf_pages": [
+        154
+      ]
+    }
+  ]
+}

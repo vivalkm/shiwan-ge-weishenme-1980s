@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B096",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:069"
+  ],
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:069": "be5105b56a37a3ceac834c510aad5bb34fccf280e73ac807524a01bc7e6e2a9e"
+  },
+  "created_at": "2026-12-20T23:02:35.882Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:069"
+  ],
+  "findings": [],
+  "unresolved": [
+    "PDF 154–155 p005–p007 still contain specific flash-powder manufacture, combustible-material preparation and design details. The unchanged historical source remains withheld and no whole-article verification is claimed."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/069.json",
+    "review/records/article-C8-B096-chemistry_1-069-partial.json",
+    "review/batches/C8-B096.json",
+    "review/evidence/pilot/c8-b096-camera-flash-opening.png",
+    "assets/restored/chemistry_1/069-camera-and-flash.png"
+  ],
+  "reviewed_pdf_pages": [
+    154
+  ],
+  "record_ids": [
+    "article-C8-B096-化学_1-069-partial"
+  ],
+  "observations": [
+    "Compared title and introductory p001–p002 to PDF 154 / printed 140, grayscale 1.55x Rect(75,151,647,378). Restored the original uncaptioned external camera and flash-lamp drawing alongside p004 (PDF 154 grayscale 2x Rect(52,696,236,897)); the figure shows the equipment exterior only. Reviewed actual original flash-material passages for editorial classification without copying those passages into evidence or editing them."
+  ],
+  "next_action": "Keep original flash-material manufacturing text unadmitted and continue safe separate review on the next selected article."
+}

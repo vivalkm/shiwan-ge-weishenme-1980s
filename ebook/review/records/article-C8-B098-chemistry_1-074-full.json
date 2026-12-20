@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B098-化学_1-074-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:074",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ceace08ea1cf14ce54c4f08a90bd2444b5c079685fcadd17b2d87866fd612c30",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:01:37.202354+00:00",
+  "method": "Compared the native PDF 163–164 / printed 149–150 from the independent title through signed ending, checking historic material descriptions, typographic examples and numeric text, complete original diagrams, and paragraph boundaries. Added only scan content; contemporary lead safety belongs in editorial notes.",
+  "pdf_pages": [
+    163,
+    164
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-lead-element",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/074-lead-element.png",
+      "why": "Restored native figure on PDF 163 in its original text context. No freestanding caption."
+    },
+    {
+      "target": "fig-type-metal-alloy",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/074-type-metal-alloy.png",
+      "why": "Restored native figure on PDF 164 in its original text context. No freestanding caption."
+    },
+    {
+      "target": "fig-type-metal-cartoon",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/074-type-metal-cartoon.png",
+      "why": "Restored native figure on PDF 164 in its original text context. No freestanding caption."
+    },
+    {
+      "target": "p002",
+      "before": "因为钻很易",
+      "after": "因为铅很易",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p002",
+      "before": "一层致密薄膜",
+      "after": "一层致密的薄膜",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p002",
+      "before": "化学性貭",
+      "after": "化学性质",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p002",
+      "before": "不易被腐铅的熔点",
+      "after": "不易被腐蚀。\n铅的熔点",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "焊鐵",
+      "after": "焊鑞",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "焊锻",
+      "after": "焊鑞",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "不够公平。实际上",
+      "after": "不够公平，实际上",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "更重要是",
+      "after": "更重要的是",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "成了个“」”",
+      "after": "成了个“亅”",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "“小”字两点",
+      "after": "“小”字的两点",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "百分之三十锡",
+      "after": "百分之三十的锡",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "其余全是",
+      "after": "其余全是铅。",
+      "why": "Restored original printed glyphs, punctuation, omissions, or separate paragraph indent from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed 149: centered heading below previous signature, p001–p003 including separate melting-point paragraph, and the uncaptioned lead element drawing."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Printed 150: p004–p007, two original typography cartoons, complete closing word 铅。 and signature 叶永烈."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b098-lead-byline.png",
+      "sha256": "2904eb0a09fb13618864a9f2bd8d15582d6d0327154911febc29279c933adf29",
+      "pdf_pages": [
+        164
+      ]
+    }
+  ]
+}
