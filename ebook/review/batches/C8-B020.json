@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B020",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:049"
+  ],
+  "pdf_pages": [
+    116
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:049": "67e2d65b222069fce4df6d18e3ab61f60b926125c84be4c7b36386133ef6fbb3"
+  },
+  "created_at": "2026-12-20T18:30:41.400Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:049"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B020-chemistry_2-049-partial.json",
+    "review/batches/C8-B020.json",
+    "review/evidence/pilot/c8-b020-pencil-illustration.png"
+  ],
+  "reviewed_pdf_pages": [
+    116
+  ],
+  "record_ids": [
+    "article-C8-B020-化学_2-049-partial"
+  ],
+  "observations": [
+    "Compared only the lower pencil cartoon and neighboring typesetting on PDF 116 / printed 103, grayscale 1.4x Rect(110,718,590,928). No other figure or body review."
+  ],
+  "next_action": "Chemistry II 082, PDF 174 / printed 161: compare the original sugar and xylitol labels to the contaminated context caption."
+}
