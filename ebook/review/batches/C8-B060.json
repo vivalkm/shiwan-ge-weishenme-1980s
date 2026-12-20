@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B060",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:098"
+  ],
+  "pdf_pages": [
+    240
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:098": "3f0e2ff6749e37bb0a34e8ecee62e41c0eee4bbce1b66422f0a67c587e16767f"
+  },
+  "created_at": "2026-12-20T22:16:47.718Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:098"
+  ],
+  "findings": [
+    "F023"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F023.json",
+    "review/records/article-C8-B060-plants_1-098-partial.json",
+    "review/batches/C8-B060.json",
+    "assets/restored/plants_1/098-complete-licorice.png"
+  ],
+  "reviewed_pdf_pages": [
+    240
+  ],
+  "record_ids": [
+    "article-C8-B060-植物_1-098-partial"
+  ],
+  "observations": [
+    "Compared the complete uncaptained botanical drawing, PDF 240 / printed 225. Gray 3x Rect(390,74,632,425). The first gallery image, text and article status are unchanged."
+  ],
+  "next_action": "Continue reviewing plainly evidenced figures within the current 277-entry cohort, and always register restored scan PNGs in the draft record's images."
+}
