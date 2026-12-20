@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B059-物理_1-107-partial",
+  "kind": "article_transcription",
+  "article_id": "物理_1:107",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "c7340ac45d5b0a0bf9249579aa590cd012c2fe5116d29d0bd297e6ef5663c34c",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:15:52.764Z",
+  "method": "Compared the omitted, uncaptained original drawing on PDF 216 / printed 202, grayscale 2.2x Rect(68,158,342,397). No exact paragraph anchor claimed; no body change.",
+  "pdf_pages": [
+    216
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "printed 202 gallery",
+      "before": "No registered drawing",
+      "after": "assets/restored/physics_1/107-balloon-storm-cloud.png",
+      "why": "Original page contains a separate balloon-and-cloud illustration without a caption."
+    }
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "assets/restored/physics_1/107-balloon-storm-cloud.png",
+      "sha256": "1b8951aaa3bf98bcea36b320b6b16fb9602f23ad9e992b52492c64a61bd36cd6",
+      "pdf_pages": [
+        216
+      ]
+    }
+  ]
+}
