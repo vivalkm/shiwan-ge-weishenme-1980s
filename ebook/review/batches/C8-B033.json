@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B033",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:030"
+  ],
+  "pdf_pages": [
+    73
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:030": "524da0e7ef7867cd8038840b34d09fb6c013de4f88f17f455665ed9862a4ec9c"
+  },
+  "created_at": "2026-12-20T18:58:44.915Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:030"
+  ],
+  "findings": [
+    "F034"
+  ],
+  "unresolved": [
+    "F034 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/030.json",
+    "review/findings/F034.json",
+    "review/records/article-C8-B033-plants_2-030-partial.json",
+    "review/batches/C8-B033.json",
+    "review/evidence/pilot/c8-b033-cotton-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    73
+  ],
+  "record_ids": [
+    "article-C8-B033-植物_2-030-partial"
+  ],
+  "observations": [
+    "Visual scan comparison of the indicated title only, PDF 73 / printed 58. Grayscale 3x crop Rect(174,372,535,425). No other passages or release status changed."
+  ],
+  "next_action": "Plants II 054, PDF 117 / printed 102: confirm 发霉 in the heading only."
+}
