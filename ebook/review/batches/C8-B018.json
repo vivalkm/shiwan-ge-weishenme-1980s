@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B018",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:042"
+  ],
+  "pdf_pages": [
+    96
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:042": "7f0032614818a8d75a4d8ecc65217fa73048d8986c43bb5a41b660aa3243d18b"
+  },
+  "created_at": "2026-12-20T18:29:32.576Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:042"
+  ],
+  "findings": [
+    "F035"
+  ],
+  "unresolved": [
+    "F035 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F035.json",
+    "review/records/article-C8-B018-plants_2-042-partial.json",
+    "review/batches/C8-B018.json",
+    "review/evidence/pilot/c8-b018-sweet-potato-ridges.png"
+  ],
+  "reviewed_pdf_pages": [
+    96
+  ],
+  "record_ids": [
+    "article-C8-B018-植物_2-042-partial"
+  ],
+  "observations": [
+    "Compared the field-ridge illustration on PDF 96 / printed 81, 2x grayscale crop Rect(344,174,650,411). No standalone caption; the lower line continues running prose. No other illustration or body passage was audited."
+  ],
+  "next_action": "Meteorology I 137, PDF 279 / printed 264, p001: compare the missing list punctuation between 灌溉 and 发电; keep F065 open."
+}
