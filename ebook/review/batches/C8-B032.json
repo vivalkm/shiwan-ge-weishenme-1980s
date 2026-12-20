@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B032",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:069"
+  ],
+  "pdf_pages": [
+    151
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:069": "31e0bb50e912cc4095deb57f3074b79b33cee8fdf6c049a2d311b3864ceb34cf"
+  },
+  "created_at": "2026-12-20T18:58:36.144Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:069"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B032-chemistry_2-069-partial.json",
+    "review/batches/C8-B032.json",
+    "review/evidence/pilot/c8-b032-linalool-label.png"
+  ],
+  "reviewed_pdf_pages": [
+    151
+  ],
+  "record_ids": [
+    "article-C8-B032-化学_2-069-partial"
+  ],
+  "observations": [
+    "Visual scan comparison of the indicated caption only, PDF 151 / printed 138. Grayscale 1.4x crop Rect(227,700,508,861). No other passages or release status changed."
+  ],
+  "next_action": "Plants II 030, PDF 73 / printed 58: confirm 脱绒 in the heading only."
+}
