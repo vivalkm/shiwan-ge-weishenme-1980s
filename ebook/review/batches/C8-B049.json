@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B049",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:075"
+  ],
+  "pdf_pages": [
+    166
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:075": "bae889b497da603929aecd16677eede9faa2038c756d9baeca84d1e8ad803f36"
+  },
+  "created_at": "2026-12-20T22:03:59.866Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:075"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B049-chemistry_1-075-partial.json",
+    "review/batches/C8-B049.json",
+    "assets/restored/chemistry_1/075-zinc-sheet-and-bucket.png"
+  ],
+  "reviewed_pdf_pages": [
+    166
+  ],
+  "record_ids": [
+    "article-C8-B049-化学_1-075-partial"
+  ],
+  "observations": [
+    "Visually verified the uncaptioned bucket and sheet on PDF 166 / printed 152, grayscale 3x Rect(90,134,231,240), SHA-256 7b589becdff9c4817cee758611c2e8ea00c99386e92fab6f54882738bed67ab5. Paragraph placement not established. The original same-page plant drawing and caption were not changed."
+  ],
+  "next_action": "Chemistry II 101, PDF 208 / printed 195: additionally verify whether the two tomato gallery entries duplicate the preceding verified article before removing them."
+}
