@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B130",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:012"
+  ],
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:012": "56fbcf342ec7a0b7b261c679360e5a10a25ca08c110df2a599ae2fdcb8d74ded"
+  },
+  "created_at": "2026-12-20T23:26:25.037Z",
+  "completed": [
+    "化学_2:012"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "化学_2:012": "article-C8-B130-化学_2-012-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/012.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B130-chemistry_2-012-full.json",
+    "review/batches/C8-B130.json"
+  ],
+  "reviewed_pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "record_ids": [
+    "article-C8-B130-化学_2-012-full"
+  ],
+  "observations": [
+    "Printed p24: confirmed prior article boundary and the independent printed heading; matched the opening, its original paragraph division and uncaptained travel-canteen cartoon.",
+    "Printed p25: compared the industrial history overview, distinct ordinary uses paragraph and p003 start, including printed numbers and exact wording. Matched complete uncaptained film-uses drawing already preserved in C8-B053.",
+    "Printed p26: compared p003 continuation and p004–p005, closing original credit 余益年 and following distinct heading.",
+    "Historical high-pressure industrial numbers in p002 are not practical instructions. Put the sourced contextual caution before that paragraph."
+  ],
+  "next_action": "Continue the next Chemistry II scan comparison; do not drop contextual warning when admitting this original."
+}

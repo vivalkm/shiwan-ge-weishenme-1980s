@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B136-化学_2-024-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:024",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "8a671eaa66920e99fa75946ca42ed3f3bce1f00ccaa57dee6b60179e5d2806e1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:26:15.867Z",
+  "method": "逐页目对原书扫描，确认篇界、篇名、署名、五段原文、标点、页间续接和插图；不把图内标注另当图注。",
+  "pdf_pages": [
+    64,
+    65
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001–p005",
+      "before": "段落未绑定原书 PDF 页",
+      "after": "p001–p002：64；p003：64–65；p004–p005：65",
+      "why": "原书两页逐段核对，正文未改写。"
+    },
+    {
+      "target": "fig-kerosene-rubber-swelling",
+      "before": "篇末旧图带拼接图内标注为图注",
+      "after": "第 65 页原图恢复于解释橡胶溶胀的 p003 之后，图内标注保留，不另造图注。",
+      "why": "图位于 p003 跨页续接处，保持原句完整的同时移回对应正文。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 64,
+      "view": "full_page",
+      "note": "印刷第 51 页。上一篇终止后出现题头，在本页以 p003 的跨页句子结束。确认 p001–p002 和 p003 的起始。"
+    },
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "印刷第 52 页。图区坐标 [137, 130, 559, 365]，SHA-256 a273070c053ae5410b5eaafe55c69a981f40871eb7be95e5567063d02e9d7ac9；其下接 p003，末尾完成 p004–p005 并印有（叶永烈）。"
+    }
+  ],
+  "images": []
+}

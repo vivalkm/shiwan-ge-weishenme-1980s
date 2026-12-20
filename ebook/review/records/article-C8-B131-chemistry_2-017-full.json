@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B131-化学_2-017-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:017",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "3c3045797578ae839183d8aa6ca9b9c2e8f491dc66b9dd00db6c8423b55bedea",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:25:09.371Z",
+  "method": "Compared the complete article against the native PDF 48–51 / printed 35–38: opening and closing boundaries, title, author, every paragraph and printed technical notation, two original illustrations and the labels embedded within the second illustration. Ordinary material science, historical industrial applications, and an overheating warning, not a laboratory preparation or production protocol. Historical claims remain separate from current reader guidance.",
+  "pdf_pages": [
+    48,
+    49,
+    50,
+    51
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 / p003 / p004",
+      "before": "Missing introductory particles and punctuation.",
+      "after": "Restored 的 in the original low-temperature wording and 广泛的应用, plus comma after 极受欢迎.",
+      "why": "Direct native scan comparison on PDF 49–50."
+    },
+    {
+      "target": "p005 / p007",
+      "before": "OCR substituted 辗 for two mechanical roller terms and omitted particles/punctuation.",
+      "after": "Restored 辊延 and 辊子, plus original 的 and punctuation.",
+      "why": "The original printing is visible in the checked PDF 50–51."
+    },
+    {
+      "target": "original illustrations",
+      "before": "Both missing from the article and contextual gallery.",
+      "after": "Restored original material-shapes artwork after p001 and original four-panel comparison after p002, with printed graphic labels intact.",
+      "why": "First is alongside text on PDF 48. The second is at the bottom of PDF 49 after the opening line of the next paragraph; placing it before that cross-page paragraph keeps its original context without splitting prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed 35: previous article’s byline, this heading and p001, original material-shapes illustration."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Printed 36: p002, first line of p003, four-panel illustration with integral labels."
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "Printed 37: p003 continuation, p004–p006 and p007 beginning; verified original roller terms."
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Printed 38: p007 continuation, p008 and p009, original author 叶永烈 and next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b131-ptfe-low-temperature.png",
+      "sha256": "90a4528c11656bcf2e479defe3ca62be73627a1c908bc60a6cf95ba65c6787d4",
+      "pdf_pages": [
+        49
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b131-ptfe-roller-terms.png",
+      "sha256": "ee15544c1a1116fd196a62a91efc00b0916638bbfcbe84b19a43fc85e3df6b11",
+      "pdf_pages": [
+        50
+      ]
+    }
+  ]
+}

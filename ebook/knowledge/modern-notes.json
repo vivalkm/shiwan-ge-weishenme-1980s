@@ -4681,6 +4681,72 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_2:012",
+      "articleTitle": "为什么乙烯气体能制成坚韧的塑料用品？",
+      "contentSha256": "0415272d0cce6619b7001e184d88c871bedb58227fab3aa8e200e56bfcad08d1",
+      "note": {
+        "text": "原书介绍从乙烯制成聚乙烯的工业原理。乙烯是易燃气体；工业聚合需要专用设备和过程控制，不能把原书的例子当成实验步骤。",
+        "sources": [
+          {
+            "title": "美国 OSHA：乙烯的化学危害",
+            "url": "https://www.osha.gov/chemicaldata/554"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家尝试制取、加压或加热乙烯。",
+          "affectedBlocks": [
+            "p002"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:017",
+      "articleTitle": "为什么聚四氟乙烯塑料被称为“塑料王”？",
+      "contentSha256": "3c3045797578ae839183d8aa6ca9b9c2e8f491dc66b9dd00db6c8423b55bedea",
+      "note": {
+        "text": "聚四氟乙烯（PTFE）耐热且不粘，但不是在任何温度下都安全。按说明正常使用的不粘锅，与空锅长时间高温加热不同；严重过热时，涂层会分解释放有害气体。 医疗用途和灭菌另有验证要求，不能用家用涂层锅具的性质来推断。",
+        "sources": [
+          {
+            "title": "德国联邦风险评估研究所：PTFE 不粘锅具",
+            "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/selected-questions-and-answers-on-cookware-ovenware-and-frying-pans-with-a-non-stick-coating-made-of-ptfe/"
+          }
+        ],
+        "safety": {
+          "warning": "不要长时间空烧不粘锅；加热和清洁遵循厂商说明。",
+          "affectedBlocks": [
+            "p006",
+            "p008"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:024",
+      "articleTitle": "橡皮放在煤油里，为什么会变软？",
+      "contentSha256": "8a671eaa66920e99fa75946ca42ed3f3bce1f00ccaa57dee6b60179e5d2806e1",
+      "note": {
+        "text": "某些有机溶剂会进入橡胶，使它膨胀、变软；不同橡胶和溶剂的表现并不一样。煤油是可燃液体，原书举例的苯也对健康有害，不宜作家庭试验。",
+        "sources": [
+          {
+            "title": "美国 NIOSH：煤油的化学危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0366.html"
+          },
+          {
+            "title": "美国 NIOSH：苯的化学危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0049.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家用煤油或苯浸泡橡胶；避免吸入蒸气，并远离火源。",
+          "affectedBlocks": [
+            "p001",
+            "p002"
+          ]
+        }
+      }
     }
   ]
 }

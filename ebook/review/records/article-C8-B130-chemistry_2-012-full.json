@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B130-化学_2-012-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:012",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "0415272d0cce6619b7001e184d88c871bedb58227fab3aa8e200e56bfcad08d1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:26:25.037Z",
+  "method": "Compared three actual scan pages in full-page layout and readable native crops. Confirmed heading, byline, all body paragraphs, punctuation, both original drawings and boundaries. No separate printed tables or formulas. Reused the original legacy canteen image and the complete C8-B053 film-uses native crop; moved both beside their matching paragraphs and removed trailing duplicate references.",
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "摸上去是软的但",
+      "after": "摸上去是软的，但",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p001",
+      "before": "乙烯气是从石油气里分解出在碳氢化合物里",
+      "after": "乙烯气是从石油气里分解出来的。在碳氢化合物里",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p001",
+      "before": "烯烃是一个大族其中",
+      "after": "烯烃是一个大族，其中",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p001",
+      "before": "一个碳烷烃，而乙烷是两个碳烷烃。依此类推乙烯",
+      "after": "一个碳的烷烃，而乙烷是两个碳的烷烃。依此类推，乙烯",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p001",
+      "before": "一个两个碳乙基",
+      "after": "一个两个碳的乙基",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p002",
+      "before": "把聚乙烯拉成丝织成渔网，又轻又牢",
+      "after": "把聚乙烯拉成丝，织成渔网，又轻又牢",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p005",
+      "before": "作斗争逐步",
+      "after": "作斗争，逐步",
+      "why": "Original scan confirms this wording or punctuation."
+    },
+    {
+      "target": "p001/p001b and p002/p002b",
+      "before": "original paragraphs merged",
+      "after": "restore two original paragraph breaks",
+      "why": "The native scan shows independent indented paragraphs. Keep historical industrial p002 separate from the uses paragraph."
+    },
+    {
+      "target": "two original illustrations",
+      "before": "trailing gallery references",
+      "after": "inline at opening canteen and film-uses contexts",
+      "why": "Matching artworks are uncaptained on the original pages; reuse exact existing assets."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed p24: confirmed prior article boundary and the independent printed heading; matched the opening, its original paragraph division and uncaptained travel-canteen cartoon."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed p25: compared the industrial history overview, distinct ordinary uses paragraph and p003 start, including printed numbers and exact wording. Matched complete uncaptained film-uses drawing already preserved in C8-B053."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed p26: compared p003 continuation and p004–p005, closing original credit 余益年 and following distinct heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B088-化学_2-012-p0037-37-heading.png",
+      "sha256": "3b1dfc2c114adfe341104be12cef82986aa3bef67562efbb6803f5679efd7017",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B088-化学_2-012-p0039-39-credit.png",
+      "sha256": "58a16fbaa18399d2fc260915a56ed0ea5a8c5b80cee38b6685835f08754bba65",
+      "pdf_pages": [
+        39
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B088-化学_2-012-p0039-39-heading.png",
+      "sha256": "3e12da55360a62da145c09da230845f61a83e46f4ccb13dda6e0dcba803112fb",
+      "pdf_pages": [
+        39
+      ]
+    }
+  ]
+}
