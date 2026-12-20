@@ -81,7 +81,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B045](../ebook/review/batches/C8-B045.json) — 化学 II 024，PDF 65／印刷 52：将图中「茨粒」改回「橡胶颗粒」，不改其余文字。
 - [C8-B046](../ebook/review/batches/C8-B046.json) — 化学 II 101，PDF 209／印刷 196：恢复完整厨房插图，图注仅录图内「盐」字。前页两幅番茄图留待单独核实归属。
 - [C8-B047](../ebook/review/batches/C8-B047.json) — 植物 I 063，PDF 155／印刷 140：图注只保留「春化」，不再把相邻「摘蕾」并入。
-- Next: Plants I 092, PDF 222 / printed 207: check the two original flower labels and exclude the neighboring body text.
+- [C8-B048](../ebook/review/batches/C8-B048.json) — 植物 I 092，PDF 222／印刷 207：图中只保留「花苞」「花茎」两项标注，去掉误收正文。
+- Next: Chemistry II 101, PDF 208 / printed 195: additionally verify whether the two tomato gallery entries duplicate the preceding verified article before removing them.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
