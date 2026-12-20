@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B063",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:059"
+  ],
+  "pdf_pages": [
+    116
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:059": "2826d3b3df94efc0c1a0e9bdfe1b67f8b23b03777f05732cfbdfa87a31954fdf"
+  },
+  "created_at": "2026-12-20T22:18:58.768Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:059"
+  ],
+  "findings": [
+    "F074"
+  ],
+  "unresolved": [
+    "F074 remains open; the figure attribution is resolved but this is not a whole-article review."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F074.json",
+    "review/records/article-C8-B063-physics_1-059-partial.json",
+    "review/batches/C8-B063.json",
+    "assets/restored/physics_1/059-roof-rib-schematic.png"
+  ],
+  "reviewed_pdf_pages": [
+    116
+  ],
+  "record_ids": [
+    "article-C8-B063-物理_1-059-partial"
+  ],
+  "observations": [
+    "Compared complete isolated roof-rib schematic at the mid-right of PDF 116 / printed 102, grayscale 2.5x Rect(360,411,588,524). Confirms p102_0.jpg stayed on the correct page; PDF 117 is a different diagram. Only the cropping is corrected, no new caption."
+  ],
+  "next_action": "Continue independent scan checks. Manual help: Physics II 046, PDF 82 / printed 68, p001, faded characters between 也 and 跳下去; await a clearer scan or print copy without guessing (F090)."
+}
