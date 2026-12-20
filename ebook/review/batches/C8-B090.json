@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B090",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:060"
+  ],
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:060": "f641cf17852e6de9d3ce97daae7f15643184915856dc7f333a05dee997866e13"
+  },
+  "created_at": "2026-12-20T22:57:26.181719+00:00",
+  "completed": [
+    "化学_1:060"
+  ],
+  "sealed_articles": {
+    "化学_1:060": "article-C8-B090-化学_1-060-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/060.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B090-chemistry_1-060-full.json",
+    "review/batches/C8-B090.json",
+    "assets/restored/chemistry_1/060-steel-blue-observation.png",
+    "assets/restored/chemistry_1/060-historical-steel-bluing-factory.png",
+    "review/evidence/pilot/c8-b090-steel-bluing-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    136,
+    137
+  ],
+  "record_ids": [
+    "article-C8-B090-化学_1-060-full"
+  ],
+  "observations": [
+    "Independent native-scan recheck cleared the old batch exception after correcting three OCR spans and placing both native figures inline."
+  ],
+  "next_action": "Validate the ordinary reader route, both illustrations once each, and separate industrial safety context."
+}

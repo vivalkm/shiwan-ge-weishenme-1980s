@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B080",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:033"
+  ],
+  "pdf_pages": [
+    89,
+    90,
+    91,
+    92
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:033": "1d51fbcebec3c6c44d405ebdc1c106f098bb54ca7261f9192ca4cbff226b4572"
+  },
+  "created_at": "2026-12-20T22:56:20.752Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:033"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Do not promote to the reader. Retain the original unmodified p006 in the archive, distinct from the descriptive text; original operational scope PDF 91–92.",
+    "The contextual p075_0.jpg belongs to the preceding fire-extinguisher article; optional descriptive native diagrams on PDF 90–91 and this inherited context were not changed."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/033.json",
+    "review/records/article-C8-B080-chemistry_1-033-partial.json",
+    "review/batches/C8-B080.json"
+  ],
+  "reviewed_pdf_pages": [
+    89,
+    90,
+    91,
+    92
+  ],
+  "record_ids": [
+    "article-C8-B080-化学_1-033-partial"
+  ],
+  "observations": [
+    "Checked the title and credit, and corrected only the distinct nonprocedural text blocks p001–p005 and p007 from PDF 89–92 (printed 75–78). The actual original p006 on PDF 91–92 is a concrete continuous toxic and flammable gas generation procedure, rather than the adjacent descriptive industrial explanation. No new transcription, diagram, or verification of that procedure was created. Article remains in the earlier-batch held cohort."
+  ],
+  "next_action": "Keep intact original on the held index. Continue with independently confirmable article Chemistry I 057."
+}

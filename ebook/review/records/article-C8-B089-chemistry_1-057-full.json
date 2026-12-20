@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B089-化学_1-057-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:057",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "80d71b8c08c09dab90a4f655f364106424b8192555bfe5d06afb4767f4ab2039",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:57:54.445Z",
+  "method": "Read the full article from PDF 131 printed heading 不锈钢为什么不易生锈？ through the printed closing credit 叶永烈 and the separate next title on PDF 133, comparing each paragraph and the original labels in the alloy cartoon. The nitric-acid passage reports a historic comparative laboratory result, not a reader experiment. Preserve source and put any contemporary safety framing separately.",
+  "pdf_pages": [
+    131,
+    132,
+    133
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005 and new p007",
+      "before": "Factory equipment and watch examples merged across the PDF 132–133 transition.",
+      "after": "p005 ends with the factory-equipment example on printed 118; new p007 starts 在手表中 as its own native paragraph on printed 119.",
+      "why": "The scan has a distinct indented first line on printed 119. Text before and after the correction matches exactly when the two blocks are joined."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Read printed heading and opening article lines; folio 117 directly mapped."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Read article continuation, original comparative lab observation and complete illustrated steel/alloy/oxygen picture. Factory-equipment paragraph ends on this page."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Watch example starts independently; final p006 and original byline 叶永烈 followed by distinct next article heading."
+    }
+  ],
+  "images": []
+}

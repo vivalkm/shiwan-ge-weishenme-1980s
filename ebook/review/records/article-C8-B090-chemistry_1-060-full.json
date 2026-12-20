@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B090-化学_1-060-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:060",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "26d8cb961358e6766dbb972619f9dd66ed7b8ca8bd73b4437ec33037106bc8bd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:57:26.181719+00:00",
+  "method": "Compared the original PDF 136–137 / printed 122–123, reading every paragraph, title, author signature, complete historical figures and their embedded labels. General historic observation and industrial steel treatment are preserved as printed; contemporary safety guidance is separate from the transcription.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-steel-blue-observation",
+      "before": "legacy figure grouped after the whole article",
+      "after": "assets/restored/化学_1/060-steel-blue-observation.png",
+      "why": "Original drawing on PDF 136; uncaptioned figure is now adjacent to its original subject in source order, with printed labels retained."
+    },
+    {
+      "target": "fig-historical-steel-bluing-factory",
+      "before": "legacy figure grouped after the whole article",
+      "after": "assets/restored/化学_1/060-historical-steel-bluing-factory.png",
+      "why": "Original drawing on PDF 137; uncaptioned figure is now adjacent to its original subject in source order, with printed labels retained."
+    },
+    {
+      "target": "p003",
+      "before": "锈蚀理。",
+      "after": "锈蚀哩。",
+      "why": "Direct comparison of original characters on native PDF 137."
+    },
+    {
+      "target": "p003",
+      "before": "均勻致密蓝色",
+      "after": "均匀致密的蓝色",
+      "why": "Direct comparison of original characters on native PDF 137."
+    },
+    {
+      "target": "p004",
+      "before": "都是蓝黑色，都因为",
+      "after": "都是蓝黑色的，都因为",
+      "why": "Direct comparison of original characters on native PDF 137."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Printed 122: original heading below previous signed article, p001–p002 and start of p003; first original uncaptioned drawing."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Printed 123: second original uncaptioned factory drawing, continuation of p003 through p004, and signature 叶永烈; rest of page blank."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b090-steel-bluing-byline.png",
+      "sha256": "81110981cbf634acb1f3847a1b019b288c25e72ac44e255f0206d9283d351a70",
+      "pdf_pages": [
+        137
+      ]
+    }
+  ]
+}
