@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B129-化学_2-008-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:008",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "9f8305a7f5bf8bfa871697a9851be5ee94a892a831eaee51e4045b569ab94fc4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:23:00.716Z",
+  "method": "Visually compared all native original text and figure on PDF 30–32 (printed 17–19), checked title and author 刘有常, genuine original paragraph breaks, textile terms and numeric examples, and the following distinct title 为什么各种毛毯的性质都不相同？. The original concerns ordinary textile deterioration, with historical mothball guidance in its final paragraph kept separate from any current editorial warning.",
+  "pdf_pages": [
+    30,
+    31,
+    32
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002–p006",
+      "before": "Legacy OCR merged separate original experiments and conclusion, omitted words and misread fabric names.",
+      "after": "Native paragraph structure, wording and punctuation restored; stable p005 for separate experimental paragraph and p006 for conclusion. Existing stable p004 retained for the latter study.",
+      "why": "Direct visual comparison of the original text and page breaks; no modern wording substituted."
+    },
+    {
+      "target": "fig-wool-acrylic-comparison",
+      "before": "Original picture represented only through a legacy contextual gallery item.",
+      "after": "Original full inline comparison picture with native 羊毛 and 腈纶 labels preserved.",
+      "why": "Clean native PDF 30 crop Rect(367,624,638,892), grayscale ×3, with no adjacent body text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Original heading, initial text and wool/acrylic figure."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Corrected original experiment text and original paragraph boundaries."
+    },
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Continued original text, standalone conclusion, author 刘有常 and next article heading."
+    }
+  ],
+  "images": []
+}

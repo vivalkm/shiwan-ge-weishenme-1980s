@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B133-化学_2-020-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:020",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "000816cb406ca488ca9d5935db33a3847401c2bab4aac74f6c6493f0d0c5580e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:23:55.512Z",
+  "method": "Visually compared the complete original on PDF 55–56 / printed 42–43: title, five paragraphs, two artwork units and labels, 蒋冀平 byline and the independent following heading. The historical corrosive industrial treatment is kept as context, not as an instruction: the source gives no concentrations or operating parameters. The old statement limiting applicable plastics is preserved as historical, with modern coverage separate.",
+  "pdf_pages": [
+    55,
+    56
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 and p004",
+      "before": "Dropped grammatical particles and commas; misread 镍铬 as 镍馅.",
+      "after": "Restored the original particles, punctuation and 镍铬.",
+      "why": "Verified printed wording on PDF 55–56."
+    },
+    {
+      "target": "p004 ending and p005",
+      "before": "The previous OCR truncated the ending and concatenated the separate next paragraph.",
+      "after": "Restored the printed sentence ending `酷似金属的制品。` and separate closing p005.",
+      "why": "The independent closing paragraph begins visibly with 目前 on printed 43."
+    },
+    {
+      "target": "Two inline figures",
+      "before": "Opening drawing absent; shared context retained an incomplete process graphic.",
+      "after": "Restored both originals at their page positions, preserving printed labels; removed the contextual duplicate.",
+      "why": "Native page artwork independently confirms both full originals."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Printed 42: title, opening p001/p002 and button illustration, grayscale 2.2× Rect(80,478,221,688)."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Printed 43: complete materials-process icon strip grayscale 2.2× Rect(157,122,612,350), p003–p005 and 蒋冀平 byline. The next separate article opens on PDF 57."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-020-p0055-heading.png",
+      "sha256": "e230003800fe7b00e8298beb3c378a12f94f4744e4f67dd822ab14a0e60d0d48",
+      "pdf_pages": [
+        55
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-020-p0056-credit.png",
+      "sha256": "768854a507fc6afe375522a3779674e9751d336d7ac0599a253d5ae29451dfa7",
+      "pdf_pages": [
+        56
+      ]
+    }
+  ]
+}

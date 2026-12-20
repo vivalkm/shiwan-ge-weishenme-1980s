@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B134",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:021"
+  ],
+  "pdf_pages": [
+    57,
+    58,
+    59,
+    60
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:021": "96b093392fb518eef36a571c5322e2f5867e06428cb26d42ffc803c320102aab"
+  },
+  "created_at": "2026-12-20T23:23:44.960380+00:00",
+  "completed": [
+    "化学_2:021"
+  ],
+  "sealed_articles": {
+    "化学_2:021": "article-C8-B134-化学_2-021-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/021.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B134-chemistry_2-021-full.json",
+    "review/batches/C8-B134.json",
+    "assets/restored/chemistry_2/021-synthetic-rubber-products.png",
+    "review/evidence/pilot/c8-b134-synthetic-rubber-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    57,
+    58,
+    59,
+    60
+  ],
+  "record_ids": [
+    "article-C8-B134-化学_2-021-full"
+  ],
+  "observations": [
+    "Cleared old batch exception after complete original comparison; restored omitted characters, one paragraph boundary, and full original uncaptioned drawing. Removed only intrusive image-label OCR from a body sentence."
+  ],
+  "next_action": "Validate one ordinary reader route with one original drawing and preserve original prose separate from any modern context."
+}

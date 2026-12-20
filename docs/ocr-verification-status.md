@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,673 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,675 |
-| Figures in the reader | 2,670 |
+| Scan-verified original articles | 1,676 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,678 |
+| Figures in the reader | 2,674 |
 | Sourced modern notes (not including contextual safety notes) | 168 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 239 |
+| Review-index entries without an available reader article | 236 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -134,7 +134,8 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B117/B124 — 化学 I 124／131 全文核实并恢复四组原图；蓄电池拆修及原书碘酒用途分别补充现代说明。
 - C8-B118/B120/B122 — 化学 I 125／127／129 只修正确认的独立 OCR；有关具体危险操作的原段和原图仍原样留档，不作节选。
 - C8-B125/B126/B128 — 化学 I 132／133／135，紫药水、放射性与激光三篇全文核实；原图、断段和漏字按原页恢复，现代医学安全与飞秒光谱另作补注。128 只修正确认的安全段落，具体危险操作原样留档，不作节选。
-- Next: 化学 II 008《化学纤维不会霉蛀吗？》（C8-B129）；并行推进 012、017、018、020。化学 I 130、134 未全文收录，已核的具体原因单列，不作为续接点。
+- C8-B129/B133/B134 — 化学 II 008／020／021，化纤、电镀、合成橡胶三篇全文核对，四幅原图依原页放置。现代补注分别说明防蛀丸、工业电镀与高压工艺风险。化学 I 130、134 仅修正已确认的独立普通段落。
+- Next: 化学 II 012《为什么乙烯气体能制成坚韧的塑料用品？》（C8-B130）；并行推进 017、018、022、024。已复核但暂缓收录的篇目从推进队列跳过，保留在复核目录。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

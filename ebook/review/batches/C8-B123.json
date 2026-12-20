@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B123",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:130"
+  ],
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:130": "f264fc46b4f2620eba2e7288a8d9d9ee41caa6f5ea3f6f25c52bd0a7c18d3672"
+  },
+  "created_at": "2026-12-20T23:21:35.873Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:130"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The separate historical strong-oxidizer treatment directions and later health advice were outside this partial transcription check. No full verification or publication change; existing follow-up remains open."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/130.json",
+    "review/records/article-C8-B123-chemistry_1-130-partial.json",
+    "review/batches/C8-B123.json",
+    "review/evidence/pilot/c8-b123-airborne-trace.png",
+    "review/evidence/pilot/c8-b123-oxygen-particle.png"
+  ],
+  "reviewed_pdf_pages": [
+    273,
+    274
+  ],
+  "record_ids": [
+    "article-C8-B123-化学_1-130-partial"
+  ],
+  "observations": [
+    "Verified the missing particles in two safe, isolated paragraphs against PDF 273–274 / printed 259–260. Native-page crops exclude the preparation and use passages. This is original-text OCR correction, not a modern fact check."
+  ],
+  "next_action": "Keep existing hold. Do not infer full verification from these local line checks."
+}

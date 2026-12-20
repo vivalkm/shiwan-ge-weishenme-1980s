@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B134-化学_2-021-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:021",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "846913fe0e10292d65122806158270dd7b019c7db8e7f970840bb1232279df82",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:23:44.960380+00:00",
+  "method": "Visually compared the complete original industrial-polymer history across PDF 57–60 / printed 44–47, including all paragraph boundaries, exact chemical terms, typography, original artwork labels and signed author. Kept the original historical industrial descriptions.",
+  "pdf_pages": [
+    57,
+    58,
+    59,
+    60
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-synthetic-rubber-products",
+      "before": "legacy figure collected out of body",
+      "after": "assets/restored/化学_2/021-synthetic-rubber-products.png",
+      "why": "Reinstated the original printed image near the related chemistry paragraphs and retained the labels within it. No standalone caption."
+    },
+    {
+      "target": "p002",
+      "before": "工农业生产上一种",
+      "after": "工农业生产上的一种",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "占地30000亩需",
+      "after": "占地30000亩，需",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "大自然恩赐",
+      "after": "大自然的恩赐",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "——一合成橡胶",
+      "after": "——合成橡胶",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "聚异成二烯",
+      "after": "聚异戊二烯",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p008",
+      "before": "T0个大气压",
+      "after": "70个大气压",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p008",
+      "before": "磷酸化剂",
+      "after": "磷酸催化剂",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p008",
+      "before": "制成聚丁橡胶。人们发现",
+      "after": "制成聚丁橡胶。\n人们发现",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p008",
+      "before": "产生废气—一石油气",
+      "after": "产生的废气——石油气",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p009",
+      "before": "人们追索不已又",
+      "after": "人们追索不已，又",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p009",
+      "before": "一起聚合丙烯腈可以",
+      "after": "一起聚合，可以",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p010",
+      "before": "印刷用胶辗",
+      "after": "印刷用胶辊",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    },
+    {
+      "target": "p013",
+      "before": "在这些新合成橡胶中",
+      "after": "在这些新的合成橡胶中",
+      "why": "Direct original-scan reading; restored omitted text, clean punctuation or native paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Printed 44: separate title and original p001–p003."
+    },
+    {
+      "pdf_page": 58,
+      "view": "full_page",
+      "note": "Printed 45: historical paragraphs p004–p008 and separately indented next paragraph beginning 人们发现."
+    },
+    {
+      "pdf_page": 59,
+      "view": "full_page",
+      "note": "Printed 46: continued p008b, p009–p011 and original uncaptioned equipment/product drawing. The stray 丙烯腈 in previous editable p009 belongs to the adjacent picture, not that sentence."
+    },
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Printed 47: p012–p014 and signature 叶永烈 before independently titled next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b134-synthetic-rubber-byline.png",
+      "sha256": "0bd1861e1c098345def3716aa2bed62750c3766f02d9cd0f62a33efeb5c30b45",
+      "pdf_pages": [
+        60
+      ]
+    }
+  ]
+}

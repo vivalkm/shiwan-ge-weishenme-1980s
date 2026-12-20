@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B123-化学_1-130-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:130",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "52fd4a1bde82351c64ca1086766b56f2ec58991f9206c31d11bf7cc09f1ffc35",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:21:35.873Z",
+  "method": "Verified the missing particles in two safe, isolated paragraphs against PDF 273–274 / printed 259–260. Native-page crops exclude the preparation and use passages. This is original-text OCR correction, not a modern fact check.",
+  "pdf_pages": [
+    273,
+    274
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "轻微气味",
+      "after": "轻微的气味",
+      "why": "The modifier contains 的 in the native opening line on PDF 273."
+    },
+    {
+      "target": "p005",
+      "before": "初生态氧",
+      "after": "初生态的氧",
+      "why": "The original scientific terminology includes 的 on PDF 274. Historical claim unchanged."
+    }
+  ],
+  "unresolved": [
+    "The separate historical strong-oxidizer treatment directions and later health advice were outside this partial transcription check. No full verification or publication change; existing follow-up remains open."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b123-airborne-trace.png",
+      "sha256": "40a888cae192e997a0997a6be25091a25da89d95e8bd6f54d2640fb6bd52561f",
+      "pdf_pages": [
+        273
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b123-oxygen-particle.png",
+      "sha256": "18fbe4dce5b0ca513d53a36dcee6076f633096c01c219f5e864dad5596bfaf4c",
+      "pdf_pages": [
+        274
+      ]
+    }
+  ]
+}
