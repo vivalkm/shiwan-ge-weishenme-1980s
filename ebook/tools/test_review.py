@@ -140,6 +140,45 @@ class ReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'evidence image'):
             R.load_index(self.app)
 
+    def test_restored_png_evidence_checks_current_bytes_and_page(self):
+        rel = 'assets/restored/V/figure.png'
+        asset = self.app / rel
+        asset.parent.mkdir(parents=True)
+        fixture = b'\x89PNG\r\n\x1a\n' + b'fixture-only original crop'
+        asset.write_bytes(fixture)
+        self.record['images'] = [{'path': rel, 'sha256': B.digest_file(asset), 'pdf_pages': [1]}]
+        record_path = 'review/records/article-V-001.json'
+        self.write(record_path, self.record)
+        R.load_index(self.app)
+
+        asset.write_bytes(fixture + b'tampered')
+        with self.assertRaisesRegex(ValueError, 'missing/changed durable evidence image'):
+            R.load_index(self.app)
+        asset.unlink()
+        with self.assertRaisesRegex(ValueError, 'missing/changed durable evidence image'):
+            R.load_index(self.app)
+
+        asset.write_bytes(fixture)
+        self.record['images'][0]['pdf_pages'] = [2]
+        self.write(record_path, self.record)
+        with self.assertRaisesRegex(ValueError, 'image pages outside review scope'):
+            R.load_index(self.app)
+
+        asset.write_bytes(b'not a PNG, even with a matching hash')
+        self.record['images'][0].update(pdf_pages=[1], sha256=B.digest_file(asset))
+        self.write(record_path, self.record)
+        with self.assertRaisesRegex(ValueError, 'restored evidence image is not a PNG'):
+            R.load_index(self.app)
+
+    def test_restored_evidence_rejects_disallowed_paths_and_mapping_use(self):
+        for path in ('assets/restored/V/../figure.png', 'assets/illus/V/figure.png',
+                     'assets/restored/V/figure.svg', 'assets/restored/V\\figure.png'):
+            with self.subTest(path=path), self.assertRaisesRegex(ValueError, 'unsupported review evidence'):
+                R.review_image_path(self.app, self.record, {'path': path, 'pdf_pages': [1]})
+        with self.assertRaisesRegex(ValueError, 'unsupported review evidence'):
+            R.review_image_path(self.app, self.mapping,
+                                {'path': 'assets/restored/V/figure.png', 'pdf_pages': [1]})
+
     def test_changed_original_pdf_is_rejected(self):
         self.pdf.write_bytes(b'different PDF')
         with self.assertRaisesRegex(ValueError, 'original PDF'):

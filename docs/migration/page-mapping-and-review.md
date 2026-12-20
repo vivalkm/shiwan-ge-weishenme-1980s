@@ -70,8 +70,12 @@ indices are always 1-based PDF page indices, not printed book page numbers.
 `draft` creates an incomplete record with all checks false. It never edits the
 source, marks a record verified, or adds the record ID to a source automatically.
 `render` writes to ignored `.work/review-pages/`; do not reference cache-only
-images as durable evidence. Reference the original PDF hash and full page number;
-put any retained close-up images under `review/evidence/` and hash them.
+images as durable evidence. Reference the original PDF hash and full page number.
+Put standalone close-ups under `review/evidence/`. If the restored PNG itself is
+the exact scan crop, reference that single `assets/restored/` file in the
+article record's `images` with its SHA-256 and source PDF page. Don't duplicate
+the file. The review check verifies bytes and page scope, not visual fidelity
+to the scan; the latter still requires comparison with the original PDF.
 
 After intentionally changing an article's page range, block page references, or
 volume membership, reconcile associations explicitly:

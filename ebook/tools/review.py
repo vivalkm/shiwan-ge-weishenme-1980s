@@ -30,6 +30,20 @@ def safe(root, relative):
     return path
 
 
+def review_image_path(app, record, image):
+    reference = image['path']
+    if reference.startswith('review/evidence/'):
+        return safe(app / 'review/evidence', reference.removeprefix('review/evidence/'))
+    if (record['kind'] == 'article_transcription'
+            and reference.startswith('assets/restored/')
+            and reference.endswith('.png')
+            and len(image['pdf_pages']) == 1
+            and not any(part in ('', '.', '..') for part in reference.split('/'))
+            and not any(char in reference for char in ('\\', ':'))):
+        return safe(app / 'assets/restored', reference.removeprefix('assets/restored/'))
+    raise ValueError(f"{record['id']}: unsupported review evidence image path or page scope")
+
+
 def pdf_module(app=APP):
     sys.path.insert(0, str(app / '.work/pdf-vendor'))
     try:
@@ -287,9 +301,13 @@ def load_index(app=APP):
         if record['kind'] == 'article_transcription' and any(e['pdf_page'] not in seen_pages for e in record['evidence']):
             raise ValueError(f'{rid}: evidence page outside declared review scope')
         for image in record['images']:
-            image_path = safe(root / 'evidence', str(Path(image['path']).relative_to('review/evidence')))
+            image_path = review_image_path(app, record, image)
             if not image_path.is_file() or B.digest_file(image_path) != image['sha256']:
                 raise ValueError(f'{rid}: missing/changed durable evidence image')
+            if image['path'].startswith('assets/restored/'):
+                with image_path.open('rb') as art:
+                    if art.read(8) != b'\x89PNG\r\n\x1a\n':
+                        raise ValueError(f'{rid}: restored evidence image is not a PNG')
             if not set(image['pdf_pages']) <= set(seen_pages):
                 raise ValueError(f'{rid}: image pages outside review scope')
         if record['kind'] == 'page_mapping' and not record['images']:

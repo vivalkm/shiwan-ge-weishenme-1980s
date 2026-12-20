@@ -91,7 +91,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B055](../ebook/review/batches/C8-B055.json) — 植物 I 007，PDF 29／印刷 14：补全萝芙木枝叶和原书图名，保留 F009 原有证据及待审状态。
 - [C8-B056](../ebook/review/batches/C8-B056.json) — 气象 I 128，PDF 263／印刷 248：补回建筑图下方独立的无图注仪器图。原有两图、正文和 F059 不变。
 - Next: Continue figure-level review in the current 277-entry cohort, prioritizing plainly evidenced omissions and keeping independent holds intact.
-- Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
+- **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
+- **校验范围。** `review.py status` 检查带结构化 `images` 引用的裁图文件、SHA-256 和 PDF 页码范围；它不能代替人工与原页比对。现有 1,635 篇核对正本、166 个开放问题、277 条待复核均不变。此前 133 项前端测试通过；完整 Edge 冒烟测试仍停在既有的动物 I 007 注音旧样例。
 
 ## Review rules
 
