@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B043",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:105"
+  ],
+  "pdf_pages": [
+    214
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:105": "0e9e8a09da3b8ddd708ae13552727cbe7e2694e870451119cb74a5cb76c97a0f"
+  },
+  "created_at": "2026-12-20T19:25:16.148Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:105"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B043-chemistry_2-105-partial.json",
+    "review/batches/C8-B043.json",
+    "review/evidence/pilot/c8-b043-egg-labels.png"
+  ],
+  "reviewed_pdf_pages": [
+    214
+  ],
+  "record_ids": [
+    "article-C8-B043-化学_2-105-partial"
+  ],
+  "observations": [
+    "Compared only the two printed labels in the egg cross-section on PDF 214 / printed 201, 1.5x grayscale Rect(126,751,314,895). The sibling drawing, article text and review status were not edited."
+  ],
+  "next_action": "Physics I 059, PDF 116 / printed 102: compare the two existing shell-structure drawings p102_0.jpg and p102_1.jpg against the original artwork for missing printed labels only."
+}
