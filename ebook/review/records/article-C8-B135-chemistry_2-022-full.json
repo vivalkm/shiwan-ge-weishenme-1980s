@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B135-化学_2-022-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:022",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "97ed96625fd30fdc61e352eb6afff21e766e1fefe91df3ea2c3537f3947ae5bc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:31:39.156Z",
+  "method": "Native full-page layout and high-resolution crops confirmed every paragraph, figure, printed label, heading, byline and boundary. The two artwork crops were both rendered from PDF 61 in 2× grayscale: Rect(63,91,268,335) shows material elasticity and conceptual chain cross-links; Rect(310,648,587,891) shows rubber products. There is no separate table or displayed equation. Historical analysis and lab manipulations remain original narrative, not present-day experiment instructions.",
+  "pdf_pages": [
+    60,
+    61,
+    62
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "分子所含原子数",
+      "after": "分子所含的原子数",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p002",
+      "before": "分子中所含原子数",
+      "after": "分子中所含的原子数",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p002",
+      "before": "许许多多结构相同分子小单位",
+      "after": "许许多多结构相同的分子小单位",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p005",
+      "before": "砖头—一异戊二烯",
+      "after": "砖头——异戊二烯",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p006",
+      "before": "锁链中前一环",
+      "after": "锁链中的一环",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p007",
+      "before": "用线线编织",
+      "after": "用绒线编织",
+      "why": "The original scan confirms the ordinary text wording or long dash."
+    },
+    {
+      "target": "p002a/p002",
+      "before": "merged general polymer text and historical laboratory paragraph",
+      "after": "restore original paragraph break",
+      "why": "The original has a separate indented paragraph on the next page; preserve p002 as its contextual caution anchor."
+    },
+    {
+      "target": "figures on PDF 61",
+      "before": "one clipped legacy crop, upper original omitted",
+      "after": "two complete native inline illustrations",
+      "why": "Original figure boundaries and lettering are visible; no printed captions to duplicate or invent."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "Printed p47: verified independent heading below preceding article's conclusion, opening p001 and ordinary polymer paragraph p002a."
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "Printed p48: compared historical p002 through start of p006. Verified and restored both original illustrations: upper conceptual stretching/cross-link drawing and complete lower rubber-products artwork. No standalone caption on either, consistent with prior B017 correction."
+    },
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Printed p49: compared p006 continuation, p007–p008, the original 叶树滋 credit, and following distinct heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0060-heading.png",
+      "sha256": "c4e4905d78fca798a5d8df4c03465615ab2932886be475ee0a3711239bedfc69",
+      "pdf_pages": [
+        60
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0062-credit.png",
+      "sha256": "3aceb98a8d4dfe89536541d31a5c9b2bf00442b66429cf19a25505e4b492ef0c",
+      "pdf_pages": [
+        62
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B090-化学_2-022-p0062-heading.png",
+      "sha256": "2404ea4fb2b9441bdbee589b3ebadad952468ce1aa0c219d933024f8af286707",
+      "pdf_pages": [
+        62
+      ]
+    }
+  ]
+}

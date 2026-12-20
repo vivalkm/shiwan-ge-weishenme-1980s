@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B148-化学_2-049-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:049",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "db7aa65bb0615d9a3d886344fdbc7df54477fb23a41e198e3b8d8f4b70b9d9ed",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:31:49.036669+00:00",
+  "method": "Visually compared both complete original wood-processing article pages, PDF 115–116 / printed 102–103. Checked title, signed author, boundaries, numbers, punctuation and all original artwork. Existing upper drawing matches. Restored printed artwork around body on PDF 116 instead of partial gallery crops.",
+  "pdf_pages": [
+    115,
+    116
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-pencil-log-transport",
+      "before": "missing or incomplete legacy crop",
+      "after": "assets/restored/化学_2/049-pencil-log-transport.png",
+      "why": "Retained complete artwork on PDF 116. Joined original scan regions only where needed to exclude neighboring article text; retained the original colored-neutral ink and art, and there is no printed caption. Original page-space boxes: [[126, 101, 578, 205], [132, 197, 295, 221], [132, 214, 230, 267]]"
+    },
+    {
+      "target": "fig-pencil-wood-cutting",
+      "before": "missing or incomplete legacy crop",
+      "after": "assets/restored/化学_2/049-pencil-wood-cutting.png",
+      "why": "Retained complete artwork on PDF 116. Joined original scan regions only where needed to exclude neighboring article text; retained the original colored-neutral ink and art, and there is no printed caption. Original page-space boxes: [[108, 305, 250, 642]]"
+    },
+    {
+      "target": "fig-pencil-board-finishing",
+      "before": "missing or incomplete legacy crop",
+      "after": "assets/restored/化学_2/049-pencil-board-finishing.png",
+      "why": "Retained complete artwork on PDF 116. Joined original scan regions only where needed to exclude neighboring article text; retained the original colored-neutral ink and art, and there is no printed caption. Original page-space boxes: [[110, 665, 258, 695], [110, 695, 280, 891], [277, 735, 465, 891]]"
+    },
+    {
+      "target": "p005",
+      "before": "木头既可以变松软同时",
+      "after": "木头既可以变松软，同时",
+      "why": "Restored exact comma from original PDF 116."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Printed 102: original title, p001–p004 including dimensions and temperature, upper drawing."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Printed 103: p005–p007, original illustrations around the text and author 叶永烈. PDF 117 starts a distinct article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b148-pencil-wood-byline.png",
+      "sha256": "f7a1ee6a3b640ec4b6e29815611d3549b97c2c092261c4476739de5b46233065",
+      "pdf_pages": [
+        116
+      ]
+    }
+  ]
+}

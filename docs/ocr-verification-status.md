@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,683 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,685 |
-| Figures in the reader | 2,684 |
+| Scan-verified original articles | 1,687 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,689 |
+| Figures in the reader | 2,693 |
 | Sourced modern notes (not including contextual safety notes) | 169 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 229 |
+| Review-index entries without an available reader article | 225 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -138,7 +138,8 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B130/B131/B136 — 化学 II 012／017／024 全文核实，恢复五幅原图的正文位置；工业乙烯、聚四氟乙烯和煤油实验的说明独立附后。
 - C8-B138/B140/B141 — 化学 II 034／037／038 全文校对，核实褪色篇篇名、恢复三幅图在正文中的位置；原书强碱脱脂和含汞绝缘涂料另加现代安全补注。
 - [C8-B142](../ebook/review/batches/C8-B142.json) — 化学 II 039 全文及两幅原图核实，船底防污漆的环境影响和现行公约另作补注。026 只修正无关危险工艺的独立段落并恢复吊车原图。
-- Next: 化学 II 022《橡胶为什么有弹性？》（C8-B135），并行继续 041、043、045、047、048。018 已对照原页，涉及特定放射性材料与武器瞄准用途，原档不改、暂未全文收录。
+- 最近全文收录：化学 II 022（两张原图）、047（防蛀丸补注）、049（三组原图）、050（枕木防腐补注）。
+- Next: 化学 II 057、059、060 按原页校对，041、043、048、052 另记局部核对；045 不作重复复核。018 已对照原页，原档不改、暂未全文收录。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

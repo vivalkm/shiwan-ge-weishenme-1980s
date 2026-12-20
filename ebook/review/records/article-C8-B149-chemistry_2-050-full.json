@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B149-化学_2-050-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:050",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ed6bcadd8172240039d9287b871897d5a311a6471c01e520cb3098802173db5e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:32:20.797Z",
+  "method": "PDF 原书两页逐段对照篇名、页码、署名、正文、数字、页间衔接和篇界；无插图。",
+  "pdf_pages": [
+    117,
+    118
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "一试逾，不行",
+      "after": "一试验，不行",
+      "why": "第117页原书是「验」。"
+    },
+    {
+      "target": "p009",
+      "before": "碎成象烧过的木头一样",
+      "after": "碎成象烧过的骨头一样",
+      "why": "第118页原书是「骨头」。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "印刷第104页；页首题名，本页列 p001–p004 及 p005 开头。"
+    },
+    {
+      "pdf_page": 118,
+      "view": "full_page",
+      "note": "印刷第105页；接续 p005，核对 p006–p011、数字和末尾（叶永烈）。"
+    }
+  ],
+  "images": []
+}

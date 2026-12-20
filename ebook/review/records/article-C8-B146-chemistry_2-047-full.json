@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B146-化学_2-047-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:047",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d14894c179898cf643a01e0339632260b6cbdb5aa31a735e1dbe6271e21b79c3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:30:53.820Z",
+  "method": "Visually compared the complete printed article on PDF 110–113 / printed 97–100: title, twelve paragraphs, three original figures and their labels, original gloss, 叶永烈 credit and the next independent heading. The historical product use is retained as contextual account, with modern pesticide-safe use clearly separated.",
+  "pdf_pages": [
+    110,
+    111,
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "我国台湾盛产樟树；樟树木头",
+      "after": "我国的台湾，盛产樟树；樟树的木头",
+      "why": "Native wording restored on PDF 111."
+    },
+    {
+      "target": "p006 and original gloss",
+      "before": "敌人蠹鱼",
+      "after": "敌人——蠹鱼",
+      "why": "Native dash restored. Original 蠹〔dù〕鱼 is recorded here, not duplicated in running text."
+    },
+    {
+      "target": "p010",
+      "before": "油迹：还有含有",
+      "after": "油迹；还有的含有",
+      "why": "Native punctuation and 的 visible on PDF 113."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Printed 97: title and p001 begin below preceding 046 credit, Rect(58,518,665,939)."
+    },
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Printed 98: p002–p005; tree beside p002, labeled 升华 / 樟脑丸 schematic beside p005. Reviewed Rect(58,110,667,539) and Rect(58,514,667,928); both retained figures match."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Printed 99: p006–p010 and uncaptained original mothballs figure beside p006. Native 蠹〔dù〕鱼, Rect(55,105,666,570); lower continuation Rect(55,545,666,958)."
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Printed 100: p010–p012, 叶永烈 credit, and separate heading 《防霉剂为什么能防霉？》, Rect(55,105,665,710)."
+    }
+  ],
+  "images": []
+}
