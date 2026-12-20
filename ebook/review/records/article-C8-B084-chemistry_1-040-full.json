@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B084-化学_1-040-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:040",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "0e1b0d3096488f20ed1ba51ca9629bfe8af1e70604459b6fec8104b142173b63",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:53:17.910554+00:00",
+  "method": "Compared seven paragraphs, title, signed author, numbers, complete figures with their embedded labels, and neighboring title boundaries with original PDF pages 102–104. Ordinary industrial and classroom chemistry remains as originally printed; a current safety note is separate from the transcription.",
+  "pdf_pages": [
+    102,
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-dilute-concentrated-wood-comparison",
+      "before": "not present inline",
+      "after": "assets/restored/化学_1/040-dilute-concentrated-wood-comparison.png",
+      "why": "Native figure on PDF 103; printed labels are part of the drawing, not an independent caption."
+    },
+    {
+      "target": "fig-concentrated-acid-panel",
+      "before": "not present inline",
+      "after": "assets/restored/化学_1/040-concentrated-acid-panel.png",
+      "why": "Native figure on PDF 103; printed labels are part of the drawing, not an independent caption."
+    },
+    {
+      "target": "fig-dilute-acid-panel",
+      "before": "not present inline",
+      "after": "assets/restored/化学_1/040-dilute-acid-panel.png",
+      "why": "Native figure on PDF 104; printed labels are part of the drawing, not an independent caption."
+    },
+    {
+      "target": "p006",
+      "before": "有的不活泼。比如",
+      "after": "有的不活泼，比如",
+      "why": "Printed wording/punctuation directly verified on native PDF 104."
+    },
+    {
+      "target": "p006",
+      "before": "一种铅盐溶液中",
+      "after": "一种铅盐的溶液中",
+      "why": "Printed wording/punctuation directly verified on native PDF 104."
+    },
+    {
+      "target": "p006",
+      "before": "位于它前边金属",
+      "after": "位于它前边的金属",
+      "why": "Printed wording/punctuation directly verified on native PDF 104."
+    },
+    {
+      "target": "p007",
+      "before": "表现出反应结果",
+      "after": "表现出的反应结果",
+      "why": "Printed wording/punctuation directly verified on native PDF 104."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed 88: independently titled start below previous signed article, opening of p001."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed 89: p001 continuation, p002–p004, start of p005, and upper and lower native figure groups."
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed 90: p005 continuation, p006–p007, left figure group, signed author 叶树滋, then separately titled next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b084-acid-reactions-byline.png",
+      "sha256": "152e45c92eeac604baa85a2683d73189b47e741f67366491c7c8596117d6bbf6",
+      "pdf_pages": [
+        104
+      ]
+    }
+  ]
+}

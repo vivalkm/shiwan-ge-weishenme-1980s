@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B083-化学_1-036-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:036",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "889e5ee238d0b541d2cb6c5c8f12822fbca585ef247e689195a943cbf7b2359c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:54:28.603Z",
+  "method": "Visually compared PDF 95–97 / printed 81–83 in full, including heading, all ten paragraphs, three original diagrams with embedded labels, 王缉民 credit and the separate next heading. On PDF 96, confirmed the previously restored glucose-spoon drawing and restored the missing glucose/heat cartoon and original exothermic-dissolution drawing. The legacy contextual fragment is superseded by the complete inline drawing. Historical explanation and original illustration remain distinct from the reader's modern safety and science notes.",
+  "pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004, p006, p007 and p009",
+      "before": "Minor dropped words and commas in the existing transcription.",
+      "after": "Restored 白花花的盐和糖, the original p006 commas and sentence-final 的, 放出的热量, and 清凉舒适的感觉.",
+      "why": "The wording and punctuation are visible in the original PDF."
+    },
+    {
+      "target": "p001–p010 PDF bindings",
+      "before": "The source blocks had no individual page bindings.",
+      "after": "Bound each original paragraph to its printed source pages in PDF 95–97.",
+      "why": "Original paragraph transitions are visible at both page breaks."
+    },
+    {
+      "target": "Three figures on PDF 96",
+      "before": "Only the glucose spoon drawing appeared in-flow, without its label. The legacy context retained an incomplete right-hand beaker with unrelated prose as caption.",
+      "after": "Preserved the spoon figure and label; restored complete glucose/heat and exothermic-dissolution diagrams with their printed labels in original paragraph order; removed the obsolete contextual fragment.",
+      "why": "The original PDF has exactly those three illustrations. The legacy crop is a fragment of the last figure, not fourth artwork."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed 81: article heading below preceding article, original p001 and opening p002."
+    },
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Printed 82: p002 continuation, p003–p006 and start of p007. Original drawings: glucose-spoon; molecule and heat Rect(44,349,235,480); exothermic dissolution Rect(292,686,588,901), both grayscale 2×."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed 83: p007 ending, p008–p010, 王缉民 credit, then the separate subsequent heading 《一匙糖为什么能把整杯水变甜？》."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B065-化学_1-036-heading.png",
+      "sha256": "74d9706dfdd668f3e64cfd88a4105154d1b6464153dab680a4c610af9f7b5aaa",
+      "pdf_pages": [
+        95
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b083-glucose-closing.png",
+      "sha256": "cb61f61c59346460d9a02130b4b9c8468e885f193d705292b159de4f6c659be1",
+      "pdf_pages": [
+        97
+      ]
+    }
+  ]
+}

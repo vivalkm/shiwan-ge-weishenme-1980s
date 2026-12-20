@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B081-化学_1-034-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:034",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "59c202ae139998a7727fb97ef563fe6cf042be790f6bc5924686f65da6c06d57",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:54:34.510Z",
+  "method": "Visually compared the complete article in the original scan, PDF 92–94 / printed 78–80. Verified the heading, text continuity, closing credit and following heading. The historic body explains odorization and why leaked gas must be detected; the period-specific response wording is preserved as original text, not current guidance. The factory image above the heading is on the previous article’s side of the boundary, and the original house drawing was restored whole on PDF 93.",
+  "pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003 punctuation",
+      "before": "气体。氢气",
+      "after": "气体，氢气",
+      "why": "The original has a comma, not a full stop, in that sentence."
+    },
+    {
+      "target": "p005",
+      "before": "空气中煤气浓度",
+      "after": "空气中煤气的浓度",
+      "why": "The printed PDF 93 contains 的."
+    },
+    {
+      "target": "legacy contextual art",
+      "before": "A factory drawing from the preceding article and a heavily cropped fragment of the original house drawing",
+      "after": "Only the complete original article illustration, placed after p003",
+      "why": "The PDF 92 factory drawing precedes this article's title; the PDF 93 house drawing is part of the gas-odor essay and has no separate original caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Printed 78: title follows previous article's closing; p001–p002 and start of p003."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed 79: p003 continuation, p004 and first part of p005; complete illustrated house with original labels."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed 80: p005 final lines, author 朱功泽 and the next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b081-gas-odor-opening.png",
+      "sha256": "4cd192023368fcaad2589450a7889a5ff931fdee9b41c26712b78a4540e9ef09",
+      "pdf_pages": [
+        92
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b081-gas-odor-concentration.png",
+      "sha256": "b09541638915ac60e86e3c2279f549ab52e59f8614fe0638234f70c39eabd3d0",
+      "pdf_pages": [
+        93
+      ]
+    }
+  ]
+}

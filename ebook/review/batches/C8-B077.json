@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B077",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:024"
+  ],
+  "pdf_pages": [
+    72
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:024": "5344442a5dd99a72730be2047014162ca4ff2937b0304f5e5a4d828a4d16358c"
+  },
+  "created_at": "2026-12-20T22:53:25.756Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:024"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The historical closing advice and its paired drawing on PDF 72–73 / printed 58–59 are out of scope for this partial repair; the original procedural text remains unchanged in the archive, and no full review or reader admission is asserted."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/024.json",
+    "review/records/article-C8-B077-chemistry_1-024-partial.json",
+    "review/batches/C8-B077.json",
+    "review/evidence/pilot/c8-b077-cave-explanation.png",
+    "review/evidence/pilot/c8-b077-cellar-oxygen.png",
+    "review/evidence/pilot/c8-b077-preceding-paragraph-ending.png"
+  ],
+  "reviewed_pdf_pages": [
+    72
+  ],
+  "record_ids": [
+    "article-C8-B077-化学_1-024-partial"
+  ],
+  "observations": [
+    "Checked ordinary p002–p004 wording and original preceding paragraph end with native grayscale crops, PDF 72/printed 58. Upper vegetable illustration already exists under the correct article and was not modified. Did not reproduce the separate historical method drawing."
+  ],
+  "next_action": "Continue the next exact scan comparison; do not conflate this partial correction with reader admission."
+}

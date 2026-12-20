@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B086-化学_1-042-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:042",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "da2f84678025a633182d8cbc84830226bccb6192673d7b81c9d6155a6b0330da",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:54:51.846314+00:00",
+  "method": "Read native PDF 106–108 / printed 92–94 against full original text, closing punctuation, every paragraph and number, centered title, one uncaptioned illustration, signed ending and separately titled neighbors. Historical laboratory accident-prevention explanation and art are retained faithfully, with modern safety guidance kept separate.",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-acid-dilution-historical-drawing",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/042-acid-dilution-historical-drawing.png",
+      "why": "Restored the original uncaptioned figure beside the opening paragraph on PDF 108 / printed 94; contemporary safety context is separate."
+    },
+    {
+      "target": "p001",
+      "before": "倒入水这真",
+      "after": "倒入水中！”\n这真",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p003",
+      "before": "相反，如果",
+      "after": "相反的，如果",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p005",
+      "before": "化合时放出热量",
+      "after": "化合时放出的热量",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p006",
+      "before": "同体积水",
+      "after": "同体积的水",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p007",
+      "before": "均勻",
+      "after": "均匀",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p008",
+      "before": "稀释成稀硫酸。在稀释时",
+      "after": "稀释成稀硫酸。\n在稀释时",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p008",
+      "before": "不均勻",
+      "after": "不均匀",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p009",
+      "before": "发生意外。如果不小心",
+      "after": "发生意外。\n如果不小心",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    },
+    {
+      "target": "p009",
+      "before": "用大量水来冲洗",
+      "after": "用大量的水来冲洗",
+      "why": "Direct comparison with the original typeset wording, punctuation and indent."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "Printed 92: centered title and opening quotation after previous, separately signed article."
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "Printed 93: closing punctuation of opening quotation, then the separately indented paragraphs through p007."
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "Printed 94: p008–p009b, local illustration, and signature 叶永烈 immediately before next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b086-acid-dilution-byline.png",
+      "sha256": "3283d349c91d3e79705aba798e2cbd654930deb9ef2f4b169a2f21529662ffbb",
+      "pdf_pages": [
+        108
+      ]
+    }
+  ]
+}

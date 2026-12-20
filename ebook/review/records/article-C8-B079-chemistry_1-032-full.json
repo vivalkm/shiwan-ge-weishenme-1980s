@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B079-化学_1-032-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:032",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "caa7de3f549e2553317fb4f6efb416ce8a45c99a50289ba0991826538d66526c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:53:27.806Z",
+  "method": "Compared every paragraph and all three native diagrams across PDF 86–89 (printed 72–75); checked printed heading and author 王缉民, paragraph break and final punctuation immediately before the distinct 煤气是从哪里来的？ heading. Historical text concerns operation and principles of old commercial fire extinguishers, not construction of a device. In the reading edition, operational obsolescence and the misleading historical carbon-tetrachloride safety claim should be identified separately from the original.",
+  "pdf_pages": [
+    86,
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 through p015",
+      "before": "Several omitted particles, joined paragraphs, misread glyphs and a truncated closing line.",
+      "after": "Scan-checked text, original historical wording, paragraphs and punctuation; original merged p006 split at its native boundary with continuation p015.",
+      "why": "Direct comparison restored 吞, 的 and missing punctuation, corrected 硫酸铝 / 窜进 / 哗哗, and completed 救火办法。 at the print-75 closing."
+    },
+    {
+      "target": "fig-foam-extinguisher, fig-acid-soda-extinguisher, fig-vehicle-extinguisher",
+      "before": "One clipped imported picture with mixed OCR labels, and two missing native illustrations.",
+      "after": "Three complete native drawings; original printed labels and captions included in the scan images.",
+      "why": "Separated full foam, acid-soda and vehicle extinguisher diagrams on PDF 86, 88, and 89 respectively. Kept each associated with the corresponding original discussion."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Title and p001–p003; complete foam extinguisher drawing with original 泡沫式 label. Grayscale 3× Rect(70,640,226,901)."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "p004–p007 and part of p008; visually checked original break between p006 and p015."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "p008–p011 and complete acid-soda diagram with 酸碱式 label. Grayscale 3× Rect(101,139,520,414)."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Vehicle extinguisher with 舟车式 label (grayscale 3× Rect(502,120,650,414)); remaining text, correct byline and following distinct heading checked."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B077-化学_1-024-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:024",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8221290b733f65473d290da6f356f7c0bedbc0d88aa007336fe71aeccd671621",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:53:25.756Z",
+  "method": "Checked ordinary p002–p004 wording and original preceding paragraph end with native grayscale crops, PDF 72/printed 58. Upper vegetable illustration already exists under the correct article and was not modified. Did not reproduce the separate historical method drawing.",
+  "pdf_pages": [
+    72
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "当人李下腰来",
+      "after": "当人弯下腰来",
+      "why": "Original scan confirms the character or particle."
+    },
+    {
+      "target": "p003",
+      "before": "放菜地窖",
+      "after": "放菜的地窖",
+      "why": "Original scan confirms the character or particle."
+    },
+    {
+      "target": "p004",
+      "before": "地窖里大白菜",
+      "after": "地窖里的大白菜",
+      "why": "Original scan confirms the character or particle."
+    },
+    {
+      "target": "p005a preceding paragraph",
+      "before": "世界上根本就没有",
+      "after": "世界上根本就没有鬼。",
+      "why": "The scan ends this benign paragraph independently. Restore its ending and separate it from p005, preserving the procedural suffix byte for byte."
+    }
+  ],
+  "unresolved": [
+    "The historical closing advice and its paired drawing on PDF 72–73 / printed 58–59 are out of scope for this partial repair; the original procedural text remains unchanged in the archive, and no full review or reader admission is asserted."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b077-cave-explanation.png",
+      "sha256": "e0a9ae1781c5434ac8a40f304c5c31f97a542227c50c5b1aa975cb6da6ddbf50",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b077-cellar-oxygen.png",
+      "sha256": "038b9f22ecd0a6e547e9b78403dc524badfca713d1a868704e90be474bba3422",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b077-preceding-paragraph-ending.png",
+      "sha256": "f2c591e5d8b0c4784dba1b623e7326ef004596c1a9648fadb25c7f12d288f6ed",
+      "pdf_pages": [
+        72
+      ]
+    }
+  ]
+}

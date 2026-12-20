@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B079",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:032"
+  ],
+  "pdf_pages": [
+    86,
+    87,
+    88,
+    89
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:032": "2b6398213ca49faa8600f65ff2025791e5b916c1b1b06876596d00493af0c3b8"
+  },
+  "created_at": "2026-12-20T22:53:27.806Z",
+  "completed": [
+    "化学_1:032"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/032.json",
+    "source/context/illus.json",
+    "assets/restored/chemistry_1/032-foam-extinguisher.png",
+    "assets/restored/chemistry_1/032-acid-soda-extinguisher.png",
+    "assets/restored/chemistry_1/032-vehicle-extinguisher.png",
+    "review/records/article-C8-B079-chemistry_1-032-full.json",
+    "review/batches/C8-B079.json"
+  ],
+  "reviewed_pdf_pages": [
+    86,
+    87,
+    88,
+    89
+  ],
+  "record_ids": [
+    "article-C8-B079-化学_1-032-full"
+  ],
+  "sealed_articles": {
+    "化学_1:032": "article-C8-B079-化学_1-032-full"
+  },
+  "observations": [
+    "Original paper folios 72–75 already directly mapped. Three native drawings restored, old duplicate context panel removed, and original passage spans confirmed. Modern fire safety guidance belongs outside the original text."
+  ],
+  "next_action": "Continue Chemistry I 033 at its separate printed heading on PDF 89; verify original gas-manufacture context and surviving figures before determining article state."
+}

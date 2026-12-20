@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B083",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:036"
+  ],
+  "pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:036": "495be543bd23175559c28f3f501c6b6d9c1b0d43550beb41664d4cd0ea0b6bfa"
+  },
+  "created_at": "2026-12-20T22:54:28.603Z",
+  "completed": [
+    "化学_1:036"
+  ],
+  "sealed_articles": {
+    "化学_1:036": "article-C8-B083-化学_1-036-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/036.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B083-chemistry_1-036-full.json",
+    "review/batches/C8-B083.json",
+    "assets/restored/chemistry_1/036-glucose-heat.png",
+    "assets/restored/chemistry_1/036-acid-exothermic.png",
+    "review/evidence/pilot/c8-b083-glucose-closing.png"
+  ],
+  "reviewed_pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "record_ids": [
+    "article-C8-B083-化学_1-036-full"
+  ],
+  "observations": [
+    "Visually compared PDF 95–97 / printed 81–83 in full, including heading, all ten paragraphs, three original diagrams with embedded labels, 王缉民 credit and the separate next heading. On PDF 96, confirmed the previously restored glucose-spoon drawing and restored the missing glucose/heat cartoon and original exothermic-dissolution drawing. The legacy contextual fragment is superseded by the complete inline drawing. Historical explanation and original illustration remain distinct from the reader's modern safety and science notes."
+  ],
+  "next_action": "Bind the content-specific safety warning before p006 and the modern dissolution explanation separately; validate the single standard reader route and all three native figures."
+}

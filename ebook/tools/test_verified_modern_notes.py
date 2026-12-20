@@ -123,4 +123,28 @@ class ModernNotesTest(unittest.TestCase):
             validated_payload(json.dumps(payload).encode(),approved,lambda s:s==BASE)
 
 
+    def test_context_notes_scale_beyond_pilot_and_remain_bounded(self):
+        approved={}
+        contexts=[]
+        for i in range(1,386):
+            aid=f'v:{i:03d}'
+            digest=f'{i:064x}'
+            approved[aid]=('原文？',digest)
+            contexts.append({'articleId':aid,'articleTitle':'原文？','contentSha256':digest,
+                             'note':{'text':'背景。','sources':[{'title':'来源','url':URL}],
+                                     'safety':{'warning':'注意。','affectedBlocks':['p001']}}})
+        ordinary={k:v for k,v in NOTE.items() if k not in ('title','asOf','text','sources')}
+        ordinary['note']={k:NOTE[k] for k in ('title','asOf','text','sources')}
+        ordinary['articleId']='ordinary:001'
+        approved[ordinary['articleId']]=(ordinary['articleTitle'],ordinary['contentSha256'])
+        def project(count):
+            payload=dict(GOOD,schemaVersion=2,notes=[ordinary,*contexts[:count]])
+            return project_registry(json.dumps(payload,ensure_ascii=False).encode(),approved,
+                                    lambda s:s==BASE,lambda aid:{'p001'})
+        self.assertEqual(len(project(17)[1]),17)
+        self.assertEqual(len(project(384)[1]),384)
+        with self.assertRaisesRegex(ValueError,'Too many context annotations'):
+            project(385)
+
+
 if __name__=='__main__':unittest.main()
