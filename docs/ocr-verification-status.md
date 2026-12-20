@@ -94,7 +94,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B058](../ebook/review/batches/C8-B058.json) — 植物 I 093，PDF 228／印刷 213：还原艾草的全株和「艾」字；相邻菖蒲图不改，F020 保留。
 - [C8-B059](../ebook/review/batches/C8-B059.json) — 物理 I 107，PDF 216／印刷 202：补回孩子手持气球的原书插图，无图注，不改正文或 F081。
 - [C8-B060](../ebook/review/batches/C8-B060.json) — 植物 I 098，PDF 240／印刷 225：恢复甘草原图漏裁的上部花序和下部根茎；原书无图注，F023 保留。
-- Next: Continue reviewing plainly evidenced figures within the current 277-entry cohort, and always register restored scan PNGs in the draft record's images.
+- [C8-B061](../ebook/review/batches/C8-B061.json) — 化学 I 083，PDF 180／印刷 166：补全铝和氧化铝原图，保留原书元素方格与标注；下一页插图不改。
+- Next: Plants I 095, PDF 233 / printed 218: restore the complete botanical root drawing only.
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 检查带结构化 `images` 引用的裁图文件、SHA-256 和 PDF 页码范围；它不能代替人工与原页比对。现有 1,635 篇核对正本、166 个开放问题、277 条待复核均不变。此前 133 项前端测试通过；完整 Edge 冒烟测试仍停在既有的动物 I 007 注音旧样例。
 

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B061",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:083"
+  ],
+  "pdf_pages": [
+    180
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:083": "f6421f8e12452beda52a539a19763e09d832ed5dca4778650b1a96caee9e5049"
+  },
+  "created_at": "2026-12-20T22:18:25.044Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:083"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B061-chemistry_1-083-partial.json",
+    "review/batches/C8-B061.json",
+    "assets/restored/chemistry_1/083-aluminum-oxide.png"
+  ],
+  "reviewed_pdf_pages": [
+    180
+  ],
+  "record_ids": [
+    "article-C8-B061-化学_1-083-partial"
+  ],
+  "observations": [
+    "Visually checked only the first original illustration on PDF 180 / printed 166, grayscale 1.7x Rect(73,373,264,621). The second figure and all body text remain unchanged."
+  ],
+  "next_action": "Plants I 095, PDF 233 / printed 218: restore the complete botanical root drawing only."
+}
