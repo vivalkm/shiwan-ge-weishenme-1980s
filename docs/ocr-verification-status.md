@@ -79,7 +79,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B043](../ebook/review/batches/C8-B043.json) — 化学 II 105，PDF 214／印刷 201：蛋剖面图的「沈巴」和「蛋売」改回「泥巴」「蛋壳」；相邻图不改。
 - [C8-B044](../ebook/review/batches/C8-B044.json) — 物理 I 059，PDF 116／印刷 102：补回小孩踩壳图，恢复穹顶顶部和云。两幅都无图注；出处未明的线稿和 F074 原样保留。
 - [C8-B045](../ebook/review/batches/C8-B045.json) — 化学 II 024，PDF 65／印刷 52：将图中「茨粒」改回「橡胶颗粒」，不改其余文字。
-- Next: Chemistry II 101, PDF 209 / printed 196: confirm the full illustration and distinguish nearby prose from printed labels.
+- [C8-B046](../ebook/review/batches/C8-B046.json) — 化学 II 101，PDF 209／印刷 196：恢复完整厨房插图，图注仅录图内「盐」字。前页两幅番茄图留待单独核实归属。
+- Next: Plants I 063, PDF 155 / printed 140: compare the existing figure with its printed label 春化.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

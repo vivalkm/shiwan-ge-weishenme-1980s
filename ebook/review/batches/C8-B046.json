@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B046",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:101"
+  ],
+  "pdf_pages": [
+    209
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:101": "af807ee1a33d8bac3b2f17fe9e5e9b06d65ab8f10310e8a407f10724f8d4a26d"
+  },
+  "created_at": "2026-12-20T22:03:24.079Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:101"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B046-chemistry_2-101-partial.json",
+    "review/batches/C8-B046.json",
+    "assets/restored/chemistry_2/101-pickled-vegetables.png"
+  ],
+  "reviewed_pdf_pages": [
+    209
+  ],
+  "record_ids": [
+    "article-C8-B046-化学_2-101-partial"
+  ],
+  "observations": [
+    "The complete illustration on PDF 209 / printed 196 provides its own evidence. Grayscale 2x Rect(56,97,289,357), SHA-256 f03ed6f24be86573995bb3fabfc35241839c80bc67261d649b94ac6ddb5e4aaf. The picture has the label 盐 on the jar, but no separate caption. Two other contextual assets left unchanged."
+  ],
+  "next_action": "Plants I 063, PDF 155 / printed 140: compare the existing figure with its printed label 春化."
+}
