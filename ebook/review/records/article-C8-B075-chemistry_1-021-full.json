@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B075-化学_1-021-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:021",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "5c413ea49b96fe60fb373d11556a8a361e7687f89ff88880c90cacf145e3f855",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:50:32.807Z",
+  "method": "Visually compared the complete article on PDF 65–67 / printed 51–53, including both boundaries, title, all six paragraphs, original plaster illustration, and byline 刘有常. Restored the top figure label and removed the folio from the figure crop (PDF 66, grayscale 3x Rect(38,530,231,905)). The contextual science-review caveat is separate from original transcription: p006 is a historical demonstration involving a hazardous cobalt compound, suitable only with a clearly contextualized modern safety note; the historical content is not treated as a reader instruction.",
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-plaster-mold",
+      "before": "Crop omitted 石膏粉 and included folio 52.",
+      "after": "assets/restored/chemistry_1/021-plaster-mold-complete.png",
+      "why": "The original full plaster figure has three labels and no standalone caption; the printed page number is separate."
+    },
+    {
+      "target": "p005",
+      "before": "含水硫酸铜",
+      "after": "含水的硫酸铜",
+      "why": "The original prints 的 after 含水."
+    },
+    {
+      "target": "p006",
+      "before": "有趣清雨花；浅蓝色韵；藏红色；空气中水汽；推測",
+      "after": "有趣的晴雨花；浅蓝色的；成红色；空气中的水汽；推测",
+      "why": "Corrected dropped and misread text against PDF 67, retaining the historical passage."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Printed 51: centered article title after preceding separate article, then opening paragraph p001."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed 52: p001 continuation, p002, p003, start of p004 and the complete original in-flow plaster-mold art with `石膏粉 · 加水拌和 · 倒入模子`."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed 53: end p004, p005, p006, 刘有常 signature and the separate following title 《“干水”是水吗？》. No untranscribed article prose or figure."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B062-化学_1-021-heading.png",
+      "sha256": "250cab8a6f7a8f95f6c54543abe44ddac207017b77850990ab40960dc6cec11c",
+      "pdf_pages": [
+        65
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b075-021-plaster-mold-complete.png",
+      "sha256": "b0a2014d25ee887cf1323af4a61e808fae39229912c84f3696e032d1918936e3",
+      "pdf_pages": [
+        66
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b075-crystal-water-text.png",
+      "sha256": "f58784d8c52a2758b98a0c55d971ee8084189067a6c4f2844f191f97d9ef9ec2",
+      "pdf_pages": [
+        67
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B062-化学_1-021-byline.png",
+      "sha256": "defaaa23629211c3bf10c9154137d48d23d2a0a0b4f11c62e1fbdfb4a5f50027",
+      "pdf_pages": [
+        67
+      ]
+    }
+  ]
+}

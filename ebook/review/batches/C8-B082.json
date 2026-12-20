@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B082",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:035"
+  ],
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:035": "dcb071d69f6f05cbe30d90775ab07ff2dd7f76fd4f34dfcbea773473100a0d85"
+  },
+  "created_at": "2026-12-20T22:51:02.441562+00:00",
+  "completed": [
+    "化学_1:035"
+  ],
+  "sealed_articles": {
+    "化学_1:035": "article-C8-B082-化学_1-035-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/035.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B082-chemistry_1-035-full.json",
+    "review/batches/C8-B082.json",
+    "review/evidence/pilot/c8-b082-co-prevention-byline.png",
+    "assets/restored/chemistry_1/035-stove-venting-comparison.png"
+  ],
+  "reviewed_pdf_pages": [
+    94,
+    95
+  ],
+  "record_ids": [
+    "article-C8-B082-化学_1-035-full"
+  ],
+  "observations": [
+    "Resolved the original batch exception by direct PDF comparison. Modern carbon-monoxide prevention guidance remains separate from the original prose."
+  ],
+  "next_action": "Validate standard reader route with the original in-flow drawing and separate modern public-health guidance."
+}

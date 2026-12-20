@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B074-化学_1-017-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:017",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "30aa498ed1a1cf309215d84762b2d8d539a714eed535151ee5ff0798334620e2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:50:43.580Z",
+  "method": "Visually compared the entire article with the native scans on PDF 57–59 / printed 43–45; confirmed original heading, closing credit, paragraph boundaries, printed numeric estimates and both figures. The passage comparing uncontrolled and controlled energy release is non-operational historical discussion; no construction, use, or targeting instructions appear. Preserve the predictions in the dated original rather than silently modernizing them.",
+  "pdf_pages": [
+    57,
+    58,
+    59
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 / p003",
+      "before": "Several omitted particles and OCR isotope/numeric errors",
+      "after": "Restored original particles, 氘、氚 and 4万吨煤",
+      "why": "Printed page 43–44 continuity and clear glyphs/numerals on PDF 58."
+    },
+    {
+      "target": "p004",
+      "before": "OCR errors, dropped particles, and bottom figure text joined into the running sentence",
+      "after": "Restored the original continuous prose across PDF 58–59; retained the figure text only in its original image",
+      "why": "Printed label belongs to the illustration, not the prose; the paragraph continues with 足足可以使用10亿年呢！ on the next page."
+    },
+    {
+      "target": "p005 / p006 / p008",
+      "before": "Omitted particles and punctuation",
+      "after": "Restored original wording and punctuation from PDF 59",
+      "why": "Visible original wording is kept as written."
+    },
+    {
+      "target": "fig-fusion-concept / fig-coal-comparison",
+      "before": "An incomplete contextual crop of the first illustration and no second illustration",
+      "after": "Two complete original figures placed immediately after the relevant paragraphs",
+      "why": "Both complete images, including embedded labels, appear on PDF 58 without separate captions; the superseded gallery entry must not duplicate them."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Printed 43: heading begins after Chemistry I 016; p001–p002 and first lines of p003."
+    },
+    {
+      "pdf_page": 58,
+      "view": "full_page",
+      "note": "Printed 44: p003 continuation, p004 opening and both uncaptained original line-art figures; numeric figures preserved."
+    },
+    {
+      "pdf_page": 59,
+      "view": "full_page",
+      "note": "Printed 45: p004 ending, p005–p008, closing credit 刘有常 and end boundary."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b074-deuterium-fusion-text.png",
+      "sha256": "a213bdd390d933e8798565d8df43734fa87dd4c226f068b813809d3a4417833f",
+      "pdf_pages": [
+        58
+      ]
+    }
+  ]
+}

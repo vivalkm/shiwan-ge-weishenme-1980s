@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B082-化学_1-035-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:035",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "0a18af8351a5980910f383357f51b5d1e4dd5dff84bb129f801cdf1bdf34ca84",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:51:02.441562+00:00",
+  "method": "Visually compared all eight paragraphs and original stove comparison picture, numerical text, title, signed ending, and neighboring article boundaries with original PDF 94–95. Retained the historic prevention text faithfully; current public-health guidance is editorial rather than a transcription modification.",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-stove-venting-comparison",
+      "before": "trailing legacy scan crop",
+      "after": "assets/restored/化学_1/035-stove-venting-comparison.png",
+      "why": "Restored the complete original comparison drawing at the paragraph that starts directly above it on printed page 80; no printed caption."
+    },
+    {
+      "target": "p004",
+      "before": "所有窗户全关上",
+      "after": "所有的窗户全关上",
+      "why": "Restored the printed 的 in the native scan."
+    },
+    {
+      "target": "p005",
+      "before": "所需氧气",
+      "after": "所需的氧气",
+      "why": "Restored the printed 的 in the native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed 80: distinct title below previous article signature; p001–p003 and opening of p004; pair of original drawings without standalone caption."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed 81: continuation of p004 through p008, all printed numeric wording and signature 叶永烈; distinct next article heading follows."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b082-co-prevention-byline.png",
+      "sha256": "6e8eb476a6517de1a42e134f8b41259bd502c0e89f0d89bfd34586e04735f5f2",
+      "pdf_pages": [
+        95
+      ]
+    }
+  ]
+}

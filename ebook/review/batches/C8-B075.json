@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B075",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:021"
+  ],
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:021": "10012cc4539ea370ece95a3d4bdbf21571f6957faacdc5f177a8a36c7f90386f"
+  },
+  "created_at": "2026-12-20T22:50:32.807Z",
+  "completed": [
+    "化学_1:021"
+  ],
+  "sealed_articles": {
+    "化学_1:021": "article-C8-B075-化学_1-021-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/021.json",
+    "review/records/article-C8-B075-chemistry_1-021-full.json",
+    "review/batches/C8-B075.json",
+    "assets/restored/chemistry_1/021-plaster-mold-complete.png",
+    "review/evidence/pilot/c8-b075-crystal-water-text.png"
+  ],
+  "reviewed_pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "record_ids": [
+    "article-C8-B075-化学_1-021-full"
+  ],
+  "observations": [
+    "Visually compared the complete article on PDF 65–67 / printed 51–53, including both boundaries, title, all six paragraphs, original plaster illustration, and byline 刘有常. Restored the top figure label and removed the folio from the figure crop (PDF 66, grayscale 3x Rect(38,530,231,905)). The contextual science-review caveat is separate from original transcription: p006 is a historical demonstration involving a hazardous cobalt compound, suitable only with a clearly contextualized modern safety note; the historical content is not treated as a reader instruction."
+  ],
+  "next_action": "Bind the separate evidence-backed safety note before p006, then validate the one standard reader route and original figure."
+}
