@@ -6,13 +6,13 @@ and `page-mapping-and-review.md` for commands and limitations.
 
 ## Layout and identity
 
-- `电子版/source/volumes/<volume>.json`: volume metadata, PDF path/hash,
+- `ebook/source/volumes/<volume>.json`: volume metadata, PDF path/hash,
   ordered article IDs, legacy page map, page offset and mapping status.
-- `电子版/source/articles/<volume>/<NNN>.json`: authoritative article text,
+- `ebook/source/articles/<volume>/<NNN>.json`: authoritative article text,
   source references and imported publication metadata.
-- `电子版/source/context/`: copies of current catalog, concepts and illustration
+- `ebook/source/context/`: copies of current catalog, concepts and illustration
   indexes as JSON. Existing illustration files retain their paths.
-- `电子版/review/`: durable review records and coverage; `.work` is only a cache.
+- `ebook/review/`: durable review records and coverage; `.work` is only a cache.
 
 An article ID is `<volume>:<NNN>` (for example `数学_1:001`). This initial
 number is an immutable identity, not the title or eventual display position.
@@ -45,7 +45,7 @@ See `article.schema.json` for the machine-readable structural contract.
   },
   "provenance": {
     "baseline_path": "docs/migration/baseline.json",
-    "published_path": "电子版/data/vols/数学_1.js",
+    "published_path": "ebook/data/vols/数学_1.js",
     "published_article_sha256": "64 lowercase hexadecimal digits",
     "original_keys": ["n", "title", "author", "paras", "page", "last", "end"]
   },
@@ -115,7 +115,7 @@ Unchanged imported text always starts unverified, regardless of old proof edits.
 From the repository root:
 
 ```powershell
-python 电子版/tools/baseline.py check
+python ebook/tools/baseline.py check
 ```
 
 `capture` was used once to write `baseline.json` and refuses overwrite. The
@@ -129,9 +129,9 @@ fingerprint inventory, not a backup: preserve Git history and original assets.
 ## Import operations and C2 evidence
 
 ```powershell
-python 电子版/tools/import_source.py import
-python 电子版/tools/import_source.py check
-python 电子版/tools/test_import_source.py
+python ebook/tools/import_source.py import
+python ebook/tools/import_source.py check
+python ebook/tools/test_import_source.py
 ```
 
 The importer checks every frozen file hash before and after running. Newly added
@@ -149,7 +149,7 @@ the complete files left by an interruption. Run one importer at a time.
 After intentional proofreading edits it is expected to fail and must not be used
 to reset sources. C3 also intentionally changed frozen code and output: the
 importer's historical baseline checks now fail for that reason. Use
-`python 电子版/tools/source_build.py check` for ongoing source/build validation.
+`python ebook/tools/source_build.py check` for ongoing source/build validation.
 
 `import-report.json` contains completion totals, baseline hash, and canonical
 JSON hashes of all 1,847 imported files. Initial import and a no-op rerun passed;

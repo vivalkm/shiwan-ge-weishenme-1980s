@@ -90,7 +90,7 @@ for those articles are preserved.
 
 Keep editable JSON, figure assets and review evidence authoritative. Put
 curated knowledge records and accepted suggestions in versioned files outside
-`电子版/source/` and `电子版/review/`. Both trees participate in today's
+`ebook/source/` and `ebook/review/`. Both trees participate in today's
 publishing fingerprint. Make the database and indexes disposable build outputs.
 Keep user data in a separate store that survives rebuilding the collection.
 

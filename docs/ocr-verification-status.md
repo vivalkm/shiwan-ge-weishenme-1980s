@@ -48,19 +48,23 @@ scan-only restorations. No owner decision is pending for routine work.
 
 ## Working reader and records
 
-Continue in the existing Git worktree on `master`. The root entry opens `电子版/index.html` with verified site data generated alongside the offline reader. This fixes the legacy-data route that omitted modern notes and inline safety notices, including for `天文_1:056`. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
+Continue in the existing Git worktree on `master`. The root entry opens `ebook/index.html` with verified site data generated alongside the offline reader. This fixes the legacy-data route that omitted modern notes and inline safety notices, including for `天文_1:056`. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
 
-Open `电子版/.work/verified-reader-current/index.html`. The exceptions
+The pre-migration replacement patches and generated static exports were retired from the working tree. Their last complete Git snapshot is `813e8335`.
+
+The active checkout uses ASCII filenames under `ebook/` and for all 14 PDF files. Stable article IDs and the logical pointers in existing evidence remain unchanged. The physical path mapping keeps their proof hashes valid.
+
+Open `ebook/.work/verified-reader-current/index.html`. The exceptions
 overview is `review-index.html` in the same folder. After committing a change,
 refresh that one copy from the repository root:
 
 ```powershell
-python -B 电子版/tools/update_verified_reader.py --revision HEAD --sync-site-data
+python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data
 ```
 
 - [OCR workflow](ocr-verification-plan.md) and [reader roadmap](knowledge-library-plan.md)
 - [C7 validation](migration/c7-validation-report.md) and [historical exception snapshot](migration/c7-unresolved-articles.csv)
-- [Live batches](../电子版/review/batches), [scan evidence](../电子版/review/records), [open findings](../电子版/review/findings), and [modern note registry](../电子版/knowledge/modern-notes.json)
+- [Live batches](../ebook/review/batches), [scan evidence](../ebook/review/records), [open findings](../ebook/review/findings), and [modern note registry](../ebook/knowledge/modern-notes.json)
 
 Replace the checkpoint and queue as work advances. Keep detailed changes in
 Git and review records; use `git log -- docs/ocr-verification-status.md` for

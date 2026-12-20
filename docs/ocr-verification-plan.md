@@ -3,7 +3,7 @@
 ## Agreed direction
 
 Initialize authoritative, editable article files from the currently published
-text in `电子版/data/vols/*.js`. Preserve the existing published wording and
+text in `ebook/data/vols/*.js`. Preserve the existing published wording and
 already-applied corrections during this import. Proofread those source files
 against the original PDFs. Future builds generate reader data, pinyin, search,
 and HTML from the editable sources without changing their wording.
@@ -25,7 +25,7 @@ article splits, merges or changes its printed start.
 - The manifest reports 3,623 digitized pages; this is not independently verified
   PDF coverage or a count of all PDF pages.
 - All 14 volumes have `proof.json` correction files.
-- Raw OCR cache belongs under ignored `电子版/.work/ocr/` and is absent here.
+- Raw OCR cache belongs under ignored `ebook/.work/ocr/` and is absent here.
 - Historical OCR uses macOS Vision. The initial Windows checkout lacked the
   PDF/Python dependencies checked during review. C3 installed project-local
   pypinyin for publishing; PDF comparison dependencies remain future work.
@@ -72,8 +72,8 @@ editable baseline from regenerated output after proofreading begins.
   and refresh the affected verification records before the final rebuild.
 - Support titles, paragraphs, captions, equations, tables and missing blocks,
   rather than relying exclusively on short `from`/`to` replacements.
-- Preserve legacy correction files as historical inputs. The imported published
-  text already incorporates corrections that successfully applied at its build.
+- The legacy correction files are preserved in Git revision `813e8335`. The
+  editable text already incorporates the corrections applied at import.
 - Persist review decisions with PDF page/crop reference, before/after text,
   reason, reviewer/method, timestamp and source revision/hash. Retain no-change
   reviews and unresolved readings too.

@@ -14,4 +14,4 @@ PDF 1–14 were inspected without changing their inclusion or page-mapping statu
 
 No main Q&A appears on these pages. PDF 15 opens the body at printed page 1. PDF 249 closes the body at printed page 235, with no subsequent endmatter. Preface and contents page numbering are independent of the body; none of these 14 pages is silently treated as excluded.
 
-Visual reference: [front-matter contact sheet](../../电子版/review/evidence/pilot/animals-ii-front-matter.svg).
+Visual reference: [front-matter contact sheet](../../ebook/review/evidence/pilot/animals-ii-front-matter.svg).

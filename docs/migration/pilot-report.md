@@ -5,7 +5,7 @@ mathematics, animals and plants. Fifteen complete articles have current,
 hash-bound transcription evidence. Thirty-five pages have complete derived
 article coverage; five viewed pages also contain unreviewed neighboring text.
 The rest of the collection remains unverified. References and batch records are
-under `电子版/review/pilot/` and `电子版/review/batches/`.
+under `ebook/review/pilot/` and `ebook/review/batches/`.
 
 The pilot repaired missing words and punctuation, digit/symbol confusion,
 misassigned authors, lost formulas, flattened numbered data and tables, diagram
@@ -20,7 +20,7 @@ and spellings were retained.
 
 `pilot-report.json` contains reproducible field-level differences, batch elapsed
 times, rejected suspicions and second-pass discoveries. Run
-`python 电子版/tools/pilot_report.py` to regenerate it from retained inputs.
+`python ebook/tools/pilot_report.py` to regenerate it from retained inputs.
 
 | Field | Baseline characters | Reference characters | Changed spans | Removed | Added |
 | --- | ---: | ---: | ---: | ---: | ---: |

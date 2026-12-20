@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>十万个为什么 · 页面迁移</title></head>
+<body>
+<p id="message">找不到这个页面。请从项目首页打开阅读器。</p>
+<script>
+  var parts;
+  try { parts = decodeURI(location.pathname).split('/'); } catch (_) { parts = []; }
+  var old = parts.indexOf('电子版');
+  if (old > 0) {
+    var tail = parts.slice(old + 1);
+    if (!tail[0] || tail[0] === 'index.html' || tail[0] === 'export') {
+      var hash = location.hash;
+      if (!hash && tail[0] === 'export' && /_[12]$/.test(tail[1] || '')) {
+        var route = new URLSearchParams({v: '《十万个为什么》' + tail[1]});
+        var article = /^(\d{3})\.html$/.exec(tail[2] || '');
+        if (article) route.set('n', String(Number(article[1])));
+        hash = '#' + route;
+      }
+      location.replace(parts.slice(0, old).map(encodeURIComponent).join('/') +
+        '/ebook/index.html' + location.search + hash);
+    }
+  }
+</script>
+</body></html>

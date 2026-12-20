@@ -29,7 +29,7 @@ intended body scope to 3,623 pages. Two high-priority findings remain open:
 
 These are source-boundary/content findings, not disagreements with the sampled
 PDF-to-printed-page offsets. No book text or article boundaries were changed in C4.
-Evidence and exact next actions live in `电子版/review/findings/`.
+Evidence and exact next actions live in `ebook/review/findings/`.
 
 ## Durable layout
 
@@ -56,11 +56,11 @@ From the repository root, install the standalone renderer only when PDF reading
 or rendering is needed (publishing itself does not import it):
 
 ```powershell
-python -m pip install --target 电子版/.work/pdf-vendor --no-deps -r 电子版/requirements-review.txt
-python 电子版/tools/review.py inventory
-python 电子版/tools/review.py check
-python 电子版/tools/review.py render --vol 数学_1 --pages 15,16 --dpi 300
-python 电子版/tools/review.py draft --article 数学_1:001
+python -m pip install --target ebook/.work/pdf-vendor --no-deps -r ebook/requirements-review.txt
+python ebook/tools/review.py inventory
+python ebook/tools/review.py check
+python ebook/tools/review.py render --vol 数学_1 --pages 15,16 --dpi 300
+python ebook/tools/review.py draft --article 数学_1:001
 ```
 
 The renderer is pinned to PyMuPDF 1.26.7. Poppler was unavailable in this Windows
@@ -77,7 +77,7 @@ After intentionally changing an article's page range, block page references, or
 volume membership, reconcile associations explicitly:
 
 ```powershell
-python 电子版/tools/review.py inventory --refresh
+python ebook/tools/review.py inventory --refresh
 ```
 
 The old coverage is archived, the new candidate article/page associations are
@@ -164,8 +164,8 @@ statistics. End-to-end completeness remains a C6/C7 requirement.
 From the repository root, run:
 
 ```powershell
-python 电子版/tools/review_batch.py resume C6-B001
-python 电子版/tools/review_batch.py compare C6-B001
+python ebook/tools/review_batch.py resume C6-B001
+python ebook/tools/review_batch.py compare C6-B001
 ```
 
 Open the printed HTML path for a page-by-page comparison. A dot flags an open

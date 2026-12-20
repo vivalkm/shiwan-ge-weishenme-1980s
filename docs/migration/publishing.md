@@ -1,23 +1,28 @@
 # Publishing editable sources (C3)
 
+This is the historical C3 workflow. The current reader workflow is in the
+[README](../../README.md). The pre-migration corrections and generated exports
+are available in Git revision `813e8335`. To replay the frozen C1 baseline, use
+its capture revision `ed794f19`.
+
 ## Normal workflow
 
 From the repository root:
 
 ```powershell
-python 电子版/tools/swhy.py setup
-python 电子版/tools/swhy.py build
-python 电子版/tools/swhy.py export
-python 电子版/tools/swhy.py smoke
+python ebook/tools/swhy.py setup
+python ebook/tools/swhy.py build
+python ebook/tools/swhy.py export
+python ebook/tools/swhy.py smoke
 ```
 
 `setup` needs only Python and `pypinyin==0.55.0` for this workflow. The package is
 installed under ignored `.work/vendor`; dependencies are recorded in
-`电子版/requirements-publish.txt`. macOS Vision, Swift and Poppler are not
+`ebook/requirements-publish.txt`. macOS Vision, Swift and Poppler are not
 required to publish edited text. Original PDFs and illustration assets remain
 required reference inputs; validation checks their identities/references.
 
-Edit `电子版/source/articles/<volume>/<NNN>.json`, not generated files. Edit
+Edit `ebook/source/articles/<volume>/<NNN>.json`, not generated files. Edit
 figure captions in `source/context/illus.json`. Then build, export and smoke.
 No legacy correction patches are reapplied and no OCR cleanup is performed.
 The complete editable-source hashes are included in the generated manifest
