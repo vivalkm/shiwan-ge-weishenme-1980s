@@ -1,6 +1,6 @@
 # OCR verification status
 
-**Last checked:** 2026-12-19 (Pacific). The installed reader’s exact source revision is in its build marker.
+**Last checked:** 2026-12-20 (Pacific). The installed reader’s exact source revision is in its build marker.
 
 The goal is a faithful digital edition of the 14 scanned books in the existing
 reader. OCR verification, modern context, and publication are separate decisions.
@@ -61,7 +61,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B025](../ebook/review/batches/C8-B025.json) — 物理 II 004，PDF 19／印刷 5：在 p001 后恢复原书无图注的热水瓶插图；不改正文，F084 保留。
 - [C8-B026](../ebook/review/batches/C8-B026.json) — 植物 II 122，PDF 241／印刷 226：篇名「陽夜愁」改回「隔夜愁」，并补上「百日鲜」之后的右引号；F051 保留。
 - [C8-B027](../ebook/review/batches/C8-B027.json) — 物理 I 119，PDF 242／印刷 228：按两块图牌还原声速、光速算式及 ✓／×，去掉误收的正文；F083 保留。
-- Next: Chemistry I 036, PDF 96 / printed 82, upper-left: verify the uncaptured glucose-spoon drawing and its paragraph placement; do not alter the separate lower diagram or body.
+- [C8-B028](../ebook/review/batches/C8-B028.json) — 化学 I 036，PDF 96／印刷 82：在 p002 与 p003 之间恢复左上角葡萄糖插图；保留图内标签，不另造图注。正文、下方独立插图和收录状态不变。
+- Next: Chemistry I 036, PDF 95–96 / printed 81–82: compare p002’s nonprocedural dissolution explanation across the page break; leave the lower figure and unrelated paragraphs alone.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
