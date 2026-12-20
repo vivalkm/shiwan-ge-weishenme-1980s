@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B001",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:083"
+  ],
+  "pdf_pages": [
+    151,
+    152
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:083": "637bb32c17c8901f665d90274555d6c73ad1e68d023937ae808d753726a22030"
+  },
+  "created_at": "2026-12-20T05:12:43.255272+00:00",
+  "completed": [],
+  "remaining": [
+    "物理_2:083"
+  ],
+  "findings": [
+    "F092"
+  ],
+  "unresolved": [
+    "F092 remains open; this review covers only the indicated portions of PDF 151."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/083.json",
+    "review/findings/F092.json",
+    "review/records/article-C8-B001-physics_2-083-partial.json",
+    "review/batches/C8-B001.json",
+    "review/evidence/pilot/c8-b001-birds-title.png",
+    "assets/restored/physics_2/083-birds-on-wires.png"
+  ],
+  "reviewed_pdf_pages": [
+    151
+  ],
+  "record_ids": [
+    "article-C8-B001-物理_2-083-partial"
+  ],
+  "observations": [
+    "Compared the heading and opening paragraph; located the uncaptioned birds drawing after p001. No changes to the passage on editorial hold."
+  ],
+  "next_action": "Recheck Plant II article 066 on PDF 141 with the saved heading crop."
+}

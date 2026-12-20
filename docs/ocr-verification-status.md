@@ -31,6 +31,11 @@ scan-only restorations. No owner decision is pending for routine work.
 | Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Prefer direct follow-ups over a shared keyword. Distinguish printed references from editorial recommendations. Seven ambiguous editorial pointers stay inactive until their destinations are proven. Keep both separate from the original text. |
 | Reader | Maintain one reader from the editable sources on local `master`. Refresh the existing build after a content change. |
 
+## Scan follow-up checkpoint
+
+- [C8-B001](../ebook/review/batches/C8-B001.json) — 物理_2:083, PDF 151: bounded scan correction recorded; F092 remains open. `review.py status` passed with 1,635 verified articles and 166 open findings.
+- Next: Recheck Plant II article 066 on PDF 141 with the saved heading crop.
+
 ## Review rules
 
 - Compare text, symbols, figures, captions, and boundaries with the PDF itself.
