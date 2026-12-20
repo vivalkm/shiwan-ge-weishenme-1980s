@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B031",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:008"
+  ],
+  "pdf_pages": [
+    30
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:008": "85f0a3a196950ee68fa8be03915017de461b7cd1d6a8678a57a915ba4c4f833f"
+  },
+  "created_at": "2026-12-20T18:58:25.686Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:008"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B031-chemistry_2-008-partial.json",
+    "review/batches/C8-B031.json",
+    "review/evidence/pilot/c8-b031-wool-acrylic.png"
+  ],
+  "reviewed_pdf_pages": [
+    30
+  ],
+  "record_ids": [
+    "article-C8-B031-化学_2-008-partial"
+  ],
+  "observations": [
+    "Visual scan comparison of the indicated caption only, PDF 30 / printed 17. Grayscale 1.4x crop Rect(370,615,630,884). No other passages or release status changed."
+  ],
+  "next_action": "Chemistry II 069, PDF 151 / printed 138: verify the bottle label 芳樟醇."
+}

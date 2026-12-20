@@ -64,7 +64,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B028](../ebook/review/batches/C8-B028.json) — 化学 I 036，PDF 96／印刷 82：在 p002 与 p003 之间恢复左上角葡萄糖插图；保留图内标签，不另造图注。正文、下方独立插图和收录状态不变。
 - [C8-B029](../ebook/review/batches/C8-B029.json) — 物理 I 103，PDF 208／印刷 194：上方插图图注「超声波清选器」改回「超声波清洗器」。另对照化学 I 036 的 PDF 95–96，p002 跨页正文与原书一致，无需改动。
 - [C8-B030](../ebook/review/batches/C8-B030.json) — 物理 II 119，PDF 219／印刷 205：p001 补回「多的可达」里的「的」。
-- Next: Chemistry II 008, PDF 30 / printed 17: compare both fabric labels.
+- [C8-B031](../ebook/review/batches/C8-B031.json) — 化学 II 008，PDF 30／印刷 17：补录图内「腈纶」标签。
+- Next: Chemistry II 069, PDF 151 / printed 138: verify the bottle label 芳樟醇.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
