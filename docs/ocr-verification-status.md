@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,707 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,709 |
-| Figures in the reader | 2,727 |
+| Scan-verified original articles | 1,711 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,713 |
+| Figures in the reader | 2,732 |
 | Sourced modern notes (not including contextual safety notes) | 169 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 205 |
+| Review-index entries without an available reader article | 201 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -144,7 +144,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：化学 II 082、083、087、089、098；原书文字和原图照录，安全提示与现代科学说明另列。089 的图、文使用不同单位，未改写底本。
 - 最近全文收录：化学 II 101、104、105（发酵腌菜、鸡蛋储藏和皮蛋），校对原文、恢复插图，旧式做法另加现代食品安全说明。095 仅校订独立的普通段落，不再列为下一篇。
 - 最近全文收录：化学 II 108、112、115、117、118。旧式保存、叮咬和皮肤处理照录原书，并在相关段落前加现代安全说明。
-- Next: 化学 II 已完成本轮逐篇复核；继续天文 I 061、087 和地学 I 088、113、118；天文 I 096 已完成独立 OCR 校订，暂不全文收录。仍暂缓的篇目留在待审表，不重复核对同一问题。
+- 最近全文收录：天文 I 061、087，地学 I 088、113。历史日食观察文字与插图保留，但在前面明确提示现代安全做法。数学 I 067 合并底稿不得重复收录：其前两个独立原文已在阅读器，第三个仍待审。
+- Next: 地学 I 118 另存局部校订，接续气象 I 128 与物理 I 034、035、046。气象 I 091 是归档合并底稿，台风眼正文已单独收录。天文 I 096 的普通段落已校订，不再重复。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

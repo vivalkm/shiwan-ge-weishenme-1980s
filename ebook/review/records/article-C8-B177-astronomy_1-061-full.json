@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B177-天文_1-061-full",
+  "kind": "article_transcription",
+  "article_id": "天文_1:061",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "7dbaf484eb3f6f01c5617b6ec8d217c5fcbcfed472d6820906f526dc10f32934",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:50:54.164Z",
+  "method": "Compared complete native scans, heading, every paragraph, artwork, credit and following title. Original paragraph wording remains unchanged. Verified three uncaptained figures as separate clipped PNGs from PDF144, with source rectangles and SHA-256 in the batch and article; the incomplete legacy gallery crop is superseded. The publication safety context is a separate sourced modern note, not a change to original text or a recommendation of its obsolete methods.",
+  "pdf_pages": [
+    143,
+    144,
+    145,
+    146
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001–p009",
+      "before": "Unbound paragraph scan locations",
+      "after": "Exact PDF page spans recorded; all original strings unchanged",
+      "why": "The native originals on PDF 143–146 establish the paragraph spans."
+    },
+    {
+      "target": "figures on PDF 144",
+      "before": "One clipped legacy trailing image",
+      "after": "Three complete scan-derived standalone inline figures as printed",
+      "why": "The original includes two side drawings beside p005 and a complete three-part lower row. No invented labels or duplicated trailing image."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Printed p129: distinct heading below previous byline; compared opening p001."
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Printed p130: compared p002–p005 and all original art. The complete separate drawings are next to the related original paragraphs; no printed captions, tables or formulas."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Printed p131: compared p006–p007 and the first part of p008, retaining the historical source verbatim without endorsement."
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Printed p132: compared p008 continuation, p009, 张翼轸 credit, and following independent article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-heading.png",
+      "sha256": "343f9448f6a46fddc112404be7f02d90fbfdc3685212e5c25e6b029692f26e94",
+      "pdf_pages": [
+        143
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-byline.png",
+      "sha256": "11ac6c266b85d26492a9d5c79da649dfea35a566d78f3ab0f93a02aa1fdcdc80",
+      "pdf_pages": [
+        146
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B146-天文_1-061-next-heading.png",
+      "sha256": "2258cc112d57cb00a378907d981ddd34955f98a9219c3b95efce775c628d0f23",
+      "pdf_pages": [
+        146
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "F006",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "天文_1",
@@ -19,9 +19,15 @@
   ],
   "summary": "Astronomy I 087 contains historical telescope-viewing advice without a reader safety caveat. The earlier full seal is no longer active.",
   "evidence_record_ids": [
-    "article-C6-B151-天文_1-087-1d5cf498a5"
+    "article-C6-B151-天文_1-087-1d5cf498a5",
+    "article-C8-B175-天文_1-087-full"
   ],
   "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
   "recorded_at": "2026-12-17T23:27:59.785942+00:00",
-  "next_action": "Keep the archive untouched. Decide on safe non-procedural reader-facing treatment before release."
+  "next_action": "No remaining OCR verification task; keep the safety notice before the historical viewing remarks.",
+  "resolution": "Native PDF 205–207 confirms complete historical text, figure, credit and boundary. Existing optics risk is explicitly addressed by sourced reader safety notices anchored before the affected paragraphs; original wording is not changed editorially.",
+  "resolved_at": "2026-12-20T23:52:45.620819+00:00",
+  "resolved_article_ids": [
+    "天文_1:087"
+  ]
 }

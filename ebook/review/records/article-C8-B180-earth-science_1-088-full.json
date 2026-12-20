@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B180-地学_1-088-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:088",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "428c78ee5db68965f5f56eeefc10e721ebf6394c11436ea5ae44393c589c9bb2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:51:16.202839+00:00",
+  "method": "Visually verified the entire article on PDF 218–220 / printed 205–207, printed title and author, native paragraph boundaries, figure and its original lettering, and the original pinyin addendum. Factual scan match does not endorse the historical use of mineral springs as treatments.",
+  "pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mineral-spring",
+      "before": "omitted original art",
+      "after": "assets/restored/地学_1/088-mineral-spring.png",
+      "why": "Restored the native two-part thermal-spring picture, including print on the sign within the drawing. No printed standalone caption."
+    },
+    {
+      "target": "p002",
+      "before": "冒出来能医洽",
+      "after": "冒出来的能医治",
+      "why": "Exact native scan reading."
+    },
+    {
+      "target": "p002",
+      "before": "咱们党和政府",
+      "after": "咱们的党和政府",
+      "why": "Exact native scan reading."
+    },
+    {
+      "target": "p002",
+      "before": "潼〔tong］",
+      "after": "潼",
+      "why": "Native original explicitly prints 潼〔tóng〕. Preserve the original gloss in this dated scan evidence, not malformed inline OCR in the display body; use the unified pinyin treatment."
+    },
+    {
+      "target": "p005",
+      "before": "用它来洗溪",
+      "after": "用它来洗澡",
+      "why": "Exact native scan reading."
+    },
+    {
+      "target": "p005",
+      "before": "有矿泉水在地下",
+      "after": "有的矿泉水在地下",
+      "why": "Exact native scan reading."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Printed 205: native title and p001."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Printed 206: p002–p004 and opening p005. Confirmed native original annotation 潼〔tóng〕, preserving the printed reading in evidence."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed 207: p005 continuation, native two-part hot-spring picture and signature 石工 before distinctive next title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b180-mineral-water-byline.png",
+      "sha256": "707ccd23f3dbd2d494a840efb23b3c7082159172032be11d5acff9465ba13367",
+      "pdf_pages": [
+        220
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b180-mineral-water-tong-gloss.png",
+      "sha256": "f01fd3ff5a1a278af6858dfbb9c1081bf48815c318244b4aa084e4239a758d79",
+      "pdf_pages": [
+        219
+      ]
+    }
+  ]
+}

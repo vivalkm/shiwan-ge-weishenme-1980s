@@ -5333,6 +5333,106 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "天文_1:061",
+      "articleTitle": "为什么人们看日食时，要用一片涂了墨的玻璃？",
+      "contentSha256": "7dbaf484eb3f6f01c5617b6ec8d217c5fcbcfed472d6820906f526dc10f32934",
+      "note": {
+        "text": "原书介绍的是旧式观测方法。墨涂玻璃、熏黑玻璃、普通墨镜、薄云和日落的昏暗都不能保护眼睛。偏食、环食和全食前后，要使用符合 ISO 12312-2 的可靠日食观测器；望远镜、双筒镜和相机则需要安装在物镜前的专用太阳滤镜。只有在太阳明亮表面完全被月球遮住的全食短暂阶段，才可裸眼观看；不确定时不要直视，可以看正规直播。",
+        "sources": [
+          {
+            "title": "美国 NASA：日食观测安全",
+            "url": "https://science.nasa.gov/eclipses/safety/"
+          },
+          {
+            "title": "美国天文学会：安全观测日食",
+            "url": "https://eclipse.aas.org/eye-safety/safe-viewing"
+          }
+        ],
+        "safety": {
+          "warning": "不要用涂墨或熏黑的玻璃看太阳，也不要裸眼直视。太阳光可能在没有痛感时造成永久视网膜损伤。",
+          "affectedBlocks": [
+            "p001",
+            "fig-historical-filter",
+            "fig-historical-viewing",
+            "p006",
+            "p008"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "天文_1:087",
+      "articleTitle": "为什么行星也有圆缺变化？",
+      "contentSha256": "47b9d8670d28b85b24db8ce06b4cf40ad6fdd07f6f609f5864f437d649a8ab2f",
+      "note": {
+        "text": "金星的圆缺来自太阳照亮它的那一面与地球观测方向的变化。原书把冥王星列入行星；国际天文学联合会从 2006 年起将它归为矮行星，太阳系现有八颗行星。",
+        "sources": [
+          {
+            "title": "国际天文学联合会：2006 年行星定义决议",
+            "url": "https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx"
+          },
+          {
+            "title": "美国 NASA：太阳观测的眼睛安全",
+            "url": "https://science.nasa.gov/eclipses/safety/"
+          }
+        ],
+        "safety": {
+          "warning": "太阳附近观测金星有风险。不要用望远镜或双筒镜在太阳附近搜索金星；光学仪器让太阳光集中，可能造成永久眼伤。",
+          "affectedBlocks": [
+            "p004",
+            "p005",
+            "p006"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "地学_1:113",
+      "articleTitle": "为什么在有孔雀石的地方，能找到铜矿？",
+      "contentSha256": "b70b218a158db175bd97243826fc342105193411ba2039da6727eeba3217c932",
+      "note": {
+        "text": "孔雀石是一种含铜矿物，能提示附近可能有铜矿化，但不能证明地下有值得开采的矿床。地质人员还需要测定矿石含铜量、矿体范围等。",
+        "sources": [
+          {
+            "title": "美国 NIOSH：氯化氢与盐酸的危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0332.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要用盐酸在家鉴别矿石；盐酸能灼伤眼睛和皮肤。",
+          "affectedBlocks": [
+            "p003",
+            "p004"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "地学_1:088",
+      "articleTitle": "为什么有的矿泉水能治病？",
+      "contentSha256": "428c78ee5db68965f5f56eeefc10e721ebf6394c11436ea5ae44393c589c9bb2",
+      "note": {
+        "text": "泉水的温度和矿物含量各不相同，但并不因此能治疗原书列举的疾病。某些地下水含天然放射性物质；这种暴露不能当成疗法。",
+        "sources": [
+          {
+            "title": "美国疾控中心：野外饮水的安全",
+            "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
+          },
+          {
+            "title": "美国环保署：饮用水中的天然放射性核素",
+            "url": "https://www.epa.gov/radtown/natural-radionuclides-public-drinking-water"
+          }
+        ],
+        "safety": {
+          "warning": "不要用泡温泉或饮用矿泉水代替诊疗，也不要直接饮用未经检测的天然泉水；看起来清澈也可能含病原体或有害物质。",
+          "affectedBlocks": [
+            "p002",
+            "p005"
+          ]
+        }
+      }
     }
   ]
 }

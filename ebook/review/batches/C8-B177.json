@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "C8-B177",
+  "status": "complete",
+  "volume_id": "天文_1",
+  "article_ids": [
+    "天文_1:061"
+  ],
+  "pdf_pages": [
+    143,
+    144,
+    145,
+    146
+  ],
+  "input_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "input_article_sha256": {
+    "天文_1:061": "ea7bee6ed97936d5683d97605b1f42eea397c803c3cb0c1a02929fe005d33eb6"
+  },
+  "created_at": "2026-12-20T23:50:54.164Z",
+  "completed": [
+    "天文_1:061"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "天文_1:061": "article-C8-B177-天文_1-061-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/astronomy_1/061.json",
+    "review/records/article-C8-B177-astronomy_1-061-full.json",
+    "review/batches/C8-B177.json",
+    "source/context/illus.json",
+    "assets/restored/astronomy_1/061-historical-filter.png",
+    "assets/restored/astronomy_1/061-eclipse-disc.png",
+    "assets/restored/astronomy_1/061-historical-viewing.png"
+  ],
+  "reviewed_pdf_pages": [
+    143,
+    144,
+    145,
+    146
+  ],
+  "record_ids": [
+    "article-C8-B177-天文_1-061-full"
+  ],
+  "observations": [
+    "Printed p129: distinct heading below previous byline; compared opening p001.",
+    "Printed p130: compared p002–p005 and all original art. The complete separate drawings are next to the related original paragraphs; no printed captions, tables or formulas.",
+    "Printed p131: compared p006–p007 and the first part of p008, retaining the historical source verbatim without endorsement.",
+    "Printed p132: compared p008 continuation, p009, 张翼轸 credit, and following independent article heading.",
+    "PDF144 fig-historical-filter at [35,539,151,689] (2.2× grayscale), SHA-256 2a8bc69c6860477101bb14eea0176da888a5e238750787e0aecfdfec8a987ef0.",
+    "PDF144 fig-eclipse-disc at [475,537,555,612] (2.45× grayscale), SHA-256 69cffe024a37af57be617c77208f8e9b93902bedc350ead6664fe1ca4e70c3d5.",
+    "PDF144 fig-historical-viewing at [34,733,581,912] (1.37× grayscale), SHA-256 b160b32aa5fe6f95da71a6e3f015ab13a5476e761a05985edec5721ac98d580f.",
+    "Publication requires the modern eye safety note before the first historic premise/depiction and adjoining repeated placements; the note must explicitly reject improper filters and low-angle naked-eye viewing."
+  ],
+  "next_action": "Verify the complete reader article with its required modern inline safety notice and no duplicate gallery art."
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B175-天文_1-087-full",
+  "kind": "article_transcription",
+  "article_id": "天文_1:087",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "47b9d8670d28b85b24db8ce06b4cf40ad6fdd07f6f609f5864f437d649a8ab2f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:50:20.805Z",
+  "method": "Recompared native title, six paragraphs, complete Venus phases drawing and printed labels, 章兴飞 credit, and next separate heading in PDF 205–207 / printed 191–193. The historical list of planets is retained as published and near-Sun observation references are not current telescope safety advice. Previous C6 verification proof did not seal the reader entry.",
+  "pdf_pages": [
+    205,
+    206,
+    207
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "因此外行星",
+      "after": "因此，外行星",
+      "why": "Native comma is visible at line end on PDF 207 / printed 193."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "Printed 191, Rect(50,90,666,920): original top-of-page heading, p001–p003, and p004 opening."
+    },
+    {
+      "pdf_page": 206,
+      "view": "full_page",
+      "note": "Printed 192, Rect(40,85,672,968): existing faithful Venus-phase diagram and its 地球 and 上合 labels; p004 continuation through p005 start."
+    },
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 193, Rect(42,95,667,552) and Rect(43,487,664,694): p005 closing, p006 comma and punctuation, exact 章兴飞 and independent next title 《太阳系的其他行星上有没有生物？》."
+    }
+  ],
+  "images": []
+}

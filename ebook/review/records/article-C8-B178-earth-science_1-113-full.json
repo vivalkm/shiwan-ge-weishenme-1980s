@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B178-地学_1-113-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:113",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "b70b218a158db175bd97243826fc342105193411ba2039da6727eeba3217c932",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:49:17.025Z",
+  "method": "对照原书两个 PDF 页，核对篇题、署名、四段正文、数字、旧用字、标点、篇界及有无插图。",
+  "pdf_pages": [
+    269,
+    270
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "铜绣",
+      "after": "铜锈",
+      "why": "印刷第257页原书是「锈」。"
+    },
+    {
+      "target": "p004",
+      "before": "引人注目。所以",
+      "after": "引人注目，所以",
+      "why": "印刷第257页的末段原书为逗号。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 269,
+      "view": "full_page",
+      "note": "印刷页256；确认上一篇结束、上一张图不属于本篇，本篇题头与首两段核对。"
+    },
+    {
+      "pdf_page": 270,
+      "view": "full_page",
+      "note": "印刷页257；核对后两段、原书旧用字、署名（刘颖）和下篇题头。本篇无插图。"
+    }
+  ],
+  "images": []
+}

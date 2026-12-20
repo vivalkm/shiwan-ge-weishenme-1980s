@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B181",
+  "status": "blocked",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:118"
+  ],
+  "pdf_pages": [
+    281,
+    282,
+    283,
+    284
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:118": "ddfa0c5a14c3eb8020e8b4fa2b069c61f1aa680b1a9c1035c69e8acf3ca6f40f"
+  },
+  "created_at": "2026-12-20T23:51:11.823Z",
+  "completed": [],
+  "remaining": [
+    "地学_1:118"
+  ],
+  "findings": [],
+  "unresolved": [
+    "仅校对独立的民用遥感部分；含真实大规模袭击经过的历史开头未转录核对，保留现有存档和阅读器待审状态。",
+    "扫描左栏竖图与下方示意图有连续版式关系；沿用 C8-B010 的下方图标签证据，本批未改图。"
+  ],
+  "changed_files": [
+    "source/articles/earth-science_1/118.json",
+    "review/records/article-C8-B181-earth-science_1-118-partial.json",
+    "review/batches/C8-B181.json"
+  ],
+  "reviewed_pdf_pages": [
+    281,
+    282,
+    283,
+    284
+  ],
+  "record_ids": [
+    "article-C8-B181-地学_1-118-partial"
+  ],
+  "observations": [
+    "仅修复两处独立民用遥感 OCR；保留原书整篇存档，不加节选，不列为全文核对。",
+    "PDF281：仅本页下部民用遥感定义及其后一段；原缩进表明为独立段。",
+    "PDF282：核对民用章节的跨页续句；原印卫星早期年份不是 OCR 更正对象。",
+    "PDF283：仅民用遥感传感和数据接收的段落及民用图版。",
+    "PDF284：接续第283页末句；确认「发射回来的电压讯号」和末尾民用段落。"
+  ],
+  "next_action": "保持待审；继续按原目录核对下一篇。"
+}

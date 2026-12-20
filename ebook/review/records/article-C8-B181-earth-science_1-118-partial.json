@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B181-地学_1-118-partial",
+  "kind": "article_transcription",
+  "article_id": "地学_1:118",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "853aea84c0a2e52a997457d102f079ddb064a7d07f609968eb16b399622df899",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:51:11.823Z",
+  "method": "仅比较原页独立民用遥感技术正文与跨页衔接，未验证历史袭击部分。",
+  "pdf_pages": [
+    281,
+    282,
+    283,
+    284
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p004/p011",
+      "before": "遥感定义与民用问题合并为一段",
+      "after": "在「能不能用这个」前恢复原独立段落，并按页码绑定",
+      "why": "印刷第268页有明确缩进。"
+    },
+    {
+      "target": "p007",
+      "before": "发射回来，把电压讯号",
+      "after": "发射回来的电压讯号",
+      "why": "印刷第270–271页断句相接，无逗号或「把」。"
+    }
+  ],
+  "unresolved": [
+    "仅校对独立的民用遥感部分；含真实大规模袭击经过的历史开头未转录核对，保留现有存档和阅读器待审状态。",
+    "扫描左栏竖图与下方示意图有连续版式关系；沿用 C8-B010 的下方图标签证据，本批未改图。"
+  ],
+  "evidence": [],
+  "images": []
+}
