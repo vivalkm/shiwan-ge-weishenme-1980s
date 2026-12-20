@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B008",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:123"
+  ],
+  "pdf_pages": [
+    243
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:123": "16603d0e12d13398701388a7bf15cc5136f15a28b337c4f3849219437d39df46"
+  },
+  "created_at": "2026-12-20T05:33:31.987Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:123"
+  ],
+  "findings": [
+    "F052"
+  ],
+  "unresolved": [
+    "F052 remains open for the separate article in the legacy combined entry; no boundary, publication status or whole-article verification was changed."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/123.json",
+    "review/findings/F052.json",
+    "review/records/article-C8-B008-plants_2-123-partial.json",
+    "review/batches/C8-B008.json",
+    "review/evidence/pilot/c8-b008-leaf-color-p001.png"
+  ],
+  "reviewed_pdf_pages": [
+    243
+  ],
+  "record_ids": [
+    "article-C8-B008-植物_2-123-partial"
+  ],
+  "observations": [
+    "Compared only the opening paragraph on leaf color, PDF page 243 / printed page 228. Cropped its three relevant lines from page index 242, unrotated Rect(190, 773, 588, 870) at 3× grayscale. The page also shows an uncaptained seedling drawing beside p001; this batch does not move or newly register the figure and does not review any later paragraph or separately headed material."
+  ],
+  "next_action": "Continue with a directly checkable original-text, caption or pronunciation issue in the existing review-index cohort. Track the uncaptained seedling drawing at Plant II :123 PDF 243 / printed 228 separately; do not use it to clear F052."
+}
