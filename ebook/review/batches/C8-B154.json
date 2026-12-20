@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B154",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:061"
+  ],
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:061": "addc752db9860ba7001ba7d179883c06e88afb3faf804b471f8e66aeb9ece0c9"
+  },
+  "created_at": "2026-12-20T23:36:33.335Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:061"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The later material about preparing a flammable gel, associated apparatus drawings, and historical military-fuel content were outside scope and were not changed. Full-article hold remains."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_2/061.json",
+    "review/records/article-C8-B154-chemistry_2-061-partial.json",
+    "review/batches/C8-B154.json",
+    "review/evidence/pilot/c8-b154-jelly-zero-temperature.png"
+  ],
+  "reviewed_pdf_pages": [
+    137,
+    138
+  ],
+  "record_ids": [
+    "article-C8-B154-化学_2-061-partial"
+  ],
+  "observations": [
+    "Verified the printed heading and opening on PDF 137 and bounded explanatory opening through the food-jelly analogy on PDF 138 / printed 125. The evidence is cropped to the clearly printed zero in the food analogy. This is a single benign OCR correction, not full verification or reader admission."
+  ],
+  "next_action": "Keep existing full hold; do not infer reader eligibility from the bounded opening text correction."
+}

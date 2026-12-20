@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B144",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:043"
+  ],
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:043": "ef7c6bb0540184421b998a388bfb1fa8a424fec5f0dbb0b9db8dcb8015abecac"
+  },
+  "created_at": "2026-12-20T23:35:19.329Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:043"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Separate historical gas generation and ignition directions and the burner illustration are out of scope and unchanged. No complete verification or reader admission is asserted."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_2/043.json",
+    "review/records/article-C8-B144-chemistry_2-043-partial.json",
+    "review/batches/C8-B144.json",
+    "review/evidence/pilot/c8-b144-odor-punctuation.png",
+    "review/evidence/pilot/c8-b144-fire-warning-wording.png"
+  ],
+  "reviewed_pdf_pages": [
+    103,
+    104
+  ],
+  "record_ids": [
+    "article-C8-B144-化学_2-043-partial"
+  ],
+  "observations": [
+    "Compared two independently safe loci: general odor description on PDF 103 / printed 90 and the fire warning on PDF 104 / printed 91. The latter warning is not an operating instruction. Kept all unrelated source and contextual data unchanged."
+  ],
+  "next_action": "Continue the next scoped Chemistry II scan comparison; retain this article in review."
+}

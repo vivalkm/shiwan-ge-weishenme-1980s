@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B147-化学_2-048-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_2:048",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "5404b36cd8d5231c462c0b311e239c278063ec1e453e2c430948b1e0c1fcf78e",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:32:45.015Z",
+  "method": "Checked the native heading at the end of the preceding article, the descriptive p001–p003 opening and faithful existing 青霉 / 曲霉 illustration against PDF 113–114 / printed 100–101. Reviewed the later paragraph only to determine hold scope; preserved it unchanged.",
+  "pdf_pages": [
+    113,
+    114
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "微生物，这些",
+      "after": "微生物。这些",
+      "why": "Visible full stop in native descriptive body PDF113/printed100."
+    }
+  ],
+  "unresolved": [
+    "PDF 114 / printed 101 p004 includes named highly toxic historical organomercury agents and a specific application concentration. The original archive, current article hold, and adjoining historical material remain unchanged; no reader excerpt."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "Printed 100: descriptive p001 and beginning of p002; safe wording evidence grayscale 1.18× Rect(56,683,681,960). Independent article heading lies just above the crop."
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "Printed 101: p002 continuation, p003 and original 青霉 / 曲霉 illustration. The original inline asset is faithful; no new image or changes to shared legacy metadata."
+    }
+  ],
+  "images": []
+}
