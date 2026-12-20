@@ -39,8 +39,9 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B004](../ebook/review/batches/C8-B004.json) — 物理 II 084，PDF 153／印刷第 139 页：核实 p002 的原书注音「铋〔bì〕」并保留原页证据。正文里的独立 OCR 注音尚未移除；F093 仍待审，本篇不升格为全文已核对。
 - [C8-B005](../ebook/review/batches/C8-B005.json) — 植物 I 001（PDF 16）与 002（PDF 19）：按原页位置各把一张图移到 p002 和 p003 之间，并移除篇末重复项。002 的振动图仍留在篇末，未改其位置；原有全文核对结论保留。
 - [C8-B006](../ebook/review/batches/C8-B006.json) — 地学 I 092（PDF 226／印刷 213）：还原 p001 中原书的「一幅幅」；地学 I 101（PDF 246／印刷 233）：把已有插图放回 p003 之前。两篇沿用既有全文核对证据。
-- Next: Recheck the lower-right vibration diagram in Plant I 002, PDF 19 / printed 4, against the p003 reading order. Retain the current placement unless the scan supplies a defensible insertion point.
-- Validation: `review.py status` passes after these batches. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged.
+- [C8-B007](../ebook/review/batches/C8-B007.json) — 植物 I 053，PDF 128／印刷 113：按原页从左到右修正图注为「石榴 · 梨花 · 迎春花」。只核对图注，F011 和原有待审状态保留。
+- Next: Stay within the 277 review-index entries. Check the ordinary leaf-color opening of Plant II 123, PDF 243 / printed 228, before the next heading; do not clear F052 or assume the adjoining article is part of the same text. Meteorology I 136, PDF 277 / printed 262, has a scan-confirmed title-only 「消雾」 reading queued separately; leave F064 and the body untouched.
+- Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
 

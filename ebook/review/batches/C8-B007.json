@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B007",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:053"
+  ],
+  "pdf_pages": [
+    128
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:053": "beb992777fc0bf3f74c05ba72bbcf98abedd1981c750c1da5c7a0ccbb64af3f2"
+  },
+  "created_at": "2026-12-20T05:30:38.712Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:053"
+  ],
+  "findings": [
+    "F011"
+  ],
+  "unresolved": [
+    "F011 remains open. This is a bounded review of the three printed flower labels, not an article-wide review."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F011.json",
+    "review/records/article-C8-B007-plants_1-053-partial.json",
+    "review/batches/C8-B007.json",
+    "review/evidence/pilot/c8-b007-flower-caption.png"
+  ],
+  "reviewed_pdf_pages": [
+    128
+  ],
+  "record_ids": [
+    "article-C8-B007-植物_1-053-partial"
+  ],
+  "observations": [
+    "Isolated the three labels below the illustration on PDF page 128 / printed page 113. Read them left to right from native PDF page index 127, unrotated Rect(235, 397, 506, 425) at 4× grayscale. The article body and the other figures were neither changed nor re-verified."
+  ],
+  "next_action": "From the remaining review-index cohort, take the next independently queued Meteorology scan-only candidate once its exact stable ID and PDF page are confirmed; do not use verified-reader maintenance instead."
+}
