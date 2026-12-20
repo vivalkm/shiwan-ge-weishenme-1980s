@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B023",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:018"
+  ],
+  "pdf_pages": [
+    52
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:018": "9e0f4cff5b4702444d0e51d7242704cd7250d56593e561aa44f20f24986744dd"
+  },
+  "created_at": "2026-12-20T18:31:59.679Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:018"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B023-chemistry_2-018-partial.json",
+    "review/batches/C8-B023.json",
+    "review/evidence/pilot/c8-b023-glowing-plastic.png"
+  ],
+  "reviewed_pdf_pages": [
+    52
+  ],
+  "record_ids": [
+    "article-C8-B023-化学_2-018-partial"
+  ],
+  "observations": [
+    "Checked only the lower figure and folio on PDF 52 / printed 39. Grayscale 1.1x crop Rect(427,715,663,960). The digit 39 is the page folio below the image, not a standalone caption."
+  ],
+  "next_action": "Chemistry I 036, PDF 96 / printed 82: confirm whether p082_0.jpg has a standalone caption. Do not alter the already checked opening p001 or p003."
+}

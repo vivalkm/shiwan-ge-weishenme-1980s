@@ -56,7 +56,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B020](../ebook/review/batches/C8-B020.json) — 化学 II 049，PDF 116／印刷 103：铅笔图无独立图注，清空误收的正文和署名；正文与署名原位保留。
 - [C8-B021](../ebook/review/batches/C8-B021.json) — 化学 II 082，PDF 174／印刷 161：去掉误收的正文，按原图录入瓶身标签「糖」「木糖醇」。
 - [C8-B022](../ebook/review/batches/C8-B022.json) — 植物 II 108，PDF 218／印刷 203：两张瓠瓜图均无独立图注，清空误收的 p001、p003 正文片段；F049 保留。
-- Next: Chemistry I 036, PDF 96 / printed 82, p082_0.jpg: inspect the illustration alone for a true caption and distinguish any neighboring prose.
+- [C8-B023](../ebook/review/batches/C8-B023.json) — 化学 II 018，PDF 52／印刷 39：发光塑料图没有独立图注，「39」是页码，已清空误录。
+- Next: Chemistry I 036, PDF 96 / printed 82: confirm whether p082_0.jpg has a standalone caption. Do not alter the already checked opening p001 or p003.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
