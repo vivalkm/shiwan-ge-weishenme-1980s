@@ -258,6 +258,10 @@ def check_outputs(outputs, output_app):
 
 def run(action='build', app=APP, output_app=None):
     output_app = output_app or app
+    manifest = output_app / 'data' / 'manifest.js'
+    if manifest.is_file() and B.load_js(manifest).get('sourceMode') == 'verified-reader-v1':
+        raise ValueError('This directory contains the verified reader. Use update_verified_reader.py '
+                         '--sync-site-data to refresh it, or choose --output-app for compatibility data.')
     outputs = generate(app)  # validate everything before writing any output
     if action == 'build':
         write_outputs(outputs, output_app)

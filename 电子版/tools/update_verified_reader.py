@@ -17,6 +17,8 @@ MARK = '.verified-reader-managed.json'
 LOCK = '.verified-reader-current.lock'
 APP = '电子版'
 COMMIT_RE = re.compile(r'[0-9a-f]{40,64}\Z')
+SITE_DATA = ('catalog.js', 'concepts.js', 'illus.js', 'knowledge-pilot.js',
+             'modern-notes.js', 'search-fields.js', 'search.js')
 
 def check(ok, why):
     if not ok:
@@ -159,11 +161,50 @@ def cleanup(work,stage):
     regular_tree(work,stage)
     shutil.rmtree(stage)
 
+def sync_site_data(root, pack, stage):
+    """Refresh the normal reader from the validated build's runtime data only."""
+    src = pack/'data'
+    target = root/APP/'data'
+    regular_tree(root, target)
+    manifest = js(src/'manifest.js', 'SWHY_MANIFEST')
+    check(manifest['sourceMode'] == 'verified-reader-v1', 'Expected verified reader data')
+    files = [Path(name) for name in SITE_DATA]
+    files.extend(Path('vols')/(stem.removeprefix('《十万个为什么》')+'.js')
+                 for stem in manifest['builtIds'])
+    expected_volumes = set((target/'vols').glob('*.js'))
+    check(expected_volumes == {target/file for file in files if file.parent == Path('vols')},
+          'Site volume files do not match the verified build')
+    staged = stage/'site-data'
+    for file in files:
+        out = staged/file
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src/file, out)
+    # The site needs the article data, not the offline review inventory or marker.
+    manifest.pop('private', None)
+    (staged/'manifest.js').write_text('window.SWHY_MANIFEST='+json.dumps(
+        manifest, ensure_ascii=False, separators=(',', ':'))+';\n', encoding='utf-8', newline='\n')
+    for file in [*files, Path('manifest.js')]:
+        dest = target/file
+        # Stage the replacement beside its destination so it inherits the site's
+        # permissions, including on Windows when .work has a private ACL.
+        with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as pending:
+            path = Path(pending.name)
+            try:
+                with (staged/file).open('rb') as source:
+                    shutil.copyfileobj(source, pending)
+                pending.close()
+                os.replace(path, dest)
+            finally:
+                pending.close()
+                path.unlink(missing_ok=True)
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--repo',default='.')
     ap.add_argument('--revision',default='HEAD')
-    ap.add_argument('--validate-only',action='store_true',help='Build and validate without changing current')
+    mode=ap.add_mutually_exclusive_group()
+    mode.add_argument('--validate-only',action='store_true',help='Build and validate without changing current')
+    mode.add_argument('--sync-site-data',action='store_true',help='Also refresh the tracked browser data from this same build')
     args=ap.parse_args()
     root=Path(args.repo).resolve(strict=True)
     sys.path.insert(0,str(root/APP/'tools'))
@@ -200,6 +241,8 @@ def main():
                     json.dump(marker,f,indent=2)
                 promote(work,stage,current)
                 promoted=True
+                if args.sync_site_data:
+                    sync_site_data(root,current,stage)
         except BaseException:
             # A remaining previous pack means rollback failed; never delete it.
             if not exists(stage/'previous'):

@@ -131,6 +131,25 @@ test('sunspot editorial placement and separate safety lead retain provenance wit
  assert.doesNotMatch(withLead.notes,/不要裸眼观察/);
  assert.match(withLead.notes,/太阳黑子说明/);
 });
+test('the regular browser entry ships the verified notes and inline notices',()=>{
+ const entry=fs.readFileSync(require.resolve('../../index.html'),'utf8');
+ assert.match(entry,/id="reader-entry" href="电子版\/index\.html"/);
+ const site={window:{SWHY_VOL:{}}};
+ for(const file of ['manifest.js','vols/天文_1.js','modern-notes.js']) {
+  vm.runInNewContext(fs.readFileSync(require.resolve('../data/'+file),'utf8'),site);
+ }
+ const {SWHY_MANIFEST:manifest,SWHY_VOL:volumes,SWHY_MODERN_NOTES:notes}=site.window;
+ assert.equal(manifest.sourceMode,'verified-reader-v1');
+ assert.equal(manifest.modernNotesVersion,notes.schemaVersion);
+ assert.ok(M.read(notes,manifest.builtIds).byArticle.has(id));
+ const sunspot=volumes[V].articles.find(a=>a.sourceId==='天文_1:056');
+ const view=appFixture()({...sunspot,n:1},null,{notes:0});
+ assert.match(view.notes,/现代补注 · 非原书内容/);
+ assert.match(view.notes,/观测安全参考/);
+ assert.equal((view.body.match(/class="historical-context"/g)||[]).length,
+              sunspot.blocks.filter(block=>block.notice).length);
+ assert.ok(sunspot.blocks.some(block=>block.notice));
+});
 test('legacy reader uses same section and verified fallback never receives the previous note',()=>{
  const a={...shownArticle,notes:[{title:'旧补注',text:'旧说明'}]};
  const legacy=appFixture({verified:false})(a);

@@ -48,14 +48,14 @@ scan-only restorations. No owner decision is pending for routine work.
 
 ## Working reader and records
 
-Continue in the existing Git worktree on local `master`. Its root entry opens the current reader below. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
+Continue in the existing Git worktree on `master`. The root entry opens `电子版/index.html` with verified site data generated alongside the offline reader. This fixes the legacy-data route that omitted modern notes and inline safety notices, including for `天文_1:056`. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
 
 Open `电子版/.work/verified-reader-current/index.html`. The exceptions
 overview is `review-index.html` in the same folder. After committing a change,
 refresh that one copy from the repository root:
 
 ```powershell
-python -B 电子版/tools/update_verified_reader.py --revision HEAD
+python -B 电子版/tools/update_verified_reader.py --revision HEAD --sync-site-data
 ```
 
 - [OCR workflow](ocr-verification-plan.md) and [reader roadmap](knowledge-library-plan.md)

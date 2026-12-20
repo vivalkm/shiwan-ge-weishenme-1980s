@@ -2,7 +2,7 @@
 
 将 14 册扫描本整理为按篇阅读、检索的电子版。校对以原始 PDF 为准，核对正文、图表、公式、图注和原书注音。原书文字、原书勘误与有来源的现代补注分别保存。阅读器提供全文拼音开关和相关篇目链接。
 
-从仓库根目录打开 `index.html`，进入 `电子版/.work/verified-reader-current/index.html`。同目录的 `review-index.html` 供校对时查阅待复核条目。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
+从仓库根目录打开 `index.html`。本地网页和离线副本使用同一次生成流程提供正文、拼音、现代补注和安全提示。待复核条目见 `电子版/.work/verified-reader-current/review-index.html`。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
 
 ## 校对正文
 
@@ -18,10 +18,10 @@
 
 ```powershell
 python 电子版/tools/swhy.py setup
-python -B 电子版/tools/update_verified_reader.py --revision HEAD
+python -B 电子版/tools/update_verified_reader.py --revision HEAD --sync-site-data
 ```
 
-阅读器从指定的 Git 提交生成，正文、拼音、补注和搜索索引随同一次构建更新。PDF 渲染和校对见 [对照校验流程](docs/migration/page-mapping-and-review.md#commands)。如需生成静态打印页，见 [工具说明](docs/migration/publishing.md)。
+阅读器从指定的 Git 提交生成。`--sync-site-data` 同时刷新仓库中网页使用的 `电子版/data/`，供检查及提交。PDF 渲染和校对见 [对照校验流程](docs/migration/page-mapping-and-review.md#commands)。
 
 ## 代码与数据
 
