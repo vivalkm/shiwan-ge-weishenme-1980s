@@ -10,7 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
-from repo_paths import APP, physical
+from repo_paths import APP, logical, physical
 
 CURRENT = 'verified-reader-current'
 PREFIX = '.verified-reader-stage-'
@@ -73,7 +73,7 @@ def validate(root, pack, commit):
         for rel, digest in report['shell_sha256'].items():
             p = PurePosixPath(rel)
             check(not p.is_absolute() and '..' not in p.parts and '\\' not in rel and
-                  sha(pack/p) == digest and hashlib.sha256(f.read(PREFIX+rel)).hexdigest() == digest,
+                  sha(pack/p) == digest and hashlib.sha256(f.read(logical(f'{APP}/{rel}'))).hexdigest() == digest,
                   f'Original reader shell differs: {rel}')
 
     cats = js(pack/'data/catalog.js','SWHY_CATALOG')

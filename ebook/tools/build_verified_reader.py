@@ -4,7 +4,7 @@ import argparse, collections, hashlib, json, os, re, sqlite3, subprocess, sys
 from contextlib import closing
 from pathlib import Path
 import pinyin_glosses as PG
-from repo_paths import APP, physical
+from repo_paths import APP, logical, physical
 
 from verified_reader_scope import (
     PREFIX, SCHEMA_FILE, Frozen, article_path, dataset, project,
@@ -68,9 +68,9 @@ def shell_blobs(root,g,shell):
     names = list(SHELL_FILES)
     for name in names:
         if ext is None:
-            require(PREFIX+name in g.objects,
-                    'Selected revision lacks the integrated original-reader shell; use a newer --revision or a vetted --shell')
-            raw=g.read(PREFIX+name)
+            key=logical(f'{APP}/{name}')
+            require(key in g.objects, f'Selected revision is missing reader asset {name}')
+            raw=g.read(key)
         else:
             p=ext/name
             reject_links(root,p)
