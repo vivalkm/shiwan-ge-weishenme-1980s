@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B050",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:101"
+  ],
+  "pdf_pages": [
+    208
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:101": "fd7fe2dd62e055d1ce62880265351ca4e36d309b694afdc5e176622b716ae549"
+  },
+  "created_at": "2026-12-20T22:05:00.209Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:101"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B050-chemistry_2-101-partial.json",
+    "review/batches/C8-B050.json",
+    "review/evidence/pilot/c8-b050-tomato-plant.png",
+    "review/evidence/pilot/c8-b050-tomato-cutaways.png",
+    "review/evidence/pilot/c8-b050-next-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    208
+  ],
+  "record_ids": [
+    "article-C8-B050-化学_2-101-partial"
+  ],
+  "observations": [
+    "Compared the two drawings and the next title on PDF 208 / printed 195, isolated grayscale Rect(451,118,615,380) at 2x and Rect(135,485,604,640), Rect(218,723,538,807) at 1.3x. Both drawings are above article 101’s printed heading, already active in article 100 as fig015 and fig016 on the same page. No source extent, article 100, or files for the legacy crops changed."
+  ],
+  "next_action": "Plants II 108, PDF 218 / printed 203: compare the upper gourd drawing against p203_0.jpg and restore the complete original shape only."
+}
