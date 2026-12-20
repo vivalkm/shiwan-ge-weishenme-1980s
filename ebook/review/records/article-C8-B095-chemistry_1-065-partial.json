@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B095-化学_1-065-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:065",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ff8248ef1130d12ddb0955e7f904ae549082550468ef9b82307c2d6dc3029aad",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:00:33.290Z",
+  "method": "Compared original printed pages 131–134, visually checking title, closing credit 叶永烈, original figures and specified descriptive passages. Independently distinguished the historical use of mercury in p005 from the directly reader-invited experiment on PDF 146–147 (p008–p009): the printed page explicitly warns that its reagent can form an explosive material. No instructions from that experiment were reproduced in this audit.",
+  "pdf_pages": [
+    145,
+    146,
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p005, p007, p013, p014",
+      "before": "Damaged dashes and missing 的 in the scanned descriptive text.",
+      "after": "Exact original em dashes and words restored.",
+      "why": "Checked the historical description and explanatory paragraphs directly against the original print, independently of the held experiment."
+    }
+  ],
+  "unresolved": [
+    "Preserve the original experiment and associated reagent handling unchanged in the held archive; no intact-reader admission or excerpt. p008–p009 were not edited; closing descriptive p017 also left unchanged."
+  ],
+  "evidence": [],
+  "images": []
+}

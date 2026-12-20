@@ -9,7 +9,7 @@
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "要是你买了1公斤浓硫酸，敞着瓶口提回家，再一称会发现硫酸不是1公斤，而是比1公斤多了。",
+      "text": "要是你买了1公斤浓硫酸，敞着瓶口提回家，再一称，会发现硫酸不是1公斤，而是比1公斤多了。",
       "pdf_pages": [
         108
       ]
@@ -24,6 +24,16 @@
       ]
     },
     {
+      "id": "fig-acid-weighing-before",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        109
+      ],
+      "asset": "assets/restored/化学_1/043-acid-bottle-weighing-before.png",
+      "asset_sha256": "4f798f53122d4b20c171197b31f76345ce9bb835954de42b3845f7d2e18725f2"
+    },
+    {
       "id": "p003",
       "kind": "paragraph",
       "text": "浓的硫酸象一片干旱的沙漠，它极易吸水。它用无形的手捕捉着空气中的水汽。这样，重量自然增加了。",
@@ -32,13 +42,33 @@
       ]
     },
     {
+      "id": "fig-acid-moisture",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        109
+      ],
+      "asset": "assets/restored/化学_1/043-acid-bottle-moisture.png",
+      "asset_sha256": "a2cc3142f2343ae354b1380454fd14cb4bb7245ee4ad8c0b49da6a5d98ef61bc"
+    },
+    {
       "id": "p004",
       "kind": "paragraph",
-      "text": "有个魔术叫做“白糖变黑雪”，魔术师把不知什么液体倒进白糖，白糖顿时变成一堆黑色泡沫—“黑雪”。这种液体就是浓硫酸。原来，白糖的化学成分是碳水化合物。浓硫酸的吸水能力极强，把糖里的氢与氧按照“二氢一氧”的比例夺走，因为水化学成分是“二氢一氧”。于是，剩下的就是一些黑色的碳了。",
+      "text": "有个魔术叫做“白糖变黑雪”，魔术师把不知什么液体倒进白糖，白糖顿时变成一堆黑色的泡沫——“黑雪”。这种液体就是浓硫酸。原来，白糖的化学成分是碳水化合物。浓硫酸的吸水能力极强，把糖里的氢与氧按照“二氢一氧”的比例夺走，因为水的化学成分是“二氢一氧”。于是，剩下的就是一些黑色的碳了。",
       "pdf_pages": [
         109,
         110
       ]
+    },
+    {
+      "id": "fig-acid-weighing-after",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        109
+      ],
+      "asset": "assets/restored/化学_1/043-acid-bottle-weighing-after.png",
+      "asset_sha256": "2fdbe3d001a03622b8ad519f051e04be8a7819c49e93049f4af35cbbb4b23a4d"
     },
     {
       "id": "p005",
@@ -84,8 +114,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B087-化学_1-043-full"
+    ]
   },
   "publication": {
     "cids": [
@@ -131,7 +163,7 @@
     "summary": "不是的，这是由于硫酸在一路上吃了不少“零食”。",
     "rare": [],
     "easy": true,
-    "ratio": 0.0,
+    "ratio": 0,
     "chars": 321,
     "py": [
       "yào shì nǐ mǎi le gōng jīn nóng liú suān chǎng zhe píng kǒu tí huí jiā zài yī chēng huì fā xiàn liú suān bú shì gōng jīn ér shì bǐ gōng jīn duō le",

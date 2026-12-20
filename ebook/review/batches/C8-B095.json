@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B095",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:065"
+  ],
+  "pdf_pages": [
+    145,
+    146,
+    147,
+    148
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:065": "01667b5e137ece3a67e080a9d89c18c49bb7ede856e7674403c9b1069c8f3eba"
+  },
+  "created_at": "2026-12-20T23:00:33.290Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:065"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Preserve the original experiment and associated reagent handling unchanged in the held archive; no intact-reader admission or excerpt. p008–p009 were not edited; closing descriptive p017 also left unchanged."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/065.json",
+    "review/records/article-C8-B095-chemistry_1-065-partial.json",
+    "review/batches/C8-B095.json"
+  ],
+  "reviewed_pdf_pages": [
+    145,
+    146,
+    147,
+    148
+  ],
+  "record_ids": [
+    "article-C8-B095-化学_1-065-partial"
+  ],
+  "observations": [
+    "Compared original printed pages 131–134, visually checking title, closing credit 叶永烈, original figures and specified descriptive passages. Independently distinguished the historical use of mercury in p005 from the directly reader-invited experiment on PDF 146–147 (p008–p009): the printed page explicitly warns that its reagent can form an explosive material. No instructions from that experiment were reproduced in this audit."
+  ],
+  "next_action": "Keep 065 unverified in the intact-original scope. Continue independently with Chemistry I 073."
+}

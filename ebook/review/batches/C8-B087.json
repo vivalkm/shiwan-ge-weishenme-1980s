@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B087",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:043"
+  ],
+  "pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:043": "0e8e081e1b1bf673a5ab0d3e71719435991ad2cd624109dd7f9684e2ae451c9d"
+  },
+  "created_at": "2026-12-20T23:00:40.766Z",
+  "completed": [
+    "化学_1:043"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "化学_1:043": "article-C8-B087-化学_1-043-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/043.json",
+    "source/context/illus.json",
+    "assets/restored/chemistry_1/043-acid-bottle-weighing-before.png",
+    "assets/restored/chemistry_1/043-acid-bottle-moisture.png",
+    "assets/restored/chemistry_1/043-acid-bottle-weighing-after.png",
+    "review/records/article-C8-B087-chemistry_1-043-full.json",
+    "review/batches/C8-B087.json"
+  ],
+  "reviewed_pdf_pages": [
+    108,
+    109,
+    110
+  ],
+  "record_ids": [
+    "article-C8-B087-化学_1-043-full"
+  ],
+  "observations": [
+    "Printed p94: verified article heading, previous end, opening p001 and start of p002. The opening is a period classroom analogy, not present-day safe handling advice.",
+    "Printed p95: compared the p002 continuation and p003–p004. Three native cartoons form the weighing/moisture/weighing sequence. The words nearest the third panel are neighboring prose, not a caption.",
+    "Printed p96: checked p004 end, p005, the distinct 叶永烈 byline, and next heading. The historical description is distinct from the required modern safety note.",
+    "Keep the prominent sourced inline notice on the historical opening, rough demonstration description and closing caution (p001/p004/p005) in all reader outputs."
+  ],
+  "next_action": "Continue safe and catalog-scoped Chemistry I text checks; publication must carry the sourced contextual caution for the historical strong-acid passages."
+}
