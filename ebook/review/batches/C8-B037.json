@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B037",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:134",
+    "化学_1:135"
+  ],
+  "pdf_pages": [
+    281,
+    282
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:134": "ba57863e8d80564c0f387fe332add20466c1c446d16de484b2800e78d26ffeb7",
+    "化学_1:135": "cfd4ce148716a7159fc84bd492bd3083fd5f871609824bcf98e5d1d095de3433"
+  },
+  "created_at": "2026-12-20T18:59:57.381Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:134",
+    "化学_1:135"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Both entries stay in the existing review index; this figure attribution does not verify or promote either article."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B037-chemistry_1-134-partial.json",
+    "review/records/article-C8-B037-chemistry_1-135-partial.json",
+    "review/batches/C8-B037.json",
+    "review/evidence/pilot/c8-b037-watch-heading.png",
+    "review/evidence/pilot/c8-b037-watch-drawing.png",
+    "review/evidence/pilot/c8-b037-next-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    281,
+    282
+  ],
+  "record_ids": [
+    "article-C8-B037-化学_1-134-partial",
+    "article-C8-B037-化学_1-135-partial"
+  ],
+  "observations": [
+    "Checked the watch-only crop and the two isolated headings. PDF 281 / printed 267: heading Rect(190,370,515,420), 2x grayscale. PDF 282 / printed 268: top watch Rect(70,127,305,365) at 1.2x; bottom next heading Rect(206,785,501,841) at 2x. The watch appears before the Laser article starts. No body text or article boundaries changed."
+  ],
+  "next_action": "Physics I 034, printed 58 (check PDF 72): compare the original heading only to the legacy title containing 潜水無; do not infer from the OCR."
+}
