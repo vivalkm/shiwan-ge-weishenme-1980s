@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B054",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:012"
+  ],
+  "pdf_pages": [
+    37
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:012": "ab4166a644ed33557bc4e9a2064f8e20e1d0a0a7eac3aea8b1651674c5c347a6"
+  },
+  "created_at": "2026-12-20T22:07:32.840Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:012"
+  ],
+  "findings": [
+    "F067"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F067.json",
+    "review/records/article-C8-B054-physics_1-012-partial.json",
+    "review/batches/C8-B054.json",
+    "assets/restored/physics_1/012-braking-cartoons.png"
+  ],
+  "reviewed_pdf_pages": [
+    37
+  ],
+  "record_ids": [
+    "article-C8-B054-物理_1-012-partial"
+  ],
+  "observations": [
+    "Compared the paired original cartoons on PDF 37 / printed 23 to the clipped legacy asset. Gray 1.65x Rect(78,775,618,909), SHA-256 28fb81abc8fb0aa35b3f8ec5717f1201addc7130dfff3eaed0e0143338ad9c26. Both in-picture arrows are present; no separately printed caption. Historical text and article admission were not changed."
+  ],
+  "next_action": "Meteorology I 128, PDF 262–263 / printed 247–248: check whether the two air-pressure figures are complete or omit any printed labels."
+}

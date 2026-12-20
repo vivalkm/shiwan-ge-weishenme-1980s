@@ -87,7 +87,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B051](../ebook/review/batches/C8-B051.json) — 植物 II 108，PDF 218／印刷 203：以完整原图替换被截掉下半截的长瓠瓜图，保留空图注和同页另一图。
 - [C8-B052](../ebook/review/batches/C8-B052.json) — 物理 I 046，PDF 93／印刷 79：在 p001 后补回两个孩子看不倒翁的原图，无图注，F071 保留。
 - [C8-B053](../ebook/review/batches/C8-B053.json) — 化学 II 012，PDF 38／印刷 25：恢复完整农用薄膜原图，包括两位工人和前景薄膜卷。原图没有图注。
-- Next: Physics I 012, PDF 37 / printed 23: compare the p023_0.jpg illustration to its original and check for crop or label omissions without reworking the body.
+- [C8-B054](../ebook/review/batches/C8-B054.json) — 物理 I 012，PDF 37／印刷 23：用完整原页裁图恢复并排两幅车图，保留图内标注，不新增图注。F067 不变。
+- Next: Meteorology I 128, PDF 262–263 / printed 247–248: check whether the two air-pressure figures are complete or omit any printed labels.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
