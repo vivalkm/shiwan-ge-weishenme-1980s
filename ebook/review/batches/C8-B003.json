@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B003",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:007"
+  ],
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:007": "cf25da5d61d4783207b9991a85f48000f2e1a3849ddec4a203861d2c516d6c05"
+  },
+  "created_at": "2026-12-20T05:14:21.213642+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_1:007"
+  ],
+  "findings": [
+    "F009"
+  ],
+  "unresolved": [
+    "F009 remains open. This is a bounded scan review."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/007.json",
+    "review/records/article-C8-B003-plants_1-007-partial.json",
+    "review/batches/C8-B003.json",
+    "review/findings/F009.json",
+    "source/context/illus.json",
+    "review/evidence/pilot/c8-b003-rauwolfia-caption.png",
+    "review/evidence/pilot/c8-b003-mang-gloss.png"
+  ],
+  "reviewed_pdf_pages": [
+    29,
+    30
+  ],
+  "record_ids": [
+    "article-C8-B003-植物_1-007-partial"
+  ],
+  "observations": [
+    "Read the printed figure caption and standalone gloss from the PDF, then matched both to the source. Reviewed only those loci; the rest of p002 remains under editorial hold."
+  ],
+  "next_action": "Check the printed gloss beside 铋 in Physics II article 084, paragraph p002, on PDF pages 152–154."
+}

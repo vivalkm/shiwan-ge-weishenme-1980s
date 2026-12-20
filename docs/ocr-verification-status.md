@@ -35,7 +35,8 @@ scan-only restorations. No owner decision is pending for routine work.
 
 - [C8-B001](../ebook/review/batches/C8-B001.json) — 物理_2:083, PDF 151: bounded scan correction recorded; F092 remains open. `review.py status` passed with 1,635 verified articles and 166 open findings.
 - [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。
-- Next: Check the caption and original gloss in Plant I article 007 on PDF pages 29–30.
+- [C8-B003](../ebook/review/batches/C8-B003.json) — 植物 I 007，PDF 29–30，恢复图注「萝芙木」，记录原书注音 mǎng。F009 保持待审。
+- Next: Check the printed gloss beside 铋 in Physics II article 084, paragraph p002, on PDF pages 152–154.
 
 ## Review rules
 
