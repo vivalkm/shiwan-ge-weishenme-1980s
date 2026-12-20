@@ -71,7 +71,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B035](../ebook/review/batches/C8-B035.json) — 植物 II 133，PDF 265／印刷 250：篇名「黑光灯」后的右引号按原书补回。
 - [C8-B036](../ebook/review/batches/C8-B036.json) — 化学 II 098，PDF 205／印刷 192：插图只标「乙烯」；清除误收进图注的作者署名，正文及署名不变。
 - [C8-B037](../ebook/review/batches/C8-B037.json) — 化学 I 134／135，PDF 281–282／印刷 267–268：将错挂在激光篇的夜光表插图归还 134，去掉误收正文的图注；两篇仍待审。
-- Next: Physics I 034, printed 58 (check PDF 72): compare the original heading only to the legacy title containing 潜水無; do not infer from the OCR.
+- [C8-B038](../ebook/review/batches/C8-B038.json) — 物理 I 034，PDF 71／印刷 57：按原书篇名将「潜水無」改回「潜水艇」，只修篇名，F072 保留。
+- Next: Physics I 035, PDF 74 / printed 60: inspect p060_0.jpg and decide from the original layout whether the legacy caption is running prose; keep the rest of the article unchanged.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
