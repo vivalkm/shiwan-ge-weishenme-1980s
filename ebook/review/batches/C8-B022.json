@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B022",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:108"
+  ],
+  "pdf_pages": [
+    218
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:108": "9c5dd4a8a405ed8cef33d2d266653df79b0cd6534a4613cd678695504fe7481f"
+  },
+  "created_at": "2026-12-20T18:31:09.618Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:108"
+  ],
+  "findings": [
+    "F049"
+  ],
+  "unresolved": [
+    "F049 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F049.json",
+    "review/records/article-C8-B022-plants_2-108-partial.json",
+    "review/batches/C8-B022.json",
+    "review/evidence/pilot/c8-b022-gourd-upper.png",
+    "review/evidence/pilot/c8-b022-gourd-lower.png"
+  ],
+  "reviewed_pdf_pages": [
+    218
+  ],
+  "record_ids": [
+    "article-C8-B022-植物_2-108-partial"
+  ],
+  "observations": [
+    "Compared just the two gourd illustrations on PDF 218 / printed 203. Grayscale 2x crops Rect(452,204,660,475) and Rect(49,600,365,887). The adjacent lines wrap around the drawings; no standalone captions. Body not edited."
+  ],
+  "next_action": "Chemistry I 036, PDF 96 / printed 82, p082_0.jpg: inspect the illustration alone for a true caption and distinguish any neighboring prose."
+}
