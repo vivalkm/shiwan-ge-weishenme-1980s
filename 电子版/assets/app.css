@@ -146,6 +146,18 @@ rt{font-family:"PingFang SC",var(--ui);font-size:.46em;color:#2b6f9c;letter-spac
   :root{--body-size:22px}
   .content.size2{--body-size:26px}
 }
+@media (max-width:600px){
+  .topbar{height:auto;flex:0 0 auto;flex-wrap:wrap;overflow-x:visible;gap:3px 6px;padding:5px 10px}
+  .topbar .sep,.topbar .vol-name{display:none}
+  .topbar .vol-select{max-width:7rem}
+  .topbar .tools{flex:1 0 100%;min-width:0;flex-wrap:wrap;gap:2px;margin-left:0}
+  .layout{position:relative}
+  .sidebar{top:0}
+  #read-progress{top:auto;bottom:0}
+  .modern-notes,.related-reading{padding:12px}
+  .related-reading .link-row{flex-wrap:wrap;gap:3px 8px}
+  .related-reading .lm{white-space:normal;text-align:start}
+}
 @media print{
   body{overflow:visible;background:#fff}
   #app,.topbar,.layout,#toast,#read-progress{display:none !important}

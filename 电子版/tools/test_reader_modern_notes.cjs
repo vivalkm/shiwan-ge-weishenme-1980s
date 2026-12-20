@@ -66,7 +66,7 @@ test('modern registry accepts 384 unique article notes and rejects 385',()=>{
 const fs=require('node:fs'), vm=require('node:vm');
 function appFixture({verified=true, legacyTopic=false}={}) {
  const script=fs.readFileSync(require.resolve('../assets/app.js'),'utf8');
- const boot=script.lastIndexOf('  if (window.innerWidth < 900) state.toc = 0;');
+ const boot=script.lastIndexOf('  function startReader() {');
  assert.ok(boot>0);
  const nodes={'modern-notes':{},'modern-notes-status':{}};
  const w={

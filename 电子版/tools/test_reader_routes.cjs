@@ -109,7 +109,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  let next=0;
  const exportData=[];
  const ctx={window,document,TextEncoder,Blob:class {constructor(parts){this.parts=parts;}},
- URL:{createObjectURL(blob){exportData.push(blob.parts.join(''));return 'blob:fixture';},revokeObjectURL(){}},location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;}},
+ URL:{createObjectURL(blob){exportData.push(blob.parts.join(''));return 'blob:fixture';},revokeObjectURL(){}},location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;},pushState(_,__,h){loc.hash=h;}},
  setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
  vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
  vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});

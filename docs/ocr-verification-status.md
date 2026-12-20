@@ -29,15 +29,7 @@ scan-only restorations. No owner decision is pending for routine work.
 | Source fidelity | Check remaining high-value text, figure, and pronunciation discrepancies against the scans. Record original glosses and exact page references in the evidence, and check the reader renders the same pronunciation. |
 | Unresolved entries | Use the review index and live findings. Revisit specific, solvable scan or article-boundary gaps; do not clear a separate hold from a title, category, or metadata alone. |
 | Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Prefer direct follow-ups over a shared keyword. Distinguish printed references from editorial recommendations. Seven ambiguous editorial pointers stay inactive until their destinations are proven. Keep both separate from the original text. |
-| Canonical public reader | Reuse the verified builder’s article admission checks and a public-only field serializer. Test routes, search, and the absence of private review data before switching the live site. No live cutover yet. Continue dry runs and local checks, but before replacing the live reader, show the owner the included and excluded titles or counts, feature changes, and changes to URLs or scan access, then wait for approval. |
-
-GitHub Pages `master` at `eb04aaa1` still uses unchanged baseline generated data
-(live manifest `550747a0abd4`). The verified local bundle (`e179ea01`, fingerprint
-`d0145082d1a91baa`) is private and not a deployment input; UI-only commits are
-not corpus releases. Next, build one public artifact from approved verified
-sources and check manuscript, figure, pinyin, notice, and index parity, plus
-coverage of all legacy routes. Do not ship single-article fixes or publish
-automatically.
+| Reader | Maintain one reader from the editable sources on local `master`. Refresh the existing build after a content change. |
 
 ## Review rules
 
@@ -56,14 +48,7 @@ automatically.
 
 ## Working reader and records
 
-The public site has one reader at its root, with navigation fix `f545abfc` live.
-The public OCR parity patch is interim, not the canonical publishing pipeline.
-
-One registered Git worktree remains. Retain older `.work` snapshots that carry
-review evidence; use only the current reader for day-to-day work.
-Edit tracked files in place and use Git for history; use isolated temporary
-test files or profiles only as needed and remove them when done, rather than
-creating permanent reader copies.
+Continue in the existing Git worktree on local `master`. Its root entry opens the current reader below. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
 
 Open `电子版/.work/verified-reader-current/index.html`. The exceptions
 overview is `review-index.html` in the same folder. After committing a change,

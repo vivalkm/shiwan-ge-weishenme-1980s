@@ -2,9 +2,7 @@
 
 将 14 册扫描本整理为按篇阅读、检索的电子版。校对以原始 PDF 为准，核对正文、图表、公式、图注和原书注音。原书文字、原书勘误与有来源的现代补注分别保存。阅读器提供全文拼音开关和相关篇目链接。
 
-- **在线阅读**可打开 [公开网页阅读器](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/)。公开版只纳入已选定的阅读器更新。
-- **本地校对预览**请打开 `电子版/.work/verified-reader-current/index.html`。同目录的 `review-index.html` 汇总待复核条目。
-- **继续校对**请从 [状态与下一步](docs/ocr-verification-status.md) 开始。基础对照工作已完成一轮，待复核条目及原因仍有单独记录。
+从仓库根目录打开 `index.html`，进入 `电子版/.work/verified-reader-current/index.html`。同目录的 `review-index.html` 供校对时查阅待复核条目。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
 
 ## 校对正文
 
@@ -14,26 +12,16 @@
 
 现行构建从可编辑 JSON 生成阅读器数据、拼音、搜索索引和静态 HTML。旧 `corrections/` 中的 `from` / `to` 规则用于迁移前的 OCR 流程，留作历史查证。构建和测试通过只说明数据与输出一致，逐篇核对以扫描件及证据记录为准。
 
-## 构建与预览
+## 更新阅读器
 
-在仓库根目录运行以下命令。Windows 可用 `py` 代替 `python`，macOS 和 Linux 可用 `python3`。
+提交正文或代码改动后，在仓库根目录运行以下命令。首次使用先运行 `setup`，后续只需刷新阅读器。Windows 可用 `py`，macOS 和 Linux 可用 `python3`。
 
 ```powershell
 python 电子版/tools/swhy.py setup
-python 电子版/tools/swhy.py build
-python 电子版/tools/swhy.py export
-python 电子版/tools/swhy.py smoke
-```
-
-`setup` 会准备工作目录和构建所需的拼音依赖。以上命令生成当前工作树的 `电子版/data/` 和 `电子版/export/`。如需查看这些输出，可从仓库根目录运行 `python -m http.server 8765`，打开 <http://localhost:8765/>。
-
-离线校对预览从指定的 Git 提交构建。提交校对更改后，从仓库根目录刷新同一个离线副本：
-
-```powershell
 python -B 电子版/tools/update_verified_reader.py --revision HEAD
 ```
 
-构建所需依赖、只读一致性检查和静态导出见 [构建说明](docs/migration/publishing.md)。安装 PDF 渲染组件及生成校对用页图见 [对照校验流程](docs/migration/page-mapping-and-review.md#commands)。
+阅读器从指定的 Git 提交生成，正文、拼音、补注和搜索索引随同一次构建更新。PDF 渲染和校对见 [对照校验流程](docs/migration/page-mapping-and-review.md#commands)。如需生成静态打印页，见 [工具说明](docs/migration/publishing.md)。
 
 ## 代码与数据
 

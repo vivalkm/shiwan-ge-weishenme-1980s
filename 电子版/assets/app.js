@@ -104,12 +104,13 @@
     if (stableRouteEnabled) request.bookmarkInvalid = bookmarkRawRouteInvalid(location.hash);
     return request;
   }
-  function writeHash() {
+  function writeHash(push) {
     var d = volCache[state.v], next;
     if (routeMessage) next = routes.blockedHash(routeMessage.v, routeMessage.request, routeMessage.outcome);
     else if (scanNotice) next = articleHref(scanNotice.v, null, null, scanNotice.p);
     else next = routes.toHash(state, d && currentArticle(d));
-    history.replaceState(null, '', next);
+    if (push && location.hash !== next) history.pushState(null, '', next);
+    else history.replaceState(null, '', next);
   }
   function navigate(request, starting) {
     var v = request.v, serial = ++navSerial;
@@ -125,6 +126,7 @@
     var fallback = state.v === v ? state.n : 1;
     return getVol(v).then(function (d) {
       if (serial !== navSerial) return null;
+      var previousVolume = state.v, previousArticle = state.n;
       state.v = v;
       Object.assign(state, request.prefs || {});
       var resolved = routes.resolveEntry(d, request, fallback);
@@ -141,7 +143,7 @@
       state.n = resolved.n;
       bookmarkPendingNav = false;
       bookmarkEligibleRoute = exactRoute;
-      writeHash();
+      writeHash(request.userGesture && (v !== previousVolume || state.n !== previousArticle));
       if (starting) bind();
       render(); $('main').scrollTop = 0;
       return d;
@@ -880,7 +882,7 @@
     bookmarkPendingNav = false; bookmarkEligibleRoute = exactDense;
     routeMessage = scanNotice = null;
     state.n = Math.max(1, Math.min(d.articles.length, n));
-    writeHash(); render(); $('main').scrollTop = 0;
+    writeHash(true); render(); $('main').scrollTop = 0;
   }
   function switchVol(v, p, nOverride, id, hit) {
     return navigate({v: v, p: p, n: nOverride, id: id,
@@ -1174,10 +1176,17 @@
     catch (e) { toast('链接：' + text); } document.body.removeChild(t);
   }
 
-  if (window.innerWidth < 900) state.toc = 0;
-  navigate(readHash(), true).then(function (d) {
-    if (d) checkUpdate();
-  }).catch(function (e) {
-    document.getElementById('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
-  });
+  function startReader() {
+    if (window.innerWidth < 900) state.toc = 0;
+    navigate(readHash(), true).then(function (d) {
+      if (d) checkUpdate();
+    }).catch(function (e) {
+      document.getElementById('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startReader, {once: true});
+  } else {
+    startReader();
+  }
 })();
