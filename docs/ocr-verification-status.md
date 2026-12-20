@@ -50,7 +50,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B014](../ebook/review/batches/C8-B014.json) — 化学 I 007，PDF 32–33／印刷 18–19：p001 开篇按原书还原「在瑞典的一个药房里」和「瓶瓶罐罐」。只核对开头一句，暂不收录。
 - [C8-B015](../ebook/review/batches/C8-B015.json) — 物理 II 086，PDF 156／印刷 142：p001「荧光灯而发光效率高」改回「荧光灯的发光效率高」。F094 保留。
 - [C8-B016](../ebook/review/batches/C8-B016.json) — 植物 I 124，PDF 290／印刷 275：p001「生长的环境条件」与「植物最丰富的地区」各补一个「的」。F028 保留。
-- Next: Stay within the 277 review-index entries. Chemistry II: select captions or ordinary descriptive text with precise PDF pages; carry forward any independent hold.
+- [C8-B017](../ebook/review/batches/C8-B017.json) — 化学 II 022，PDF 61／印刷 48：橡胶制品图没有原书图注，清空误收的正文片段，插图和收录状态不变。
+- Next: Continue within the 277 review-index entries; in Chemistry II, screen contextual illustrations for stray OCR captions and compare each to the exact PDF page before editing.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

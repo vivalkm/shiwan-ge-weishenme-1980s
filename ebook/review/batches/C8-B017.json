@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B017",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:022"
+  ],
+  "pdf_pages": [
+    61
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:022": "d93ec86456c79739f911351f221ab7449db37ce513af6372ad8dc7d07ee46818"
+  },
+  "created_at": "2026-12-20T06:14:03.471Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:022"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing review-index exclusion and earlier partial draft are unchanged. No change to the body or reader admission."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B017-chemistry_2-022-partial.json",
+    "review/batches/C8-B017.json",
+    "review/evidence/pilot/c8-b017-rubber-products.png"
+  ],
+  "reviewed_pdf_pages": [
+    61
+  ],
+  "record_ids": [
+    "article-C8-B017-化学_2-022-partial"
+  ],
+  "observations": [
+    "Checked only the rubber-goods drawing and blank space beneath, PDF 61 / printed 48. Grayscale crop Rect(329, 641, 567, 950) at 2x. No body, procedure or article boundary reviewed."
+  ],
+  "next_action": "Within the 277-entry queue, screen the remaining Chemistry II contextual illustrations for stray OCR captions, then confirm each against the exact PDF page before editing."
+}
