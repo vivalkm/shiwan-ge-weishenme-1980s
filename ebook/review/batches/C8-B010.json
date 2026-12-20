@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B010",
+  "status": "blocked",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:118"
+  ],
+  "pdf_pages": [
+    283
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:118": "770009932cce83e22b5fa78507c312ff975ff42aeae4a3ff91a141a66ec9b0db"
+  },
+  "created_at": "2026-12-20T06:09:15.387Z",
+  "completed": [],
+  "remaining": [
+    "地学_1:118"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing review-index exclusion remains; only one caption was reviewed, no whole-article or page status changed."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B010-earth-science_1-118-partial.json",
+    "review/batches/C8-B010.json",
+    "review/evidence/pilot/c8-b010-remote-sensing-caption.png"
+  ],
+  "reviewed_pdf_pages": [
+    283
+  ],
+  "record_ids": [
+    "article-C8-B010-地学_1-118-partial"
+  ],
+  "observations": [
+    "Visually compared the six existing labels of the bottom civilian remote-sensing data-processing figure on PDF 283 / printed 270. Cropped the labels at 320 dpi, unrotated Rect(60, 744, 585, 912); the neighboring figure, prose and wraparound reconstruction were not reviewed."
+  ],
+  "next_action": "Plants I 080, PDF 193 / printed 178: confirm the closing quote sits before the question mark in the heading only."
+}

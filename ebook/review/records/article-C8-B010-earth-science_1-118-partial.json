@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B010-地学_1-118-partial",
+  "kind": "article_transcription",
+  "article_id": "地学_1:118",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "ac802daf3ce1beccd8e2fa0246089c1612be2a1763a30c0d34bc213c8f0cd298",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T06:09:15.387Z",
+  "method": "Visually compared the six existing labels of the bottom civilian remote-sensing data-processing figure on PDF 283 / printed 270. Cropped the labels at 320 dpi, unrotated Rect(60, 744, 585, 912); the neighboring figure, prose and wraparound reconstruction were not reviewed.",
+  "pdf_pages": [
+    283
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p270_1.jpg caption",
+      "before": "祝频磁带 · 高密度数据磁带 · 计算机特殊处理 · 遥感图象 · 敬据处理系统 · 已味光的胶片",
+      "after": "视频磁带 · 高密度数据磁带 · 计算机特殊处理 · 遥感图象 · 数据处理系统 · 已曝光的胶片",
+      "why": "The scanned labels read 视频磁带, 数据处理系统 and 已曝光的胶片; the other three existing labels match."
+    }
+  ],
+  "unresolved": [
+    "Existing review-index exclusion remains; only one caption was reviewed, no whole-article or page status changed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b010-remote-sensing-caption.png",
+      "sha256": "c40336605ae0af6281adabb53921a8b42572595f8c61d9c884cb0645114cb27d",
+      "pdf_pages": [
+        283
+      ]
+    }
+  ]
+}
