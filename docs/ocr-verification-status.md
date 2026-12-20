@@ -75,7 +75,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B039](../ebook/review/batches/C8-B039.json) — 物理 I 035，PDF 74／印刷 60：潜水员图没有图注，清空误收的 p002 正文片段；原文保留，F068 不变。
 - [C8-B040](../ebook/review/batches/C8-B040.json) — 植物 I 119，PDF 284／印刷 269：椰果插图没有独立图注，清空误收的正文；插图、正文和 F027 不变。
 - [C8-B041](../ebook/review/batches/C8-B041.json) — 植物 I 090，PDF 218／印刷 203：花瓶插图无图注，清空误收的两段正文片段；相邻图、正文及 F018 保留。
-- Next: Continue with the next precisely located benign Chemistry II caption; preserve independent holds and compare original layout before editing.
+- [C8-B042](../ebook/review/batches/C8-B042.json) — 化学 II 068，PDF 148／印刷 135：恢复被裁掉的完整动物插图，按原图从左到右录入「灵猫、麝、抹香鲸」。下一页插图和收录不变。
+- Next: Chemistry II 105, PDF 214 / printed 201: locate only the egg cross-section p201_1.jpg and confirm the two printed labels before changing the OCR caption.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

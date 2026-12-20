@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B042",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:068"
+  ],
+  "pdf_pages": [
+    148
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:068": "3e0d8fce91ab173fd05b5a13af1ea01896371941d1cfd51a46e54c13111d499e"
+  },
+  "created_at": "2026-12-20T19:24:54.572Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:068"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B042-chemistry_2-068-partial.json",
+    "review/batches/C8-B042.json",
+    "assets/restored/chemistry_2/068-fragrance-animals.png"
+  ],
+  "reviewed_pdf_pages": [
+    148
+  ],
+  "record_ids": [
+    "article-C8-B042-化学_2-068-partial"
+  ],
+  "observations": [
+    "Checked the animal drawings only, PDF 148 / printed 135, 2x grayscale Rect(62,726,632,893). Restored asset is the original crop, SHA-256 78bd3894a3c86639a0e2f5c667f8d870b6a6b57b6940e7c0168a7d3f856a2364. The separate p136 figure and text were left intact."
+  ],
+  "next_action": "Chemistry II 105, PDF 214 / printed 201: locate only the egg cross-section p201_1.jpg and confirm the two printed labels before changing the OCR caption."
+}
