@@ -67,7 +67,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B031](../ebook/review/batches/C8-B031.json) — 化学 II 008，PDF 30／印刷 17：补录图内「腈纶」标签。
 - [C8-B032](../ebook/review/batches/C8-B032.json) — 化学 II 069，PDF 151／印刷 138：按瓶身标签将「厉樟醇」改回「芳樟醇」。
 - [C8-B033](../ebook/review/batches/C8-B033.json) — 植物 II 030，PDF 73／印刷 58：篇名「脱缄」改回「脱绒」。
-- Next: Plants II 054, PDF 117 / printed 102: confirm 发霉 in the heading only.
+- [C8-B034](../ebook/review/batches/C8-B034.json) — 植物 II 054，PDF 117／印刷 102：篇名「发篝」改回「发霉」。
+- Next: Plants II 133, PDF 265 / printed 250: verify the closing quote in the heading only.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B034",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:054"
+  ],
+  "pdf_pages": [
+    117
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:054": "0ae4d48eb1e5b0bef93dc5e51475b57acb6ffb0d07def06069850f512956dac9"
+  },
+  "created_at": "2026-12-20T18:58:52.662Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:054"
+  ],
+  "findings": [
+    "F038"
+  ],
+  "unresolved": [
+    "F038 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/054.json",
+    "review/findings/F038.json",
+    "review/records/article-C8-B034-plants_2-054-partial.json",
+    "review/batches/C8-B034.json",
+    "review/evidence/pilot/c8-b034-mold-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    117
+  ],
+  "record_ids": [
+    "article-C8-B034-植物_2-054-partial"
+  ],
+  "observations": [
+    "Visual scan comparison of the indicated title only, PDF 117 / printed 102. Grayscale 3x crop Rect(146,441,576,488). No other passages or release status changed."
+  ],
+  "next_action": "Plants II 133, PDF 265 / printed 250: verify the closing quote in the heading only."
+}
