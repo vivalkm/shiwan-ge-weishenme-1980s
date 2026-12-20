@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B088-化学_1-044-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:044",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "7d31a80b794e0778742390b2aa006e256d4fbcf13f4d3937de3c944eb5b286b7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:59:32.306Z",
+  "method": "Visually compared the complete original on PDF 110–112 / printed 96–98, including the centered heading after Chemistry I 043, closing author credit 刘有常, next heading, all body paragraphs, and all original illustrations. The original explains material chemistry and includes period laboratory demonstrations. Any current corrosive-exposure note must be separate and visible before the historical examples. Restored both uncaptained PDF 111 illustrations with their original lettering rather than reproducing a cropped duplicate gallery caption.",
+  "pdf_pages": [
+    110,
+    111,
+    112
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "衣服上纤维素",
+      "after": "衣服上的纤维素",
+      "why": "The original has 的."
+    },
+    {
+      "target": "p009",
+      "before": "Illustration label and stray digits interrupted the sentence; punctuation was dropped at the page break.",
+      "after": "Removed only the stray diagram OCR and restored the original comma.",
+      "why": "The diagram text is outside the body; the sentence continues from PDF 111 to PDF 112."
+    },
+    {
+      "target": "fig-historical-textile-demonstration / fig-dilute-acid-fiber-diagram",
+      "before": "Partial coverage of original illustrations, with erroneous contextual OCR caption",
+      "after": "Retained the PDF 110 figure and restored all PDF 111 art in sequence with embedded original labels and no invented captions",
+      "why": "The legacy gallery item duplicates the left figure and misreads its embedded label; it is not an independent printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 110,
+      "view": "full_page",
+      "note": "Printed 96: complete title and opening, p001–p004 and original glucose/cellulose illustration; preceding article ends above."
+    },
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "Printed 97: p005–p008 and first lines of p009, with two complete original illustration groups and their internal labels."
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "Printed 98: ending of p009, p010–p011, author 刘有常 and following heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b088-textile-paragraph-boundary.png",
+      "sha256": "4669dba7da4cee701e9a9ca01e48c579650116ab00bcc614139036d627df5040",
+      "pdf_pages": [
+        111
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B094-化学_1-064-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:064",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8b7184934fd2b722809efe77b0849970eabb90522244b2dd11e791da23286f82",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:59:16.761265+00:00",
+  "method": "Visually compared every original paragraph, title, signed ending, figure labels, boundaries and all printed numbers against PDF 143–145. Checked existing two inline crops against their original locations and content; neither belongs to neighboring articles. Restored the truncated closing phrase, maintaining historical claims with modern advice separated.",
+  "pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "对客人友谊",
+      "after": "对客人的友谊",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    },
+    {
+      "target": "p002",
+      "before": "奇怪的，",
+      "after": "奇怪的是，",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    },
+    {
+      "target": "p002",
+      "before": "用银壶盛放饮水",
+      "after": "用银壶盛放的饮水",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    },
+    {
+      "target": "p004",
+      "before": "几乎是没有。",
+      "after": "几乎是没有的。",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    },
+    {
+      "target": "p008",
+      "before": "使它抗菌本领",
+      "after": "使它的抗菌本领",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    },
+    {
+      "target": "p008",
+      "before": "有效的“武",
+      "after": "有效的“武器”。",
+      "why": "Verified exact printed characters and article end on original native PDF."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "Printed 129: independent title after preceding signed article, opening paragraph and beginning of p002."
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "Printed 130: continuation of p002, body through beginning of p008, and the two complete uncaptioned inline figures."
+    },
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "Printed 131: p008 ends with 器”。 and the signature 刘有常 before the distinct title of the mirror article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b094-silver-food-byline.png",
+      "sha256": "f8af407abbea82fffa4fdb8690c3399de8f51a8320ebf227bbb25025f81d4666",
+      "pdf_pages": [
+        145
+      ]
+    }
+  ]
+}

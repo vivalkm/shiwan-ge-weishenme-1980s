@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B094",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:064"
+  ],
+  "pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:064": "5d318999fc75548c78b4396398a11f38c4500863f622141ce6da259aae851b8f"
+  },
+  "created_at": "2026-12-20T22:59:16.761265+00:00",
+  "completed": [
+    "化学_1:064"
+  ],
+  "sealed_articles": {
+    "化学_1:064": "article-C8-B094-化学_1-064-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/064.json",
+    "review/records/article-C8-B094-chemistry_1-064-full.json",
+    "review/batches/C8-B094.json",
+    "review/evidence/pilot/c8-b094-silver-food-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    143,
+    144,
+    145
+  ],
+  "record_ids": [
+    "article-C8-B094-化学_1-064-full"
+  ],
+  "observations": [
+    "Full scan comparison cleared the old batch exception. Restored six OCR omissions including the truncated closing phrase; reused both verified existing inline illustrations."
+  ],
+  "next_action": "Validate ordinary article route including separate modern food-storage and medical-safety guidance."
+}
