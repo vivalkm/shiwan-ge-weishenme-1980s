@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B052",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:046"
+  ],
+  "pdf_pages": [
+    93
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:046": "5d6061fdc9d528b17c966d7e86b0b4682e85fa7a9a184fce9c7cd01f95fe6499"
+  },
+  "created_at": "2026-12-20T22:05:52.961Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:046"
+  ],
+  "findings": [
+    "F071"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/articles/physics_1/046.json",
+    "review/findings/F071.json",
+    "review/records/article-C8-B052-physics_1-046-partial.json",
+    "review/batches/C8-B052.json",
+    "assets/restored/physics_1/046-roly-poly-toy.png"
+  ],
+  "reviewed_pdf_pages": [
+    93
+  ],
+  "record_ids": [
+    "article-C8-B052-物理_1-046-partial"
+  ],
+  "observations": [
+    "Checked uncaptained drawing beside p001 before p002 on PDF 93 / printed 79. The restored asset is the evidence, grayscale 2.5x Rect(450,381,635,506), SHA-256 8be91ba04b75196cba83d8e03b89e66f9189e07948705aeec9feb7b2526aa49d. No text or admission changed."
+  ],
+  "next_action": "Chemistry II 012, PDF 38 / printed 25: compare the legacy p025_0.jpg crop with the complete polyethylene-uses drawing."
+}
