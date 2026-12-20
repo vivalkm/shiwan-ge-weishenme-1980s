@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B058",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:093"
+  ],
+  "pdf_pages": [
+    228
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:093": "cd7503c69cdd64d42e883f9a52a18cbc3dc0b076e5604319701e4ce2363f17f9"
+  },
+  "created_at": "2026-12-20T22:15:43.803Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:093"
+  ],
+  "findings": [
+    "F020"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F020.json",
+    "review/records/article-C8-B058-plants_1-093-partial.json",
+    "review/batches/C8-B058.json",
+    "assets/restored/plants_1/093-mugwort-complete.png"
+  ],
+  "reviewed_pdf_pages": [
+    228
+  ],
+  "record_ids": [
+    "article-C8-B058-植物_1-093-partial"
+  ],
+  "observations": [
+    "Compared the whole first plant drawing on PDF 228 / printed 213, grayscale 3x Rect(441,244,648,528). The adjacent 菖蒲 drawing and article text are unchanged."
+  ],
+  "next_action": "Physics I 107, PDF 216 / printed 202: restore the uncaptained balloon-and-storm illustration without altering article text."
+}
