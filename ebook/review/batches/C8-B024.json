@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B024",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:104"
+  ],
+  "pdf_pages": [
+    212
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:104": "319a4c7b6d705023e6ca5f52a81b15742a420282785329243ab39cd3aa8abd70"
+  },
+  "created_at": "2026-12-20T18:32:30.669Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:104"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B024-chemistry_2-104-partial.json",
+    "review/batches/C8-B024.json",
+    "review/evidence/pilot/c8-b024-eggshell-illustration.png"
+  ],
+  "reviewed_pdf_pages": [
+    212
+  ],
+  "record_ids": [
+    "article-C8-B024-化学_2-104-partial"
+  ],
+  "observations": [
+    "Checked only the eggshell illustration, PDF 212 / printed 199. Grayscale 1.1x crop Rect(392,673,630,871). No printed standalone caption; adjacent running prose not edited."
+  ],
+  "next_action": "Physics II 004, PDF 19 / printed 5: restore the uncaptained illustration immediately after p001; keep F084 open."
+}
