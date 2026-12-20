@@ -73,7 +73,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B037](../ebook/review/batches/C8-B037.json) — 化学 I 134／135，PDF 281–282／印刷 267–268：将错挂在激光篇的夜光表插图归还 134，去掉误收正文的图注；两篇仍待审。
 - [C8-B038](../ebook/review/batches/C8-B038.json) — 物理 I 034，PDF 71／印刷 57：按原书篇名将「潜水無」改回「潜水艇」，只修篇名，F072 保留。
 - [C8-B039](../ebook/review/batches/C8-B039.json) — 物理 I 035，PDF 74／印刷 60：潜水员图没有图注，清空误收的 p002 正文片段；原文保留，F068 不变。
-- Next: Within the same review-index cohort, prioritize an independently resolvable source issue with a precise PDF location; do not close an unresolved editorial hold on a partial scan check.
+- [C8-B040](../ebook/review/batches/C8-B040.json) — 植物 I 119，PDF 284／印刷 269：椰果插图没有独立图注，清空误收的正文；插图、正文和 F027 不变。
+- Next: Screen remaining Chemistry II captions against tightly scoped original artwork. Do not promote the three near-complete drafts with independent unresolved editorial holds.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
