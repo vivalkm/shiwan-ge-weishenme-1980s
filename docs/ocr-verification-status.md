@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,699 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,701 |
-| Figures in the reader | 2,712 |
+| Scan-verified original articles | 1,702 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,704 |
+| Figures in the reader | 2,717 |
 | Sourced modern notes (not including contextual safety notes) | 169 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 213 |
+| Review-index entries without an available reader article | 210 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -142,7 +142,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：化学 II 057、059、060、062。均对照扫描页恢复原图，安全或现代解释另列。041、043、048、052、061 仅存档局部校订，未作全文收录；045 已复核，暂不重复。
 - 最近全文收录：化学 II 064、068、069；恢复原图和原书注音证据，现代说明另列。067、073 仅校订独立的普通段落，全文未收录。
 - 最近全文收录：化学 II 082、083、087、089、098；原书文字和原图照录，安全提示与现代科学说明另列。089 的图、文使用不同单位，未改写底本。
-- Next: 化学 II 095、101、104 按原页复核，继续顺序查缺。
+- 最近全文收录：化学 II 101、104、105（发酵腌菜、鸡蛋储藏和皮蛋），校对原文、恢复插图，旧式做法另加现代食品安全说明。095 仅校订独立的普通段落，不再列为下一篇。
+- Next: 化学 II 108、112、115、117、118 继续核对。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B169-化学_2-105-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:105",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "a388505581c6123b272052a22bd3e1bf1b4ee094308b8686d68aa929f042f738",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:45:48.324Z",
+  "method": "核对原书 PDF 三页正文、原段落、标题、署名、篇界、原图与图内标注。",
+  "pdf_pages": [
+    213,
+    214,
+    215
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003/p004/p005",
+      "before": "破折号、逗号及「的」遗失或误识",
+      "after": "按印刷原文恢复标点和「一定的几何形状」",
+      "why": "印刷页201–202 原文逐字核对。"
+    },
+    {
+      "target": "p005/p006",
+      "before": "末段并入上一段",
+      "after": "另起「另外，因为松花蛋的蛋黄……」",
+      "why": "印刷页202 界线清楚。"
+    },
+    {
+      "target": "fig-preserved-egg-metal-salt/fig-egg-alkaline-material-cross-section",
+      "before": "缺两幅原图",
+      "after": "恢复松花蛋成品与剖面图，保留图中标注",
+      "why": "两幅图均为印刷页201。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "印刷页200，核对上一篇结束、本篇题名和 p001 开始。"
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "印刷页201，原图坐标 [218,124,531,308]（SHA-256 e2edfe7de750e19f84dbd2daa1b1c390c7911851a5d9528b3f60c79aa742b2ba）及 [111,725,330,902]（SHA-256 2e04e9c80286d9339decf5d3a83771810e0744cc85739da3b48d1d00b796fe59）；原图有图中标注，没有独立标题。"
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "印刷页202，核对 p004 续接、p005 和末段、署名（叶永烈），下方出现下一篇题头。"
+    }
+  ],
+  "images": []
+}

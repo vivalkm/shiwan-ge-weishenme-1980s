@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B168-化学_2-104-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:104",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "c890cfceeb4867c54ce23386a7c00e471ae6a111ab8fd1e06c619058baacac89",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:44:31.653260+00:00",
+  "method": "Visually compared all native article wording and paragraphs on PDF 212–213 / printed 199–200, both original diagrams, illustration labels, native title, signed author and distinct following title. Historical egg storage descriptions are transcribed as printed; article fidelity is not a recommendation.",
+  "pdf_pages": [
+    212,
+    213
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-eggshell-pores",
+      "before": "omitted or trailing lower-resolution artwork",
+      "after": "assets/restored/化学_2/104-eggshell-pores.png",
+      "why": "Restore the complete native figure at its original adjacent paragraph. Original printed illustration labels stay part of the drawing; no new caption."
+    },
+    {
+      "target": "fig-egg-precipitate",
+      "before": "omitted or trailing lower-resolution artwork",
+      "after": "assets/restored/化学_2/104-egg-precipitate.png",
+      "why": "Restore the complete native figure at its original adjacent paragraph. Original printed illustration labels stay part of the drawing; no new caption."
+    },
+    {
+      "target": "p002",
+      "before": "“麻子”蛋壳上满是小洞在刚生下",
+      "after": "“麻子”——蛋壳上满是小洞洞！ 在刚生下",
+      "why": "Original scan restores omitted characters, punctuation and the native paragraph break."
+    },
+    {
+      "target": "p002",
+      "before": "用水洗鸡蛋时便",
+      "after": "用水洗鸡蛋时，便",
+      "why": "Original scan restores omitted characters, punctuation and the native paragraph break."
+    },
+    {
+      "target": "p003",
+      "before": "白色碳酸钙",
+      "after": "白色的碳酸钙",
+      "why": "Original scan restores omitted characters, punctuation and the native paragraph break."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Printed 199: title, p001–p002, beginning of separate native p002b; original magnified shell drawing."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Printed 200: continued p002b, p003–p004, original precipitation-label drawing and signature 叶永烈 before distinct next title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b168-eggs-byline.png",
+      "sha256": "6b15ecacc84bf4c8a0ebc2dd90436109811dea24e358cb1d87f36079c42deb1d",
+      "pdf_pages": [
+        213
+      ]
+    }
+  ]
+}

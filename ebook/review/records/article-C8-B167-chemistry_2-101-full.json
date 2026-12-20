@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B167-化学_2-101-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:101",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ea2c7a22125872e956d02a716c99394f6ef3f7b63b4436f8cd26ba6c6be6cbd0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:44:08.242Z",
+  "method": "Compared native title, nine paragraphs, the illustration and its embedded label, byline 刘有常, and adjacent headings on PDF 208–210 / printed 195–197. Historical discussion of ordinary vegetable fermentation and preservation is retained verbatim with modern food-safety context separate.",
+  "pdf_pages": [
+    208,
+    209,
+    210
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "New p001b; p003–p005, p007",
+      "before": "Missing opening question and several 的 particles.",
+      "after": "Restored the independent printed paragraph 为什么腌菜会有一股酸味呢？ and exact original particles.",
+      "why": "Original OCR omitted the first paragraph on printed 196 and small particles on printed 196–197."
+    },
+    {
+      "target": "p008 and source attribution",
+      "before": "Printed byline repeated inside the body; no block-level source pages.",
+      "after": "Retained exact author in canonical metadata without body duplication, and set all paragraph source pages.",
+      "why": "Original credit is separate from the concluding body at PDF 210."
+    },
+    {
+      "target": "fig-pickled-vegetables",
+      "before": "Existing scan-matched figure stored as a trailing gallery item with redundant external transcription of its salt-jar label.",
+      "after": "Moved identical art inline beside the native p002 and kept the embedded 盐 label without adding a standalone caption.",
+      "why": "Native figure is left of the question and p002 on PDF 209; earlier PDF 208 artwork belongs to :100."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 195: exclusive native heading and p001 begin below preceding :100 credit; original :100 artwork stays separate. Located within Rect(55,355,668,940)."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 196 at Rect(55,95,669,930): native missing question, p002–p005 and beginning of p006. Existing artwork, person preparing vegetables with 盐 jar, sits left of the question and p002."
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "Printed 197, Rect(54,101,671,650): continuation of p006, p007–p008, 刘有常 attribution and independent heading 《冬天的鱼汤、肉汤为什么会结成冻？》."
+    }
+  ],
+  "images": []
+}
