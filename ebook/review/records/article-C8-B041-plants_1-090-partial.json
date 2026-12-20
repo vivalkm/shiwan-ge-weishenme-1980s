@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B041-植物_1-090-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_1:090",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e004974aadaebf1cb47a4b97169b2e27b04654aee275f9eba8832ac26aff52c6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T19:24:00.766Z",
+  "method": "Checked the uncaptained vase drawing on PDF 218 / printed 203, grayscale 2x Rect(351,78,623,496). The legacy strings are adjacent prose, not text printed with the figure. No change to sibling figure or body.",
+  "pdf_pages": [
+    218
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p203_0.jpg caption",
+      "before": "这是因为有些植物体内 · 秘密找到了就好办",
+      "after": "",
+      "why": "Adjacent body text, not an original caption."
+    }
+  ],
+  "unresolved": [
+    "F018 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b041-vase-figure.png",
+      "sha256": "0053b3a3d1bb713cbe8ee44277dde5abec4766a5903c3e05b4bcb252e7a5f88c",
+      "pdf_pages": [
+        218
+      ]
+    }
+  ]
+}
