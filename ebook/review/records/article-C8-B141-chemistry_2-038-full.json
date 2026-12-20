@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B141-化学_2-038-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:038",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "06b7fefb1b5203c723b9697e5a438c35bdb890648aa2a8bb3ce56ed2236a3d6e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:28:11.602Z",
+  "method": "逐页与原书扫描对读题名、署名、正文、标点、原段落、篇界与既有原图。",
+  "pdf_pages": [
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "漆包线电阻系数",
+      "after": "漆包线的电阻系数",
+      "why": "第95页原书含「的」。"
+    },
+    {
+      "target": "p004/p008",
+      "before": "品种总述与浸渍绝缘漆介绍并作一段",
+      "after": "原书为两段，浸渍绝缘漆介绍归 p008",
+      "why": "第95页有独立缩进。"
+    },
+    {
+      "target": "p007",
+      "before": "多处 OCR 字符及标点讹误、漏字",
+      "after": "恢复「防潮、防霉、防盐雾」「霉菌」「电器的正常运转」等原书用字",
+      "why": "逐字比对第95页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "印刷第81页；上一篇署名后为本篇篇首，核对正文和通栏内配图; 现有线圈图与原页一致，无独立图注。"
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "印刷第82页；接续 p003，后续正文与段落核对，末尾署名（祝沛然）。"
+    }
+  ],
+  "images": []
+}

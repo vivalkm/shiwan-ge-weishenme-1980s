@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B140",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:037"
+  ],
+  "pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:037": "51b4209f9944813339d5355b409cdcd13ae0e89c2578a054045f1a32e9f3d917"
+  },
+  "created_at": "2026-12-20T23:27:40.808943+00:00",
+  "completed": [
+    "化学_2:037"
+  ],
+  "sealed_articles": {
+    "化学_2:037": "article-C8-B140-化学_2-037-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/037.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B140-chemistry_2-037-full.json",
+    "review/batches/C8-B140.json",
+    "assets/restored/chemistry_2/037-cotton-degreasing.png",
+    "review/evidence/pilot/c8-b140-cotton-wetting-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "record_ids": [
+    "article-C8-B140-化学_2-037-full"
+  ],
+  "observations": [
+    "Cleared old batch exception after original comparison, preserving text and both originals once."
+  ],
+  "next_action": "Validate normal reader route and order, with any modern safety context separate."
+}

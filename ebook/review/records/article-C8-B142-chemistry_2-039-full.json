@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B142-化学_2-039-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:039",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ec78e22255d7a7e9bebc9d00a299a7c54a6039dc9cfde24db340621c6a73a200",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:28:58.205999+00:00",
+  "method": "Visually compared all original anti-fouling history on PDF 96–98 / printed 83–85; checked heading, text, numerical examples, both original drawings including labels, adjacent article boundary and signed author.",
+  "pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p011",
+      "before": "碰上了轮船就吸附",
+      "after": "碰上了轮船，就吸附",
+      "why": "Restored the printed comma from PDF 97."
+    },
+    {
+      "target": "p012",
+      "before": "trailing 看来 paragraph merged into the preceding source block",
+      "after": "independent p012b",
+      "why": "Paragraph starts with a separate full-width native indent on PDF 97."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Printed 83: original heading, p001–start of p009 and uncaptioned ship illustration."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed 84: continued p009, p010–p013 and original four labeled drawings; existing crop matches all four. Separate paragraph starting 看来."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Printed 85: standalone conclusion p014 and signature 叶永烈 before distinct next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b142-antifouling-byline.png",
+      "sha256": "a3fb5c6235f1230680891631cf0b495dc82426b52bbb69636166da832b06c3eb",
+      "pdf_pages": [
+        98
+      ]
+    }
+  ]
+}

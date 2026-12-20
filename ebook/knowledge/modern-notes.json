@@ -4747,6 +4747,64 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_2:037",
+      "articleTitle": "为什么消毒棉花放在水里立即下沉，而普通棉花却漂浮在水面？",
+      "contentSha256": "0e1a828ad4e31cd76a58957a22e1d040c00414cfa72219b0ebc330428b0894c7",
+      "note": {
+        "text": "脱脂能去掉棉纤维表面的部分拒水物质，让水更容易润湿纤维。但原书介绍的工业处理不是家庭实验，强碱会灼伤皮肤和眼睛，受热时还可能飞溅。",
+        "sources": [
+          {
+            "title": "美国 NIOSH：氢氧化钠的化学危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0565.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家仿做原书的强碱加热或棉纤维处理。",
+          "affectedBlocks": [
+            "p006",
+            "p008"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:038",
+      "articleTitle": "漆包线外面的漆为什么能绝缘？",
+      "contentSha256": "06b7fefb1b5203c723b9697e5a438c35bdb890648aa2a8bb3ce56ed2236a3d6e",
+      "note": {
+        "text": "原书提到过去有些涂料使用含汞成分。汞暴露会损害健康，旧配方不能当成今天的选材或制作建议。应使用有完整安全说明、适合用途的合规绝缘材料。",
+        "sources": [
+          {
+            "title": "美国环境保护署：汞暴露途径",
+            "url": "https://www.epa.gov/mercury/how-people-are-exposed-mercury"
+          }
+        ],
+        "safety": {
+          "warning": "不要仿制或自行处理来历不明的含汞涂料。",
+          "affectedBlocks": [
+            "p007"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ship-antifouling-modern-controls",
+      "articleId": "化学_2:039",
+      "articleTitle": "为什么船底漆与普通油漆不同？",
+      "contentSha256": "ec78e22255d7a7e9bebc9d00a299a7c54a6039dc9cfde24db340621c6a73a200",
+      "note": {
+        "title": "防污漆为什么受到管制？",
+        "asOf": "2026-12-20",
+        "text": "防污涂层能减少贝类和藻类附着，但某些历史涂层会把有害物质释放到水里，伤及不附着在船上的生物。《船舶有害防污底系统控制国际公约》禁止将有机锡化合物作为杀生剂用于船舶防污系统。原书列举的是早期例子，不是今天的用材建议。",
+        "sources": [
+          {
+            "title": "国际海事组织：船舶防污底系统与国际公约",
+            "url": "https://www.imo.org/en/ourwork/environment/pages/anti-fouling.aspx"
+          }
+        ]
+      }
     }
   ]
 }

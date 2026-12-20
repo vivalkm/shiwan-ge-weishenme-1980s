@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B140-化学_2-037-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:037",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "0e1a828ad4e31cd76a58957a22e1d040c00414cfa72219b0ebc330428b0894c7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:27:40.808943+00:00",
+  "method": "Visually compared all original article regions on PDF 92–94 / printed 79–81; checked exact heading, body, punctuation, quantitative terms, both original illustrations, limits and signed author. Historical textile and laboratory context remains original.",
+  "pdf_pages": [
+    92,
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cotton-degreasing",
+      "before": "omitted original drawing",
+      "after": "assets/restored/化学_2/037-cotton-degreasing.png",
+      "why": "Retained the complete original adjacent three-part cotton illustration after p006, including its printed labels; there is no standalone caption."
+    },
+    {
+      "target": "fig-cotton-buoyancy",
+      "before": "identical original drawing also in trailing gallery",
+      "after": "single existing original drawing after p005",
+      "why": "Both assets show the same original upper illustration; lower original illustration is separate."
+    },
+    {
+      "target": "p006",
+      "before": "来除去—把",
+      "after": "来除去——把",
+      "why": "Directly confirmed omitted character or full dash from original scan."
+    },
+    {
+      "target": "p008",
+      "before": "表面油脂",
+      "after": "表面的油脂",
+      "why": "Directly confirmed omitted character or full dash from original scan."
+    },
+    {
+      "target": "p008",
+      "before": "不见了一—被",
+      "after": "不见了——被",
+      "why": "Directly confirmed omitted character or full dash from original scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Printed 79: distinct heading separated from preceding article and native opening p001–p002."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed 80: p003–start of p008, original upper floating-cotton drawing and lower three-panel degreasing drawing. Both retain printed figure labels."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed 81: end of p008, p009 and signed author 叶永烈 before independent next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b140-cotton-wetting-byline.png",
+      "sha256": "0b1078d220585bbd43c602f2dc07b2bcd3cac77e09da2723380acd6e4247c232",
+      "pdf_pages": [
+        94
+      ]
+    }
+  ]
+}

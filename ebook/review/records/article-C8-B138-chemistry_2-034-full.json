@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B138-化学_2-034-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:034",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "84921a6b2088b6956974980490316c702bab048e000f9fef1dacd88c7c269856",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:27:57.487Z",
+  "method": "Visually compared the original title, all six paragraphs, the printed 朱光鉴 credit, and the independent following heading on PDF 87–89 / printed 74–76. There are no native figures, captions, formulas, or tables. The former hold points to a qualitative discussion of dye classes and industrial colorfastness, with no operating parameters or genuinely harmful formulation; retain it as historical context.",
+  "pdf_pages": [
+    87,
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "各色各样花布；有深色，也有浅色；土林蓝布",
+      "after": "各色各样的花布；有深色的，也有浅色的；士林蓝布",
+      "why": "Printed wording and native glyph comparison on PDF 87."
+    },
+    {
+      "target": "p004",
+      "before": "Missing grammatical 的 in the opening and enumerated color terms; missing clause punctuation.",
+      "after": "Restored native particles and punctuation.",
+      "why": "The original paragraph continues across the PDF 87–88 boundary."
+    },
+    {
+      "target": "p005",
+      "before": "萎暗，用",
+      "after": "萎暗；用",
+      "why": "Native semicolon on PDF 88."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed 74 contains the native title and opening; primary inspected rectangles (66,145,640,574) and (66,540,640,900). Glyph 士 at Rect(335,375,400,407), grayscale 4×."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Printed 75 contains the continuation of p004 and start of p005; inspected Rect(65,125,645,540) and Rect(63,498,645,905). No intervening figure or paragraph boundary in p004."
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Printed 76 contains end of p005, p006, 朱光鉴 and next independent title 《为什么白衬衫穿旧了会泛黄？》; Rect(68,117,643,520)."
+    }
+  ],
+  "images": []
+}
