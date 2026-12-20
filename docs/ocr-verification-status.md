@@ -52,7 +52,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B016](../ebook/review/batches/C8-B016.json) — 植物 I 124，PDF 290／印刷 275：p001「生长的环境条件」与「植物最丰富的地区」各补一个「的」。F028 保留。
 - [C8-B017](../ebook/review/batches/C8-B017.json) — 化学 II 022，PDF 61／印刷 48：橡胶制品图没有原书图注，清空误收的正文片段，插图和收录状态不变。
 - [C8-B018](../ebook/review/batches/C8-B018.json) — 植物 II 042，PDF 96／印刷 81：清空甘薯田垄图误收的正文片段；原图无独立图注，F035 保留。
-- Next: Meteorology I 137, PDF 279 / printed 264, p001: compare the missing list punctuation between 灌溉 and 发电; keep F065 open.
+- [C8-B019](../ebook/review/batches/C8-B019.json) — 气象 I 137，PDF 279／印刷 264：在 p001「航海、灌溉、发电」中补回顿号。F065 保留。
+- Next: Chemistry II 049, PDF 116 / printed 103: distinguish neighboring prose and credit from the pencil cartoon's caption.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
