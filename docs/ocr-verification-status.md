@@ -10,17 +10,19 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Measure | Current |
 | --- | ---: |
 | Scan-verified original articles | 1,635 |
-| Searchable reader entries, including two separately annotated readings | 1,637 |
+| Searchable reader entries, including three explicitly labeled edited excerpts | 1,638 |
 | Figures in the reader | 2,590 |
 | Sourced modern notes | 166 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without a standard article route | 277 |
+| Review-index entries without an available reader article | 276 |
 
-The baseline scan pass is complete with documented exceptions. The 277 entries
-are 166 with active findings and 111 earlier partial reviews, not unread pages
-or routine OCR fixes. The latest recheck found no byline-only cases or clear
-scan-only restorations. No owner decision is pending for routine work.
+The baseline scan pass is complete with documented exceptions. Keep open
+findings distinct from reader availability: a route can show an explicitly
+labeled, reviewed excerpt without admitting an archived full text.
+Process the missing reader entries in review-index order, one at a time. If
+the next article cannot be completed from the scans, record the exact page and
+question for manual review rather than counting a partial fix as admission.
 
 ## Work queue
 
@@ -100,7 +102,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B064](../ebook/review/batches/C8-B064.json) — 物理 II 046，PDF 82／印刷 68：按原书人工确认将「也，跳下去」改为「也想跳下去」。褪字原页和人工确认分开登记，F090 保留。
 - [C8-B065](../ebook/review/batches/C8-B065.json) — 植物 II 066，PDF 141／印刷 126：补全皂荚树下部树干与树基，保留空白图注和 F042。
 - [C8-B066](../ebook/review/batches/C8-B066.json) — 化学 I 023／024，PDF 71／印刷 57：电影院插图在下一篇标题之前，移回 023 并去掉误收正文的图注。024 的另一幅图及两篇正文不改。
-- Next: Continue original-scan figure checks on the remaining held entries; prefer missing art, incorrect attribution, or legible label errors.
+- Reader admission: 物理 II 046 的脸盆观察与折射正文（PDF 82–83）已以「非全文」节选进入目录、搜索和阅读器。源裁图及选段内容均封存校验；F090 原文仍未解禁。Edge 宽屏和窄屏各 6 项实测通过。
+- Next: 动物 I 049《为什么蟑螂爬过的食物上，有股难闻的气味？》是当前复核目录第一个仍无阅读器条目的篇目。先定位独立可核实的科学说明和原页，再决定原文或明确署明的节选；不展开未解决的历史操作。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 检查带结构化 `images` 引用的裁图文件、SHA-256 和 PDF 页码范围；它不能代替人工与原页比对。现有 1,635 篇核对正本、166 个开放问题、277 条待复核均不变。此前 133 项前端测试通过；完整 Edge 冒烟测试仍停在既有的动物 I 007 注音旧样例。
 
