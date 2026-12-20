@@ -33,10 +33,11 @@ scan-only restorations. No owner decision is pending for routine work.
 
 ## Scan follow-up checkpoint
 
-- [C8-B001](../ebook/review/batches/C8-B001.json) — 物理_2:083, PDF 151: bounded scan correction recorded; F092 remains open. `review.py status` passed with 1,635 verified articles and 166 open findings.
+- [C8-B001](../ebook/review/batches/C8-B001.json) — 物理 II 083，PDF 151，把篇名的「乌儿」改为「鸟儿」，恢复第一段后的无图注插图。F092 保持待审。
 - [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。
 - [C8-B003](../ebook/review/batches/C8-B003.json) — 植物 I 007，PDF 29–30，恢复图注「萝芙木」，记录原书注音 mǎng。F009 保持待审。
 - Next: Check the printed gloss beside 铋 in Physics II article 084, paragraph p002, on PDF pages 152–154.
+- Validation: `review.py status` passed for all three batches. The 1,635 verified originals, 166 open findings and 277 exceptions retain their existing counts.
 
 ## Review rules
 
@@ -69,7 +70,7 @@ refresh that one copy from the repository root:
 python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data
 ```
 
-- [OCR workflow](ocr-verification-plan.md) and [reader roadmap](knowledge-library-plan.md)
+- [Agent handover](agent-handover.md), [OCR workflow](ocr-verification-plan.md), and [reader roadmap](knowledge-library-plan.md)
 - [C7 validation](migration/c7-validation-report.md) and [historical exception snapshot](migration/c7-unresolved-articles.csv)
 - [Live batches](../ebook/review/batches), [scan evidence](../ebook/review/records), [open findings](../ebook/review/findings), and [modern note registry](../ebook/knowledge/modern-notes.json)
 

@@ -4,6 +4,8 @@
 
 从仓库根目录打开 `index.html`。本地网页和离线副本使用同一次生成流程提供正文、拼音、现代补注和安全提示。待复核条目见 `ebook/.work/verified-reader-current/review-index.html`。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
 
+接手校对或维护时，按 [代理交接手册](docs/agent-handover.md) 操作。
+
 ## 校对正文
 
 1. 按 [对照校验流程](docs/migration/page-mapping-and-review.md) 打开原始 PDF，核对篇名、正文、图文及边界。PDF 页序与印刷页码分别记录。

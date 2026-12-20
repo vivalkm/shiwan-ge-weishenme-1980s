@@ -3,6 +3,8 @@
 For work on OCR, proofreading, or the ebook build, read
 `docs/ocr-verification-plan.md` and `docs/ocr-verification-status.md` first.
 They record the agreed design, completed work, and the next resumable chunk.
+Use [`docs/agent-handover.md`](docs/agent-handover.md) for the working-directory,
+batch, validation, and handoff procedure.
 
 For contextual review, follow [General guidance for reviewing context](docs/ocr-verification-plan.md#general-guidance-for-reviewing-context).
 
@@ -19,18 +21,15 @@ from the selected committed revision, not a sequence of permanent build folders.
 A build may use temporary staging for validation. Do not delete older reader
 copies as part of an ordinary update.
 
-Editable article sources were initialized from the published text (C2). Publishing
-now consumes those sources without reapplying legacy OCR cleanup or correction
-patches (C3). Edit `ebook/source/articles/`, then use `swhy.py build`, `export`,
-and `smoke`. See `docs/migration/publishing.md` for validation and limitations.
+Edit `ebook/source/articles/`, commit source and evidence, then use
+`python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data`
+when refreshing the tracked reader data. The historical C3 `swhy.py build`,
+`export`, and `smoke` workflow is recorded in `docs/migration/publishing.md`.
+The status tracker records the current next chunk. Before setting any source
+verified, follow `docs/migration/page-mapping-and-review.md` and resolve linked
+findings. Keep the C5 pilot evidence, including F001 and F002.
 Never rerun the one-time importer to reset proofread sources, or invoke the
-historical OCR builder as a normal publishing step. Read the status tracker for
-the next chunk. C4 inventoried all PDF pages; C5 completed the 40-page pilot with
-15 articles verified and 35 fully covered pages. Most text and mappings remain
-pending; C6-B001 is prepared for animals articles 004-008. Before setting
-any source verified, follow `docs/migration/page-mapping-and-review.md` and resolve
-linked findings. F001/F002 were resolved during C5; retain their evidence.
-See `docs/migration/pilot-report.md` for pilot limits and measurements.
+historical OCR builder as a normal publishing step.
 Source-boundary changes require `review.py inventory --refresh` to
 retain observations while reconciling page associations. For printed folios,
 check that the saved tight crop actually shows the complete digits from the
