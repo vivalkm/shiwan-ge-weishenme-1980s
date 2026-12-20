@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B045",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:024"
+  ],
+  "pdf_pages": [
+    65
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:024": "b906fedc1ea4073046d054f8df21ab386f2d11418a9296601e25ff9d35a91f01"
+  },
+  "created_at": "2026-12-20T22:02:54.023Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:024"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B045-chemistry_2-024-partial.json",
+    "review/batches/C8-B045.json",
+    "review/evidence/pilot/c8-b045-rubber-granules.png"
+  ],
+  "reviewed_pdf_pages": [
+    65
+  ],
+  "record_ids": [
+    "article-C8-B045-化学_2-024-partial"
+  ],
+  "observations": [
+    "Compared only the isolated figure label on PDF 65 / printed 52 using grayscale 2x Rect(284,152,353,177). Other label and all article content untouched."
+  ],
+  "next_action": "Chemistry II 101, PDF 209 / printed 196: confirm the full illustration and distinguish nearby prose from printed labels."
+}
