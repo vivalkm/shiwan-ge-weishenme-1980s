@@ -72,6 +72,8 @@ python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data
 
 提交到 `master` 和推送到 GitHub 是两步。任务明确包含上线时，推送后等 Pages 部署到目标提交，再验收 `ebook/index.html`、旧文章链接跳转和本批变动。
 
+复核目录标为「早期批次例外」的篇目，完成全文证据后，还要在新批次的 `sealed_articles` 填入「篇目 ID → 全文审校记录 ID」，并从该批 `remaining` 移出。不要删除历史例外台账。已有审校问题经原页复核证实误标或修复后，从活动待审中撤掉。构建后逐篇确认已进入目录、正文与搜索；`review.py status` 显示已核对不等于阅读器已收录。
+
 ## 交班时留四行
 
 ```text

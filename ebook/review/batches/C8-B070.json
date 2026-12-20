@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B070",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:013"
+  ],
+  "pdf_pages": [
+    47,
+    48,
+    49
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:013": "5c9c0e94b3fe4938eadfe380ce250e73adada4fcb0ceb64dde710579367c60f5"
+  },
+  "created_at": "2026-12-20T22:45:29.978Z",
+  "completed": [
+    "化学_1:013"
+  ],
+  "remaining": [],
+  "findings": [
+    "F005"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/013.json",
+    "assets/restored/chemistry_1/013-discharge-tube.png",
+    "assets/restored/chemistry_1/013-discharge-color-plate.png",
+    "review/records/article-C8-B070-chemistry_1-013-full.json",
+    "review/findings/F005.json",
+    "review/batches/C8-B070.json"
+  ],
+  "reviewed_pdf_pages": [
+    47,
+    48,
+    49
+  ],
+  "record_ids": [
+    "article-C8-B070-化学_1-013-full"
+  ],
+  "observations": [
+    "All original pages and diagrams compared. Closed the factual omission in F005: one historical manufacturing explanation is restored to the correct article with the two descriptive figures. The passage is not a reader-directed experiment. The closing text appears once in this article, before the independently verified next heading."
+  ],
+  "next_action": "Continue independently with Chemistry I 014; retain only the material after the printed Water heading on PDF 49, resolving remaining issues for that article separately."
+}

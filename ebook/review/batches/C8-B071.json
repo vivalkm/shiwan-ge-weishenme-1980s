@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B071",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:014"
+  ],
+  "pdf_pages": [
+    49
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:014": "35298c06c24687ac952f89ce7446b61e8b91b9c493bd6f94ef9c8e011fa0eb2c"
+  },
+  "created_at": "2026-12-20T22:44:36.145Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:014"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Only the opening boundary and two paragraphs were compared. The later historical and instructional experiment material remains held; no full transcription or publication review was made."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/014.json",
+    "review/records/article-C8-B071-chemistry_1-014-partial.json",
+    "review/batches/C8-B071.json",
+    "review/evidence/pilot/c8-b071-water-opening-boundary.png"
+  ],
+  "reviewed_pdf_pages": [
+    49
+  ],
+  "record_ids": [
+    "article-C8-B071-化学_1-014-partial"
+  ],
+  "observations": [
+    "Visually compared the separate headings and the water article opening to PDF 49 / printed 35 (PyMuPDF index 48, Rect(70,556,640,925) at 1.8x grayscale). The crop shows the last line and byline of Chemistry I 013 above the independent Water heading. Compared the first two Water prose paragraphs only. Legacy preceding-article text is accounted for in the separate Chemistry I 013 review; no experiment prose was changed."
+  ],
+  "next_action": "Keep Chemistry I 014 held after this boundary-only repair; review any remaining safe components as separate bounded work. Do not use the corrected opening as a whole-article seal."
+}

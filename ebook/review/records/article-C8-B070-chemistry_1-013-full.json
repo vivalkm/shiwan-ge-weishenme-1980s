@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B070-化学_1-013-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:013",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "1b1e628f7cea5c7f91e3e42a7023619ddd78258435da911154b8086a41bcf121",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:45:29.978Z",
+  "method": "Compared the complete original article on PDF 47–49 (printed 33–35) with the canonical text, manually checked paper title, byline, paragraph sequence and original illustration labels. Closing credit is 王缉民 immediately before the next title 水是什么？ on PDF 49. The missing print-35 paragraph explains historical industrial use of phosphors and gas fillings; there is no reader-directed experiment. Historical context and modern editorial safety, if added, stay separate from the original.",
+  "pdf_pages": [
+    47,
+    48,
+    49
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "一条半真空玻璃管中",
+      "after": "一条半真空的玻璃管中",
+      "why": "The original printed page 33 includes 的."
+    },
+    {
+      "target": "p011",
+      "before": "The preceding volume import incorrectly assigned this complete historical paragraph to the next article.",
+      "after": "Returned the scan-checked paragraph to the space between p009 and the original closing p010; existing block IDs unchanged.",
+      "why": "The entire paragraph appears between the color explanation and closing text, all before 王缉民 and 水是什么？ on PDF 49. The separately misassigned tail of p009 and the matching p010 are already included here and were not copied."
+    },
+    {
+      "target": "fig-discharge-tube and fig-discharge-color-plate",
+      "before": "Two descriptive illustrations missing from canonical article; existing neon star already present.",
+      "after": "Added native discharge-tube illustration and five-row color comparison plate, preserving original printed labels.",
+      "why": "The illustrations belong to the verified article on PDF 47 and 48; checked crop bounds with no adjacent prose."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Verified title and opening paragraphs, ornamental star, discharge drawing and following narrative. New tube crop Rect(462,726,631,893), grayscale 3×."
+    },
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Verified complete continuing paragraphs and five-row original color comparison plate; crop Rect(51,352,310,890), grayscale 3×."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Verified p009 continuation, complete omitted paragraph, closing p010, 王缉民 and the next 水是什么？ heading."
+    }
+  ],
+  "images": []
+}
