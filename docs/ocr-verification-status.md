@@ -58,7 +58,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B022](../ebook/review/batches/C8-B022.json) — 植物 II 108，PDF 218／印刷 203：两张瓠瓜图均无独立图注，清空误收的 p001、p003 正文片段；F049 保留。
 - [C8-B023](../ebook/review/batches/C8-B023.json) — 化学 II 018，PDF 52／印刷 39：发光塑料图没有独立图注，「39」是页码，已清空误录。
 - [C8-B024](../ebook/review/batches/C8-B024.json) — 化学 II 104，PDF 212／印刷 199：蛋壳放大图无独立图注，清空误收的正文「洞！」。
-- Next: Physics II 004, PDF 19 / printed 5: restore the uncaptained illustration immediately after p001; keep F084 open.
+- [C8-B025](../ebook/review/batches/C8-B025.json) — 物理 II 004，PDF 19／印刷 5：在 p001 后恢复原书无图注的热水瓶插图；不改正文，F084 保留。
+- Next: Physics I 119, PDF 242 / printed 228: transcribe only the two printed formulas and mark symbols on the illustrated plaques. Leave the surrounding body and figures unchanged.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

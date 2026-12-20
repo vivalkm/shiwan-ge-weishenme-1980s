@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B025",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:004"
+  ],
+  "pdf_pages": [
+    19
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:004": "b1953972fac77f717d159123c1abb08c7fe3e2524ed5b34b97f8915e9e7c4782"
+  },
+  "created_at": "2026-12-20T18:32:50.936Z",
+  "completed": [],
+  "remaining": [
+    "物理_2:004"
+  ],
+  "findings": [
+    "F084"
+  ],
+  "unresolved": [
+    "F084 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/004.json",
+    "review/findings/F084.json",
+    "review/records/article-C8-B025-physics_2-004-partial.json",
+    "review/batches/C8-B025.json",
+    "assets/restored/physics_2/004-thermos-stopper.png"
+  ],
+  "reviewed_pdf_pages": [
+    19
+  ],
+  "record_ids": [
+    "article-C8-B025-物理_2-004-partial"
+  ],
+  "observations": [
+    "Visually compared the uncaptained thermos drawing beside p001 on PDF 19 / printed 5. The restored asset is the evidence, grayscale 2.8x Rect(465,285,639,492), SHA-256 25f7efdd8f2c384faee45980bd750649ece12deb811a3542dae8b21df772a98e. No body edit or other page review."
+  ],
+  "next_action": "Physics I 119, PDF 242 / printed 228: transcribe only the two printed formulas and mark symbols on the illustrated plaques. Leave the surrounding body and figures unchanged."
+}
