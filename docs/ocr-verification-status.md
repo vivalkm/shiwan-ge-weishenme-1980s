@@ -60,7 +60,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B024](../ebook/review/batches/C8-B024.json) — 化学 II 104，PDF 212／印刷 199：蛋壳放大图无独立图注，清空误收的正文「洞！」。
 - [C8-B025](../ebook/review/batches/C8-B025.json) — 物理 II 004，PDF 19／印刷 5：在 p001 后恢复原书无图注的热水瓶插图；不改正文，F084 保留。
 - [C8-B026](../ebook/review/batches/C8-B026.json) — 植物 II 122，PDF 241／印刷 226：篇名「陽夜愁」改回「隔夜愁」，并补上「百日鲜」之后的右引号；F051 保留。
-- Next: Physics I 119, PDF 242 / printed 228: transcribe only the two printed formulas and mark symbols on the illustrated plaques. Leave the surrounding body and figures unchanged.
+- [C8-B027](../ebook/review/batches/C8-B027.json) — 物理 I 119，PDF 242／印刷 228：按两块图牌还原声速、光速算式及 ✓／×，去掉误收的正文；F083 保留。
+- Next: Chemistry I 036, PDF 96 / printed 82, upper-left: verify the uncaptured glucose-spoon drawing and its paragraph placement; do not alter the separate lower diagram or body.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

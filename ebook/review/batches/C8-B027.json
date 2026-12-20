@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B027",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:119"
+  ],
+  "pdf_pages": [
+    242
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:119": "e262cd0bc71bb279b989092284a6793937b09eb7e3165400cc070813f9c29fb9"
+  },
+  "created_at": "2026-12-20T18:33:48.706Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:119"
+  ],
+  "findings": [
+    "F083"
+  ],
+  "unresolved": [
+    "F083 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F083.json",
+    "review/records/article-C8-B027-physics_1-119-partial.json",
+    "review/batches/C8-B027.json",
+    "review/evidence/pilot/c8-b027-sound-plaque.png",
+    "review/evidence/pilot/c8-b027-light-plaque.png"
+  ],
+  "reviewed_pdf_pages": [
+    242
+  ],
+  "record_ids": [
+    "article-C8-B027-物理_1-119-partial"
+  ],
+  "observations": [
+    "Transcribed the two isolated formula plaques only, PDF 242 / printed 228. Grayscale 3x Rect(177,552,275,610) and Rect(180,790,284,851). The symbols are part of the image. Body and other parts of the images not reviewed."
+  ],
+  "next_action": "Chemistry I 036, PDF 96 / printed 82, upper-left: verify the uncaptured glucose-spoon drawing and its paragraph placement; do not alter the separate lower diagram or body."
+}
