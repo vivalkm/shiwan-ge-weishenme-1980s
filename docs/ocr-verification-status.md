@@ -37,7 +37,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。
 - [C8-B003](../ebook/review/batches/C8-B003.json) — 植物 I 007，PDF 29–30，恢复图注「萝芙木」，记录原书注音 mǎng。F009 保持待审。
 - [C8-B004](../ebook/review/batches/C8-B004.json) — 物理 II 084，PDF 153／印刷第 139 页：核实 p002 的原书注音「铋〔bì〕」并保留原页证据。正文里的独立 OCR 注音尚未移除；F093 仍待审，本篇不升格为全文已核对。
-- Next: Check the inline figure placement in Plant I 001 (PDF 16, between p002 and p003) and Plant I 002 (PDF 19, upper-left figure before p003). Move only visually confirmed figures and check that each is displayed once.
+- [C8-B005](../ebook/review/batches/C8-B005.json) — 植物 I 001（PDF 16）与 002（PDF 19）：按原页位置各把一张图移到 p002 和 p003 之间，并移除篇末重复项。002 的振动图仍留在篇末，未改其位置；原有全文核对结论保留。
+- Next: Check Earth Science I 092, PDF 226 / printed 213, p001 (the repeated 幅); then Earth Science I 101, PDF 246 / printed 233, at the figure before p003.
 - Validation: Batch work does not change the 1,635 verified originals, 166 open findings or 277 exceptions.
 
 ## Review rules

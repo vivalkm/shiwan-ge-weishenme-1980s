@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B005-植物_1-002-4646923aa9",
+  "kind": "article_transcription",
+  "article_id": "植物_1:002",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "4646923aa97bb41a840117beb6d1a99e821f1259a6b8361fbc1095219cfdcbee",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T05:24:47.243Z",
+  "method": "Targeted visual check of a single illustration’s native placement and existing asset on PDF 19. The previous complete transcription review and unchanged categories are carried forward from article-C5-P07-植物_1-002-57393d737d; this batch does not claim a new full reread. Original prose, byline, scan extent, image bytes, and caption text are unchanged.",
+  "pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cell-wall",
+      "before": "Article-end gallery: assets/restored/植物_1/002-cell-wall.png",
+      "after": "Inline between p002 and p003, using the same asset and an empty caption.",
+      "why": "PDF 19 / printed 4, upper left, approximately x=194–785, y=244–711 at 150 dpi (1475 × 2125). The uncaptained diagram sits beside the end of p002; p003 starts below it (“既然原生质体也能生活”). The existing asset matches the scan. Place it between p002 and p003 in linear reading order. The separate lower-right vibration image is beside the interior of the unsplit p003; its existing gallery placement is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Carried forward from article-C5-P07-植物_1-002-57393d737d. Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Carried forward from article-C5-P07-植物_1-002-57393d737d. Article text/boundaries and applicable figures, captions, quantities and formulas visually checked. New targeted comparison: PDF 19 / printed 4, upper left, approximately x=194–785, y=244–711 at 150 dpi (1475 × 2125). The uncaptained diagram sits beside the end of p002; p003 starts below it (“既然原生质体也能生活”). The existing asset matches the scan. Place it between p002 and p003 in linear reading order. The separate lower-right vibration image is beside the interior of the unsplit p003; its existing gallery placement is unchanged."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Carried forward from article-C5-P07-植物_1-002-57393d737d. Article text/boundaries and applicable figures, captions, quantities and formulas visually checked."
+    }
+  ],
+  "images": []
+}
