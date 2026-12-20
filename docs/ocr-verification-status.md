@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,670 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,672 |
-| Figures in the reader | 2,665 |
-| Sourced modern notes (not including contextual safety notes) | 167 |
+| Scan-verified original articles | 1,673 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,675 |
+| Figures in the reader | 2,670 |
+| Sourced modern notes (not including contextual safety notes) | 168 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 242 |
+| Review-index entries without an available reader article | 239 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -133,7 +133,8 @@ question for manual review rather than counting a partial fix as admission.
 - 化学 I 080（PDF 175）只补回已确认的两个「的」，原有 CRLF 和收录状态未改。
 - C8-B117/B124 — 化学 I 124／131 全文核实并恢复四组原图；蓄电池拆修及原书碘酒用途分别补充现代说明。
 - C8-B118/B120/B122 — 化学 I 125／127／129 只修正确认的独立 OCR；有关具体危险操作的原段和原图仍原样留档，不作节选。
-- Next: 化学 I 128《鞭炮点燃后，为什么就噼噼啪啪地响？》（C8-B121），并行处理 130、132–135 尚未完成的批次；已复核但暂缓收录的篇目不再作为续接点。
+- C8-B125/B126/B128 — 化学 I 132／133／135，紫药水、放射性与激光三篇全文核实；原图、断段和漏字按原页恢复，现代医学安全与飞秒光谱另作补注。128 只修正确认的安全段落，具体危险操作原样留档，不作节选。
+- Next: 化学 II 008《化学纤维不会霉蛀吗？》（C8-B129）；并行推进 012、017、018、020。化学 I 130、134 未全文收录，已核的具体原因单列，不作为续接点。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 
@@ -148,6 +149,7 @@ question for manual review rather than counting a partial fix as admission.
 | 化学 I 014、033 | PDF 49–52、91–92：有超出科学原理的可复做制气及点燃/有毒气体操作。 |
 | 化学 I 041、061、063 | PDF 105–106、138–139、142–143：有危险腐蚀性配制或爆炸触发步骤；其余已核查不代表全文可收录。 |
 | 化学 I 062、065、069 | PDF 140–142、146–147、154–155：分别涉及有毒汞蒸气、可生成爆炸物的实验、闪光材料配制。均保留原档，不做未获同意的节选。 |
+| 化学 I 130、134 | PDF 274–275、281–282：分别有将强氧化剂用于餐具或生果的可复做操作、及含放射性材料的旧式发光涂层配制。原档保留，不作节选。 |
 
 - Compare text, symbols, figures, captions, and boundaries with the PDF itself.
   A passing build does not verify OCR. Do not guess missing text or bylines.

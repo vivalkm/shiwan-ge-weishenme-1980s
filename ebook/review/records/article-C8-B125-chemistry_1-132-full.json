@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B125-化学_1-132-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:132",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ccecd368bfa52eb84333d4fc3345c92df7165967067f3dfca972f71b853073c5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:18:29.662Z",
+  "method": "Visually compared the original PDF 277–278 / printed 263–264: centered heading, all ten original paragraphs, three illustrations, signature 王缉民, and independent next heading on PDF 279. Historical treatment and interchangeability claims in p001 and p007 are not current medical advice and require separate authoritative modern notes. Preserved original wording and art exactly while repairing OCR.",
+  "pdf_pages": [
+    277,
+    278
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 and p003–p010",
+      "before": "Misread 擦/笼统/晶紫 and several dropped grammatical particles and punctuation.",
+      "after": "Restored the original glyphs and wording, including 笼统的名称, three instances of 晶紫, 三种紫药水的药理性能, and the dash in the closing sentence.",
+      "why": "Directly compared against the original pages; treatment claims are preserved as historical source, not endorsed."
+    },
+    {
+      "target": "p001–p010 page binding",
+      "before": "Paragraphs had no page-level bindings.",
+      "after": "Bound p001–p002 to PDF 277, p003–p010 to PDF 278.",
+      "why": "The source page break is immediately after p002."
+    },
+    {
+      "target": "Three native illustrations on PDF 278",
+      "before": "All omitted.",
+      "after": "Restored the bottle with original label 紫色药水 and the two uncaptioned historical cartoons at their source positions.",
+      "why": "All three are visible on printed 264. No illustration precedes the opening medical warning anchor."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Printed 263: original title after preceding article, p001 and p002 only."
+    },
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Printed 264: p003–p010, signature 王缉民; three original illustrations cropped at grayscale 2.3× Rect(58,147,157,332), Rect(433,446,600,636), and Rect(447,670,580,872). Independent new heading begins on the following PDF page 279, not part of this article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-132-p0277-heading.png",
+      "sha256": "abf3414514730c3b91bab4b57866f12cbd2af84cf7b933c96a30d435eccd9466",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B084-化学_1-132-p0278-byline.png",
+      "sha256": "95a36645bba3661af595098f4f2f694bb9956f080984675d88b89b800df12413",
+      "pdf_pages": [
+        278
+      ]
+    }
+  ]
+}

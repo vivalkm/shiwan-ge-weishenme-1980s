@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B126-化学_1-133-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:133",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "84ca0dd5e7843384d93b1e70812dc44913815ccc6e197de763f5db7ae466ca7c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:20:27.190Z",
+  "method": "Visually compared every original line and illustration on PDF 279–281 (printed 265–267), verifying heading, title and author 叶永烈, superscript isotope numerals and opening and closing boundaries (following heading 夜光表为什么会发光？). Original radiobiology, tracer uses, treatment description and historical injuries are educational, not instructions. Keep modern medical and radiation safety guidance separate.",
+  "pdf_pages": [
+    279,
+    280,
+    281
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001, p003–p007 and p010",
+      "before": "Truncated/merged Curie paragraph, corrupted radium names and isotopes, and missing punctuation and particles.",
+      "after": "Complete original opening, discovery description, historical names and injury prose; restored separate true next paragraph p010, corrected radium and source superscript isotope numerals.",
+      "why": "Verified every registration against native letterforms, including PDF 279–280 crossover."
+    },
+    {
+      "target": "fig-radium-element and fig-radiotherapy-illustration",
+      "before": "Missing radium card and clipped clinical gallery image falsely captioned with neighboring prose.",
+      "after": "Restored both native illustrations as distinct inline assets.",
+      "why": "Original artwork verified on print 265 and 266; the latter has irregular text wrap, so adjacent non-image text margins only are white-masked without changing any art lines."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Printed heading, source prose and entire radium card. Grayscale ×3 Rect(129,245,294,384)."
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "Native radiation and medicine history text, isotope superscripts and original clinical art. Grayscale ×3 Rect(56,444,351,905); whitened pixels right of x=165 when y<554 and right of x=270 when 554≤y<616, only outside image ink."
+    },
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "Closing article wording, intact byline and transition to 夜光表为什么会发光？."
+    }
+  ],
+  "images": []
+}

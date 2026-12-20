@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B128-化学_1-135-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:135",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "50588224574ce5ed8729adafee309316ce3000a41264dce0e26302beed9be936",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:19:09.374908+00:00",
+  "method": "Visually checked all nine original paragraphs, title, signed ending, exact article boundaries and printed numerical superscripts against native PDF 282–284 / printed 268–270. No standalone illustrations belong to this article. The historical isotope example is conceptual and gives no operational data or procedure.",
+  "pdf_pages": [
+    282,
+    283,
+    284
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "这种神奇光",
+      "after": "这种神奇的光",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "伤脑筋是：",
+      "after": "伤脑筋的是：",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "帮助化学家呢？",
+      "after": "帮助化学家的呢？",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p005",
+      "before": "物貭分子",
+      "after": "物质分子",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p005",
+      "before": "一定波长光",
+      "after": "一定波长的光",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p005",
+      "before": "被激发化学键",
+      "after": "被激发的化学键",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p005",
+      "before": "所用激光波长",
+      "after": "所用激光的波长",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "铺238和铺23的",
+      "after": "铀²³⁸和铀²³⁵的",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "分离出铀235",
+      "after": "分离出铀²³⁵",
+      "why": "Restore original typeset glyph, mass-number superscript, or omitted character directly from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 282,
+      "view": "full_page",
+      "note": "Printed 268: independent title and opening p001 after the preceding article and author; preceding watch image does not belong to this article."
+    },
+    {
+      "pdf_page": 283,
+      "view": "full_page",
+      "note": "Printed 269: p001 continuation and original p002 through first part of p005."
+    },
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "Printed 270: p005 continuation, p006–p009, original superscript mass numbers, and author 刘有常."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b128-laser-chemistry-byline.png",
+      "sha256": "56dfc0e7364a1185ae907a7ca1d927d1fef2ae70477970d38c50efddbffb5e8d",
+      "pdf_pages": [
+        284
+      ]
+    }
+  ]
+}

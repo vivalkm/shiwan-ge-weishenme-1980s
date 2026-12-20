@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B121",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:128"
+  ],
+  "pdf_pages": [
+    268
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:128": "3352618a3c525077977566f112765c0e07e16959e1db07eef131b8afa4f3a69f"
+  },
+  "created_at": "2026-12-20T23:20:07.216Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:128"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Separate historical explosive-device details and their artwork are outside this repair. No whole-article verification or reader admission is asserted."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/128.json",
+    "review/records/article-C8-B121-chemistry_1-128-partial.json",
+    "review/batches/C8-B121.json",
+    "review/evidence/pilot/c8-b121-opening-sounds.png"
+  ],
+  "reviewed_pdf_pages": [
+    268
+  ],
+  "record_ids": [
+    "article-C8-B121-化学_1-128-partial"
+  ],
+  "observations": [
+    "Visually compared the opening descriptions of festival sounds only, PDF 268 / printed 254. Evidence: unrotated Rect(73,369,635,484), grayscale 2×, only p002. The surrounding article material and graphics were not revised."
+  ],
+  "next_action": "Continue the next assigned benign Chemistry II scan comparison."
+}
