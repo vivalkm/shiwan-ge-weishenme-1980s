@@ -38,8 +38,9 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B003](../ebook/review/batches/C8-B003.json) — 植物 I 007，PDF 29–30，恢复图注「萝芙木」，记录原书注音 mǎng。F009 保持待审。
 - [C8-B004](../ebook/review/batches/C8-B004.json) — 物理 II 084，PDF 153／印刷第 139 页：核实 p002 的原书注音「铋〔bì〕」并保留原页证据。正文里的独立 OCR 注音尚未移除；F093 仍待审，本篇不升格为全文已核对。
 - [C8-B005](../ebook/review/batches/C8-B005.json) — 植物 I 001（PDF 16）与 002（PDF 19）：按原页位置各把一张图移到 p002 和 p003 之间，并移除篇末重复项。002 的振动图仍留在篇末，未改其位置；原有全文核对结论保留。
-- Next: Check Earth Science I 092, PDF 226 / printed 213, p001 (the repeated 幅); then Earth Science I 101, PDF 246 / printed 233, at the figure before p003.
-- Validation: Batch work does not change the 1,635 verified originals, 166 open findings or 277 exceptions.
+- [C8-B006](../ebook/review/batches/C8-B006.json) — 地学 I 092（PDF 226／印刷 213）：还原 p001 中原书的「一幅幅」；地学 I 101（PDF 246／印刷 233）：把已有插图放回 p003 之前。两篇沿用既有全文核对证据。
+- Next: Recheck the lower-right vibration diagram in Plant I 002, PDF 19 / printed 4, against the p003 reading order. Retain the current placement unless the scan supplies a defensible insertion point.
+- Validation: `review.py status` passes after these batches. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged.
 
 ## Review rules
 

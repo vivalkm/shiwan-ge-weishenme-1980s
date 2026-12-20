@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B006-地学_1-092-da31305b8e",
+  "kind": "article_transcription",
+  "article_id": "地学_1:092",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "da31305b8eb841e6279f5ae41d3a5bc5bfefe4ad060faed85de999c5b4e64944",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T05:25:45.911Z",
+  "method": "Bounded amendment only: visually checked p001 against PDF 226. All unaffected verification checks and whole-page evidence carry forward from immutable full-article record article-C6-B128-地学_1-092-f280e30599, valid before this amendment. No new whole-article comparison was performed.",
+  "pdf_pages": [
+    226,
+    227
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "构成一幅美丽的图画",
+      "after": "构成一幅幅美丽的图画",
+      "why": "Printed p. 213 clearly has two consecutive 幅 characters."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "Carried forward from article-C6-B128-地学_1-092-f280e30599. Printed page 213; original scan shows 地学_1:091 then 地学_1:092. Amendment: Printed p. 213, normalized PDF rectangle [0.22,0.645,0.62,0.704] visually checked at 213 dpi: both consecutive 幅 glyphs are legible."
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "Carried forward from article-C6-B128-地学_1-092-f280e30599. Printed page 214; original scan shows 地学_1:092."
+    }
+  ],
+  "images": []
+}

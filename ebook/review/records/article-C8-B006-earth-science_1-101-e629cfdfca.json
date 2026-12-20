@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B006-地学_1-101-e629cfdfca",
+  "kind": "article_transcription",
+  "article_id": "地学_1:101",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e629cfdfcada05ba8ef9e465cb5d6847ba7c3c9e9bf06d611880c98b92298a80",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T05:25:45.911Z",
+  "method": "Bounded amendment only: visually checked blocks.fig019 against PDF 246. All unaffected verification checks and whole-page evidence carry forward from immutable full-article record article-C6-B130-地学_1-101-c2bfe24016, valid before this amendment. No new whole-article comparison was performed.",
+  "pdf_pages": [
+    245,
+    246
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "blocks.fig019",
+      "before": "p002 → p003 → fig019 → p004",
+      "after": "p002 → fig019 → p003 → p004",
+      "why": "The dune illustration appears above p003 on printed p. 233; the existing verified image is unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "Carried forward from article-C6-B130-地学_1-101-c2bfe24016. Printed page 232; original scan shows 地学_1:100 then 地学_1:101."
+    },
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Carried forward from article-C6-B130-地学_1-101-c2bfe24016. Printed page 233; original scan shows 地学_1:101. Amendment: Printed p. 233, normalized PDF rectangle [0.09,0.085,0.92,0.37] checked at 127 dpi: first comes the complete scanned dune image, then p003. PDF 245 ends with p002; asset bytes match the previously verified figure SHA."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B006",
+  "status": "done",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:092",
+    "地学_1:101"
+  ],
+  "pdf_pages": [
+    226,
+    246
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:092": "984edc86dfa454f5acbc014e107b64367c8b3fe0aade7f6da31dfd3b809a465a",
+    "地学_1:101": "3c1e5ddc623f7f9341a247a3458ff51d954a0a1f692d28693e57cdc95f38b8c5"
+  },
+  "created_at": "2026-12-20T05:25:45.911Z",
+  "completed": [
+    "地学_1:092",
+    "地学_1:101"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/earth-science_1/092.json",
+    "review/records/article-C8-B006-earth-science_1-092-da31305b8e.json",
+    "source/articles/earth-science_1/101.json",
+    "review/records/article-C8-B006-earth-science_1-101-e629cfdfca.json",
+    "review/batches/C8-B006.json"
+  ],
+  "reviewed_pdf_pages": [
+    226,
+    246
+  ],
+  "record_ids": [
+    "article-C8-B006-地学_1-092-da31305b8e",
+    "article-C8-B006-地学_1-101-e629cfdfca"
+  ],
+  "sealed_articles": {
+    "地学_1:092": "article-C8-B006-地学_1-092-da31305b8e",
+    "地学_1:101": "article-C8-B006-地学_1-101-e629cfdfca"
+  },
+  "observations": [
+    "Corrected one omitted 幅 in Earth Science I 092 (PDF 226, printed 213). Moved the existing dune image fig019 above p003 in Earth Science I 101 (PDF 246, printed 233); retained original image bytes and did not add a second image.",
+    "Bounded amendments to previously verified articles. Each new seal references the prior immutable full review for all unaffected checks; this batch does not add new verified articles or pages."
+  ],
+  "next_action": "Continue with the next scan-evidence item in docs/ocr-verification-status.md."
+}
