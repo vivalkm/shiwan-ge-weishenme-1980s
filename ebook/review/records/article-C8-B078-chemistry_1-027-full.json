@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B078-化学_1-027-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:027",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "75c4c164bde97c817964f9f0a727681594394ce83d18c67d19b5bac55fcbbdb7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:49:34.986194+00:00",
+  "method": "Compared all the source prose, paragraph boundaries, centered title, signed ending and two diagrams, including the embedded diagram labels, with original PDF 77–79. Removed only OCR copied into running prose from the first diagram. Ordinary historical school combustion demonstration is not an exclusion; author heading after the next title and its illustration are not part of this article.",
+  "pdf_pages": [
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-candle-mass-balance",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/027-candle-mass-balance.png",
+      "why": "Native illustration on PDF 77; no independent printed caption. Original embedded labels remain in the figure."
+    },
+    {
+      "target": "fig-candle-combustion",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/027-candle-combustion.png",
+      "why": "Native illustration on PDF 78; no independent printed caption. Original embedded labels remain in the figure."
+    },
+    {
+      "target": "p006–p006c",
+      "before": "Three prose paragraphs merged with figure-overlay OCR: 燃烧时所消耗氧气水和二氧化成40p.",
+      "after": "Three distinct original prose paragraphs, with the figure left as its own image block and the scan-corrected printed wording.",
+      "why": "Original PDF 77 ends the first paragraph before the balance illustration. PDF 78 starts the brief question and answer, followed by a separately indented paragraph."
+    },
+    {
+      "target": "p008",
+      "before": "二氧化碳就会",
+      "after": "二氧化碳，就会",
+      "why": "Restored original wording or punctuation from native scan."
+    },
+    {
+      "target": "p009",
+      "before": "物质一—水",
+      "after": "物质——水",
+      "why": "Restored original wording or punctuation from native scan."
+    },
+    {
+      "target": "p010",
+      "before": "所生成水",
+      "after": "所生成的水",
+      "why": "Restored original wording or punctuation from native scan."
+    },
+    {
+      "target": "p010",
+      "before": "所消耗掉空气中氧气总重量",
+      "after": "所消耗掉的空气中的氧气的总重量",
+      "why": "Restored original wording or punctuation from native scan."
+    },
+    {
+      "target": "p011",
+      "before": "燃烧时候",
+      "after": "燃烧的时候",
+      "why": "Restored original wording or punctuation from native scan."
+    },
+    {
+      "target": "p012",
+      "before": "变化时候",
+      "after": "变化的时候",
+      "why": "Restored original wording or punctuation from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Printed 63: title begins below previous independently titled article and credit; opening and original balance picture."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Printed 64: original complete paragraphs and original in-flow candle illustration without a standalone caption."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Printed 65: last paragraph completes at 徐青山 signature, followed by a distinct next heading; lower figure belongs to the next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b078-candle-byline.png",
+      "sha256": "408963b4a8a2aa5910448c9998ef779ce3266a1d8eead7f5fef4733ec978803d",
+      "pdf_pages": [
+        79
+      ]
+    }
+  ]
+}

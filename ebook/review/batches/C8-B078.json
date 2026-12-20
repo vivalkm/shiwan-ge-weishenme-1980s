@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B078",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:027"
+  ],
+  "pdf_pages": [
+    77,
+    78,
+    79
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:027": "5b82a92a171ba320a3db1f175f2808bf99defbacf96a5990a11570072344ed4b"
+  },
+  "created_at": "2026-12-20T22:49:34.986194+00:00",
+  "completed": [
+    "化学_1:027"
+  ],
+  "sealed_articles": {
+    "化学_1:027": "article-C8-B078-化学_1-027-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/027.json",
+    "review/records/article-C8-B078-chemistry_1-027-full.json",
+    "review/batches/C8-B078.json",
+    "assets/restored/chemistry_1/027-candle-mass-balance.png",
+    "assets/restored/chemistry_1/027-candle-combustion.png",
+    "review/evidence/pilot/c8-b078-candle-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    77,
+    78,
+    79
+  ],
+  "record_ids": [
+    "article-C8-B078-化学_1-027-full"
+  ],
+  "observations": [
+    "Rechecked PDF 77–79 independently, restored the paragraph breaks, verified the signed complete original and put both original images within the article; the old batch exception was not a reason to exclude."
+  ],
+  "next_action": "Render one regular article route with both original illustrations and a plainly separated classroom safety note; continue the review queue."
+}

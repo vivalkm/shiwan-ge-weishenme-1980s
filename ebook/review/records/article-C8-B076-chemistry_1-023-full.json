@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B076-化学_1-023-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:023",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "4cf6081d68d911b13a29b6920ed8c1aef9d6410a0fb400f05589265721acea0d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:48:49.327Z",
+  "method": "Visually compared the complete article on PDF 69–71 (printed 55–57), from its heading through the closing credit 叶永烈 and distinct next heading 菜窖为什么会闷死人？. Read all paragraphs and compared both inline pictures and all printed illustration labels. Original closing paragraph reports a historical practice, not a reader instruction. Modern ozone context belongs in a separate note.",
+  "pdf_pages": [
+    69,
+    70,
+    71
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "电影院里的冷气是哪里来？",
+      "after": "电影院里的冷气是哪里来的？",
+      "why": "Printed title includes 的 after 来."
+    },
+    {
+      "target": "p009",
+      "before": "在冷气里斓入少量",
+      "after": "在冷气里加入少量",
+      "why": "Native scan reads 加入."
+    },
+    {
+      "target": "context cinema illustration",
+      "before": "Legacy gallery also references a fragment of the same cinema drawing already attached inline.",
+      "after": "Retain the complete original cinema drawing exactly once in its inline location.",
+      "why": "Original PDF 71 contains one cinema drawing; the separate cooling schematic is on PDF 70."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Title includes 的; heading-only grayscale 3× Rect(174,408,574,463), SHA 8f29ae1af9259677af15a4c2375391aa5efccc6c87e2c021442a95e6b0a49c10. Opening text matches."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Checked all continuing prose and original labeled refrigeration illustration; existing restored PNG complete."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Checked complete cinema drawing, final prose, byline 叶永烈 and following separate title. Final paragraph and credit grayscale 3× Rect(67,515,646,621), SHA 5e31044f335631f457b10ea34ae570f66ea7b8a8675f85801471a3dc6b5b76de."
+    }
+  ],
+  "images": []
+}

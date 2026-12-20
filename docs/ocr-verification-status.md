@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,640 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,642 |
-| Figures in the reader | 2,600 |
+| Scan-verified original articles | 1,642 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,644 |
+| Figures in the reader | 2,604 |
 | Sourced modern notes (not including contextual safety notes) | 166 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 272 |
+| Review-index entries without an available reader article | 270 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -109,6 +109,8 @@ question for manual review rather than counting a partial fix as admission.
 - [C8-B071](../ebook/review/batches/C8-B071.json) — 化学 I 014，PDF 49：清理误接的上一篇篇尾，按原书拆分标题和正文。后文的具体危险操作留在原档，本次不全文收录。
 - [C8-B072](../ebook/review/batches/C8-B072.json) — 化学 I 015，PDF 52–54：核对全文、署名、「氘 dāo」及两幅原图；修正 OCR 后全文收录。
 - [C8-B073](../ebook/review/batches/C8-B073.json) — 化学 I 016，PDF 55–57：水与氢燃料一篇全文核实，复原两幅随文图，保留原书的历史展望。
+- [C8-B076](../ebook/review/batches/C8-B076.json) — 化学 I 023，PDF 69–71：校正篇名和正文 OCR，保留两幅原图，去掉重复篇末图；臭氧的健康影响另作补注。
+- [C8-B078](../ebook/review/batches/C8-B078.json) — 化学 I 027，PDF 77–79：全文、署名及两幅随文图均与原页核对，另附课堂演示安全补注。
 - Next: 动物 I 049《为什么蟑螂爬过的食物上，有股难闻的气味？》，PDF 102–103／印刷 88–89：已对照原页确认 p001–p004、注音、原图和署名。末段另有在家配制和散放毒饵的具体做法，存在误食中毒风险；原档不改、暂不收录全文。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

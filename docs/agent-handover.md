@@ -74,6 +74,8 @@ python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data
 
 复核目录标为「早期批次例外」的篇目，完成全文证据后，还要在新批次的 `sealed_articles` 填入「篇目 ID → 全文审校记录 ID」，并从该批 `remaining` 移出。不要删除历史例外台账。已有审校问题经原页复核证实误标或修复后，从活动待审中撤掉。构建后逐篇确认已进入目录、正文与搜索；`review.py status` 显示已核对不等于阅读器已收录。
 
+全文记录中的 `images` 只引用 `review/evidence/` 内的审校证据。正文插图在对应段落间以逻辑卷名和 SHA-256 记录，文件仍放在物理目录。不要把 `assets/restored/` 直接当作全文记录的证据路径；否则冻结版构建会拒绝，尽管本地审校状态已通过。
+
 ## 交班时留四行
 
 ```text
