@@ -1,6 +1,8 @@
 # Keep byte-hashed scan evidence and restored crops identical on every checkout.
 ebook/review/evidence/** -text
 ebook/assets/restored/** -text
-ebook/source/**/*.json -text
-ebook/review/**/*.json -text
-ebook/knowledge/**/*.json -text
+# Keep each tracked JSON file's newline bytes. A CR in CRLF is not trailing
+# whitespace; continue reporting actual trailing blanks and indentation errors.
+ebook/source/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+ebook/review/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+ebook/knowledge/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
