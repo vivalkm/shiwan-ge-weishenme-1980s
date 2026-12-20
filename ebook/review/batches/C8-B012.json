@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B012",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:069"
+  ],
+  "pdf_pages": [
+    166
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:069": "c95b0852fbcc324d78330d08b49529a34490314e14b88e24335f2e18fd1678e2"
+  },
+  "created_at": "2026-12-20T06:10:39.908Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:069"
+  ],
+  "findings": [
+    "F015"
+  ],
+  "unresolved": [
+    "F015 remains open; legacy context position is unchanged and the article remains out of the reader."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F015.json",
+    "assets/restored/plants_1/069-transpiration-comparison.png",
+    "review/records/article-C8-B012-plants_1-069-partial.json",
+    "review/batches/C8-B012.json"
+  ],
+  "reviewed_pdf_pages": [
+    166
+  ],
+  "record_ids": [
+    "article-C8-B012-植物_1-069-partial"
+  ],
+  "observations": [
+    "Compared the uncaptained figure on PDF 166 / printed 151. The restored asset is the original evidence (3x grayscale, unrotated Rect(442, 245, 628, 511), 20,271 bytes, SHA-256 c2533ec354c12ac121605b39f1da1bfa1a1c26aafceb9438b229bbe984a71b86). Legacy asset clips out the sun and leafy plant. No full-page, body or placement review was made."
+  ],
+  "next_action": "Within the existing review-index cohort, scan-check the next safe passage or figure that has a precise PDF page; do not infer whole-article status from partial fixes."
+}

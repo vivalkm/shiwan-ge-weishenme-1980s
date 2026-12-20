@@ -45,7 +45,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - Plant II 123 follow-up: the verified split article Plants II 153 already has the uncaptained seedling drawing immediately after p001 and has both 的 and the comma. Do not duplicate the drawing in the combined archive; F052 remains open.
 - [C8-B010](../ebook/review/batches/C8-B010.json) — 地学 I 118，PDF 283／印刷 270：遥感数据处理图的三处标注改为「视频磁带」「数据处理系统」「已曝光的胶片」。不改正文、相邻插图或收录状态。
 - [C8-B011](../ebook/review/batches/C8-B011.json) — 植物 I 080，PDF 193／印刷 178：按原书篇名在问号前补回右引号。F016 保留，正文和收录状态不变。
-- Next: Plants I 069, PDF 166 / printed 151: compare the entire uncaptained transpiration drawing to the incomplete context asset; keep the body untouched.
+- [C8-B012](../ebook/review/batches/C8-B012.json) — 植物 I 069，PDF 166／印刷 151：恢复完整蒸腾对照图（太阳、阔叶植物和仙人掌），去掉误当图注的正文 OCR。原图没有图注；F015 保留，正文和收录状态不变。
+- Next: Stay within the 277 review-index entries and continue with a directly checkable body, caption or pinyin issue on a known PDF page.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

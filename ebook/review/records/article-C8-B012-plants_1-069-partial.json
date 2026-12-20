@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B012-植物_1-069-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_1:069",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "435815781e3fb74d99b78c07dc0984a0a93320c07b8ede7e2d95ac40a513f16a",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T06:10:39.908Z",
+  "method": "Compared the uncaptained figure on PDF 166 / printed 151. The restored asset is the original evidence (3x grayscale, unrotated Rect(442, 245, 628, 511), 20,271 bytes, SHA-256 c2533ec354c12ac121605b39f1da1bfa1a1c26aafceb9438b229bbe984a71b86). Legacy asset clips out the sun and leafy plant. No full-page, body or placement review was made.",
+  "pdf_pages": [
+    166
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "context figure on printed 151",
+      "before": "assets/illus/植物_1/p151_0.jpg",
+      "after": "assets/restored/plants_1/069-transpiration-comparison.png",
+      "why": "Replaced cactus-only crop with complete comparison; removed surrounding OCR fragments from the caption because the printed drawing has no caption."
+    }
+  ],
+  "unresolved": [
+    "F015 remains open; legacy context position is unchanged and the article remains out of the reader."
+  ],
+  "evidence": [],
+  "images": []
+}
