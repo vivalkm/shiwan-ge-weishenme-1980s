@@ -11,7 +11,6 @@
   const REVISION = /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/;
   const MAX_NOTES = 384;
   const PROVENANCE = '助手编写的现代补注，不是原书内容。';
-  const PUBLIC_SCHEMA = 'public-modern-notes-v1';
   const NON_PUBLIC = new Set(['localhost','local','localdomain','internal','onion','test','invalid','example','lan','home']);
   function shape(record, required, optional = []) {
     return !!record && typeof record === 'object' && !Array.isArray(record) &&
@@ -87,38 +86,5 @@
       // If an article digest is available in a reader format, require agreement here too.
       (!Object.hasOwn(article, 'contentSha256') || article.contentSha256 === note.contentSha256));
   }
-  function readPublic(raw, volumes) {
-    if (!shape(raw, ['schemaVersion','notes']) || raw.schemaVersion !== PUBLIC_SCHEMA ||
-        !Array.isArray(volumes) || !Array.isArray(raw.notes) || raw.notes.length > MAX_NOTES) {
-      throw new TypeError('Invalid public modern-note registry');
-    }
-    const noteIds = new Set(), byArticle = new Map();
-    for (const note of raw.notes) {
-      if (!shape(note, ['articleId','id','title','text','asOf','sources']) ||
-          typeof note.id !== 'string' || note.id.length > 64 || note.id !== note.id.trim() ||
-          !NOTE.test(note.id) || noteIds.has(note.id) || typeof note.articleId !== 'string' ||
-          note.articleId !== note.articleId.trim() || !ARTICLE.test(note.articleId) || note.articleId.endsWith(':000') ||
-          byArticle.has(note.articleId) || !text(note.title, 400) || !text(note.text, 1600, true) ||
-          !date(note.asOf, false) || !Array.isArray(note.sources) || !note.sources.length || note.sources.length > 6) {
-        throw new TypeError('Invalid public modern-note entry');
-      }
-      const volume = '《十万个为什么》' + note.articleId.split(':')[0];
-      if (!volumes.includes(volume)) throw new TypeError('Unknown public modern-note volume');
-      const sources = note.sources.map(source => {
-        if (!shape(source, ['label','url'])) throw new TypeError('Invalid public modern-note source');
-        return citation({title:source.label, url:source.url}, note.asOf);
-      });
-      if (new Set(sources.map(source => source.href)).size !== sources.length) {
-        throw new TypeError('Duplicate public modern-note citation');
-      }
-      noteIds.add(note.id);
-      byArticle.set(note.articleId, [{title:note.title, text:note.text, asOf:note.asOf, sources}]);
-    }
-    return {schemaVersion:PUBLIC_SCHEMA, byArticle};
-  }
-  function publicNotes(model, article) {
-    if (!model || model.schemaVersion !== PUBLIC_SCHEMA || !article || article.verification?.status !== 'verified') return [];
-    return model.byArticle.get(article.sourceId) || [];
-  }
-  return Object.freeze({read, notes, readPublic, publicNotes});
+  return Object.freeze({read, notes});
 });
