@@ -97,7 +97,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B061](../ebook/review/batches/C8-B061.json) — 化学 I 083，PDF 180／印刷 166：补全铝和氧化铝原图，保留原书元素方格与标注；下一页插图不改。
 - [C8-B062](../ebook/review/batches/C8-B062.json) — 植物 I 095，PDF 233／印刷 218：补全人参图的顶芽和须根，不添加图注；待审状态不变。
 - [C8-B063](../ebook/review/batches/C8-B063.json) — 物理 I 059，PDF 116／印刷 102：确认线稿原页就是 102，恢复此前被截的肋条及箭头；不移动、不另加图注。
-- Next: Continue independent scan checks. Manual help: Physics II 046, PDF 82 / printed 68, p001, faded characters between 也 and 跳下去; await a clearer scan or print copy without guessing (F090).
+- [C8-B064](../ebook/review/batches/C8-B064.json) — 物理 II 046，PDF 82／印刷 68：按原书人工确认将「也，跳下去」改为「也想跳下去」。褪字原页和人工确认分开登记，F090 保留。
+- Next: Continue independent scan checks in the same cohort. The F090 p001 faded reading has been supplied by the owner; do not reopen it without contrary source evidence.
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 检查带结构化 `images` 引用的裁图文件、SHA-256 和 PDF 页码范围；它不能代替人工与原页比对。现有 1,635 篇核对正本、166 个开放问题、277 条待复核均不变。此前 133 项前端测试通过；完整 Edge 冒烟测试仍停在既有的动物 I 007 注音旧样例。
 

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B064",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:046"
+  ],
+  "pdf_pages": [
+    82
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:046": "7d03b985e51ae0a10a1084f7aa0b297b6474d1621038767fe9e2f12d0ffa6307"
+  },
+  "created_at": "2026-12-20T22:19:34.639Z",
+  "completed": [],
+  "remaining": [
+    "物理_2:046"
+  ],
+  "findings": [
+    "F090"
+  ],
+  "unresolved": [
+    "F090 remains open for independent review of the rest; this is not a whole-article verification."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/046.json",
+    "review/findings/F090.json",
+    "review/records/article-C8-B064-physics_2-046-partial.json",
+    "review/batches/C8-B064.json",
+    "review/evidence/pilot/c8-b064-faded-swimming-line.png"
+  ],
+  "reviewed_pdf_pages": [
+    82
+  ],
+  "record_ids": [
+    "article-C8-B064-物理_2-046-partial"
+  ],
+  "observations": [
+    "Located the faded part of p001 on original PDF 82 / printed 68 in grayscale 2.4x Rect(91,328,621,474). The crop records the washout, not an independent readable glyph. The owner directly supplied the confirmed original phrase on 2026-12-20: 也想跳下去痛痛快快地洗个澡吧！ Only the confirmed OCR span changed. The surrounding caution is unchanged."
+  ],
+  "next_action": "Continue independent scan checks in the same cohort. The F090 p001 faded reading has been supplied by the owner; do not reopen it without contrary source evidence."
+}
