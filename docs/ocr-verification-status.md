@@ -84,7 +84,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B048](../ebook/review/batches/C8-B048.json) — 植物 I 092，PDF 222／印刷 207：图中只保留「花苞」「花茎」两项标注，去掉误收正文。
 - [C8-B049](../ebook/review/batches/C8-B049.json) — 化学 I 075，PDF 166／印刷 152：补回铁桶和卷材图，无图注，不猜段落位置；同页车前草图留原样。
 - [C8-B050](../ebook/review/batches/C8-B050.json) — 化学 II 101，PDF 208／印刷 195：两幅番茄图都在该篇标题之前，且已正确收录于 100。取消 101 的重复挂载，保留真正的厨房图。
-- Next: Plants II 108, PDF 218 / printed 203: compare the upper gourd drawing against p203_0.jpg and restore the complete original shape only.
+- [C8-B051](../ebook/review/batches/C8-B051.json) — 植物 II 108，PDF 218／印刷 203：以完整原图替换被截掉下半截的长瓠瓜图，保留空图注和同页另一图。
+- Next: Physics I 046, PDF 93 / printed 79: restore the missing roly-poly toy illustration beside p001 without adding a caption.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
