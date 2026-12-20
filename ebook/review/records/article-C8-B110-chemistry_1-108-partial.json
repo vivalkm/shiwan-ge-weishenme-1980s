@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B110-化学_1-108-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:108",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "7a360472363a1d04d22f53a44d25c3ceb73f782e05f84593a91b1f27cb59b782",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:10:30.357Z",
+  "method": "Reviewed native scans PDF 229–231 (printed 215–217), observing title and closing byline 李培俊 and visually confirming two independent historical/descriptive OCR corrections. The original p005 includes concrete explosive preparation and initiation operations on PDF 231, unlike the adjacent non-explosive diamond-synthesis history. The relevant text and diagram group were left wholly untouched.",
+  "pdf_pages": [
+    229,
+    230,
+    231
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "佛罗伦萨科学院几个院士",
+      "after": "佛罗伦萨科学院的几个院士",
+      "why": "The original printed page 215 includes 的."
+    },
+    {
+      "target": "p004",
+      "before": "许多有用特性",
+      "after": "许多有用的特性",
+      "why": "The original printed page 216 includes 的."
+    }
+  ],
+  "unresolved": [
+    "Leave p005 as-is in the original archive and keep the earlier-batch hold. No intact-reader or preview admission; this is not a full seal."
+  ],
+  "evidence": [],
+  "images": []
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B116-化学_1-121-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:121",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8353e86c1fccd196a0d14ef3f4844101afb1dbac4a7811f60e59b1f7f143ff84",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:13:58.733103+00:00",
+  "method": "Compared native PDF 254–256 / printed 240–242 from independent heading through signed ending, all original paragraphs and illustration. Adjacent opening and closing headings and diagrams on shared pages delimit the article. The original illustration is uncaptioned; its legacy caption was running body text.",
+  "pdf_pages": [
+    254,
+    255,
+    256
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-quicklime-workplace-illustration",
+      "before": "legacy trailing drawing with OCR taken from a prose line as its caption",
+      "after": "assets/restored/化学_1/121-quicklime-workplace-illustration.png",
+      "why": "Recovered the uncaptioned original workplace drawing from PDF 255 and placed it beside its own paragraph."
+    },
+    {
+      "target": "p003",
+      "before": "化学能种类",
+      "after": "化学能的种类",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    },
+    {
+      "target": "p005",
+      "before": "石灰池里水",
+      "after": "石灰池里的水",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    },
+    {
+      "target": "p005",
+      "before": "释放出来。原来",
+      "after": "释放出来。\n原来",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    },
+    {
+      "target": "p005",
+      "before": "过来，这样生石灰",
+      "after": "过来，这样，生石灰",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    },
+    {
+      "target": "p005",
+      "before": "释放出大量热能",
+      "after": "释放出大量的热能",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    },
+    {
+      "target": "p005",
+      "before": "溶化生石灰水池里",
+      "after": "溶化生石灰的水池里",
+      "why": "Original printed character, punctuation or new paragraph verified directly from native PDF 255–256."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Printed 240: the preceding article ends above a distinct title; only p001 belongs to this article on this page."
+    },
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Printed 241: p002 through opening of p005b, separated by original indentation, and its workplace drawing with no freestanding caption."
+    },
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Printed 242: remaining p005b, p006, signature 湜介, then a different title and separate drawing belonging to the next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b116-quicklime-byline.png",
+      "sha256": "94174f6a2ed95d85bbbd3f05d7f763aa4c0fde7f244e09c82d30be1168cb259a",
+      "pdf_pages": [
+        256
+      ]
+    }
+  ]
+}

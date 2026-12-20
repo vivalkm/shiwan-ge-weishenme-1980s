@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B111-化学_1-109-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:109",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "c0a67f24f0eeb37b88e3675e6fda1c8a3bb6dc605682d38572ace5f9cd6ee769",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:13:39.440Z",
+  "method": "Visually rechecked the complete original on PDF 231–234 / printed 217–220: heading, ten prose blocks, five figures and original labels, 叶永烈 byline and the following new heading. Historical occupational exposure claims are kept as original evidence, not current safety guidance. The civilian industrial examples and Be-labelled pictogram describe properties and uses without reactor design values or operating parameters.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "The opening paragraph pointed to PDF 231 and 232.",
+      "after": "Bound p001 to PDF 231 only.",
+      "why": "The paragraph ends before the independent p001b starts on printed 217."
+    },
+    {
+      "target": "p002, p004, p005 and p007",
+      "before": "Dropped grammatical particles and `高速轴承辅套`.",
+      "after": "Restored missing 的 and the printed `高速轴承、轴套`.",
+      "why": "The original text is legible on PDF 232–233. Historical numerical data were not changed."
+    },
+    {
+      "target": "Five inline original figures",
+      "before": "Four art units had empty label transcripts; the Be-labelled icon was absent.",
+      "after": "Preserved the four previously restored originals, transcribed their printed labels, and inserted the original Be-labelled icon after p005.",
+      "why": "Native pages 231–233 contain five artwork units. New icon is a symbolic illustration with no engineering dimensions."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed 217: title after preceding article, full p001, p001b beginning, and original Be periodic-table/cartoon panel."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed 218: p001b continuation, p002–p004 and first part of p005; iron/beryllium balance and heated-Be cartoon."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed 219: p005 continuation, p006–p007 and first part of p008. Original Be-labelled symbolic icon grayscale 2× Rect(403,136,641,307), plus Be/Cu alloy illustration."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed 220: p008 continuation through p009, 叶永烈 signature, and independent subsequent gem-color article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b111-beryllium-closing.png",
+      "sha256": "23c1d28ade940a4b8ff8b543511a0b48db2de411fbbdd8c08ac1d3cd9c9b8fdb",
+      "pdf_pages": [
+        234
+      ]
+    }
+  ]
+}

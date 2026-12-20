@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B113",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:114"
+  ],
+  "pdf_pages": [
+    242,
+    243,
+    244
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:114": "27b1d13a3a7cf87bb7020aaaee738e76b6ab63d4cd65cd7eee73961e551e54da"
+  },
+  "created_at": "2026-12-20T23:11:46.952173+00:00",
+  "completed": [
+    "化学_1:114"
+  ],
+  "sealed_articles": {
+    "化学_1:114": "article-C8-B113-化学_1-114-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/114.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B113-chemistry_1-114-full.json",
+    "review/batches/C8-B113.json",
+    "assets/restored/chemistry_1/114-asbestos-historical-products.png",
+    "assets/restored/chemistry_1/114-asbestos-historical-workplace.png",
+    "review/evidence/pilot/c8-b113-asbestos-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    242,
+    243,
+    244
+  ],
+  "record_ids": [
+    "article-C8-B113-化学_1-114-full"
+  ],
+  "observations": [
+    "Cleared the old batch exception by complete native comparison. Retained the existing mineral illustration, recovered two original drawing groups, and corrected three scan-visible OCR details."
+  ],
+  "next_action": "Validate one normal article route with the three original figure groups and a clearly separate modern asbestos hazard note."
+}

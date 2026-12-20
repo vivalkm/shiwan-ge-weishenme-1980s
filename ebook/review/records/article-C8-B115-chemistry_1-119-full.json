@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B115-化学_1-119-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:119",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "134b9589145063a7253b069f87d8e71308f95417d13d3c197bc66a72908d2d49",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:12:34.724Z",
+  "method": "Visually compared the complete original on PDF 252–253, printed 238–239, including original title, text order across the page break, original credit 刘有常 and the distinct following title 为什么生石灰放久了会变成粉末？. Industrial manufacture utilizes an already-existing input gas; no method of generating it is given. Historically described disinfection and obsolete explanation are retained as original source, with any contemporary guidance separate.",
+  "pdf_pages": [
+    252,
+    253
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001, p003–p007, p010",
+      "before": "Missing particles and punctuation, and 物貭 OCR.",
+      "after": "Restored original Chinese text and punctuation, including 物质.",
+      "why": "Direct comparison with the whole native printed pages."
+    },
+    {
+      "target": "p007 and legacy p008",
+      "before": "A single print paragraph broke into two electronic blocks at the page transition, also losing 的.",
+      "after": "Native continuous p007 spans both source pages, with the former fragment p008 joined into it.",
+      "why": "On PDF 253 the paragraph starts in mid-sentence without indentation, before a separately indented p009."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Visually read printed heading and entire article text on page, including p007 opening and final word 的."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Visually read p007 continuation, closing explanation, 刘有常 byline and separate next title. No illustrations on either article page."
+    }
+  ],
+  "images": []
+}

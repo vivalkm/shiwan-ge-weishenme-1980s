@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B113-化学_1-114-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:114",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "50a15f1bd3b618b184d049fd34173070ac32d498dc6fe741f060dc0887ddbf4a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:11:46.952173+00:00",
+  "method": "Read all twelve paragraphs from the independently titled start to signature, checked figures, figure positions and numbers against native PDF 242–244 / printed 228–230. Historical legend and uses retain their original wording; contemporary health observations are separate editorial material.",
+  "pdf_pages": [
+    242,
+    243,
+    244
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-asbestos-historical-products",
+      "before": "not present inline",
+      "after": "assets/restored/化学_1/114-asbestos-historical-products.png",
+      "why": "Restored the complete uncaptioned native historical illustration from PDF 243 beside its corresponding prose."
+    },
+    {
+      "target": "fig-asbestos-historical-workplace",
+      "before": "not present inline",
+      "after": "assets/restored/化学_1/114-asbestos-historical-workplace.png",
+      "why": "Restored the complete uncaptioned native historical illustration from PDF 244 beside its corresponding prose."
+    },
+    {
+      "target": "p007",
+      "before": "耐高温的不怕火烧",
+      "after": "耐高温的，不怕火烧",
+      "why": "Restored original printed punctuation or glyph from PDF 243."
+    },
+    {
+      "target": "p008",
+      "before": "1920年以前人们",
+      "after": "1920年以前，人们",
+      "why": "Restored original printed punctuation or glyph from PDF 243."
+    },
+    {
+      "target": "p009",
+      "before": "一東没有",
+      "after": "一束没有",
+      "why": "Restored original printed punctuation or glyph from PDF 243."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Printed 228: independent heading below previous author credit, p001–p004, original mineral image and opening of p005."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Printed 229: p005 continuation through beginning of p011, including the uncaptioned historical product group."
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Printed 230: p011 continuation, historical worker figure, last paragraph and 叶永烈 signature before next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b113-asbestos-byline.png",
+      "sha256": "9795359e608d5d3c2e4562d93e9ed1f16d0181fb43d82a1d1a19a6940b9b3037",
+      "pdf_pages": [
+        244
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B106",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:089"
+  ],
+  "pdf_pages": [
+    193
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:089": "a6aff32628768991aa430bfb686390d17de678b26e511040a0b87926b34c6be2"
+  },
+  "created_at": "2026-12-20T23:10:42.584Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:089"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The independently held radioactive preparation passage and associated diagram remain unchanged; no full transcription or reader eligibility decision was made."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/089.json",
+    "review/records/article-C8-B106-chemistry_1-089-partial.json",
+    "review/batches/C8-B106.json",
+    "review/evidence/pilot/c8-b106-mantle-luminosity-text.png"
+  ],
+  "reviewed_pdf_pages": [
+    193
+  ],
+  "record_ids": [
+    "article-C8-B106-化学_1-089-partial"
+  ],
+  "observations": [
+    "Visually compared safe ordinary lighting and material-science wording only. The scoped corrective crop is PDF 193 / printed 179, Rect(80,502,635,550) in original orientation, 2.4x grayscale. The precise correction is the missing character in the final independent sentence of p005 about emitted light; the other procedural passage, figures, boundaries and reader eligibility were not altered."
+  ],
+  "next_action": "Continue the independent scan queue. Do not treat this safe p005 correction as full verification or open the separately held material."
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B116",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:121"
+  ],
+  "pdf_pages": [
+    254,
+    255,
+    256
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:121": "bf797bdb846b707668c15572189fc3688f1a47d9b5c48db341e05dbbb049e10d"
+  },
+  "created_at": "2026-12-20T23:13:58.733103+00:00",
+  "completed": [
+    "化学_1:121"
+  ],
+  "sealed_articles": {
+    "化学_1:121": "article-C8-B116-化学_1-121-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/121.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B116-chemistry_1-121-full.json",
+    "review/batches/C8-B116.json",
+    "assets/restored/chemistry_1/121-quicklime-workplace-illustration.png",
+    "review/evidence/pilot/c8-b116-quicklime-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    254,
+    255,
+    256
+  ],
+  "record_ids": [
+    "article-C8-B116-化学_1-121-full"
+  ],
+  "observations": [
+    "Cleared the old batch exception by original-scan comparison. Restored omitted particles, punctuation, original paragraph split and complete original drawing in context."
+  ],
+  "next_action": "Verify standard reader route with native figure only once and distinct, sourced modern quicklime safety advice."
+}
