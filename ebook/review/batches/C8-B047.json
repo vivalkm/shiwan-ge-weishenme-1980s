@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B047",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:063"
+  ],
+  "pdf_pages": [
+    155
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:063": "05a56a4e2e177a5cb479a7e9e5d3b545a1828fcf1073c09173fece43bd6f745d"
+  },
+  "created_at": "2026-12-20T22:03:33.815Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:063"
+  ],
+  "findings": [
+    "F014"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F014.json",
+    "review/records/article-C8-B047-plants_1-063-partial.json",
+    "review/batches/C8-B047.json",
+    "review/evidence/pilot/c8-b047-spring-treatment.png"
+  ],
+  "reviewed_pdf_pages": [
+    155
+  ],
+  "record_ids": [
+    "article-C8-B047-植物_1-063-partial"
+  ],
+  "observations": [
+    "Compared just the original figure on PDF 155 / printed 140, grayscale 2x Rect(480,322,630,461). All other material left unchanged."
+  ],
+  "next_action": "Plants I 092, PDF 222 / printed 207: check the two original flower labels and exclude the neighboring body text."
+}
