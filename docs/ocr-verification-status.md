@@ -128,6 +128,16 @@ question for manual review rather than counting a partial fix as admission.
 
 ## Review rules
 
+本轮已按原页复核但仍不全文收录（并行队列可继续，不重复只读核验）：
+
+| 篇目 | 原页与剩余问题 |
+| --- | --- |
+| 动物 I 049 | PDF 103：末段含具体自制毒饵操作；前四段、原图和署名已核。 |
+| 化学 I 007、024 | PDF 33、72–73：各有可照做的动物暴露/危害操作。正文原档保留。 |
+| 化学 I 014、033 | PDF 49–52、91–92：有超出科学原理的可复做制气及点燃/有毒气体操作。 |
+| 化学 I 041、061、063 | PDF 105–106、138–139、142–143：有危险腐蚀性配制或爆炸触发步骤；其余已核查不代表全文可收录。 |
+| 化学 I 062、065、069 | PDF 140–142、146–147、154–155：分别涉及有毒汞蒸气、可生成爆炸物的实验、闪光材料配制。均保留原档，不做未获同意的节选。 |
+
 - Compare text, symbols, figures, captions, and boundaries with the PDF itself.
   A passing build does not verify OCR. Do not guess missing text or bylines.
   An unclear byline alone does not block an otherwise verified article.
