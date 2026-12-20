@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B073-化学_1-016-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:016",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "b159410436f6fadd98a553deb85bb7c2b88161ca607fe1e1612fb949b3bca1ba",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:46:37.367423+00:00",
+  "method": "Read full native PDF 55–57 against source, including title and signed ending, both illustrations and their in-image labels, all numbers and the next heading. Prompted by an old batch exception without any specific article issue; ordinary scientific and historical descriptions were retained.",
+  "pdf_pages": [
+    55,
+    56,
+    57
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-hydrogen-fuel-cartoon",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/016-hydrogen-fuel-cartoon.png",
+      "why": "Native illustration beside the relevant paragraph on PDF 55; no independent printed caption."
+    },
+    {
+      "target": "fig-water-molecule-decomposition",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/016-water-molecule-decomposition.png",
+      "why": "Native illustration beside the relevant paragraph on PDF 56; no independent printed caption."
+    },
+    {
+      "target": "p002",
+      "before": "水“身世”",
+      "after": "水的“身世”",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "氢气和氧将",
+      "after": "氢气和氧气。\n将",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "是汽油三倍",
+      "after": "是汽油的三倍",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "十分干净不会",
+      "after": "十分干净——不会",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "阳光电池造价",
+      "after": "阳光电池的造价",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "分解比例",
+      "after": "分解的比例",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "°C高温",
+      "after": "°C的高温",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p008",
+      "before": "钉化合物",
+      "after": "钌化合物",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p008",
+      "before": "催化剂的化下",
+      "after": "催化剂的催化下",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p009",
+      "before": "柱袍鱼腥藻",
+      "after": "柱孢鱼腥藻",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p009",
+      "before": "光合制氢本领",
+      "after": "光合制氢的本领",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p009",
+      "before": "用作以水制氢。",
+      "after": "用作以水制氢的。",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    },
+    {
+      "target": "p009",
+      "before": "工业生产规模",
+      "after": "工业生产的规模",
+      "why": "Restored original wording, punctuation or paragraph break from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 55,
+      "view": "full_page",
+      "note": "Printed 41: title, opening paragraphs, first in-flow graphic, first line of p004."
+    },
+    {
+      "pdf_page": 56,
+      "view": "full_page",
+      "note": "Printed 42: p004 continuation, p005–p007, second in-flow graphic, and opening of p008."
+    },
+    {
+      "pdf_page": 57,
+      "view": "full_page",
+      "note": "Printed 43: p008 continuation, p009–p010, signature 刘有常, and distinct next title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b073-water-fuel-byline.png",
+      "sha256": "4857bed2cdab4b00b42c105ee6c1d1f829086f630ad7498556f9f2370deb4c91",
+      "pdf_pages": [
+        57
+      ]
+    }
+  ]
+}

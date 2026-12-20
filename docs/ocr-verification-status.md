@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,638 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,640 |
-| Figures in the reader | 2,597 |
+| Scan-verified original articles | 1,640 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,642 |
+| Figures in the reader | 2,600 |
 | Sourced modern notes (not including contextual safety notes) | 166 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 274 |
+| Review-index entries without an available reader article | 272 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -104,9 +104,11 @@ question for manual review rather than counting a partial fix as admission.
 - [C8-B066](../ebook/review/batches/C8-B066.json) — 化学 I 023／024，PDF 71／印刷 57：电影院插图在下一篇标题之前，移回 023 并去掉误收正文的图注。024 的另一幅图及两篇正文不改。
 - [C8-B067](../ebook/review/batches/C8-B067.json) — 物理 II 046，PDF 82–84／印刷 68–70：全文、署名及两幅插图对照原页核实；按原文语境撤销 F090 误标。普通阅读器、目录和搜索用全文替代旧节选，沿用原文章链接。
 - [C8-B068](../ebook/review/batches/C8-B068.json) — 化学 I 007，PDF 34：补回原书空气成分图及缺字「的」。PDF 33 另有具体危险操作，原档未删改；正文未全文收录。
+- [C8-B069](../ebook/review/batches/C8-B069.json) — 化学 I 008，PDF 34–37：氧气发现史全文核对，修复漏字并复原《平龙认》题字图。
 - [C8-B070](../ebook/review/batches/C8-B070.json) — 化学 I 013，PDF 47–49：把串到后一篇的原段归回霓虹灯篇，核对三幅图、署名及全文，撤销旧搁置，汞暴露说明另作行内补注。
 - [C8-B071](../ebook/review/batches/C8-B071.json) — 化学 I 014，PDF 49：清理误接的上一篇篇尾，按原书拆分标题和正文。后文的具体危险操作留在原档，本次不全文收录。
 - [C8-B072](../ebook/review/batches/C8-B072.json) — 化学 I 015，PDF 52–54：核对全文、署名、「氘 dāo」及两幅原图；修正 OCR 后全文收录。
+- [C8-B073](../ebook/review/batches/C8-B073.json) — 化学 I 016，PDF 55–57：水与氢燃料一篇全文核实，复原两幅随文图，保留原书的历史展望。
 - Next: 动物 I 049《为什么蟑螂爬过的食物上，有股难闻的气味？》，PDF 102–103／印刷 88–89：已对照原页确认 p001–p004、注音、原图和署名。末段另有在家配制和散放毒饵的具体做法，存在误食中毒风险；原档不改、暂不收录全文。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

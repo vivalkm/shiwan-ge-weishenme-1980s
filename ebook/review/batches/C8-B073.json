@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B073",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:016"
+  ],
+  "pdf_pages": [
+    55,
+    56,
+    57
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:016": "5c6dafe3b300bef9436810bb08ef751ff334f825a804dd301e4bb4f66751907c"
+  },
+  "created_at": "2026-12-20T22:46:37.367423+00:00",
+  "completed": [
+    "化学_1:016"
+  ],
+  "sealed_articles": {
+    "化学_1:016": "article-C8-B073-化学_1-016-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/016.json",
+    "review/records/article-C8-B073-chemistry_1-016-full.json",
+    "review/batches/C8-B073.json",
+    "assets/restored/chemistry_1/016-hydrogen-fuel-cartoon.png",
+    "assets/restored/chemistry_1/016-water-molecule-decomposition.png",
+    "review/evidence/pilot/c8-b073-water-fuel-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    55,
+    56,
+    57
+  ],
+  "record_ids": [
+    "article-C8-B073-化学_1-016-full"
+  ],
+  "observations": [
+    "Rechecked the old batch exception against original PDF 55–57. Restored the original paragraph break, OCR omissions and two in-flow figures; kept the signed full article intact."
+  ],
+  "next_action": "Validate one standard reader route and both original figures; then continue the review queue."
+}

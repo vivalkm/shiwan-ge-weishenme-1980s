@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B069-化学_1-008-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:008",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "26d9650452798bf71adf1c75a604a9885ab67b2f8727ca0e119d32f032a1aed1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:47:30.069Z",
+  "method": "Compared actual scan pages PDF 34–37 at full-page layout and readable native crops; verified the entire historical narrative, dates, punctuation, title, byline, figure, and both boundaries. Checked that the manuscript facsimile is the only illustration in this article and no separate formulas or tables occur. This establishes scan fidelity, not the historical claim of priority.",
+  "pdf_pages": [
+    34,
+    35,
+    36,
+    37
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "24岁德国的汉学家",
+      "after": "24岁的德国的汉学家",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p001",
+      "before": "彼得堡科学院大会上",
+      "after": "彼得堡科学院的大会上",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "在他一位德国朋友",
+      "after": "在他的一位德国朋友",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "分开气组成部分",
+      "after": "分开气的组成部分",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "“…有许多方法",
+      "after": "“……有许多方法",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "阴的部分。••••”",
+      "after": "阴的部分。……”",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p006",
+      "before": "首先提到这件事是我国",
+      "after": "首先提到这件事的，是我国",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p008",
+      "before": "著名明朝",
+      "after": "著名的明朝",
+      "why": "The original scan shows the corrected wording or punctuation."
+    },
+    {
+      "target": "p009",
+      "before": "。（叶永烈）",
+      "after": "。",
+      "why": "The closing credit prints once and is preserved in author; remove its duplicate prose copy."
+    },
+    {
+      "target": "between p008 and p009",
+      "before": "manuscript title facsimile omitted",
+      "after": "assets/restored/chemistry_1/008-ping-long-ren-title.png",
+      "why": "The scan prints the original right-to-left title alongside p008; cropped only its large characters."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Printed p20: preceding article's bubble illustration is above its closing text; confirmed the independent opening heading and p001 to opening p002."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Printed p21: compared continuation of p002, the biographical p003, the quoted historical discussion p004, interpretation p005, and opening p006; no separate original figure or table on this page."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Printed p22: compared remainder of p006, p007–p008, and beginning of p009. Restored the standalone facsimile manuscript title printed beside the p008/p009 transition, no invented caption."
+    },
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed p23: compared the entire continuation of p009, original 叶永烈 credit, and next distinct heading; retained byline in author field only."
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/restored/chemistry_1/008-ping-long-ren-title.png",
+      "sha256": "815eb173a56fe7e6a9635c074f86b7a2f340bf069abc25450d8e923c2ff9346f",
+      "pdf_pages": [
+        36
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B059-008-heading.png",
+      "sha256": "b67f92cb1d87544dcb05d1077b6fd4fa2e9e5d2db8b00c3747a2e131bc772f4b",
+      "pdf_pages": [
+        34
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B059-008-byline.png",
+      "sha256": "05b2c1a48dd8b121776cdba990c1b961209d2efc5f3df3320b3dc7ab2135b64e",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B059-008-next-heading.png",
+      "sha256": "059ebd45e2d0c3ce6eb70a81fda9dfab0991ac0f20a13f97aa04a3aa7a0b74ba",
+      "pdf_pages": [
+        37
+      ]
+    }
+  ]
+}
