@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B044",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:059"
+  ],
+  "pdf_pages": [
+    116
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:059": "e85cf296fd6f8ac4328a7e57786020dd64ea7e8be666b5a9b257e4ff3baeefc1"
+  },
+  "created_at": "2026-12-20T22:02:14.993Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:059"
+  ],
+  "findings": [
+    "F074"
+  ],
+  "unresolved": [
+    "F074 remains open. The original page for p102_0.jpg remains unconfirmed; it is not moved."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F074.json",
+    "review/records/article-C8-B044-physics_1-059-partial.json",
+    "review/batches/C8-B044.json",
+    "assets/restored/physics_1/059-child-on-shell.png",
+    "assets/restored/physics_1/059-dome-roof.png"
+  ],
+  "reviewed_pdf_pages": [
+    116
+  ],
+  "record_ids": [
+    "article-C8-B044-物理_1-059-partial"
+  ],
+  "observations": [
+    "Visually checked the two uncaptained illustrations on PDF 116 / printed 102. The restored assets are the grayscale 1.5x evidence crops: child Rect(87,146,222,354), SHA-256 2627c17f2afc58953496fcdb24487d58c113c36172c0fbf33d590c4ca1384015; complete dome Rect(84,743,568,920), SHA-256 c50ef7d9243a5581c2895a6cdc6872a105d7ea190a9926f3b9f01a7104ef0d91. Existing schematic p102_0.jpg and p101_0.jpg are unchanged."
+  ],
+  "next_action": "Within the 277-entry cohort, continue with an independently provable figure or caption defect; the unlocated Physics I 059 legacy schematic remains unchanged."
+}
