@@ -2,6 +2,7 @@
 import json
 from verified_reader_scope import PREFIX, require, sha
 from verified_knowledge_pilot import no_duplicate_keys, safe_text, shape
+from verified_modern_notes import validate_note_content
 
 REGISTRY = PREFIX + 'knowledge/editorial-excerpts.json'
 PROFILES = {
@@ -20,12 +21,14 @@ def read_excerpt(frozen, db):
     require(len(raw) <= 28000, 'Editorial excerpt exceeds pilot size')
     data = json.loads(raw.decode('utf-8'), object_pairs_hook=no_duplicate_keys)
     shape(data, 'schemaVersion entries', 'editorial excerpt registry')
-    require(type(data['schemaVersion']) is int and data['schemaVersion'] == 1
+    require(type(data['schemaVersion']) is int and data['schemaVersion'] in (1,2)
             and isinstance(data['entries'], list) and len(data['entries']) == len(PROFILES),
             'Editorial excerpt pilot permits only the reviewed articles')
     pages = {}
     reports = []
     for entry in data['entries']:
+        if data['schemaVersion'] == 1:
+            entry=upgrade_legacy_excerpt(entry)
         aid = validate_entry(frozen,db,entry)
         require(aid not in pages,'Duplicate editorial excerpt')
         pages[aid] = entry
@@ -33,9 +36,19 @@ def read_excerpt(frozen, db):
     return pages, {'articles':reports,'scope':'historical originals with in-context annotations; separate from full verification gate',
                    'registry_sha256':sha(raw),'archive_bodies_included':0}
 
+def upgrade_legacy_excerpt(entry):
+    shape(entry,'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources'
+          + (' modernNotePlacement' if 'modernNotePlacement' in entry else ''),'legacy editorial excerpt')
+    require(isinstance(entry['sources'],list),'Invalid legacy excerpt sources')
+    for source in entry['sources']:
+        shape(source,'label url','legacy excerpt reference')
+    return {**{k:v for k,v in entry.items() if k not in {'warning','modernNote','sources'}},
+            'note':{'text':entry['modernNote'],'safety':{'warning':entry['warning']},
+                    'sources':[{'title':s['label'],'url':s['url']} for s in entry['sources']]}}
+
 def validate_entry(frozen,db,entry):
     placement = 'modernNotePlacement' in entry
-    shape(entry, 'articleId title author pdfPages printedPages pdfSha256 warning modernNote blocks sources'
+    shape(entry, 'articleId title author pdfPages printedPages pdfSha256 blocks note'
           + (' modernNotePlacement' if placement else ''), 'editorial excerpt')
     aid = entry['articleId']
     require(isinstance(aid,str) and aid in PROFILES,'Unknown editorial excerpt identity')
@@ -56,8 +69,12 @@ def validate_entry(frozen,db,entry):
     folios = db.execute("SELECT pdf_page,observed_printed FROM scan_folio WHERE volume_id='天文_1' AND pdf_page BETWEEN ? AND ? ORDER BY pdf_page",
                         (expected_pdf[0],expected_pdf[-1])).fetchall()
     require([tuple(row) for row in folios] == list(zip(entry['pdfPages'],entry['printedPages'])), 'Edited excerpt folios are no longer pinned')
-    for key,limit in [('title',100),('author',40),('warning',400),('modernNote',500)]:
+    for key,limit in [('title',100),('author',40)]:
         safe_text(entry[key],key,limit)
+    note=entry['note']
+    shape(note,'text sources safety','excerpt note')
+    shape(note['safety'],'warning','excerpt safety')
+    safe_text(note['safety']['warning'],'warning',400)
     require(isinstance(entry['blocks'],list) and 3 <= len(entry['blocks']) <= 24,'Invalid excerpt block count')
     last = 0
     context = []
@@ -88,9 +105,5 @@ def validate_entry(frozen,db,entry):
     citations = {SAFETY,science}
     if aid == "天文_1:056":
         citations.add("https://eclipse.aas.org/eye-safety/projection")
-    require(isinstance(entry['sources'],list) and len(entry['sources']) == len(citations),'Missing excerpt references')
-    for source in entry['sources']:
-        shape(source,'label url','excerpt reference')
-        safe_text(source['label'],'reference label',140)
-    require({s['url'] for s in entry['sources']} == citations,'Unapproved excerpt references')
+    require(validate_note_content(note,text_limit=500,source_title_limit=140)==citations,'Unapproved excerpt references')
     return aid

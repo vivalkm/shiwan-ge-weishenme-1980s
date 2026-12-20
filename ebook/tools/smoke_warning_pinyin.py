@@ -74,9 +74,14 @@ PROBE = r'''
     });
     check(aid+' registry',a.verification.status===status);
     let s=warningSurfaces(a);
-    const lead=!moved && !s.blocks.some(b=>b.notice===a.editorialModernNote.warning);
+    const lead=!moved && a.editorialModernNote.warning && !s.blocks.some(b=>b.notice===a.editorialModernNote.warning);
     const warningTexts=[...(lead?[a.editorialModernNote.warning]:[]),...s.blocks.map(b=>b.notice)];
     const warnPys=[...(lead?[a.editorialModernNote.warningPy]:[]),...s.blocks.map(b=>b.noticePy)];
+    const reminder='此处也适用前面的安全提示。';
+    const repeated=s.blocks.map((b,i)=>status==='verified' && b.notice===a.editorialModernNote.warning &&
+      s.blocks.slice(0,i).some(prior=>prior.notice===b.notice));
+    const visibleInline=s.blocks.map((b,i)=>repeated[i]?reminder:b.notice);
+    const visibleWarnings=[...(lead?[a.editorialModernNote.warning]:[]),...visibleInline];
     const links=hrefs(a), footer=$('modern-notes');
     check(aid+' warning surfaces rendered',s.inline.length>0 && s.warns.length===warningTexts.length && links.length>0);
     check(aid+' modern explanation shown once in unified bottom section',
@@ -97,7 +102,15 @@ PROBE = r'''
       links.every(x=>x[1]==='noopener noreferrer' && x[2]==='_blank'));
     check(aid+' warning pinyin aligned in data',warnPys.every((py,i)=>py.split(' ').length===warningTexts[i].match(/[\u4e00-\u9fff]/g).length));
     check(aid+' warning and heading ruby on',s.warns.every((w,i)=>rubyOK(w.querySelector('p')) &&
-      rubyOK(w.querySelector('h3,strong')) && base(w.querySelector('p'))===warningTexts[i]));
+      (visibleWarnings[i]===reminder?!!w.querySelector('[data-safety-reference]'):rubyOK(w.querySelector('h3,strong'))) &&
+      base(w.querySelector('p'))===visibleWarnings[i]));
+    const jump=$('content').querySelector('[data-safety-reference]');
+    if(jump) {
+      const hash=location.hash;
+      jump.click();
+      check(aid+' safety reminder keeps the article route and focuses the warning',
+        location.hash===hash && document.activeElement.id==='article-safety-note');
+    }
     check(aid+' existing accessibility and yellow emphasis',
       (lead ? s.top?.getAttribute('aria-label')==='安全提示' : !s.top) &&
       s.warns.every(w=>w.getAttribute('role')==='note' && getComputedStyle(w).backgroundColor==='rgb(255, 244, 214)'));
@@ -108,11 +121,12 @@ PROBE = r'''
     $('btn-print').click();
     const printed=[...$('print-area').querySelectorAll('.modern-note-safety')];
     check(aid+' printed warnings plain and unchanged with toggle on',printed.length===s.blocks.length &&
-      printed.every((w,i)=>!w.querySelector('ruby,rt') && w.querySelector('p').textContent===s.blocks[i].notice));
+      printed.every((w,i)=>!w.querySelector('ruby,rt') && w.querySelector('p').textContent===visibleInline[i]));
     $('btn-pinyin').click();
     s=warningSurfaces(a);
     check(aid+' heading and body plain when off',s.warns.every((w,i)=>!w.querySelector('ruby,rt') &&
-      w.querySelector('p').textContent===warningTexts[i] && w.querySelector('h3,strong').textContent==='安全提示 · 非原书内容'));
+      w.querySelector('p').textContent===visibleWarnings[i] && (visibleWarnings[i]===reminder ||
+        w.querySelector('h3,strong')?.textContent==='安全提示 · 非原书内容')));
     check(aid+' source links unchanged when off',eq(links,hrefs(a)));
     $('btn-pinyin').click();
     s=warningSurfaces(a);
@@ -134,7 +148,8 @@ PROBE = r'''
       !notes.textContent.includes('低频友好') &&
       !notes.textContent.includes('低频提示'));
     check(aid+' original sourced correction and provenance retained',
-      card.textContent.includes('原书插图照录') && card.textContent.includes('不是原书内容。') &&
+      card.textContent.includes('原书插图照录') &&
+      card.querySelector('.modern-note-meta')?.textContent==='助手编写' &&
       card.querySelector('a.modern-note-source')?.href==='https://openstax.org/books/college-algebra-2e/pages/9-6-binomial-theorem');
     $('btn-notes').click();
     check(aid+' guide toggle does not hide modern notes',

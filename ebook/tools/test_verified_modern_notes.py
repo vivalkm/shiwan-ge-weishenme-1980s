@@ -3,7 +3,7 @@ import copy
 import json
 import unittest
 
-from verified_modern_notes import PROVENANCE, safe_citation_url, validated_payload
+from verified_modern_notes import PROVENANCE, project_registry, safe_citation_url, validated_payload
 
 BASE='a'*40
 APPROVED={'v:001':('甲？','b'*64),'v:002':('乙？','c'*64)}
@@ -19,6 +19,28 @@ def validate(value):
 
 
 class ModernNotesTest(unittest.TestCase):
+    def test_combined_registry_keeps_cards_and_optional_safety_distinct(self):
+        ordinary={k:v for k,v in NOTE.items() if k not in ('title','asOf','text','sources')}
+        ordinary['note']={k:NOTE[k] for k in ('title','asOf','text','sources')}
+        context={'articleId':'v:002','articleTitle':'乙？','contentSha256':'c'*64,
+                 'note':{'text':'背景补充。','sources':[{'title':'来源','url':URL}],
+                         'protectedBlocks':['p002']}}
+        merged=dict(GOOD,schemaVersion=2,notes=[ordinary,context])
+
+        def project():
+            return project_registry(json.dumps(merged).encode(),APPROVED,bool,
+                                    lambda aid:{'p001','p002'})
+
+        ordinary_payload,contextual=project()
+        self.assertEqual(ordinary_payload,GOOD)
+        self.assertNotIn('warning',contextual['v:002'])
+        self.assertEqual(contextual['v:002']['protectedBlocks'],['p002'])
+        context['note']['safety']={'warning':'安全提示。','affectedBlocks':['p001']}
+        self.assertEqual(project()[1]['v:002']['affectedBlocks'],['p001'])
+        context['note']['safety']['affectedBlocks']=['not-in-article']
+        with self.assertRaisesRegex(ValueError,'context block IDs'):
+            project()
+
     def test_exact_positive_metadata_and_optional_source_dates(self):
         self.assertEqual(validate(GOOD),GOOD)
         for when in ('2026','2026-12','2026-12-17',None):

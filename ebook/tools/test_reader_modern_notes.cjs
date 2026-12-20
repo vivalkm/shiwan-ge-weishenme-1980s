@@ -131,6 +131,22 @@ test('sunspot editorial placement and separate safety lead retain provenance wit
  assert.doesNotMatch(withLead.notes,/不要裸眼观察/);
  assert.match(withLead.notes,/太阳黑子说明/);
 });
+test('a repeated contextual warning shows one full note and a linked reminder',()=>{
+ const warning='全文警示';
+ const shown={...shownArticle,paras:['原文甲','原文乙'],py:['',''],
+  blocks:[{kind:'paragraph',notice:warning},{kind:'paragraph',notice:warning}],
+  editorialModernNote:{warning,text:'背景全文',sources:[warningSource]}};
+ const render=appFixture();
+ const view=render(shown);
+ assert.equal(view.body.split(warning).length-1,1);
+ assert.match(view.body,/id="article-safety-note"/);
+ assert.match(view.body,/href="#article-safety-note" data-safety-reference/);
+ assert.match(view.notes,/背景全文/);
+ const backgroundOnly=render({...shown,blocks:shown.blocks.map(({kind})=>({kind})),
+  editorialModernNote:{text:'背景全文',sources:[warningSource]}});
+ assert.doesNotMatch(backgroundOnly.body,/modern-note-safety/);
+ assert.match(backgroundOnly.notes,/背景全文/);
+});
 test('the regular browser entry ships the verified notes and inline notices',()=>{
  const entry=fs.readFileSync(require.resolve('../../index.html'),'utf8');
  assert.match(entry,/id="reader-entry" href="ebook\/index\.html"/);

@@ -310,7 +310,16 @@
       var warningPyOn = readerView && readerView.pronunciationOn;
       var original = b.asset ? '<img src="' + esc(assetPath(b.asset)) + '" alt="' + esc(txt) + '">' :
         '<blockquote>' + rich(txt, py) + '</blockquote>';
-      return '<div class="historical-context"><aside class="modern-note-safety" role="note">' +
+      var contextual = a.verification && a.verification.status === 'verified' &&
+        a.editorialModernNote && a.editorialModernNote.warning === b.notice;
+      if (contextual && a.blocks.slice(0, i).some(function (prior) { return prior.notice === b.notice; })) {
+        var reminder = rich('此处也适用前面的安全提示。', warningPyOn ? 'cǐ chù yě shì yòng qián miàn de ān quán tí shì' : null);
+        return '<div class="historical-context"><aside class="modern-note-safety" role="note"><p>' +
+          (readerView ? '<a href="#article-safety-note" data-safety-reference>' + reminder + '</a>' : reminder) +
+          '</p></aside>' + original + '</div>';
+      }
+      var anchor = contextual && readerView ? ' id="article-safety-note" tabindex="-1"' : '';
+      return '<div class="historical-context"><aside class="modern-note-safety" role="note"' + anchor + '>' +
         '<strong>' + rich('安全提示 · 非原书内容', warningPyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
         '</strong><p>' + rich(b.notice, warningPyOn ? b.noticePy : null) +
         '</p></aside>' + original + '</div>';
@@ -1127,7 +1136,11 @@
       else if (e.key === 'p' || e.key === 'P') $('btn-pinyin').click();
     });
     // 窄屏下侧栏是浮层，点正文即可收起
-    $('main').addEventListener('click', function () {
+    $('main').addEventListener('click', function (event) {
+      if (event.target.closest('[data-safety-reference]')) {
+        event.preventDefault();
+        $('article-safety-note').focus();
+      }
       if (window.innerWidth < 900 && state.toc) setToc(0);
     });
     var prog = document.createElement('div');

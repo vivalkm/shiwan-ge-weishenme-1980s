@@ -103,6 +103,8 @@ The pre-migration replacement patches and generated static exports were retired 
 
 The active checkout uses ASCII filenames under `ebook/` and for all 14 PDF files. Stable article IDs and the logical pointers in existing evidence remain unchanged. The physical path mapping keeps their proof hashes valid.
 
+Modern and contextual notes now share `ebook/knowledge/modern-notes.json`. Editorial excerpts keep their own text and use the same annotation structure. Inline safety warnings are optional. When a warning applies to several blocks in one verified article, the first block shows the full warning and later blocks link back to it. The OCR verification queue above continues from the same checkpoint.
+
 Open `ebook/.work/verified-reader-current/index.html`. The exceptions
 overview is `review-index.html` in the same folder. After committing a change,
 refresh that one copy from the repository root:

@@ -191,16 +191,13 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
         if knowledge_pilot:
             from verified_knowledge_pilot import read_pilot
             pilot,pilot_report=read_pilot(g,d)
-        notes=None
-        if modern_notes is True or (modern_notes is None and PREFIX+'knowledge/modern-notes.json' in g.objects):
-            from verified_modern_notes import read_modern_notes
-            notes,notes_report=read_modern_notes(g,d)
+        from verified_modern_notes import REGISTRY as NOTES_REGISTRY, read_note_registries
+        require(modern_notes is not True or NOTES_REGISTRY in g.objects,'Selected revision has no committed modern notes registry')
+        notes,notes_report,context_notes,context_report=read_note_registries(g,d,include_modern=modern_notes is not False)
         source_errata={}; source_errata_report=None
         if modern_notes is not False and PREFIX+'knowledge/source-errata.json' in g.objects:
             from verified_source_errata import read_source_errata
             source_errata,source_errata_report=read_source_errata(g,d,notes)
-        from verified_context_notes import read_context_notes
-        context_notes,context_report=read_context_notes(g,d)
         excerpts={}; excerpt_report=None
         if editorial_excerpt is True or (editorial_excerpt is None and PREFIX+'knowledge/editorial-excerpts.json' in g.objects):
             from verified_editorial_excerpt import PROFILES as excerpt_profiles, read_excerpt
@@ -277,6 +274,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             vid,stem,n,historical,p=locations[aid]
             if aid in excerpts:
                 e=excerpts[aid]
+                annotation=e['note']
+                warning=annotation['safety']['warning']
                 blocks=[]
                 for i,b in enumerate(e['blocks'],1):
                     kind=b['kind']
@@ -301,8 +300,9 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                         'core':[],'cids':[],'progress':[],'notes':[],'easy':False,'rare':[],'ratio':0,
                         'links':[],'stableLinkCandidates':[],'pendingLinks':[],
                         'verification':{'status':'editorial_excerpt'},
-                        'editorialModernNote':{'warning':e['warning'],'warningPy':warning_pinyins(e['warning']),
-                                               'text':e['modernNote'],'sources':e['sources']}}
+                        'editorialModernNote':{'warning':warning,'warningPy':warning_pinyins(warning),
+                                               'text':annotation['text'],'sources':[
+                                                   {'label':s['title'],'url':s['url']} for s in annotation['sources']]}}
                 if e.get('modernNotePlacement') == 'progress':
                     note = rowout['editorialModernNote']
                     science = excerpt_profiles[aid][-1]
@@ -333,8 +333,9 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                 imgs.append({'src':f['asset_path'],'caption':f['caption'] or '', 'page':f['printed_page'] or p})
             if imgs:gallery[stem][str(n)]=imgs
             correction=context_notes.get(aid)
-            affected=set(correction['affectedBlocks']) if correction else set()
-            searchable=[b for b in blocks if b['id'] not in affected]
+            affected=set(correction.get('affectedBlocks',())) if correction else set()
+            protected=affected | set(correction.get('protectedBlocks',()) if correction else ())
+            searchable=[b for b in blocks if b['id'] not in protected]
             focused=focused_fields(dict(canon,blocks=searchable),imgs)
             search_fields[aid]=focused
             sy=[pinyins(b['text'], aid if b['kind'] == 'paragraph' else None) for b in blocks]
@@ -370,11 +371,14 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                       'SELECT record_id FROM article_evidence WHERE article_id=? ORDER BY ordinal',(aid,))],
                       'inferred_folios':json.loads(row['inferred_folios_json']),'issues':[]}}
             if correction:
-                warning_py=warning_pinyins(correction['warning'])
-                rowout['editorialModernNote']={k:correction[k] for k in ('warning','text','sources')}
-                rowout['editorialModernNote']['warningPy']=warning_py
-                rowout['blocks']=[dict(b,notice=correction['warning'],noticePy=warning_py)
-                                  if b['id'] in affected else b for b in blocks]
+                note={k:correction[k] for k in ('text','sources')}
+                if affected:
+                    warning=correction['warning']
+                    warning_py=warning_pinyins(warning)
+                    note.update(warning=warning,warningPy=warning_py)
+                    rowout['blocks']=[dict(b,notice=warning,noticePy=warning_py)
+                                      if b['id'] in affected else b for b in blocks]
+                rowout['editorialModernNote']=note
             if aid in source_errata:
                 rowout['sourceErrata']=source_errata[aid]
             by_id[aid]=rowout
@@ -433,7 +437,7 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
             manifest.update(stamp=h.hexdigest()[:16],sourceFingerprint=h.hexdigest())
             write_js(work,'knowledge-pilot.js','SWHY_KNOWLEDGE_PILOT',pilot)
         if context_notes:
-            manifest['contextNoteArticleIds']=sorted(context_notes)
+            manifest['contextNoteArticleIds']=sorted(aid for aid,note in context_notes.items() if 'warning' in note)
         if notes is not None:
             manifest['modernNotesVersion']=notes['schemaVersion']
             h.update(b'modern-notes-v1')

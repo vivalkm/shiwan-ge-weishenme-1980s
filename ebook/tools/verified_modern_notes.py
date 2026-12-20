@@ -1,4 +1,4 @@
-"""Validate the exact committed, text-only modern-note registry."""
+"""Validate committed editorial notes and project the existing reader formats."""
 from __future__ import annotations
 
 from datetime import date
@@ -14,6 +14,7 @@ REGISTRY=PREFIX+'knowledge/modern-notes.json'
 VERSION=1
 LIMIT=512*1024
 MAX_NOTES=384
+MAX_CONTEXT_NOTES=16
 PROVENANCE={'origin':'assistant','labelZh':'助手编写的现代补注，不是原书内容。'}
 DNS=re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}')
 PATH=re.compile(r'/(?:[A-Za-z0-9._~-]+/)*[A-Za-z0-9._~-]*')
@@ -77,6 +78,21 @@ def safe_citation_url(url):
     return url
 
 
+def validate_note_content(note, *, text_limit, source_title_limit, as_of=None):
+    text(note['text'], text_limit, multiline=as_of is not None)
+    urls=set()
+    for source in bounded_items(note['sources'],6):
+        shape(source,'title url',('published',) if as_of is not None else ())
+        text(source['title'],source_title_limit)
+        url=safe_citation_url(source['url'])
+        require(url not in urls,'Duplicate modern note citation URL')
+        urls.add(url)
+        if 'published' in source:
+            require(iso_start(source['published'],partial=True)<=as_of,
+                    'Modern note citation publication date is after review date')
+    return urls
+
+
 def validated_payload(raw,verified,is_ancestor):
     require(1<=len(raw)<=LIMIT,'Modern notes registry exceeds size bound')
     try:
@@ -106,23 +122,64 @@ def validated_payload(raw,verified,is_ancestor):
         note_ids.add(nid)
         article_ids.add(aid)
         as_of=iso_start(note['asOf'])
-        text(note['text'],1600,multiline=True)
-        citations=set()
-        for citation in bounded_items(note['sources'],6):
-            shape(citation,'title url',('published',))
-            text(citation['title'],400)
-            url=safe_citation_url(citation['url'])
-            require(url not in citations,'Duplicate modern note citation URL')
-            citations.add(url)
-            if 'published' in citation:
-                require(iso_start(citation['published'],partial=True)<=as_of,
-                        'Modern note citation publication date is after review date')
+        validate_note_content(note,text_limit=1600,source_title_limit=400,as_of=as_of)
     return payload
 
 
-def read_modern_notes(frozen,db):
-    require(REGISTRY in frozen.objects,'Selected revision has no committed modern notes registry')
-    raw=frozen.read(REGISTRY)
+def project_registry(raw,verified,is_ancestor,block_ids):
+    """Split the source registry into ordinary cards and pinned safety notes."""
+    require(1<=len(raw)<=LIMIT+32768,'Combined notes registry exceeds size bound')
+    doc=json.loads(raw.decode('utf-8'),object_pairs_hook=no_duplicate_keys)
+    shape(doc,'schemaVersion sourceRevision provenance notes')
+    if type(doc.get('schemaVersion')) is int and doc['schemaVersion']==1:
+        return validated_payload(raw,verified,is_ancestor),{}
+    require(type(doc['schemaVersion']) is int and doc['schemaVersion']==2,'Unsupported notes schema version')
+    ordinary=[]
+    contextual={}
+    for row in bounded_items(doc['notes'],MAX_NOTES+MAX_CONTEXT_NOTES):
+        shape(row,'articleId articleTitle contentSha256 note',('id',))
+        aid=text(row['articleId'],64)
+        require(verified.get(aid)==(text(row['articleTitle'],400),row['contentSha256']),
+                'Annotation must bind to current verified original')
+        note=row['note']
+        if 'id' not in row:
+            shape(note,'text sources',('safety','protectedBlocks'))
+            require(aid not in contextual,'Duplicate context annotation')
+            validate_note_content(note,text_limit=850,source_title_limit=180)
+            item={'text':note['text'],'sources':[{'label':s['title'],'url':s['url']} for s in note['sources']]}
+            available=block_ids(aid)
+            if 'safety' in note:
+                safety=note['safety']
+                shape(safety,'warning affectedBlocks')
+                item.update(warning=text(safety['warning'],600),
+                            affectedBlocks=validate_block_list(safety['affectedBlocks'],available))
+            if 'protectedBlocks' in note:
+                item['protectedBlocks']=validate_block_list(note['protectedBlocks'],available)
+            contextual[aid]=item
+        else:
+            shape(row,'id articleId articleTitle contentSha256 note')
+            shape(note,'title asOf text sources')
+            ordinary.append({**{k:v for k,v in row.items() if k!='note'},**note})
+    require(len(contextual)<=MAX_CONTEXT_NOTES,'Too many context annotations')
+    payload=dict(doc,schemaVersion=VERSION,notes=ordinary)
+    return validated_payload(json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),
+                             verified,is_ancestor),contextual
+
+
+def validate_block_list(blocks,available):
+    bounded_items(blocks,8)
+    require(all(isinstance(b,str) and re.fullmatch(r'[A-Za-z0-9_-]{1,80}',b) for b in blocks)
+            and len(set(blocks))==len(blocks) and set(blocks)<=available,
+            'Invalid or missing context block IDs')
+    return blocks
+
+
+def read_note_registries(frozen,db,include_modern=True):
+    from verified_context_notes import REGISTRY as LEGACY_CONTEXT, read_context_notes
+    raw=frozen.read(REGISTRY) if REGISTRY in frozen.objects else None
+    if raw is None or (not include_modern and LEGACY_CONTEXT in frozen.objects):
+        context,context_report=read_context_notes(frozen,db)
+        return None,None,context,context_report
     verified={r[0]:tuple(r[1:]) for r in db.execute('SELECT id,title,reviewed_content_sha256 FROM article')}
     def ancestor(revision):
         cmd=['git','-C',str(frozen.root)]
@@ -130,7 +187,22 @@ def read_modern_notes(frozen,db):
         return (result.returncode==0 and result.stdout.strip()==revision and
                 subprocess.run([*cmd,'merge-base','--is-ancestor',revision,frozen.commit],
                                stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0)
-    payload=validated_payload(raw,verified,ancestor)
-    return payload,{'schema_version':VERSION,'registry_sha256':sha(raw),
+    def block_ids(aid):
+        return {b[0] for b in db.execute('SELECT id FROM block WHERE article_id=?',(aid,))}
+    payload,context=project_registry(raw,verified,ancestor,block_ids)
+    digest=sha(raw)
+    report={'schema_version':VERSION,'registry_sha256':digest,
                     'baseline_commit':payload['sourceRevision'],'notes':len(payload['notes']),
                     'citations':sum(len(note['sources']) for note in payload['notes'])}
+    if LEGACY_CONTEXT in frozen.objects:
+        require(not context,'Context annotations appear in both registries')
+        context,context_report=read_context_notes(frozen,db)
+    else:
+        context_report={'articles':sorted(context),'registry_sha256':digest} if context else None
+    return (payload,report,context,context_report) if include_modern else (None,None,context,context_report)
+
+
+def read_modern_notes(frozen,db):
+    require(REGISTRY in frozen.objects,'Selected revision has no committed modern notes registry')
+    notes,report,_,_=read_note_registries(frozen,db)
+    return notes,report
