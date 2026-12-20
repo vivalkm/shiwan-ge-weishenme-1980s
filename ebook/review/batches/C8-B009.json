@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B009",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:136"
+  ],
+  "pdf_pages": [
+    277
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:136": "4f91c77d1230cad8c86a76d1f20fc100a764b73fcbc3d5a92a5aed9e4d0e5fe5"
+  },
+  "created_at": "2026-12-20T06:08:07.996Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:136"
+  ],
+  "findings": [
+    "F064"
+  ],
+  "unresolved": [
+    "F064 remains open; the article is not promoted to verified or added to the reader."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/136.json",
+    "review/findings/F064.json",
+    "review/records/article-C8-B009-meteorology_1-136-partial.json",
+    "review/batches/C8-B009.json",
+    "review/evidence/pilot/c8-b009-fog-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    277
+  ],
+  "record_ids": [
+    "article-C8-B009-气象_1-136-partial"
+  ],
+  "observations": [
+    "Visually checked only the article heading on PDF 277 / printed 262; grayscale crop at 230 dpi, relative page box [0.30, 0.167, 0.66, 0.218]. No body, procedure, byline or article boundary reviewed."
+  ],
+  "next_action": "Continue with independently checkable captions, body text, or pronunciation in the same review-index cohort; Earth Science I 118, PDF 283 / printed 270, check the labels in the civilian data-processing figure only."
+}

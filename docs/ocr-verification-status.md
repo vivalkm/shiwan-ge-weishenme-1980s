@@ -41,7 +41,9 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B006](../ebook/review/batches/C8-B006.json) — 地学 I 092（PDF 226／印刷 213）：还原 p001 中原书的「一幅幅」；地学 I 101（PDF 246／印刷 233）：把已有插图放回 p003 之前。两篇沿用既有全文核对证据。
 - [C8-B007](../ebook/review/batches/C8-B007.json) — 植物 I 053，PDF 128／印刷 113：按原页从左到右修正图注为「石榴 · 梨花 · 迎春花」。只核对图注，F011 和原有待审状态保留。
 - [C8-B008](../ebook/review/batches/C8-B008.json) — 植物 II 123，PDF 243／印刷 228：在 p001 的「黑暗的地方，」和「新的叶绿素」处补回两个「的」和一个逗号。只核对这段，F052 保留，不改篇目边界或相邻内容。
-- Next: Stay within the 277 review-index entries. On Plant II 123, PDF 243 / printed 228, check the separate uncaptained seedling illustration beside p001 against the current assets and paragraph order; don't infer a caption or cross the adjoining article boundary. Also queued separately: Meteorology I 136, PDF 277 / printed 262, scan-confirmed title-only 「消雾」; leave F064 and its body untouched.
+- [C8-B009](../ebook/review/batches/C8-B009.json) — 气象 I 136，PDF 277／印刷 262：正本篇名「消薯」改为「消雾」，只核对篇名；F064 仍开放，正文和收录状态不变。
+- Plant II 123 follow-up: the verified split article Plants II 153 already has the uncaptained seedling drawing immediately after p001 and has both 的 and the comma. Do not duplicate the drawing in the combined archive; F052 remains open.
+- Next: Stay within the 277 review-index entries. Earth Science I 118, PDF 283 / printed 270: verify the three labels on the civilian data-processing figure; leave body and other figures unchanged.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
