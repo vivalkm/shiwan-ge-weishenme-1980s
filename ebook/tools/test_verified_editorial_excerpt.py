@@ -37,10 +37,11 @@ class ScienceExcerptTests(unittest.TestCase):
             INSERT INTO scan_identity VALUES ('物理_2',82,'物理_2:046'),('物理_2',83,'物理_2:046');
         """)
 
-    def test_exact_excerpt_reads_only_its_scan_crops(self):
+    def test_exact_excerpt_reads_only_its_scan_crops_and_illustration(self):
         self.assertEqual(validate_science_excerpt(self.evidence, self.db, self.entry), '物理_2:046')
-        self.assertEqual(len(self.read), 5)
-        self.assertTrue(all('/review/evidence/' in p for p in self.read))
+        self.assertEqual(len(self.read), 7)
+        self.assertEqual(sum('/review/evidence/' in p for p in self.read), 6)
+        self.assertTrue(self.read[-1].endswith('046-basin-refraction.png'))
 
     def test_unreviewed_block_change_is_rejected(self):
         changed = copy.deepcopy(self.entry)
