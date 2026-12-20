@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B062",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:095"
+  ],
+  "pdf_pages": [
+    233
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:095": "486578a167067b00bd8ec2b1e30c1085b3794a515d299af3abca590b970f5931"
+  },
+  "created_at": "2026-12-20T22:18:34.245Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:095"
+  ],
+  "findings": [
+    "F021"
+  ],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/findings/F021.json",
+    "review/records/article-C8-B062-plants_1-095-partial.json",
+    "review/batches/C8-B062.json",
+    "assets/restored/plants_1/095-complete-ginseng-root.png"
+  ],
+  "reviewed_pdf_pages": [
+    233
+  ],
+  "record_ids": [
+    "article-C8-B062-植物_1-095-partial"
+  ],
+  "observations": [
+    "Compare only the botanical root drawing on PDF 233 / printed 218, grayscale 3x Rect(52,532,281,904). No printed caption, and no text or article status changed."
+  ],
+  "next_action": "Physics I 059, PDF 116 / printed 102: verify the existing roof-rib schematic against the newly confirmed original position and repair only any verified cropping."
+}
