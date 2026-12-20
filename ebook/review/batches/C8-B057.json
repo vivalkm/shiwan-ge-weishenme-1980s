@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B057",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:037"
+  ],
+  "pdf_pages": [
+    93
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:037": "2df25de41a23218f6871a8a498da4076c566c8e3ba8b42f4ecbbf5e709ba5878"
+  },
+  "created_at": "2026-12-20T22:15:33.483Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:037"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B057-chemistry_2-037-partial.json",
+    "review/batches/C8-B057.json",
+    "assets/restored/chemistry_2/037-cotton-floating.png"
+  ],
+  "reviewed_pdf_pages": [
+    93
+  ],
+  "record_ids": [
+    "article-C8-B057-化学_2-037-partial"
+  ],
+  "observations": [
+    "Compared complete cotton drawing on PDF 93 / printed 80, grayscale 1.8x Rect(68,135,349,343). Only art and original labels changed."
+  ],
+  "next_action": "Plants I 093, PDF 228 / printed 213: restore complete mugwort artwork and the original 艾 label only."
+}
