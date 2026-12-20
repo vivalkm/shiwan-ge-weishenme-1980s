@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B053",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:012"
+  ],
+  "pdf_pages": [
+    38
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:012": "5b3f9b678806243ed5a0ac686ac8ad2670a72b68efb4dc1e9c7d8eef29c203ff"
+  },
+  "created_at": "2026-12-20T22:06:15.023Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:012"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This partial check does not alter admission or independent holds."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B053-chemistry_2-012-partial.json",
+    "review/batches/C8-B053.json",
+    "assets/restored/chemistry_2/012-polyethylene-film-uses.png"
+  ],
+  "reviewed_pdf_pages": [
+    38
+  ],
+  "record_ids": [
+    "article-C8-B053-化学_2-012-partial"
+  ],
+  "observations": [
+    "Compared the uncaptained polyethylene-film illustration on PDF 38 / printed 25 to the clipped legacy asset. Grayscale 1.6x Rect(115,685,655,888), SHA-256 539fc6ca98676d2dff238a045c08fa1b5b509d3ffcb7a6948698a8e72f889df2. No other figure or text changed."
+  ],
+  "next_action": "Physics I 012, PDF 37 / printed 23: compare the p023_0.jpg illustration to its original and check for crop or label omissions without reworking the body."
+}
