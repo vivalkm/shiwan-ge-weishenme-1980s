@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B068",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:007"
+  ],
+  "pdf_pages": [
+    32,
+    33,
+    34
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:007": "0732c0178624a0d8ae57a23d1211005c5adc4edebfa7b4aa37ac269f77c34254"
+  },
+  "created_at": "2026-12-20T22:44:45.577Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:007"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The PDF 33 historical account contains reproducible hazardous handling and animal-harm details. The original archive is unchanged and remains excluded; the whole-article review is not sealed."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/007.json",
+    "review/records/article-C8-B068-chemistry_1-007-partial.json",
+    "review/batches/C8-B068.json",
+    "assets/restored/chemistry_1/007-air-composition.png",
+    "review/evidence/pilot/c8-b068-air-composition-text.png"
+  ],
+  "reviewed_pdf_pages": [
+    32,
+    34
+  ],
+  "record_ids": [
+    "article-C8-B068-化学_1-007-partial"
+  ],
+  "observations": [
+    "Compared the confirmed original heading on PDF 32 / printed 18 and the complete air-composition figure, p006–p007, byline and following heading on PDF 34 / printed 20. Figure: grayscale 2x Rect(135,142,534,333). Text: grayscale 1.5x Rect(78,335,633,666). PDF 33 was assessed for editorial scope only; its experimental text and apparatus art were not changed, copied into evidence or made reader-facing."
+  ],
+  "next_action": "Leave Chemistry I 007 unadmitted and the PDF 33 archive untouched. Continue independent whole-article screening in the existing cohort."
+}

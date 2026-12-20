@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B068-化学_1-007-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:007",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "4245acb5635f1ee9b10ddb77a9c3cf54075acf0e03c216f4a49227b33aec451d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:44:45.577Z",
+  "method": "Compared the confirmed original heading on PDF 32 / printed 18 and the complete air-composition figure, p006–p007, byline and following heading on PDF 34 / printed 20. Figure: grayscale 2x Rect(135,142,534,333). Text: grayscale 1.5x Rect(78,335,633,666). PDF 33 was assessed for editorial scope only; its experimental text and apparatus art were not changed, copied into evidence or made reader-facing.",
+  "pdf_pages": [
+    32,
+    34
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "那失去五分之一气体",
+      "after": "那失去的五分之一气体",
+      "why": "The original prints 的 immediately after 失去."
+    },
+    {
+      "target": "fig-air-composition before p006",
+      "before": "Air-composition figure omitted.",
+      "after": "assets/restored/chemistry_1/007-air-composition.png",
+      "why": "Restored the distinct nonfiction air-composition figure above p006; its existing page-19 apparatus figure is untouched."
+    }
+  ],
+  "unresolved": [
+    "The PDF 33 historical account contains reproducible hazardous handling and animal-harm details. The original archive is unchanged and remains excluded; the whole-article review is not sealed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B059-007-heading.png",
+      "sha256": "07948ab3938fa7988610ab56df7f42d1ccd22cf1b29927549e4c2e12f25db024",
+      "pdf_pages": [
+        32
+      ]
+    },
+    {
+      "path": "assets/restored/chemistry_1/007-air-composition.png",
+      "sha256": "23166b08165a4a1573ae36922acb76b8552659feed36f091e618b43f2e87d8c5",
+      "pdf_pages": [
+        34
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b068-air-composition-text.png",
+      "sha256": "ecea562cba39e2391f576095d8b5f5cb80b3e1fcd57cf95daa0e77d96f2f8f5d",
+      "pdf_pages": [
+        34
+      ]
+    }
+  ]
+}

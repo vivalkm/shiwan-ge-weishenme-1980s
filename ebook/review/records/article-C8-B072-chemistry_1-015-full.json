@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B072-化学_1-015-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:015",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "47be094a49938b2da17fb25fcf33163b5e16c040a679d3afdec6e68c0a50fa86",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:44:36.293968+00:00",
+  "method": "Visually compared all twelve paragraphs, both original drawings and their labels, title, signed author, and article boundaries against the native PDF pages. Printed pages 38–40 and their prior verified mappings agree. The old queue entry was a batch exception rather than a substantiated article-specific hold.",
+  "pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-water-heavy-water-composition",
+      "before": "Legacy trailing figure with mistaken caption",
+      "after": "assets/restored/化学_1/015-water-heavy-water-composition.png",
+      "why": "Original PDF 53 / printed 39 locates the artwork beside p004. Its labels are inside the drawing; there is no standalone caption."
+    },
+    {
+      "target": "fig-water-heavy-water-boiling",
+      "before": "Legacy trailing figure with mistaken caption",
+      "after": "assets/restored/化学_1/015-water-heavy-water-boiling.png",
+      "why": "Original PDF 53 / printed 39 locates the artwork beside p006. Its labels are inside the drawing; there is no standalone caption."
+    },
+    {
+      "target": "p001",
+      "before": "O°C",
+      "after": "0°C",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p004",
+      "before": "［dao］",
+      "after": "Original 氘〔dāo〕 captured separately; reader text 氘.",
+      "why": "Native PDF 53 / printed 39 shows first tone. Preserve the original standalone gloss in review evidence, rather than duplicating the reader pinyin layer."
+    },
+    {
+      "target": "p005",
+      "before": "普通水在100°C",
+      "after": "普通的水在100°C",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p006",
+      "before": "氢气与氧气从两极",
+      "after": "氢气与氧气，从两极",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p007",
+      "before": "普通水大约",
+      "after": "普通的水大约",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p007",
+      "before": "很纯重水",
+      "after": "很纯的重水",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p008",
+      "before": "均勻",
+      "after": "均匀",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p011",
+      "before": "非常重要角色",
+      "after": "非常重要的角色",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p012",
+      "before": "“未来燃料”",
+      "after": "“未来的燃料”",
+      "why": "Direct comparison with original typeset scan."
+    },
+    {
+      "target": "p012",
+      "before": "热核反应“燃料”",
+      "after": "热核反应的“燃料”",
+      "why": "Direct comparison with original typeset scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Printed 38: centered title after previous article; p001–p003 and start of p004."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed 39: end of p004, p005–p006, start of p007 and both uncaptioned original figures. In p004 the standalone gloss for 氘 is dāo."
+    },
+    {
+      "pdf_page": 54,
+      "view": "full_page",
+      "note": "Printed 40: end of p007 through p012 and signature 叶永烈; no additional article material on this page."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b072-heavy-water-original-gloss.png",
+      "sha256": "da5539285986604216bf018239af6da267690792feeb0d80403c67326807446b",
+      "pdf_pages": [
+        53
+      ]
+    }
+  ]
+}

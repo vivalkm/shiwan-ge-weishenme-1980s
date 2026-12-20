@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B072",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:015"
+  ],
+  "pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:015": "b1850b11a6dc78d9b5ecd28fa0999d4533842e7f3ede910558c0377c81aeddab"
+  },
+  "created_at": "2026-12-20T22:44:36.293968+00:00",
+  "completed": [
+    "化学_1:015"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/015.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B072-chemistry_1-015-full.json",
+    "review/batches/C8-B072.json",
+    "assets/restored/chemistry_1/015-water-heavy-water-composition.png",
+    "assets/restored/chemistry_1/015-water-heavy-water-boiling.png",
+    "review/evidence/pilot/c8-b072-heavy-water-original-gloss.png"
+  ],
+  "reviewed_pdf_pages": [
+    52,
+    53,
+    54
+  ],
+  "record_ids": [
+    "article-C8-B072-化学_1-015-full"
+  ],
+  "observations": [
+    "Independently cleared the old batch exception after a complete page comparison; recorded exact printed gloss, corrected OCR and put both uncaptioned drawings back within the article."
+  ],
+  "next_action": "Verify one standard reader route for this stable article ID and no trailing duplicates; then continue the queue."
+}
