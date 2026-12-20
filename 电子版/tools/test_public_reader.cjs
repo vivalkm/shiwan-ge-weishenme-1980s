@@ -41,6 +41,11 @@ async function fixture(py, { publicNotes, volumeId = 'synthetic', dataMeta = { i
           this.globalHits = Array.from(this.innerHTML.matchAll(/class="global-item"/g), () => ({}));
           return this.globalHits;
         }
+        if (selector === '.link-row') {
+          this.relatedLinks = Array.from(this.innerHTML.matchAll(/class="link-row" data-i="(\d+)"/g), match =>
+            ({dataset: {i: match[1]}}));
+          return this.relatedLinks;
+        }
         if (selector !== '[data-reader-volume]') return [];
         this.volumeLinks = Array.from(this.innerHTML.matchAll(/data-reader-volume="([^"]+)"/g), match =>
           ({dataset: {readerVolume: match[1]}}));
@@ -317,11 +322,17 @@ async function checkHidden(options) {
   return f;
 }
 
-test('an exact authored note stays visible with plain original text and independent legacy toggle', async () => {
-  const f = await fixture(undefined, { publicNotes: [noteRow()] });
+test('one approved modern note stays visible after the body while only related reading can be toggled', async () => {
+  const f = await fixture(undefined, {
+    publicNotes: [noteRow()],
+    articleOverrides: {summary: '重复导读不再渲染', core: ['原来的通用概念'],
+      links: [{v: 'synthetic', p: 1, t: '有效的相关篇目', c: '原书参见', built: true}]},
+  });
   const section = f.get('public-modern-note'), shown = section.innerHTML;
+  const related = f.get('notes'), toggle = f.get('btn-notes');
   assert.equal(section.hidden, false);
-  assert.match(shown, /现代补注 · 非原书内容/);
+  assert.equal((shown.match(/现代补注 · 非原书内容/g) || []).length, 1);
+  assert.match(shown, /<h2 id="modern-notes-heading">现代补注 · 非原书内容<\/h2>/);
   assert.match(shown, /补注 &lt;新&gt;/);
   assert.match(shown, /解释 &amp; 例子/);
   assert.match(shown, /2026-12-19/);
@@ -329,18 +340,28 @@ test('an exact authored note stays visible with plain original text and independ
   assert.match(shown, /rel="noopener noreferrer">来源 &lt;一&gt;<\/a>/);
   const original = f.get('content').innerHTML;
   assert.match(original, /<p>字 &lt; 值<\/p>/);
-  assert.doesNotMatch(original, /现代补注/);
-  assert.match(f.get('notes').innerHTML, /知识导读|当代科学进展/);
-  f.get('btn-notes').onclick();
-  assert.equal(f.get('notes').innerHTML, '');
+  assert.doesNotMatch(original, /现代补注|重复导读/);
+  assert.match(related.innerHTML, /延伸阅读 · 相关篇目/);
+  assert.doesNotMatch(related.innerHTML, /知识导读|核心概念|当代科学进展/);
+  assert.equal(toggle['aria-pressed'], 'true');
+  toggle.onclick();
+  assert.equal(related.hidden, true);
+  assert.equal(related.innerHTML, '');
+  assert.equal(toggle['aria-pressed'], 'false');
   assert.equal(section.hidden, false);
   assert.equal(section.innerHTML, shown);
   assert.equal(f.get('content').innerHTML, original);
-  f.get('btn-notes').onclick();
-  assert.match(f.get('notes').innerHTML, /知识导读/);
+  f.get('btn-kids').onclick();
+  assert.equal(related.hidden, true, 'kids mode does not enable related reading');
+  assert.equal(f.get('btn-pinyin')['aria-pressed'], 'true');
+  toggle.onclick();
+  assert.equal(related.hidden, false);
+  assert.equal(toggle['aria-pressed'], 'true');
   assert.equal(section.innerHTML, shown);
   f.get('btn-print').onclick();
-  assert.doesNotMatch(f.get('print-area').innerHTML, /现代补注|补注 &lt;新&gt;/);
+  const printed = f.get('print-area').innerHTML;
+  assert.match(printed, /延伸阅读 · 相关篇目/);
+  assert.doesNotMatch(printed, /现代补注|补注 &lt;新&gt;|知识导读|核心概念|当代科学进展|重复导读/);
 });
 
 test('authored notes fail closed on wrong metadata, wrong exact keys or duplicate rows', async () => {
@@ -354,7 +375,7 @@ test('authored notes fail closed on wrong metadata, wrong exact keys or duplicat
   await checkHidden({ publicNotes: [row, noteRow({ title: '重复记录' })] });
 });
 
-test('missing, malformed or unsourced authored notes do not change the legacy reader', async () => {
+test('no approved note or valid link means no empty headings and no generic fallback', async () => {
   await checkHidden({});
   await checkHidden({ publicNotes: {} });
   await checkHidden({ publicNotes: [null] });
@@ -362,11 +383,16 @@ test('missing, malformed or unsourced authored notes do not change the legacy re
   await checkHidden({ publicNotes: [noteRow({ sources: [] })] });
   const f = await checkHidden({
     publicNotes: [noteRow()],
-    legacyNotes: [{ title: '已有补注', text: '此前的说明' }]
+    legacyNotes: [{ title: '已有补注', text: '此前的说明' }],
+    articleOverrides: {progress: ['generic-unapproved-note'],
+      summary: '旧的概述', links: [{v: 'unknown', p: 1, t: '不会添加', built: true}]},
   });
-  assert.match(f.get('notes').innerHTML, /已有补注/);
-  f.get('btn-notes').onclick();
-  assert.equal(f.get('public-modern-note').hidden, true);
+  assert.equal(f.get('notes').hidden, true);
+  assert.equal(f.get('notes').innerHTML, '');
+  assert.equal(f.get('btn-notes').disabled, true);
+  assert.equal(f.article.notes[0].title, '已有补注', 'legacy source remains untouched');
+  f.get('btn-print').onclick();
+  assert.doesNotMatch(f.get('print-area').innerHTML, /已有补注|此前的说明|旧的概述|当代科学进展|延伸阅读/);
 });
 
 test('unsafe sources never become anchors and a valid HTTPS source is retained', async () => {
@@ -883,4 +909,35 @@ test('failed navigation leaves the displayed route usable and the same script ca
   assert.equal(f.volumeLoads.filter(path => path === 'data/vols/retry.js').length, 2);
   await f.completeVolume('retry');
   assert.equal(f.get('article-title').textContent, 'retry article 2');
+});
+
+test('related reading uses native links, handles exact printed labels and can open a cold volume', async () => {
+  const f = await fixture(undefined, {
+    volumes: [navigationVolume('related', 2), {id: 'scan-only', name: '仅原书扫描', pdf: 'scan.pdf'}],
+    deferredVolumes: ['related'],
+    articleOverrides: {links: [
+      {v: 'unknown', p: 33, t: '无效册', built: true},
+      {v: 'related', p: 20, t: '相关题 <甲>', c: '原书参见', built: true},
+      {v: 'scan-only', p: 3, t: '仍可查看原书扫描', c: '相关主题', built: false},
+    ]},
+  });
+  const section = f.get('notes');
+  assert.equal(section.hidden, false);
+  assert.equal((section.innerHTML.match(/延伸阅读 · 相关篇目/g) || []).length, 1);
+  assert.match(section.innerHTML, /href="#v=related&amp;[^"]*&amp;p=20">.*相关题 &lt;甲&gt;/);
+  assert.match(section.innerHTML, /第 20 页 · 原书参见/);
+  assert.doesNotMatch(section.innerHTML, /关联「原书参见」|无效册/);
+  assert.match(section.innerHTML, /href="\.\.\/scan\.pdf#page=3" target="_blank" rel="noopener noreferrer"/);
+  const [articleLink, scanLink] = section.relatedLinks;
+  assert.equal(typeof scanLink.onclick, 'undefined', 'scan links keep native navigation');
+  let intercepted = false;
+  articleLink.onclick({ctrlKey: true, preventDefault() { intercepted = true; }});
+  assert.equal(intercepted, false, 'modifier clicks follow the native link');
+  articleLink.onclick({button: 0, preventDefault() { intercepted = true; }});
+  assert.equal(intercepted, true);
+  assert.equal(f.get('article-title').textContent, '甲样本');
+  await f.completeVolume('related');
+  assert.equal(f.get('article-title').textContent, 'related article 2');
+  assert.match(f.hash(), /^#v=related&n=2&/);
+  assert.equal(section.hidden, true, 'next article without links has no empty heading');
 });

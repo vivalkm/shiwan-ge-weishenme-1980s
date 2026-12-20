@@ -1,14 +1,12 @@
-/* 十万个为什么 · 电子版阅读器：目录 / 拼音 / 注记分层 / 跨学科关联 / 当代科学进展 */
+/* 十万个为什么 · 电子版阅读器：目录 / 检索 / 拼音 / 延伸阅读 / 现代补注 */
 (function () {
   'use strict';
-  var M = window.SWHY_MANIFEST, C = window.SWHY_CONCEPTS, CAT = window.SWHY_CATALOG;
+  var M = window.SWHY_MANIFEST, CAT = window.SWHY_CATALOG;
   var $ = function (id) { return document.getElementById(id); };
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
   var pendingNavigation = null, hasRoute = false;
-  var conceptMap = {};
-  C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
   var volCache = Object.create(null), volRequests = Object.create(null);
-  var searchData = null, loadingSearch = null, progressOpen = false;
+  var searchData = null, loadingSearch = null;
   var searchQuery = '', searchRevision = 0;
 
   function esc(s) {
@@ -92,7 +90,7 @@
   }
   function readerHash(overrides) {
     var route = Object.assign({}, state, overrides), q = [];
-    for (var k in route) if (k !== 'toc') q.push(k + '=' + encodeURIComponent(route[k]));
+    for (var k in route) if (k !== 'toc' && route[k] != null) q.push(k + '=' + encodeURIComponent(route[k]));
     return '#' + q.join('&');
   }
   function writeHash() {
@@ -182,76 +180,41 @@
     }
     return 1;
   }
-  function ownNotesHtml(a) {
-    return (a.notes || []).map(function (x) {
-      var host = (x.sources || []).map(function (u) {
-        var m = /^https?:\/\/([^/]+)/.exec(u); return m ? m[1] : u;
-      }).join('、');
-      return '<div class="progress-item own"><div><span class="yr">' + esc(x.year || '今天') + '</span>' +
-        '<span class="pt">' + (x.kind === 'correction' ? '今天的认识（更正）：' : '') + esc(x.title) + '</span></div>' +
-        (x.kind === 'correction' && x.quote ? '<div class="src">原文：「' + esc(x.quote) + '」</div>' : '') +
-        '<div class="ptext">' + esc(x.text) + '</div>' +
-        (state.kids ? '' : '<div class="src">来源：' + esc(host) + '</div>') + '</div>';
-    }).join('');
-  }
-  function progressHtml(a, v) {
-    var items = (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean);
-    var sub = C.subjects[(CAT[v] || {}).subject];
-    var own = (a.notes || []).length;
-    var total = own + items.length + ((sub && !state.kids) ? 1 : 0);
-    var html = '<div class="progress-card"><div class="note-head"><span>当代科学进展 · 按主题补注</span>' +
-      '<button class="prog-toggle" id="prog-toggle">' + (progressOpen ? '收起' : '展开 ' + total + ' 条补注') + '</button></div>';
-    if (!progressOpen) {
-      var c = items[0], n = own ? a.notes[0] : (c && c.note);
-      html += '<div class="progress-intro">本书成书于 1980 年代，此处按本篇主题补入此后确立的科学进展。</div>' +
-        (n ? '<div class="progress-item compact"><span class="yr">' + esc(n.year || '今天') + '</span>' +
-          '<span class="pt">' + esc(n.title) + '</span><span class="ptext"> ' +
-          esc((state.kids ? n.text.split('。')[0] + '。' : n.text).slice(0, 64)) + '…</span></div>' : '');
-      return html + '</div>';
-    }
-    html += '<div class="progress-intro">本书成书于 1980 年代，以下按本篇主题补入此后确立的科学与医学进展。</div>';
-    html += ownNotesHtml(a);
-    items.forEach(function (c) {
-      var n = c.note;
-      var text = state.kids ? n.text.split('。')[0] + '。' : n.text;
-      html += '<div class="progress-item"><div><span class="yr">' + esc(n.year) + '</span>' +
-        '<span class="pt">' + esc(n.title) + '</span> <span class="src">· ' + esc(c.name) + '</span></div>' +
-        '<div class="ptext">' + esc(text) + '</div>' +
-        (state.kids ? '' : '<div class="src">来源：' + esc(n.source) + '</div>') + '</div>';
+  function relatedArticles(a) {
+    return (a && Array.isArray(a.links) ? a.links : []).filter(function (link) {
+      return link && typeof link.v === 'string' && Object.prototype.hasOwnProperty.call(CAT, link.v) &&
+        Number.isSafeInteger(link.p) && link.p > 0 && typeof link.t === 'string' && link.t.trim() &&
+        (readerLink(link) || typeof CAT[link.v].pdf === 'string');
     });
-    if (sub && !state.kids) {
-      html += '<div class="progress-item"><div><span class="yr">' + esc(sub.year) + '</span>' +
-        '<span class="pt">' + esc(sub.title) + '</span></div><div class="ptext">' + esc(sub.text) +
-        '</div><div class="src">来源：' + esc(sub.source) + '</div></div>';
-    }
-    return html + '</div>';
   }
-  function notesHtml(data, a) {
-    if (!a) return '';
-    var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">第 ' +
-      a.n + ' 篇 · ' + esc(a.title) + '</span></span><span class="badge' + (a.easy ? '' : ' warn') + '">' +
-      (a.easy ? '低频友好' : '低频提示') + '</span></div>' +
-      '<p class="guide-text">' + esc(a.summary) + '</p>' +
-      '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
-      a.core.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span></div>';
-    if (a.links && a.links.length) {
-      html += '<div class="readmore"><div class="lab">延伸阅读 · 不同学科的相关篇目</div>';
-      a.links.forEach(function (l, i) {
-        html += '<div class="link-row" data-i="' + i + '"><span class="lt">' + esc(l.t) +
-          '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
-          ' 页 · 关联「' + esc(l.c) + '」</span></div>';
-      });
-      html += '</div>';
-    }
-    html += '</div>';
-    if (state.kids) {
-      html += '<div class="kids-card"><b>一句话说清：</b>' + esc(a.summary) +
-        (a.rare && a.rare.length ? '<br><b>难字提示：</b>' + a.rare.slice(0, 6).map(function (c) {
-          return '<span class="rare">' + esc(c) + '</span>';
-        }).join('') + '（打开拼音就能读出它们）' : '') + '</div>';
-    }
-    if (state.notes) html += progressHtml(a, state.v);
-    return html;
+  function readerLink(link) {
+    return link.built === true && M.builtIds.indexOf(link.v) >= 0;
+  }
+  function relatedLabel(link) {
+    if (link.c === '原书参见') return ' · 原书参见';
+    return typeof link.c === 'string' && link.c.trim() ? ' · 关联「' + esc(link.c) + '」' : '';
+  }
+  function relatedReadingHtml(links) {
+    return links.length ? '<h2 id="related-reading-heading">延伸阅读 · 相关篇目</h2>' +
+      links.map(function (link, i) {
+        var internal = readerLink(link);
+        var href = internal ? readerHash({v: link.v, n: null, p: link.p}) : pdfUrl(link.v, link.p);
+        return '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
+          (internal ? '' : ' target="_blank" rel="noopener noreferrer"') + '><span class="lt">' + esc(link.t) +
+          '</span><span class="lm">另见《' + esc(volName(link.v)) + '》· 第 ' + link.p +
+          ' 页' + relatedLabel(link) + '</span></a>';
+      }).join('') : '';
+  }
+  function bindRelatedLinks(section, links) {
+    Array.prototype.forEach.call(section.querySelectorAll('.link-row'), function (el) {
+      var link = links[+el.dataset.i];
+      if (!link || !readerLink(link)) return;
+      el.onclick = function (event) {
+        if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        switchVol(link.v, link.p);
+      };
+    });
   }
   function illusOf(a) {
     var m = window.SWHY_ILLUS || {};
@@ -336,16 +299,15 @@
       try {
         var url = new URL(source.url);
         if (url.protocol !== 'https:' || !url.hostname || url.username || url.password) return '';
-        return '<a href="' + esc(url.href) + '" target="_blank" rel="noopener noreferrer">' +
+        return '<a class="modern-note-source" href="' + esc(url.href) + '" target="_blank" rel="noopener noreferrer">' +
           esc(source.title) + '</a>';
       } catch (_) { return ''; }
     }).filter(Boolean);
     if (!sources.length) return '';
-    return '<div class="progress-card"><div class="note-head"><span>现代补注 · 非原书内容</span></div>' +
-      '<div class="progress-item own"><div><span class="yr">' + esc(note.asOf) +
-      '</span><span class="pt">' + esc(note.title) + '</span></div>' +
-      '<div class="ptext">' + esc(note.text) + '</div><div class="src">来源：' +
-      sources.join(' · ') + '</div></div></div>';
+    return '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
+      '<div class="modern-note"><p class="modern-note-date">' + esc(note.asOf) + '</p>' +
+      '<h3>' + esc(note.title) + '</h3><p class="modern-note-text">' + esc(note.text) +
+      '</p><p class="modern-note-meta">来源：' + sources.join(' · ') + '</p></div>';
   }
   function setDirectory(open) {
     var button = $('btn-volumes'), list = $('volume-list');
@@ -405,7 +367,6 @@
     var i = M.builtIds.indexOf(v), nb = M.builtIds.length;
     $('btn-prev').disabled = $('btn-prev2').disabled = (state.n <= 1 && i <= 0);
     $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
-    $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(data, v, a, state.py || state.kids);
@@ -418,26 +379,25 @@
       publicNote.innerHTML = authored;
       publicNote.hidden = !authored;
     }
+    var links = relatedArticles(a), related = $('notes');
+    related.innerHTML = state.notes ? relatedReadingHtml(links) : '';
+    related.hidden = !related.innerHTML;
+    if (!related.hidden) bindRelatedLinks(related, links);
     var pages = a ? '印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') : '';
     $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· 第 ' + state.n + ' 篇 · ' + pages + '</span>' +
       (a ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
     $('bottom-label').textContent = a ? '第 ' + a.n + ' / ' + data.articles.length + ' 篇' : cat.name;
     $('side-foot').textContent = '文本由扫描件识别生成 · 可对照原页 · 版本 ' + (M.stamp || '—');
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
-    $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
-    $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
+    var pinyinButton = $('btn-pinyin'), relatedButton = $('btn-notes');
+    pinyinButton.className = 'tool' + ((state.py || state.kids) ? ' on' : '');
+    pinyinButton.setAttribute('aria-pressed', String(Boolean(state.py || state.kids)));
+    relatedButton.className = 'tool' + (related.hidden ? '' : ' primary');
+    relatedButton.setAttribute('aria-pressed', String(!related.hidden));
+    relatedButton.disabled = !links.length;
     $('btn-kids').className = 'tool' + (state.kids ? ' on' : '');
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.classList.toggle('active', +b.dataset.size === state.size);
-    });
-    var pt = $('prog-toggle');
-    if (pt) pt.onclick = function () { progressOpen = !progressOpen; render(); };
-    Array.prototype.forEach.call($('notes').querySelectorAll('.link-row'), function (el) {
-      el.onclick = function () {
-        var l = a.links[+el.dataset.i];
-        if (l.built) switchVol(l.v, l.p);
-        else openPdf(l.v, l.p);
-      };
     });
   }
   function go(n) {
@@ -470,7 +430,6 @@
       Object.assign(state, pending.settings, {v: v, n: n});
       pendingNavigation = null;
       hasRoute = true;
-      progressOpen = false;
       var hash = readerHash();
       if (method === 'push' && changed && location.hash !== hash) history.pushState(null, '', hash);
       else writeHash();
@@ -616,18 +575,12 @@
           (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
-    html += '<h2>知识导读</h2><div class="pi">' + esc(a.summary) + '</div>' +
-      '<div class="pi">核心概念：' + a.core.map(esc).join(' / ') + '</div>' +
-      (a.links && a.links.length ? '<div class="pi">延伸阅读：' + a.links.map(function (l) {
-        return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) + '（关联「' + esc(l.c) + '」）';
-      }).join('；') + '</div>' : '') +
-      '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
-        return '<div class="pi">' + esc(x.year || '') + ' ' + esc(x.title) + '：' + esc(x.text) +
-          '（来源：' + (x.sources || []).map(esc).join('；') + '）</div>';
-      }).join('') + (a.progress || []).map(function (cid) {
-        var c = conceptMap[cid]; return c ? '<div class="pi">' + esc(c.note.year) + ' ' +
-          esc(c.note.title) + '：' + esc(c.note.text) + '（来源：' + esc(c.note.source) + '）</div>' : '';
-      }).join('');
+    var links = state.notes ? relatedArticles(a) : [];
+    if (links.length) {
+      html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + links.map(function (link) {
+        return '《' + esc(volName(link.v)) + '》第 ' + link.p + ' 页 ' + esc(link.t) + relatedLabel(link);
+      }).join('；') + '</div>';
+    }
     $('print-area').innerHTML = html;
     // 等插图加载完再打印，保证「另存为 PDF」时不丢图
     var pics = [].slice.call($('print-area').querySelectorAll('img'));
@@ -655,8 +608,8 @@
     $('btn-pinyin').onclick = function () { updateSettings({py: state.py ? 0 : 1}); };
     $('btn-notes').onclick = function () { updateSettings({notes: state.notes ? 0 : 1}); };
     $('btn-kids').onclick = function () {
-      updateSettings(state.kids ? {kids: 0} : {kids: 1, notes: 1});
-      toast(state.kids ? '已切换到少儿版：自动标注拼音、放大字号、给出一句话说清' : '已退出少儿版');
+      updateSettings({kids: state.kids ? 0 : 1});
+      toast(state.kids ? '已切换到少儿版：自动标注拼音、放大字号' : '已退出少儿版');
     };
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.onclick = function () { updateSettings({size: +b.dataset.size}); };

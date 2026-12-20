@@ -60,7 +60,17 @@ button{font-family:inherit;cursor:pointer}
 .pgnum{border:1px solid #dce4e0;border-radius:4px;padding:5px 8px;font-size:12.5px;color:#5c6864;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pgnum input{border:0;width:34px;text-align:center;outline:none;font-size:12.5px;color:var(--green-d);font-weight:600;background:transparent}
 .rule{height:1px;background:var(--line);margin:16px 0 22px}
-#notes:not(:empty){margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+/* Keep editorial material separate from the original pages and figures. */
+.modern-notes,.related-reading{background:#f7fbf9;border:1px solid #e2efe9;border-inline-start:4px solid var(--green);border-radius:4px;padding:15px 18px;margin:24px 0 18px;font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+.modern-notes[hidden],.related-reading[hidden]{display:none}
+.modern-notes h2,.related-reading h2{color:var(--green-d);font-weight:600;font-size:12.5px;margin:0 0 8px}
+.modern-note h3{margin:0 0 4px;font-size:inherit;color:var(--ink)}
+.modern-note-text{color:#2d3733;font-size:14px;line-height:1.85;margin:6px 0 10px;white-space:pre-line}
+.modern-note-meta,.modern-note-date{margin:2px 0;color:#5c7069;font-size:12px}
+.modern-note-source{color:var(--green-d);text-decoration:underline;text-underline-offset:2px}
+.modern-note+.modern-note{border-top:1px solid #e4eee9;margin-top:12px;padding-top:8px}
+.related-reading .link-row{text-decoration:none;color:inherit}
+.modern-note-source:focus-visible,.related-reading .link-row:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .note-card{background:#f7fbf9;border:1px solid #e2efe9;border-left:4px solid var(--green);border-radius:4px;padding:15px 18px;margin-bottom:18px;font-size:13px;line-height:1.75}
 .note-head{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--green-d);font-weight:600;font-size:12.5px;margin-bottom:8px}
 .note-head .who{font-weight:500;color:#5c7069}
@@ -142,6 +152,18 @@ rt{font-family:"PingFang SC",var(--ui);font-size:.46em;color:#2b6f9c;letter-spac
   .page-head{padding:8px 0;margin:-8px 0 0}
   :root{--body-size:22px}
   .content.size2{--body-size:26px}
+}
+@media (max-width:600px){
+  .topbar{height:auto;flex:0 0 auto;flex-wrap:wrap;overflow-x:visible;gap:3px 6px;padding:5px 10px}
+  .topbar .sep,.topbar .vol-name{display:none}
+  .topbar .vol-select{max-width:7rem}
+  .topbar .tools{flex:1 0 100%;min-width:0;flex-wrap:wrap;gap:2px;margin-left:0}
+  .layout{position:relative}
+  .sidebar{top:0}
+  #read-progress{top:auto;bottom:0}
+  .modern-notes,.related-reading{padding:12px}
+  .related-reading .link-row{flex-wrap:wrap;gap:3px 8px}
+  .related-reading .lm{white-space:normal;text-align:start}
 }
 @media print{
   body{overflow:visible;background:#fff}
