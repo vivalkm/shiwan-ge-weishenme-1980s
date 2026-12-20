@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B160-化学_2-073-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_2:073",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "1a7f4402b809389b875209b4be09ed1c2a6899bdb161d827c243aa1e53018536",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:39:11.650Z",
+  "method": "Compared the original title and benign p001–p005 opening against PDF 159–160 / printed 146–147. Corrected one native dash and exact page assignments. Retained the water-binding illustrations untouched; the later explosive-related paragraph was checked only to establish the existing hold.",
+  "pdf_pages": [
+    159,
+    160
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001–p005",
+      "before": "No paragraph PDF page attribution.",
+      "after": "p001–p004 are on PDF 159 and p005 spans PDF 159–160.",
+      "why": "Native PDF folios checked for the benign opening."
+    },
+    {
+      "target": "p005",
+      "before": "客人—一寒流",
+      "after": "客人——寒流",
+      "why": "PDF 159 / printed 146 shows a double dash, not a dash and 一."
+    }
+  ],
+  "unresolved": [
+    "PDF 160 / printed 147 p006 includes actionable historical manufacture of an explosive material. It is unchanged and the article remains withheld; no reader excerpt or operational details added."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "Printed 146: visible native title and p001–p004, Rect(54,135,670,500) and Rect(60,475,650,934). The corrected double dash in p005 is near the foot of the page."
+    },
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Printed 147: p005 continues at the top; safe benign portion at Rect(56,98,665,492)."
+    }
+  ],
+  "images": []
+}

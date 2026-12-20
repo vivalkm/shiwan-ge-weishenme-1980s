@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B159-化学_2-069-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:069",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ae6f8a75ccda86dfa49627776da8af8f59af3bf43b14784d0b946b98547de92c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:39:41.400Z",
+  "method": "Compared native pages 151–153 / printed 138–140 against the complete article: heading, paragraphs, source artwork and integrated labels, penultimate/last paragraphs, 顾永康 credit and next heading on PDF 154. Historical medical claims and common solvent examples are separate from current reader guidance. No reproducible hazardous chemical procedure is supplied in the original.",
+  "pdf_pages": [
+    151,
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 / p002",
+      "before": "Missing 的 in 不同的香料 and split punctuation in p002.",
+      "after": "Original 的 and comma reinstated.",
+      "why": "Visible across native PDF 151–152."
+    },
+    {
+      "target": "p003 / p005",
+      "before": "Misread 麝 as 曦 and omitted final sentence's comma.",
+      "after": "Original 麝香 and concluding comma restored.",
+      "why": "Native PDF 153 shows both; retained isolated crop of 麝."
+    },
+    {
+      "target": "fig-white-rose-fragrance",
+      "before": "Older illustration available only in the contextual gallery with partial label caption.",
+      "after": "Complete source art appears inline beside its topic, with the original embedded labels and title 白玫瑰香精 retained inside the crop.",
+      "why": "Native PDF 151 matches the topic in p001; placing it after the cross-page paragraph keeps illustration before the unrelated p002 uses."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "Printed 138: preceding byline, original title, opening lines of p001, complete illustrated white rose perfume composition."
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Printed 139: p001 continuation, p002 and p003 opening."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed 140: p003 continuation and end, p004, p005, 顾永康 credit. Next independent heading is 水果糖为什么会有水果味？ on PDF 154."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b159-fragrance-musk-glyph.png",
+      "sha256": "4cab2fcd3a0dabda4591392eab64f580ec3cd149dc9b661c1d33b74506746531",
+      "pdf_pages": [
+        153
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b032-linalool-label.png",
+      "sha256": "993c6611109b663549cd3af6d3ea172004a0f11907ab0a40f93ea109622d2f23",
+      "pdf_pages": [
+        151
+      ]
+    }
+  ]
+}

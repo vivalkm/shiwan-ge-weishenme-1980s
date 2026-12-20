@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B158",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:068"
+  ],
+  "pdf_pages": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:068": "f0ae0129c73695e9cde2f355b1a89181598ccf66b40b4acec693f7fd432d523e"
+  },
+  "created_at": "2026-12-20T23:40:17.856554+00:00",
+  "completed": [
+    "化学_2:068"
+  ],
+  "sealed_articles": {
+    "化学_2:068": "article-C8-B158-化学_2-068-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/068.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B158-chemistry_2-068-full.json",
+    "review/batches/C8-B158.json",
+    "review/evidence/pilot/c8-b158-fragrance-byline.png",
+    "review/evidence/pilot/c8-b158-fragrance-zhi-gloss.png",
+    "assets/restored/chemistry_2/068-fragrance-plants.png",
+    "assets/restored/chemistry_2/068-fragrance-steam.png"
+  ],
+  "reviewed_pdf_pages": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "record_ids": [
+    "article-C8-B158-化学_2-068-full"
+  ],
+  "observations": [
+    "Restored original title, split merged body paragraphs, corrected OCR omissions and misplaced figure label, preserved native gloss evidence and all art without duplicates."
+  ],
+  "next_action": "Validate reader inclusion with all three drawings and modern CFC context separate from original."
+}

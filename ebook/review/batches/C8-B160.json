@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B160",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:073"
+  ],
+  "pdf_pages": [
+    159,
+    160
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:073": "41e7fab8abce591d5c48829a61d27e41200ecbd7c54279dc0ff142694bad8a3e"
+  },
+  "created_at": "2026-12-20T23:39:11.650Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:073"
+  ],
+  "findings": [],
+  "unresolved": [
+    "PDF 160 / printed 147 p006 includes actionable historical manufacture of an explosive material. It is unchanged and the article remains withheld; no reader excerpt or operational details added."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_2/073.json",
+    "review/records/article-C8-B160-chemistry_2-073-partial.json",
+    "review/batches/C8-B160.json"
+  ],
+  "reviewed_pdf_pages": [
+    159,
+    160
+  ],
+  "record_ids": [
+    "article-C8-B160-化学_2-073-partial"
+  ],
+  "observations": [
+    "Compared the original title and benign p001–p005 opening against PDF 159–160 / printed 146–147. Corrected one native dash and exact page assignments. Retained the water-binding illustrations untouched; the later explosive-related paragraph was checked only to establish the existing hold."
+  ],
+  "next_action": "Keep this article withheld and advance the independent article queue."
+}

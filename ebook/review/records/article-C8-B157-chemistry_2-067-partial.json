@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B157-化学_2-067-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_2:067",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "56f0f8485cabdc70dcb69bc19357f82eae7c490d8ff57ec7f64175d78ce98e1d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:40:26.415Z",
+  "method": "Compared two bounded nonprocedural cooking prose crops on PDF 147 / printed 134. Confirmed the source particles in p001 and the vegetable-description sentence of p003; p002 was consistent. No figure, source page, or release decision was changed.",
+  "pdf_pages": [
+    147
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "火候是挺要紧。",
+      "after": "火候是挺要紧的。",
+      "why": "Native scan confirms the omitted closing particle."
+    },
+    {
+      "target": "p003",
+      "before": "脂肪是很少。",
+      "after": "脂肪是很少的。",
+      "why": "Native scan confirms the omitted closing particle."
+    }
+  ],
+  "unresolved": [
+    "The separate historical irritant-weapon passage and chemistry schematic remain unchanged and unverified. OCR artifacts involving those elements are outside the scope of this batch; no reader admission is asserted."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b157-opening-particle.png",
+      "sha256": "da27f0f79c039dc17a02f7cf6c47687dbde6351a59bb30cada25ff5437a2bfe7",
+      "pdf_pages": [
+        147
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b157-vegetable-particle.png",
+      "sha256": "0678e946f62a0d9b19b33b2c40bc24e244dfdc05865f80998f130223392e134b",
+      "pdf_pages": [
+        147
+      ]
+    }
+  ]
+}

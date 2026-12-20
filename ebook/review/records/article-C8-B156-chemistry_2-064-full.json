@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B156-化学_2-064-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:064",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "495b8d1a536ee1ed95650131df570e8f406c661ff959e08cc0561eb3586a6e5f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:38:11.522Z",
+  "method": "目对扫描原页，核对篇题、署名、正文、数字、段落、注音、原图及篇界。",
+  "pdf_pages": [
+    143,
+    144
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p011",
+      "before": "漏一独立问句",
+      "after": "为什么煤油灯会冒烟，酒精灯却不冒烟呢？",
+      "why": "印刷第130页原有独立一行。"
+    },
+    {
+      "target": "p006/p007/p009",
+      "before": "几处漏「的」与逗号，注音 OCR 为 nido",
+      "after": "按原书补「的」和逗号；正文「袅袅」不保留乱码，原书注音记为 niǎo",
+      "why": "扫描逐字核对；注音与现有拼音开关统一。"
+    },
+    {
+      "target": "p008/p012",
+      "before": "原书小问句混入说明段",
+      "after": "保留说明段并将问句单列为 p012",
+      "why": "印刷第131页有新段缩进和原逗号。"
+    },
+    {
+      "target": "fig-kerosene-alcohol-lamps",
+      "before": "缺原书插图",
+      "after": "恢复两灯对照原图，保留原来印在图中的标签",
+      "why": "印刷第131页有对照图，无额外独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "印刷第130页；题头、正文与漏问句核对。p006 首个袅旁印有 niǎo。"
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "印刷第131页；正文续接、原问句分段、结尾（王缉民）明确。原图坐标 [390,133,687,445]；SHA-256 b6881e2b6bc2c73a6182c174cd2ba6bce7b104ee07a8dca9e6b2a60e5b7aaf0e。"
+    }
+  ],
+  "images": []
+}
