@@ -5,7 +5,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
   var routes = window.SWHY_ROUTES, readerSearch = window.SWHY_READER_SEARCH;
-  var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0;
+  var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0, readerBound = false;
   var searchView = {q:'', state:'idle'}, paintedSearch = null, paintedSearchVolume = '';
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
   var verifiedMode = M.sourceMode === 'verified-reader-v1';
@@ -112,7 +112,7 @@
     if (push && location.hash !== next) history.pushState(null, '', next);
     else history.replaceState(null, '', next);
   }
-  function navigate(request, starting) {
+  function navigate(request) {
     var v = request.v, serial = ++navSerial;
     bookmarkPendingNav = true; refreshBookmarkSave(); renderModernNotes();
     if (M.builtIds.indexOf(v) < 0) {
@@ -121,9 +121,9 @@
         return Promise.resolve(null);
       }
       // Direct scan-only links must retain a usable reader without opening a popup.
-      return navigate({v: state.v, prefs: request.prefs, externalRoute: request}, starting);
+      return navigate({v: state.v, prefs: request.prefs, externalRoute: request});
     }
-    var fallback = state.v === v ? state.n : 1;
+    var fallback = state.v === v && !request.first ? state.n : 1;
     return getVol(v).then(function (d) {
       if (serial !== navSerial) return null;
       var previousVolume = state.v, previousArticle = state.n;
@@ -138,7 +138,7 @@
       bookmarkPendingNav = false;
       bookmarkEligibleRoute = bookmarkExactRoute(request, resolved, d);
       writeHash(request.userGesture && (v !== previousVolume || state.n !== previousArticle));
-      if (starting) bind();
+      if (!readerBound) { bind(); readerBound = true; }
       render(); $('main').scrollTop = 0;
       return d;
     });
@@ -1128,7 +1128,7 @@
       input.value = ''; renderSidebar(volCache[state.v]); input.blur();
     };
     document.addEventListener('keydown', function (e) {
-      if (/INPUT|TEXTAREA/.test(document.activeElement.tagName) ||
+      if ($('app').hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName) ||
           (bookmarkOpen && $('bookmark-panel').contains(document.activeElement))) return;
       if (e.key === '/') { e.preventDefault(); $('search').focus(); $('search').select(); }
       else if (e.key === 'ArrowLeft') go(state.n - 1, true);
@@ -1163,9 +1163,6 @@
       var narrow = window.innerWidth < 900;
       if (narrow !== wasNarrow) { wasNarrow = narrow; setToc(!narrow); }
     });
-    window.addEventListener('hashchange', function () {
-      navigate(readHash()).catch(function (e) { toast(e.message); });
-    });
   }
   function fallbackCopy(text) {
     var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t);
@@ -1173,13 +1170,60 @@
     catch (e) { toast('链接：' + text); } document.body.removeChild(t);
   }
 
+  function renderShelf() {
+    var list = $('shelf-books');
+    if (list.firstChild) return;
+    $('shelf-count').textContent = M.builtIds.length + ' 册';
+    list.innerHTML = M.builtIds.map(function (v) {
+      var cat = CAT[v], slug = assetPath(v.replace('《十万个为什么》', ''));
+      return '<li><a class="shelf-book" href="' + esc(articleHref(v)) + '">' +
+        '<span class="shelf-book-cover"><img src="assets/covers/' + esc(slug) + '.jpg" alt="" loading="lazy"></span>' +
+        '<span class="shelf-book-name">' + esc(volName(v)) + '</span>' +
+        '<span class="shelf-book-count">' + cat.entries.length + ' 篇</span></a></li>';
+    }).join('');
+  }
+
+  function updateRoute(focus) {
+    var shelf = $('bookshelf'), app = $('app');
+    var hash = location.hash, showShelf = !hash;
+    var changedView = shelf.hidden === showShelf;
+    if (showShelf) {
+      ++navSerial;
+      renderShelf();
+      app.hidden = true;
+      shelf.hidden = false;
+      if (focus && changedView) $('shelf-title').focus({preventScroll:true});
+      return;
+    }
+    shelf.hidden = true;
+    app.hidden = false;
+    var request = readHash();
+    request.first = /^#v=[^&]+$/.test(hash);
+    navigate(request).then(function (d) {
+      if (!d) return;
+      if (focus && changedView) $('article-title').focus({preventScroll:true});
+      checkUpdate();
+    }).catch(function (e) {
+      if (!app.hidden) $('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
+    });
+  }
+
   function startReader() {
     if (window.innerWidth < 900) state.toc = 0;
-    navigate(readHash(), true).then(function (d) {
-      if (d) checkUpdate();
-    }).catch(function (e) {
-      document.getElementById('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
-    });
+    $('shelf-browse').onclick = function () {
+      var heading = $('shelf-heading');
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+      });
+    };
+    $('return-to-shelf').onclick = function (event) {
+      if (!followClick(event)) return;
+      history.pushState(null, '', location.href.split('#')[0]);
+      updateRoute(true);
+    };
+    window.addEventListener('hashchange', function () { updateRoute(true); });
+    updateRoute(false);
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', startReader, {once: true});

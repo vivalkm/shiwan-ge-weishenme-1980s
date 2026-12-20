@@ -23,12 +23,38 @@
 </script>
 </head>
 <body>
-<div id="app">
+<main id="bookshelf" class="bookshelf" hidden>
+  <header class="shelf-header shelf-width">
+    <span class="shelf-mark" aria-hidden="true">问</span>
+    <span>十万个为什么</span>
+    <span class="shelf-edition">1980 年代版</span>
+  </header>
+  <section class="shelf-hero shelf-width" aria-labelledby="shelf-title">
+    <div class="shelf-intro">
+      <h1 id="shelf-title" tabindex="-1">十万个<span>为什么</span></h1>
+      <p>从身边的动物和植物，到遥远的星空。选一本书，翻开一个问题。</p>
+      <button type="button" id="shelf-browse">浏览书架 <span aria-hidden="true">↓</span></button>
+    </div>
+    <div class="shelf-feature" aria-hidden="true">
+      <img src="assets/covers/plants_1.jpg" alt="" loading="lazy">
+      <img src="assets/covers/animals_1.jpg" alt="" loading="lazy">
+      <img src="assets/covers/astronomy_1.jpg" alt="" loading="lazy">
+    </div>
+  </section>
+  <section class="shelf-library shelf-width" aria-labelledby="shelf-heading">
+    <header class="shelf-heading">
+      <h2 id="shelf-heading" tabindex="-1">全部书册</h2>
+      <span id="shelf-count"></span>
+    </header>
+    <ul id="shelf-books" class="shelf-books"></ul>
+  </section>
+</main>
+<div id="app" hidden>
   <header class="topbar">
-    <div class="brand">
+    <a id="return-to-shelf" class="brand" href="index.html" aria-label="返回十万个为什么书架" title="返回书架">
       <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5C9.4 3.9 6.2 3.4 3 3.8v14.6c3.2-.4 6.4.1 9 1.7 2.6-1.6 5.8-2.1 9-1.7V3.8c-3.2-.4-6.4.1-9 1.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 5.5v14.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       <span>十万个为什么</span>
-    </div>
+    </a>
     <span class="sep"></span>
     <select class="vol-select" id="vol-select" title="切换册"></select>
     <span class="vol-name" id="vol-name">动物（上）</span>
@@ -91,7 +117,7 @@
           </div>
         </div>
         <div class="rule"></div>
-        <h1 id="article-title" class="article-title"></h1>
+        <h1 id="article-title" class="article-title" tabindex="-1"></h1>
         <article id="content" class="content"></article>
         <section id="illus" class="illus"></section>
         <section id="modern-notes" class="modern-notes" aria-labelledby="modern-notes-heading" hidden></section>
@@ -111,5 +137,6 @@
   <div id="print-area"></div>
   <div id="toast"></div>
 </div>
+<noscript><p class="shelf-noscript">请启用 JavaScript，以浏览书架和打开阅读器。</p></noscript>
 </body>
 </html>

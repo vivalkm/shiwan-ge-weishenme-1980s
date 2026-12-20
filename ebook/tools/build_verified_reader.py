@@ -19,12 +19,18 @@ KNOWLEDGE_HELPER='assets/reader-knowledge.js'
 BOOKMARKS_HELPER='assets/reader-bookmarks.js'
 MODERN_NOTES_HELPER='assets/reader-modern-notes.js'
 PINYIN_HELPER='assets/reader-pinyin.js'
+SHELF_COVERS=tuple(f'assets/covers/{name}.jpg' for name in (
+    'animals_1','animals_2','astronomy_1','chemistry_1','chemistry_2','earth-science_1',
+    'mathematics_1','medicine_1','medicine_2','meteorology_1','physics_1','physics_2','plants_1','plants_2',
+))
 SEARCH_FIELDS_VERSION=1
 
 
 def shell_names(index):
     # Older selected revisions remain buildable without the optional search UI.
-    return SHELL_FILES+tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER,MODERN_NOTES_HELPER,PINYIN_HELPER) if name.encode('ascii') in index)
+    helpers=tuple(name for name in (SEARCH_HELPER,KNOWLEDGE_HELPER,BOOKMARKS_HELPER,MODERN_NOTES_HELPER,PINYIN_HELPER) if name.encode('ascii') in index)
+    covers=SHELF_COVERS if b'id="bookshelf"' in index else ()
+    return SHELL_FILES+helpers+covers
 
 
 def resolve_repo(repo):

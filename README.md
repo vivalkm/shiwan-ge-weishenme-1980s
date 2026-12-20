@@ -2,7 +2,7 @@
 
 将 14 册扫描本整理为按篇阅读、检索的电子版。校对以原始 PDF 为准，核对正文、图表、公式、图注和原书注音。原书文字、原书勘误与有来源的现代补注分别保存。阅读器提供全文拼音开关和相关篇目链接。
 
-从仓库根目录打开 `index.html`。本地网页和离线副本使用同一次生成流程提供正文、拼音、现代补注和安全提示。待复核条目见 `ebook/.work/verified-reader-current/review-index.html`。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
+从仓库根目录打开 `index.html`，在书架上按原书封面选择书册。阅读时点击左上角书名可返回书架。本地网页和离线副本使用同一次生成流程提供正文、拼音、现代补注和安全提示。待复核条目见 `ebook/.work/verified-reader-current/review-index.html`。校对进度和下一步见 [状态追踪](docs/ocr-verification-status.md)。
 
 接手校对或维护时，按 [代理交接手册](docs/agent-handover.md) 操作。
 
