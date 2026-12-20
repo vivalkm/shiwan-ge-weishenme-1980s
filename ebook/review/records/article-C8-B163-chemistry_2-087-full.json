@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B163-化学_2-087-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:087",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "9d9717f2703f870b4a5d376babc865915fec64b913d9ff9d79dd48c103b8b1b1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:43:18.384Z",
+  "method": "Compared the full article on native PDF 183–185 / printed 170–172 including heading, all paragraph continuations, both original drawings with their integral labels, 王缉民 credit, and following heading. This historical classroom chemistry demonstration and a historical digestive claim are retained as original, not current instructions; reader warnings belong in separate modern notes.",
+  "pdf_pages": [
+    183,
+    184,
+    185
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "就有一个氧刚好",
+      "after": "就有一个氧，刚好",
+      "why": "Native PDF 184 clearly separates the two clauses."
+    },
+    {
+      "target": "fig-sugar-dehydration and fig-roasting-cook",
+      "before": "First image missing; second was only a center crop without full caption/labels in contextual gallery.",
+      "after": "Both original native images complete in their corresponding article positions; no duplicated contextual crop.",
+      "why": "PDF 184 has the first illustration beside p006 and the cooking illustration beside p009–p011."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed 170: heading, p001–p005, p006 beginning."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Printed 171: p006 continuation, p007–p010 and p011 start; two complete original illustrations."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Printed 172: p011 continuation, p012–p013, byline and next heading 茶壶里为什么会生茶锈？."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b163-carbohydrate-punctuation.png",
+      "sha256": "c2d6959fc3f4e02a43d557d55159d7027ef069dfc79758a1a8e24338d43c5401",
+      "pdf_pages": [
+        184
+      ]
+    }
+  ]
+}

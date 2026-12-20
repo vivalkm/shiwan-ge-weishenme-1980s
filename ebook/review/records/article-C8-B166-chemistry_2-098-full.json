@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B166-化学_2-098-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:098",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "f0f1a8240cf46aa92a4b7c5e55ebef006c41ac332b9a32b11689d8145443c914",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:43:23.892Z",
+  "method": "原 PDF 各段逐一目对，核对编排、题头、署名、字词、数字和插图；保留原书实际使用的历史化学名称。",
+  "pdf_pages": [
+    204,
+    205
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "微量植物生长刺激剂一乙烯",
+      "after": "微量的植物生长刺激剂——乙烯",
+      "why": "原书有「的」和完整破折号。"
+    },
+    {
+      "target": "p008/p010",
+      "before": "漏两处「的」",
+      "after": "新的化学催熟剂；炼油厂的废气里",
+      "why": "PDF205 原书如此。"
+    },
+    {
+      "target": "fig-ethylene-ripens-fruit",
+      "before": "缺原图",
+      "after": "恢复催熟示意漫画，原图下标「乙烯」保留在图内",
+      "why": "PDF205 原书末页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "印刷页191，原书题目在页首，正文在本页及下一页相接。"
+    },
+    {
+      "pdf_page": 205,
+      "view": "full_page",
+      "note": "印刷页192，核对末段、署名（叶永烈）和图下原标注。乙烯利旧称逐字保留。原图框 [45,710,271,876]，SHA-256 e85119f54ca2e13101c1445cf2427ae9ff2261706101d8e326b3a95130715c9e。"
+    }
+  ],
+  "images": []
+}

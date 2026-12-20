@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B164-化学_2-089-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:089",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "64c0ebb315f635374ea2a702f9f6a1b95533823ba6b79675dd7413f0978de13c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:42:25.154765+00:00",
+  "method": "Visually compared the complete printed article and both original figures on PDF 187–189 / printed 174–176, including numerical examples, standards of printed units, author and next heading. Record distinguishes scan fidelity from the current validity of historical claims.",
+  "pdf_pages": [
+    187,
+    188,
+    189
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-urea-fertilizer",
+      "before": "omitted artwork",
+      "after": "assets/restored/化学_2/089-urea-fertilizer.png",
+      "why": "Restored the complete original drawing without invented captions or changed printed labels."
+    },
+    {
+      "target": "fig-urea-cloud",
+      "before": "omitted artwork",
+      "after": "assets/restored/化学_2/089-urea-cloud.png",
+      "why": "Restored the complete original drawing without invented captions or changed printed labels."
+    },
+    {
+      "target": "p001",
+      "before": "白色结晶物质",
+      "after": "白色的结晶物质",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p003",
+      "before": "17~33%",
+      "after": "17～33%",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p003",
+      "before": "2.25公斤硫酸铵或",
+      "after": "2.25公斤硫酸铵，或",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p003",
+      "before": "尿素另一个优点",
+      "after": "尿素的另一个优点",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p003",
+      "before": "日积月累使土壤",
+      "after": "日积月累，使土壤",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p004",
+      "before": "加喂适量尿素后就会",
+      "after": "加喂适量尿素后，就会",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p004",
+      "before": "腰肥体壮",
+      "after": "膘肥体壮",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p005",
+      "before": "费用较大。特别",
+      "after": "费用较大，特别",
+      "why": "Exact original-scan correction."
+    },
+    {
+      "target": "p007",
+      "before": "醛类制成。",
+      "after": "醛类制成的。",
+      "why": "Exact original-scan correction."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 187,
+      "view": "full_page",
+      "note": "Printed 174: exact title, p001–p002, start of p003 and native fertilizer drawing. Native artwork writes 7.2斤 while original prose writes 7.2公斤; both are preserved as printed, not reconciled."
+    },
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Printed 175: continued p003, p004 and start of p005, original weather/cloud drawing."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Printed 176: p005 continuation, exact historical p006, p007 and author 刘有常, independent next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b164-urea-byline.png",
+      "sha256": "91d88bd1df57dd8076adf2096f32262989dd8005f84baf617b660489c10a875c",
+      "pdf_pages": [
+        189
+      ]
+    }
+  ]
+}

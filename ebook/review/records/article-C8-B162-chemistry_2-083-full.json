@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B162-化学_2-083-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:083",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "61b188e06305f12c0e54fac665e9cb5e067bf2986d99687bfd392ef9725d0ade",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:41:46.747Z",
+  "method": "Compared the complete original on PDF 176–177 / printed 163–164, including native title, five paragraphs, original broad industrial illustration and embedded labels, 叶永烈 author and the separate following title. Historical dietary assertions remain original wording, not current health advice.",
+  "pdf_pages": [
+    176,
+    177
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "你喝汽水；从化学角度",
+      "after": "你喝的汽水；从化学的角度",
+      "why": "Two dropped particles confirmed PDF 176."
+    },
+    {
+      "target": "p001b / p001c; p002 / p002b",
+      "before": "Two digitized blocks conflated pairs of originally separate paragraphs.",
+      "after": "Separated the native paragraph beginning 说来也怪 and the paragraph beginning 在医学上; maintained original text and pages.",
+      "why": "Both native paragraph indents are visible on PDF 176–177."
+    },
+    {
+      "target": "fig-saccharin-process",
+      "before": "Legacy gallery carried a partial bottom strip only.",
+      "after": "Restored the complete single L-shaped industrial drawing from the native page with the adjacent prose clipped out.",
+      "why": "PDF 176 shows continuous arrows and labels from the upper line through the complete lower drawing."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "Printed 163: native heading and p001 through beginning of p001c. Drawing is 2.1× grayscale Rect(94,213,620,890); adjacent prose clipped from x≥266 and y<716, preserving both joined artwork arms and labels."
+    },
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Printed 164: continuation of p001c, separate p002/p002b, native 叶永烈 byline and independent heading 《麦芽糖也是用甘蔗做的吗？》, visible at Rect(54,105,670,796)."
+    }
+  ],
+  "images": []
+}

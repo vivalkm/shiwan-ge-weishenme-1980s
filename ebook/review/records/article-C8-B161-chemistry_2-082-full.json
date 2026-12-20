@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B161-化学_2-082-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:082",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "27da31a05a54e34aefaea83b92178736c05bfb53d8fa7ddbb2302876e82f674f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:41:04.838Z",
+  "method": "按原书三页核对题头、署名、篇界、原段落、数字、插图和正文。",
+  "pdf_pages": [
+    173,
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003/p010、p009/p011",
+      "before": "两处原书独立段落混在前段",
+      "after": "保留前段并将品尝段和总结段按原书分开",
+      "why": "PDF174和175有独立段首。"
+    },
+    {
+      "target": "p008",
+      "before": "食糖代用品糖尿病人",
+      "after": "食糖代用品，糖尿病人",
+      "why": "PDF175原文逗号清楚。"
+    },
+    {
+      "target": "fig-xylitol-carbon-molecule/fig-sugar-xylitol-handshake",
+      "before": "缺两幅原图",
+      "after": "恢复两幅原插图及图中文字",
+      "why": "PDF173和174各有一幅，图位与相邻段匹配。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "印刷页160，上一篇终止后起篇，核对标题与开篇，首图坐标 [66,716,258,898]，SHA-256 5ae730cd43e8173d4e1554c24023012e46cf7ac79237c8f41676284557dcecb8。"
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "印刷页161，核对上下页断句；第二幅原图坐标 [460,738,635,884]，SHA-256 1189ca22c8dd3cb8b0ec47255902d9f663f2f62330b9b110a46f22352f01ddf5。"
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "印刷页162，核对末段及结尾（刘有常）。"
+    }
+  ],
+  "images": []
+}

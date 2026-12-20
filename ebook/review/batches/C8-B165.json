@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B165",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:095"
+  ],
+  "pdf_pages": [
+    198
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:095": "b09927b8af0e302a66152e0990dee4e90d4a09dfaf0fae6c54433932bd83037c"
+  },
+  "created_at": "2026-12-20T23:43:58.175Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:095"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The historical live-flame demonstration, treatment descriptions and associated diagrams are unchanged and were not verified by this batch. No reader admission is asserted."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_2/095.json",
+    "review/records/article-C8-B165-chemistry_2-095-partial.json",
+    "review/batches/C8-B165.json",
+    "review/evidence/pilot/c8-b165-fire-resistant-paper-temperature-wording.png"
+  ],
+  "reviewed_pdf_pages": [
+    198
+  ],
+  "record_ids": [
+    "article-C8-B165-化学_2-095-partial"
+  ],
+  "observations": [
+    "Compared the passive material-properties sentence on PDF 198 / printed 185 and neighboring ordinary prose. The scan has no 的 after the first temperature range, but does have 的 after the last temperature value."
+  ],
+  "next_action": "Continue the next scoped Chemistry II scan comparison; retain this article in review."
+}
