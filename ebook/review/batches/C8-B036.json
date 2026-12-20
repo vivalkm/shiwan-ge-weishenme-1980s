@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B036",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:098"
+  ],
+  "pdf_pages": [
+    205
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:098": "ec4b651482495559a7290acdea8d25900459b2ee948a1f1ecc3e09f22da1d2b2"
+  },
+  "created_at": "2026-12-20T18:59:48.729Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:098"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B036-chemistry_2-098-partial.json",
+    "review/batches/C8-B036.json",
+    "review/evidence/pilot/c8-b036-ethylene-cartoon.png"
+  ],
+  "reviewed_pdf_pages": [
+    205
+  ],
+  "record_ids": [
+    "article-C8-B036-化学_2-098-partial"
+  ],
+  "observations": [
+    "Visually compared only the isolated fruit cartoon and its title on PDF 205 / printed 192, 1.4x grayscale Rect(40,710,275,876)."
+  ],
+  "next_action": "Chemistry I 134/135, PDF 281–282 / printed 267–268: verify whether the wristwatch drawing belongs to the preceding luminous-watch article."
+}
