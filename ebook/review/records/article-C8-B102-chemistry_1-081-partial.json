@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B102-化学_1-081-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:081",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "8670594950a4b437e689b85f13c96f3f6f6d87ef0d9917ef963334084b349ed5",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:08:28.857Z",
+  "method": "Scoped comparison of independently readable ordinary text only: low density (PDF 176 / printed 162), civilian lubrication (177 / 163), and ceramics/agricultural prose (178 / 164). No technical isotope notation, drawings, or unrelated historical subjects were edited.",
+  "pdf_pages": [
+    176,
+    177,
+    178
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "最轻一种金属",
+      "after": "最轻的一种金属",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p006",
+      "before": "箐要经常添加",
+      "after": "需要经常添加",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p007",
+      "before": "经受不住外界影响",
+      "after": "经受不住的外界影响",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p007",
+      "before": "这样大温差",
+      "after": "这样大的温差",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p008",
+      "before": "亮晶品釉",
+      "after": "亮晶晶的釉",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p008",
+      "before": "珐琅熔点",
+      "after": "珐琅的熔点",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p008",
+      "before": "均勻",
+      "after": "均匀",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p008",
+      "before": "蛋茄",
+      "after": "番茄",
+      "why": "Original scan confirms the ordinary wording."
+    },
+    {
+      "target": "p008/p009 boundary",
+      "before": "锂玻璃做在农业上",
+      "after": "锂玻璃做的。/ 在农业上",
+      "why": "The scan ends the previous paragraph and starts the agriculture passage on a new indented line."
+    }
+  ],
+  "unresolved": [
+    "The separate weapons-related historical passage remains out of scope and unchanged in the archive. The changes do not establish complete original verification or authorise ordinary web admission."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b102-lightest-metal-line.png",
+      "sha256": "98e9e80a544b181406c16edc9c7a46efb337cc297e1516a9bc1b026d28310782",
+      "pdf_pages": [
+        176
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b102-civilian-lubrication.png",
+      "sha256": "57f64b80a6e55a20879a6ebc7531cc40599d1c36865b84b3734d059fc85362d1",
+      "pdf_pages": [
+        177
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b102-ceramics-description.png",
+      "sha256": "7b0cf197d2dbd3315eac2733f00b35b1e75dcd9dc067ce97096b000258151817",
+      "pdf_pages": [
+        178
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b102-civilian-uses-boundary.png",
+      "sha256": "167fd5dc4e0f583a11909d78288e7dae6404ca20325012955310b5a9cbb12d2c",
+      "pdf_pages": [
+        178
+      ]
+    }
+  ]
+}

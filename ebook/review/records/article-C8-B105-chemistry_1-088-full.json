@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B105-化学_1-088-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:088",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "98688f7eed7806a5307fa38c6adfc8267f5dead79d0c7ab6dd79197b306f6ecd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:09:50.503Z",
+  "method": "Visually compared the complete original on PDF 190–192 / printed 176–178 including title, eight paragraphs, both art units and original labels, 叶永烈 credit and the independent following heading. The general historical application is nonprocedural: it gives no design dimensions, placement details, fabrication method or targeting advice, and no related design diagrams. The original consumer lighter and elementary alloy illustrations are the only art.",
+  "pdf_pages": [
+    190,
+    191,
+    192
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002–p007",
+      "before": "Dropped 的 and several corrupt rare-earth characters, plus 延裹 and missing commas.",
+      "after": "Restored original wording including 打火机上的打火石, 铈、镧的粉末, 迸出的, 磷铈镧矿, 铈、镧的合金 and 延展.",
+      "why": "The corresponding original characters and punctuation are visible on PDF 190–191."
+    },
+    {
+      "target": "fig-rare-earth-elements and fig-lighter-and-flint",
+      "before": "The rare-earth plate was missing and only a cropped contextual lighter image survived.",
+      "after": "Restored the two original complete art units with their printed labels, in source flow; removed the obsolete contextual crop.",
+      "why": "The original PDF has two such artwork units. The old legacy crop is a fragment of the latter, not additional art."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Printed 176: title after prior article, p001–p003 and start of p004; rare-earth graphic grayscale 2× Rect(51,463,244,794)."
+    },
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Printed 177: end of p004 through start of p008. The only lower graphic is a consumer lighter and flint illustration, grayscale 2× Rect(196,709,639,904)."
+    },
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed 178: p008 continuation, 叶永烈 signature, then separate next heading on gas mantles."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-p0190-heading.png",
+      "sha256": "6be30b0728ca7664c71a31284d0112c21558fd4f5f047968c0461750d16d5851",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-byline.png",
+      "sha256": "a4683c86827e43b25a558fbbd8928f129084e6c3c4ab96d948e789e609049d64",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-088-p0192-heading.png",
+      "sha256": "4ebdb19d314e96a1be2fc92d3dfdca225428397da47fa40f7ef2571231a0aead",
+      "pdf_pages": [
+        192
+      ]
+    }
+  ]
+}

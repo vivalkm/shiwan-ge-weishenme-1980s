@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B112",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:110"
+  ],
+  "pdf_pages": [
+    234,
+    235
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:110": "dcdcc04294217f746110692a4d60df44ea544376b9252ae2157815ce239a4103"
+  },
+  "created_at": "2026-12-20T23:09:28.655113+00:00",
+  "completed": [
+    "化学_1:110"
+  ],
+  "sealed_articles": {
+    "化学_1:110": "article-C8-B112-化学_1-110-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/110.json",
+    "review/records/article-C8-B112-chemistry_1-110-full.json",
+    "review/batches/C8-B112.json",
+    "review/evidence/pilot/c8-b112-gemstone-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    234,
+    235
+  ],
+  "record_ids": [
+    "article-C8-B112-化学_1-110-full"
+  ],
+  "observations": [
+    "Cleared old batch exception by complete native comparison; corrected three omitted glyphs and checked both native-illustration groups."
+  ],
+  "next_action": "Validate the unique regular article route and show any professional-treatment safety information in a separate modern note."
+}

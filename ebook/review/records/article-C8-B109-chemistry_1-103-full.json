@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B109-化学_1-103-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:103",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "a1e0cb7ac9bedd9f8da87800c5e73b71f4e7ef5124baafc66738c2f0b06cfcec",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:08:23.195Z",
+  "method": "Visually compared every paragraph, title, complete original uncaptained trolleybus illustration and closing author credit 叶永烈 on PDF 218–219 (printed 204–205). Verified the following 玻璃纤维有什么用？ heading is separate. Original material-property and historical product examples are descriptive; the fiberglass repair is ordinary vehicle-hull maintenance.",
+  "pdf_pages": [
+    218,
+    219
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "Several garbled OCR strings and omitted characters in the original applications paragraph.",
+      "after": "Restored printed small car body, suitcase, boat, glass cloth, and historical applications wording, with exact printed punctuation.",
+      "why": "Read all lines directly in the original page and compared adjacent paragraph boundaries."
+    },
+    {
+      "target": "fig-fiberglass-trolleybus",
+      "before": "Only a legacy contextual copy of the original trolleybus drawing.",
+      "after": "Full native inline illustration retained exactly once.",
+      "why": "Original PDF 218 drawing located alongside the source article. Grayscale 3× Rect(81,741,628,921), SHA preserved in inline figure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Original heading, first paragraphs and trolleybus illustration."
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Continuing original paragraphs, restored application wording, 叶永烈 and the next separate article heading."
+    }
+  ],
+  "images": []
+}
