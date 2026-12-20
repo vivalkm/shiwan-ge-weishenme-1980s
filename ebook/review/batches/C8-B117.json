@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B117",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:124"
+  ],
+  "pdf_pages": [
+    260,
+    261,
+    262
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:124": "b87a717a314c78cf486b27ee1f5ca5d2c4c6514dc06097c7659229b948f489c2"
+  },
+  "created_at": "2026-12-20T23:17:15.207Z",
+  "completed": [
+    "化学_1:124"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "化学_1:124": "article-C8-B117-化学_1-124-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/124.json",
+    "source/context/illus.json",
+    "assets/restored/chemistry_1/124-lead-battery-cutaway.png",
+    "assets/restored/chemistry_1/124-lead-battery-charge-discharge.png",
+    "review/records/article-C8-B117-chemistry_1-124-full.json",
+    "review/batches/C8-B117.json"
+  ],
+  "reviewed_pdf_pages": [
+    260,
+    261,
+    262
+  ],
+  "record_ids": [
+    "article-C8-B117-化学_1-124-full"
+  ],
+  "observations": [
+    "Printed p246: prior dry-cell article and diagrams precede this independent heading. Compared opening p001–p002 and first line of p003.",
+    "Printed p247: compared p003 tail, p004–p006 and p007 start, including historic numbers as printed. Restored complete top-right uncaptained cutaway; not a service procedure.",
+    "Printed p248: restored the pair of complete native teaching schematics and labels. Compared p007 continuation, p008–p010, original 叶永烈 credit and next distinct heading.",
+    "Required always-visible contextual safety: do not open or service lead-acid batteries yourself, and do not use the original old thresholds as modern instructions."
+  ],
+  "next_action": "Continue safe scoped Chemistry I scan checks; never publish this complete original without its contextual battery safety warning."
+}

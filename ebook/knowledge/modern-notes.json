@@ -4509,6 +4509,59 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_1:124",
+      "articleTitle": "蓄电池为什么能蓄电？",
+      "contentSha256": "7e6a8001e87969f4fc8d89e3debe79b809db5fb36ef8503c3b6a42e6de423c3e",
+      "note": {
+        "text": "铅酸蓄电池含有可造成严重灼伤的硫酸电解液，充电时还可能积聚可燃气体。原书的读数和阈值不是通用参数；应按具体型号的制造商指引充电与维护。",
+        "sources": [
+          {
+            "title": "加拿大职业健康与安全中心：汽车铅酸蓄电池安全",
+            "url": "https://www.ccohs.ca/oshanswers/safety_haz/garages/batteries.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要为了观察内部而打开蓄电池，也不要自行拆修或加酸。需要维护时请交给专业人员。",
+          "affectedBlocks": [
+            "p004",
+            "p006",
+            "p007",
+            "p008",
+            "p009"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_1:131",
+      "articleTitle": "皮肤上擦了碘酒，为什么过几小时后碘酒就不翼而飞了？",
+      "contentSha256": "fbe9628dd9356337ef7dc6ed0fc18eadb3d00ddaa5e37b59d0ca27353a1a1755",
+      "note": {
+        "text": "历史用药叙述不等于现行建议。小擦伤或割伤可先用干净的流动水冲洗；碘酒可能刺激创面。扭伤、冻疮的处理与消毒不是一回事。",
+        "sources": [
+          {
+            "title": "梅奥诊所：割伤与擦伤的急救",
+            "url": "https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711"
+          },
+          {
+            "title": "英国 NHS：扭伤和拉伤",
+            "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+          },
+          {
+            "title": "英国 NHS：冻疮",
+            "url": "https://www.nhs.uk/conditions/chilblains/"
+          }
+        ],
+        "safety": {
+          "warning": "不要用碘酒冲洗普通小伤口，也不要照原书用碘酒处理扭伤或自行配制冻疮药。",
+          "affectedBlocks": [
+            "p007",
+            "p008"
+          ]
+        }
+      }
     }
   ]
 }

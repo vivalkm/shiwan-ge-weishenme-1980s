@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,668 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,670 |
-| Figures in the reader | 2,661 |
+| Scan-verified original articles | 1,670 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,672 |
+| Figures in the reader | 2,665 |
 | Sourced modern notes (not including contextual safety notes) | 167 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 244 |
+| Review-index entries without an available reader article | 242 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -131,7 +131,9 @@ question for manual review rather than counting a partial fix as admission.
 - [C8-B082](../ebook/review/batches/C8-B082.json) — 化学 I 035，PDF 94–95：核实正文及原图，历史取暖说法保留，并加现行一氧化碳报警与撤离提醒。
 - C8-B111/B113/B115/B116 — 化学 I 109／114／119／121 已核对全文及原图，分别加铍、石棉、含氯漂白剂和生石灰的现代说明。089、099、108、118 只校对独立的普通科普段落。
 - 化学 I 080（PDF 175）只补回已确认的两个「的」，原有 CRLF 和收录状态未改。
-- Next: 化学 I 124《蓄电池为什么能蓄电？》（C8-B117），并行继续 125–127（C8-B118–B120）。这些批次如已提交，从化学 I 128 按复核目录推进。动物 I 049 留在已复核待审清单，不作为续接点。
+- C8-B117/B124 — 化学 I 124／131 全文核实并恢复四组原图；蓄电池拆修及原书碘酒用途分别补充现代说明。
+- C8-B118/B120/B122 — 化学 I 125／127／129 只修正确认的独立 OCR；有关具体危险操作的原段和原图仍原样留档，不作节选。
+- Next: 化学 I 128《鞭炮点燃后，为什么就噼噼啪啪地响？》（C8-B121），并行处理 130、132–135 尚未完成的批次；已复核但暂缓收录的篇目不再作为续接点。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件，待篇目通过审校后收录。它们仍被标准阅读器跳过，不属于已发布内容。以 `b620b615` 重建，网站仅版本清单变化；正文、插图和搜索数据均不变。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

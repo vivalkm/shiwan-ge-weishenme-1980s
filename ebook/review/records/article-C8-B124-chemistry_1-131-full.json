@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B124-化学_1-131-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:131",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "fbe9628dd9356337ef7dc6ed0fc18eadb3d00ddaa5e37b59d0ca27353a1a1755",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:16:52.933644+00:00",
+  "method": "Visually compared full article text, paragraph breaks, historical name transliteration, quantitative details, both native uncaptioned figure groups, signed ending, and neighboring title boundaries on native PDF 275–277 / printed 261–263. Historic medical wording is preserved as an original rather than rewritten as current advice.",
+  "pdf_pages": [
+    275,
+    276,
+    277
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-iodine-bottle",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/131-iodine-bottle.png",
+      "why": "Native uncaptioned drawing on PDF 275, cropped without adjacent prose."
+    },
+    {
+      "target": "fig-iodine-skin-observation",
+      "before": "missing from editable source",
+      "after": "assets/restored/化学_1/131-iodine-skin-observation.png",
+      "why": "Native uncaptioned drawing on PDF 276, cropped without adjacent prose."
+    },
+    {
+      "target": "p002",
+      "before": "碘的蒸气是紫色。",
+      "after": "碘的蒸气是紫色的。",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p003",
+      "before": "别尔恩加特•库尔图阿",
+      "after": "别尔恩加特·库尔图阿",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p003",
+      "before": "所以碘希腊文",
+      "after": "所以碘的希腊文",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p003",
+      "before": "“紫色的”意其实",
+      "after": "“紫色的”意思。\n其实",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p003",
+      "before": "点讲，碘蒸气",
+      "after": "点讲，碘的蒸气",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p004",
+      "before": "还加有碘盐—",
+      "after": "还加有碘的盐——",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p005",
+      "before": "并不多—仅占",
+      "after": "并不多——仅占",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p005",
+      "before": "地壳总重量千万",
+      "after": "地壳总重量的千万",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p005",
+      "before": "最纯净透明冰洲石",
+      "after": "最纯净透明的冰洲石",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p005",
+      "before": "都有微量碘",
+      "after": "都有微量的碘",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p006",
+      "before": "变粗脖子—甲",
+      "after": "变粗脖子——甲",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p006",
+      "before": "在成年人体中",
+      "after": "在成年的人体中",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p006",
+      "before": "“小家伙”—细菌",
+      "after": "“小家伙”——细菌",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p007",
+      "before": "最早碘酒，",
+      "after": "最早的碘酒，",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    },
+    {
+      "target": "p008",
+      "before": "冻疮葯。",
+      "after": "冻疮药。",
+      "why": "Restored native printed characters, punctuation or paragraph boundary from PDF 275–277."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Printed 261: independent title after previous author signature; first prose and iodine-bottle drawing."
+    },
+    {
+      "pdf_page": 276,
+      "view": "full_page",
+      "note": "Printed 262: continuing prose, original separate paragraph after 意思, and two paired left-margin drawings."
+    },
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Printed 263: p006 continuation and last two paragraphs, signature 叶永烈 before a distinct next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b124-iodine-byline.png",
+      "sha256": "14cb59ead1fe4130e2dd65713f5589b6789778abda30e065d4270602500fde59",
+      "pdf_pages": [
+        277
+      ]
+    }
+  ]
+}

@@ -76,7 +76,7 @@ python -B ebook/tools/update_verified_reader.py --revision HEAD --sync-site-data
 
 全文记录中的 `images` 只引用 `review/evidence/` 内的审校证据。正文插图在对应段落间以逻辑卷名和 SHA-256 记录，文件仍放在物理目录。不要把 `assets/restored/` 直接当作全文记录的证据路径；否则冻结版构建会拒绝，尽管本地审校状态已通过。
 
-编辑既有 JSON 时保留各文件原来的换行（LF 或 CRLF）。这些路径采用 `-text`，Git 不会替写入器转换。提交前运行普通 `git diff --check`，并看目标篇目的 `git diff --numstat`；如果只改一行却显示全文件删加，先恢复原换行，再审实质差异。不要把只改换行的整块差异和正文校订混进同一提交。
+编辑既有 JSON 时保留各文件在 Git 中原有的换行（LF 或 CRLF）。这些路径采用 `-text`，Git 不会替写入器转换。若工作副本已漂移，应先确认没有并行正文改动，并以 `HEAD` 跟踪版本的字节为准。提交前运行普通 `git diff --check`，并看目标篇目的 `git diff --numstat`；如果只改一行却显示全文件删加，先恢复原换行，再审实质差异。不要把只改换行的整块差异和正文校订混进同一提交。
 
 ## 交班时留四行
 
