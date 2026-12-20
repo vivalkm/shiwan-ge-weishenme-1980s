@@ -36,8 +36,9 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B001](../ebook/review/batches/C8-B001.json) — 物理 II 083，PDF 151，把篇名的「乌儿」改为「鸟儿」，恢复第一段后的无图注插图。F092 保持待审。
 - [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。
 - [C8-B003](../ebook/review/batches/C8-B003.json) — 植物 I 007，PDF 29–30，恢复图注「萝芙木」，记录原书注音 mǎng。F009 保持待审。
-- Next: Check the printed gloss beside 铋 in Physics II article 084, paragraph p002, on PDF pages 152–154.
-- Validation: `review.py status` passed for all three batches. The 1,635 verified originals, 166 open findings and 277 exceptions retain their existing counts.
+- [C8-B004](../ebook/review/batches/C8-B004.json) — 物理 II 084，PDF 153／印刷第 139 页：核实 p002 的原书注音「铋〔bì〕」并保留原页证据。正文里的独立 OCR 注音尚未移除；F093 仍待审，本篇不升格为全文已核对。
+- Next: Check the inline figure placement in Plant I 001 (PDF 16, between p002 and p003) and Plant I 002 (PDF 19, upper-left figure before p003). Move only visually confirmed figures and check that each is displayed once.
+- Validation: Batch work does not change the 1,635 verified originals, 166 open findings or 277 exceptions.
 
 ## Review rules
 

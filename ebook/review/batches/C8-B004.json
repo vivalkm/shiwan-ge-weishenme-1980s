@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B004",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:084"
+  ],
+  "pdf_pages": [
+    153
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:084": "48d242c201fa1af2273e08dfdef9993024ee8c11eb057bf819b9990f6b290cf7"
+  },
+  "created_at": "2026-12-20T05:23:20.376257+00:00",
+  "completed": [],
+  "remaining": [
+    "物理_2:084"
+  ],
+  "findings": [
+    "F093"
+  ],
+  "unresolved": [
+    "F093 remains open. This bounded review does not change publication eligibility.",
+    "The malformed standalone OCR marker `〔bi］` following 铋 still needs removal from p002. The article source was not edited."
+  ],
+  "changed_files": [
+    "review/records/article-C8-B004-physics_2-084-partial.json",
+    "review/batches/C8-B004.json",
+    "review/findings/F093.json",
+    "review/evidence/pilot/c8-b004-bi-gloss.png"
+  ],
+  "reviewed_pdf_pages": [
+    153
+  ],
+  "record_ids": [
+    "article-C8-B004-物理_2-084-partial"
+  ],
+  "observations": [
+    "Read p002's isolated printed gloss 铋〔bì〕 (word 铋, syllable bì) in an original PDF crop at PDF page 153 (printed 139). No other text, article boundaries or reader output was verified."
+  ],
+  "next_action": "Continue with the queued Plant I 001 and 002 after checking source pages. The OCR marker cleanup for article 084 and its separate editorial hold remain open."
+}
