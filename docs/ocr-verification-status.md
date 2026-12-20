@@ -54,7 +54,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B018](../ebook/review/batches/C8-B018.json) — 植物 II 042，PDF 96／印刷 81：清空甘薯田垄图误收的正文片段；原图无独立图注，F035 保留。
 - [C8-B019](../ebook/review/batches/C8-B019.json) — 气象 I 137，PDF 279／印刷 264：在 p001「航海、灌溉、发电」中补回顿号。F065 保留。
 - [C8-B020](../ebook/review/batches/C8-B020.json) — 化学 II 049，PDF 116／印刷 103：铅笔图无独立图注，清空误收的正文和署名；正文与署名原位保留。
-- Next: Chemistry II 082, PDF 174 / printed 161: compare the original sugar and xylitol labels to the contaminated context caption.
+- [C8-B021](../ebook/review/batches/C8-B021.json) — 化学 II 082，PDF 174／印刷 161：去掉误收的正文，按原图录入瓶身标签「糖」「木糖醇」。
+- Next: Plants II 108, PDF 218 / printed 203: compare both gourd drawings and determine whether their two legacy captions belong to the running prose.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

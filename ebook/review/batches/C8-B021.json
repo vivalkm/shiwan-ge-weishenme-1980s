@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B021",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:082"
+  ],
+  "pdf_pages": [
+    174
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:082": "98e7c631cfbb8454ad175e457d8a443a69cb42623bf43d17567ad45214e1fee9"
+  },
+  "created_at": "2026-12-20T18:30:51.187Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:082"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing exclusion and prior partial records stay in place; no article or page was promoted."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B021-chemistry_2-082-partial.json",
+    "review/batches/C8-B021.json",
+    "review/evidence/pilot/c8-b021-xylitol-labels.png"
+  ],
+  "reviewed_pdf_pages": [
+    174
+  ],
+  "record_ids": [
+    "article-C8-B021-化学_2-082-partial"
+  ],
+  "observations": [
+    "Compared only the printed object labels on the jars, PDF 174 / printed 161, grayscale 1.4x Rect(442,738,669,935). No independent printed caption or body review."
+  ],
+  "next_action": "Plants II 108, PDF 218 / printed 203: compare both gourd drawings and determine whether their two legacy captions belong to the running prose."
+}
