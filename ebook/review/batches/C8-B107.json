@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B107",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:093"
+  ],
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:093": "0da40f5d023e75276f0a841d46308a64cc581599628d1f25455655c031a4ffba"
+  },
+  "created_at": "2026-12-20T23:07:13.517502+00:00",
+  "completed": [
+    "化学_1:093"
+  ],
+  "sealed_articles": {
+    "化学_1:093": "article-C8-B107-化学_1-093-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/093.json",
+    "review/records/article-C8-B107-chemistry_1-093-full.json",
+    "review/batches/C8-B107.json",
+    "assets/restored/chemistry_1/093-oil-stain-illustration.png",
+    "assets/restored/chemistry_1/093-solid-ink-stain-illustration.png",
+    "assets/restored/chemistry_1/093-liquid-ink-stain-illustration.png",
+    "review/evidence/pilot/c8-b107-stains-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "record_ids": [
+    "article-C8-B107-化学_1-093-full"
+  ],
+  "observations": [
+    "Cleared old batch exception after independently reading entire native article. Restored one omitted glyph and all three original illustrations without changing historical substance."
+  ],
+  "next_action": "Verify one normal reader route with the three native figures in context; separate current household safety guidance from original text."
+}

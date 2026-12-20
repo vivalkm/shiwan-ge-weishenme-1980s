@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B099-化学_1-075-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:075",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "6c8a8bcb67de0a7183016ceab4854d83b6f69ce26ac74d0f7c62732717801296",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:07:36.051Z",
+  "method": "Compared the complete article directly to native PDF 165–167 / printed 151–153. Verified the title, original use/history paragraph separation, old metallurgy quotation as printed, continuity, four original illustrations, their captions and labels, closing credit and following heading. This is historical and industrial material-science description, not a weapon or attack application. The historical hot-metal and fume passages remain historical text, with current safety context separate.",
+  "pdf_pages": [
+    165,
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 / p001a",
+      "before": "Merged opening and metallurgy history; OCR damaged several printed terms and particles.",
+      "after": "Restored true paragraph separation and original spellings, including 伪黄金, 黄灿灿, and 鍮石.",
+      "why": "All are visible in the native PDF 165; isolate 鍮 in the retained evidence."
+    },
+    {
+      "target": "p002 / p003",
+      "before": "OCR misrecognized ordinary material terms and dropped punctuation and particles.",
+      "after": "Restored 加热, 黄铜车间, and the clearly printed particles and punctuation.",
+      "why": "Matched PDF 165–166 native wordforms, not modernized."
+    },
+    {
+      "target": "p005 / p006",
+      "before": "OCR merged a sentence boundary and misread the plant name.",
+      "after": "Restored 据测定, printed comma, 堇菜, and the missing 的.",
+      "why": "Native PDF 166 confirms the exact plant name and words."
+    },
+    {
+      "target": "original figures",
+      "before": "Missing zinc element and painter cartoons, bucket and plant held in a contextual gallery.",
+      "after": "All four figures appear in sequence inline; genuine standalone caption 车前草 preserved.",
+      "why": "PDF 165 has the element cartoon. PDF 166 contains the uncaptioned bucket and painter and the separately captioned plant."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 165,
+      "view": "full_page",
+      "note": "Printed 151: title, opening and historical paragraphs, original element illustration and opening lines of p002."
+    },
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "Printed 152: p002 continuation, p003–p006 and p007 opening; bucket, painter, and captioned plant illustrations."
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed 153: p007 conclusion, author 叶永烈 and next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b099-zinc-ancient-term.png",
+      "sha256": "fcfd40dc449dead5aaef54d3ab32910f9328618d6c07d33a402201b4c3d3822a",
+      "pdf_pages": [
+        165
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b099-zinc-violet-text.png",
+      "sha256": "5207d6e57e85556764a9cb61c1186cb265d5fff7dea004aeca5e6a9cbeca2a20",
+      "pdf_pages": [
+        166
+      ]
+    }
+  ]
+}

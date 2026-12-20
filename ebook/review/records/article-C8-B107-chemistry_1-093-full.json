@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B107-化学_1-093-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:093",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "bd8db69dd3952505bfdfcfcdf451e2b2125c6e0d109820c53ea0f42498f119f5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:07:13.517502+00:00",
+  "method": "Compared original PDF 198–200 / printed 184–186: title, all emitted body and original paragraph breaks, complete signed ending, exact neighboring headings, and three uncaptioned native figures. Historic cleaning examples remain original text; current safety advice is editorial and separate.",
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-oil-stain-illustration",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/093-oil-stain-illustration.png",
+      "why": "Restored the original uncaptioned PDF 199 figure in its prose context, keeping the original labels within the image."
+    },
+    {
+      "target": "fig-solid-ink-stain-illustration",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/093-solid-ink-stain-illustration.png",
+      "why": "Restored the original uncaptioned PDF 199 figure in its prose context, keeping the original labels within the image."
+    },
+    {
+      "target": "fig-liquid-ink-stain-illustration",
+      "before": "missing in editable source",
+      "after": "assets/restored/化学_1/093-liquid-ink-stain-illustration.png",
+      "why": "Restored the original uncaptioned PDF 199 figure in its prose context, keeping the original labels within the image."
+    },
+    {
+      "target": "p009",
+      "before": "草酸是白色固体",
+      "after": "草酸是白色的固体",
+      "why": "Original PDF 200 shows 的 between 白色 and 固体."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Printed 184: independently titled opening after previous byline; paragraphs p001–p005."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Printed 185: p006–p008a and opening of p009, with three uncaptioned diagrams for each kind of stain."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Printed 186: final lines of p009 and author 叶永烈; the heading and figure lower on the page belong to the next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b107-stains-byline.png",
+      "sha256": "c022e5cac9e4be077fe4f93f6a0f553cbdf219b769dcc356ca3a67f518298af6",
+      "pdf_pages": [
+        200
+      ]
+    }
+  ]
+}

@@ -4328,6 +4328,54 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_1:075",
+      "articleTitle": "锌有什么用？",
+      "contentSha256": "6c8a8bcb67de0a7183016ceab4854d83b6f69ce26ac74d0f7c62732717801296",
+      "note": {
+        "text": "锌和镀锌制品在高温加工时可能产生氧化锌烟雾。吸入烟雾会引起金属烟热，出现发热、寒战、咳嗽等症状。原书的工厂场景不适合在家复做。",
+        "sources": [
+          {
+            "title": "美国 NIOSH：氧化锌烟雾的健康危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0675.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家熔炼锌或用明火加热镀锌零件；工业加工需要充分通风和专业防护。",
+          "affectedBlocks": [
+            "p002",
+            "p003"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_1:093",
+      "articleTitle": "衣服沾上了油、墨、墨水，有办法去掉吗？",
+      "contentSha256": "bd8db69dd3952505bfdfcfcdf451e2b2125c6e0d109820c53ea0f42498f119f5",
+      "note": {
+        "text": "原书列举的是过去使用的去污方法。汽油和乙醚容易起火，四氯化碳具有严重健康风险；这些物质不适合家庭去污。请按衣物护理标签使用家用洗涤产品，难以处理的污渍交给专业人员。",
+        "sources": [
+          {
+            "title": "西雅图消防局：家庭清洁防火",
+            "url": "https://fireline.seattle.gov/2026/04/02/spring-clean-for-a-safer-household/"
+          },
+          {
+            "title": "美国 EPA：四氯化碳的风险管理",
+            "url": "https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/risk-management-carbon-tetrachloride"
+          }
+        ],
+        "safety": {
+          "warning": "不要用汽油洗手或洗衣，也不要用乙醚、四氯化碳或自行配制的工业溶剂清洗衣物。",
+          "affectedBlocks": [
+            "p003",
+            "p005",
+            "p006",
+            "p009"
+          ]
+        }
+      }
     }
   ]
 }

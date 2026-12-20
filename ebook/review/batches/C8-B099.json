@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B099",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:075"
+  ],
+  "pdf_pages": [
+    165,
+    166,
+    167
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:075": "dd5660c4094cd7f4376dc853b4352b5a8f0a98507f9de9c3c31689097d6a8d30"
+  },
+  "created_at": "2026-12-20T23:07:36.051Z",
+  "completed": [
+    "化学_1:075"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "化学_1:075": "article-C8-B099-化学_1-075-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/075.json",
+    "source/context/illus.json",
+    "assets/restored/chemistry_1/075-zinc-element.png",
+    "assets/restored/chemistry_1/075-zinc-white-paint.png",
+    "assets/restored/chemistry_1/075-plantain-drawing.png",
+    "review/evidence/pilot/c8-b099-zinc-ancient-term.png",
+    "review/evidence/pilot/c8-b099-zinc-violet-text.png",
+    "review/records/article-C8-B099-chemistry_1-075-full.json",
+    "review/batches/C8-B099.json"
+  ],
+  "reviewed_pdf_pages": [
+    165,
+    166,
+    167
+  ],
+  "record_ids": [
+    "article-C8-B099-化学_1-075-full"
+  ],
+  "observations": [
+    "Compared the complete article directly to native PDF 165–167 / printed 151–153. Verified the title, original use/history paragraph separation, old metallurgy quotation as printed, continuity, four original illustrations, their captions and labels, closing credit and following heading. This is historical and industrial material-science description, not a weapon or attack application. The historical hot-metal and fume passages remain historical text, with current safety context separate."
+  ],
+  "next_action": "Keep the current zinc-fume and molten-metal safety note visibly separate from the original historical material before installing this article."
+}
