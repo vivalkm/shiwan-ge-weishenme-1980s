@@ -27,7 +27,7 @@ scan-only restorations. No owner decision is pending for routine work.
 | Workstream | Next action |
 | --- | --- |
 | Source fidelity | Check remaining high-value text, figure, and pronunciation discrepancies against the scans. Record original glosses and exact page references in the evidence, and check the reader renders the same pronunciation. |
-| Unresolved entries | Use the review index and live findings. Revisit specific, solvable scan or article-boundary gaps; do not clear a separate hold from a title, category, or metadata alone. |
+| Unresolved entries | Prioritize getting the verified scientific text into the reader. Recheck the specific passage rather than inheriting a legacy label. Outdated claims and ordinarily unsafe examples are not grounds to exclude an otherwise verified article: keep the original and explain in a clearly labeled safety or modern note. Where actionable harmful instructions cannot be reproduced, verify and admit the remaining scientific text as an explicitly labeled edited excerpt, not a complete original. |
 | Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Prefer direct follow-ups over a shared keyword. Distinguish printed references from editorial recommendations. Seven ambiguous editorial pointers stay inactive until their destinations are proven. Keep both separate from the original text. |
 | Reader | Maintain one reader from the editable sources on local `master`. Refresh the existing build after a content change. |
 

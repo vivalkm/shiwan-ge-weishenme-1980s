@@ -280,7 +280,8 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                 for i,b in enumerate(e['blocks'],1):
                     kind=b['kind']
                     item=dict(id='excerpt-'+str(i),kind=kind if kind!='original' else 'paragraph',
-                              format='plain',text=b['text'],pdf_pages=[b['pdfPage']])
+                              format='plain',text=b['text'],
+                              pdf_pages=list(range(b['pdfPage'], b.get('pdfEndPage', b['pdfPage']) + 1)))
                     if 'notice' in b:
                         item['notice']=b['notice']
                         item['noticePy']=warning_pinyins(b['notice'])

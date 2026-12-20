@@ -16,20 +16,38 @@ PROFILES = {
 ASSETS = {'天文_1:056': {'assets/restored/天文_1/056-printed-sunspot-detail.png', 'assets/restored/天文_1/056-historical-observation-drawing.png', 'assets/restored/天文_1/056-sunspot-pair.png'}, '天文_1:062': {'assets/restored/天文_1/062-sun-sketch.png', 'assets/restored/天文_1/062-historical-observation-drawing.png', 'assets/restored/天文_1/062-prominence-panels.png'}}
 SAFETY = 'https://eclipse.aas.org/eye-safety'
 
+# Additional, explicitly scoped science excerpts. Seal exactly the reviewed
+# public entry and the original-scan crops; never admit the archived body.
+SCIENCE_EXCERPTS = {
+    '物理_2:046': {
+        'entry_sha256': 'ebfb1df2a7071ebed71d3fb02047231b4661e902e5dacd32b7178e1039757cc6',
+        'crops': {
+            'science-046-heading.png': '6fe8a99c9e12344a9de6773c2faadc8b6275908e64e6d3113b85693d8659d1a5',
+            'science-046-basin.png': '56684f6b88b88c35ef83bb51d5fbf555db7a1d05d7cf3c0f482814ad6f3a9dc9',
+            'science-046-refraction-start.png': 'e8f6d895242cd7e83bbc3069643700ad46672628c5b86486d9198b86e77b9bd2',
+            'science-046-refraction-cont.png': '8e0c5d22ea44f9a0860b31c0d6b1f9219dd941154f6792ba4e76abefa44bdc5c',
+            'science-046-refraction-end.png': '1623bdac51835911fa9447164cd467b9ad3a74f7a010fc319092c09f0fff35d3',
+        },
+    },
+}
+
 def read_excerpt(frozen, db):
     raw = frozen.read(REGISTRY)
     require(len(raw) <= 28000, 'Editorial excerpt exceeds pilot size')
     data = json.loads(raw.decode('utf-8'), object_pairs_hook=no_duplicate_keys)
     shape(data, 'schemaVersion entries', 'editorial excerpt registry')
     require(type(data['schemaVersion']) is int and data['schemaVersion'] in (1,2)
-            and isinstance(data['entries'], list) and len(data['entries']) == len(PROFILES),
+            and isinstance(data['entries'], list)
+            and len(data['entries']) == len(PROFILES) + len(SCIENCE_EXCERPTS),
             'Editorial excerpt pilot permits only the reviewed articles')
     pages = {}
     reports = []
     for entry in data['entries']:
         if data['schemaVersion'] == 1:
             entry=upgrade_legacy_excerpt(entry)
-        aid = validate_entry(frozen,db,entry)
+        aid = (validate_science_excerpt(frozen, db, entry)
+               if entry.get('articleId') in SCIENCE_EXCERPTS
+               else validate_entry(frozen, db, entry))
         require(aid not in pages,'Duplicate editorial excerpt')
         pages[aid] = entry
         reports.append({'article_id':aid})
@@ -45,6 +63,30 @@ def upgrade_legacy_excerpt(entry):
     return {**{k:v for k,v in entry.items() if k not in {'warning','modernNote','sources'}},
             'note':{'text':entry['modernNote'],'safety':{'warning':entry['warning']},
                     'sources':[{'title':s['label'],'url':s['url']} for s in entry['sources']]}}
+
+def validate_science_excerpt(frozen, db, entry):
+    aid = entry['articleId']
+    profile = SCIENCE_EXCERPTS[aid]
+    canonical = json.dumps(entry, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode('utf-8')
+    require(sha(canonical) == profile['entry_sha256'], 'Reviewed science excerpt changed')
+    require(tuple(db.execute('SELECT eligible FROM identity WHERE id=?', (aid,)).fetchone() or ()) == (0,),
+            'Science excerpt must not replace an eligible full article')
+    vid = aid.split(':', 1)[0]
+    require(tuple(db.execute('SELECT pdf_sha256 FROM volume WHERE id=?', (vid,)).fetchone() or ())
+            == (entry['pdfSha256'],), 'Original science excerpt PDF changed')
+    for pdf_page, printed_page in zip(entry['pdfPages'], entry['printedPages']):
+        folio = db.execute(
+            'SELECT f.candidate_printed, f.observed_printed FROM scan_folio f '
+            'JOIN scan_identity s USING(volume_id,pdf_page) WHERE s.article_id=? AND f.pdf_page=?',
+            (aid, pdf_page)).fetchone()
+        require(folio is not None and folio[0] == printed_page and folio[1] in (None, printed_page),
+                'Science excerpt page association changed')
+    for filename, digest in profile['crops'].items():
+        img = frozen.read(PREFIX + 'review/evidence/pilot/' + filename)
+        require(img.startswith(b'\x89PNG\r\n\x1a\n') and sha(img) == digest,
+                'Science excerpt scan crop missing or changed')
+    return aid
+
 
 def validate_entry(frozen,db,entry):
     placement = 'modernNotePlacement' in entry
