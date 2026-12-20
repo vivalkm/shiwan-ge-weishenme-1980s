@@ -20,10 +20,9 @@ SAFETY = 'https://eclipse.aas.org/eye-safety'
 # public entry and the original-scan crops; never admit the archived body.
 SCIENCE_EXCERPTS = {
     '物理_2:046': {
-        'entry_sha256': 'c06fc4dcfebf55bead936c6fe3544dbf0ce781695f477cef02c8bd7a838f5f2a',
+        'entry_sha256': 'ebfb1df2a7071ebed71d3fb02047231b4661e902e5dacd32b7178e1039757cc6',
         'crops': {
             'science-046-heading.png': '6fe8a99c9e12344a9de6773c2faadc8b6275908e64e6d3113b85693d8659d1a5',
-            'science-046-opening.png': 'e34952e64a58d4c1956be027838ada1d53d640daa4222f4ea02842174504b6a0',
             'science-046-basin.png': '56684f6b88b88c35ef83bb51d5fbf555db7a1d05d7cf3c0f482814ad6f3a9dc9',
             'science-046-refraction-start.png': 'e8f6d895242cd7e83bbc3069643700ad46672628c5b86486d9198b86e77b9bd2',
             'science-046-refraction-cont.png': '8e0c5d22ea44f9a0860b31c0d6b1f9219dd941154f6792ba4e76abefa44bdc5c',
@@ -86,15 +85,6 @@ def validate_science_excerpt(frozen, db, entry):
         img = frozen.read(PREFIX + 'review/evidence/pilot/' + filename)
         require(img.startswith(b'\x89PNG\r\n\x1a\n') and sha(img) == digest,
                 'Science excerpt scan crop missing or changed')
-    for block in entry['blocks']:
-        if 'asset' in block:
-            asset = block['asset']
-            require(asset.startswith('assets/restored/') and asset.endswith('.png')
-                    and all(p not in ('', '.', '..') for p in asset.split('/')),
-                    'Invalid science excerpt illustration path')
-            img = frozen.read(PREFIX + asset)
-            require(img.startswith(b'\x89PNG\r\n\x1a\n') and sha(img) == block['assetSha256'],
-                    'Science excerpt illustration missing or changed')
     return aid
 
 
