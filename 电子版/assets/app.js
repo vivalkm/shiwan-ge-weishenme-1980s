@@ -8,12 +8,16 @@
   var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0;
   var searchView = {q:'', state:'idle'}, paintedSearch = null, paintedSearchVolume = '';
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
-  var archiveLinks = M.sourceMode !== 'verified-reader-v1' &&
-    !(M.verification && M.verification.scanFilesIncluded === false);
-  // The vetted pilot is session opt-in, not a setting encoded in article links.
-  var bookmarkEnabled = M.sourceMode === 'verified-reader-v1' &&
+  var privateVerifiedMode = M.sourceMode === 'verified-reader-v1';
+  var publicVerifiedMode = M.sourceMode === 'public-verified-reader-v1';
+  var stableRouteEnabled = (privateVerifiedMode || publicVerifiedMode) &&
     !!M.verification && M.verification.scanFilesIncluded === false;
-  var modernNotesEnabled = M.modernNotesVersion === 1 && bookmarkEnabled;
+  var archiveLinks = !privateVerifiedMode && !publicVerifiedMode &&
+    !(M.verification && M.verification.scanFilesIncluded === false);
+  // Continue to keep personal bookmarks restricted to the existing offline mode.
+  var bookmarkEnabled = privateVerifiedMode && stableRouteEnabled;
+  var modernNotesEnabled = stableRouteEnabled &&
+    (publicVerifiedMode ? M.modernNotesVersion === 'public-modern-notes-v1' : M.modernNotesVersion === 1);
   var modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
   var pilotEnabled = M.knowledgePilotVersion === 1 && !archiveLinks;
   var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
@@ -97,7 +101,7 @@
   }
   function readHash() {
     var request = routes.parse(location.hash, state.v, M.builtIds, Object.keys(CAT));
-    if (bookmarkEnabled) request.bookmarkInvalid = bookmarkRawRouteInvalid(location.hash);
+    if (stableRouteEnabled) request.bookmarkInvalid = bookmarkRawRouteInvalid(location.hash);
     return request;
   }
   function writeHash() {
@@ -124,13 +128,19 @@
       state.v = v;
       Object.assign(state, request.prefs || {});
       var resolved = routes.resolveEntry(d, request, fallback);
+      var exactRoute = bookmarkExactRoute(request, resolved, d);
+      // A public release cannot use the legacy positional fallback for an
+      // absent ID, unlisted printed page, or unknown historical ordinal.
+      if (publicVerifiedMode && !exactRoute && !resolved.blocked) {
+        resolved = {n: Math.max(1, Math.min(d.articles.length, fallback)), blocked: true, id: request.id};
+      }
       var external = request.externalRoute, scan = external && pdfUrl(external.v, external.p);
       routeMessage = resolved.blocked ? {v: v, request: request, outcome: resolved} :
         (external && !scan ? {v: external.v, request: external, outcome: {}} : null);
       scanNotice = scan ? {v: external.v, p: external.p, url: scan} : null;
       state.n = resolved.n;
       bookmarkPendingNav = false;
-      bookmarkEligibleRoute = bookmarkExactRoute(request, resolved, d);
+      bookmarkEligibleRoute = exactRoute;
       writeHash();
       if (starting) bind();
       render(); $('main').scrollTop = 0;
@@ -332,7 +342,7 @@
     var tag = kind === 'heading' ? 'h3' : 'p';
     // Printed pronunciation glosses are a verified on-screen presentation only.
     // Originals, saved text, typed evidence and the print path remain untouched.
-    var pronunciation = readerView && bookmarkEnabled && window.SWHY_READER_PINYIN && (kind === 'paragraph' || kind === 'heading') ?
+    var pronunciation = readerView && stableRouteEnabled && window.SWHY_READER_PINYIN && (kind === 'paragraph' || kind === 'heading') ?
       window.SWHY_READER_PINYIN.render(txt, a.py && a.py[i], readerView.pronunciationOn, a.sourceId) : null;
     return '<' + tag + '>' + (pronunciation == null ? rich(txt, py) : pronunciation) + '</' + tag + '>';
   }
@@ -351,12 +361,14 @@
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
     var pyOn = state.py || state.kids;
-    var out = '', editorial = a.editorialModernNote;
+    var label = publicEditorialLabel(a), editorial = a.editorialModernNote;
+    var out = label ? '<p class="modern-note-meta editorial-edition-label" role="note"><strong>' +
+      esc(label) + '</strong></p>' : '';
     // Keep distinct article-wide safety guidance before the prose, without a second note section.
     // Contextual records already repeat the same warning at their affected blocks.
     if (editorial && editorial.placement !== 'progress' && editorial.warning &&
         !(a.blocks || []).some(function (b) { return b.notice === editorial.warning; })) {
-      out = '<aside class="modern-note-safety article-safety-lead" role="note" aria-label="安全提示">' +
+      out += '<aside class="modern-note-safety article-safety-lead" role="note" aria-label="安全提示">' +
         '<strong>' + rich('安全提示 · 非原书内容', pyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
         '</strong><p>' + rich(editorial.warning, pyOn ? editorial.warningPy : null) + '</p></aside>';
     }
@@ -365,6 +377,10 @@
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     return out;
+  }
+  function publicEditorialLabel(a) {
+    return publicVerifiedMode && a.verification && a.verification.status === 'editorial_excerpt' &&
+      a.editorialModernNote ? '编辑审阅版 · 非逐字原文' : '';
   }
   function render() {
     var v = state.v, data = volCache[v];
@@ -446,7 +462,8 @@
     if (modernNotesLoading) return modernNotesLoading;
     var helper = window.SWHY_READER_MODERN_NOTES ? Promise.resolve() : loadScript('assets/reader-modern-notes.js');
     modernNotesLoading = Promise.all([helper, loadScript('data/modern-notes.js')]).then(function () {
-      modernNotesData = window.SWHY_READER_MODERN_NOTES.read(window.SWHY_MODERN_NOTES, M.builtIds);
+      var api = window.SWHY_READER_MODERN_NOTES;
+      modernNotesData = (publicVerifiedMode ? api.readPublic : api.read)(window.SWHY_MODERN_NOTES, M.builtIds);
       return modernNotesData;
     }).catch(function (error) {
       modernNotesLoading = null;
@@ -475,13 +492,14 @@
     if (!box || !status) return;
     var verified = activeVerifiedArticle();
     var data = volCache[state.v];
-    var a = bookmarkEnabled ? verified :
+    var a = stableRouteEnabled ? verified : !publicVerifiedMode &&
       (data && !bookmarkPendingNav && !routeMessage && !scanNotice ? currentArticle(data) : null);
-    var cards = a ? legacyModernNotes(a, state.v) : [];
+    var cards = a && !publicVerifiedMode ? legacyModernNotes(a, state.v) : [];
     if (a && a.editorialModernNote) cards.unshift(editorialModernNote(a.editorialModernNote));
     cards.push.apply(cards, sourceErratumCards(verified));
+    var api = window.SWHY_READER_MODERN_NOTES;
     var sourced = modernNotesData && verified ?
-      window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, verified) : [];
+      (publicVerifiedMode ? api.publicNotes : api.notes)(modernNotesData, verified) : [];
     sourced.forEach(function (note) {
       cards.push({title:note.title, text:note.text, meta:'助手编写',
         asOf:note.asOf, sourceGroups:[note.sources]});
@@ -622,7 +640,7 @@
     return a && a.sourceId === id && a.verification && (a.verification.status === 'verified' || a.verification.status === 'editorial_excerpt' && a.editorialModernNote) ? a : null;
   }
   function bookmarkExactRoute(request, resolved, data) {
-    if (!bookmarkEnabled || request.bookmarkInvalid || request.externalRoute || resolved.blocked) return false;
+    if (!stableRouteEnabled || request.bookmarkInvalid || request.externalRoute || resolved.blocked) return false;
     var a = data.articles[resolved.n - 1];
     if (!a || bookmarkExactArticle(data, a.sourceId) !== a) return false;
     if (request.id != null) return request.id === a.sourceId;
@@ -636,7 +654,7 @@
     return n == null || matchesNumber();
   }
   function activeVerifiedArticle() {
-    if (!bookmarkEnabled || !bookmarkEligibleRoute || bookmarkPendingNav || routeMessage || scanNotice) return null;
+    if (!stableRouteEnabled || !bookmarkEligibleRoute || bookmarkPendingNav || routeMessage || scanNotice) return null;
     var d = volCache[state.v], a = d && currentArticle(d);
     return a && bookmarkExactArticle(d, a.sourceId) === a ? a : null;
   }
@@ -999,8 +1017,10 @@
     if (routeMessage) { toast('请先选择一篇已收录的文章'); return; }
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
+    var editorialLabel = publicEditorialLabel(a);
     var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
-      ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
+      ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理' +
+      (editorialLabel ? ' · ' + esc(editorialLabel) : '') + '</div>' +
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
     a.paras.forEach(function (txt, i) {

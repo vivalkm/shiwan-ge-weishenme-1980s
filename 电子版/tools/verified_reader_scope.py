@@ -151,7 +151,18 @@ def complete_record(record, checks):
     return bool(when and when.tzinfo and record.get('pdf_pages') and record.get('evidence'))
 
 
-def dataset(g, checks):
+def dataset(g, checks, *, public_article_ids=None):
+    """Admit metadata-qualified bodies; an optional explicit public list narrows only this gate."""
+    requested=None
+    if public_article_ids is not None:
+        require(isinstance(public_article_ids,(list,tuple)) and bool(public_article_ids),
+                'Public article IDs must be a nonempty list or tuple')
+        require(all(isinstance(aid,str) and re.fullmatch(r'[\w]+:[0-9]{3}',aid) for aid in public_article_ids),
+                'Public article IDs must be exact stable ID strings')
+        counts=collections.Counter(public_article_ids)
+        repeated=sorted(aid for aid,n in counts.items() if n>1)
+        require(not repeated,'Duplicate public article IDs: '+', '.join(repeated))
+        requested=set(counts)
     conf=g.json(PREFIX+'tools/pipeline.json')['volumes']
     volumes=[g.json(f'{PREFIX}source/volumes/{vid}.json') for vid in conf]
     require(bool(volumes) and [v['id'] for v in volumes]==conf
@@ -194,6 +205,17 @@ def dataset(g, checks):
                         and rid in positive.get(aid, ())):
                     cleared.add(aid)
     allowed=set(positive) - blocked - (prior-cleared)
+    if requested is not None:
+        unknown=requested-idset
+        held=requested&blocked
+        incomplete=(requested-allowed)-unknown-held
+        missing={aid for aid in requested&allowed if article_path(aid) not in g.objects}
+        errors=[label+': '+', '.join(sorted(group)) for label,group in (
+            ('unknown IDs',unknown),('held IDs',held),('IDs without complete review',incomplete),
+            ('IDs with missing body blobs',missing)) if group]
+        require(not errors,'Public article gate refused: '+'; '.join(errors))
+        allowed &= requested
+
     require(bool(allowed),'No eligible verified text in selected revision')
     g.admit_bodies(allowed)
     return volumes,allowed,open_findings,idset-allowed,positive
@@ -228,7 +250,7 @@ def validate_figure(path,raw):
         raise ValueError(f'Unapproved reader figure type: {path}')
 
 
-def project(g,db,metadata):
+def project(g,db,metadata,*,include_reader_links=True):
     volumes,allowed,open_findings,excluded,positive=metadata
     R,I=trusted_tools(g.root)
     app_schema=g.json('docs/migration/article.schema.json')
@@ -333,38 +355,42 @@ def project(g,db,metadata):
                 i+=1
                 db.execute('INSERT INTO figure VALUES(?,?,?,?,?,?,?,?,?)',
                     (aid,i,'context',None,fig['src'],fig.get('caption'),fig.get('page'),jdump(None),j))
-            # Preserve imported suggestions from eligible articles only.
-            originals.append((aid,a['publication'].get('links',[])))
+            if include_reader_links:
+                # Preserve imported suggestions from eligible articles only.
+                originals.append((aid,a['publication'].get('links',[])))
     counters=collections.Counter()
-    visible_editorial={}
-    for aid,links in originals:
-        for i,link in enumerate(links,1):
-            state,dest,why,candidates=classify(aid,link['v'],link['p'],link['t'],starts,lookup_pages,titles,roots)
-            safe_title=link['t'] if candidates else None # no names imported from excluded targets
-            db.execute('INSERT INTO link_suggestion VALUES(?,?,?,?,?,?,?,?)',
-                       (aid,i,link['v'],link['p'],safe_title,state,dest,why))
-            db.executemany('INSERT INTO link_candidate VALUES(?,?,?,?,?)',
-                           ((aid,i,n,s,reason) for n,(s,reason) in enumerate(candidates,1)))
-            counters[state]+=1
-            if state=='pending_editorial':
-                require(aid not in visible_editorial,f'Duplicated pending case: {aid}')
-                visible_editorial[aid]=i
-    editorial=CHEM|{ASTRO}
-    require(set(visible_editorial)==editorial&allowed,'Known visible editorial exception set changed')
-    for sid in sorted(editorial):
-        vid, printed, candidates = ('天文_1',245,('天文_1:110','天文_1:137')) if sid==ASTRO else (
-            '化学_1',2,('化学_1:001','化学_1:136'))
-        eligible=sid in allowed
-        stem=next(stem for stem,vol in roots.items() if vol==vid)
-        db.execute('INSERT INTO editorial_case VALUES(?,?,?,?,?,?)',
-            (sid,int(eligible),stem,printed,visible_editorial.get(sid),'pending_editorial' if eligible else 'excluded_source'))
-        db.executemany('INSERT INTO editorial_case_candidate VALUES(?,?,?)',
-            ((sid,j,tid) for j,tid in enumerate(candidates,1)))
+    editorial=set()
+    if include_reader_links:
+        visible_editorial={}
+        for aid,links in originals:
+            for i,link in enumerate(links,1):
+                state,dest,why,candidates=classify(aid,link['v'],link['p'],link['t'],starts,lookup_pages,titles,roots)
+                safe_title=link['t'] if candidates else None # no names imported from excluded targets
+                db.execute('INSERT INTO link_suggestion VALUES(?,?,?,?,?,?,?,?)',
+                           (aid,i,link['v'],link['p'],safe_title,state,dest,why))
+                db.executemany('INSERT INTO link_candidate VALUES(?,?,?,?,?)',
+                               ((aid,i,n,s,reason) for n,(s,reason) in enumerate(candidates,1)))
+                counters[state]+=1
+                if state=='pending_editorial':
+                    require(aid not in visible_editorial,f'Duplicated pending case: {aid}')
+                    visible_editorial[aid]=i
+        editorial=CHEM|{ASTRO}
+        require(set(visible_editorial)==editorial&allowed,'Known visible editorial exception set changed')
+        for sid in sorted(editorial):
+            vid, printed, candidates = ('天文_1',245,('天文_1:110','天文_1:137')) if sid==ASTRO else (
+                '化学_1',2,('化学_1:001','化学_1:136'))
+            eligible=sid in allowed
+            stem=next(stem for stem,vol in roots.items() if vol==vid)
+            db.execute('INSERT INTO editorial_case VALUES(?,?,?,?,?,?)',
+                (sid,int(eligible),stem,printed,visible_editorial.get(sid),'pending_editorial' if eligible else 'excluded_source'))
+            db.executemany('INSERT INTO editorial_case_candidate VALUES(?,?,?)',
+                ((sid,j,tid) for j,tid in enumerate(candidates,1)))
     meta={
         'commit':g.commit,'tree':g.tree,'eligible_source_digest':corpus.hexdigest(),
         'scope':'Local-only verified reader; no publication or editable source changes',
         'qualification':'Positive committed review metadata; exclude findings and unresolved earlier-batch exceptions before opening candidate body blobs; then require complete current effective review',
-        'link_policy':'Known historical splits pending; otherwise exact NFC title among same-page current verified starts; no fuzzy/nearest or editorial approval',
+        'link_policy':('Known historical splits pending; otherwise exact NFC title among same-page current verified starts; no fuzzy/nearest or editorial approval'
+                       if include_reader_links else 'Text-only projection; reader link records omitted'),
         'volume_count':len(volumes),'manifest_id_count':len(allowed)+len(excluded),
         'verified_article_count':len(titles),'excluded_id_count':len(excluded),
         'link_dispositions':dict(counters),'editorial_cases':len(editorial),

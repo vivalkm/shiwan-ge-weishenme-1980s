@@ -63,6 +63,17 @@ page link targeted the newly restored flight sound start on page 145.
 
 ## During C6 and C7
 
+Astronomy I C6-B156 split the legacy combined item `天文_1:110`, whose
+printed start was 245. ID `天文_1:110` now starts on printed page 244
+with the Altair and Vega article. The nebula article starts on printed
+page 245 under the new stable ID `天文_1:137`. The existing incoming link
+from `动物_2:128` still uses the combined title and targets page 245.
+That page now opens the nebula article. The intended destination of the
+old link remains ambiguous for the C7 link audit. Static HTML filenames
+follow print order, so the new nebula article is exported as `111.html`
+and subsequent filenames in this volume advance by one. Editable IDs
+for those articles are preserved.
+
 - Continue the [scan review workflow](migration/page-mapping-and-review.md).
   Preserve existing article and surviving block IDs. Assign fresh IDs to
   recovered material. Keep the manifest in print order.
@@ -152,3 +163,9 @@ Chemistry pair, restored Physics opening, and an illustrated Animals article.
 SQLite, the browser delivery format, AI providers and a server are open
 implementation choices. Try static offline delivery first. Add a service only
 if measured search, deployment or synchronization needs justify one.
+
+### Mathematics I C6-B163–178 link checks
+
+- Restored eight independently headed entries as stable Math I IDs 120–127 in scan order. Existing IDs and link destinations were not renumbered.
+- Checked source links to corrected Math I titles. C7 should normalize legacy link text for 022 (printed 51), 030 (65), 049 (124), 052 (129), and 056 (139); the target page and stable ID are unchanged. The reader build derives visible link titles from the destination.
+- Keep the distinct Astronomy I 110/137 legacy link disposition noted above.
