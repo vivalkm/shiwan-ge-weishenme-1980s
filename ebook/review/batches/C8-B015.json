@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B015",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:086"
+  ],
+  "pdf_pages": [
+    156
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:086": "7159628c59efad55fe442338af94823c3f0d3bd9475f381cd7b9d8a29dd84918"
+  },
+  "created_at": "2026-12-20T06:13:07.325Z",
+  "completed": [],
+  "remaining": [
+    "物理_2:086"
+  ],
+  "findings": [
+    "F094"
+  ],
+  "unresolved": [
+    "F094 remains open; untouched passages and reader admission unchanged."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/086.json",
+    "review/findings/F094.json",
+    "review/records/article-C8-B015-physics_2-086-partial.json",
+    "review/batches/C8-B015.json",
+    "review/evidence/pilot/c8-b015-lamp-efficiency.png"
+  ],
+  "reviewed_pdf_pages": [
+    156
+  ],
+  "record_ids": [
+    "article-C8-B015-物理_2-086-partial"
+  ],
+  "observations": [
+    "Visually checked the lamp-efficiency phrase in p001 only, PDF 156 / printed 142, 235 dpi grayscale crop at relative box [0.31, 0.139, 0.68, 0.174]."
+  ],
+  "next_action": "Plants I 124, PDF 290 / printed 275, p001: check the two missing 的; keep F028 open."
+}
