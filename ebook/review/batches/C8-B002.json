@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B002",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:066"
+  ],
+  "pdf_pages": [
+    141,
+    142
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:066": "e6583150e1a854ec575137aaa7ead7e8e30f7a79b3ec2a774f6f9d993f1b6d68"
+  },
+  "created_at": "2026-12-20T05:14:17.274662+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_2:066"
+  ],
+  "findings": [
+    "F042"
+  ],
+  "unresolved": [
+    "F042 remains open. This is a bounded scan review."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/066.json",
+    "review/records/article-C8-B002-plants_2-066-partial.json",
+    "review/batches/C8-B002.json",
+    "review/findings/F042.json",
+    "review/evidence/pilot/c8-b002-soap-pod-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    141
+  ],
+  "record_ids": [
+    "article-C8-B002-植物_2-066-partial"
+  ],
+  "observations": [
+    "Compared the heading and the first three paragraphs. The drawing next to them on PDF 141 has no printed caption, and the figure record correctly leaves it empty."
+  ],
+  "next_action": "Check the caption and original gloss in Plant I article 007 on PDF pages 29–30."
+}

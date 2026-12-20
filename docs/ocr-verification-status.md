@@ -34,7 +34,8 @@ scan-only restorations. No owner decision is pending for routine work.
 ## Scan follow-up checkpoint
 
 - [C8-B001](../ebook/review/batches/C8-B001.json) — 物理_2:083, PDF 151: bounded scan correction recorded; F092 remains open. `review.py status` passed with 1,635 verified articles and 166 open findings.
-- Next: Recheck Plant II article 066 on PDF 141 with the saved heading crop.
+- [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。
+- Next: Check the caption and original gloss in Plant I article 007 on PDF pages 29–30.
 
 ## Review rules
 
