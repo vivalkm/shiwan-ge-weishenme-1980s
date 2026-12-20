@@ -47,7 +47,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B011](../ebook/review/batches/C8-B011.json) — 植物 I 080，PDF 193／印刷 178：按原书篇名在问号前补回右引号。F016 保留，正文和收录状态不变。
 - [C8-B012](../ebook/review/batches/C8-B012.json) — 植物 I 069，PDF 166／印刷 151：恢复完整蒸腾对照图（太阳、阔叶植物和仙人掌），去掉误当图注的正文 OCR。原图没有图注；F015 保留，正文和收录状态不变。
 - [C8-B013](../ebook/review/batches/C8-B013.json) — 物理 II 095，PDF 172／印刷 158：p004「效应相互抵消、因此，物在」改回「效应相互抵消。因此，物质在」。F095 保留。
-- Next: Physics II 086, PDF 156 / printed 142, p001: compare the character before 发光效率高 only; keep F094 open. Chemistry I 007, PDF 32–33 / printed 18–19, opening p001: check 「瑞典的一个药房」 and 「瓶瓶罐罐」 separately.
+- [C8-B014](../ebook/review/batches/C8-B014.json) — 化学 I 007，PDF 32–33／印刷 18–19：p001 开篇按原书还原「在瑞典的一个药房里」和「瓶瓶罐罐」。只核对开头一句，暂不收录。
+- Next: Physics II 086, PDF 156 / printed 142, p001: check the character before 发光效率高; keep F094 open. Plants I 124, PDF 290 / printed 275, p001: check the two potentially missing 的; keep F028 open.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules

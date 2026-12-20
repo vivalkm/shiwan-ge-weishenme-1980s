@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B014",
+  "status": "blocked",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:007"
+  ],
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:007": "87daa07c533f00128c7c34a40b9dcf9fa05c7e3d52f3be5d96ce16b0c4827da1"
+  },
+  "created_at": "2026-12-20T06:12:03.515Z",
+  "completed": [],
+  "remaining": [
+    "化学_1:007"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The existing review-index exclusion and prior metadata-only draft remain; no whole-article or page verification changed."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/007.json",
+    "review/evidence/pilot/c8-b014-printed-jars.png",
+    "review/records/article-C8-B014-chemistry_1-007-partial.json",
+    "review/batches/C8-B014.json",
+    "review/evidence/pilot/c8-b014-swedish-pharmacy.png"
+  ],
+  "reviewed_pdf_pages": [
+    32,
+    33
+  ],
+  "record_ids": [
+    "article-C8-B014-化学_1-007-partial"
+  ],
+  "observations": [
+    "Visually compared only the opening historical sentence in p001 across PDF 32–33 / printed 18–19. Evidence clips at 2.8x grayscale: page 32 Rect(196, 858, 401, 902); page 33 Rect(95, 141, 413, 174). No later paragraphs, procedure or byline checked."
+  ],
+  "next_action": "Physics II 086, PDF 156 / printed 142 p001: compare the character before 发光效率高. Plants I 124, PDF 290 / printed 275 p001: compare the two missing instances of 的."
+}
