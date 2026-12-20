@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B104",
+  "status": "in_progress",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:087"
+  ],
+  "pdf_pages": [
+    189
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:087": "fa0186a6ca0d975cab4cce3be2ca06f0ea651a5a7a6cc37a356c12a5acae8aaf"
+  },
+  "created_at": "2026-12-20T23:05:07.138802+00:00",
+  "completed": [],
+  "remaining": [
+    "化学_1:087"
+  ],
+  "findings": [],
+  "unresolved": [
+    "This specific correction is a one-line comparison, not a new full-article attestation. All other text, illustrations and publication settings are untouched."
+  ],
+  "changed_files": [
+    "source/articles/chemistry_1/087.json",
+    "review/records/article-C8-B104-chemistry_1-087-partial.json",
+    "review/batches/C8-B104.json",
+    "review/evidence/pilot/c8-b104-iridium-stability-line.png"
+  ],
+  "reviewed_pdf_pages": [
+    189
+  ],
+  "record_ids": [
+    "article-C8-B104-化学_1-087-partial"
+  ],
+  "observations": [
+    "Restored a single missing 的 from original PDF 189. No separate insertion, removal or change to publication settings."
+  ],
+  "next_action": "Leave one-line verification attached to this correction and continue the independent article queue."
+}

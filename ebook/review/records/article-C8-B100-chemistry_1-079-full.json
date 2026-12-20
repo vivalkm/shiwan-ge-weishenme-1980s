@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B100-化学_1-079-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:079",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "e4adf719b47a109e90e62b66bb0da6ed73b81d88d271aa4a2ebff284cf64b2d2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:05:43.298Z",
+  "method": "Compared the complete native article on PDF 173–174 (printed 159–160), including original title, body, both element illustrations, labels and closing credit 叶永烈. Confirmed PDF 175 starts a distinct title about reactive metals and is not part of this article. Historical cesium and medical statements are preserved as original print, with current hazard context distinct from the transcription.",
+  "pdf_pages": [
+    173,
+    174
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005, p006, p008",
+      "before": "Missing characters and a broken dash in the legacy text.",
+      "after": "Restored 很好的镜子, 救火龙头——, 镓和铊的合金 and 铯的熔点 according to the original.",
+      "why": "Visually compared exact printed words. Kept the original quoted historical claims and printed mineral glyph unchanged."
+    },
+    {
+      "target": "fig-gallium-element, fig-cesium-element",
+      "before": "Two original element cartoons absent.",
+      "after": "Complete native images on pages 159 and 160, including original element data and labels.",
+      "why": "Tightly cropped both graphics without surrounding body text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Original heading, opening text and gallium cartoon; visual proof grayscale 3× Rect(117,249,380,419)."
+    },
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Body and original cesium cartoon grayscale 3× Rect(68,563,274,766), closing byline 叶永烈. Next article on PDF 175 is distinct."
+    }
+  ],
+  "images": []
+}

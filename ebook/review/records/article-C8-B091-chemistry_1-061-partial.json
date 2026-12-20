@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B091-化学_1-061-partial",
+  "kind": "article_transcription",
+  "article_id": "化学_1:061",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ac9acaf7ec595a89e058bac1114bb81596cb0580ebd7c16f0d0d8c0f8a56ca61",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:04:09.498Z",
+  "method": "Compared safe discussion in p001–p004 and p006 against PDF 138–139 / printed 124–125, and recorded native standalone first-use gloss for 钯 with grayscale 2.5× crop Rect(425,404,546,445), PDF 138. No prose OCR changes needed in the compared passages. The pinned pinyin library independently generates bǎ.",
+  "pdf_pages": [
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "Original standalone gloss not documented",
+      "after": "钯 [bǎ], PDF 138 / printed 124",
+      "why": "Keep the original printed gloss in evidence; the source and optional generated pinyin remain unchanged."
+    }
+  ],
+  "unresolved": [
+    "The separate operational explosion example in p005 remains out of scope and unverified; no original method, source blocks, editorial or admission state were changed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b091-palladium-original-gloss.png",
+      "sha256": "5b88a9ac71c3aafe2cdc77bd74fcf5cbe93584a3877d81774711011ea5781930",
+      "pdf_pages": [
+        138
+      ]
+    }
+  ]
+}
