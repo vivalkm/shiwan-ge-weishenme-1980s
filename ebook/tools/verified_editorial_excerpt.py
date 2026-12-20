@@ -18,18 +18,7 @@ SAFETY = 'https://eclipse.aas.org/eye-safety'
 
 # Additional, explicitly scoped science excerpts. Seal exactly the reviewed
 # public entry and the original-scan crops; never admit the archived body.
-SCIENCE_EXCERPTS = {
-    '物理_2:046': {
-        'entry_sha256': 'ebfb1df2a7071ebed71d3fb02047231b4661e902e5dacd32b7178e1039757cc6',
-        'crops': {
-            'science-046-heading.png': '6fe8a99c9e12344a9de6773c2faadc8b6275908e64e6d3113b85693d8659d1a5',
-            'science-046-basin.png': '56684f6b88b88c35ef83bb51d5fbf555db7a1d05d7cf3c0f482814ad6f3a9dc9',
-            'science-046-refraction-start.png': 'e8f6d895242cd7e83bbc3069643700ad46672628c5b86486d9198b86e77b9bd2',
-            'science-046-refraction-cont.png': '8e0c5d22ea44f9a0860b31c0d6b1f9219dd941154f6792ba4e76abefa44bdc5c',
-            'science-046-refraction-end.png': '1623bdac51835911fa9447164cd467b9ad3a74f7a010fc319092c09f0fff35d3',
-        },
-    },
-}
+SCIENCE_EXCERPTS = {}
 
 def read_excerpt(frozen, db):
     raw = frozen.read(REGISTRY)

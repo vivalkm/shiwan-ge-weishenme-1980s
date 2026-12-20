@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B067-物理_2-046-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:046",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f39c6f633975fbcda2ee9dac9cf1082207ba418965e0adab45118a982e9ef74a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T22:39:36.466991+00:00",
+  "method": "Visually read the native scans PDF 82–84 against the OCR. Restored two original uncaptioned figures, the paragraph break and the byline. The owner confirmed 想 on the faded opening line (B064). End located immediately before the next distinct title on PDF 84.",
+  "pdf_pages": [
+    82,
+    83,
+    84
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "body, byline and figures",
+      "before": "Unreviewed OCR; both original illustrations absent.",
+      "after": "Complete scan-checked text and both illustrations, in source order.",
+      "why": "Read all three native pages and retained the closing example as originally printed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 82,
+      "view": "full_page",
+      "note": "Visually checked the part of the original article on this page."
+    },
+    {
+      "pdf_page": 83,
+      "view": "full_page",
+      "note": "Visually checked the part of the original article on this page."
+    },
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Visually checked the part of the original article on this page."
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/restored/physics_2/046-basin-refraction.png",
+      "sha256": "dc1848bbf49fbf6ca89fbdf605b4eaa5b9172fd835430d0a8308166a626bb782",
+      "pdf_pages": [
+        82
+      ]
+    },
+    {
+      "path": "assets/restored/physics_2/046-stream-refraction.png",
+      "sha256": "ca67dd42bfc3e43ff0de710fa70ec68bbd730df813eea7e20a1c697076c1712d",
+      "pdf_pages": [
+        83
+      ]
+    }
+  ]
+}
