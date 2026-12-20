@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B011",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:080"
+  ],
+  "pdf_pages": [
+    193
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:080": "e0f82d2f1bfea317c8916f188e9b6dfcf7b75031c7977a1ff40ad982c73eb2a6"
+  },
+  "created_at": "2026-12-20T06:09:42.408Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:080"
+  ],
+  "findings": [
+    "F016"
+  ],
+  "unresolved": [
+    "F016 remains open; no whole-article result or reader admission changed."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/080.json",
+    "review/findings/F016.json",
+    "review/records/article-C8-B011-plants_1-080-partial.json",
+    "review/batches/C8-B011.json",
+    "review/evidence/pilot/c8-b011-wild-grass-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    193
+  ],
+  "record_ids": [
+    "article-C8-B011-植物_1-080-partial"
+  ],
+  "observations": [
+    "Visually checked only the printed two-line heading, PDF 193 / printed 178. Evidence: unrotated crop Rect(215, 721, 554, 820) at 3x grayscale. No body or byline reviewed."
+  ],
+  "next_action": "Plants I 069, PDF 166 / printed 151: compare the entire uncaptained transpiration drawing to the incomplete context asset; keep the body untouched."
+}

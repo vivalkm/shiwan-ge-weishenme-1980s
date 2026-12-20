@@ -44,7 +44,8 @@ scan-only restorations. No owner decision is pending for routine work.
 - [C8-B009](../ebook/review/batches/C8-B009.json) — 气象 I 136，PDF 277／印刷 262：正本篇名「消薯」改为「消雾」，只核对篇名；F064 仍开放，正文和收录状态不变。
 - Plant II 123 follow-up: the verified split article Plants II 153 already has the uncaptained seedling drawing immediately after p001 and has both 的 and the comma. Do not duplicate the drawing in the combined archive; F052 remains open.
 - [C8-B010](../ebook/review/batches/C8-B010.json) — 地学 I 118，PDF 283／印刷 270：遥感数据处理图的三处标注改为「视频磁带」「数据处理系统」「已曝光的胶片」。不改正文、相邻插图或收录状态。
-- Next: Plants I 080, PDF 193 / printed 178: confirm the closing quote sits before the question mark in the heading only. Stay within the 277 review-index entries.
+- [C8-B011](../ebook/review/batches/C8-B011.json) — 植物 I 080，PDF 193／印刷 178：按原书篇名在问号前补回右引号。F016 保留，正文和收录状态不变。
+- Next: Plants I 069, PDF 166 / printed 151: compare the entire uncaptained transpiration drawing to the incomplete context asset; keep the body untouched.
 - Validation: `review.py status` and 133 frontend tests pass. The 1,635 verified originals, 166 open findings and 277 exceptions are unchanged. The refreshed reader data matches the new figure order and Earth I 092 wording/search. The broader Edge smoke still stops at the unchanged Animal I 007 inline-gloss fixture, which expects brackets already absent from the source.
 
 ## Review rules
