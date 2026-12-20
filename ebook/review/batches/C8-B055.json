@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B055",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:007"
+  ],
+  "pdf_pages": [
+    29
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:007": "a641903d40a439e88ceeb70b2ff02eef3bbc2d533537d503a64de44e8265fc14"
+  },
+  "created_at": "2026-12-20T22:10:02.522Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:007"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F009 remains open and its earlier evidence links remain untouched."
+  ],
+  "changed_files": [
+    "source/context/illus.json",
+    "review/records/article-C8-B055-plants_1-007-partial.json",
+    "review/batches/C8-B055.json",
+    "assets/restored/plants_1/007-complete-rauvolfia.png"
+  ],
+  "reviewed_pdf_pages": [
+    29
+  ],
+  "record_ids": [
+    "article-C8-B055-植物_1-007-partial"
+  ],
+  "observations": [
+    "Compared only the original botany artwork on PDF 29 / printed 14. Grayscale 3x Rect(69,293,326,609), SHA-256 aebf5c58b607fd94c1430a1513e8f506431a1e52bd49fe9c0aed8ee48236d20b. Body and other figures unchanged."
+  ],
+  "next_action": "Meteorology I 128, PDF 262–263 / printed 247–248: check whether the two air-pressure figures are complete or omit any printed labels."
+}
