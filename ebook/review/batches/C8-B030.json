@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B030",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:119"
+  ],
+  "pdf_pages": [
+    219
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:119": "0d13f5f2f0054e79c30b568021899f4e839a9959375e2a81b3482f20d1797eee"
+  },
+  "created_at": "2026-12-20T18:58:16.817Z",
+  "completed": [],
+  "remaining": [
+    "物理_2:119"
+  ],
+  "findings": [
+    "F096"
+  ],
+  "unresolved": [
+    "F096 stays open; the existing review-index status and unrelated passages were not changed."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/119.json",
+    "review/findings/F096.json",
+    "review/records/article-C8-B030-physics_2-119-partial.json",
+    "review/batches/C8-B030.json",
+    "review/evidence/pilot/c8-b030-chip-p001.png"
+  ],
+  "reviewed_pdf_pages": [
+    219
+  ],
+  "record_ids": [
+    "article-C8-B030-物理_2-119-partial"
+  ],
+  "observations": [
+    "Visual scan comparison of the indicated p001 only, PDF 219 / printed 205. Grayscale 2x crop Rect(94,315,685,465). No other passages or release status changed."
+  ],
+  "next_action": "Chemistry II 008, PDF 30 / printed 17: compare both fabric labels."
+}
