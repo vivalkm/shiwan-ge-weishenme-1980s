@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B153-化学_2-060-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:060",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "6e59eebc51e3e250f4ec2bc48f31f3dbdfb1b53f596cf85133828514f31015ec",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:36:51.003Z",
+  "method": "Compared the complete source on PDF 136–137 / printed 123–124: native title, six paragraphs, three illustration units and their labels, formula, 叶永烈 byline, and the subsequent independent 061 title. Historical explanations of routine disinfection are preserved as book text, not medical instructions; current science and safe product use are covered separately.",
+  "pdf_pages": [
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "CzE,OH",
+      "after": "C₂H₅OH",
+      "why": "The exact printed ethanol formula on PDF 136 has 2 and 5 in subscripts."
+    },
+    {
+      "target": "p003/p004/p006",
+      "before": "OCR shortened one dash, two 的, and a clause comma.",
+      "after": "Restored scan-exact marks and grammatical particles.",
+      "why": "Original p003 continues from PDF 136 to 137; p004 and p006 are on PDF 137."
+    },
+    {
+      "target": "Illustrations and source mapping",
+      "before": "No exact paragraph PDF attribution, and incomplete trailing legacy art.",
+      "after": "Added native page attribution and placed three original figures beside their associated prose, without trailing duplication.",
+      "why": "Three image units confirmed from original pages."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Printed 123: article begins below previous byline. p001–p002 and p003 opening; uncaptained clinic scene 2.1× gray Rect(402,716,621,914)."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Printed 124: p003 remainder through p006, author 叶永烈 and next independent heading 《汽油、酒精能结冻吗？》. Native upper cartoon 2.1× gray Rect(73,107,306,266), labels 细菌 / 稀酒精. Native strip 2.1× gray Rect(368,415,584,762) with three 纯酒精 labels."
+    }
+  ],
+  "images": []
+}

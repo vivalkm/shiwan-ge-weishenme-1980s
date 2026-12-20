@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B155-化学_2-062-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:062",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "fa749df686e2304fd51c99013a812ed88fa0ec0cdf637b2bdcb7252bd667fc3d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:36:06.839395+00:00",
+  "method": "Visually compared all original article regions on PDF 139–141 / printed 126–128: heading, body and run-on boundary, numbers, the original uncaptioned illustration, and author. Historical prevention advice remains original.",
+  "pdf_pages": [
+    139,
+    140,
+    141
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-gasoline-skin",
+      "before": "omitted original uncaptioned illustration",
+      "after": "assets/restored/化学_2/062-gasoline-skin.png",
+      "why": "Restored complete printed artwork from PDF 140 around the discussion it illustrates, retaining the intact original drawing."
+    },
+    {
+      "target": "p002",
+      "before": "不大一样—-汽油",
+      "after": "不大一样——汽油",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p002",
+      "before": "从石油中分离出来，",
+      "after": "从石油中分离出来的，",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "在人体皮肤上",
+      "after": "在人体的皮肤上",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "保护皮肤。",
+      "after": "保护皮肤的。",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p005",
+      "before": "有相当的穿透性，",
+      "after": "有相当穿透性的，",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "航空用汽油",
+      "after": "航空用的汽油",
+      "why": "Exact correction from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Printed 126: distinct title after previous article signature, then p001 and opening of p002."
+    },
+    {
+      "pdf_page": 140,
+      "view": "full_page",
+      "note": "Printed 127: continued p002 plus uncaptioned native worker drawing, p003–p006."
+    },
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "Printed 128: p007–p008, Liu signature 刘有常 before distinct next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b151-gasoline-skin-byline.png",
+      "sha256": "2373032c38e0e24f7572aa67cc1f57e87b275db02114127e9c1177689ae9a865",
+      "pdf_pages": [
+        141
+      ]
+    }
+  ]
+}

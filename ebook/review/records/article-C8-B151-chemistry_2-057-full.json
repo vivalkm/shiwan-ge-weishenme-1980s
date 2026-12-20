@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B151-化学_2-057-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:057",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "798f391c3a220e37df21b823c1977a522a03726fe01a66273f5c546ac5f4e139",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:32:57.746546+00:00",
+  "method": "Visually compared all original article regions on PDF 131–132 / printed 118–119: heading, body and run-on boundary, numbers, labels and formula typography in original figure, and author. This is a general historical overview of industrial cellulose conversion without operating conditions.",
+  "pdf_pages": [
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cellulose-ethanol",
+      "before": "omitted original conceptual process figure",
+      "after": "assets/restored/化学_2/057-cellulose-ethanol.png",
+      "why": "Restored complete printed artwork from PDF 132 around the discussion it illustrates, retaining original labels."
+    },
+    {
+      "target": "p002",
+      "before": "“一家人”都是",
+      "after": "“一家人”——都是",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p002",
+      "before": "单糖分子脱水后组成。",
+      "after": "单糖分子脱水后组成的。",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "在稀硫酸帮助下",
+      "after": "在稀硫酸的帮助下",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "一呵木屑",
+      "after": "一吨木屑",
+      "why": "Exact correction from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "开辟新原料来源",
+      "after": "开辟新的原料来源",
+      "why": "Exact correction from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Printed 118: original title between previous signature and p001–start of p003; confirmed exact dash and particles."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Printed 119: original figure, continued p003, p004 and author 叶树滋 before distinct next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b151-cellulose-ethanol-byline.png",
+      "sha256": "472df9a126c22749a6fde742a0c8d2c8d9c5e811046f715268b4784a9588ca00",
+      "pdf_pages": [
+        132
+      ]
+    }
+  ]
+}

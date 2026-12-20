@@ -4868,6 +4868,93 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_2:057",
+      "articleTitle": "为什么木屑能做酒精？",
+      "contentSha256": "798f391c3a220e37df21b823c1977a522a03726fe01a66273f5c546ac5f4e139",
+      "note": {
+        "text": "木材中的纤维素经工业处理可转化为糖，微生物再把糖转化成乙醇。这一段和插图介绍的是工厂里的过程，不是家庭实验。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：乙醇生产的安全风险",
+            "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-5"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家照做：腐蚀性酸会灼伤，加热和蒸馏时的酒精蒸气也易燃。工业酒精不能当饮料。",
+          "affectedBlocks": [
+            "p003"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:059",
+      "articleTitle": "烧酒为什么用火柴点得着，黄酒却点不着？",
+      "contentSha256": "09e4d9da44a73ee0a2433914cdcc7b6b582d6318090255cbc35c9bd041e04843",
+      "note": {
+        "text": "火焰燃烧的是液面逸出的酒精蒸气，不是液体本身。能否点着还受温度、浓度和通风影响，不能把原书的对照当作鉴别酒类的方法。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：乙醇蒸气和火灾风险",
+            "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-5"
+          }
+        ],
+        "safety": {
+          "warning": "不要用火柴试酒，也不要尝试文中的酒精处理实验。酒精蒸气能突然引燃，火焰可能不易看见。",
+          "affectedBlocks": [
+            "p001",
+            "p002"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:060",
+      "articleTitle": "为什么纯酒精反而不能杀菌？",
+      "contentSha256": "6e59eebc51e3e250f4ec2bc48f31f3dbdfb1b53f596cf85133828514f31015ec",
+      "note": {
+        "text": "酒精能使微生物的蛋白质失去原有结构，适量的水有助于这一过程。因此浓度并非越高越好。原书把这种现象解释成细菌外面结了一层硬膜；现代资料不把它归结为这样一层膜。酒精消毒也不等于灭菌。",
+        "sources": [
+          {
+            "title": "美国疾控中心：酒精类消毒剂",
+            "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要自行配制或用酒精代替医疗灭菌；日常消毒请按合适产品的标签使用，并远离火源。",
+          "affectedBlocks": [
+            "p004",
+            "p005"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "化学_2:062",
+      "articleTitle": "为什么经常用汽油擦手不好？",
+      "contentSha256": "fa749df686e2304fd51c99013a812ed88fa0ec0cdf637b2bdcb7252bd667fc3d",
+      "note": {
+        "text": "原书提到的含铅车用汽油是历史背景。美国已淘汰公路车辆使用的含铅汽油，但部分活塞式飞机仍使用含铅燃料。无铅汽油也会刺激皮肤，并且容易着火。",
+        "sources": [
+          {
+            "title": "美国 NIOSH：汽油的健康与易燃风险",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0299.html"
+          },
+          {
+            "title": "美国环保署：空气中的铅",
+            "url": "https://www.epa.gov/lead/lead-air"
+          }
+        ],
+        "safety": {
+          "warning": "不要用汽油洗手，也不要靠近火源。汽油会刺激皮肤，蒸气也容易着火。",
+          "affectedBlocks": [
+            "p001",
+            "p007"
+          ]
+        }
+      }
     }
   ]
 }

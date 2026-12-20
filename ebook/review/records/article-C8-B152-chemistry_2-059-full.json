@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B152-化学_2-059-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:059",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "09e4d9da44a73ee0a2433914cdcc7b6b582d6318090255cbc35c9bd041e04843",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:34:34.885Z",
+  "method": "通读扫描原页，核对篇首、结尾、署名、正文数字和标点，并按原段复原正文与原图。",
+  "pdf_pages": [
+    134,
+    135,
+    136
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "漏两处「的」，与下一段合并",
+      "after": "恢复「几千年的历史」和书名之前的「的」，按原书分段",
+      "why": "PDF 134–135 的跨页正文与原书缩进。"
+    },
+    {
+      "target": "p002/p006、p004/p007",
+      "before": "两个段界误连",
+      "after": "保留原段落及前段句号；新块保留独立位置",
+      "why": "PDF135–136 原文分段明确。"
+    },
+    {
+      "target": "fig-rice-liquor-ethanol-comparison",
+      "before": "缺原书插图",
+      "after": "恢复黄酒与烧酒对照原图，保留原图内注记",
+      "why": "图位于 PDF135，原图所印文字不另造图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "印刷页121，上一篇署名之后出现本篇标题，正文跨页。"
+    },
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "印刷页122，原段界核对；图区 [80,472,309,901]，SHA-256 b68f2dc7d6618fa41d91801ae48a97b2a132f1dd9222fdb087832211844fcf9d。"
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "印刷页123；接续篇内段落并以（叶永烈）终止，下面是下一篇题目。"
+    }
+  ],
+  "images": []
+}
