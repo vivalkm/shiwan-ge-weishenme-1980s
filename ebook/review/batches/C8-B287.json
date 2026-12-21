@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B287",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:002"
+  ],
+  "pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:002": "4646923aa97bb41a840117beb6d1a99e821f1259a6b8361fbc1095219cfdcbee"
+  },
+  "created_at": "2026-12-21T01:05:18.799Z",
+  "completed": [
+    "植物_1:002"
+  ],
+  "sealed_articles": {
+    "植物_1:002": "article-C8-B287-植物_1-002-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/002.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B287-plants_1-002-full.json",
+    "review/batches/C8-B287.json"
+  ],
+  "reviewed_pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "record_ids": [
+    "article-C8-B287-植物_1-002-full"
+  ],
+  "observations": [
+    "Native PDF19/printed4 shows intact two-row vibration art beside the interior of p003, without a paragraph break. Reader puts it before its descriptive p003, leaving the paragraph and image bytes unchanged."
+  ],
+  "next_action": "Confirm figure blocks occur once in order p002, fig-cell-wall, fig-cell-wall-vibration, p003, with no trailing gallery copy."
+}

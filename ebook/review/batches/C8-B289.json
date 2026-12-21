@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B289",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:059"
+  ],
+  "pdf_pages": [
+    141,
+    142
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:059": "d089f987e486fdaf2b26e4dbe0e24b6ea26b5d3cb1abeb89b074651efa398afb"
+  },
+  "created_at": "2026-12-21T01:07:13.158Z",
+  "completed": [
+    "植物_1:059"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "植物_1:059": "article-C6-B208-植物_1-059-d089f987e4"
+  },
+  "findings": [
+    "F178"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "review/batches/C8-B289.json",
+    "review/findings/F178.json",
+    "source/context/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    141,
+    142
+  ],
+  "record_ids": [
+    "article-C6-B208-植物_1-059-d089f987e4"
+  ],
+  "observations": [
+    "Independently reread native PDF141–142/printed 126–127, including the separate heading, original uncaptained botanical drawing, complete botany prose and closing 褚瑞芝 byline. Printed 127 then opens separate :060 latex title. Reuse valid exact C6-B208 native seal; source, art and confirmed extents are unchanged.",
+    "Rechecked F178 on the actual source page. Original p005 reports historical uses and a color-based evaluation of already-prepared plant material, not an ingestible recipe, medication dose, treatment schedule, pesticide preparation, or operational toxic handling. Separate generic pest-use claim neither identifies a preparation nor gives application instructions.",
+    "Treat appearance and red exudate as original historical observations, not proof of modern identity, composition, quality, or medical effectiveness. Keep the original wording and contextualize before p005."
+  ],
+  "next_action": "Before reader admission, add an always-visible sourced note before p005. Make clear that old medicinal claims are historical, red appearance alone cannot confirm species or effectiveness, and readers should not use a wild plant as a remedy or pesticide."
+}

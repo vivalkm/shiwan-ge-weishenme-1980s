@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B287-植物_1-002-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:002",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "8de049a5e74b187634bc08af4d60c21666a5e9b0de75370bc27c23cd25dea94d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:05:18.799Z",
+  "method": "Targeted visual reread of the native placement and completeness of the remaining vibration illustration. Title, byline, transcription, applicable quantities, and original extent were previously checked; carries forward article-C8-B005-植物_1-002-4646923aa9 and the full original comparison article-C5-P07-植物_1-002-57393d737d. Image bytes and paragraph text are unchanged.",
+  "pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cell-wall-vibration",
+      "before": "Trailing gallery assets/restored/植物_1/002-vibration.png",
+      "after": "Existing image inline after fig-cell-wall and immediately before p003; no independent printed caption.",
+      "why": "PDF19 / printed 4 has the two-row vibration drawing on the lower right alongside the interior of p003 near the paragraph's pressure discussion. It illustrates the first experiment described at the opening of p003. In the linear reader place it beside that passage, without splitting the original paragraph or postponing the image until after its PDF20 continuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Original title/start and transcription evidence carried forward from article-C8-B005-植物_1-002-4646923aa9; source unchanged."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Printed 4. The first diagram is already inline; second lower-right diagram has two completed rows, both original 振动 labels and no separate caption. The upper row is adjacent to the line about the formation of turgor in the still-continuous p003; its subject corresponds to p003's first experiment. Existing complete image retained and attached beside the intact p003 in linear order."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed 5. Opening lines continue p003 and article ends before the distinct pollen heading; existing source and prior article-C8-B005-植物_1-002-4646923aa9 evidence unchanged."
+    }
+  ],
+  "images": []
+}

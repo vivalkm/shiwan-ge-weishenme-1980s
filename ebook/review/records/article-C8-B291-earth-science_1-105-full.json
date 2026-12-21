@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B291-地学_1-105-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:105",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "6fa1233de966d96acca432df45f726b3ceba4cbf6cc9dc70ae463559f9e9baac",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:08:00.271Z",
+  "method": "Renewed C6-B130 full native verification after a structural-only illustration-placement correction. Confirmed page-foot position on PDF254, sentence continuity onto PDF255, absence of a printed caption, and completeness of the embedded image. No body wording, art bytes, caption metadata, title, credit or extent altered.",
+  "pdf_pages": [
+    253,
+    254,
+    255
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig026",
+      "before": "after p004",
+      "after": "after p003, before p004",
+      "why": "PDF254 prints the terrace illustration after the initial part of p003; PDF255 finishes that single sentence before a separate p004. Moving it before p004 corrects the native order without splitting the preceding sentence."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Printed p240: inherited complete C6-B130 comparison for the preceding boundary, target heading and opening text. No source text or boundary affected by the figure move."
+    },
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Printed p241: the terrace illustration is at the foot of the page after the initial part of p003. Complete native current artwork matches (horizon and peripheral field lines included). No standalone printed caption."
+    },
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Printed p242: the first line completes the sentence in p003; p004 begins separately with the green-cover comparison. p005 and the credited ending precede the distinct :106 heading. Keep the sentence together and place the illustration immediately before p004."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b291-loess-figure-before-page-turn.png",
+      "sha256": "41cc975afd932ae6f6c099df4a50ea7275d6316b4ae016f3bba0951f66a3fc83",
+      "pdf_pages": [
+        254
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b291-loess-continuation-and-conservation-paragraph.png",
+      "sha256": "05250754cbe9b5b9260b0bd68fe30c288f5bc6188bf9e5e5d8e90cb181272935",
+      "pdf_pages": [
+        255
+      ]
+    }
+  ]
+}

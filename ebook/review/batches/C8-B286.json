@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B286",
+  "status": "complete",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:032"
+  ],
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:032": "eaf9e8961f00c847f5e08900c968fba989c2a5f403a8f86d788c0e089b6a865c"
+  },
+  "created_at": "2026-12-21T01:04:41.610Z",
+  "completed": [
+    "地学_1:032"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "地学_1:032": "article-C8-B286-地学_1-032-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/earth-science_1/032.json",
+    "review/records/article-C8-B286-earth-science_1-032-full.json",
+    "review/batches/C8-B286.json",
+    "review/evidence/pilot/c8-b286-earthquake-figure-before-page-turn.png",
+    "review/evidence/pilot/c8-b286-earthquake-continuation-and-wave-paragraph.png"
+  ],
+  "reviewed_pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "record_ids": [
+    "article-C8-B286-地学_1-032-full"
+  ],
+  "observations": [
+    "Printed p72: article heading, opening paragraphs and distinct first diagram as before. No text, image or boundaries altered.",
+    "Printed p73: second figure is printed at the foot of the page, below the initial part of p006, which continues overleaf. Confirmed source artwork and integral labels; caption and asset preserved.",
+    "Printed p74: completes p006 before opening the separate paragraph p007 about 震源 and 地震波, followed by article ending and next heading. Move the page-foot image to after indivisible p006 and before p007 without splitting the continuing sentence."
+  ],
+  "next_action": "Verify the existing figure renders once between p006 and p007, with unchanged text, art and article count."
+}

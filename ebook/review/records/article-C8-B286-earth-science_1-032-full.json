@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B286-地学_1-032-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:032",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "61adbc56814902565ac63d5c6ddd3aea22fcf7304ff53bae14fdbc7eafe2947d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:04:41.610Z",
+  "method": "Renewed the prior full native verification after a structural-only illustration-placement correction. Confirmed source page-foot placement and sentence continuity across the native PDF86–87 page turn. No original image, description, body, heading or extent changed.",
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig016",
+      "before": "after p007",
+      "after": "after p006, before p007",
+      "why": "PDF86 shows the original diagram below the first part of p006; PDF87 continues that sentence and ends p006 before the separate p007. Placing it just before p007 preserves both native sequence relative to the intact paragraphs and the continuity of the p006 sentence."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed p72: article heading, opening paragraphs and distinct first diagram as before. No text, image or boundaries altered."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed p73: second figure is printed at the foot of the page, below the initial part of p006, which continues overleaf. Confirmed source artwork and integral labels; caption and asset preserved."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed p74: completes p006 before opening the separate paragraph p007 about 震源 and 地震波, followed by article ending and next heading. Move the page-foot image to after indivisible p006 and before p007 without splitting the continuing sentence."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b286-earthquake-figure-before-page-turn.png",
+      "sha256": "912283a97a778f8442a92e6ed446c18952c1a6f7603983e738f27d129acf3082",
+      "pdf_pages": [
+        86
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b286-earthquake-continuation-and-wave-paragraph.png",
+      "sha256": "b45f29ecad49a129456ce659d080ba97b1add20fddaa0769be0e8a2b533c8e90",
+      "pdf_pages": [
+        87
+      ]
+    }
+  ]
+}

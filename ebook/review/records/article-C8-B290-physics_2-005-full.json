@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B290-物理_2-005-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:005",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "d5bd8c8675e38faffe881c314a30c80e76da8a53acd59ebcc523a61f5c293202",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:06:28.575Z",
+  "method": "Rechecked previously verified native title, six paragraphs, original bicycle illustration, and 徐青山 credit directly against PDF20 (owner-confirmed printed folio 6, with existing inferred coverage retained unchanged). The complete established original inline drawing is the sole legitimate art; adjacent body prose is not a caption.",
+  "pdf_pages": [
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Duplicated legacy illustration and false caption",
+      "before": "A clipped second copy of the original bicycle drawing showed outside the body, with a truncated final-paragraph sentence as its purported caption.",
+      "after": "Remove only the duplicate gallery attachment and associated false caption, retaining the full native original inline at the existing body position. Body, figure bytes, and page scope are unchanged.",
+      "why": "PDF20 shows exactly one complete drawing next to the final body paragraphs, without any printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Owner-confirmed printed folio 6, Rect(45,94,672,952): native title, body and 徐青山 credit. The sole original bicycle drawing is at lower left; the alleged gallery caption is continuous prose at its right. Existing complete inline illustration matches."
+    }
+  ],
+  "images": []
+}

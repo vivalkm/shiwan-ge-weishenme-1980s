@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B285-气象_1-123-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:123",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "629d00ba22a90262c94fa27ab42029d522cff0ab368bce15c269dc1aaf986632",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:03:59.958Z",
+  "method": "Rechecked verified native title, eight weather-forecasting paragraphs, correct 束家欣 attribution and the following distinct title against PDF 251–253 / printed 236–238. The subsequent synoptic chart on PDF 254 is absent from the current original scope, and already exists in its own separately verified and released article.",
+  "pdf_pages": [
+    251,
+    252,
+    253
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Incorrect legacy chart attribution",
+      "before": "The neighboring original weather-map article's chart appeared as a gallery figure of the current forecasting article.",
+      "after": "Removed the erroneous gallery association from the present text-only article, with the original map left intact and unique in separate 气象_1:142.",
+      "why": "The current article ends above independent 《气象台为什么要绘天气图？》 on PDF 253. Its subsequent map is on PDF 254; the correct owning article begins after 束家欣 and runs through its own 余汝南 credit on PDF 255."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "Printed 236, Rect(50,98,670,954): independent title and initial forecast explanation under preceding separate author credit; no current figure."
+    },
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "Printed 237, Rect(47,97,670,951): paragraph continuations and additional original weather observation discussion, text only."
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "Printed 238, Rect(48,91,669,950): current conclusions and 束家欣 credit end the article above separate 《气象台为什么要绘天气图？》, whose chart starts next page."
+    }
+  ],
+  "images": []
+}

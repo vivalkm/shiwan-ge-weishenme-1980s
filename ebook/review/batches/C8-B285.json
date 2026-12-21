@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B285",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:123"
+  ],
+  "pdf_pages": [
+    251,
+    252,
+    253
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:123": "0bc8fc22fbcfa1b02e17089069b6b38b42141ef8684ea2f126f84a1ffd264d62"
+  },
+  "created_at": "2026-12-21T01:03:59.958Z",
+  "completed": [
+    "气象_1:123"
+  ],
+  "sealed_articles": {
+    "气象_1:123": "article-C8-B285-气象_1-123-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/123.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B285-meteorology_1-123-full.json",
+    "review/batches/C8-B285.json"
+  ],
+  "reviewed_pdf_pages": [
+    251,
+    252,
+    253
+  ],
+  "record_ids": [
+    "article-C8-B285-气象_1-123-full"
+  ],
+  "observations": [
+    "Rechecked verified native title, eight weather-forecasting paragraphs, correct 束家欣 attribution and the following distinct title against PDF 251–253 / printed 236–238. The subsequent synoptic chart on PDF 254 is absent from the current original scope, and already exists in its own separately verified and released article."
+  ],
+  "next_action": "Confirm :123 is text-only and still appears in reader/search, and :142 retains its sole original chart inline."
+}
