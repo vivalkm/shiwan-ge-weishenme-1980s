@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B426",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:093"
+  ],
+  "pdf_pages": [
+    163,
+    164,
+    165
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:093": "f53cc3aea086936327422c61e5bf650e716998c6da787575789e5b7101eb67e1"
+  },
+  "created_at": "2026-12-21T04:13:29.879615+00:00",
+  "completed": [
+    "医学_2:093"
+  ],
+  "sealed_articles": {
+    "医学_2:093": "article-C8-B426-医学_2-093-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/093.json",
+    "review/records/article-C8-B426-医学_2-093-full.json",
+    "review/batches/C8-B426.json",
+    "review/findings/F156.json",
+    "assets/restored/医学_2/093-goiter-example.png",
+    "assets/restored/医学_2/093-historical-iodized-salt.png",
+    "review/evidence/pilot/c8-b426-goiter-byline.png",
+    "review/evidence/pilot/c8-b426-goiter-next-heading.png",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    163,
+    164,
+    165
+  ],
+  "record_ids": [
+    "article-C8-B426-医学_2-093-full"
+  ],
+  "observations": [
+    "Native printed149–150: full text and both original drawings verified, including that no standalone figure captions are printed. Printed151 unrelated next article confirmed."
+  ],
+  "next_action": "Integrate with removal of old gallery key 93 and the approved modern safety notices and context-free search protection. Refresh inventory for corrected article extent, then validate and build the canonical reader."
+}

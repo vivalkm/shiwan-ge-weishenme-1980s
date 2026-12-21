@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B426-医学_2-093-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:093",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6684f30cdf4ec994d59656cd95eb4b85cb9a3a4db79f2c1e897664b6b274947e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:13:29.879615+00:00",
+  "method": "Direct complete line-by-line visual comparison to original PDF 163–164 / printed149–150 using 1.8× renders and 2.4× close-ups. Compared heading, complete prose, normalized scan spacing, both uncaptioned drawings, printed pronunciation 骰〔tóu〕子 on PDF164 in p003, and 徐新民 signature; checked only the next heading on PDF165 to close this article boundary. Historical context is not present-day prevention or treatment guidance.",
+  "pdf_pages": [
+    163,
+    164,
+    165
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "151",
+      "after": "150",
+      "why": "Printed150 bears the concluding signature; printed151 opens the independent next article."
+    },
+    {
+      "target": "p001–p005",
+      "before": "Most blocks lacked precise PDF page attribution.",
+      "after": "Explicit pages assigned to each native paragraph; original wording and order retained.",
+      "why": "Full native comparison across PDF163–164."
+    },
+    {
+      "target": "fig-goiter-example",
+      "before": "Original figure missing from digital source.",
+      "after": "Uncaptioned figure restored between the adjoining descriptive blocks.",
+      "why": "Visible at lower right of printed149 beside p003."
+    },
+    {
+      "target": "fig-historical-iodized-salt",
+      "before": "Trailing gallery carried a false OCR caption from nearby prose.",
+      "after": "Complete uncaptioned historical illustration returned to the article near its native position.",
+      "why": "Visible at upper left of printed150 beside the continuing p003; no native caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 163,
+      "view": "full_page",
+      "note": "Printed149: distinct native heading begins below the previous article signature. Opening p001–p002 and p003 begins beside the uncaptained neck illustration."
+    },
+    {
+      "pdf_page": 164,
+      "view": "full_page",
+      "note": "Printed150: continuation p003 with native pronunciation 骰〔tóu〕子, second uncaptained illustration, p003b–p005 and clear 徐新民 byline closing the original."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b260-goiter-title-pdf-163.png",
+      "sha256": "b7708072482a127f2b84ab9c077ad40f48df374f42416cb02941ddc2660f30fa",
+      "pdf_pages": [
+        163
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b260-goiter-body-pdf-164.png",
+      "sha256": "53fbf8560345c258265de76cad8fbbdbd3ffa743e263758d1634b3336b94b8ee",
+      "pdf_pages": [
+        164
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b426-goiter-byline.png",
+      "sha256": "01d2e7a0a5e36412e402c41ef9864096acc00725ab9781dc41482ac80d33da6e",
+      "pdf_pages": [
+        164
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b426-goiter-next-heading.png",
+      "sha256": "ad938f90e1c9a6a06f401c00fc52d773e4dd13480cbb95ef0f040de6d452a8b0",
+      "pdf_pages": [
+        165
+      ]
+    }
+  ]
+}
