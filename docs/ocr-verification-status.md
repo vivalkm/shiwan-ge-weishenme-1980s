@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,803 |
-| Searchable reader entries | 1,803 |
-| Figures in the reader | 2,855 |
+| Scan-verified original articles | 1,804 |
+| Searchable reader entries | 1,804 |
+| Figures in the reader | 2,857 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 120 |
+| Review-index entries without an available reader article | 119 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -188,6 +188,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B440](../ebook/review/batches/C8-B440.json) — 医学 II 103《为什么服药时最好不要喝茶？》，PDF 179–181／原书 165–167。恢复无图注原图与缺漏，旧试尝和用药推论前各加现代提示。
 - 最近全文收录：[C8-B441](../ebook/review/batches/C8-B441.json) — 医学 I 125《为什么吃杨梅前要先用盐水洗一洗？》，PDF 213–214／原书 199–200。恢复原图、原段界及漏字，署名模糊处不猜；末段前加现代清洗提示。
 - 最近全文收录：[C8-B442](../ebook/review/batches/C8-B442.json) — 医学 I 062《为什么青年人脸上常生出一粒粒小疙瘩？》，PDF 119–120／原书 105–106。恢复毛囊原图、原段界及署名；末段旧处方前加现代提示。
+- 最近全文收录：[C8-B443](../ebook/review/batches/C8-B443.json) — 医学 II 044《为什么有的人会口臭？》，PDF 84–85／原书 70–71。恢复两组无图注原图、署名和原段界；旧儿童口腔处理段前加现代提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

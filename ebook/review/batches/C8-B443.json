@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B443",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:044"
+  ],
+  "pdf_pages": [
+    84,
+    85
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:044": "94c9400682b624c0d22bb869eab81c4a430bd9ed229e5461373f5f9673325ed3"
+  },
+  "created_at": "2026-12-21T05:40:46.831425+00:00",
+  "completed": [
+    "医学_2:044"
+  ],
+  "sealed_articles": {
+    "医学_2:044": "article-C8-B443-医学_2-044-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F140"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/044.json",
+    "review/records/article-C8-B443-医学_2-044-full.json",
+    "review/records/mapping-C8-B443-医学_2-folio-70.json",
+    "review/batches/C8-B443.json",
+    "review/findings/F140.json",
+    "review/evidence/pilot/c8-b443-halitosis-heading.png",
+    "review/evidence/pilot/c8-b443-halitosis-byline.png",
+    "review/evidence/pilot/c8-b443-halitosis-next-heading.png",
+    "review/evidence/pilot/c8-b443-halitosis-folio-70.png",
+    "assets/restored/医学_2/044-halitosis-conversation.png",
+    "assets/restored/医学_2/044-halitosis-cause-panels.png"
+  ],
+  "reviewed_pdf_pages": [
+    84,
+    85
+  ],
+  "record_ids": [
+    "article-C8-B443-医学_2-044-full",
+    "mapping-C8-B443-医学_2-folio-70"
+  ],
+  "observations": [
+    "七个原段、两处图、作者和篇界已核。独立保存印刷70页证据。"
+  ],
+  "next_action": "集成时绑定 PDF84 页证，移除重复的旧图库第44项，于 p005 前附醒目现代警示，并防止旧护理文字脱离上下文进入搜索。"
+}

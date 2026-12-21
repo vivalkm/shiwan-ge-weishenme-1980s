@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B443-医学_2-044-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:044",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "d06b7d2e53c8e5576316ef8953a4926c10744cff9ce22ff114a1ee2e77692eb7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:40:46.831425+00:00",
+  "method": "按原书 PDF 84–85／印刷 70–71 逐行核对独立题名、七段正文、邱志芳署名、篇界与两处无独立图注原图。历史儿童口腔治疗另列现代警示，不改作当代建议。无原书注音、公式或表格。",
+  "pdf_pages": [
+    84,
+    85
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005、p005b",
+      "before": "旧转录把印刷71页最初两段合为一个块，且有逗号脱漏和标点宽度不同。",
+      "after": "按印刷段界拆为儿童口腔旧说法及其他原因两段；恢复原标点并指定页码。",
+      "why": "原书印刷71页清楚分段；恢复而非添加或更换原用语。"
+    },
+    {
+      "target": "fig-halitosis-conversation、fig-halitosis-cause-panels",
+      "before": "旧图库只有一条引用，且正文未列独立原图。",
+      "after": "恢复同页上方对话画与下部横排的四格画组；两处都无独立原印图注。",
+      "why": "按印刷70页先后归入正文，避免与旧图库重复。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "印刷 70：本篇题名、p001–p004；上方对话画在首段旁；底部四格无图注。"
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "印刷 71：p005及原书另起的其他原因段 p005b，末段 p006 後邱志芳署名；随后另起《为什么有的婴儿会生“奶癣”？》。无本篇配图。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b443-halitosis-heading.png",
+      "sha256": "e85f7e0151867d0ca611cd808a9012a34e90e3c957f7601ea14a73863b7801de",
+      "pdf_pages": [
+        84
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b443-halitosis-byline.png",
+      "sha256": "2848e387fbdb4fe4101f197d6e64501fa13c4d11a2a3c441bfa6a1040a44f7f9",
+      "pdf_pages": [
+        85
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b443-halitosis-next-heading.png",
+      "sha256": "92e990cdf8741f9b81ce7180e8c4ccbf285cb1251a60967eefbebf2f4cfb87bd",
+      "pdf_pages": [
+        85
+      ]
+    }
+  ]
+}
