@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B206",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:055"
+  ],
+  "pdf_pages": [
+    133,
+    134,
+    135,
+    136
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:055": "f18b20348449ddfda8ca06ac9d42ecfb3bbdb04302b46a91b40345c64d09886a"
+  },
+  "created_at": "2026-12-21T00:09:57.785Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:055"
+  ],
+  "findings": [
+    "F012"
+  ],
+  "unresolved": [
+    "F012 remains open; unsafe historical toxin-handling and preparation discussion and all illustrations were outside this bounded check. No reader admission or full verification."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/055.json",
+    "review/records/article-C8-B206-plants_1-055-partial.json",
+    "review/batches/C8-B206.json",
+    "review/evidence/pilot/c8-b206-coriander-native-pinyin.png"
+  ],
+  "reviewed_pdf_pages": [
+    133
+  ],
+  "record_ids": [
+    "article-C8-B206-植物_1-055-partial"
+  ],
+  "observations": [
+    "Verified only the independent benign opening about differences in plant metabolism and the original pronunciation annotation in p001 on native PDF 133 / printed 118. Original term 芫荽 has two printed syllables yán and sui (second syllable unmarked); the captured original gloss is evidence, not literal article body text."
+  ],
+  "next_action": "Keep F012, original candidate page extent, and current reader eligibility unchanged."
+}

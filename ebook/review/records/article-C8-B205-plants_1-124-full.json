@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B205-植物_1-124-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:124",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "602ff81fc58ab4032bd337f97382cd5a78bc5140d11d4d87799213c439ba55ce",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:08:19.338Z",
+  "method": "按印刷第275–277页逐句比对题名、四段正文、作者、数字、篇界和相邻插图的归属。",
+  "pdf_pages": [
+    290,
+    291,
+    292
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p002/p004",
+      "before": "少量漏「的」和逗号",
+      "after": "按原书恢复虚词、标点，并绑定全部段落原页",
+      "why": "原页可清楚读出漏字，无改写原文。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 290,
+      "view": "full_page",
+      "note": "印刷第275页；上一篇之后为本篇题名和 p001 的开头。"
+    },
+    {
+      "pdf_page": 291,
+      "view": "full_page",
+      "note": "印刷第276页；接续 p001，另有 p002、p003；原页以天然分布和历史说法为主。"
+    },
+    {
+      "pdf_page": 292,
+      "view": "full_page",
+      "note": "印刷第277页；仅页首 p004 和（汪劲武）属于本篇，下一篇题头之后的插图不归本篇。"
+    }
+  ],
+  "images": []
+}

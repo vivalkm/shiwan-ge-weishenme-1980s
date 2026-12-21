@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B207-植物_1-083-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:083",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "9250dfcf957306947e471f2c212fa6a9e6c7b37516fbd7bc4c76a528fb1f47ca",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:10:46.169Z",
+  "method": "Compared full native article title, five paragraphs, all original numeric text and one uncaptained illustration, 许定发 credit and following independent heading on PDF 198–200 / printed 183–185. Historical biomonitoring claims are transcribed exactly, not presented as present-day air safety guidance.",
+  "pdf_pages": [
+    198,
+    199,
+    200
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001–p003",
+      "before": "Dropped 的 and commas, and misread 声响 as 声音.",
+      "after": "Restored the exact source particles, commas and 声响.",
+      "why": "Direct visual comparison with PDF 198–199."
+    },
+    {
+      "target": "Original drawing and source attribution",
+      "before": "The original drawing was omitted and paragraph page assignments absent.",
+      "after": "Restored native windowsill plant drawing at p004 and assigned exact per-paragraph page spans.",
+      "why": "Native PDF 200 shows the figure beside the associated p004 continuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Printed 183, Rect(51,112,665,945): native heading and first paragraph, separate from preceding article's credit, and beginning of p002."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Printed 184, Rect(49,97,665,955): continuation of p002, all p003 and start of p004; native footer separately mapped."
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "Printed 185, Rect(44,95,666,666): end of p004, p005, correct 许定发 credit, and independent 《植物能净化污水吗？》 heading. Full original figure crop Rect(411,66,620,363) at grayscale 2.1×."
+    }
+  ],
+  "images": []
+}

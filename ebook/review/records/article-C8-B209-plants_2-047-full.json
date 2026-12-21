@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B209-植物_2-047-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:047",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "7a388c841a4d2622903d951f6af1fd156cfd2a03fc8e7e63feac3b6661bb225a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:11:05.998Z",
+  "method": "逐页核对原书篇题、署名、五段正文、原印符号、数字、插图与相邻篇界；转录不代替当代食品安全指导。",
+  "pdf_pages": [
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author/p005",
+      "before": "误挂前文署名汪嘉熙，实际署名在正文尾部",
+      "after": "规范署名叶永烈，去掉正文末尾重复署名",
+      "why": "印刷第90页明确署名。"
+    },
+    {
+      "target": "p002/p004/p005",
+      "before": "破折号、虚词和原印符号有误",
+      "after": "按原书纠正标点及错漏字符，绑定正文原页",
+      "why": "印刷第89–90页逐字核对。"
+    },
+    {
+      "target": "fig-sprouted-potatoes",
+      "before": "缺原书发芽马铃薯插图",
+      "after": "恢复原图于 p002 对应位置",
+      "why": "印刷第89页右侧原图，无独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "印刷页89；上一篇署名之后为本篇；核对 p001–p003 与 p004 开始。发芽薯块原图坐标 [464,496,634,622]，SHA-256 f3ec142b81f7499a46698be898be529d362dacfd401085722761c1bd26548c5c。"
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "印刷页90；接续 p004、p005，以（叶永烈）结篇，下方出现下一篇。"
+    }
+  ],
+  "images": []
+}

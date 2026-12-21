@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B204-植物_1-063-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:063",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "372d7687b11f238056c04043473cebf210e7abf32efe165d404d659b3ef36857",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:08:28.027Z",
+  "method": "Compared all native original pages, heading and byline, individual indented paragraphs and complete artwork. Checked the next separate article opening on PDF156. Restored the full flower display and both four-vignette illustrated sidebars as three inline figures with integrated label text; existing legacy gallery clips are superseded. The original poisonous-plant example is a botanical phenology illustration and is not a recommendation to obtain, ingest or prepare the plant.",
+  "pdf_pages": [
+    153,
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003a–p003b",
+      "before": "Two opening paragraphs merged with p003; 不同的花。 and 开出花。",
+      "after": "Original paragraph breaks restored; 不同花卉。 and 开出花来。",
+      "why": "PDF154 clearly shows separately indented original paragraphs and the missing characters."
+    },
+    {
+      "target": "p004",
+      "before": "光周期短季节里 and truncated 办",
+      "after": "光周期短的季节里 and closed 办法。",
+      "why": "Original last lines on PDF155 confirm the grammatical particle, the missing ending and the byline."
+    },
+    {
+      "target": "figure blocks",
+      "before": "One clipped gallery flower-display image and one of the eight original small figures",
+      "after": "Complete flower display and both four-vignette margins placed in body flow",
+      "why": "Original figures include the upper flowers and the eight printed labels; there are no separate captions to duplicate."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed p138: previous credit above distinct title, then p001 starts and continues across page turn."
+    },
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Printed p139: p001 continuation, p002, uncaptained complete flower-display drawing, two separately indented p003a/p003b paragraphs, and the start of p003."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed p140: compared continuation of p003 and p004 including missing final characters `法。`; confirmed all eight labels in the two margins and the original 任锡畴 credit. PDF156 begins an independent title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b204-flowering-heading.png",
+      "sha256": "5cad3c73f81fff0957c26133c7212c25cc0a9cf855695759a68ba2d4ecd03328",
+      "pdf_pages": [
+        153
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b204-flowering-byline.png",
+      "sha256": "cbd445b744502780781733b50b4d4c82f388a69558e59d164bab468431c14ab9",
+      "pdf_pages": [
+        155
+      ]
+    }
+  ]
+}

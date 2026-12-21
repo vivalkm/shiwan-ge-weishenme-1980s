@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B203-植物_1-080-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:080",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "f1fc43d9e6a0efb3c65df82f6d8d9cb5c28c05eef6b26e01a95cfc6599fad1d6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:06:57.414965+00:00",
+  "method": "Visually checked whole source article on PDF 193–195 / printed 178–180, including complete title, body, original single illustration without additional caption, signed author and boundaries. No burns instructions were added; original general historical observations remain original.",
+  "pdf_pages": [
+    193,
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "赵同芳",
+      "why": "Retain the current article’s signed native byline on PDF 195, explicitly before the next heading."
+    },
+    {
+      "target": "fig-grass-regrowth-scene",
+      "before": "lower-resolution crop in trailing gallery",
+      "after": "assets/restored/植物_1/080-grass-regrowth-scene.png",
+      "why": "Restored the complete native historic scene at its body position with no added caption."
+    },
+    {
+      "target": "legacy-illustration-p178-0",
+      "before": "incorrectly keyed to this article",
+      "after": "not part of this article; preceding :079 already has its exact original illustration",
+      "why": "The adjacent plant with insects precedes the native current article heading; it is not the subject of the current article."
+    },
+    {
+      "target": "p001",
+      "before": "有适宜矿物质养料",
+      "after": "有适宜的矿物质养料",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    },
+    {
+      "target": "p001",
+      "before": "生长时根不断吸收和雨水冲洗",
+      "after": "生长时根的不断吸收和雨水的冲洗",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    },
+    {
+      "target": "p001",
+      "before": "植物根从",
+      "after": "植物的根从",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    },
+    {
+      "target": "p001",
+      "before": "生物化学变化并可",
+      "after": "生物化学的变化，并可",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    },
+    {
+      "target": "p002",
+      "before": "把草茎叶",
+      "after": "把草的茎叶",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    },
+    {
+      "target": "p002",
+      "before": "所以烧过草坪",
+      "after": "所以烧过的草坪",
+      "why": "Exact original typeset wording or punctuation from PDF 193–194."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed 178: title and first lines of p001 after previous article’s signature. Legacy insect-plant image is from prior article :079, not this article."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed 179 confirmed from lower-right native folio. p001 continuation, p002 and start of p003, one original illustration."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed 180: p003 continuation and p004, author 赵同芳 before an independent next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b203-grass-regrowth-byline.png",
+      "sha256": "942388badd304e02a561ada745b680c31f3bbb493fff8ffc08860134c13a4905",
+      "pdf_pages": [
+        195
+      ]
+    }
+  ]
+}
