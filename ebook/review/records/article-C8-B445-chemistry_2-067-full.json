@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B445-化学_2-067-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:067",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "e1a4b700dd5464151fa722a57e61a7e2183b14fdf07c61a5e13de4546bea081a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:02:03.187776+00:00",
+  "method": "Visually checked the entire original of PDF147 / printed134 including true heading, five original paragraphs, two uncaptained native figures, original 叶永烈 credit and the independent following PDF148 heading confirmed by existing boundary evidence. The historical reference is contextual, not modern instruction.",
+  "pdf_pages": [
+    147
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "Conceptual figure labels merged into original body prose.",
+      "after": "Native reading separated from labels, source double dash restored.",
+      "why": "PDF147 visual original."
+    },
+    {
+      "target": "p004-history, p004",
+      "before": "Two native final paragraphs merged; words missing.",
+      "after": "Restored exact native paragraph separation, prose and historical context.",
+      "why": "Printed134 has two distinct closing paragraphs before the byline."
+    },
+    {
+      "target": "fig-oil-compounds, fig-oil-kitchen-scene",
+      "before": "Original figure groups not attached to structured text.",
+      "after": "Restored both distinct uncaptioned source groups.",
+      "why": "Direct native crops from PDF147, with separate accessibility text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Printed134: complete separate title, source drawings and prose ending at 叶永烈."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b445-cooking-smoke-heading.png",
+      "sha256": "73c20280ebcdaadc02b6257dc3b45e67f3831d57942b732d471f6842d89f8d09",
+      "pdf_pages": [
+        147
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b445-cooking-smoke-byline.png",
+      "sha256": "d64d3a2dec5683067e64d4c24acc3b8e3daf5762d0ea0cd0f5b11207236528f4",
+      "pdf_pages": [
+        147
+      ]
+    }
+  ]
+}

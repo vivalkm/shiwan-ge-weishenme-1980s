@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B447-医学_2-128-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:128",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "a95c60dda9aa45c100d1eba2f5b1ecf483e7c4bcbc5b327b7e98a7c9b0ddd6dd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:02:44.290547+00:00",
+  "method": "逐行对照原书独立篇《为什么烫伤后不可以乱涂红药水或紫药水？》PDF 220–221／印刷 206–207。核实题名、五段原文、徐惠贞署名和前后篇界，不与上篇或下篇拼接。无原图、图注、公式、印刷注音或表格。末两段急救旧说作为历史原文，另加现代提示。",
+  "pdf_pages": [
+    220,
+    221
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "独立篇界及署名",
+      "before": "旧 :120 合并底稿包含三篇，未单独列出本题。",
+      "after": "分出这一篇为 :128，收录五个自然段及徐惠贞署名。",
+      "why": "PDF220 上一篇署名之后独立另题；PDF221本篇署名后结束，PDF222另题。"
+    },
+    {
+      "target": "p002–p005",
+      "before": "旧转录有七处标点或助词脱漏。",
+      "after": "按原页恢复七处漏字及标点，标明段落所在页。",
+      "why": "按印刷206–207页字行逐一核对；旧急救说法不改作现代护理。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "印刷 206 下半继前篇《肌肉可以搬家吗？》署名，另起本篇两行题头；本篇 p001 与 p002 起始，无图。"
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "印刷 207 接 p002，完整 p003–p005 及徐惠贞署名；无图。下一页的《为什么人烫伤后，有的要包扎，有的不要包扎？》为独立篇，不在本篇范围。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b447-colour-heading.png",
+      "sha256": "f5eb74515499c539ca6caf9b964cb486bde276e4dcc62ad843d1d4aa20322880",
+      "pdf_pages": [
+        220
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b447-colour-byline.png",
+      "sha256": "47d211b11ac57b4b043433a578440f1c8efc3a29b85df7e68dfe249e9b17323f",
+      "pdf_pages": [
+        221
+      ]
+    }
+  ]
+}

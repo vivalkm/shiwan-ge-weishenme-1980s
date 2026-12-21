@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,805 |
-| Searchable reader entries | 1,805 |
-| Figures in the reader | 2,858 |
+| Scan-verified original articles | 1,807 |
+| Searchable reader entries | 1,807 |
+| Figures in the reader | 2,860 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 118 |
+| Review-index entries without an available reader article | 117 |
 
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
@@ -195,6 +195,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B442](../ebook/review/batches/C8-B442.json) — 医学 I 062《为什么青年人脸上常生出一粒粒小疙瘩？》，PDF 119–120／原书 105–106。恢复毛囊原图、原段界及署名；末段旧处方前加现代提示。
 - 最近全文收录：[C8-B443](../ebook/review/batches/C8-B443.json) — 医学 II 044《为什么有的人会口臭？》，PDF 84–85／原书 70–71。恢复两组无图注原图、署名和原段界；旧儿童口腔处理段前加现代提示。
 - 最近全文收录：[C8-B444](../ebook/review/batches/C8-B444.json) — 医学 II 111《小儿腹泻怎样用推拿疗法治疗？》，PDF 197–198／原书 183–184。核实原书篇界、署名与整组四幅原图；篇首放完整提示，操作段和原图前加回链。
+- 最近全文收录：[C8-B445](../ebook/review/batches/C8-B445.json) — 化学 II 067《火太大了，油锅里为什么会跑出股怪味？》，PDF 147／原书 134。恢复两组原图和原段界，在历史用途段前加油烟安全提示。
+- 最近全文收录：[C8-B447](../ebook/review/batches/C8-B447.json) — 医学 II 新编号 128《为什么烫伤后不可以乱涂红药水或紫药水？》，PDF 220–221／原书 206–207。按原书篇界独立收录；两段旧急救前加提示，旧合并底稿不动。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

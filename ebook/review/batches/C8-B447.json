@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B447",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:128"
+  ],
+  "pdf_pages": [
+    220,
+    221
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:128": "a95c60dda9aa45c100d1eba2f5b1ecf483e7c4bcbc5b327b7e98a7c9b0ddd6dd"
+  },
+  "created_at": "2026-12-21T06:02:44.290547+00:00",
+  "completed": [
+    "医学_2:128"
+  ],
+  "sealed_articles": {
+    "医学_2:128": "article-C8-B447-医学_2-128-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/128.json",
+    "review/records/article-C8-B447-医学_2-128-full.json",
+    "review/records/mapping-C8-B447-医学_2-folio-207.json",
+    "review/batches/C8-B447.json",
+    "review/evidence/pilot/c8-b447-colour-heading.png",
+    "review/evidence/pilot/c8-b447-colour-byline.png",
+    "review/evidence/pilot/c8-b447-colour-folio-207.png",
+    "review/evidence/pilot/c8-b447-colour-next-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    220,
+    221
+  ],
+  "record_ids": [
+    "article-C8-B447-医学_2-128-full",
+    "mapping-C8-B447-医学_2-folio-207"
+  ],
+  "observations": [
+    "只拆出原书第一次烫伤篇，保留合并 :120、已独立的 :127 和下一个烫伤篇状态。",
+    "下一篇边界证据 review/evidence/pilot/c8-b447-colour-next-heading.png SHA256 cc6ebdd5065062a69c5d2de2f99e4711736c8473a0a80d51ace233e708e41e82（PDF222 不属 :128）。"
+  ],
+  "next_action": "将新 :128 注册到既有卷目录并保留归档关联，刷新篇界后绑定 PDF221/印刷207；于 p004 前加醒目现代急救说明，p005 回链并保护两段搜索。"
+}
