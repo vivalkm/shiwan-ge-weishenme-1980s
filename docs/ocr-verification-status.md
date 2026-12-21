@@ -9,8 +9,8 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,779 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,781 |
+| Scan-verified original articles | 1,780 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,782 |
 | Figures in the reader | 2,816 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
@@ -165,6 +165,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 045。全文和署名对照 PDF 85–87；婴儿饮食和历史牛痘说法前各有现代提示或回链。
 - 最近全文收录：医学 II 043。正文及两幅原图对照 PDF 82–83；末段前区分旧工具说法与现代牙缝清洁建议。
 - 最近全文收录：医学 II 095。原书正文、刘胜泉署名和原图对照 PDF 167–169；旧限盐和蛋白质段落前加个体化营养提示。
+- 最近全文收录：植物 I 154。水仙变色独立篇全文与原书注音据 PDF 226–227 核对；末段之前加观赏水仙的安全提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
@@ -186,7 +187,7 @@ question for manual review rather than counting a partial fix as admission.
 | 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
 | 植物 I 097 | 151 黄连、153 薄荷 | 两篇均按其原书篇界独立收录；旧合并档不重复收录 |
 | 医学 II 120 | 127 肌肉可以搬家吗 | 后接两篇仍存档 |
-| 植物 I 092 | 152 蟹爪水仙 | 独立后篇仍留档；原书称见前置彩页，正文保留引用 |
+| 植物 I 092 | 152 蟹爪水仙、154 水仙变色 | 两篇按原书篇界独立收录，旧合并档不重复收录 |
 | 植物 I 100 | 150 杜仲树皮 | 后接的茯苓篇 |
 
 ## Review rules

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B415-植物_1-154-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:154",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "451300ff764dfa55a6b5a2e5cc490b9db29164e369f6c39fc0ffabc7cbe51411",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T03:03:41.000Z",
+  "method": "限定原书独立题名和署名范围，逐行核对 PDF 226–227／印刷 211–212；保持三段原文和历史演示，校正 OCR 和标点。尖锐器具和水仙非食用的提醒属于另列现代补注，不是原书内容。",
+  "pdf_pages": [
+    226,
+    227
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "篇名、署名和篇界",
+      "before": "独立题名并入旧档案 :092，未独立索引。",
+      "after": "《能使一个水仙花头开出不同颜色的花吗？》，王雄铮 卢奕醒，印刷 211–212 页，独立条目。",
+      "why": "原书另起标题，印刷 212 页署名为止；下一页另题《艾和菖蒲为什么能杀菌？》。旧档案不改。"
+    },
+    {
+      "target": "正文与原书注音",
+      "before": "旧 OCR 丢失粒度、语句与用字，括注残缺错识。",
+      "after": "按原书还原三段；恢复白花黄心的、不少的诗人为它的素雅、南欧等；姹 chà、嫣 yān、荼 tú、虢 guó 的四条原注音存为证据，统一读者拼音值核对无误。",
+      "why": "原页逐行核对，不保留 OCR 残括号；原印单位字母大小写只按扫描还原。没有本篇独立图或图注，不挪用前篇图或彩页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 226,
+      "view": "full_page",
+      "note": "印刷第211页，前篇署名后独立两行居中标题（2× Rect(258,660,479,746)），接 p001 首部。姹〔chà〕见页尾，嫣字后的注音跨页。此前彩图和前篇正文不归本篇；已有 C8-B367 页码211实证。"
+    },
+    {
+      "pdf_page": 227,
+      "view": "full_page",
+      "note": "印刷第212页，承接 p001 的嫣〔yān〕及荼〔tú〕；p002 虢〔guó〕。纸面下部 p003 原书园艺演示，段前另有现代安全说明，未添加原书外的操作或步骤。段末（王雄铮 卢奕醒）是本文结束，下一页印刷213为不同题名。无本文图、表或图注。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-narcissus-title.png",
+      "sha256": "e6854763b5d84458c34e90993265cc473cff14ba8b8fe6df05e6c1e01f31af8d",
+      "pdf_pages": [
+        226
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-gloss-cha.png",
+      "sha256": "27fd0fa973d825e2e8e0e68b60d851727dc29eac6f8c44e54228e67f1b196508",
+      "pdf_pages": [
+        226
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-gloss-yan.png",
+      "sha256": "1aeff206063957da225a38d914f985eb99bb9875f2e7adbf17cd7e973416c85f",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-gloss-tu.png",
+      "sha256": "cc4ea269c60d63cbb549649d2cfbfea215da628820628c52f2f57691816b39bb",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-gloss-guo.png",
+      "sha256": "a0a56a81c14c290a5ddf9ccfb23d2bb17c3e7bf7b8f3f543a2662c4913ea9381",
+      "pdf_pages": [
+        227
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b415-植物_1-narcissus-credit.png",
+      "sha256": "cc221c328f773bba57b1d7763ff24a1c764d950d2e0477ab475df99f19701b9c",
+      "pdf_pages": [
+        227
+      ]
+    }
+  ]
+}

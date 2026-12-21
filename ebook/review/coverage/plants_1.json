@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》植物_1.pdf",
   "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
   "pdf_page_count": 318,
-  "source_extent_sha256": "14b3c707a722428e9a5b28ee64e4d139b90c129109e96d277eb074d695ecdf59",
+  "source_extent_sha256": "7a41fbb39bebc91e32926fce6c6c2cdedde56f6d8844ab29985524f5762d904d",
   "legacy_offset": 15,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -4998,7 +4998,8 @@
       "candidate_printed_page": 211,
       "candidate_article_ids": [
         "植物_1:092",
-        "植物_1:152"
+        "植物_1:152",
+        "植物_1:154"
       ],
       "classification": "body",
       "inclusion": "included",
@@ -5020,14 +5021,17 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 212,
       "candidate_article_ids": [
-        "植物_1:092"
+        "植物_1:092",
+        "植物_1:154"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 212,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B415-植物_1-folio-212"
+      ],
       "transcription_status": "unreviewed"
     },
     {
