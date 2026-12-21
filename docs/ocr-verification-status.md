@@ -11,7 +11,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | --- | ---: |
 | Scan-verified original articles | 1,783 |
 | Searchable reader entries | 1,783 |
-| Figures in the reader | 2,817 |
+| Figures in the reader | 2,823 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
