@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T07:03:05.071776+00:00",
+  "id": "article-C8-B468-植物_2-011-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:011",
+  "content_sha256": "fd56e054732112501443b90eafca4b05635f8155333a7781b7a1e6fe9fe63450",
+  "result": "verified",
+  "method": "逐段核对原页 PDF 36–39（印刷21–24），核实七段原文、赵庆华署名及一幅含图内文字的原书组合图。",
+  "pdf_pages": [
+    36,
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王光远",
+      "after": "赵庆华",
+      "why": "PDF39 本篇原署名；王光远署名属上一篇。"
+    },
+    {
+      "target": "p001–p007",
+      "before": "有虚词脱漏、错字及标点遗漏。",
+      "after": "对照原页更正；有关实验室育种的叙述照录，补注不属于原书。",
+      "why": "逐段核对文字和边界。"
+    },
+    {
+      "target": "fig-pollen-culture-composite",
+      "before": "旧版只收了一小块烧瓶图并误识图中文字为图注。",
+      "after": "恢复整幅 L 形原图，保留图内原印文字；遮去图外环绕正文，不另编图注。",
+      "why": "PDF37 印刷原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "印刷21：前篇署名后另起本题；p001 和 p002 起。"
+    },
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "印刷22：p002 续、p003 起及原书组合图。"
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "印刷23：p003 续、p004、p005、p006 起。"
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "印刷24：p006 续、p007 和赵庆华署名，随后另起盐水选种。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b468-figure.png",
+      "sha256": "75f2c30be893ecdf7f435b149b8f8edcc611314443ee77d95f4f4fca903222a8",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b468-credit.png",
+      "sha256": "35a3c90bcef40f75c45e0f8a3c82e2d880b10582c435fde4592e756a60d94032",
+      "pdf_pages": [
+        39
+      ]
+    }
+  ]
+}

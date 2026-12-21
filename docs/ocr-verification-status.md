@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,824 |
-| Searchable reader entries | 1,824 |
-| Figures in the reader | 2,891 |
+| Scan-verified original articles | 1,825 |
+| Searchable reader entries | 1,825 |
+| Figures in the reader | 2,892 |
 | Sourced modern notes (not including contextual safety notes) | 175 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 102 |
+| Review-index entries without an available reader article | 101 |
 
 Seven of these old IDs are complete splits whose originals are already readable.
 The review-index count tracks old IDs without a public route, not missing
@@ -220,6 +220,7 @@ question for manual review rather than counting a partial fix as admission.
 - 归档元数据更正：[C8-B464](../ebook/review/batches/C8-B464.json) 核实医学 II 110 篇名中的「筋骨」；[C8-B466](../ebook/review/batches/C8-B466.json) 补医学 II 112 原署名徐明光。两篇正文与收录状态不变。
 - 最近全文收录：[C8-B465](../ebook/review/batches/C8-B465.json) — 物理 I 081《为什么机场附近的飞鸟，会成为喷气式飞机的“敌人”？》，PDF 168–171／原书 154–157。恢复两幅原图、注音证据和原段界，撤销不符合原文的旧标记。
 - 最近全文收录：[C8-B467](../ebook/review/batches/C8-B467.json) — 植物 II 126《除草剂为什么能杀死杂草？》，PDF 250–253／原书 235–238。恢复柳可久署名、两幅原图和两处原注音；旧田间例子前加提示，不作现行用药指南。
+- 最近全文收录：[C8-B468](../ebook/review/batches/C8-B468.json) — 植物 II 011《为什么花粉培养也能育种？》，PDF 36–39／原书 21–24。核实赵庆华署名、恢复整幅组合图；历史实验段前加提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
