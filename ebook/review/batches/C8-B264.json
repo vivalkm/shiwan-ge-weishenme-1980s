@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C8-B264",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:067"
+  ],
+  "pdf_pages": [
+    123,
+    124,
+    125,
+    126
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:067": "f3e51714be8532a40fee50b5b72fe7a1d3c0434233de2cb4feafae293b31a600"
+  },
+  "created_at": "2026-12-21T00:48:04.453Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:067"
+  ],
+  "findings": [
+    "F149"
+  ],
+  "unresolved": [
+    "F149 remains open; historical decontamination and treatment passages were not verified, revised, restored or approved for release.",
+    "Captions proved against native scans; shared gallery records unchanged in this batch."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/067.json",
+    "review/records/article-C8-B264-medicine_2-067-partial.json",
+    "review/records/mapping-C8-B264.json",
+    "review/batches/C8-B264.json",
+    "review/evidence/pilot/c8-b264-bacteria-labels.png",
+    "review/evidence/pilot/c8-b264-virus-labels.png",
+    "review/evidence/pilot/c8-b264-bacteria-virus-byline.png",
+    "review/evidence/pilot/c8-b264-medicine-2-p0124-folio.png",
+    "review/evidence/pilot/c8-b264-medicine-2-p0125-folio.png",
+    "review/evidence/pilot/c8-b264-virus-size-punctuation.png"
+  ],
+  "reviewed_pdf_pages": [
+    123,
+    124,
+    125,
+    126
+  ],
+  "record_ids": [
+    "article-C8-B264-医学_2-067-partial",
+    "mapping-C8-B264"
+  ],
+  "observations": [
+    "Native PDF123/folio109 caption labels left to right: 白喉杆菌 · 葡萄球菌 (legacy gallery p109_0).",
+    "Native PDF124/folio110 caption labels left to right: 天花病毒 · 流行性感冒病毒 (legacy gallery p110_0).",
+    "Native PDF125/folio111 confirms one missing punctuation mark in p003's neutral introduction. Native PDF126/folio112 confirms ending attribution 吕笑芳 and following distinct heading."
+  ],
+  "next_action": "Keep F149 and the release hold unchanged. Figure labels have independent native evidence if the shared gallery is corrected separately."
+}

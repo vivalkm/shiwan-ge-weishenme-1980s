@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B268-植物_1-110-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:110",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ce9729a7f180f6a07cb5d5adbd7238c6f640034ef54cdfa1def4592c77628a8e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:50:48.885419+00:00",
+  "method": "Complete exact native verification of heading, signature, paragraph boundaries, and all three original uncaptained figures with embedded labels on PDF268–269 / printed253–254. The historically unreliable matching-by-appearance claim is original wording, not modern identification advice.",
+  "pdf_pages": [
+    268,
+    269
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-historical-edible-mushroom-drawings",
+      "before": "absent from flow or legacy trailing image",
+      "after": "assets/restored/植物_1/110-historical-edible-mushroom-drawings.png",
+      "why": "Complete original uncaptained image with embedded native labels; canonical inline position; no modern identification instruction."
+    },
+    {
+      "target": "fig-historical-poisonous-mushroom-drawings",
+      "before": "absent from flow or legacy trailing image",
+      "after": "assets/restored/植物_1/110-historical-poisonous-mushroom-drawings.png",
+      "why": "Complete original uncaptained image with embedded native labels; canonical inline position; no modern identification instruction."
+    },
+    {
+      "target": "fig-mushroom-anatomy-spores",
+      "before": "absent from flow or legacy trailing image",
+      "after": "assets/restored/植物_1/110-mushroom-anatomy-spores.png",
+      "why": "Complete original uncaptained image with embedded native labels; canonical inline position; no modern identification instruction."
+    },
+    {
+      "target": "p001",
+      "before": "无机盐类含量",
+      "after": "无机盐类的含量",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p003",
+      "before": "温暖潮湿树林下",
+      "after": "温暖潮湿的树林下",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p004",
+      "before": "出很多蘑菇来呢？",
+      "after": "为什么下雨后，地上会长出很多蘑菇来呢？",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "子实体起初很小不容易",
+      "after": "子实体起初很小，不容易",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "吸饱水分后在很短",
+      "after": "吸饱水分后，在很短",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p006",
+      "before": "因此在下雨以后",
+      "after": "因此，在下雨以后",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p006b",
+      "before": "merged with description of nutrient uptake",
+      "after": "separate original spore paragraph",
+      "why": "Scan PDF269 visibly starts an indented independent paragraph alongside the spore figure."
+    },
+    {
+      "target": "p007",
+      "before": "依靠采集人经验",
+      "after": "依靠采集人的经验",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "非常美丽无毒",
+      "after": "非常美丽，无毒",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    },
+    {
+      "target": "p007",
+      "before": "跟有经验人一起",
+      "after": "跟有经验的人一起",
+      "why": "Exact confirmed original wording or punctuation from native scan."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 268,
+      "view": "full_page",
+      "note": "Printed253: previous signed article ends; current heading, p001–p003, opening of p004, and native drawing alongside p002–p003."
+    },
+    {
+      "pdf_page": 269,
+      "view": "full_page",
+      "note": "Printed254: p004 continuation, p005–p007, two native drawings as in-flow art; p006b printed as separate paragraph. Native final repeated 请教 retained, as printed. Original signature 汪嘉熙."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b268-mushrooms-byline.png",
+      "sha256": "b197febd9fe7ab4a4e8806e005e674219881e487ac85e825314865a25b289ce8",
+      "pdf_pages": [
+        269
+      ]
+    }
+  ]
+}

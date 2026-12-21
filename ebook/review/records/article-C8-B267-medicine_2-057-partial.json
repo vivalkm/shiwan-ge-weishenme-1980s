@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_2:057",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "db4316c32bb863af39ee67b255d6c9d29703cece019c56fcb0e72cb1da2388bf",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:50:02.774Z",
+  "method": "Scoped compare of the original separate title and safe opening on PDF106 / printed 92, point coordinates [64,306,605,860]; safe descriptive/prevention continuation and isolated author credit on PDF107 / printed 93, coordinates [95,128,628,382] and [525,879,631,918]. Native next article begins on PDF108 / printed 94. The historic treatment paragraph was not corrected, reproduced in proof, or admitted.",
+  "pdf_pages": [
+    106,
+    107
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "Merged unrelated preceding hot-sore article title with native nail-fungus heading.",
+      "after": "为什么有的人会生灰指甲？",
+      "why": "Separate native heading begins on printed 92, after the closing of independent 医学_2:123. That preceding work is already in the reader."
+    },
+    {
+      "target": "author",
+      "before": "李树菜",
+      "after": "李树莱",
+      "why": "Native closing byline isolated from other material on printed 93."
+    },
+    {
+      "target": "p001, p003, p004",
+      "before": "Missing native particles and punctuation in three descriptive/prevention paragraphs.",
+      "after": "Restored 正常人的指甲、一种美的感觉、足癣、头癣、的人，有病的地方 and 饮食行业的人.",
+      "why": "Native PDF106–107 safe scoped crops show these exact restorations."
+    }
+  ],
+  "unresolved": [
+    "F147 remains open for unsafe historical at-home nail directions. No change to p005–p006, archived page extent, article verification/publication or shared alias data."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b267-nail-title-opening.png",
+      "sha256": "e163b822cca545069cb50cf505c7f86103a6f4cefabc92427b03e44a1115c341",
+      "pdf_pages": [
+        106
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b267-nail-prevention.png",
+      "sha256": "469cef5b0468b7e3eeb634ba8d184894a55d36a1d682902a3530c1b02a672bc2",
+      "pdf_pages": [
+        107
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b267-nail-byline.png",
+      "sha256": "b981d0fbc37f4fe89c3071a2a805d5c142ee282e081593c02d41cd45f2f5811c",
+      "pdf_pages": [
+        107
+      ]
+    }
+  ],
+  "id": "article-C8-B267-医学_2-057-partial"
+}

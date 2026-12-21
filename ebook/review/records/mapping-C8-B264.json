@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B264",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:48:04.453Z",
+  "method": "Read visible printed folios at 1.65× on native PDF124 Rect(78,903,144,944) and PDF125 Rect(538,910,617,952); checked page classifications independently.",
+  "observations": [
+    {
+      "pdf_page": 124,
+      "printed_page": 110,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 110 appears at lower left. Continuation of 医学_2:067."
+    },
+    {
+      "pdf_page": 125,
+      "printed_page": 111,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 111 appears at lower right under a faint watermark. Continuation of 医学_2:067."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b264-medicine-2-p0124-folio.png",
+      "sha256": "d81c28741572f2a92ae5b92a25316a01ceee88c136b537a7dc7c65fbb1085e7c",
+      "pdf_pages": [
+        124
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-medicine-2-p0125-folio.png",
+      "sha256": "1c668a9dddbd604200cf04ad27f1eadafb28b8bb918fb4fb88b1f31d7f47db27",
+      "pdf_pages": [
+        125
+      ]
+    }
+  ]
+}

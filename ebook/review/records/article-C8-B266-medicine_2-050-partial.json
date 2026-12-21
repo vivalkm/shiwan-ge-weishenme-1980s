@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B266-医学_2-050-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:050",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6f096b2d64ec9340fc0f656586ce9ca9ea4f94c7cefbf2c49e0db5c2d67c8aeb",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:49:55.838Z",
+  "method": "Compared the separate title, independently descriptive p001–p006 and original 李长恒 attribution against native PDF 93–95 / printed 79–81. The subsequent historical allergy-medication passage, ending discussion, figure, archival scope and dissemination state were left untouched.",
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "李长恒",
+      "why": "Original native byline confirmed at 2.9× on PDF 95, above a separate following article."
+    },
+    {
+      "target": "p001–p006",
+      "before": "Missing native paragraph page attribution and two occurrences of 的 dropped by OCR.",
+      "after": "Restored precise native pages for six independent descriptive paragraphs and two particles in p001/p004.",
+      "why": "Exact original printed wording on PDF 93–95."
+    }
+  ],
+  "unresolved": [
+    "F144 remains open. Historical unsafe medication directions remain archived unchanged and excluded without an excerpt."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed 79: distinct native heading and p001 begin below the separate :049 credit. The original lower associated illustration remains untouched."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed 80: p001 continuation through the independent early p006 opening."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed 81: p006 continuation and native 李长恒 credit at grayscale 2.9× Rect(533,473,639,530); separate following heading 《为什么有些人皮肤沾了漆会发痒？》."
+    }
+  ],
+  "images": []
+}

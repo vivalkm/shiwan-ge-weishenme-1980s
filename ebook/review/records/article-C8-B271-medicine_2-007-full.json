@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B271-医学_2-007-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:007",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "b150de33c6ee68776a013eba9105e3d224ea62487ed7c120a393df1fdd3f0876",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:53:07.519Z",
+  "method": "Visually rechecked the already verified exact native heading, continuous optical explanation and 杨敬文 closing attribution on PDF 25–26 / printed 11–12, and independently checked figure ownership. The historical source text and article boundaries are unchanged; the incorrectly assigned gallery crop and prose-fragment caption are removed. The nearby eye-exam drawing already has a complete correct reading position in the separately verified article 医学_2:121.",
+  "pdf_pages": [
+    25,
+    26
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Legacy gallery figure and false caption",
+      "before": "A crop from below the following article's heading was assigned to 医学_2:007, with nearby prose mistakenly extracted as a caption.",
+      "after": "Removed the unrelated gallery attachment from 医学_2:007. Its actual owner 医学_2:121 already retains the complete original inline; no duplicate image is added.",
+      "why": "On PDF 26 the current article closes at 杨敬文 above the separate 《为什么配眼镜要验光？》 heading and associated illustration."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 25,
+      "view": "full_page",
+      "note": "Printed 11, Rect(45,94,670,945): current article heading and optical prose on page, no artwork."
+    },
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Printed 12, Rect(45,94,670,945): prose closes with native 杨敬文 before the independent next title; the eye examination picture and adjacent lines below belong to :121."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B271",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:007"
+  ],
+  "pdf_pages": [
+    25,
+    26
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:007": "bd0c057c3f1e5500d4ea7ac4ad4acf2ed2ac5e28c1199f57876a6563f83264bf"
+  },
+  "created_at": "2026-12-21T00:53:07.519Z",
+  "completed": [
+    "医学_2:007"
+  ],
+  "sealed_articles": {
+    "医学_2:007": "article-C8-B271-医学_2-007-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/007.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B271-medicine_2-007-full.json",
+    "review/batches/C8-B271.json"
+  ],
+  "reviewed_pdf_pages": [
+    25,
+    26
+  ],
+  "record_ids": [
+    "article-C8-B271-医学_2-007-full"
+  ],
+  "observations": [
+    "Visually rechecked the already verified exact native heading, continuous optical explanation and 杨敬文 closing attribution on PDF 25–26 / printed 11–12, and independently checked figure ownership. The historical source text and article boundaries are unchanged; the incorrectly assigned gallery crop and prose-fragment caption are removed. The nearby eye-exam drawing already has a complete correct reading position in the separately verified article 医学_2:121."
+  ],
+  "next_action": "Confirm the old gallery entry is gone, that :007 stays verified/readable without any figure, and that :121 renders its one exact native in-body image unchanged."
+}

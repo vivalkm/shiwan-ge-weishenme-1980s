@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B268",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:110"
+  ],
+  "pdf_pages": [
+    268,
+    269
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:110": "11e5203154ea32c67eddf8cdd1eee25cdc7c46297d056ef7ff952a4fcc53c5fd"
+  },
+  "created_at": "2026-12-21T00:50:48.885419+00:00",
+  "completed": [
+    "植物_1:110"
+  ],
+  "sealed_articles": {
+    "植物_1:110": "article-C8-B268-植物_1-110-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/110.json",
+    "review/coverage/plants_1.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B268-plants_1-110-full.json",
+    "review/batches/C8-B268.json",
+    "review/evidence/pilot/c8-b268-mushrooms-byline.png",
+    "review/records/mapping-C8-B268-plants_1-folio-269.json",
+    "review/evidence/mapping/c8-b268-plants-i-folio-pdf-269.png",
+    "assets/restored/plants_1/110-historical-edible-mushroom-drawings.png",
+    "assets/restored/plants_1/110-historical-poisonous-mushroom-drawings.png",
+    "assets/restored/plants_1/110-mushroom-anatomy-spores.png"
+  ],
+  "reviewed_pdf_pages": [
+    268,
+    269
+  ],
+  "record_ids": [
+    "article-C8-B268-植物_1-110-full",
+    "mapping-C8-B268-植物_1-folio-269"
+  ],
+  "observations": [
+    "Native body restored without rewriting historical content. Three inline figures replace two incomplete legacy records; no duplicate images in canonical form. The historic drawing and visual heuristic require a conspicuous independently sourced warning in the reader."
+  ],
+  "next_action": "Link confirmed folio, remove only source-level legacy gallery key 110, and resolve F026 only with visible modern no-field-identification warning before both the first drawing and final historical heuristic."
+}

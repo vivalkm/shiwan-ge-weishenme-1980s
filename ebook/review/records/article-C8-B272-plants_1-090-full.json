@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "植物_1:090",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "28fd9fb0bf8bc33a792d4ecc698b4731339a2f7cfe2230277a97a450b70dfc7f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:54:11.833Z",
+  "method": "Compared complete native title, two original paragraphs across printed folios 202–203, exact historical prose and byline, and two uncaptained illustrations. Original historical flower-care advice and drawing remain documentary; a separately sourced no-flame caution must precede p002 and its illustration.",
+  "pdf_pages": [
+    217,
+    218
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "插在水里一端",
+      "after": "插在水里的一端",
+      "why": "Native 的 on printed 202."
+    },
+    {
+      "target": "p002",
+      "before": "Missing printed separator punctuation and article ending cut to 研.",
+      "after": "Restored native semicolon, comma, colon and final 究。",
+      "why": "Compared complete text of native printed 203 and checked closing byline."
+    },
+    {
+      "target": "fig-vase-flowers / fig-historical-stem-treatment",
+      "before": "Two trailing gallery crops.",
+      "after": "Two complete separately bounded native images, each inserted after its related paragraph; no invented captions.",
+      "why": "Both distinct uncaptained drawings are visible on printed 203."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 217,
+      "view": "full_page",
+      "note": "Printed folio 202: previous independent article closes with 徐欣 byline; then native heading and start of p001 for the new article."
+    },
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "Printed folio 203: p001 continues across page break; the original two uncaptained illustrations and p002 run to final 究。 and 黄智明 byline. PDF219 opens the independent 盆景 article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b272-plant1-p0218-folio.png",
+      "sha256": "1f7dd6236d662bdb9d073d0dc2b4ae065680ae2e1d12ea6664609c318a58cda4",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b272-flowers-opening.png",
+      "sha256": "f7a38223837e5c4b20d7d576e6ec3f34f7b568e67d1fadcfb66eecc56a6eb3eb",
+      "pdf_pages": [
+        217
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b272-flowers-ending.png",
+      "sha256": "c1fa67da396250073f12c31b267b639ea4a57b193433e9363716e843507bce14",
+      "pdf_pages": [
+        218
+      ]
+    }
+  ],
+  "id": "article-C8-B272-植物_1-090-full"
+}

@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,754 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,756 |
-| Figures in the reader | 2,790 |
+| Scan-verified original articles | 1,756 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,758 |
+| Figures in the reader | 2,794 |
 | Sourced modern notes (not including contextual safety notes) | 170 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 158 |
+| Review-index entries without an available reader article | 156 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -138,10 +138,10 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B130/B131/B136 — 化学 II 012／017／024 全文核实，恢复五幅原图的正文位置；工业乙烯、聚四氟乙烯和煤油实验的说明独立附后。
 - C8-B138/B140/B141 — 化学 II 034／037／038 全文校对，核实褪色篇篇名、恢复三幅图在正文中的位置；原书强碱脱脂和含汞绝缘涂料另加现代安全补注。
 - [C8-B142](../ebook/review/batches/C8-B142.json) — 化学 II 039 全文及两幅原图核实，船底防污漆的环境影响和现行公约另作补注。026 只修正无关危险工艺的独立段落并恢复吊车原图。
-- 最近全文收录：医学 I 122。另有六篇按原页修正文字、署名或页码，未计作全文收录。
 - 最近全文收录：医学 I 131，医学 II 049、074，共恢复四幅原图。杨梅、X 光、抽筋和甲状腺篇完成局部校订，暂未收录。
 - 最近全文收录：医学 II 076，恢复两幅原图，附热射病和热衰竭的现代区分。医学 II 052 局部校订，仍未收录。
-- Next: 医学 II 050、057、067 等，有明确原页证据的继续处理。
+- 最近全文收录：植物 I 090、110，恢复五幅原图。医学 II 007 移除属于独立 121 篇的重复插图，两个原篇仍分别可读。
+- Next: 独立复核黄连等原篇；按原页证据继续处理剩余未收录条目。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 
@@ -156,6 +156,7 @@ question for manual review rather than counting a partial fix as admission.
 | 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
 | 植物 II 042 | 152 甘薯作垄 | 后接的甘薯储藏篇 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
+| 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
 | 植物 I 100 | 150 杜仲树皮 | 后接的茯苓篇 |
 
 ## Review rules

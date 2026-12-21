@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B264-医学_2-067-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:067",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "1c3417e4e8ee52b4ad0c8e425bd9930a9519a4d905a003cf73c14bf7ac15cf9d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:48:04.453Z",
+  "method": "Compared only the title and layout boundaries, isolated original figure labels, the article's byline, and the punctuation in its neutral introductory description against the native scan. The rest was excluded from this partial review.",
+  "pdf_pages": [
+    123,
+    124,
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "岑楣芳",
+      "after": "吕笑芳",
+      "why": "The ending byline on native PDF126 is explicitly visible."
+    },
+    {
+      "target": "p003",
+      "before": "还小一半最小的",
+      "after": "还小一半，最小的",
+      "why": "Native PDF125 shows the missing comma at the line end."
+    }
+  ],
+  "unresolved": [
+    "F149 remains open; historical decontamination and treatment passages were not verified, revised, restored or approved for release.",
+    "Two native caption readings are documented in images and batch observations; this change set does not alter the legacy shared gallery."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b264-bacteria-labels.png",
+      "sha256": "aed85e6cf937dac44f5a1378f45b1de0f0c02ef04a092ad16043f6d1d0035784",
+      "pdf_pages": [
+        123
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-virus-labels.png",
+      "sha256": "37f3bbe98bf241a464e004b3893824fc30064304826381a96452bd1d90d0705a",
+      "pdf_pages": [
+        124
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-bacteria-virus-byline.png",
+      "sha256": "bc118e4108468a744b451e907d74289922da750008580ab4d9b02b430169577c",
+      "pdf_pages": [
+        126
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-virus-size-punctuation.png",
+      "sha256": "e00999a2fe56fd4d52280e8ba5c54baa4c9018ce031551b3e1cda147dc246216",
+      "pdf_pages": [
+        125
+      ]
+    }
+  ]
+}

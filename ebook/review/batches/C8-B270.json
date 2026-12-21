@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B270",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:050"
+  ],
+  "pdf_pages": [
+    99,
+    100,
+    101
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:050": "5a01f6e413f8ed58ef7f3bf997c5b23a9a3ba2bcb7dda8d04a50e559459bd3f3"
+  },
+  "created_at": "2026-12-21T00:52:39.576Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:050"
+  ],
+  "findings": [
+    "F073"
+  ],
+  "unresolved": [
+    "F073 remains open; historic stunt instructions and drawings were not verified, restored, revised or approved for release.",
+    "The observed article ends on PDF100/folio86. PDF101/folio87 opens a distinct scissors article. Legacy candidate extent remains unchanged until coordinated inventory reconciliation."
+  ],
+  "changed_files": [
+    "source/articles/physics_1/050.json",
+    "review/records/article-C8-B270-physics_1-050-partial.json",
+    "review/records/mapping-C8-B270.json",
+    "review/batches/C8-B270.json",
+    "review/evidence/pilot/c8-b270-stunt-heading.png",
+    "review/evidence/pilot/c8-b270-stunt-opening-comma.png",
+    "review/evidence/pilot/c8-b270-stunt-byline.png",
+    "review/evidence/pilot/c8-b270-next-article-heading.png",
+    "review/evidence/pilot/c8-b270-physics-1-p0099-folio.png",
+    "review/evidence/pilot/c8-b270-physics-1-p0100-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    99,
+    100,
+    101
+  ],
+  "record_ids": [
+    "article-C8-B270-物理_1-050-partial",
+    "mapping-C8-B270"
+  ],
+  "observations": [
+    "PDF99/folio85: source title exact; restored a missing comma in p001 and compared general nonprocedural wording in p002.",
+    "PDF100/folio86: native 费冰如 attribution ends the article.",
+    "PDF101/folio87: opens 《各种剪刀的形状为什么不一样？》; only the heading was checked. The extent candidate remains untouched."
+  ],
+  "next_action": "Keep F073 and the release hold. Reconcile the native [99,100] article extent with the shared coverage only in a separately coordinated batch."
+}

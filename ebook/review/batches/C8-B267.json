@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B267",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:057"
+  ],
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:057": "edcd2d716e2df8b7e4dc2ed3940982fb9c73e853a8a5c32917f20d80dd49143e"
+  },
+  "created_at": "2026-12-21T00:50:02.774Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:057"
+  ],
+  "findings": [
+    "F147"
+  ],
+  "unresolved": [
+    "F147 remains open for unsafe historical at-home nail directions. No change to p005–p006, archived page extent, article verification/publication or shared alias data."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/057.json",
+    "review/records/article-C8-B267-medicine_2-057-partial.json",
+    "review/batches/C8-B267.json",
+    "review/evidence/pilot/c8-b267-nail-title-opening.png",
+    "review/evidence/pilot/c8-b267-nail-prevention.png",
+    "review/evidence/pilot/c8-b267-nail-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    106,
+    107
+  ],
+  "record_ids": [
+    "article-C8-B267-医学_2-057-partial"
+  ],
+  "observations": [
+    "Scoped compare of the original separate title and safe opening on PDF106 / printed 92, point coordinates [64,306,605,860]; safe descriptive/prevention continuation and isolated author credit on PDF107 / printed 93, coordinates [95,128,628,382] and [525,879,631,918]. Native next article begins on PDF108 / printed 94. The historic treatment paragraph was not corrected, reproduced in proof, or admitted.",
+    "The merged legacy :057 heading contains an alias for the independent native 《为什么有些病要生热疮？》, already separately released as 医学_2:123 (printed 91–92). This partial correction restores the second title to :057 without creating a duplicate, redirecting the independently distinct articles, or modifying :123."
+  ],
+  "next_action": "Preserve F147 and existing source range. For any later release decision, use modern dermatologist guidance; do not optimize or reproduce unsafe historical self-treatment directions."
+}

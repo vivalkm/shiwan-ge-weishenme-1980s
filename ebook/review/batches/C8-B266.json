@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B266",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:050"
+  ],
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:050": "6020925aa304a2f1af3f5cf56093dbf31491af4994eb8fa33affc8793c957fef"
+  },
+  "created_at": "2026-12-21T00:49:55.838Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:050"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F144 remains open. Historical unsafe medication directions remain archived unchanged and excluded without an excerpt."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/050.json",
+    "review/records/article-C8-B266-medicine_2-050-partial.json",
+    "review/batches/C8-B266.json",
+    "review/records/mapping-C8-B266-medicine_2-folio-80.json",
+    "review/evidence/pilot/C8-B266-medicine_2-folio-80.png"
+  ],
+  "reviewed_pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "record_ids": [
+    "article-C8-B266-医学_2-050-partial",
+    "mapping-C8-B266-医学_2-folio-80"
+  ],
+  "observations": [
+    "Compared the separate title, independently descriptive p001–p006 and original 李长恒 attribution against native PDF 93–95 / printed 79–81. The subsequent historical allergy-medication passage, ending discussion, figure, archival scope and dissemination state were left untouched."
+  ],
+  "next_action": "Retain F144 and existing exclusion; advance the independent source queue."
+}
