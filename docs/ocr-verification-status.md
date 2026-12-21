@@ -147,6 +147,10 @@ Validation for MN-012: Edge verified the five note routes and citations at
 both widths. The silkworm and caterpillar warnings display before the affected
 blocks, and their historical advice is excluded from generated search data.
 
+Validation for MN-013: Edge verified the six note routes and citations at
+desktop and mobile widths. The two reviewed routes without notes opened
+their expected articles.
+
 ## Scan follow-up checkpoint
 
 - [C8-B528](../ebook/review/batches/C8-B528.json) — 植物 I 099《洋金花为什么能麻醉？》对照 PDF 241–243（原书226–228），恢复独立原文六段、朱承伟署名、原书图及莨菪注音；另加曼陀罗中毒与现代用药补注，关闭 F024。
