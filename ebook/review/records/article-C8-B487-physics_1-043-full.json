@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:14:22.095Z",
+  "id": "article-C8-B487-物理_1-043-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:043",
+  "content_sha256": "fb8070523dd39beeb16841ebfc612e94dd9a0de6e5553e288e4ef449b3ca0170",
+  "result": "verified",
+  "method": "逐行核对 PDF 88–89（印刷 74–75）的标题、五段原文、署名、两幅无独立图注的原图和上下篇边界；无原书单独注音、公式或表格。",
+  "pdf_pages": [
+    88,
+    89
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "助跑的方法在／有较高运动速度",
+      "after": "助跑的方法，在／有较高的运动速度",
+      "why": "原书印刷第 74 页可见标点和助词。"
+    },
+    {
+      "target": "source.printed_last",
+      "before": "76",
+      "after": "75",
+      "why": "PDF 89 页末署名即本篇结束；PDF 90 自行车是独立新篇。"
+    },
+    {
+      "target": "figures",
+      "before": "本篇两幅原图已恢复到正文块",
+      "after": "对照原页确认两原图无独立图注，保留正文定位与已核图像；不重复显示旧图库裁图。",
+      "why": "铁饼运动员在 p003 右旁，轨迹图在 p005 左旁。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "前篇杨瑞华署名后另起本篇；核对标题、p001 和 p002 起始，语境为田径运动会，只有一般运动原理，没有武器操作说明。"
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "顶部为 p002 续文，后有 p003–005、张秉德署名和两幅无独立图注的田径图。原页对照并复核 inline 图像 SHA-256；PDF 90 页首另起自行车篇，不属本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b487-discus-title.png",
+      "sha256": "05b1c5151260c2598926cb190214fdc168248c7c1169425d2014f6861de8c844",
+      "pdf_pages": [
+        88
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b487-discus-byline.png",
+      "sha256": "ee25cd41d82600ee69bc14609af4699d483515e4111289906a87cc2cee303165",
+      "pdf_pages": [
+        89
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b487-physics-1-p0089-folio.png",
+      "sha256": "277fe15a2ce0626dbdda8b9cf439d0d1a60bb693aa5013ded2fe15326965a8db",
+      "pdf_pages": [
+        89
+      ]
+    }
+  ]
+}

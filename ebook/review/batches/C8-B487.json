@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B487",
+  "status": "complete",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:043"
+  ],
+  "pdf_pages": [
+    88,
+    89
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:043": "c80df15e6f0169b6b7dfd529b84494cd2d2ebee95e14ebec1cd689f970597ee6"
+  },
+  "created_at": "2026-12-21T19:14:22.095Z",
+  "completed": [
+    "物理_1:043"
+  ],
+  "sealed_articles": {
+    "物理_1:043": "article-C8-B487-物理_1-043-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F069"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "review/batches/C8-B487.json",
+    "review/coverage/physics_1.json",
+    "review/evidence/mapping/c8-b487-physics-1-p0089-folio.png",
+    "review/evidence/pilot/c8-b487-discus-byline.png",
+    "review/evidence/pilot/c8-b487-discus-title.png",
+    "review/findings/F069.json",
+    "review/records/article-C8-B487-physics_1-043-full.json",
+    "review/records/mapping-C8-B487-physics_1-folio-75.json",
+    "source/articles/physics_1/043.json"
+  ],
+  "reviewed_pdf_pages": [
+    88,
+    89
+  ],
+  "record_ids": [
+    "article-C8-B487-物理_1-043-full",
+    "mapping-C8-B487-物理_1-folio-75"
+  ],
+  "observations": [
+    "对照原书第 74–75 页核实五段正文、张秉德署名和两幅原图。撤销误标 F069：上下文为田径运动及力学说明。"
+  ],
+  "next_action": "构建后确认目录、全文、两幅原图及搜索均可打开；继续核实植物 II 066。"
+}
