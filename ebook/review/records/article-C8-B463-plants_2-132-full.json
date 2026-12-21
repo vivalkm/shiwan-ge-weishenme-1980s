@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B463-植物_2-132-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:132",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "17be4176449926dc25f0d8b2ad265dc4946cc43ffa84baa6565c40e2fcc4c1e6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:40:45.113495+00:00",
+  "method": "逐行对照原书 PDF 263–265／印刷248–250，核实独立题名、编号条目、所有段落、王菊明署名和两组昆虫原图及图中标注。原书抗药性的历史前后数据原样保留，不作当下施药或配药指南。",
+  "pdf_pages": [
+    263,
+    264,
+    265
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "原书条目和段页",
+      "before": "部分编号排版、段页和助词或标点误转；第三条标题并入正文。",
+      "after": "按原书拆出第三条开头标题段，补原标点助词、保留原示例数据，并记录逐段位置。",
+      "why": "印刷248–250可见原句及编号，历史数据的数值未改。"
+    },
+    {
+      "target": "fig-insect-rice、fig-insect-natural-enemies",
+      "before": "仅稻虫图列入旧图库，另一组原图缺失。",
+      "after": "按原书相邻次序恢复两个完整原图组及各自图内名称。",
+      "why": "印刷249和250原图上下相接，下一篇题名以下内容均不属于本篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 263,
+      "view": "full_page",
+      "note": "印刷248：本篇独立篇名、开头和前两条，第二条续下页。"
+    },
+    {
+      "pdf_page": 264,
+      "view": "full_page",
+      "note": "印刷249：第二条末尾、第三及第四条。右边两图为稻叶蝉和稻飞虱。历史案例作为描述性原文保留，未改或添加使用条件。"
+    },
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "印刷250：第五条及篇末，左上两图为澳洲瓢虫和黑青小蜂；王菊明署名后另起黑光灯篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b463-insect-heading.png",
+      "sha256": "38e5e7dd8722ad121cb03ef56a4b26d1615ac1601e2548146caca5ea74a8eb91",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b282-insect-ecology-byline-pdf-265.png",
+      "sha256": "a04ffd8149a4b377c0c1d110e8f091d3fef114fed609382d5fe9db0448db1b92",
+      "pdf_pages": [
+        265
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b463-insect-next-heading.png",
+      "sha256": "8f0bdbdeaecf03d072bf54fd24f8893b43df3c35ef035cc95e4c28345cac27e6",
+      "pdf_pages": [
+        265
+      ]
+    }
+  ]
+}
