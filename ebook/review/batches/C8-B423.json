@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B423",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:082"
+  ],
+  "pdf_pages": [
+    148,
+    149
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:082": "7ff8e87267da5fcd8786893efe11c69636986fc44cd9f6798fd0947bb7658877"
+  },
+  "created_at": "2026-12-21T04:06:19.992555+00:00",
+  "completed": [
+    "医学_1:082"
+  ],
+  "sealed_articles": {
+    "医学_1:082": "article-C8-B423-医学_1-082-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_1/082.json",
+    "knowledge/modern-notes.json",
+    "review/findings/F110.json",
+    "review/records/article-C8-B423-医学_1-082-full.json",
+    "review/batches/C8-B423.json",
+    "review/evidence/pilot/c8-b423-pool-eye-heading.png",
+    "review/evidence/pilot/c8-b423-pool-eye-byline.png",
+    "assets/restored/医学_1/082-historical-eye-care.png"
+  ],
+  "reviewed_pdf_pages": [
+    148,
+    149
+  ],
+  "record_ids": [
+    "article-C8-B423-医学_1-082-full"
+  ],
+  "observations": [
+    "Original byline, complete historical content and uncaptained original art verified; modern safety annotation attached before old use advice."
+  ],
+  "next_action": "Build from committed source and verify regular reading, directory, search, warnings, and print."
+}

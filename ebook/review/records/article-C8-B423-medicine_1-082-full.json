@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B423-医学_1-082-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:082",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "f0bb418114c28d707b17e703f1f92fcadf9cb5b8cdddf7831d9ba86f19cdfe7d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:06:19.992555+00:00",
+  "method": "Visually compared full native article on PDF 148–149 / printed 134–135, including heading, four source text blocks, uncaptained original illustration and following boundary; modern safety language remains separate.",
+  "pdf_pages": [
+    148,
+    149
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "OCR missing the native 的",
+      "after": "Restored native 的 only",
+      "why": "Original PDF 149 / printed 135."
+    },
+    {
+      "target": "fig-historical-pool-eye-care",
+      "before": "Not present in the structured article",
+      "after": "Placed uncaptained native drawing on the same part of the article",
+      "why": "Original drawing adjacent to the opening of PDF149; description is not a print caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Printed 134: exact heading and opening sentence at foot after preceding author credit."
+    },
+    {
+      "pdf_page": 149,
+      "view": "full_page",
+      "note": "Printed 135: continuation, uncaptained original illustration, complete final paragraph and 杨敬文 credit."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b423-pool-eye-heading.png",
+      "sha256": "392206b2331e5ac814cbc315c07b3ba20beee23e12669653994cc3f8f6d53466",
+      "pdf_pages": [
+        148
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b423-pool-eye-byline.png",
+      "sha256": "2b2a131bde7168f3978b37321c113d08ad1bc0e47587b118e7c8875bf372c7ea",
+      "pdf_pages": [
+        149
+      ]
+    }
+  ]
+}
