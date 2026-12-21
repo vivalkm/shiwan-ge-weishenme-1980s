@@ -161,10 +161,13 @@ test('the regular browser entry ships the verified notes and inline notices',()=
  const sunspot=volumes[V].articles.find(a=>a.sourceId==='天文_1:056');
  const view=appFixture()({...sunspot,n:1},null,{notes:0});
  assert.match(view.notes,/现代补注 · 非原书内容/);
- assert.match(view.notes,/观测安全参考/);
+ assert.match(view.notes,/磁场集中的较冷区域/);
+ assert.match(view.notes,/https:\/\/science\.nasa\.gov\/sun\/sunspots\//);
+ assert.match(view.notes,/https:\/\/eclipse\.aas\.org\/eye-safety/);
  assert.equal((view.body.match(/class="historical-context"/g)||[]).length,
               sunspot.blocks.filter(block=>block.notice).length);
  assert.ok(sunspot.blocks.some(block=>block.notice));
+ assert.match(view.body,/id="article-safety-note"/);
 });
 test('legacy reader uses same section and verified fallback never receives the previous note',()=>{
  const a={...shownArticle,notes:[{title:'旧补注',text:'旧说明'}]};
