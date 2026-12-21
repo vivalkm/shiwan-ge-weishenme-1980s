@@ -103,6 +103,11 @@ all eight routes at desktop and mobile widths, including one complete warning
 per affected article and the reminder link in Animals I 045. The historical
 advice blocks are absent from generated search data.
 
+Validation for MN-009: the reader build emitted 224 dated notes. Edge verified
+all nine updated routes and citations at both widths. Animals I 058 has one
+warning before the historical advice, which is absent from search data. Animals
+I 049 still resolves only to a held identity.
+
 ## Scan follow-up checkpoint
 
 - [C8-B527](../ebook/review/batches/C8-B527.json) — 植物 II 123《为什么大蒜有抑菌作用？》对照 PDF 244–245（原书229–230），独立校对五段、卞咏梅署名和鱼与大蒜原图；旧健康说法另加现代补注，关闭 F052。
