@@ -69,7 +69,7 @@ Use the stable article ID and current verified fingerprint.
 | MN-004 | `动物_1:013`–`动物_1:019` | Seven new notes. The references cover respiration, feeding, locomotion, pearl formation, boring and ink defense. |
 | MN-005 | `动物_1:020`–`动物_1:027` | Seven new notes. Rechecked `动物_1:023` against the original studies, retained its count and clarified the joint mechanism. |
 | MN-006 | `动物_1:028`–`动物_1:033` | Six new dated notes. For `动物_1:029`, PDF 71 (printed 57), added a sourced warning before `p005` and excluded that block from search previews because it gives outdated wound care advice. |
-| MN-007 | Starts at `动物_1:034` | Read the verified article and compare its main claim and evidence with current sources. |
+| MN-007 | Starts at `动物_1:034` | Check why spider mites damage cotton field edges first. Start with the observation about field margins in the verified article, then compare sources on dispersal and overwintering. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
 The first six batches add 32, for 201 covered. The reader now has 1,863 articles,
@@ -87,6 +87,10 @@ and mobile widths.
 
 Validation for MN-005: the reader build emitted 195 dated notes. Edge verified
 all eight routes, including the updated crab locomotion note, at both widths.
+
+Validation for MN-006: the reader build emitted 201 dated notes. Edge verified
+all six note routes at both widths. The single warning precedes the historical
+passage in Animals I 029, and the passage is excluded from generated search data.
 
 ## Scan follow-up checkpoint
 
