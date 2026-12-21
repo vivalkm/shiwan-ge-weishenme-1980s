@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "C8-B485",
+  "status": "blocked",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:048"
+  ],
+  "pdf_pages": [
+    113
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:048": "5404b36cd8d5231c462c0b311e239c278063ec1e453e2c430948b1e0c1fcf78e"
+  },
+  "created_at": "2026-12-21T17:48:38.048Z",
+  "completed": [],
+  "remaining": [
+    "化学_2:048"
+  ],
+  "findings": [],
+  "unresolved": [
+    "只提供私有待审索引的篇名证据；全文未在本批核对，录用范围和待审状态不变。"
+  ],
+  "changed_files": [
+    "review/records/article-C8-B485-chemistry_2-048-partial.json",
+    "review/batches/C8-B485.json",
+    "review/evidence/pilot/c8-b485-mold-prevention-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    113
+  ],
+  "record_ids": [
+    "article-C8-B485-化学_2-048-partial"
+  ],
+  "observations": [
+    "仅核对 PDF 113／印刷第 100 页的篇名紧裁，分别对照旧目录和 C6-B095 已核对的原书篇名；正文源文件不变，审校内容哈希沿用 C8-B147。证据为原页 PDF 点位 (220,649,448,681)、3 倍灰度紧裁。"
+  ],
+  "next_action": "重建本地待审索引时，检查原书篇名取代旧目录 OCR 误字，同时该编号仍无标准阅读器路由。无需重复核对本篇篇名。"
+}

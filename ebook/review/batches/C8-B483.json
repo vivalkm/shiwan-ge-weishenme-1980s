@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B483",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:059"
+  ],
+  "pdf_pages": [
+    129
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:059": "e1a08e2f57f2b93f17fbeb5dde56ed1a2ca8d165f487103613181b677d092a58"
+  },
+  "created_at": "2026-12-21T17:48:49.731Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:059"
+  ],
+  "findings": [
+    "F039"
+  ],
+  "unresolved": [
+    "F039 仍开放；未核对正文、作者、图或篇界。篇目继续归档，不晋级、不收录。"
+  ],
+  "changed_files": [
+    "source/articles/plants_2/059.json",
+    "review/records/article-C8-B483-plants_2-059-partial.json",
+    "review/batches/C8-B483.json",
+    "review/evidence/pilot/c8-b483-plants-2-059-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    129
+  ],
+  "record_ids": [
+    "article-C8-B483-植物_2-059-partial"
+  ],
+  "observations": [
+    "PDF 129／原书第 114 页只核对标题：原印「前」，不是 OCR 的「煎」。"
+  ],
+  "next_action": "独立正文证据未完成；保留原有待审状态，继续处理其他可推进篇目。"
+}
