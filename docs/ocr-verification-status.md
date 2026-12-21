@@ -77,7 +77,7 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-011 | Starts at `动物_1:067` | Check the firefly light reaction and the claim about differences in light color. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,864 articles and 231 dated notes. The first ten batches
+The reader now has 1,865 articles and 231 dated notes. The first ten batches
 added 62 notes and recorded one article reviewed with no note needed. Two of
 the 169 earlier notes have been reviewed in this pass, leaving 167 to revisit.
 
@@ -109,6 +109,10 @@ Validation for MN-009: the reader build emitted 224 dated notes. Edge verified
 all nine updated routes and citations at both widths. Animals I 058 has one
 warning before the historical advice, which is absent from search data. Animals
 I 049 still resolves only to a held identity.
+
+Validation for MN-010: Edge verified all seven note routes and citations at
+both widths. Animals I 066 has one warning beside the historical invitation;
+the protected text is absent from the generated search data.
 
 ## Scan follow-up checkpoint
 
