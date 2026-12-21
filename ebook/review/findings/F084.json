@@ -1,6 +1,6 @@
 {
   "id": "F084",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "物理_2",
@@ -15,9 +15,15 @@
   ],
   "summary": "Unsafe historical freshly boiled water and pressure demonstration; archive unchanged.",
   "evidence_record_ids": [
-    "article-C8-B025-物理_2-004-partial"
+    "article-C8-B025-物理_2-004-partial",
+    "article-C8-B190-物理_2-004-full"
   ],
   "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "recorded_at": "2026-12-18T01:03:34.144746+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "Before building for publication, attach a prominent, source-linked modern warning before p004, clarifying that the historical hot-flask advice is not recommended.",
+  "resolution": "The complete original page distinguishes a household pressure explanation from unsafe historical advice, without weapon or deliberate harm instruction. Original text and both diagrams are scan-verified. Reader-facing inclusion is contingent on a distinct modern scald-risk note before build and publication.",
+  "resolved_at": "2026-12-20T23:57:21.385Z",
+  "resolved_article_ids": [
+    "物理_2:004"
+  ]
 }

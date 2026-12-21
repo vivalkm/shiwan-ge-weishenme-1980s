@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B190",
+  "status": "complete",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:004"
+  ],
+  "pdf_pages": [
+    19
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:004": "41c95049d31cdccf8c9d4967f708c54be054c32a7d35abfd3d4f9bb02ea8902f"
+  },
+  "created_at": "2026-12-20T23:57:12.958Z",
+  "completed": [
+    "物理_2:004"
+  ],
+  "remaining": [],
+  "findings": [
+    "F084"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/physics_2/004.json",
+    "assets/restored/physics_2/004-thermos-air-pressure.png",
+    "review/findings/F084.json",
+    "review/records/article-C8-B190-physics_2-004-full.json",
+    "review/batches/C8-B190.json"
+  ],
+  "reviewed_pdf_pages": [
+    19
+  ],
+  "record_ids": [
+    "article-C8-B190-物理_2-004-full"
+  ],
+  "sealed_articles": {
+    "物理_2:004": "article-C8-B190-物理_2-004-full"
+  },
+  "observations": [
+    "印刷第5页，四段与署名符合原书。补第二幅原图，确认PDF20已是下一篇。",
+    "原书关于开水瓶的处置说法不作现行安全建议；在构建或发布之前须加来源明确的现代防烫提示。"
+  ],
+  "next_action": "在 p004 前加入现代防烫安全提示再构建或发布该篇。"
+}

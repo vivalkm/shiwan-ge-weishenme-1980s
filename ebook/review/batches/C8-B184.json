@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B184",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:128"
+  ],
+  "pdf_pages": [
+    262,
+    263,
+    264
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:128": "46b62a0d0411dd13f020b1b30e42668ad6ad29032e59da96292f57fa7b21d860"
+  },
+  "created_at": "2026-12-20T23:56:28.622Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:128"
+  ],
+  "findings": [
+    "F059"
+  ],
+  "unresolved": [
+    "F059 remains open: the historical exposed-mercury demonstration and the incomplete corresponding figure were not edited or reconstructed. No full-article verification or publication change."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/128.json",
+    "review/records/article-C8-B184-meteorology_1-128-partial.json",
+    "review/batches/C8-B184.json",
+    "review/evidence/pilot/c8-b184-pressure-particles.png",
+    "review/evidence/pilot/c8-b184-pressure-author.png",
+    "review/evidence/pilot/c8-b184-next-pressure-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    262,
+    263,
+    264
+  ],
+  "record_ids": [
+    "article-C8-B184-气象_1-128-partial"
+  ],
+  "observations": [
+    "Compared bounded introductory and meteorological explanation, printed byline, and following article boundary on PDF 262–264. Heading is on printed 247; the article actually concludes with its credit on printed 248. PDF 264 / printed 249 opens the separate millibar article."
+  ],
+  "next_action": "Keep the preexisting editorial hold and the original hazardous historical demo text/art unchanged."
+}

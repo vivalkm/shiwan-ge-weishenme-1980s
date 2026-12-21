@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B192-物理_2-034-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:034",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "6c1c86f5b7cf7870783b03a834d1ceadb88aefbfee635f6aa94b2ed4dd91d8c5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:58:09.746Z",
+  "method": "Compared the complete native title, four original paragraphs, embedded classroom illustration, and 山边石 credit against PDF 62–63 / printed 48–49. Nearby credited preceding article owns the old unrelated image. Historical classroom demonstrations are preserved as printed, not supplemented with new instructions.",
+  "pdf_pages": [
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author and figure boundaries",
+      "before": "Preceding article's 孙熙民 credit and unrelated art were attached to this entry.",
+      "after": "Used current printed 山边石 and the sole uncaptained native stove illustration from PDF 63.",
+      "why": "Different headings and separated credits/illustrations are clear on the original pages."
+    },
+    {
+      "target": "p001 and restored p001b",
+      "before": "Opening sentence was truncated and fused with the following paragraph.",
+      "after": "Recovered the exact sentence ending, separate second paragraph and dropped grammatical particles.",
+      "why": "Original paragraph indentation and the page transition are visible on PDF 62–63."
+    },
+    {
+      "target": "p002–p003 / source pages",
+      "before": "Minor grammatical and punctuation omissions; no exact block references.",
+      "after": "Restored the original punctuation and particles and assigned precise folios, retaining existing identifiers for both historical demonstrations.",
+      "why": "PDF 63 supports the two native paragraphs and their page context."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Printed 48, native title and opening p001/p001b beneath separate preceding 孙熙民 credit, Rect(51,398,673,952). Prior illustration does not belong to this article."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Printed 49, continuation of p001b, then p002–p003, native credit 山边石, and separated following title 《为什么脏雪比干净的雪先融化？》 at Rect(45,91,671,810). The native figure beside p002 is a 2.1× grayscale scan crop Rect(489,164,669,455)."
+    }
+  ],
+  "images": []
+}

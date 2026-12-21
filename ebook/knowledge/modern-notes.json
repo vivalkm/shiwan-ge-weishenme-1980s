@@ -5433,6 +5433,167 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "物理_1:034",
+      "articleTitle": "为什么潜水艇潜到水下就不怕风浪？",
+      "contentSha256": "ef63938d6d9c6d90c9e6e08f9bc1f11eca9b248906f0b4a4240934cd1065516f",
+      "note": {
+        "text": "水面波浪造成的水体运动，通常会随深度减弱；减弱的快慢和波长有关，所以不能把原书的说法理解为下潜到某个深度就一定安全。",
+        "sources": [
+          {
+            "title": "美国国家气象局：航行气象预报与警报",
+            "url": "https://www.weather.gov/safety/safeboating-marine"
+          },
+          {
+            "title": "美国 NOAA：海浪在深水中的运动",
+            "url": "https://repository.library.noaa.gov/view/noaa/39064"
+          }
+        ],
+        "safety": {
+          "warning": "这篇讲的是水波原理，不是航行或操船指南。遇到恶劣天气，应听从官方海况预报和警报，由受训人员按船只的限制判断。",
+          "affectedBlocks": [
+            "p003",
+            "p004",
+            "p007"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_1:035",
+      "articleTitle": "人潜入深海中，身体会被水压扁吗？",
+      "contentSha256": "b591671900c443ab03df3a06b6298d4e13685d6e43067b5af16d8352187f802e",
+      "note": {
+        "text": "深水压力较大时，呼吸气体中的氮等惰性气体能溶进身体组织。上浮时压力下降，可能形成气泡，引起减压病，并不是因为先把氧气耗完。原书列出的历史潜深也不是个人安全限值。",
+        "sources": [
+          {
+            "title": "美国疾控中心：潜水与减压病",
+            "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html"
+          },
+          {
+            "title": "潜水员警报网络：减压病简介",
+            "url": "https://dan.org/health-medicine/health-resource/dive-medical-reference-books/decompression-sickness/introduction/"
+          }
+        ],
+        "safety": {
+          "warning": "不要按本文尝试或计划潜水。慢慢上浮也不能保证避免减压病；水肺潜水需要正规的训练、计划和合适的装备。",
+          "affectedBlocks": [
+            "p001",
+            "p003"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_1:046",
+      "articleTitle": "不倒翁为什么不会倒？",
+      "contentSha256": "cd6db7800e78de61b82dc7a23c2ec5641d5c45dde2f8ec42c27fccf089e3d1de",
+      "note": {
+        "text": "不倒翁回正的要点是把重物放在底部，使重心较低；不需要使用水银。",
+        "sources": [
+          {
+            "title": "美国环保署：水银洒出的风险和处理",
+            "url": "https://www.epa.gov/mercury/what-do-if-a-mercury-thermometer-breaks"
+          }
+        ],
+        "safety": {
+          "warning": "不要照原书的例子装水银。水银洒出后会释放有害蒸气，碎成小滴也不容易清理。",
+          "affectedBlocks": [
+            "p001"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:004",
+      "articleTitle": "为什么热水瓶的木塞自己会跳出来？",
+      "contentSha256": "2c14b417407fde9b5d363fcf165ffee403d161adf8fd35a229a7fd659de32c00",
+      "note": {
+        "text": "热水会加热瓶口附近的空气，并产生水蒸气。口塞关紧后，里面的压强如果比外面大，松动的塞子就可能被顶出去。现代保温容器的结构不同，应按具体型号的说明使用。",
+        "sources": [
+          {
+            "title": "美国消费品安全委员会：保温饭盒和水瓶的压力与瓶塞伤害风险",
+            "url": "https://www.cpsc.gov/Recalls/2026/Thermos-Recalls-8-2-Million-Stainless-King-Food-Jars-and-Bottles-Due-to-Serious-Impact-Injury-and-Laceration-Hazards"
+          }
+        ],
+        "safety": {
+          "warning": "不要照原书的方法摇晃刚装了热水的保温瓶，也不要把瓶口朝向人。飞出的瓶塞、蒸汽和热水都可能伤人。",
+          "affectedBlocks": [
+            "p001",
+            "p004"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:015",
+      "articleTitle": "刚烧开的水，是底下的热呢，还是上面的热？",
+      "contentSha256": "0f3d2999ff81d98abef4a861a45e45d3f1e8da96cae73c45d3843603157977d5",
+      "note": {
+        "text": "受热的水会流动并把热量带到别处，这叫对流。它能解释水的加热现象，但不能用来判断壶底是否安全：热金属、蒸汽和开水都可能造成烫伤。",
+        "sources": [
+          {
+            "title": "美国烧伤协会：热液体和蒸汽烫伤",
+            "url": "https://www.ameriburn.org/patients/common-types-of-burns/scald-burns"
+          }
+        ],
+        "safety": {
+          "warning": "无论水是刚烧开还是已经沸腾了一会儿，都不要摸壶底试温。请大人操作热水壶。",
+          "affectedBlocks": [
+            "p001",
+            "p003",
+            "p004"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:019",
+      "articleTitle": "油烧着了，为什么不能用水去泼？",
+      "contentSha256": "8f344badf5b38b338df66d65ecd0fe92ecde6c8ceb85af495a101194a720cb6b",
+      "note": {
+        "text": "水进入热油会迅速汽化，把燃烧的油甩到四周。若是小火且成人能安全靠近，可盖上合适的锅盖、关掉炉火，等锅完全冷却再揭盖。原书提到的倒置泡沫灭火器是旧式设备，不要套用到现代灭火器。",
+        "sources": [
+          {
+            "title": "美国消防管理局：油锅起火安全提示",
+            "url": "https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html"
+          },
+          {
+            "title": "西雅图消防局：使用炉灶的安全提醒",
+            "url": "https://fireline.seattle.gov/2024/06/25/stay-alert-when-using-the-stove/"
+          }
+        ],
+        "safety": {
+          "warning": "油锅起火不要泼水，也不要搬动锅。请立刻叫大人；火已蔓延或无法安全处理时，马上撤离并拨打当地火警。",
+          "affectedBlocks": [
+            "p004",
+            "p008",
+            "p009"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:034",
+      "articleTitle": "纸可以做锅子吗？",
+      "contentSha256": "6c1c86f5b7cf7870783b03a834d1ceadb88aefbfee635f6aa94b2ed4dd91d8c5",
+      "note": {
+        "text": "热能会从温度较高的物体传给温度较低的物体。原书的例子说明水可以带走一部分热量，不代表纸容器不会燃烧、破裂或漏水。",
+        "sources": [
+          {
+            "title": "美国烧伤协会：热液体和蒸汽烫伤",
+            "url": "https://www.ameriburn.org/patients/common-types-of-burns/scald-burns"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家照做书中的加热演示。明火可能点燃纸张，热水漏出也会烫伤。",
+          "affectedBlocks": [
+            "p002",
+            "p003"
+          ]
+        }
+      }
     }
   ]
 }

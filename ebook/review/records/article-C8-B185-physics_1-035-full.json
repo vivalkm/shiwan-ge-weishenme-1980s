@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B185-物理_1-035-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:035",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "b591671900c443ab03df3a06b6298d4e13685d6e43067b5af16d8352187f802e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:53:17.595829+00:00",
+  "method": "Visually verified complete native article on PDF 73–75 / printed 59–61, including typeset title, lines, figures and metrics, article boundaries and signed attribution. Historical physiology and diving claims are preserved as original, not recommendations.",
+  "pdf_pages": [
+    73,
+    74,
+    75
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "陶世龙",
+      "after": "奚根勇",
+      "why": "陶世龙 signs the preceding article above the native heading on PDF 73. Current article is signed 奚根勇 after its last line on PDF 75."
+    },
+    {
+      "target": "fig-scuba-diver",
+      "before": "omitted or trailing illustration",
+      "after": "assets/restored/物理_1/035-scuba-diver.png",
+      "why": "Restored complete original drawing from PDF 74 after the paragraph it accompanies. No native independent caption."
+    },
+    {
+      "target": "fig-surface-supplied-diver",
+      "before": "omitted or trailing illustration",
+      "after": "assets/restored/物理_1/035-surface-supplied-diver.png",
+      "why": "Restored complete original drawing from PDF 74 after the paragraph it accompanies. No native independent caption."
+    },
+    {
+      "target": "p001",
+      "before": "沉入水中物体",
+      "after": "沉入水中的物体",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p001",
+      "before": "成年人身体表面积",
+      "after": "成年人的身体表面积",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p001",
+      "before": "在这样大压力下",
+      "after": "在这样大的压力下",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p002",
+      "before": "成年人身体组织",
+      "after": "成年人的身体组织",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p002",
+      "before": "水是不能压缩，同时",
+      "after": "水是不能压缩的，同时",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p002",
+      "before": "压缩空气是与",
+      "after": "压缩空气，是与",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p003",
+      "before": "水压力虽然",
+      "after": "水的压力虽然",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p003",
+      "before": "但是人潜水深度还是有限制。",
+      "after": "但是人的潜水深度还是有限制的。",
+      "why": "Exact native folio reading."
+    },
+    {
+      "target": "p003",
+      "before": "水下时间延长",
+      "after": "水下时间的延长",
+      "why": "Exact native folio reading."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Printed 59: before the source title, 陶世龙 signs the prior submarine article. Current title and p001 begin afterward."
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "Printed 60: p002 and first portion of p003; original two uncaptioned diver drawings."
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "Printed 61: p003 conclusion, exact signed 奚根勇 and independent next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b185-diving-byline.png",
+      "sha256": "d5d63aa0d24fd5fc636a92ba468a6493f323d81c6cf88997674792ee823a9506",
+      "pdf_pages": [
+        75
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》气象_1.pdf",
   "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
   "pdf_page_count": 281,
-  "source_extent_sha256": "b37de0fd56bbe6f4ada4d5a15df7fa46ced991036c129f1415688b22d0bf66b4",
+  "source_extent_sha256": "2a3d6aa1a5cac7776e3b114cf09252a6a8ed5d6e762682f18f8075ff40aaab70",
   "legacy_offset": 15,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -5341,12 +5341,14 @@
       "candidate_article_ids": [
         "气象_1:119"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 225,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B187"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -5868,7 +5870,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 249,
       "candidate_article_ids": [
-        "气象_1:128",
         "气象_1:129"
       ],
       "classification": "body",

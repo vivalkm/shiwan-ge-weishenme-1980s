@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B186",
+  "status": "complete",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:034"
+  ],
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:034": "7c7fed9d9b2700b1d9fe952f8749175fde1b9fe792d2c909662e3b67aa37459d"
+  },
+  "created_at": "2026-12-20T23:54:23.059Z",
+  "completed": [
+    "物理_1:034"
+  ],
+  "remaining": [],
+  "findings": [
+    "F072"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/physics_1/034.json",
+    "assets/restored/physics_1/034-rough-sea-surface.png",
+    "assets/restored/physics_1/034-wave-motion-decay.png",
+    "review/findings/F072.json",
+    "review/records/article-C8-B186-physics_1-034-full.json",
+    "review/batches/C8-B186.json",
+    "review/records/mapping-C8-B186-physics_1-folio-58.json",
+    "review/evidence/pilot/C8-B186-physics_1-folio-58.png"
+  ],
+  "reviewed_pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "record_ids": [
+    "article-C8-B186-物理_1-034-full",
+    "mapping-C8-B186-物理_1-folio-58"
+  ],
+  "sealed_articles": {
+    "物理_1:034": "article-C8-B186-物理_1-034-full"
+  },
+  "observations": [
+    "印刷第57–59页。核对作者、数字、正文和篇界，恢复两幅原图。",
+    "旧书绝对化的航行表述不作为当前建议，发布前必须补上醒目的、具有可靠出处的现代安全说明。"
+  ],
+  "next_action": "添加已核实来源的现代航行安全补注后再构建或发布该篇；继续按进度表核对下一篇。"
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B189-物理_2-015-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:015",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "0f3d2999ff81d98abef4a861a45e45d3f1e8da96cae73c45d3843603157977d5",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:59:08.487Z",
+  "method": "Compared both complete native source pages, all four original paragraphs, two-line title, author, the kettle illustration, and adjacent article boundaries. Restored the uncaptained boiling-kettle picture from PDF 35 Rect(365,622,611,912) at 1.4× grayscale. Preserved the original historical narrative; a separate modern safety note rejects heat testing by touching cookware.",
+  "pdf_pages": [
+    35,
+    36
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "湜介",
+      "after": "孙熙民",
+      "why": "The native printed byline on PDF 36 is clear."
+    },
+    {
+      "target": "p003–p004",
+      "before": "Four missing possessive particles and substituted punctuation",
+      "after": "Restored four scan-attested 的 in p003 and native semicolons",
+      "why": "The original scan gives the correct wording and punctuation."
+    },
+    {
+      "target": "fig-boiling-kettle",
+      "before": "Original artwork omitted",
+      "after": "Original kettle artwork restored near opening",
+      "why": "PDF 35 shows the uncaptained drawing next to the opening paragraphs."
+    },
+    {
+      "target": "p001–p004",
+      "before": "Unbound paragraph scan locations",
+      "after": "Exact PDF page spans recorded",
+      "why": "Both original printed pages were examined."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Printed p21: compared the preceding credit, this title, p001, start of p002 and original uncaptained kettle illustration."
+    },
+    {
+      "pdf_page": 36,
+      "view": "full_page",
+      "note": "Printed p22: compared p002 continuation, p003–p004, thermal numerals and punctuation, 孙熙民 byline and following independent heading. No separate printed table or displayed equation."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b189-boiling-kettle-heading.png",
+      "sha256": "a33acfced72076958b4f9e6f3218b36499b452611c764f1e621c6b490f07fa91",
+      "pdf_pages": [
+        35
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b189-boiling-kettle-byline.png",
+      "sha256": "cbedf975459ce6a2fb173d681fee99a8c25874f3bc0696bfa500d62a4d973ef0",
+      "pdf_pages": [
+        36
+      ]
+    }
+  ]
+}

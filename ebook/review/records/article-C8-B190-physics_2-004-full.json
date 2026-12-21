@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B190-物理_2-004-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:004",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "2c14b417407fde9b5d363fcf165ffee403d161adf8fd35a229a7fd659de32c00",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:57:12.958Z",
+  "method": "逐行核对原书题名、四段正文、两幅原图、署名和相邻篇界。",
+  "pdf_pages": [
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last / p001–p004",
+      "before": "篇末原列印刷第6页，正文未绑定",
+      "after": "印刷第5页，四段均绑定 PDF19",
+      "why": "第5页末有作者署名；PDF20/印刷第6页出现下一篇，已不是本篇。"
+    },
+    {
+      "target": "fig001/fig-thermos-air-pressure",
+      "before": "仅有第一幅图且逻辑路径未标准化",
+      "after": "保留已有原图，恢复原书第二幅图并统一逻辑路径",
+      "why": "印刷第5页正文左右有两幅无图注原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "印刷页5；本篇篇名、全文四段、两图和（杨谋）。第二幅原图坐标 [149,587,319,753]，SHA-256 5045b1618987d29609ac5e49e19f3c3acd671db30c362124208c368609aee605。"
+    }
+  ],
+  "images": []
+}

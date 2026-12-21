@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B188",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:059"
+  ],
+  "pdf_pages": [
+    115,
+    116,
+    117
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:059": "2618e37da4b0f04df20136ecd1dbaea113df38fd664c294676acf5ef3c6a3908"
+  },
+  "created_at": "2026-12-20T23:55:42.358Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:059"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing F074 and reader gate remain unchanged; the historical opening and its illustration require separate editorial handling. No publication or edited excerpt."
+  ],
+  "changed_files": [
+    "source/articles/physics_1/059.json",
+    "review/records/article-C8-B188-physics_1-059-partial.json",
+    "review/batches/C8-B188.json"
+  ],
+  "reviewed_pdf_pages": [
+    116,
+    117
+  ],
+  "record_ids": [
+    "article-C8-B188-物理_1-059-partial"
+  ],
+  "observations": [
+    "Checked the independent geometry and architectural roof explanation p004–p008 against the original PDF 116–117 / printed 102–103. The earlier example and all original and gallery image assets remain untouched. The PDF 115 footer image belongs to the preceding article and is not reassigned in this narrow batch."
+  ],
+  "next_action": "Keep hold F074 unchanged and advance the independent article queue."
+}

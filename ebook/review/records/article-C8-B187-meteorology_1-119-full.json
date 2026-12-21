@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B187-气象_1-119-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:119",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "dd58f7ffa91d218a38c11010399616d7407924e298e8619f6166a9b9aed0afab",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:54:58.426Z",
+  "method": "Compared all native pages, original heading and author, every body paragraph, complete acoustic refraction schematic and its integrated labels, and adjacent article boundaries. Restored the full uncaptained schematic as a native scan-derived clip from PDF 240, Rect(151,175,613,379), 1.38× grayscale; this supersedes the clipped legacy gallery. Historical references are descriptive context for atmospheric acoustic propagation, not instructions to construct a sound source. No table or formula is printed.",
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "歲期",
+      "after": "王鹏飞",
+      "why": "The native printed byline on PDF 241 is clear."
+    },
+    {
+      "target": "p001–p005",
+      "before": "Unbound paragraph scan locations",
+      "after": "Exact PDF page spans recorded; all original strings unchanged",
+      "why": "The native pages 239–241 establish the paragraph spans."
+    },
+    {
+      "target": "fig-atmospheric-acoustics",
+      "before": "One clipped legacy trailing image with labels promoted into a caption",
+      "after": "Complete original figure after the corresponding acoustic-refraction paragraph, without duplicate caption",
+      "why": "The source's top paths, bottom quiet/audible labels and right-side altitude labels are part of the diagram, not a caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Printed p224: verified distinct heading below the previous credit, audio-wave p001 and the start of p002."
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "Printed p225: verified p002 continuation, p003 and start of p004. The full atmospheric refraction schematic shows the propagation paths, shaded atmosphere and integrated altitude and reception-area labels. No separate caption."
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Printed p226: verified p004 continuation, p005 and 王鹏飞 credit before the next article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b187-atmospheric-acoustics-heading.png",
+      "sha256": "cdcb5b5d1f8ec865c94cea290dc78fcaa59d335a2b8bb8bd1d07fbc78d2a217a",
+      "pdf_pages": [
+        239
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b187-atmospheric-acoustics-byline.png",
+      "sha256": "311a8ca8ac4a88977be9d9f022851e5ab73940d03bd9d23004c2caa3a217728a",
+      "pdf_pages": [
+        241
+      ]
+    }
+  ]
+}

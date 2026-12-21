@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B191-物理_2-019-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:019",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "8f344badf5b38b338df66d65ecd0fe92ecde6c8ceb85af495a101194a720cb6b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:58:09.141550+00:00",
+  "method": "Visually compared complete original printed article PDF 41–42 / printed 27–28, heading and native paragraphs, author and both boundaries. There are no article figures. Historical equipment and simplified safety statements are retained as original, not current procedure.",
+  "pdf_pages": [
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "油烧着了，为什么不能用水去没？",
+      "after": "油烧着了，为什么不能用水去泼？",
+      "why": "Native title visible on PDF 41; restored 泼."
+    },
+    {
+      "target": "author",
+      "before": "杨谋",
+      "after": "贾冰如",
+      "why": "杨谋 signs the preceding article above the heading. The current article is signed 贾冰如 in the original lower text on PDF 42."
+    },
+    {
+      "target": "p001",
+      "before": "还需要一定温度",
+      "after": "还需要一定的温度",
+      "why": "Restored exact native original text or punctuation."
+    },
+    {
+      "target": "p002",
+      "before": "含有少量水汽",
+      "after": "含有少量的水汽",
+      "why": "Restored exact native original text or punctuation."
+    },
+    {
+      "target": "p003",
+      "before": "灭火的好东西、消防队",
+      "after": "灭火的好东西。消防队",
+      "why": "Restored exact native original text or punctuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "Printed 27: original distinct title, p001–p005. Prior article signature 杨谋 is above current heading."
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "Printed 28: p006–p009, author 贾冰如 before independent next title. No figures belong to current article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b191-cooking-oil-fire-byline.png",
+      "sha256": "ab075a2fd8114fbcf19d30c940433deeea72aad1c985ff5cd046adbd84e22b61",
+      "pdf_pages": [
+        42
+      ]
+    }
+  ]
+}

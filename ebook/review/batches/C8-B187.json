@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B187",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:119"
+  ],
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:119": "7aa74c1aa5cbb40b3a784971812fdfd934e319400de40d75a1279a0095be2f6b"
+  },
+  "created_at": "2026-12-20T23:54:58.426Z",
+  "completed": [
+    "气象_1:119"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "气象_1:119": "article-C8-B187-气象_1-119-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/119.json",
+    "review/records/article-C8-B187-meteorology_1-119-full.json",
+    "review/batches/C8-B187.json",
+    "source/context/illus.json",
+    "assets/restored/meteorology_1/119-atmospheric-acoustics.png",
+    "review/evidence/pilot/c8-b187-atmospheric-acoustics-heading.png",
+    "review/evidence/pilot/c8-b187-atmospheric-acoustics-byline.png",
+    "review/records/mapping-C8-B187.json",
+    "review/evidence/pilot/c8-b187-meteorology-p0240-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "record_ids": [
+    "article-C8-B187-气象_1-119-full",
+    "mapping-C8-B187"
+  ],
+  "observations": [
+    "Printed p224: verified distinct heading below the previous credit, audio-wave p001 and the start of p002.",
+    "Printed p225: verified p002 continuation, p003 and start of p004. The full atmospheric refraction schematic shows the propagation paths, shaded atmosphere and integrated altitude and reception-area labels. No separate caption.",
+    "Printed p226: verified p004 continuation, p005 and 王鹏飞 credit before the next article heading.",
+    "Separate native margin proof confirms PDF 240 / printed 225."
+  ],
+  "next_action": "Confirm reader includes the single full acoustic illustration and verified author."
+}

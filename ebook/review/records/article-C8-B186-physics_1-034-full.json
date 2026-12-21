@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B186-物理_1-034-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:034",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "ef63938d6d9c6d90c9e6e08f9bc1f11eca9b248906f0b4a4240934cd1065516f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:54:23.059Z",
+  "method": "原书三页逐段对照，核对原插图、篇界、署名、正文和数字；把旧式概括与现代航行建议区别开。",
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "陶世龙",
+      "why": "PDF73 末尾署名。"
+    },
+    {
+      "target": "p002–p007",
+      "before": "有零星漏「的」和标点",
+      "after": "恢复原页用字和完整标点，六段页码与跨页句绑定",
+      "why": "印刷第57–59页逐段核对。"
+    },
+    {
+      "target": "fig-rough-sea-surface/fig-wave-motion-decay",
+      "before": "缺两幅原插图",
+      "after": "恢复海面风浪与波动随深度衰减的原图",
+      "why": "两幅原图位于印刷第58页，原图无独立题注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "印刷页57；上一篇署名与配图之后是本篇题头和首段，本篇从此页开始。"
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "印刷页58；核对原海浪与随深度衰减物理图。图区 [49,150,586,258] SHA-256 aa25e41f38ed43f03a069cb777800d5d66fd9aa276d27f9cfc3cc30629e51361；[56,686,344,911] SHA-256 93ec60495eef0a440c85e86ee1ef2fe4fb6773e9e49c4602815c251e23e9724c。"
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "印刷页59；末段和（陶世龙）明确，随后是下一篇题名。"
+    }
+  ],
+  "images": []
+}

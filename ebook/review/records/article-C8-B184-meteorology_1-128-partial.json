@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B184-气象_1-128-partial",
+  "kind": "article_transcription",
+  "article_id": "气象_1:128",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "71552844a7a7993797fb867d48962e0de8f804751bc7fc8d893dd6559751a45d",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:56:28.622Z",
+  "method": "Compared bounded introductory and meteorological explanation, printed byline, and following article boundary on PDF 262–264. Heading is on printed 247; the article actually concludes with its credit on printed 248. PDF 264 / printed 249 opens the separate millibar article.",
+  "pdf_pages": [
+    262,
+    263,
+    264
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "東家欣",
+      "after": "束家欣",
+      "why": "Native final byline on PDF 263 reproduced in attached tight scan crop."
+    },
+    {
+      "target": "p004",
+      "before": "Double 的 after 重量 and missing two printed 的 particles.",
+      "after": "Restored 重量的、大气的压力 and 地方的大气压力.",
+      "why": "Native PDF 263 verifies the original prose."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "249",
+      "after": "248",
+      "why": "PDF 263 contains the final paragraph and byline; PDF 264 starts a different title, not this article."
+    }
+  ],
+  "unresolved": [
+    "F059 remains open: the historical exposed-mercury demonstration and the incomplete corresponding figure were not edited or reconstructed. No full-article verification or publication change."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b184-pressure-particles.png",
+      "sha256": "3f1f751d9b93eab34b2294aec8a78973787489c6d166155e945686092f0aabfb",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b184-pressure-author.png",
+      "sha256": "a4929f8881e1a9dbf7bde45d734d9d83e4d2f37e1cad69a0749d6cd35b6e84b9",
+      "pdf_pages": [
+        263
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b184-next-pressure-heading.png",
+      "sha256": "46a02f666c071579fdf48285eb4a99ebf3eaeb89331fe2eaecc0d855bf8def88",
+      "pdf_pages": [
+        264
+      ]
+    }
+  ]
+}

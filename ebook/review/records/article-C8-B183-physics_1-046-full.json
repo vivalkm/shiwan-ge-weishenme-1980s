@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B183-物理_1-046-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:046",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "cd6db7800e78de61b82dc7a23c2ec5641d5c45dde2f8ec42c27fccf089e3d1de",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-20T23:53:25.922Z",
+  "method": "Compared complete native title, five paragraphs, both art units, diagram labels, correct 杨连廷 credit and adjacent article boundaries against PDF 93–94 / printed 79–80. The preceding article's credit was incorrectly assigned to this entry. Historical density and balancing examples remain original reading text, not practical mercury-handling advice.",
+  "pdf_pages": [
+    93,
+    94
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王燮山",
+      "after": "杨连廷",
+      "why": "王燮山 closes the preceding article on PDF 93; the native credit for the current article is on PDF 94."
+    },
+    {
+      "target": "p001 and p004",
+      "before": "Several dropped 的 particles and one omitted comma.",
+      "after": "Restored native wording of the opening and restoring-torque discussion.",
+      "why": "Verified native language on PDF 93–94."
+    },
+    {
+      "target": "Figures and body attribution",
+      "before": "Only opening artwork present and without a valid logical volume key; no paragraph-level folio attribution.",
+      "after": "Preserved the scan-matched first figure with corrected asset path, restored the missing original 重心 / 支点 diagram, and recorded exact paragraph pages.",
+      "why": "Both figures are adjacent to their topics on PDF 93; p004 continues to PDF 94."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed 79: native article starts after preceding credit and contains p001–p003 and opening of p004. Opening two-child illustration already faithful. Restored lower diagram at 2.1× grayscale Rect(130,770,350,918), embedded 重心 and 支点."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed 80, Rect(45,96,667,760): p004 completion, p005, exact current credit (high zoom Rect(493,549,607,602)), separate following heading 《上身或脚都不动，坐着的人为什么不能站起来？》."
+    }
+  ],
+  "images": []
+}
