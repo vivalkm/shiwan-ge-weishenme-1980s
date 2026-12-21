@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:16:27.386Z",
+  "id": "mapping-C8-B489-物理_1-folios-161-163",
+  "kind": "page_mapping",
+  "method": "逐页对照原 PDF 实见印刷页码 161–163，原生 PDF 点位依次为 [560,920,632,960]、[75,923,134,960]、[550,920,634,960]，用 PyMuPDF 242 dpi 灰度原页裁图。",
+  "observations": [
+    {
+      "pdf_page": 175,
+      "printed_page": 161,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 161，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 176,
+      "printed_page": 162,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 162，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 177,
+      "printed_page": 163,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 163，三个数字直接可见。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0175-folio.png",
+      "sha256": "66d76dc1d0f5fb39998610a496fcf16b4d5c3e803923e75349db2ea0e4bd0e12",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0176-folio.png",
+      "sha256": "e85fa264f4daedbec545e1231f723951cd42cf102347fc9279e72452a6ce296e",
+      "pdf_pages": [
+        176
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0177-folio.png",
+      "sha256": "d9830570b7df08e896ad19f3254d296a6c84cc0c062b4a97109f884f5beef241",
+      "pdf_pages": [
+        177
+      ]
+    }
+  ]
+}

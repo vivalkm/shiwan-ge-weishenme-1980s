@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B488-植物_2-066-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:066",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f1b958c1ee09aebbc46a01a3f88b69e0239077d41813a3edc39b4fdb81809756",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:15:36.708838+00:00",
+  "method": "逐行核对 PDF 141–142（印刷126–127）原页篇名、陈曾逸署名、六段原文和两幅无题插图，确认篇首前文和作者署名后的桑树篇均不属本篇。无表格、公式或单列原书注音。",
+  "pdf_pages": [
+    141,
+    142
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "又叫作皂素。",
+      "after": "又叫作皂素，",
+      "why": "印刷126 页原为逗号，续写也就是。"
+    },
+    {
+      "target": "p005",
+      "before": "幼虫一一子孓",
+      "after": "幼虫——孑孓",
+      "why": "印刷127 页可见破折号及孑孓两字；保留其余历史原文。"
+    },
+    {
+      "target": "illustration",
+      "before": "篇末仅存全树图",
+      "after": "全树图及荚果枝条图置还正文，原图均无印刷图注",
+      "why": "PDF141 全树位于 p002–p004 左侧；PDF142 荚果枝条位于 p004 续文及 p005 上部右侧。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 141,
+      "view": "full_page",
+      "note": "印刷126：前一篇署名后另起皂荚篇标题；p001–p003 全段及 p004 前半。树图复用原生 PDF Rect(55,525,325,907)，3× 灰度 SHA-256 641ea669543b9c9a45caa3f0c1b708f0d7ca1869ff2d9d297e89fcc108df3f67；原图无图注。页码已由 mapping-C6-B244-141-folio 核实。"
+    },
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "印刷127：顶部为 p004 续文；p005、p006 后见陈曾逸署名，随后独立桑树篇不属本篇。枝条荚果图 Rect(475,152,656,367)，2.8× 灰度 SHA-256 0e1fd209f08ec1fcf3023de8ac8bb76910149a4855e86fcfd1b6868f1dbfd79c；原图无图注。页码已由 mapping-C6-B244-142-folio 核实。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b002-soap-pod-title.png",
+      "sha256": "9690c00f03e8b17acc1a9a64f45334ce5aac68bad7f0fa18dd381abe83159a94",
+      "pdf_pages": [
+        141
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b213-saponin-byline.png",
+      "sha256": "15ea9fe861dc3305cbd6c766e29d20a5d08d9f2641a666b44af072a561b5f035",
+      "pdf_pages": [
+        142
+      ]
+    }
+  ]
+}

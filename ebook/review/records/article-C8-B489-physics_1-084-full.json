@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:16:27.386Z",
+  "id": "article-C8-B489-物理_1-084-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:084",
+  "content_sha256": "ee74135c0026bf26f7be4012112ed07f04a2623fb7f45dd6f11743e455d4e774",
+  "result": "verified",
+  "method": "对照 PDF 175–177／印刷 161–163，核对七个原段、标题、署名、图和前后篇界。本篇只有一幅无独立图注的原图，未见印刷拼音、独立公式或表格。正文解释民用航天的反作用力、重量与逐级脱落，数字是教学例算，无武器设计或操作。",
+  "pdf_pages": [
+    175,
+    176,
+    177
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "发射人造卫星、星际飞船为什么都要用多级火備？",
+      "after": "发射人造卫星、星际飞船为什么都要用多级火箭？",
+      "why": "PDF175 将「火備」改回「火箭」，原书换行不另补标点。"
+    },
+    {
+      "target": "author",
+      "before": "谢础",
+      "after": "全和钧",
+      "why": "谢础署名属于上一篇；PDF177 本篇署名为全和钧。"
+    },
+    {
+      "target": "p002",
+      "before": "飞到月球上去星际飞船",
+      "after": "飞到月球上去的星际飞船",
+      "why": "PDF175 补回「的」。"
+    },
+    {
+      "target": "p004",
+      "before": "摆脱地球引力",
+      "after": "摆脱地球的引力",
+      "why": "PDF175 补回「的」；原书的科学措辞不改。"
+    },
+    {
+      "target": "p006",
+      "before": "解决了这个问题，使火箭",
+      "after": "解决了这个问题。使火箭",
+      "why": "PDF176 按原书句号，仍在同一段。"
+    },
+    {
+      "target": "illustrations",
+      "before": "篇末旧图",
+      "after": "原版整幅火箭和发射塔图，置于 p005、p006 的最近段界",
+      "why": "PDF176 插图跨两段左侧，没有独立图注；PDF177 的轨道图属下篇。"
+    }
+  ],
+  "unresolved": [],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0175-folio.png",
+      "sha256": "66d76dc1d0f5fb39998610a496fcf16b4d5c3e803923e75349db2ea0e4bd0e12",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0176-folio.png",
+      "sha256": "e85fa264f4daedbec545e1231f723951cd42cf102347fc9279e72452a6ce296e",
+      "pdf_pages": [
+        176
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b489-physics-1-p0177-folio.png",
+      "sha256": "d9830570b7df08e896ad19f3254d296a6c84cc0c062b4a97109f884f5beef241",
+      "pdf_pages": [
+        177
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b489-physics-1-084-title.png",
+      "sha256": "dbd724db9f79cf86494bf1fc7d92ef28d3371d33a005522301ca7634398c16eb",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b489-physics-1-084-byline-next-heading.png",
+      "sha256": "b53252e6c378e0e93bbd9bfe3f38210e63ea6d1a0f41abd54cc169d103c5919d",
+      "pdf_pages": [
+        177
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "印刷161：上一篇署名后另起本篇题名；校对 p001–p004 和 p005 开头，补回原文漏字。"
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "印刷162：校对 p005 续文、p006、p007 开头，核实唯一插图，原生矩形 [66,173,216,594]，242 dpi 灰度 SHA-256 9309b08ed75b2f8df5f4845291299e420ba95a37122f3bcbc6033a99e176638c。"
+    },
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "印刷163：页首 p007 续文后见全和钧署名，下一标题另起；该页下方轨道图并非本篇。"
+    }
+  ]
+}
