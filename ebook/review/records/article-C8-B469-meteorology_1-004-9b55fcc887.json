@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B469-气象_1-004-9b55fcc887",
+  "kind": "article_transcription",
+  "article_id": "气象_1:004",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "9b55fcc887add4510e2257973c174e046f3f8a3576492ca5087cc9159d10917a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:40:45.535Z",
+  "method": "Bounded placement amendment only. Compared the original images and their neighboring paragraphs in PDF 22–23. All unaffected full-article checks carry forward from immutable record article-C8-DEC17-气象_1-004-460080d5ab, valid before this amendment. No figure bytes, labels, text, paragraph boundaries, PDF page references, or article boundaries changed.",
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "blocks.fig-viewing-light-through-cloudy-water",
+      "before": "after p003",
+      "after": "between p002 and p003",
+      "why": "PDF 22, printed 7: the panel sits beside p002 at the lower right, before the across-page p003 ends. Place it alongside the nearest complete paragraph boundary at the start of that seam."
+    },
+    {
+      "target": "blocks.fig-skylight-scattering-paths",
+      "before": "after p006",
+      "after": "between p003 and p004",
+      "why": "PDF 23, printed 8: the diagram sits beside the continuation of p003 in the top left and ends above the first line of p004."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Printed p. 7 rendered from source at 119 dpi: source illustration at normalized box [0.503,0.751,0.86,0.881], beside p002 and before the p003 continuation. Carry forward unaffected native evidence from prior seal."
+    },
+    {
+      "pdf_page": 23,
+      "view": "full_page",
+      "note": "Printed p. 8 rendered from source at 119 dpi: source illustration at normalized box [0.103,0.118,0.549,0.513], left of p003 continuation and above p004. Carry forward unaffected native evidence from prior seal."
+    }
+  ],
+  "images": []
+}

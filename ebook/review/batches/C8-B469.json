@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B469",
+  "status": "done",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:004"
+  ],
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:004": "460080d5abe35bebfa57529aa36ccca76b3f3948afdded357be9f944e0bdb465"
+  },
+  "created_at": "2026-12-21T16:40:45.535Z",
+  "completed": [
+    "气象_1:004"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/004.json",
+    "review/records/article-C8-B469-meteorology_1-004-9b55fcc887.json",
+    "review/batches/C8-B469.json"
+  ],
+  "reviewed_pdf_pages": [
+    22,
+    23
+  ],
+  "record_ids": [
+    "article-C8-B469-气象_1-004-9b55fcc887"
+  ],
+  "sealed_articles": {
+    "气象_1:004": "article-C8-B469-气象_1-004-9b55fcc887"
+  },
+  "observations": [
+    "Restored native paragraph-relative positions of both existing illustrations on PDF 22–23 / printed 7–8. The article was already scan verified and remains so; this adds no article or checked page to the published counts.",
+    "Existing image bytes, captions, PDF page references and all article wording remain unchanged. Refresh the modern note's existing content hash binding when integrating."
+  ],
+  "next_action": "Verify one instance of each figure at the corresponding text boundary in the rebuilt offline/public reader."
+}

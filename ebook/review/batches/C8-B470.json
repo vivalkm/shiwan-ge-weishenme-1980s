@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B470",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:100"
+  ],
+  "pdf_pages": [
+    175
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:100": "271a08977ad758cea0774a593f4f9e291df2b2a46357a6cff72334750c282cd3"
+  },
+  "created_at": "2026-12-21T16:41:38.555333+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:100"
+  ],
+  "findings": [
+    "F161"
+  ],
+  "unresolved": [
+    "F161 仍开放；仅核对篇名，正文及收录状态不变。"
+  ],
+  "changed_files": [
+    "source/articles/医学_2/100.json",
+    "review/records/article-C8-B470-医学_2-100-partial.json",
+    "review/batches/C8-B470.json"
+  ],
+  "reviewed_pdf_pages": [
+    175
+  ],
+  "record_ids": [
+    "article-C8-B470-医学_2-100-partial"
+  ],
+  "observations": [
+    "仅核对原版扫描 PDF 第 175 页（印刷第 161 页）的篇名；原书写「牛痘」，不是「牛症」。 原始 PDF 是持久证据。可复现的原页紧裁：以 PyMuPDF 1.26.7 在第 175 页用 PDF 点坐标 [237, 560, 506, 595] 裁切，2× 灰度渲染，PNG SHA-256 为 6706f21d72978df131b015f48ab04b45b0abab5eb13b0045756aded40e88365c。只看标题紧裁，不把该页记为全文证据。"
+  ],
+  "next_action": "保留待审；不重复核对已经核实的篇名。"
+}

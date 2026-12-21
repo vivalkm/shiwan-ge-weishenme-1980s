@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B470-医学_2-100-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:100",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "41c7702298a37c9ba0f3759d9196bdca30f397f6deed29019eb68ba6b76d9ae6",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:41:38.555333+00:00",
+  "method": "仅核对原版扫描 PDF 第 175 页（印刷第 161 页）的篇名；原书写「牛痘」，不是「牛症」。 原始 PDF 是持久证据。可复现的原页紧裁：以 PyMuPDF 1.26.7 在第 175 页用 PDF 点坐标 [237, 560, 506, 595] 裁切，2× 灰度渲染，PNG SHA-256 为 6706f21d72978df131b015f48ab04b45b0abab5eb13b0045756aded40e88365c。只看标题紧裁，不把该页记为全文证据。",
+  "pdf_pages": [
+    175
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么人一生要种几次牛症？",
+      "after": "为什么人一生要种几次牛痘？",
+      "why": "仅核对原版扫描 PDF 第 175 页（印刷第 161 页）的篇名；原书写「牛痘」，不是「牛症」。"
+    }
+  ],
+  "unresolved": [
+    "F161 仍开放；仅核对篇名，正文及收录状态不变。"
+  ],
+  "evidence": [],
+  "images": []
+}

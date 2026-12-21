@@ -1,6 +1,6 @@
 # OCR verification status
 
-**Last checked:** 2026-12-20 (Pacific). The installed reader’s exact source revision is in its build marker.
+**Last checked:** 2026-12-21 (Pacific). The installed reader’s exact source revision is in its build marker.
 
 The goal is a faithful digital edition of the 14 scanned books in the existing
 reader. OCR verification, modern context, and publication are separate decisions.
@@ -221,6 +221,9 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B465](../ebook/review/batches/C8-B465.json) — 物理 I 081《为什么机场附近的飞鸟，会成为喷气式飞机的“敌人”？》，PDF 168–171／原书 154–157。恢复两幅原图、注音证据和原段界，撤销不符合原文的旧标记。
 - 最近全文收录：[C8-B467](../ebook/review/batches/C8-B467.json) — 植物 II 126《除草剂为什么能杀死杂草？》，PDF 250–253／原书 235–238。恢复柳可久署名、两幅原图和两处原注音；旧田间例子前加提示，不作现行用药指南。
 - 最近全文收录：[C8-B468](../ebook/review/batches/C8-B468.json) — 植物 II 011《为什么花粉培养也能育种？》，PDF 36–39／原书 21–24。核实赵庆华署名、恢复整幅组合图；历史实验段前加提示。
+- 正文插图归位：[C8-B469](../ebook/review/batches/C8-B469.json) — 气象 I 004《为什么天空是蔚蓝色的？》，PDF 22–23／原书 7–8；两幅原图按原页位置插回正文，原文和文末补注不变。
+- 归档篇名更正：[C8-B470](../ebook/review/batches/C8-B470.json) — 医学 II 100，PDF 175／原书 161；标题中的「牛症」按原书改回「牛痘」。仅核对篇名，正文与收录状态不变。
+- 待审索引采用已有原页证据中的确切篇名修正，不改变收录状态，也不开放待审正文。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
