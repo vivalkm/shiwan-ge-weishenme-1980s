@@ -9,42 +9,73 @@
     {
       "id": "p001",
       "kind": "paragraph",
-      "text": "在自然界中，大多数植物都是雌雄同株的，其中有的是雌雄异花，有的是雌雄同花。雌雄同花的植物，在一朵花里有雌蕊和雄蕊。为了利用杂种优势，有人曾经设想：能不能用化学药剂杀死雄蕊或抑制它的发育，使植物变成只有雌蕊的“母植株”呢？如果成功的话，再将其他品种花粉授上去，创造杂种，这样利用杂种优势该有多方便啊！现在理想已逐步变成现实了。",
-      "pdf_pages": null
+      "text": "在自然界中，大多数植物都是雌雄同株的，其中有的是雌雄异花，有的是雌雄同花。雌雄同花的植物，在一朵花里有雌蕊和雄蕊。为了利用杂种优势，有人曾经设想：能不能用化学药剂杀死雄蕊或抑制它的发育，使植物变成只有雌蕊的“母植株”呢？如果成功的话，再将其他品种的花粉授上去，创造杂种，这样利用杂种优势该有多方便啊！现在，理想已逐步变成现实了。",
+      "pdf_pages": [
+        30
+      ]
     },
     {
       "id": "p002",
       "kind": "paragraph",
-      "text": "现在人们将2,3二氯异丁酸钠（又名232的化学药剂）喷到棉花植株上，它很容易就渗透到植物体内，如喷药时期选择得好，药量用得恰当，棉花的雄蕊会被杀死，而雌蕊仍旧正常。在进行海岛棉与陆地棉杂交过程中，运用化学方法杀雄可以大大提高制种效率。",
-      "pdf_pages": null
+      "text": "现在人们将2,3二氯异丁酸钠（又名232的化学药剂）喷到棉花植株上，它很容易就渗透到植物体内，如喷药时期选择得好，药量用得恰当，棉花的雄蕊会被杀死，而雌蕊仍旧正常。在进行海岛棉与陆地棉的杂交过程中，运用化学方法杀雄可以大大提高制种的效率。",
+      "pdf_pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "id": "fig-cotton-cross",
+      "kind": "illustration",
+      "text": "陆地棉 · 海岛棉",
+      "pdf_pages": [
+        31
+      ],
+      "asset": "assets/restored/植物_2/008-cotton-cross.png",
+      "asset_sha256": "50e9cd017c9aa7773cb8b4eb16d9a71c4f4ad18679b8bc13dfe7b827893d7fee"
     },
     {
       "id": "p003",
       "kind": "paragraph",
-      "text": "采用化学方法杀雄和陆地棉选育雄性不育系相比较，方法简单易行，便于试验。",
-      "pdf_pages": null
+      "text": "采用化学方法杀雄和选育雄性不育系相比较，方法简单易行，便于试验。",
+      "pdf_pages": [
+        31
+      ]
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "我们来做一个试验，用放射性同位素CI标记*239”喷施在棉花植株上，就会发现“232”在棉花的植株中不是平均分布，而是大量聚积在雄蕊中，由此可见，化学杀雄药剂对雄蕊确有特殊的作用。",
-      "pdf_pages": null
+      "text": "我们来做一个试验，用放射性同位素C¹⁴标记的“232”喷施在棉花植株上，就会发现“232”在棉花的植株中不是平均分布，而是大量聚积在雄蕊中，由此可见，化学杀雄药剂对雄蕊确有特殊的作用。",
+      "pdf_pages": [
+        31
+      ]
+    },
+    {
+      "id": "fig-cotton-radiotracer",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        31
+      ],
+      "asset": "assets/restored/植物_2/008-cotton-radiotracer.png",
+      "asset_sha256": "179234af5a2d124219d6d870747426fcf6e63c64857e26c00c6fcae1edd263d7"
     },
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "不同的植物或同一植物的不同品种，对于化学杀雄药剂的反应不完全相同，譬如，“232”在棉花上杀雄效果很好但用到水稻和小麦上并不能成功。目前世界上没有一种万能化学杀雄剂，想寻找到每种作物的化学杀雄药剂，还需要我们去探索、去研究。",
-      "pdf_pages": null
+      "text": "不同的植物或同一植物的不同品种，对于化学杀雄药剂的反应不完全相同，譬如，“232”在棉花上杀雄效果很好，但用到水稻和小麦上并不能成功。目前世界上没有一种万能的化学杀雄剂，想寻找到每种作物的化学杀雄药剂，还需要我们去探索、去研究。",
+      "pdf_pages": [
+        31
+      ]
     }
   ],
   "source": {
     "pdf_path": "《十万个为什么》植物_2.pdf",
     "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
     "printed_start": 15,
-    "printed_last": 17,
+    "printed_last": 16,
     "legacy_end_exclusive": 17,
     "pdf_offset": 15,
-    "mapping_status": "unverified"
+    "mapping_status": "verified"
   },
   "provenance": {
     "baseline_path": "docs/migration/baseline.json",
@@ -72,8 +103,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B509-植物_2-008-full"
+    ]
   },
   "publication": {
     "cids": [

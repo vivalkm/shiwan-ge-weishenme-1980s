@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:57:14.468Z",
+  "id": "mapping-C8-B507-天文_1-folios-215-217",
+  "kind": "page_mapping",
+  "method": "逐页直接看见三位印刷页码 215–217；原生 PDF 点位依次 [555,932,629,973]、[96,935,159,972]、[550,925,627,978]，用 PyMuPDF 242 dpi 灰度原页裁图。",
+  "observations": [
+    {
+      "pdf_page": 229,
+      "printed_page": 215,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 215，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 230,
+      "printed_page": 216,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 216，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 231,
+      "printed_page": 217,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 217，三个数字直接可见。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0229-folio.png",
+      "sha256": "a2eefaf91108daacc6eb8ba3a62029ccfe02942a2db7be5f769c4f337e377add",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0230-folio.png",
+      "sha256": "3763780f13630274a839abff2af8fc4314b35d5b57821be94f02ef32dab21020",
+      "pdf_pages": [
+        230
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0231-folio.png",
+      "sha256": "cf0ec1bbb53ae7a5fcb34ecdadd313a18987bfccd1c9f70afe9428ef07fbb5cd",
+      "pdf_pages": [
+        231
+      ]
+    }
+  ]
+}

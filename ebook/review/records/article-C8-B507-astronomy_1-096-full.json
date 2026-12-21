@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:57:14.468Z",
+  "id": "article-C8-B507-天文_1-096-full",
+  "kind": "article_transcription",
+  "article_id": "天文_1:096",
+  "content_sha256": "e57d525e5d658f1c8d98f680e596a6d9e0617207f04a704e3331eb8e422bc127",
+  "result": "verified",
+  "method": "逐段比对 PDF229–231／印刷215–217 的独立篇名、十二原段、署名、跨页接续和唯一原图。确认无独立图注、印刷注音、公式或表格；图内「气印」原样保留。p008 是铁陨石的常见专业金相观察，原文无制作试剂或器材的操作流程，历史实验室方法的腐蚀及易燃风险由现代补注单列。",
+  "pdf_pages": [
+    229,
+    230,
+    231
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "不均勻",
+      "after": "不均匀",
+      "why": "依原书 PDF230 纠正漏字、标点或 OCR 字形。"
+    },
+    {
+      "target": "p008",
+      "before": "有地方含镍量多些有的地方",
+      "after": "有的地方含镍量多些，有的地方",
+      "why": "依原书 PDF230 纠正漏字、标点或 OCR 字形。"
+    },
+    {
+      "target": "p008",
+      "before": "含镍量多部分",
+      "after": "含镍量多的部分",
+      "why": "依原书 PDF230 纠正漏字、标点或 OCR 字形。"
+    },
+    {
+      "target": "p008",
+      "before": "含镍量少部分",
+      "after": "含镍量少的部分",
+      "why": "依原书 PDF230 纠正漏字、标点或 OCR 字形。"
+    },
+    {
+      "target": "p008",
+      "before": "含镓量特多",
+      "after": "含镍量特多",
+      "why": "依原书 PDF230 纠正漏字、标点或 OCR 字形。"
+    }
+  ],
+  "unresolved": [],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0229-folio.png",
+      "sha256": "a2eefaf91108daacc6eb8ba3a62029ccfe02942a2db7be5f769c4f337e377add",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0230-folio.png",
+      "sha256": "3763780f13630274a839abff2af8fc4314b35d5b57821be94f02ef32dab21020",
+      "pdf_pages": [
+        230
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b507-astronomy-1-p0231-folio.png",
+      "sha256": "cf0ec1bbb53ae7a5fcb34ecdadd313a18987bfccd1c9f70afe9428ef07fbb5cd",
+      "pdf_pages": [
+        231
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b507-astronomy-1-096-title.png",
+      "sha256": "ac3e0efc240b33be704a51919730eab3cf048ccebb6a977870d29d9a7d214849",
+      "pdf_pages": [
+        229
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b507-astronomy-1-096-byline.png",
+      "sha256": "10f14725e2b80c8ad708c940a3c59641205d924ea15508ebe015f73332b96485",
+      "pdf_pages": [
+        231
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b507-astronomy-1-096-next-heading.png",
+      "sha256": "6ae673d6cd6669b5fddef27a0c39ac43db4ab76ce41b1688fcfb56fcfe1c58e3",
+      "pdf_pages": [
+        231
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "印刷215：前篇南天落款以下明确另起本篇题名，核实 p001–p003 和 p004 前半。已恢复的唯一气印图与原页一致，复核 SHA-256 432d310b7efeb2d13b0fc051a07861f07b7b306db7ff57c6ec1323b5061b436a。"
+    },
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "印刷216：核对 p004 后半、p005–p007、p008 前半；还原 p008 的五处 OCR 漏字、标点及字形。"
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "印刷217：核实 p008 续文、p009–p012 和牛灵江落款；其后《为什么要研究陨石？》为独立下篇。"
+    }
+  ]
+}

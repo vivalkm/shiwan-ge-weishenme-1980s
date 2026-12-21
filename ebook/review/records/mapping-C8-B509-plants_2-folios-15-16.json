@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:57:17.470Z",
+  "id": "mapping-C8-B509-植物_2-folios-15-16",
+  "kind": "page_mapping",
+  "method": "逐页核对原生 PDF 30、31 的印刷页码；2.8× 灰度，原生点位 [582,916,627,955]、[73,920,109,954]。PDF32 是下一篇，不计入此映射。",
+  "observations": [
+    {
+      "pdf_page": 30,
+      "printed_page": 15,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "实见印刷页码 15，全部数字可辨。"
+    },
+    {
+      "pdf_page": 31,
+      "printed_page": 16,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "实见印刷页码 16，全部数字可辨。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b509-plants-2-p0030-folio.png",
+      "sha256": "5aa3249d5be57735ac50f9d8a25538f837fb98dd7b8ab30232ff5febcca9c4b6",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b509-plants-2-p0031-folio.png",
+      "sha256": "229c3dcc3829f693c8544d192baea98816d09fbce4cd75101b20412af0787837",
+      "pdf_pages": [
+        31
+      ]
+    }
+  ]
+}

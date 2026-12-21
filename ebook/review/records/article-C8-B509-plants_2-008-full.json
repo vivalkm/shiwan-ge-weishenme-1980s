@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:57:17.470Z",
+  "id": "article-C8-B509-植物_2-008-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:008",
+  "content_sha256": "e2bd001aaf257fb22ef2d40fd0d1d1535a6639d888400f7c704c52c4d7ed27d6",
+  "result": "verified",
+  "method": "逐行核对原生 PDF30–31（印刷15–16）的标题、五段正文、许复华署名、两幅原图和跨页边界。保留原书核素记法与化学品原名；无表格或原书注音。",
+  "pdf_pages": [
+    30,
+    31
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p002/p005",
+      "before": "数处漏『的』及标点",
+      "after": "其他品种的花粉；现在，理想；陆地棉的杂交；制种的效率；很好，但；万能的化学杀雄剂",
+      "why": "按两页原文逐项补回。"
+    },
+    {
+      "target": "p003",
+      "before": "和陆地棉选育",
+      "after": "和选育",
+      "why": "陆地棉是左侧插图标识，不是正文的一部分。"
+    },
+    {
+      "target": "p004",
+      "before": "CI标记*239”",
+      "after": "C¹⁴标记的“232”",
+      "why": "原书右上角标注 14，化合物代号两处均为 232。"
+    },
+    {
+      "target": "illustrations",
+      "before": "旧图不完整且邻段文字误作图注",
+      "after": "原位恢复棉花授粉和示踪概念图；保留印刷标识，不补造图注",
+      "why": "原书前图内标签为『陆地棉／海岛棉』，后图容器内是 C¹⁴；后图无独立图注。"
+    },
+    {
+      "target": "source.printed_last",
+      "before": "17",
+      "after": "16",
+      "why": "PDF31 正文止于许复华；PDF32 从独立的《为什么辐射能育种？》起。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "印刷15：本题自前篇署名下部的独立标题开始，原生点位 [242,520,522,565]。下方 p001 与 p002 首部。"
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "印刷16：p002 续、p003–p005，止于许复华。第一图 [29,164,344,396]；第二图 [244,434,569,647]；均原页 2.8× 灰度。原书碳示踪只有历史概念描述，没有制备、定量或管理操作参数。下一篇从 PDF32 始。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b509-plants-2-p0030-folio.png",
+      "sha256": "5aa3249d5be57735ac50f9d8a25538f837fb98dd7b8ab30232ff5febcca9c4b6",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b509-plants-2-p0031-folio.png",
+      "sha256": "229c3dcc3829f693c8544d192baea98816d09fbce4cd75101b20412af0787837",
+      "pdf_pages": [
+        31
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b509-cotton-title.png",
+      "sha256": "5fb003a3cc0794249b99ba0881e83ab21547e09c6169bc33250e25605e3d1fe5",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b509-xu-fuhua-byline.png",
+      "sha256": "563d1c79e85a0b9f691903bc9fc9cc27d720692e4e36026100f050749243cb70",
+      "pdf_pages": [
+        31
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b509-radiotracer-notation.png",
+      "sha256": "f28987c0e52d2b01ff0f9a84886ba9beae47114b1f1535c4ae59a472ec85bc17",
+      "pdf_pages": [
+        31
+      ]
+    }
+  ]
+}

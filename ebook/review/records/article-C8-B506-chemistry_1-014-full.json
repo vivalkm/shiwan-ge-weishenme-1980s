@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B506-化学_1-014-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:014",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "a6df4bceb04a188f141b68f11d70105e6189b65f24a0d4083ca897ab7c7f6ed3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:57:59.482624+00:00",
+  "method": "逐行核对 PDF49–52（印刷35–38）篇名、正文、署名与插图；核清前一篇终止、本篇开头及下一篇另起。原文实验为历史表演和学校化学演示范围；原文不作现代操作建议，单列安全提示。无独立公式、表格或原书单列注音。",
+  "pdf_pages": [
+    49,
+    50,
+    51,
+    52
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "涌上来水",
+      "after": "涌上来的水",
+      "why": "PDF50 印有「的」。"
+    },
+    {
+      "target": "p008",
+      "before": "流出水，称井水",
+      "after": "流出的水，称井水",
+      "why": "PDF50 印有「的」。"
+    },
+    {
+      "target": "p013",
+      "before": "气体一—",
+      "after": "气体——",
+      "why": "PDF50 印刷破折号。"
+    },
+    {
+      "target": "p013",
+      "before": "声响—-",
+      "after": "声响——",
+      "why": "PDF50 印刷破折号。"
+    },
+    {
+      "target": "p014",
+      "before": "给好奇朋友们",
+      "after": "给好奇的朋友们",
+      "why": "PDF50 印有「的」。"
+    },
+    {
+      "target": "p015",
+      "before": "咦：",
+      "after": "咦！",
+      "why": "PDF51 印有叹号。"
+    },
+    {
+      "target": "p015",
+      "before": "不解之谜也是件",
+      "after": "不解之谜，也是件",
+      "why": "PDF51 印有逗号。"
+    },
+    {
+      "target": "p016",
+      "before": "自己瓶子",
+      "after": "自己的瓶子",
+      "why": "PDF51 印有「的」。"
+    },
+    {
+      "target": "p016",
+      "before": "干燥氢气",
+      "after": "干燥的氢气",
+      "why": "PDF51 印有「的」。"
+    },
+    {
+      "target": "p017",
+      "before": "水是由氢与氧组成。",
+      "after": "水是由氢与氧组成的。",
+      "why": "PDF51 印有「的」。"
+    },
+    {
+      "target": "p020",
+      "before": "电极上铜丝",
+      "after": "电极上的铜丝",
+      "why": "PDF51 印有「的」。"
+    },
+    {
+      "target": "p022",
+      "before": "从阳极出来气体",
+      "after": "从阳极出来的气体",
+      "why": "PDF51 印有「的」。"
+    },
+    {
+      "target": "p024",
+      "before": "结果来看证实",
+      "after": "结果来看，证实",
+      "why": "PDF52 印有逗号。"
+    },
+    {
+      "target": "p025",
+      "before": "°C,1000",
+      "after": "°C，1000",
+      "why": "PDF52 使用中文标点。"
+    },
+    {
+      "target": "p023/p023b",
+      "before": "合在一段",
+      "after": "依两个原书段首另分为两段",
+      "why": "PDF52 新段首清晰可辨，不改变文字。"
+    },
+    {
+      "target": "figure",
+      "before": "硬附邻段文字为图注",
+      "after": "完整原图置于原页相应正文，保留图内标字而不另造图注",
+      "why": "PDF50 图右文环绕，正确归此篇并无题注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "印刷35，先有上一篇末行和署名，本篇《水是什么？》独立标题以下是 p004–p006；沿用核实的页码。"
+    },
+    {
+      "pdf_page": 50,
+      "view": "full_page",
+      "note": "印刷36，p007–p014，唯一图为水电解演示，原图无图注且文字环排；完整灰度 2.8× Rect(29,635,273,899) SHA-256 91aabc6f9e0265dd6aa546ebff9bff715a5c4c71a2497d94441b15a754640a52。"
+    },
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "印刷37，p015–p021 与 p022 前半；全文为原书水组成的历史和演示知识。现代安全补注与原书分离。"
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "印刷38，p022 续文、p023/p023b、p024/p025 和王缉民署名，随后独立篇名《重水是水吗？》，不属本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B061-化学_1-014-heading.png",
+      "sha256": "e16deee75647944dfd292cd359cdb2eb71742d90057b59773d3ba394c2aedd4a",
+      "pdf_pages": [
+        49
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B061-化学_1-014-byline.png",
+      "sha256": "d6e8391cfc2501eb6958f2aa8b1771c98ba5f927a8b4b74ca0f8f0ace03289ca",
+      "pdf_pages": [
+        52
+      ]
+    }
+  ]
+}
