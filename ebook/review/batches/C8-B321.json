@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B321",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:030"
+  ],
+  "pdf_pages": [
+    78,
+    79,
+    80,
+    81
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:030": "1efa1f095351ca60940f016e753cce88b73f263d084e2ddeeab98f6d3fdf4298"
+  },
+  "created_at": "2026-12-21T01:31:26.866Z",
+  "completed": [
+    "气象_1:030"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "气象_1:030": "article-C8-B321-气象_1-030-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/030.json",
+    "review/records/article-C8-B321-meteorology_1-030-full.json",
+    "review/batches/C8-B321.json"
+  ],
+  "reviewed_pdf_pages": [
+    78,
+    79,
+    80,
+    81
+  ],
+  "record_ids": [
+    "article-C8-B321-气象_1-030-full"
+  ],
+  "observations": [
+    "Printed p63/PDF78: original title, p001 and p002, and opening of p003. In p003 the scan clearly has 几米深的冻土 and, at the end of the page, 田里越冬的小 (continued 麦 on the next page). Enlarged PDF-point rectangle (85,628,615,916) shows both dropped characters.",
+    "Printed p64/PDF79: at the next line the conclusion of 越冬的小麦 and sentence beginning 再说， are clear in PDF-point rectangle (90,134,620,183). Geographic comparison map and labels preserved; p003–p005 follow normal native layout.",
+    "Printed p65/PDF80: Shanghai cold-wave chart, p005 continuation and opening of p006; unchanged from the known full review.",
+    "Printed p66/PDF81: p006 continuation, p007 and closing 林之光 credit, then separate :031; source extent, title and byline unchanged."
+  ],
+  "next_action": "Rebuild and confirm the three scan-confirmed p003 corrections are present in canonical article data. Historical climate narrative and plots remain unchanged."
+}

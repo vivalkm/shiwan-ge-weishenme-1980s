@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B329-地学_1-123-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:123",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "5f0ace39846fd860be701850d0b702d363f59cd8eb0e1eaa73b9ac85cf0deb23",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:32:13.124Z",
+  "method": "Renewed C6-B119 full native verification for two direct visual OCR corrections in the ordinary closing paragraph only. Other words, art, article identity and source extent remain as previously verified.",
+  "pdf_pages": [
+    133,
+    134,
+    135
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "水流较缓的地方也有",
+      "after": "水流较缓的地方，也有",
+      "why": "Native PDF135 prints a comma at the end of that line."
+    },
+    {
+      "target": "p005",
+      "before": "受到阻滯",
+      "after": "受到阻滞",
+      "why": "The original on PDF135 shows simplified 滞. The earlier occurrence on the same page provides an independent same-font comparison."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Printed page 120; original scan shows 地学_1:122 then 地学_1:123."
+    },
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Printed page 121; original scan shows 地学_1:123."
+    },
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Printed p122: the original closing passage on river shoals shows a comma after `水流较缓的地方` and the simplified character `滞` in `受到阻滞`; the byline and following distinct heading retain their original boundary."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b329-delta-shoal-comma-and-zhi.png",
+      "sha256": "78e3f2a4f65808f70d1d3dd599db77e6f942cef95acd0a6e50156fcf712c97b0",
+      "pdf_pages": [
+        135
+      ]
+    }
+  ]
+}

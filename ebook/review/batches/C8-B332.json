@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B332",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:031"
+  ],
+  "pdf_pages": [
+    81,
+    82,
+    83,
+    84
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:031": "132ca03fb42c7e41b2d4632da9dbf66fe59cd4830b01b8095aadf1cd255f5fe0"
+  },
+  "created_at": "2026-12-21T01:33:19.660Z",
+  "completed": [
+    "气象_1:031"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "气象_1:031": "article-C8-B332-气象_1-031-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/031.json",
+    "review/records/article-C8-B332-meteorology_1-031-full.json",
+    "review/batches/C8-B332.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    81,
+    82,
+    83,
+    84
+  ],
+  "record_ids": [
+    "article-C8-B332-气象_1-031-full"
+  ],
+  "observations": [
+    "Printed p66/PDF81: :031 starts after previous author's credit as a new heading. Cold-record paragraph p001 starts here and continues on the following page.",
+    "Printed p67/PDF82: original temperature extrema comparison figure and p001 continuation, then p001b–p001c. Native numeric claims and exact existing art preserved.",
+    "Printed p68/PDF83: the scan in p004 visibly reads 1953和1956两年的7月24日 (PDF-point clip 70,625,615,673), restoring the sole dropped 的. p002–p005 opening compared visually without changing historical dates or values.",
+    "Printed p69/PDF84: p005 continuation and p006 conclude at 林之光; following :032 is a separate article. No extent or figure changes."
+  ],
+  "next_action": "Rebuild and confirm the original date phrase includes 的; existing climate record note retains exactly its prior wording with updated source hash."
+}

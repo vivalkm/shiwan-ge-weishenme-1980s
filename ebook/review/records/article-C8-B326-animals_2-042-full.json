@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B326-动物_2-042-full",
+  "kind": "article_transcription",
+  "article_id": "动物_2:042",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "9a9b5a7098b05866bbcbc10f30f37ae5a680ae36223404111deab89d5935867b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:33:12.718397+00:00",
+  "method": "Inherits existing full source review in article-C6-B038-动物_2-042-1d1eadc201; only the independently verified missing comma in ordinary opening prose was restored. Other paragraphs, asset bytes, labels and native extent unchanged.",
+  "pdf_pages": [
+    87,
+    88
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "白色的天鹅悠闲自在地游泳",
+      "after": "白色的天鹅，悠闲自在地游泳",
+      "why": "Native printed comma is clearly visible at the end of the first line in original PDF87, before the next line 悠闲自在地游泳."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed page 73; full scan shows 动物_2:041 then 动物_2:042 across the closing credit and next heading."
+    },
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "Printed page 74; full scan shows 动物_2:042 then 动物_2:043 across the closing credit and next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b326-swan-opening-comma.png",
+      "sha256": "e3c02ea59a2c3d40347edc08b228380355cee9a3ce34bce57cb3c0943f1a9236",
+      "pdf_pages": [
+        87
+      ]
+    }
+  ]
+}

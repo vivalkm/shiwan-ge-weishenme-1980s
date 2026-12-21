@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B328-化学_2-006-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:006",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "f4f6859708ca21e7f93c7f3d2586703dead21f66147032e9705f6d91784c38f8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:31:04.171Z",
+  "method": "Compared the existing verified article and the exact source of its figure, including a decoded image view of the current SVG. Replaced only the generic screen-reader description with a short description of the exact three native labels. Physical image bytes, layout, prose and article extent are unchanged.",
+  "pdf_pages": [
+    26,
+    27,
+    28
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig007 accessible description",
+      "before": "混纺织物及衣物示意",
+      "after": "混纺织物示意，标有“粘胶纤维”“合成纤维”和“混纺”。",
+      "why": "Three legible original printed labels identify both textile inputs and mixing. They were missing from the generic screen-reader description. No new visible caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 26,
+      "view": "full_page",
+      "note": "Printed13, Rect(39,83,667,932): title starts below previous article's credit; native opening text and start of p002."
+    },
+    {
+      "pdf_page": 27,
+      "view": "full_page",
+      "note": "Printed14, Rect(39,84,670,947): at upper left/native figure grouping, 粘胶纤维 above 合成纤维 and 混纺 near upper right. Current SVG is complete and retains the same printed labels."
+    },
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Printed15, Rect(39,87,665,580): continuation; own 朱光鉴 credit and next independent title identify the native article boundary."
+    }
+  ],
+  "images": []
+}

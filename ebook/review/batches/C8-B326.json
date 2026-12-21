@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B326",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:042"
+  ],
+  "pdf_pages": [
+    87,
+    88
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:042": "1d1eadc201bd34e03e058a5eb9c241899a7aa366d79f616b3af50fb2e5b8c513"
+  },
+  "created_at": "2026-12-21T01:33:12.718397+00:00",
+  "completed": [
+    "动物_2:042"
+  ],
+  "sealed_articles": {
+    "动物_2:042": "article-C8-B326-动物_2-042-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/042.json",
+    "review/records/article-C8-B326-animals_2-042-full.json",
+    "review/batches/C8-B326.json",
+    "review/evidence/pilot/c8-b326-swan-opening-comma.png"
+  ],
+  "reviewed_pdf_pages": [
+    87
+  ],
+  "record_ids": [
+    "article-C8-B326-动物_2-042-full"
+  ],
+  "observations": [
+    "Only original comma after 白色的天鹅 was restored. Proved all other article blocks equal and no bound knowledge article data."
+  ],
+  "next_action": "Integrate ordinary fidelity change in regular reader build."
+}

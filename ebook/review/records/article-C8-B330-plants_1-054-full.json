@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B330-植物_1-054-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:054",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "c8bb3f818be50f358e284dc0363f21974557e56f52782cfbdb8b8e1f78466706",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:31:10.946Z",
+  "method": "Targeted native crop of one botanical OCR omission in p007, with full original transcription, figures and extent carried forward from article-safe-art-qa-植物_1-054-2026-12-18; no article-level safety or science-note changes in this source correction.",
+  "pdf_pages": [
+    130,
+    131,
+    132
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007 growth clause",
+      "before": "随着植物体生长",
+      "after": "随着植物体的生长",
+      "why": "PDF132 / printed117 shows 的 between 体 and 生 in the last few characters of the native line, with 长 beginning the next line."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Unchanged starting heading and source transcription evidence carried forward from article-safe-art-qa-植物_1-054-2026-12-18."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Original middle source and applicable evidence remain unchanged from article-safe-art-qa-植物_1-054-2026-12-18."
+    },
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Printed117. Prior full comparison carried forward. New narrowly scoped p007 check: unrotated Rect(91,116,500,190) at 1.60× grayscale, rendered PNG SHA256 45d07d68b67f74c81760eddb16d05e500caa8f086952cadc46531529e2d78999. The printed line reads 随着植物体的生 and continues 长 on the next line; only missing 的 restored."
+    }
+  ],
+  "images": []
+}

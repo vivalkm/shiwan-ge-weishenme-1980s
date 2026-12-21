@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B331-植物_1-147-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:147",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "52af1b0a5d184f5fbc987f839eb2d99d87bd5e2d4501f4b8514003c6f5182866",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:32:44.567Z",
+  "method": "Targeted native source comparison of a dropped grammatical particle in p006. Complete article review, figures, source boundaries and remaining source text are unchanged and carried forward from article-C8-DEC17-植物_1-147-75275eecd9.",
+  "pdf_pages": [
+    257,
+    258,
+    259
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006 botanical introduction",
+      "before": "经过科学家长期研究",
+      "after": "经过科学家的长期研究",
+      "why": "Native PDF258 / printed243 shows 的 immediately after 科学家 in the first line."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Unchanged original head and opening evidence carried forward from article-C8-DEC17-植物_1-147-75275eecd9."
+    },
+    {
+      "pdf_page": 258,
+      "view": "full_page",
+      "note": "Printed243. Prior full comparison carried forward; targeted p006 check at unrotated Rect(92,220,438,299), 1.45× grayscale, rendered PNG SHA256 eab1b8e6a77011e92ff63ad545affd3b1f90662f1ef9a304c05f618ca37da4f6. The native line clearly reads 科学家的长期研究."
+    },
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Unchanged ending and extent evidence carried forward from article-C8-DEC17-植物_1-147-75275eecd9."
+    }
+  ],
+  "images": []
+}

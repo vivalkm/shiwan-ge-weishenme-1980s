@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B321-气象_1-030-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:030",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "94c7497315645d47554ec327607a3a3cbd70f881e8ff9e4ba72cfc613873a9f2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:31:26.866Z",
+  "method": "Compared the four original native pages against the prior complete verification; enlarged the p003 areas on PDF78–79 and bounded this correction to the two missing 的 and one printed comma.",
+  "pdf_pages": [
+    78,
+    79,
+    80,
+    81
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003 / PDF78",
+      "before": "几米深冻土",
+      "after": "几米深的冻土",
+      "why": "Restored directly visible native wording or punctuation; no modernization."
+    },
+    {
+      "target": "p003 / PDF78",
+      "before": "田里越冬小麦",
+      "after": "田里越冬的小麦",
+      "why": "Restored directly visible native wording or punctuation; no modernization."
+    },
+    {
+      "target": "p003 / PDF79",
+      "before": "再说我国广西",
+      "after": "再说，我国广西",
+      "why": "Restored directly visible native wording or punctuation; no modernization."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Printed p63/PDF78: original title, p001 and p002, and opening of p003. In p003 the scan clearly has 几米深的冻土 and, at the end of the page, 田里越冬的小 (continued 麦 on the next page). Enlarged PDF-point rectangle (85,628,615,916) shows both dropped characters."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Printed p64/PDF79: at the next line the conclusion of 越冬的小麦 and sentence beginning 再说， are clear in PDF-point rectangle (90,134,620,183). Geographic comparison map and labels preserved; p003–p005 follow normal native layout."
+    },
+    {
+      "pdf_page": 80,
+      "view": "full_page",
+      "note": "Printed p65/PDF80: Shanghai cold-wave chart, p005 continuation and opening of p006; unchanged from the known full review."
+    },
+    {
+      "pdf_page": 81,
+      "view": "full_page",
+      "note": "Printed p66/PDF81: p006 continuation, p007 and closing 林之光 credit, then separate :031; source extent, title and byline unchanged."
+    }
+  ],
+  "images": []
+}
