@@ -8,6 +8,8 @@ from verified_reader_scope import Frozen, PREFIX, dataset, require, sha, trusted
 
 BASE = 'f6f4e1007ae100353f8c8816759f192bfb05e40c'
 DIGEST = 'd584a521bb2a347410e3a1d95c43f0aef4539d0bebdced971818fbecaa975d87'
+# Complete native split coverage is confirmed; do not keep assigning the legacy ID.
+COMPLETE_LEGACY_SPLITS = {'数学_1:067','植物_1:092','植物_1:097','植物_2:042','气象_1:091','医学_2:120'}
 
 def original_reasons(baseline, cohort, findings):
     # Classify the frozen review cohort by one primary *recorded* reason.
@@ -95,7 +97,7 @@ def build(root,reader):
                         '植物_1:092': ('植物_1:152','植物_1:154'),
                         '植物_1:097': ('植物_1:151','植物_1:153'),
                         '植物_2:061': ('植物_2:151',),
-                        '植物_2:042': ('植物_2:152',),
+                        '植物_2:042': ('植物_2:152','植物_2:154'),
                         '植物_2:123': ('植物_2:153',),
                         '气象_1:091': ('气象_1:143','气象_1:144'),
                         '医学_2:034': ('医学_2:126',),
@@ -116,6 +118,8 @@ def build(root,reader):
                             recovered.append(f'<a href="{escape(child_url,quote=True)}">{escape(data["articles"][cn-1]["title"])}</a>')
                         if recovered:
                             title += '<br>已恢复独立原文：'+'、'.join(recovered)
+                        if aid in COMPLETE_LEGACY_SPLITS and len(recovered)==len(restored_splits[aid]):
+                            state='旧底稿：独立原文均已收录'
                 counts[state]+=1
                 rows.append(f'<tr><td>{escape(aid)}</td><td>{title}</td><td>{escape(reasons[aid])}</td><td>{state}</td></tr>')
             if rows:
@@ -126,7 +130,7 @@ def build(root,reader):
     doc=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>待审篇目索引</title>
 <style>body{{font:1rem/1.6 system-ui,sans-serif;margin:1.5rem auto;max-width:58rem;padding:0 1rem}}details{{margin:.75rem 0}}summary{{font-weight:600;cursor:pointer}}table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #8886;padding:.45rem;text-align:left;vertical-align:top}}td:first-child{{white-space:nowrap}}</style></head>
 <body><nav><a href="index.html">返回阅读器</a></nav><main><h1>待审篇目索引</h1><p>原始名单 289 篇。{escape(status)}。</p>
-<p>已恢复的篇目可点击标题阅读。待审标题来自旧目录，可能与扫描原题有出入；只列目录资料，不附原文或扫描。原因是初次整理时的归类，后续复核可改变归类或状态。</p>{"".join(groups)}</main></body></html>'''
+<p>已恢复的篇目可点击标题阅读。旧底稿若已按原书篇界全部拆分，不再重复审校。待审标题来自旧目录，可能与扫描原题有出入；只列目录资料，不附原文或扫描。原因是初次整理时的归类，后续复核可改变归类或状态。</p>{"".join(groups)}</main></body></html>'''
     out=reader/'review-index.html'
     with out.open('x',encoding='utf-8') as file:
         file.write(doc)
