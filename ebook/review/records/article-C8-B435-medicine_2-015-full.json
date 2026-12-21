@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B435-医学_2-015-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:015",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "5a1c755e8ef4383978051e34b7da249741394d2402d5bf73314730764e78fdd2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:42:03.672800+00:00",
+  "method": "对照原书 PDF 37–38／印刷 23–24 页，逐段核对五段、杨敬文署名、篇界及两幅无图注原图。PDF39另题不属于本篇；历史自处置另加现代安全提示。",
+  "pdf_pages": [
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003、p004、p005",
+      "before": "已有转录遗漏六处标点或助词。",
+      "after": "补回六处原字符并记逐段原页。",
+      "why": "原书印刷 24 页。"
+    },
+    {
+      "target": "source.printed_last 及两幅原图",
+      "before": "误将第25页计作本篇末页；仅旧版图库。",
+      "after": "正文止于第24页杨敬文署名，恢复两幅同页无独立图注的图。",
+      "why": "印刷24页署名及完整页码，PDF39明确另起下一篇，两个图的原版位置都在 PDF38 左侧。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "印刷 23：上一问署名后独立标题，正文开头、p002 与 p003 起笔。"
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "印刷 24：承接 p003、p004与 p005；两幅图无独立图注，杨敬文署名结束本篇。PDF39 开始独立篇《发生了酸碱性眼伤怎么办？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b435-eye-heading.png",
+      "sha256": "74a736fa256a7e25bbefc43b7bddf70b7b9c67e7312aa8a0c9ebfb3d2eb88fb3",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b435-eye-byline.png",
+      "sha256": "9a5c2c6947d1015fd0fa6c595ff3420698c833cb47b7bb03e6bb469f2ff75d14",
+      "pdf_pages": [
+        38
+      ]
+    }
+  ]
+}

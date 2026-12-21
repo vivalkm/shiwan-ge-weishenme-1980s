@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B435",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:015"
+  ],
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:015": "f2ddb8bb5866490428bc65381bb306c7a8b5087aff82f3646fe13f920f3d57fa"
+  },
+  "created_at": "2026-12-21T04:42:03.672800+00:00",
+  "completed": [
+    "医学_2:015"
+  ],
+  "sealed_articles": {
+    "医学_2:015": "article-C8-B435-医学_2-015-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F129"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/015.json",
+    "review/records/article-C8-B435-医学_2-015-full.json",
+    "review/records/mapping-C8-B435-医学_2-folio-24.json",
+    "review/batches/C8-B435.json",
+    "review/findings/F129.json",
+    "review/evidence/pilot/c8-b435-eye-heading.png",
+    "review/evidence/pilot/c8-b435-eye-byline.png",
+    "review/evidence/pilot/c8-b435-eye-next-heading.png",
+    "review/evidence/pilot/c8-b435-eye-folio-24.png",
+    "assets/restored/医学_2/015-historical-eye-care-a.png",
+    "assets/restored/医学_2/015-historical-eye-care-b.png"
+  ],
+  "reviewed_pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "record_ids": [
+    "article-C8-B435-医学_2-015-full",
+    "mapping-C8-B435-医学_2-folio-24"
+  ],
+  "observations": [
+    "PDF37–38核对原篇和两幅原图；PDF39另题证据不计本篇；PDF38印刷页码24有专门证据。",
+    "下一篇标题独立证据：review/evidence/pilot/c8-b435-eye-next-heading.png SHA-256 f8fecd967deef75dae1ab9eb2754fe07da996360aba9d8722853720e2cb0ffcb。"
+  ],
+  "next_action": "集成时刷新篇界映射，绑定 PDF38 页证，移除旧图库 15，加入 p004 警示及两图旁回链。"
+}
