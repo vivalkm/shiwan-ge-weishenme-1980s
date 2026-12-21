@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B446-化学_2-018-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:018",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "5f6a9dd4613d43a7c61ed98356a8639bbca0c8e5e1b24fb9153b4a75a4636e5d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:06:33.167935+00:00",
+  "method": "Direct line-by-line comparison of original PDF51–53 / printed38–40 at full resolution and near-facsimile type crop, including printed superscripts and spelling, actual paragraph boundaries, single uncaptured photograph, native credit and next heading. Composition and hypothetical usages are retained as historical wording, not contemporary practical instructions.",
+  "pdf_pages": [
+    51,
+    52,
+    53
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002/p002b",
+      "before": "Several scanning errors in printed superscripts or characters; the independent opening sentence for applications was joined to the preceding paragraph.",
+      "after": "Restore precisely visible printed superscripts, characters and independent native paragraph. No inference from current isotope terminology.",
+      "why": "Native print confirmed on PDF51–52."
+    },
+    {
+      "target": "p004b/p005",
+      "before": "Adjacent independent paragraphs merged; two original characters missing in concluding prose.",
+      "after": "Restore original paragraph break and both scan-attested characters. No technical details or modern instructions introduced.",
+      "why": "Distinct first lines and original prose visible on PDF52–53."
+    },
+    {
+      "target": "fig-luminous-plastic-dark-photo",
+      "before": "Original photo in trailing gallery.",
+      "after": "Complete photo restored adjacent to the relevant section, without a spurious caption or folio.",
+      "why": "Native photo directly beside p005 on PDF52; printed39 below is a page number."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 51,
+      "view": "full_page",
+      "note": "Printed38; native heading after previous separate signature, p001 and start of p002. Printed superscripts compared at high magnification."
+    },
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Printed39; finishes p002, includes independent p002b, p003, p004, p004b and beginning of p005 alongside the uncaptioned photo."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed40; concludes p005 and 叶永烈 signature, followed by independently titled article about plastic food bags."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0051-heading.png",
+      "sha256": "dbe872ae9dcb512ba5d6ab76dc9414e54b91000bafae890fcb69d5d4d3f67837",
+      "pdf_pages": [
+        51
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b023-glowing-plastic.png",
+      "sha256": "93c91da66e8fca5d48e6fad191be2c403b5faf15c1edb7468ef20e70e6dd65cf",
+      "pdf_pages": [
+        52
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0053-credit.png",
+      "sha256": "16a52ac09b5c4d03914148e4b8b7248f2283ff81bd3fcb7fde2fa5bdd21decac",
+      "pdf_pages": [
+        53
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B089-化学_2-018-p0053-heading.png",
+      "sha256": "874152258f8cf2151a0885f37210b0f10873fbf17e0f4c440091098d7064ed01",
+      "pdf_pages": [
+        53
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B448-医学_2-129-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:129",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "acc84917bee6893d4150b2821908a3423226cd3e5102122b3c56a822672b0568",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:07:02.900166+00:00",
+  "method": "逐行对照原书独立篇《为什么人烫伤后，有的要包扎，有的不要包扎？》PDF 222–223／印刷 208–209。核实题名、六段原文、徐惠贞署名及前后篇界。无原图、图注、原书拼音、公式或表格。关于旧临床护理的文字另有现代提示，不作现行护理。",
+  "pdf_pages": [
+    222,
+    223
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "独立篇界及署名",
+      "before": "旧 :120 合并底稿含三篇，末篇无独立目录记录。",
+      "after": "末篇独立为 :129，只收录印刷208–209的原题、正文及徐惠贞署名。",
+      "why": "PDF222页首独立题名，PDF223署名后余页空白。"
+    },
+    {
+      "target": "前两个原段、p003–p006",
+      "before": "首两段在旧底稿中合并；有六处原标点及助词漏失。",
+      "after": "还原原段界和六处标点或漏字，并记录段落跨页。",
+      "why": "按印刷208–209对照，不改作现代解释。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "印刷 208：页首两行独立标题，p001–p003及跨页 p004；无配图。"
+    },
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "印刷 209：接 p004，p005、p006 后署名徐惠贞，余页空白。无配图。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b448-dress-heading.png",
+      "sha256": "9348d4fe320f5d91694da1c4998f9346a027d1cf3c212649fd7b05c6befe2876",
+      "pdf_pages": [
+        222
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b448-dress-byline.png",
+      "sha256": "916012ac569831e6ecad2d773997b0a4fadce7854db57683695e8586f434a352",
+      "pdf_pages": [
+        223
+      ]
+    }
+  ]
+}

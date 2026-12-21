@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,807 |
-| Searchable reader entries | 1,807 |
-| Figures in the reader | 2,860 |
+| Scan-verified original articles | 1,809 |
+| Searchable reader entries | 1,809 |
+| Figures in the reader | 2,861 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 117 |
+| Review-index entries without an available reader article | 116 |
 
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
@@ -197,6 +197,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B444](../ebook/review/batches/C8-B444.json) — 医学 II 111《小儿腹泻怎样用推拿疗法治疗？》，PDF 197–198／原书 183–184。核实原书篇界、署名与整组四幅原图；篇首放完整提示，操作段和原图前加回链。
 - 最近全文收录：[C8-B445](../ebook/review/batches/C8-B445.json) — 化学 II 067《火太大了，油锅里为什么会跑出股怪味？》，PDF 147／原书 134。恢复两组原图和原段界，在历史用途段前加油烟安全提示。
 - 最近全文收录：[C8-B447](../ebook/review/batches/C8-B447.json) — 医学 II 新编号 128《为什么烫伤后不可以乱涂红药水或紫药水？》，PDF 220–221／原书 206–207。按原书篇界独立收录；两段旧急救前加提示，旧合并底稿不动。
+- 最近全文收录：[C8-B446](../ebook/review/batches/C8-B446.json) — 化学 II 018《发光塑料为什么能发光？》，PDF 51–53／原书 38–40。恢复原图、原段及印刷细节；旧材料段前加提示，历史用途保留原文。
+- 最近全文收录：[C8-B448](../ebook/review/batches/C8-B448.json) — 医学 II 新编号 129《为什么人烫伤后，有的要包扎，有的不要包扎？》，PDF 222–223／原书 208–209。按原书独立收录；早期旧护理概括前加提示，后两段加回链。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
