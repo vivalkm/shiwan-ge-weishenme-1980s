@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B471-化学_1-001-c822ac2b10",
+  "kind": "article_transcription",
+  "article_id": "化学_1:001",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "c822ac2b105d5343312e92e1e12bd0bb28ec9db9a9636d03b3b26572d22be749",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:43:43.463Z",
+  "method": "Direct visual comparison of the full-page native scans (PDF 15–16) and all three unchanged scan crops for the illustration anchors and visible labels. The already verified transcription, formulas, byline, and article boundaries from article-C5-P02-化学_1-001-d8e79aabb0 are carried forward unchanged. The responsive reader uses the nearest existing block boundaries for side-wrapped print figures; no print paragraph was split.",
+  "pdf_pages": [
+    15,
+    16
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-water-structure",
+      "before": "Printed figure in the article-end gallery with a repeated visible caption.",
+      "after": "Same crop at p016 → p003; printed wording retained in the crop and as screen-reader text.",
+      "why": "On PDF 15 / printed 1, the right-side drawing begins next to the final lines of p016 and continues alongside p003. The printed caption 水分子的原子结构 is already visible in the crop."
+    },
+    {
+      "target": "fig-water-drop",
+      "before": "Printed figure in the article-end gallery with a repeated visible caption.",
+      "after": "Same crop at p005 → p006, before the atomic drawings; printed wording retained in the crop and as screen-reader text.",
+      "why": "On PDF 16 / printed 2, the left-side graphic begins above the atomic drawings and runs down to the first lines of p006. In the linear reader the beginning of p006 is the topic-linked boundary, not a claim of a new native paragraph break. The enlarged drop contains the printed wording 一滴水中有数不清的水分子."
+    },
+    {
+      "target": "fig-oxygen-hydrogen",
+      "before": "Printed figures in the article-end gallery with repeated visible labels.",
+      "after": "Same crop at p005 → p006, after the taller water-drop sequence; printed labels retained in the crop and as screen-reader text.",
+      "why": "On PDF 16 / printed 2, the labeled oxygen and hydrogen drawings are beside the end of p005 near the start of p006. Their printed labels 氧原子 and 氢原子 are already visible in the crop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Original printed 1: right-side 水分子的原子结构 illustration starts alongside the last lines of p016 and crosses the opening of p003. Checked the existing crop and its integrated caption against the scan; unchanged full transcription evidence carried forward."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Original printed 2: water-drop sequence begins higher at left and its enlarged labeled droplet reaches the start of p006; ordered above a separate lower oxygen/hydrogen diagram pair near the end of p005. Existing images retain original labels. Verified the full-page layout and carried forward unchanged transcription evidence."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B471",
+  "status": "done",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:001"
+  ],
+  "pdf_pages": [
+    15,
+    16
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:001": "d8e79aabb0a1def45114e93e6c9b053f21eecd8acd257ec1a3589fbd3d31ff04"
+  },
+  "created_at": "2026-12-21T16:43:43.463Z",
+  "completed": [
+    "化学_1:001"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/001.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B471-chemistry_1-001-c822ac2b10.json",
+    "review/batches/C8-B471.json"
+  ],
+  "reviewed_pdf_pages": [
+    15,
+    16
+  ],
+  "record_ids": [
+    "article-C8-B471-化学_1-001-c822ac2b10"
+  ],
+  "observations": [
+    "All three existing figure crops and visible integrated labels were compared against the native scans. Their labels remain in the image and screen-reader text, with no duplicated visible caption. The water structure goes before p003; the water-drop sequence and oxygen/hydrogen drawings go before p006 in native top-to-bottom start order. Print used side wraps, so these are responsive reading-order anchors. The prior verified paragraphs, byline, and article boundaries stay byte-for-byte unchanged."
+  ],
+  "next_action": "Check the rebuilt article for preserved prose and figure order, exactly one occurrence of each figure, and no trailing gallery duplicate."
+}

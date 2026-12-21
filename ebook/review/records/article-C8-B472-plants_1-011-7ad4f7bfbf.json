@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B472-植物_1-011-7ad4f7bfbf",
+  "kind": "article_transcription",
+  "article_id": "植物_1:011",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7ad4f7bfbface50fa49d37c9b8bcee5503dc22e45c8b221e99a73ffa230f4b59",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:43:04.683Z",
+  "method": "Targeted native-PDF comparison of figure sequence and the p003/p004 seam. Unchanged full-transcription checks and all unaffected evidence are carried forward from article-C8-DEC17-植物_1-011-ff72eb5a1d. No new full reread is claimed. Existing image bytes, original external-caption absence, and all text and paragraph boundaries are unchanged.",
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-ginkgo-male-female",
+      "before": "After p004, separated from fig-ginkgo-trees by that paragraph.",
+      "after": "Immediately after fig-ginkgo-trees and before p004; both existing PDF 38 illustration blocks stay together.",
+      "why": "PDF 38 / printed 23 has the ginkgo trees and then the 雄／雌 panel stacked below the opening lines of p003, with no prose between them. PDF 39 / printed 24 completes p003 across  家／族, then begins p004. Place the two illustrations together at the nearest intact paragraph boundary in the linear reader, without splitting p003."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed 22 begins at the ginkgo title."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed 23: under the opening lines of p003 are two adjacent uncaptained figures, the ginkgo trees followed by the pair with the embedded labels 雄 and 雌; there is no intervening paragraph. Same original full crops, same image hashes."
+    },
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed 24 continues p003 then closes at 叶永烈 before next article."
+    }
+  ],
+  "images": []
+}
