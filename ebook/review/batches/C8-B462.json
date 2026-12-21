@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "C8-B462",
+  "status": "complete",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:119"
+  ],
+  "pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    223
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:119": "9c5fe336aef2f3ffe5f6cf7c465d14b6643453b2bfac448da58bf34078d230b3"
+  },
+  "created_at": "2026-12-21T06:39:28.430317+00:00",
+  "completed": [
+    "物理_2:119"
+  ],
+  "sealed_articles": {
+    "物理_2:119": "article-C8-B462-物理_2-119-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F096"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/物理_2/119.json",
+    "review/records/article-C8-B462-物理_2-119-full.json",
+    "review/records/mapping-C8-B462-物理_2-folios-205-208.json",
+    "review/batches/C8-B462.json",
+    "review/findings/F096.json",
+    "source/context/illus.json",
+    "assets/restored/物理_2/119-wafer-and-circuit.png",
+    "assets/restored/物理_2/119-mask-panels.png",
+    "assets/restored/物理_2/119-layer-sequence.png",
+    "review/evidence/pilot/c8-b462-silicon-heading.png",
+    "review/evidence/pilot/c8-b462-silicon-wafer-and-circuit.png",
+    "review/evidence/pilot/c8-b462-silicon-mask-panels.png",
+    "review/evidence/pilot/c8-b462-silicon-layer-sequence.png",
+    "review/evidence/pilot/c8-b462-silicon-credit.png",
+    "review/evidence/pilot/c8-b462-silicon-folio-205.png",
+    "review/evidence/pilot/c8-b462-silicon-folio-206.png",
+    "review/evidence/pilot/c8-b462-silicon-folio-207.png",
+    "review/evidence/pilot/c8-b462-silicon-folio-208.png"
+  ],
+  "reviewed_pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    223
+  ],
+  "record_ids": [
+    "article-C8-B462-物理_2-119-full",
+    "mapping-C8-B462-物理_2-folios-205-208"
+  ],
+  "observations": [
+    "原印205–209，张柏泉。全文九个自然段、三组原图。旧旗标复核为工业原理说明，原文没有可照做的腐蚀处理条件；F096 已更正。"
+  ],
+  "next_action": "Integrator: remove exactly Physics II legacy gallery key 119 (original groups now inline), refresh coverage for the new no-offset folio observations, validate and build."
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B462-物理_2-119-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:119",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "ce5bfd34447e122b81f71b705af4a2aeadf0fa135a2b5cef78d6556748239797",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:39:28.430317+00:00",
+  "method": "逐行对照 PDF 219–223（原印205–209）原始栅格，核对标题、署名、原字、段界、三组原图及各自图内标记。原文阐释工业集成电路加工原理；未添加配方、安全提示或额外步骤。",
+  "pdf_pages": [
+    219,
+    220,
+    221,
+    222,
+    223
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "张柏泉",
+      "why": "PDF 223 上端原署名。"
+    },
+    {
+      "target": "p002/p004/p004b/p005–p008",
+      "before": "先前 OCR 漏字、错字、连字符及独立段界遗漏。",
+      "after": "按原页补齐字词和 P—N 字形；恢复“窗口”及随后独立段。保留原文叙述，不补加工试剂或配方。",
+      "why": "PDF 220–223 对照原印。"
+    },
+    {
+      "target": "fig-wafer-and-circuit / fig-mask-panels / fig-layer-sequence",
+      "before": "旧图册只有两页图；原第三图未收集。",
+      "after": "恢复并插入三组完整原图；无印刷独立图注，不配新图注。",
+      "why": "按 PDF 219–221 原排。PDF 223 的计算器属于下一篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "原印205。篇名、前两段开头、电路片与放大电路第一图。"
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "原印206。续第二段、提问段与工艺说明首段；两图框构成第二图。"
+    },
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "原印207。续说明首段并另起后段；分层原理示意为第三图。"
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "原印208。续 p004b、p005–p007、末段开头；原印 P—N 记法照录。"
+    },
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "原印209（已有映射）。页首结束末段，署名张柏泉；计算机标题与计算器图均属下一篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b462-silicon-heading.png",
+      "sha256": "d4ff252ae41a1cef74dbffd5e31bd6d91810f25ac499851396eb186952c0c8d1",
+      "pdf_pages": [
+        219
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b462-silicon-wafer-and-circuit.png",
+      "sha256": "9db706122986253d0d59e08249f3f089919837283d0af171b1a14945cacbfe86",
+      "pdf_pages": [
+        219
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b462-silicon-mask-panels.png",
+      "sha256": "980ad0d1da14d50c09576d3e2178503206945d4e91fb24157a3adce4714a3e71",
+      "pdf_pages": [
+        220
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b462-silicon-layer-sequence.png",
+      "sha256": "cd393bd8369c40811cbf0d4a01fb3462489c6cab93c7bc05f6c9692d3a9ab7c0",
+      "pdf_pages": [
+        221
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b462-silicon-credit.png",
+      "sha256": "7fe7e780c29c9f930e1678d85371f952100b56600d0b411c7ff20654defc40c5",
+      "pdf_pages": [
+        223
+      ]
+    }
+  ]
+}
