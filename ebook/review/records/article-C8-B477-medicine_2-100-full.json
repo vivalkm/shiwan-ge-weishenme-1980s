@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B477-医学_2-100-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:100",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "d42b9f859218e794ae3cef9dd331c978799acccfa5d1199e670789e175b93472",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:01:33.548Z",
+  "method": "对照原书 PDF 175–176（印刷161–162）逐段核对完整篇目，仅检查本篇的原页范围及紧邻的题界。无插图、图注、公式或表格。原生 PDF 点位可复核：PDF175 标题 [237,560,506,595]、正文 [108,634,633,910]；PDF176 续文及署名 [73,133,589,728]、下篇标题 [210,768,442,802]。",
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "对抗体储存",
+      "after": "对抗体的储存",
+      "why": "PDF175 原文有「的」。"
+    },
+    {
+      "target": "p002",
+      "before": "情况也不同健康的人",
+      "after": "情况也不同，健康的人",
+      "why": "PDF175 至 PDF176 连续原文。"
+    },
+    {
+      "target": "p002",
+      "before": "年龄大儿童",
+      "after": "年龄大的儿童",
+      "why": "PDF176 原文有「的」。"
+    },
+    {
+      "target": "p003",
+      "before": "抗体产量",
+      "after": "抗体的产量",
+      "why": "PDF176 原文有「的」。"
+    },
+    {
+      "target": "p003",
+      "before": "时间越长消失得越多",
+      "after": "时间越长，消失得越多",
+      "why": "PDF176 原标点。"
+    },
+    {
+      "target": "p003",
+      "before": "不完全保护时间最长",
+      "after": "不完全保护时间，最长",
+      "why": "PDF176 原标点。"
+    },
+    {
+      "target": "p004",
+      "before": "要求种牛痘",
+      "after": "要求种牛痘了。",
+      "why": "PDF176 最后一行「了。」在署名前，补回漏字和句号。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "印刷161：核实本篇独立篇名及 p001、p002 起笔；正文紧裁以 PyMuPDF 1.26.7 1.5× 灰度渲染的 PNG SHA-256 为 b5fec04ac6305d3ee720cdf99f5590c8ecb9562744b5c0d05dc7fc175f502426。"
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "印刷162：p002 续、p003 和 p004 末句、蒋君遐署名；下方另起「为什么种牛痘后会发痒？」。本篇紧裁以 PyMuPDF 1.26.7 1.5× 灰度渲染的 PNG SHA-256 为 5708a34352f32676f491db9b5591d22b5c60d09206201aa51b5f369d20bc711c。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b477-medicine-2-p0175-folio.png",
+      "sha256": "2fee91e6a13a9478fdd36f3000b37c57c4f40d5820f483a344e1c5e695550884",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b477-medicine-2-p0176-folio.png",
+      "sha256": "0b150d0984337c5764407271cd97f2a6a900bf5c11d8e55bf5d0b95c53f6777b",
+      "pdf_pages": [
+        176
+      ]
+    }
+  ]
+}

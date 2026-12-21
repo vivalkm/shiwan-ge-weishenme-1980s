@@ -1,6 +1,6 @@
 {
   "id": "F161",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -16,8 +16,15 @@
     "医学_2:100"
   ],
   "summary": "Obsolete live-vaccine administration schedule; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B477-医学_2-100-full"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:36:41.778336+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "None.",
+  "resolution": "原页确认本篇是免疫原理和早期接种时间安排的历史叙述，不包含疫苗制备、病原体处理或接种操作步骤。原文照录并明确补充现代公共卫生背景；不改变相邻篇目的待审范围。",
+  "resolved_at": "2026-12-21T17:01:33.548Z",
+  "resolved_article_ids": [
+    "医学_2:100"
+  ]
 }

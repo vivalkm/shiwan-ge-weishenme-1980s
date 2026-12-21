@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B477",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:100"
+  ],
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:100": "93d15945193067ba08d96c9dcc03c4897af79b2c56133b98102bd69cae6fc705"
+  },
+  "created_at": "2026-12-21T17:01:33.548Z",
+  "completed": [
+    "医学_2:100"
+  ],
+  "sealed_articles": {
+    "医学_2:100": "article-C8-B477-医学_2-100-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F161"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/100.json",
+    "review/records/article-C8-B477-医学_2-100-full.json",
+    "review/records/mapping-C8-B477-医学_2-folios-161-162.json",
+    "review/batches/C8-B477.json",
+    "review/findings/F161.json",
+    "review/coverage/医学_2.json",
+    "knowledge/modern-notes.json",
+    "review/evidence/mapping/c8-b477-medicine-2-p0175-folio.png",
+    "review/evidence/mapping/c8-b477-medicine-2-p0176-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    175,
+    176
+  ],
+  "record_ids": [
+    "article-C8-B477-医学_2-100-full",
+    "mapping-C8-B477-医学_2-folios-161-162"
+  ],
+  "observations": [
+    "原书印刷161–162，蒋君遐；四个正文段，七处 OCR 补漏，无图表公式。原文为历史接种安排和免疫解释，不含可操作的疫苗制备或施用步骤；接种安排旁加现代提示。"
+  ],
+  "next_action": "从提交刷新既有阅读器，检查完整篇目、提示落点与搜索片段，不改变前后篇目。"
+}

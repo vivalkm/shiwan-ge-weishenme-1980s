@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B476-化学_1-126-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:126",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "53c0993d1ce34d42d0ba80bc9ece04b131f79501c70aa8f77366a9d67847628f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:00:58.313Z",
+  "method": "逐段核对原始扫描件 PDF 264–266（原书 250–252）。核实题名、叶永烈署名、十段正文、段落跨页位置、整幅原图与篇界。原文讲解日用火柴的点燃原理和历史沿革，不是制作配方。无单独的原书注音、公式或表格；图内标注完整保留。PDF 266 仅检查本篇及其后的独立篇名。",
+  "pdf_pages": [
+    264,
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "稍微一受热就；烧起来，引起了火灾",
+      "after": "稍微一受热，就；烧起来引起了火灾",
+      "why": "PDF 265：照录原标点。此处的分号用于分隔两处引文，不是正文。"
+    },
+    {
+      "target": "p010",
+      "before": "涂着红磷火柴匣",
+      "after": "涂着红磷的火柴匣",
+      "why": "PDF 266：补漏字「的」。"
+    },
+    {
+      "target": "blocks.fig-safety-match-diagram",
+      "before": "旧图仅为原图下半部，图注误收正文。",
+      "after": "原平行正文右侧、插图位于左侧；电子版在 p002 与 p003 之间插入完整原图。保留图内原印文字，不设独立图注。",
+      "why": "PDF 264 下半页，250 DPI 灰度裁图，点坐标 [60.86736,669.58918,249.83928,897.1654]；边界在原图之外，不包含环绕正文。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 264,
+      "view": "full_page",
+      "note": "原书第 250 页：前篇署名后本篇另起；p001、p002、p003 开头及本篇唯一插图。"
+    },
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "原书第 251 页：p003 续，p004–p008，p009 起。"
+    },
+    {
+      "pdf_page": 266,
+      "view": "full_page",
+      "note": "原书第 252 页：p009 续、p010、叶永烈署名，其后另起下一标题。仅本篇正文和相邻标题属此审校。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B083-chemistry_1-126-p0264-heading.png",
+      "sha256": "bf059f7659cd045a22981eab127c7f1f74b067bb2581f66282f4b5b1b77ea91f",
+      "pdf_pages": [
+        264
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B083-chemistry_1-126-p0266-byline.png",
+      "sha256": "90a2f08f1b358f59b80e0f4a9ddddf1871e18cc7dd5dd0e1c40088e13acf030b",
+      "pdf_pages": [
+        266
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B083-chemistry_1-126-p0266-next-heading.png",
+      "sha256": "f4d3aa595ad1a1885412b0d0fbf3ce09b06b45495cd1afed972ed8b5e8790658",
+      "pdf_pages": [
+        266
+      ]
+    }
+  ]
+}

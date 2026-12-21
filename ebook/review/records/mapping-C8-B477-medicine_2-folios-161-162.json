@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:01:33.548Z",
+  "id": "mapping-C8-B477-医学_2-folios-161-162",
+  "kind": "page_mapping",
+  "method": "逐页对照原 PDF 实见印刷页码 161、162。原生 PDF 点位 [567,924,616,952]、[83,920,143,949] 分别使用 PyMuPDF 1.26.7 2× 灰度渲染。",
+  "observations": [
+    {
+      "pdf_page": 175,
+      "printed_page": 161,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 161，全数字直接可见。"
+    },
+    {
+      "pdf_page": 176,
+      "printed_page": 162,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 162，全数字直接可见。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b477-medicine-2-p0175-folio.png",
+      "sha256": "2fee91e6a13a9478fdd36f3000b37c57c4f40d5820f483a344e1c5e695550884",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b477-medicine-2-p0176-folio.png",
+      "sha256": "0b150d0984337c5764407271cd97f2a6a900bf5c11d8e55bf5d0b95c53f6777b",
+      "pdf_pages": [
+        176
+      ]
+    }
+  ]
+}
