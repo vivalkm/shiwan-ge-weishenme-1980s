@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,764 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,766 |
-| Figures in the reader | 2,797 |
+| Scan-verified original articles | 1,765 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,767 |
+| Figures in the reader | 2,799 |
 | Sourced modern notes (not including contextual safety notes) | 171 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 149 |
+| Review-index entries without an available reader article | 148 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -152,6 +152,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近局部校订：植物 I 051 与物理 I 081 更正原书标题，医学 II 070 更正原书署名；三篇继续待审，不计入全文。
 - 最近全文收录：医学 II 105。原书正文、署名和插图对照 PDF 183–185；易误读为当代建议的地方另加行内补注。
 - 收录决定：同题《为什么受了凉会泻肚子？》只在阅读器保留医学 I 105；医学 II 070 保留原文存档，不另收录。
+- 最近全文收录：医学 II 109。原书正文、署名和两幅插图对照 PDF 192–195；按已确认方案在旧病例前附就医提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

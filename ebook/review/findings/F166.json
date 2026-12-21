@@ -1,6 +1,6 @@
 {
   "id": "F166",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -20,8 +20,16 @@
     "医学_2:109"
   ],
   "summary": "Unsafe historical diagnostic/treatment decisions for a serious condition; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B364-医学_2-109-full",
+    "mapping-C8-B364-医学_2-folios-192-195"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:37:18.010275+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete native original verified. The historical appendicitis example is immediately preceded by a visible medical warning not to wait for changes in tongue coating when appendicitis is suspected.",
+  "resolved_at": "2026-12-21T02:25:21.523152+00:00",
+  "resolved_article_ids": [
+    "医学_2:109"
+  ]
 }

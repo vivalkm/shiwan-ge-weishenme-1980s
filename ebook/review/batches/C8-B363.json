@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B363",
+  "status": "blocked",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:118"
+  ],
+  "pdf_pages": [
+    283
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:118": "6b75556c0a73e2ea1e3f1a15e8bfb5cc5f4efbc8addc852cc27faf6327959e9b"
+  },
+  "created_at": "2026-12-21T02:21:12.258Z",
+  "completed": [],
+  "remaining": [
+    "地学_1:118"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Article remains unverified and subject to its existing editorial gate. No assessment, change, or release of the independently held opening, no source or gallery writes, and no change to article readiness."
+  ],
+  "changed_files": [
+    "assets/restored/earth-science_1/118-civilian-remote-sensing-chain.png",
+    "review/records/article-C8-B363-earth-science_1-118-partial.json",
+    "review/batches/C8-B363.json"
+  ],
+  "reviewed_pdf_pages": [
+    283
+  ],
+  "record_ids": [
+    "article-C8-B363-地学_1-118-partial"
+  ],
+  "observations": [
+    "Native PDF283 / printed p270 is one connected civilian illustration. A vertical receiving chain then joins both lower processing branches; all labels appear inside the artwork and no separate original caption exists.",
+    "Rendered two adjacent native figure-only rectangles at 2× grayscale in PDF point space: [49,142,243,753] and [49,753,576,912]. Maintained exact pixel-for-pixel lower alignment and left position; blanked the upper-right region outside the artwork by never rendering that region. No text column or imagery from another page included.",
+    "Old p270_0 contains only the upper portion; old p270_1 only a fraction of the processing chain. The proposed asset restores all elements, but there is no canonical illustration insertion or gallery replacement in this evidence-only batch.",
+    "Candidate anchor after p007 and before p008 if separately authorized in a later change; p007 spans PDF283–284 so paragraph text would not need to be split."
+  ],
+  "next_action": "Keep the existing hold and reader gate. Asset is a complete native figure candidate; gallery and source are intentionally untouched."
+}

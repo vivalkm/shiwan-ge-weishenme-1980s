@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B370",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:133"
+  ],
+  "pdf_pages": [
+    271,
+    272,
+    273
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:133": "d564d7d33eea9debe05189742059204c064f41bbd34795681bf4a02a20053d03"
+  },
+  "created_at": "2026-12-21T02:22:23.628Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:133"
+  ],
+  "findings": [
+    "F061"
+  ],
+  "unresolved": [
+    "F061 remains open. This compares only printed byline and adjacent article boundary metadata, not the historical intervention prose or graphics. No full-article verification or reader admission."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/133.json",
+    "review/records/article-C8-B370-meteorology_1-133-partial.json",
+    "review/batches/C8-B370.json",
+    "review/evidence/pilot/c8-b370-hail-article-credit-only.png"
+  ],
+  "reviewed_pdf_pages": [
+    273
+  ],
+  "record_ids": [
+    "article-C8-B370-气象_1-133-partial"
+  ],
+  "observations": [
+    "Native printed author 王鹏飞 on PDF273/folio258 immediately precedes the separate next article 《为什么人工可以降雨？》 already documented in C8-B347; the existing source extent remains PDF271–273/folio256–258."
+  ],
+  "next_action": "Keep F061 and :133 unavailable in the reader; the isolated author metadata correction does not establish article-wide verification."
+}

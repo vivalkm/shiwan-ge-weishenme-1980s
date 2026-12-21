@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B371-植物_2-072-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_2:072",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "957cc811a2b8a6fdc1ed6af8c7499f743ccb419e69ae1a35612ad559d1bfb222",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:22:42.338Z",
+  "method": "Targeted native printed heading, page number, body-question typography and closing author credit comparison. Neighboring native heading confirms the following page belongs to its own article. Correct only :072 printed_last; source body and F043 untouched.",
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "141 (includes PDF156)",
+      "after": "140 (ends on PDF155)",
+      "why": "Original article starts on PDF154/printed139 and ends with 叶永烈's byline on PDF155/printed140. PDF156/printed141 begins the separately verified :073 heading 《为什么有些木本植物能产糖？》. The earlier incidental prose question is ordinary indented prose, not another original entry."
+    }
+  ],
+  "unresolved": [
+    "F043 remains open. This separately scoped boundary check does not re-evaluate or transcribe any held narrative or figures; publication eligibility and archive body are unchanged."
+  ],
+  "evidence": [],
+  "images": []
+}

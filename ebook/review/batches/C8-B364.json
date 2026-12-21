@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C8-B364",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:109"
+  ],
+  "pdf_pages": [
+    192,
+    193,
+    194,
+    195
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:109": "ffc8949b795db8be7fee2a2c3f4cb185aee31ad416bfbf6519c55e5a0696c109"
+  },
+  "created_at": "2026-12-21T02:24:10.459211+00:00",
+  "completed": [
+    "医学_2:109"
+  ],
+  "sealed_articles": {
+    "医学_2:109": "article-C8-B364-医学_2-109-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/109.json",
+    "review/coverage/medicine_2.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B364-medicine_2-109-full.json",
+    "review/batches/C8-B364.json",
+    "review/evidence/pilot/c8-b364-tongue-exam-byline.png",
+    "review/records/mapping-C8-B364-medicine_2-folios-192-195.json",
+    "review/evidence/pilot/c8-b364-tongue-exam-heading.png",
+    "review/evidence/mapping/c8-b364-medicine-ii-folio-pdf-192.png",
+    "review/evidence/mapping/c8-b364-medicine-ii-folio-pdf-193.png",
+    "review/evidence/mapping/c8-b364-medicine-ii-folio-pdf-194.png",
+    "review/evidence/mapping/c8-b364-medicine-ii-folio-pdf-195.png",
+    "assets/restored/medicine_2/109-tongue-anatomy.png",
+    "assets/restored/medicine_2/109-clinician-examines-tongue.png"
+  ],
+  "reviewed_pdf_pages": [
+    192,
+    193,
+    194,
+    195
+  ],
+  "record_ids": [
+    "article-C8-B364-医学_2-109-full",
+    "mapping-C8-B364-医学_2-folios-192-195"
+  ],
+  "observations": [
+    "Native full exact source proof, two complete inline figures, original paragraph completion and author restored."
+  ],
+  "next_action": "Link all native folios, remove only source gallery key 109, add reader-visible medical warning immediately before p005, and resolve F166 only after these steps."
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B364-医学_2-109-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:109",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "ca12a7299d33a472172d79c8d6ab7afc1b6333ec66549c4305e3c22144a2066a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:24:10.459211+00:00",
+  "method": "Complete exact native verification of heading, signature, all paragraphs and two original uncaptained illustrations from PDF192–195 / printed178–181. Historical diagnostic claims are not current medical guidance.",
+  "pdf_pages": [
+    192,
+    193,
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "钟毅",
+      "why": "Native separate signature immediately before the next independent title on PDF195."
+    },
+    {
+      "target": "fig-tongue-anatomy",
+      "before": "legacy trailing image",
+      "after": "assets/restored/医学_2/109-tongue-anatomy.png",
+      "why": "Restored the entire original uncaptained illustration alongside its native passage, with no surrounding text."
+    },
+    {
+      "target": "fig-clinician-examines-tongue",
+      "before": "legacy trailing image",
+      "after": "assets/restored/医学_2/109-clinician-examines-tongue.png",
+      "why": "Restored the entire original uncaptained illustration alongside its native passage, with no surrounding text."
+    },
+    {
+      "target": "p001",
+      "before": "把把脉再看看",
+      "after": "把把脉，再看看",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p002",
+      "before": "一个主要器官",
+      "after": "一个主要的器官",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p002",
+      "before": "许多细小丝状乳头",
+      "after": "许多细小的丝状乳头",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p003",
+      "before": "“正气虚极”这样",
+      "after": "“正气虚极”，这样",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p003",
+      "before": "不同程度贫血",
+      "after": "不同程度的贫血",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p003",
+      "before": "“瘀血”这样",
+      "after": "“瘀血”，这样",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "地上长着“苔衣”",
+      "after": "地上长着的“苔衣”",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "渗出的白细胞",
+      "after": "渗出的白色细胞",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "热象表现",
+      "after": "热象的表现",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "急性病毒性肝炎病人舌苔",
+      "after": "急性病毒性肝炎病人的舌苔",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "疾病发展过程中",
+      "after": "疾病发展的过程中",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p006",
+      "before": "恰当估计",
+      "after": "恰当的估计",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p007",
+      "before": "暗淡的光线下不易分清苔黄白",
+      "after": "暗淡的光线下，不易分清苔的黄白",
+      "why": "Exact confirmed native wording or punctuation."
+    },
+    {
+      "target": "p008b",
+      "before": "PDF195 conclusion merged into previous paragraph, with final 西。 dropped",
+      "after": "distinct native conclusion ending 东西。",
+      "why": "Restored complete native final paragraph before the signed close."
+    },
+    {
+      "target": "p005",
+      "before": "two omitted particles",
+      "after": "native 的 restored twice",
+      "why": "Corrected native grammatical fidelity, not new advice. Independently sourced modern medical warning required immediately before the historical example."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed178: independent title, p001–p002 with two authentic illustrations and beginning of p003."
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed179: finishes p003, contains p004 and beginning of p005. It is a historical clinical claim, not a procedure."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed180: end of p005, p006–p008; native p006 already says observation is not a diagnosis by itself."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed181: distinct ending p008b and author 钟毅 before unrelated next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b364-tongue-exam-byline.png",
+      "sha256": "4a14106591e68aa6ce6fdc3b26a9aa7bea14078a9d9224d004c2d3e2ea52331e",
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b364-tongue-exam-heading.png",
+      "sha256": "f2a4d3f3e9947789d44f697188f2b21f3ad4c6680e930baae5526384f8a8564a",
+      "pdf_pages": [
+        192
+      ]
+    }
+  ]
+}
