@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B451-植物_1-098-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:098",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "261d3b95df90fe2df0bdf1836ef4f6ded833c801347bcc7c72ef088069ab0b6d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:21:18.731213+00:00",
+  "method": "对照 PDF 239–241／印刷224–226 全文逐行核对标题、署名、正文、原注音、印刷页界和真正归属本篇的原图。旧病例仅作为原书档案，现代说明另作补注。",
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003–p005 普通正文与原注音",
+      "before": "旧 OCR 有漏字、逗号、错识「坚筋臂」「惊瘋」及拼音残括号。",
+      "after": "恢复原书「有趣的别名」「坚筋骨」「治惊痫」「甘草的应用也有很悠久的历史」「它的甜味」「研究者的兴趣」等正文；原书的萜〔tiē〕记入核对证据，阅读器统一拼音。",
+      "why": "PDF 240／241 逐行核对字形与标点；拼音不在正文重复。"
+    },
+    {
+      "target": "p006 病例语句分界",
+      "before": "旧 OCR 在相邻分句漏逗号、把逗号错移至下处。",
+      "after": "据原书只复原分句标点；病例数字、罕见病和原疗效断言保持原样。",
+      "why": "印刷226确见逗号。不是现代用药建议。"
+    },
+    {
+      "target": "原书插图归属",
+      "before": "旧图库同时列前一篇薄荷食品图和本篇甘草图。",
+      "after": "将已恢复的 PDF 240 甘草植物图放入本篇 p003 后。图无独立图注。",
+      "why": "PDF239 原图位于上一篇十二行结束和署名之前；PDF240 本篇插图在 p003 右侧。已恢复图 SHA 与 B060 一致。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "印刷224；上一篇结束署名后另起「甘草为什么这样甜？」；p001 全部和 p002 起，页上食品图属于前一篇薄荷。使用现存 224 页脚记录。"
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "印刷225；p002 收尾、p003、本篇原图、p004、p005 起。萜字原印注音 tiē，裁图单独保留；B060 完整植物图复用、不造重复。"
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "印刷226；p005 后半、p006、p007 以及朱承伟署名，以下《洋金花为什么能麻醉？》为下一原篇。用药旧说法另作现代提示，不在证据备注中复述。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b451-licorice-heading.png",
+      "sha256": "14137533c76317473fc6ed70371ad545b76288943ae8f70b6002c06f308c0050",
+      "pdf_pages": [
+        239
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b451-licorice-gloss-tie.png",
+      "sha256": "1c1b530bc799ed626f2e707d1bde269369e16363bcce78136d2599678f9159a2",
+      "pdf_pages": [
+        240
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b451-licorice-byline.png",
+      "sha256": "abdc50b15fee91e51a0178456c9606dd05438d1717c976d8d36018cce2657894",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b451-licorice-next-heading.png",
+      "sha256": "4a7d1513409d18e8a51956232445b722595945a7f1ad09b32d648cadccd87274",
+      "pdf_pages": [
+        241
+      ]
+    }
+  ]
+}

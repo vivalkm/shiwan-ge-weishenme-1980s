@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B453-医学_2-067-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:067",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "69be4e21b745c803239f501d173847d6dce531b257c8a90294ce3259944b0bdf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:21:58.771298+00:00",
+  "method": "Compared original PDF123–126 / printed109–112 line by line at full resolution, including all four original paragraphs, labeled morphology pictures and typography, distinct original title/credit and the heading of the following article. Basic historical biology is retained as printed, without expanding any old claims.",
+  "pdf_pages": [
+    123,
+    124,
+    125,
+    126
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p002/p004",
+      "before": "Several missing native particles and commas in OCR.",
+      "after": "Recover original particles and commas without updating the historical scientific claims in the body.",
+      "why": "Original wording and syntax directly visible in PDF123–126."
+    },
+    {
+      "target": "fig-bacteria-original and fig-viruses-original",
+      "before": "Original figures in legacy trailing gallery, sampled captions outside the running reader.",
+      "after": "Restore two complete original line-art groups with their printed labels alongside the original discussion.",
+      "why": "First group printed109, second group printed110. Lower image group on printed112 belongs to the next article and is not incorporated."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "Printed109: separate title follows previous piece; p001 starts, first native paired morphology group visible."
+    },
+    {
+      "pdf_page": 124,
+      "view": "full_page",
+      "note": "Printed110: continued p001, opening of p002 and second native paired morphology group."
+    },
+    {
+      "pdf_page": 125,
+      "view": "full_page",
+      "note": "Printed111: continues p002; complete p003. Preserve original unit statement and syntax as printed."
+    },
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Printed112: p004 and native 吕笑芳 credit; independent next heading and the subsequent article images excluded."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b453-bacteria-virus-heading.png",
+      "sha256": "3a2d0172c6f64f1a400c3e020df455b67e2dc76d3b6bb15440cb2d3b17bee9be",
+      "pdf_pages": [
+        123
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-bacteria-labels.png",
+      "sha256": "aed85e6cf937dac44f5a1378f45b1de0f0c02ef04a092ad16043f6d1d0035784",
+      "pdf_pages": [
+        123
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-virus-labels.png",
+      "sha256": "37f3bbe98bf241a464e004b3893824fc30064304826381a96452bd1d90d0705a",
+      "pdf_pages": [
+        124
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-virus-size-punctuation.png",
+      "sha256": "e00999a2fe56fd4d52280e8ba5c54baa4c9018ce031551b3e1cda147dc246216",
+      "pdf_pages": [
+        125
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b264-bacteria-virus-byline.png",
+      "sha256": "bc118e4108468a744b451e907d74289922da750008580ab4d9b02b430169577c",
+      "pdf_pages": [
+        126
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b453-bacteria-virus-next-heading.png",
+      "sha256": "2ce14b3f097120165c63e62562deb4fa6b0293d5f006ba61f930c6df6e180a2d",
+      "pdf_pages": [
+        126
+      ]
+    }
+  ]
+}

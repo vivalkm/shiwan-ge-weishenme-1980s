@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B455-植物_1-095-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:095",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "08319d093206c63ca600b10bc66f29fe10ec28ddf7f15c01faea922092732f5f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:23:38.021815+00:00",
+  "method": "对照原书 PDF 233–234／印刷 218–219 逐行核对篇名、五段、刘学儒和王铁生署名、篇界及两幅无独立图注原插图。不改写历史临床说法；作为历史文字另列现代提示。",
+  "pdf_pages": [
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001、p002、p003、p005正文及逐段原页",
+      "before": "漏助词和标点；维生素下标和两个元素字误识；段页没标。",
+      "after": "恢复原书标点及字词、维生素 B₁ 与 B₂ 下标及原书元素字，并登记逐段页码。",
+      "why": "对照两整页及行内化学符号，烫印字形符合原书；无原书拼音。"
+    },
+    {
+      "target": "fig-ginseng-root、fig-ginseng-products",
+      "before": "根图仅列旧图库，人参制品包装图缺失。",
+      "after": "两幅无独立图注原图依次放回 p002 与 p003 相邻位置；根图复用 C8-B062。",
+      "why": "原书印刷218根图位于p002旁，印刷219包装图位于p003旁。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "印刷218：原书独立题目，p001及p002开始；左侧完整人参根图无图注。"
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "印刷219：p002末句，p003–p005；右侧原书包装图无图注；末为刘学儒、王铁生署名，无他篇正文。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b455-ginseng-heading.png",
+      "sha256": "6b0f90d9beeff7f6e356fb7962fda74c6d2ee0d91a7e18f539f465e8e53587f6",
+      "pdf_pages": [
+        233
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b455-ginseng-byline.png",
+      "sha256": "4129b2b75a5272bc60568b89d4fa6adb84cb36401de4b3328377b3bf8a167690",
+      "pdf_pages": [
+        234
+      ]
+    }
+  ]
+}

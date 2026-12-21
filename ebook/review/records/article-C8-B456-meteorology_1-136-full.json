@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B456-气象_1-136-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:136",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "068a99877694a65f2dcd22c29d0f3f82bac689b5c583c0d7ef9a064bfcc01598",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:23:25.529460+00:00",
+  "method": "Compared entire independent article on native pages 277–279 (printed 262–264), including each paragraph, original figure-panel labels, author and boundary to next title.",
+  "pdf_pages": [
+    277,
+    278,
+    279
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "王鹏飞",
+      "why": "Printed after the closing paragraph on PDF 279 / folio 264."
+    },
+    {
+      "target": "p002",
+      "before": "在山区机场",
+      "after": "在山区的机场",
+      "why": "Exact reading on PDF page 277."
+    },
+    {
+      "target": "p002",
+      "before": "消雾办法清扫",
+      "after": "消雾办法，清扫",
+      "why": "Exact reading on PDF page 277."
+    },
+    {
+      "target": "p002",
+      "before": "使188架飞机",
+      "after": "使185架飞机",
+      "why": "Exact reading on PDF page 277."
+    },
+    {
+      "target": "p003",
+      "before": "来自目标物光线",
+      "after": "来自目标物的光线",
+      "why": "Exact reading on PDF page 277."
+    },
+    {
+      "target": "p005",
+      "before": "从原来饱和状态",
+      "after": "从原来的饱和状态",
+      "why": "Exact reading on PDF page 278."
+    },
+    {
+      "target": "p005",
+      "before": "加速雾滴蒸发作用",
+      "after": "加速雾滴蒸发的作用",
+      "why": "Exact reading on PDF page 278."
+    },
+    {
+      "target": "p005",
+      "before": "对于300米厚雾",
+      "after": "对于300米厚的雾",
+      "why": "Exact reading on PDF page 278."
+    },
+    {
+      "target": "p007",
+      "before": "人工消雾这些办法",
+      "after": "人工消雾的这些办法",
+      "why": "Exact reading on PDF page 279."
+    },
+    {
+      "target": "fig-fog-airfield",
+      "before": "Legacy gallery omitted part or all of native art.",
+      "after": "assets/restored/气象_1/136-fog-airfield.png",
+      "why": "Exact native grayscale crop at 125 dpi (x,y,w,h) [146, 660, 341, 937]; no separate printed caption; retain printed in-image labels."
+    },
+    {
+      "target": "fig-fog-ice-crystals",
+      "before": "Legacy gallery omitted part or all of native art.",
+      "after": "assets/restored/气象_1/136-fog-ice-crystals.png",
+      "why": "Exact native grayscale crop at 125 dpi (x,y,w,h) [800, 968, 255, 614]; no separate printed caption; retain printed in-image labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 277,
+      "view": "full_page",
+      "note": "Printed 262: exact title, opening p001–p002 followed by beginning of p003; all three stages visible in the captionless airport-fog drawing group."
+    },
+    {
+      "pdf_page": 278,
+      "view": "full_page",
+      "note": "Printed 263: p003 ends, p004 and p005, start of p006; all three stages of the ice-crystal drawing group are present with original internal labels."
+    },
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "Printed 264: conclusion of p006 and p007, signed 王鹏飞 before the next separate heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b009-fog-title.png",
+      "sha256": "ef6ce3d2392189700b612f029e9c6af6f99301d5984a604c664e86c559b39ba8",
+      "pdf_pages": [
+        277
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b456-fog-byline.png",
+      "sha256": "9024e6c175fa7f42e8c3284b8ed9902aa50c06dc068fc356560c2f2275077c7a",
+      "pdf_pages": [
+        279
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b456-fog-next-heading.png",
+      "sha256": "33ea24ca9924bfb5b057b75fefe9f2177d94bad0291b1f5f8e64b57865d8dde1",
+      "pdf_pages": [
+        279
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b456-fog-count-check.png",
+      "sha256": "b01b76bda2b4787bf289f431e7c460e2a495187d438a772c3f46b9d4271b8aaa",
+      "pdf_pages": [
+        277
+      ]
+    }
+  ]
+}

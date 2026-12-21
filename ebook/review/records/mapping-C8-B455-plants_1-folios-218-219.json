@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B455-植物_1-folios-218-219",
+  "kind": "page_mapping",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:23:38.021815+00:00",
+  "method": "比对原扫描下端两个完整印刷页码，灰度 2.45×；PDF233 Rect(96,898,146,937)，PDF234 Rect(548,910,603,948)。",
+  "observations": [
+    {
+      "pdf_page": 233,
+      "printed_page": 218,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "印刷218清楚，篇题和开始段在本页。"
+    },
+    {
+      "pdf_page": 234,
+      "printed_page": 219,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "印刷219清楚，原书结尾与作者署名在本页。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b455-ginseng-folio-218.png",
+      "sha256": "7f46852e904ed6a723799223e650eb61f2a7c1a72f40624a39d0b948685ec2fc",
+      "pdf_pages": [
+        233
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b455-ginseng-folio-219.png",
+      "sha256": "a089c34f77b9de68b47ff256f20f89f252485a1fea9a85686bde85ecc95c491d",
+      "pdf_pages": [
+        234
+      ]
+    }
+  ]
+}

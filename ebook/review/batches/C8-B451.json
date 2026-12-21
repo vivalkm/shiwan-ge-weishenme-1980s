@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "C8-B451",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:098"
+  ],
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:098": "62dd29283d86da199392b55872f0b72a44282bd59d3f558ca728b813e065b506"
+  },
+  "created_at": "2026-12-21T06:21:18.731213+00:00",
+  "completed": [
+    "植物_1:098"
+  ],
+  "remaining": [],
+  "findings": [
+    "F023"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "review/evidence/pilot/c8-b451-licorice-heading.png",
+    "review/evidence/pilot/c8-b451-licorice-gloss-tie.png",
+    "review/evidence/pilot/c8-b451-licorice-byline.png",
+    "review/evidence/pilot/c8-b451-licorice-next-heading.png",
+    "review/evidence/pilot/c8-b451-licorice-folio-225.png",
+    "review/evidence/pilot/c8-b451-licorice-folio-226.png",
+    "source/articles/植物_1/098.json",
+    "review/records/article-C8-B451-植物_1-098-full.json",
+    "review/records/mapping-C8-B451-植物_1-folios-225-226.json",
+    "review/findings/F023.json",
+    "review/batches/C8-B451.json"
+  ],
+  "reviewed_pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "record_ids": [
+    "article-C8-B451-植物_1-098-full",
+    "mapping-C8-B451-植物_1-folios-225-226",
+    "mapping-C8-B378-植物_1-folio-224"
+  ],
+  "sealed_articles": {
+    "植物_1:098": "article-C8-B451-植物_1-098-full"
+  },
+  "observations": [
+    "印刷224–226 本篇题、七段和跨页接合及朱承伟署名；仅一幅甘草图。",
+    "原药理断言和历史病例不作治疗指导；由主代理绑定现代警示并限制上下文外摘片。"
+  ],
+  "next_action": "移除旧图库键98，更新映射和覆盖以及补注；验证全文、原图、统一拼音和安全提示。"
+}
