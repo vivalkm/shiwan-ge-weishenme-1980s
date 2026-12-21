@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,865 |
 | Searchable reader entries | 1,865 |
 | Figures in the reader | 2,950 |
-| Dated modern notes bound to verified originals | 228 |
+| Dated modern notes bound to verified originals | 234 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 62 |
@@ -78,10 +78,13 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-012 | `动物_1:075`–`动物_1:082` | Five new notes. `动物_1:078`, `动物_1:080`, and `动物_1:081` reviewed with no note needed for larval reserves, adult feeding, and bag construction. Added adjacent safety context and protected the dated advice in `动物_1:077` `p008` and `动物_1:082` `p002`–`p003` from search previews. |
 | MN-013 | Starts at `动物_1:083` | Check whether the account of fly and mosquito overwintering distinguishes species, climate, and the stage that survives winter. |
 
+**Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
+
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 228 dated notes. The first twelve
+The reader now has 1,865 articles and 234 dated notes. The first twelve
 batches have 59 retained additions after the re-review, with six further
-articles reviewed with no note needed. Three of the 169 earlier notes have
+articles reviewed with no note needed. The parallel review added six notes
+outside Animals I. Three of the 169 earlier notes have
 been reviewed in this pass, leaving 166 to revisit.
 
 Re-review of Animals I 001–058: checked all 57 dated notes against the
