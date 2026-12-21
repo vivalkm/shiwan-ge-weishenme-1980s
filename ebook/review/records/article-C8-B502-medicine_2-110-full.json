@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B502-医学_2-110-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:110",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "9ec704a7204b0e0e2f4801b225bc9adfa9110d5c41f1d7ff77825c4debfe61d6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:26:32.477Z",
+  "method": "对照 PDF195–197（印刷181–183）逐段核实独立篇界、篇名、十段、署名及原书无图注插图；无公式、表格、原书注音。首段是医生处置的旧例，后文分门列举手法与旧疗效解释；没有可照做的连续步骤、力度或角度参数。插图为单幅就诊场景，不是操作图解。",
+  "pdf_pages": [
+    195,
+    196,
+    197
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003,p004,p007",
+      "before": "OCR漏顿号、逗号、分号和「的」",
+      "after": "恢复原书并列标点与虚词",
+      "why": "精查PDF195–196原行。"
+    },
+    {
+      "target": "figure",
+      "before": "图库仅保留旧篇末图项",
+      "after": "原页无图注完整就诊场景，置于 p002 之后",
+      "why": "图在印刷181右下，邻接 p002 后与 p003 绕排开头。与正文不同层，勿重复展示旧篇末图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "印刷181：本篇题名和前两段、p003开头；右下原图裁 [398,695,642,918]，SHA-256 c5d1fa0978d2b9e2ae2723803f2262382f3d1962e95ac85421035cf5215872a0。"
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "印刷182：p003在页首接续，p004–008完整且 p009 起始；完整页码直接可辨。"
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "印刷183：p009接续、p010完段，钟毅署名裁 [531,342,635,382]；下方另起《小儿腹泻怎样用推拿疗法治疗？》，不属于本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b464-med-110-title.png",
+      "sha256": "cae7ab215e6253dcb117d914198572a59a5c63e1fdf709cec54ef923e284acfd",
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b364-medicine-ii-folio-pdf-195.png",
+      "sha256": "160da8747f4477feb7cdd36c34cab6c3efdaf6d581adcbcf5b4ca45f633b8de5",
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b444-medicine-ii-folio-183.png",
+      "sha256": "8ce9148cb5174e92a29c70f944efd5c2115f7abfc476d63ee2da64587e749868",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b502-medicine-2-110-byline.png",
+      "sha256": "e9c5154f7673630e035ed71a4165c399a7be567ac0608b272f86922367db6a4a",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b502-medicine-2-p0196-folio.png",
+      "sha256": "a94f5bbc8209ed3230c2899b96428eed9fb8f7122996a91960f9bb5f7160c70b",
+      "pdf_pages": [
+        196
+      ]
+    }
+  ]
+}

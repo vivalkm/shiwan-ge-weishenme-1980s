@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B502",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:110"
+  ],
+  "pdf_pages": [
+    195,
+    196,
+    197
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:110": "197c620ce3b66de43cbf4d15f0b7716588fb2156cfc5d6231f8bdfdb14b65907"
+  },
+  "created_at": "2026-12-21T19:26:32.477Z",
+  "completed": [
+    "医学_2:110"
+  ],
+  "sealed_articles": {
+    "医学_2:110": "article-C8-B502-医学_2-110-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F167"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/110.json",
+    "source/context/illus.json",
+    "assets/restored/医学_2/110-clinical-illustration.png",
+    "review/findings/F167.json",
+    "review/coverage/医学_2.json",
+    "review/records/article-C8-B502-医学_2-110-full.json",
+    "review/records/mapping-C8-B502-医学_2-folio-182.json",
+    "review/batches/C8-B502.json",
+    "review/evidence/pilot/c8-b502-medicine-2-110-byline.png",
+    "review/evidence/mapping/c8-b502-medicine-2-p0196-folio.png",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    195,
+    196,
+    197
+  ],
+  "record_ids": [
+    "article-C8-B502-医学_2-110-full",
+    "mapping-C8-B502-医学_2-folio-182"
+  ],
+  "observations": [
+    "原页确认钟毅署名、十段及唯一原图；正文保留历史疗效措辞，另标非原书现代安全说明。PDF196 补实见印刷182。"
+  ],
+  "next_action": "将新页码映射合成到现有覆盖表；验收正式阅读器全文、提示、原图和索引。"
+}
