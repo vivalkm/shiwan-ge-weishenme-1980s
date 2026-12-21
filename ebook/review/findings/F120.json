@@ -1,6 +1,6 @@
 {
   "id": "F120",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,16 @@
     "医学_1:122"
   ],
   "summary": "Historical biological experimentation and unsafe health claims on editorial hold; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B254-医学_1-122-full",
+    "mapping-C8-B254-医学_1-folio-195"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:27:29.116164+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete native article with corrected boundary and restored illustration. Modern nutrition context and an adjacent sourced warning distinguish a historical dietary claim from medical prevention and treatment.",
+  "resolved_at": "2026-12-21T00:43:07.291160+00:00",
+  "resolved_article_ids": [
+    "医学_1:122"
+  ]
 }

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_2:015",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f2ddb8bb5866490428bc65381bb306c7a8b5087aff82f3646fe13f920f3d57fa",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:37:43.629Z",
+  "method": "Direct scoped comparison of safe introductory and general anatomy wording from native PDF37 / printed 23. Bounded article-end check finds own byline ends on PDF38 / printed24, and a new independent article starts PDF39 / printed25; archival range and historical medical advice remain untouched.",
+  "pdf_pages": [
+    37
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "看东西时眼球",
+      "after": "看东西时，眼球",
+      "why": "Native opening comma on printed 23."
+    },
+    {
+      "target": "p002",
+      "before": "外界物体第一道关口 / 受到损伤从而",
+      "after": "外界物体的第一道关口 / 受到损伤，从而",
+      "why": "Both native marks visible in the safe PDF37 crop."
+    }
+  ],
+  "unresolved": [
+    "F129 remains open, covering historical unsafe eye self-removal and its accompanying drawings. Neither the original p004 nor gallery are changed; no release admission. The native end is documented but archival page extent and shared mapping remain unchanged."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b249-eye-safe-opening.png",
+      "sha256": "5e1d6d560b360fb48285017dfe5a8d04e8d815cb86e4849aed34cf0d2efa4324",
+      "pdf_pages": [
+        37
+      ]
+    }
+  ],
+  "id": "article-C8-B249-医学_2-015-partial"
+}

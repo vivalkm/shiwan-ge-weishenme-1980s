@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,749 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,751 |
-| Figures in the reader | 2,783 |
+| Scan-verified original articles | 1,750 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,752 |
+| Figures in the reader | 2,784 |
 | Sourced modern notes (not including contextual safety notes) | 170 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 163 |
+| Review-index entries without an available reader article | 162 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -138,10 +138,10 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B130/B131/B136 — 化学 II 012／017／024 全文核实，恢复五幅原图的正文位置；工业乙烯、聚四氟乙烯和煤油实验的说明独立附后。
 - C8-B138/B140/B141 — 化学 II 034／037／038 全文校对，核实褪色篇篇名、恢复三幅图在正文中的位置；原书强碱脱脂和含汞绝缘涂料另加现代安全补注。
 - [C8-B142](../ebook/review/batches/C8-B142.json) — 化学 II 039 全文及两幅原图核实，船底防污漆的环境影响和现行公约另作补注。026 只修正无关危险工艺的独立段落并恢复吊车原图。
-- 最近全文收录：医学 I 099、110、113 和医学 II 021、026。婴儿睡眠、疑似中毒以及眼耳防护均有醒目的现代说明，不把历史文字当成操作建议。
 - 最近全文收录：医学 I 057，医学 II 003、004、010。旧式用药、防病及近视说法保留为原书历史，现行医学说明置于相应段落之前。
 - 最近全文收录：医学 I 051、063、091，医学 II 025。冻伤、婴儿防晒、水上安全及耳朵流脓提示与原书文字分开。医学 II 017 的描述与页码已校订，旧式自行用药段仍不收录。
-- Next: 医学 I 082，医学 II 015、016 等按原页核对；暂缓的篇目不重复作为续接点。
+- 最近全文收录：医学 I 122。另有六篇按原页修正文字、署名或页码，未计作全文收录。
+- Next: 医学 I 125、131，医学 II 107 等；已有局部证据的暂缓篇目不重复作为续接点。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 
@@ -195,6 +195,8 @@ The pre-migration replacement patches and generated static exports were retired 
 The active checkout uses ASCII filenames under `ebook/` and for all 14 PDF files. Stable article IDs and the logical pointers in existing evidence remain unchanged. The physical path mapping keeps their proof hashes valid.
 
 Modern and contextual notes now share `ebook/knowledge/modern-notes.json`. Editorial excerpts keep their own text and use the same annotation structure. Inline safety warnings are optional. When a warning applies to several blocks in one verified article, the first block shows the full warning and later blocks link back to it. The OCR verification queue above continues from the same checkpoint.
+
+The pinyin renderer keeps closing punctuation with the preceding text, including in warnings and in passages with recognized printed glosses. On phones, safety notices use a compact type scale that follows the reader's text size.
 
 Open `ebook/.work/verified-reader-current/index.html`. The exceptions
 overview is `review-index.html` in the same folder. After committing a change,

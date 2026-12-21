@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B254-医学_1-122-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:122",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "2234b9dbaa8a71536f425a09b6711fa29e2de2362d9186d065bd11f38e2c094a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:41:54.329Z",
+  "method": "按 PDF 原书两页核对篇名、署名、段落、原图、数字和相邻篇界；保持原字不改，现代健康说明单独处理。",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002/p004",
+      "before": "矿物质段与下一独立段合并",
+      "after": "按原书分为两段，字词与旧全文相同",
+      "why": "PDF209 有明确段首缩进。"
+    },
+    {
+      "target": "source.printed_last 与各段原页绑定",
+      "before": "末页印刷第196页，段落未绑定",
+      "after": "末页实际为第195页，绑定 PDF208–209",
+      "why": "PDF209篇末为蔡华泉署名；PDF210起新篇题头。"
+    },
+    {
+      "target": "fig-vegetable-variety",
+      "before": "缺蔬菜原书图",
+      "after": "恢复原书上端蔬菜图",
+      "why": "印刷第195页原图，无附加题注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "印刷第194页。前篇署名后出现本篇标题，首段跨页。"
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "印刷第195页，核对原生段落和（蔡华泉）署名。原图区 [184,119,587,262] SHA-256 5fd28ffd67800e0be93f71bf1f314713fc0cc49fd8247141104fb29570521cfd。"
+    }
+  ],
+  "images": []
+}

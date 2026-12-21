@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B252",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:062"
+  ],
+  "pdf_pages": [
+    113,
+    114,
+    115,
+    116
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:062": "925cb85c3fc3c3a65d62ddaa4800e1bf2a851005ca0d85e5f8998bc60915c72a"
+  },
+  "created_at": "2026-12-21T00:41:31.091Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:062"
+  ],
+  "findings": [
+    "F148"
+  ],
+  "unresolved": [
+    "F148 remains open for historical hazardous scalp treatment procedures. Neither original treatment paragraphs nor images, source extent, verification or admission changed."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/062.json",
+    "review/records/article-C8-B252-medicine_2-062-partial.json",
+    "review/batches/C8-B252.json",
+    "review/evidence/pilot/c8-b252-alopecia-wording.png",
+    "review/evidence/pilot/c8-b252-alopecia-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    114,
+    116
+  ],
+  "record_ids": [
+    "article-C8-B252-医学_2-062-partial"
+  ],
+  "observations": [
+    "Scoped comparison of safe historical non-treatment paragraphs and closing byline against native PDF scans. The heading and both native article boundaries span PDF 113–116 / printed 99–102. Existing gallery p100_0.jpg clips the independently verified original non-procedural figure (feet and mirror top); gallery and drawing unchanged while held.",
+    "Printed 100, PDF coordinates [60,335,612,865]: p004 historical non-treatment terminology quote and p006 explanatory particles. No medical procedure included.",
+    "Printed 102, PDF coordinates [497,203,604,238]: isolated native byline 李树莱 only."
+  ],
+  "next_action": "Retain existing gate and untouched treatment sections. If later approved for a reader-facing treatment, separate current evidence about autoimmune alopecia areata from original assumptions and address the clipped benign figure without duplicating art."
+}

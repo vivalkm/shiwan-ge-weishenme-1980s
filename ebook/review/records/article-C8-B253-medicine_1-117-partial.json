@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B253-医学_1-117-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_1:117",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "bd5dde33b3f01a5e55e5a1c5683a3911e30c6639a2f2a9d82162caf7b787a02e",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:40:32.255Z",
+  "method": "Checked exact native title, initial food question and descriptive aroma paragraph, plus retained 叶永烈 credit on PDF 202–203 / printed 188–189. Native direct pathogen-handling and obsolete self-treatment passages remain unchanged, as do the original artwork, article extent and release eligibility.",
+  "pdf_pages": [
+    202,
+    203
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001, p002 and p005",
+      "before": "No native PDF page attribution.",
+      "after": "Mapped exact introductory p001–p002 to PDF 202 and descriptive p005 to PDF 203; no original words were changed.",
+      "why": "These independent paragraph positions are directly visible in the original."
+    }
+  ],
+  "unresolved": [
+    "F119 remains open. Actual native pathogen handling and obsolete unsafe treatment claims are preserved in archived text but remain withheld unchanged, with no reader supplement or excerpt."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Printed 188: native separate heading and p001/p002 above held historical experiment."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Printed 189: independently checked descriptive p005 and exact closing 叶永烈 credit above separate heading 《为什么豆腐最好不要与菠菜同煮？》."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B254",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:122"
+  ],
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:122": "89b622f5d8939aa35afe784e756418bff84333806da94e7b506616cfe8c4d1ab"
+  },
+  "created_at": "2026-12-21T00:41:54.329Z",
+  "completed": [
+    "医学_1:122"
+  ],
+  "remaining": [],
+  "findings": [
+    "F120"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/122.json",
+    "assets/restored/medicine_1/122-vegetable-variety.png",
+    "review/findings/F120.json",
+    "review/records/article-C8-B254-medicine_1-122-full.json",
+    "review/records/mapping-C8-B254-medicine_1-folio-195.json",
+    "review/evidence/pilot/C8-B254-medicine_1-folio-195.png",
+    "review/batches/C8-B254.json"
+  ],
+  "reviewed_pdf_pages": [
+    208,
+    209
+  ],
+  "record_ids": [
+    "article-C8-B254-医学_1-122-full",
+    "mapping-C8-B254-医学_1-folio-195"
+  ],
+  "sealed_articles": {
+    "医学_1:122": "article-C8-B254-医学_1-122-full"
+  },
+  "observations": [
+    "印刷第194–195页，恢复原书分段及原图，保留原文字。",
+    "营养价值与治疗感染不是一回事；在原书旧说所在段前加入有来源的说明才构建或发布。"
+  ],
+  "next_action": "同步共享页码资料并添加明确现代说明后再发布。"
+}

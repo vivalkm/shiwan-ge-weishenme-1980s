@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B249",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:015"
+  ],
+  "pdf_pages": [
+    37,
+    38,
+    39
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:015": "436a1a6b23bb02e730ab6a924a087a50e2be3d772ac5cc6889173aad0e4f6332"
+  },
+  "created_at": "2026-12-21T00:37:43.629Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:015"
+  ],
+  "findings": [
+    "F129"
+  ],
+  "unresolved": [
+    "F129 remains open, covering historical unsafe eye self-removal and its accompanying drawings. Neither the original p004 nor gallery are changed; no release admission. The native end is documented but archival page extent and shared mapping remain unchanged."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/015.json",
+    "review/records/article-C8-B249-medicine_2-015-partial.json",
+    "review/batches/C8-B249.json",
+    "review/evidence/pilot/c8-b249-eye-safe-opening.png"
+  ],
+  "reviewed_pdf_pages": [
+    37
+  ],
+  "record_ids": [
+    "article-C8-B249-医学_2-015-partial"
+  ],
+  "observations": [
+    "Direct scoped comparison of safe introductory and general anatomy wording from native PDF37 / printed 23. Bounded article-end check finds own byline ends on PDF38 / printed24, and a new independent article starts PDF39 / printed25; archival range and historical medical advice remain untouched.",
+    "Printed 23, PDF coordinates [100,468,632,763] point space: native safe opening/anatomy only, with punctuation and possessive particle visible."
+  ],
+  "next_action": "Preserve the hold and untouched historical treatment content. Do not present unsafe self-removal or reproduce associated drawings."
+}

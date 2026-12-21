@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B250",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:016"
+  ],
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:016": "5279992acca2d296b352bbfff2b36a3d8a10b10e9b4497d1b19a8e5db07c4023"
+  },
+  "created_at": "2026-12-21T00:40:05.500Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:016"
+  ],
+  "findings": [
+    "F130"
+  ],
+  "unresolved": [
+    "F130 remains open. The original historical response passages in p001, p005 and p006 remain byte-identical; no full seal or reader admission is claimed.",
+    "The native PDF40 response illustration belongs to this source article, not to the following 医学_2:017 heading. No art was added or moved by this bounded batch."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/016.json",
+    "review/records/article-C8-B250-medicine_2-016-partial.json",
+    "review/batches/C8-B250.json",
+    "review/records/mapping-C8-B250.json",
+    "review/evidence/pilot/c8-b250-medicine-2-p0039-folio.png",
+    "review/evidence/pilot/c8-b250-eye-injury-heading.png",
+    "review/evidence/pilot/c8-b250-eye-injury-byline.png",
+    "review/evidence/pilot/c8-b250-eye-injury-prose-a.png",
+    "review/evidence/pilot/c8-b250-eye-injury-prose-b.png",
+    "review/evidence/pilot/c8-b250-eye-injury-prose-c.png"
+  ],
+  "reviewed_pdf_pages": [
+    39,
+    40
+  ],
+  "record_ids": [
+    "article-C8-B250-医学_2-016-partial",
+    "mapping-C8-B250",
+    "mapping-C8-B246"
+  ],
+  "observations": [
+    "Exact boundaries at PDF39/printed25 and PDF40/printed26 established. The only content changes are ordinary p002/p004 punctuation and particle; no changes to historical recommendations."
+  ],
+  "next_action": "Retain the article on editorial hold. Keep any current eye-emergency information in separately sourced context, not in the historical text."
+}

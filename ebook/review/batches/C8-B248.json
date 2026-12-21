@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B248",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:082"
+  ],
+  "pdf_pages": [
+    148,
+    149
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:082": "f5762e1932f7d846bfa70a3f0374ba3afc9832334ec7fd6b46752b0fe125b770"
+  },
+  "created_at": "2026-12-21T00:38:23.076Z",
+  "completed": [],
+  "remaining": [
+    "医学_1:082"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F110 remains open. Original paragraph containing an obsolete eye-medication regimen is unchanged and not reproduced. Existing exclusion, artwork and archival source extent are preserved."
+  ],
+  "changed_files": [
+    "source/articles/medicine_1/082.json",
+    "review/records/article-C8-B248-medicine_1-082-partial.json",
+    "review/batches/C8-B248.json",
+    "review/records/mapping-C8-B248-medicine_1-folio-135.json",
+    "review/evidence/pilot/C8-B248-medicine_1-folio-135.png"
+  ],
+  "reviewed_pdf_pages": [
+    148,
+    149
+  ],
+  "record_ids": [
+    "article-C8-B248-医学_1-082-partial",
+    "mapping-C8-B248-医学_1-folio-135"
+  ],
+  "observations": [
+    "Checked original heading, printed author 杨敬文, and narrow independent public-health introductory paragraphs against native PDF 148–149 / printed 134–135. Original ends there; printed 136 is verified independent article 医学_1:083. Existing archival association, historical regimen, its drawing and release gate are unchanged."
+  ],
+  "next_action": "Keep F110 and the original gate intact, store native folio proof and advance the independent queue."
+}
