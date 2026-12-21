@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B461",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:135"
+  ],
+  "pdf_pages": [
+    275,
+    276
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:135": "7c54955b1f4b8829b3a667f558b3cd6cece0851e5446a3f3e4246da27c0f3f9c"
+  },
+  "created_at": "2026-12-21T06:36:04.217612+00:00",
+  "completed": [
+    "气象_1:135"
+  ],
+  "sealed_articles": {
+    "气象_1:135": "article-C8-B461-气象_1-135-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/气象_1/135.json",
+    "source/context/illus.json",
+    "review/findings/F063.json",
+    "review/records/article-C8-B461-气象_1-135-full.json",
+    "review/records/mapping-C8-B461-气象_1-folio-261.json",
+    "review/batches/C8-B461.json",
+    "review/evidence/pilot/c8-b461-typhoon-heading.png",
+    "assets/restored/气象_1/135-original-typhoon-eye.png",
+    "assets/restored/气象_1/135-original-eyewall-diagram.png"
+  ],
+  "reviewed_pdf_pages": [
+    275,
+    276
+  ],
+  "record_ids": [
+    "article-C8-B461-气象_1-135-full",
+    "mapping-C8-B461-气象_1-folio-261",
+    "mapping-C8-B457-气象_1-folios-259-260"
+  ],
+  "observations": [
+    "Complete original civilian historical text verified, with two native typhoon structure drawings, true 王鹏飞 credit and one reused leaf evidence file."
+  ],
+  "next_action": "Integrate folio 261 and remove two gallery duplicates. Validate frozen reader and print."
+}

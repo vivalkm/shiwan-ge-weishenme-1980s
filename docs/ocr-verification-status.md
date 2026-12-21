@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,819 |
-| Searchable reader entries | 1,819 |
-| Figures in the reader | 2,880 |
-| Sourced modern notes (not including contextual safety notes) | 174 |
+| Scan-verified original articles | 1,820 |
+| Searchable reader entries | 1,820 |
+| Figures in the reader | 2,882 |
+| Sourced modern notes (not including contextual safety notes) | 175 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 107 |
+| Review-index entries without an available reader article | 106 |
 
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
@@ -212,6 +212,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B457](../ebook/review/batches/C8-B457.json) — 气象 I 134《为什么人工可以降雨？》，PDF 273–275／原书 258–260。恢复两组原图及双署名；民用增雨原理和历史研究按原文收录，无额外提示。
 - 最近全文收录：[C8-B458](../ebook/review/batches/C8-B458.json) — 植物 I 051《为什么植物的叶子也能吸收肥料？》，PDF 122–123／原书 107–108。恢复三组原图；专业示踪研究历史说明前加安全提示。
 - 最近全文收录：[C8-B459](../ebook/review/batches/C8-B459.json) — 植物 I 新编号 155《地黄与洋地黄有什么不同？》，PDF 243–245／原书 228–230。按原书篇界独立收录，恢复两组原图；补注现代分类与洋地黄误食风险。旧合并底稿及前篇状态不变。
+- 最近全文收录：[C8-B461](../ebook/review/batches/C8-B461.json) — 气象 I 135《人工能影响台风吗？》，PDF 275–276／原书 260–261。恢复两幅原图，现代补注区分当年试验与后来证据，不加通用警示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

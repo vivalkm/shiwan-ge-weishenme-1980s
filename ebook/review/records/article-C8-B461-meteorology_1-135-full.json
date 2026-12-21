@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B461-气象_1-135-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:135",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "98275c157ef90c6e3336a5fbcf35884603d40e698b6c1873cfac0e33dbaa0467",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:36:04.217612+00:00",
+  "method": "Visually checked the complete single native title on PDF275–276 / printed260–261. Compared five exact printed paragraphs, independent boundaries and original 王鹏飞 signature, both uncaptained diagram groups and their native labels. Descriptive historical research context is not an operating specification.",
+  "pdf_pages": [
+    275,
+    276
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p002",
+      "before": "Diagram label noise entered prose, native article paragraphs merged, and original glyph/particles omitted.",
+      "after": "Restored native first paragraph and cross-page second paragraph without diagram OCR.",
+      "why": "PDF275–276 show the native line indentation and first/last lines across leaves."
+    },
+    {
+      "target": "p003/p004",
+      "before": "Printed particles and comma missing.",
+      "after": "Restored the native particles and punctuation.",
+      "why": "Direct comparison to PDF276/printed261."
+    },
+    {
+      "target": "fig-typhoon-eye-original and fig-eyewall-original",
+      "before": "Clipped old gallery variants with OCR noise as a caption.",
+      "after": "Restored both full original unlabeled-as-caption figures with printed internal labels.",
+      "why": "Direct native crop, one per leaf; accessibility descriptions are not native captions."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Printed 260: separate native heading after prior byline and initial original structure drawing."
+    },
+    {
+      "pdf_page": 276,
+      "view": "full_page",
+      "note": "Printed 261: second original structure drawing, cross-page context and 王鹏飞 signed original ending."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b461-typhoon-heading.png",
+      "sha256": "fef979dacb135e332c75511329a47bec00bb4274c09cecb2e74923f53e8053f1",
+      "pdf_pages": [
+        275
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b372-typhoon-closing-credit-folio.png",
+      "sha256": "270939377d053c82272698dbf57960073d87dbe331c5e8bbec88fd159c59ab61",
+      "pdf_pages": [
+        276
+      ]
+    }
+  ]
+}
