@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B429-医学_1-138-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:138",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "41e6d892ca091a76e5953ed95bc885c681b84f9737d011163bf67af6c841ae17",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:25:33.489155+00:00",
+  "method": "Directly compared both exact native pages, title, closing signature and single illustrated graphic, separating this independent original from its predecessor. Editorial safety guidance is separate from the transcription.",
+  "pdf_pages": [
+    62,
+    63
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "煤炭燃烧需要",
+      "after": "煤炭的燃烧需要",
+      "why": "Restored printed 的 from the exact native page."
+    },
+    {
+      "target": "p006",
+      "before": "身体内燃料",
+      "after": "身体内的燃料",
+      "why": "Restored printed 的 from the exact native page."
+    },
+    {
+      "target": "p010",
+      "before": "生命活动也将",
+      "after": "生命的活动也将",
+      "why": "Restored printed 的 from the exact native page."
+    },
+    {
+      "target": "article_boundary",
+      "before": "The old :029 contains the earlier signed sleep article and this independent signed article in one OCR entry.",
+      "after": "Independent complete original 《为什么人要不停地呼吸？》, PDF 62–63; the earlier :137 and the old :029 archive remain unchanged.",
+      "why": "A separate native title and the closing printed signature establish independent boundaries."
+    },
+    {
+      "target": "fig-airway-exchange",
+      "before": "No native figure inline on the independent article.",
+      "after": "assets/restored/医学_1/138-airway-exchange.png",
+      "why": "Native scan crop at 150 dpi (x,y,w,h) (933,293,392,517), including both printed labels and no stand-alone caption; positioned alongside p006–p007, before p008, in reading order."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 62,
+      "view": "full_page",
+      "note": "Printed 48: separate native title above p001, followed by five full paragraphs and the beginning of p006. No printed pronunciation glosses or figures on this page."
+    },
+    {
+      "pdf_page": 63,
+      "view": "full_page",
+      "note": "Printed 49: completion of p006, final p007–p010, one original respiratory illustration without a stand-alone caption, and printed closing signature 湜介. The signed article ends here."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b429-respiration-heading.png",
+      "sha256": "dfacc99d95231c3930e82a6db6ddf32f48de2ce5334c559a84eea1de99dab3f1",
+      "pdf_pages": [
+        62
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b429-respiration-byline.png",
+      "sha256": "e2c9fd3905c7cf68fd133deba8ea491bfa2b80944b58ca15453f14529c579f65",
+      "pdf_pages": [
+        63
+      ]
+    }
+  ]
+}
