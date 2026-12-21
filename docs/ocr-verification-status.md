@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,862 |
 | Searchable reader entries | 1,862 |
 | Figures in the reader | 2,945 |
-| Sourced modern notes (not including contextual safety notes) | 184 |
+| Dated modern notes bound to verified originals | 174 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 65 |
@@ -51,6 +51,24 @@ question for manual review rather than counting a partial fix as admission.
 | Unresolved entries | Prioritize getting the verified scientific text into the reader. Recheck the specific passage rather than inheriting a legacy label. Outdated claims and ordinarily unsafe examples are not grounds to exclude an otherwise verified article: keep the original and explain in a clearly labeled safety or modern note. Where actionable harmful instructions cannot be reproduced, keep the original in the archive; do not create or admit an excerpt without a separate editorial decision. |
 | Modern notes and related reading | Add material, primary-source-backed updates and useful links between stable article IDs. Prefer direct follow-ups over a shared keyword. Distinguish printed references from editorial recommendations. Seven ambiguous editorial pointers stay inactive until their destinations are proven. Keep both separate from the original text. |
 | Reader | Maintain one reader from the editable sources on local `master`. Refresh the existing build after a content change. |
+
+## Article-by-article modern notes
+
+The target is one dated, cited note for every verified reader article. Review
+each article's main claim and the evidence it uses. Explain what current sources
+confirm, refine, or supersede. Account for important historical statistics or
+uncertainty where they affect the conclusion. Keep existing safety annotations
+and recheck prior dated notes against this standard as their articles come up.
+Use the stable article ID and current verified fingerprint.
+
+| Batch | Article IDs | Status |
+| --- | --- | --- |
+| MN-001 | `动物_1:001`–`动物_1:005` | Written and source-checked. |
+| MN-002 | Starts at `动物_1:006` | Read the original and check its evidence before drafting the next note. |
+
+The dated registry started this pass with 169 of 1,862 reader articles covered.
+This batch adds five, for 174 covered and 1,688 without a dated note. The 169
+earlier notes await review against this pass's article-specific standard.
 
 ## Scan follow-up checkpoint
 

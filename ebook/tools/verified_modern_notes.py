@@ -12,8 +12,9 @@ from verified_reader_scope import PREFIX, require, sha
 
 REGISTRY=PREFIX+'knowledge/modern-notes.json'
 VERSION=1
-LIMIT=512*1024
-MAX_NOTES=384
+# Capacity for an article-specific note throughout all 14 volumes.
+LIMIT=8*1024*1024
+MAX_NOTES=4096
 MAX_CONTEXT_NOTES=384  # Collection-scale bound; byte, identity and citation checks still apply.
 PROVENANCE={'origin':'assistant','labelZh':'助手编写的现代补注，不是原书内容。'}
 DNS=re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}')

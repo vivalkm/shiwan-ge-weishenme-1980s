@@ -53,13 +53,16 @@ test('modern note date validates calendar, source dates are optional/partial and
  }
 });
 
-test('modern registry accepts 384 unique article notes and rejects 385',()=>{
+test('modern registry accepts 4096 unique article notes and rejects 4097',()=>{
   const raw=make(), template=raw.notes[0];
-  raw.notes=Array.from({length:385},(_,i)=>({...template,
-    id:'sourced-note-'+(i+1), articleId:'天文_1:'+String(i+1).padStart(3,'0'),
+  const sections=['天文_1','天文_2','地学_1','地学_2','动物_1'];
+  const volumes=sections.map(section=>'《十万个为什么》'+section);
+  raw.notes=Array.from({length:4097},(_,i)=>({...template,
+    id:'sourced-note-'+(i+1),
+    articleId:sections[Math.floor(i/999)]+':'+String(i%999+1).padStart(3,'0'),
   }));
-  assert.equal(M.read({...raw,notes:raw.notes.slice(0,384)},[V]).byArticle.size,384);
-  assert.throws(()=>M.read(raw,[V]),/Invalid modern-note registry/);
+  assert.equal(M.read({...raw,notes:raw.notes.slice(0,4096)},volumes).byArticle.size,4096);
+  assert.throws(()=>M.read(raw,volumes),/Invalid modern-note registry/);
 });
 
 // Exercise the actual app renderer without starting its navigation or requiring a browser.
