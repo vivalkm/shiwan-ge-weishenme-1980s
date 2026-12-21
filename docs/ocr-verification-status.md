@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,861 |
-| Searchable reader entries | 1,861 |
-| Figures in the reader | 2,943 |
+| Scan-verified original articles | 1,862 |
+| Searchable reader entries | 1,862 |
+| Figures in the reader | 2,945 |
 | Sourced modern notes (not including contextual safety notes) | 184 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 66 |
+| Review-index entries without an available reader article | 65 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-57 legacy rows for review, not a count of missing independent originals.
+56 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-211 now have a verified full-text route, 8 have their independent originals
+212 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 57 are still open (37 editorial holds and 20 earlier-batch
+owner. The other 56 are still open (36 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -53,6 +53,8 @@ question for manual review rather than counting a partial fix as admission.
 | Reader | Maintain one reader from the editable sources on local `master`. Refresh the existing build after a content change. |
 
 ## Scan follow-up checkpoint
+
+- [C8-B525](../ebook/review/batches/C8-B525.json) — 医学 II 112《什么叫针刺麻醉？》，对照 PDF 199–202（印刷185–188）校订十段、恢复两幅原图及图注，全文收录；历史临床叙述旁另加现代麻醉提示，关闭 F169。
 
 - [C8-B001](../ebook/review/batches/C8-B001.json) — 物理 II 083，PDF 151，把篇名的「乌儿」改为「鸟儿」，恢复第一段后的无图注插图。F092 保持待审。
 - [C8-B002](../ebook/review/batches/C8-B002.json) — 植物 II 066，PDF 141，修正两处「英」为「荚」，并核对无图注插图。F042 保持待审。

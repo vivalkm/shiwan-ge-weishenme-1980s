@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B525-医学_2-112-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:112",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "058ca8ae057440f4d1afbd790a62b342c1ca4626394c1182a65bad3c7e52cda1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T22:11:01.216408Z",
+  "method": "逐段对照原 PDF 199–202（印刷185–188），核实十段、标题、徐明光署名、相邻篇界、两幅原图和图注。无公式表格或原书注音。正文是对当年医院临床实践及理论的历史介绍，不是现行诊疗指南；现代提示另列。",
+  "pdf_pages": [
+    199,
+    200,
+    201,
+    202
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001,p006,p008,p009,p010",
+      "before": "旧OCR遗漏个别虚词和标点",
+      "after": "按原页恢复",
+      "why": "逐行对照影印本"
+    },
+    {
+      "target": "fig001,fig002",
+      "before": "篇末旧图库且图注混入正文",
+      "after": "恢复两幅原图与原图注，置于相邻正文段落",
+      "why": "PDF199及201的图文绕排"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "印刷185：题目、p001及p002起始与手术室图。 原图裁 [97, 539, 436, 909]；已发布资产 SHA-256 83890549dbc02c23f26672b85281bccadf4d2afe98d7e566baeacabffde095d0。"
+    },
+    {
+      "pdf_page": 200,
+      "view": "full_page",
+      "note": "印刷186：p002续至p008起首。"
+    },
+    {
+      "pdf_page": 201,
+      "view": "full_page",
+      "note": "印刷187：p008接续及图注，p009和p010起首。 原图裁 [325, 139, 656, 340]；已发布资产 SHA-256 ca1d36269cfc88ff1045d7e85f8c13a2f991bd155fad5aa9f726830719296b58。"
+    },
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "印刷188：p010结尾与徐明光署名；不含随后阑尾炎独立篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b525-medicine-2-112-title.png",
+      "sha256": "9c1e26b977bf83fe9f1cc7830f2952ab730796bd3df8a4fbdea5002335b44afb",
+      "pdf_pages": [
+        199
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b525-medicine-2-p0199-folio.png",
+      "sha256": "cc7f6eabaaff4e4148da4b5b0f354e5c6d520581f0391b56e7f09dbf7a7592d8",
+      "pdf_pages": [
+        199
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b525-medicine-2-p0200-folio.png",
+      "sha256": "22693b2deb7b746686bc3fa10e47a9db46db348036889dd4f763aab5b74e5912",
+      "pdf_pages": [
+        200
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b525-medicine-2-p0201-folio.png",
+      "sha256": "01a71d4331423bf7dc9d800cf0be4f658774e857320b0687af9911599021948d",
+      "pdf_pages": [
+        201
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b466-med-112-author.png",
+      "sha256": "879718d9d0df0396549b4c96e7bbb9824643797bcfaa6461391798ff32c1a766",
+      "pdf_pages": [
+        202
+      ]
+    }
+  ]
+}
