@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B475",
+  "status": "done",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:002"
+  ],
+  "pdf_pages": [
+    19,
+    20,
+    21
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:002": "b85b809ea82c496c0ba5e13c0060a9a41bb2bac56ca601ece219316e9e237e57"
+  },
+  "created_at": "2026-12-21T16:52:41.756Z",
+  "completed": [
+    "化学_1:002"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/002.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B475-chemistry_1-002-bf65594de4.json",
+    "review/batches/C8-B475.json"
+  ],
+  "reviewed_pdf_pages": [
+    20
+  ],
+  "record_ids": [
+    "article-C8-B475-化学_1-002-bf65594de4"
+  ],
+  "observations": [
+    "PDF 20 / printed 6 and the existing complete two-panel crop were visually checked. The native figure illustrates p008; place it before intact p009 in the linear reader rather than splitting the cross-page paragraph at the print figure. No visible caption added. Original image, body, equations, author, boundaries, and existing full coverage remain unchanged."
+  ],
+  "next_action": "Confirm the rebuilt reader shows the figure only once immediately after p008, removes the article's gallery entry, and preserves pronunciation and text in all original blocks."
+}

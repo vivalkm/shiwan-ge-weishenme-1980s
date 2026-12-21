@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B475-化学_1-002-bf65594de4",
+  "kind": "article_transcription",
+  "article_id": "化学_1:002",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "bf65594de4f2711efa71c304541c1d3de8876e85b3844d1051ebbdfb0ff27eda",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:52:41.756Z",
+  "method": "Targeted visual comparison of the native scan on PDF 20 and the existing complete composition crop. The existing complete transcription and verification in article-C5-P06-化学_1-002-b85b809ea8 are carried forward for unchanged text, author, equations, and boundaries.",
+  "pdf_pages": [
+    19,
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-element-composition",
+      "before": "One unlabeled two-panel figure in the article-end gallery.",
+      "after": "Same asset after p008 and before p009, no visible caption; embedded labels given via screen-reader description.",
+      "why": "On PDF 20 / printed 6, the picture occupies the foot of the page below the beginning of p009, which continues on the following page. It illustrates examples given in p008, not p009. Anchor it to the end of p008 in the linear reader without splitting or altering the native p009."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Unchanged full comparison carried forward from article-C5-P06-化学_1-002-b85b809ea8."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Original print 6 foot-of-page line art: left 汽油、火油、凡士林 with C/H; right 脂肪、酒精、糖、淀粉 with C/O/H. The unchanged scan crop includes both groups and seven original labels. No separate printed caption. Existing transcription evidence is carried forward."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Unchanged full comparison carried forward from article-C5-P06-化学_1-002-b85b809ea8."
+    }
+  ],
+  "images": []
+}
