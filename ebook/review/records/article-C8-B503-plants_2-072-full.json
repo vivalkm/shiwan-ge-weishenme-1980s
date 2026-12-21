@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:30:29.905Z",
+  "id": "article-C8-B503-植物_2-072-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:072",
+  "content_sha256": "f8c8b6262b7a97d16eeced81e4b1d785672577e8506c838835fe91ebabee54ac",
+  "result": "verified",
+  "method": "对照原生扫描逐行核对 PDF 154–155（印刷139–140）标题、十个原书自然段、叶永烈署名、两幅原书无独立图注的插图及一处原书注音。数字及历史措辞照录；无独立公式或表格。",
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "除虫药粉",
+      "after": "除虫菊粉",
+      "why": "PDF154 原文写除虫菊粉。"
+    },
+    {
+      "target": "p005 / p005-explanation",
+      "before": "问句漏『呢？』且串到下一段；无色粘稠油状液体",
+      "after": "补『呢？』后按原书另起一段；无色粘稠的油状液体",
+      "why": "PDF155 首问独立缩进，下段由『原来』另起。"
+    },
+    {
+      "target": "p007",
+      "before": "蓟〔门马",
+      "after": "蓟马（拼音开关：jì mǎ）",
+      "why": "PDF155 〔jì〕印在蓟后；注音转为证据，正文不重复印旧括号。"
+    },
+    {
+      "target": "p008",
+      "before": "副产品—芝麻素；发挥更大作用",
+      "after": "副产品——芝麻素；发挥更大的作用",
+      "why": "原书用破折号并有『的』。"
+    },
+    {
+      "target": "illustrations",
+      "before": "旧图库只收过裁缺花朵的植株图；盘香图缺失",
+      "after": "恢复独立盘香图与完整除虫菊植株图，无印刷图注",
+      "why": "盘香在印刷139右侧 p001–p004 相邻处；原植物图在印刷140左侧问句及答首旁。按原页阅读顺序以正文图块归位。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "印刷139：本篇在前篇浙农士署名以下另起标题，含 p001–p004；盘香图原生点位 [537,499,632,773]（2.8×，SHA-256 eb88754013eaf4eaa89ac442d6b0ad28af074bf97988ed09982419aad1f0a600）。"
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "印刷140：从独立问句（p005）至 p009，止于叶永烈署名；PDF156 的木本植物产糖为后篇。左侧原图点位 [50,122,229,449]（2.8×，SHA-256 1c1927345f33baeb3a1f68a4a3ec36132f91df03088c0c54ea7b495ee34f8985）。p007 原书『蓟〔jì〕马』裁 [208,665,292,699]（3.7×）。原书历史性叙述没有配方用量或毒害人畜的做法，『人、畜无害』作为旧说法保留，由现代补注纠正。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b503-plants-2-p0154-folio.png",
+      "sha256": "55d1fd9305a6c5916c5d258594ff57f93b46020b553bdb5cd2fcb16d33b139cd",
+      "pdf_pages": [
+        154
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b503-plants-2-p0155-folio.png",
+      "sha256": "7d7d33fb89274554113a5f9e527c4834e181228532b5147ce5d9ea06f46fe0a9",
+      "pdf_pages": [
+        155
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b503-pyrethrum-title.png",
+      "sha256": "fd9aea4bfc4ef5fe0c33a81d9b05edd02b9657522a8db39ae846cb9cb862ef79",
+      "pdf_pages": [
+        154
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b503-ye-yonglie-byline.png",
+      "sha256": "dcbb2087fc768f3c024ca96d241b3a299459f8d3b3835d788df004379a599d11",
+      "pdf_pages": [
+        155
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b503-ji-gloss.png",
+      "sha256": "f65ec98d7eddea7106520f5dbe9f7f0fb58be3f6e9a4d4d90504a18eef295706",
+      "pdf_pages": [
+        155
+      ]
+    }
+  ]
+}
