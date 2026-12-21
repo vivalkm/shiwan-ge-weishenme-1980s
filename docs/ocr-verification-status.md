@@ -297,6 +297,8 @@ The active checkout uses ASCII filenames under `ebook/` and for all 14 PDF files
 
 Modern and contextual notes now share `ebook/knowledge/modern-notes.json`. Editorial excerpts keep their own text and use the same annotation structure. Inline safety warnings are optional. When a warning applies to several blocks in one verified article, the first block shows the full warning and later blocks link back to it. The OCR verification queue above continues from the same checkpoint.
 
+Safety note review retained footer notes and citations for Medicine I 137, Chemistry II 083 and Physics II 071 and removed their inline boxes. Earth Science I 113 keeps its warning at `p003` and Medicine II 074 keeps its warning at `p005`. The previously filtered blocks remain excluded from search excerpts.
+
 The pinyin renderer keeps closing punctuation with the preceding text, including in warnings and in passages with recognized printed glosses. On phones, safety notices use a compact type scale that follows the reader's text size.
 
 Open `ebook/.work/verified-reader-current/index.html`. The exceptions
