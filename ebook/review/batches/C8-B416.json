@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B416",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:107"
+  ],
+  "pdf_pages": [
+    189,
+    190
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:107": "66ac45de0eebdc4a20f0bdfbd9500b5f05d644e3b63c6043c5fb68dea4f8cc42"
+  },
+  "created_at": "2026-12-21T03:06:29.030907+00:00",
+  "completed": [
+    "医学_2:107"
+  ],
+  "sealed_articles": {
+    "医学_2:107": "article-C8-B416-医学_2-107-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/107.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B416-医学_2-107-full.json",
+    "review/batches/C8-B416.json",
+    "review/evidence/pilot/c8-b416-x-ray-heading.png",
+    "review/evidence/pilot/c8-b416-x-ray-byline.png",
+    "review/evidence/pilot/c8-b416-x-ray-next-heading.png",
+    "assets/restored/医学_2/107-x-ray-cartoon.png"
+  ],
+  "reviewed_pdf_pages": [
+    189,
+    190
+  ],
+  "record_ids": [
+    "article-C8-B416-医学_2-107-full"
+  ],
+  "observations": [
+    "Complete native original verified; existing page mappings accurate; original cartoon restored inline, preserving original prose order."
+  ],
+  "next_action": "Remove only duplicate gallery key 107. Add an independently sourced prominent warning before p002 and protect p002 and p002b from isolated search before resolving F165."
+}

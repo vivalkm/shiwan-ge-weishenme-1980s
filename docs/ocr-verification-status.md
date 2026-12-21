@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,780 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,782 |
-| Figures in the reader | 2,816 |
+| Scan-verified original articles | 1,781 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,783 |
+| Figures in the reader | 2,817 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 138 |
+| Review-index entries without an available reader article | 137 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -166,6 +166,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 043。正文及两幅原图对照 PDF 82–83；末段前区分旧工具说法与现代牙缝清洁建议。
 - 最近全文收录：医学 II 095。原书正文、刘胜泉署名和原图对照 PDF 167–169；旧限盐和蛋白质段落前加个体化营养提示。
 - 最近全文收录：植物 I 154。水仙变色独立篇全文与原书注音据 PDF 226–227 核对；末段之前加观赏水仙的安全提示。
+- 最近全文收录：医学 II 107。原书正文、署名与临床插图对照 PDF 189–190；旧限值前加现代提示，并避免脱离上下文进入搜索。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

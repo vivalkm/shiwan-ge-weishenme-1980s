@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B416-医学_2-107-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:107",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "a903bda70bce73bc3f29c35c6956142c3b7c5c4d5ebc03f46866dae6cd63f92d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T03:06:29.030907+00:00",
+  "method": "Exact native text, title, original art and author checked on PDF189–190 / printed175–176. Medical correction is separate from archival fidelity.",
+  "pdf_pages": [
+    189,
+    190
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "OCR missing native 的",
+      "after": "native 的 restored",
+      "why": "Native fidelity only; no new medical guidance."
+    },
+    {
+      "target": "p002",
+      "before": "adjacent phrases missing a native comma",
+      "after": "native comma restored",
+      "why": "Native fidelity only; no new medical guidance."
+    },
+    {
+      "target": "p002",
+      "before": "adjacent phrases missing a native comma",
+      "after": "native comma restored",
+      "why": "Native fidelity only; no new medical guidance."
+    },
+    {
+      "target": "fig-x-ray-cartoon",
+      "before": "Trailing gallery carrying a false OCR caption from nearby prose.",
+      "after": "Complete original uncaptained clinical cartoon inline at the matching passage.",
+      "why": "Native image lies beside an uninterrupted printed paragraph; separate reader display blocks at the nearest complete sentence solely to anchor the image. Keep all original wording in sequence."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Printed175: independent heading and p001 followed by p002/early p002b, with one uncaptained cartoon beside p002."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Printed176: conclusion of p002b, printed signature 蔡宝贤, then the independent next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b416-x-ray-heading.png",
+      "sha256": "5087e4117d5b08267016c1cd2c1ba69db73c2a56f07999fab92736051425272d",
+      "pdf_pages": [
+        189
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b416-x-ray-byline.png",
+      "sha256": "d209ccdb1d8369c2db62344c254db0e320fe0459aadae67e56bdfc46814cfc92",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b416-x-ray-next-heading.png",
+      "sha256": "0689cf7e35d4c6edd3264dd5dcb4d2e46d3332a9c8d3ae4b8ec9b9f2e2329499",
+      "pdf_pages": [
+        190
+      ]
+    }
+  ]
+}
