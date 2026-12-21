@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B298-化学_2-025-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:025",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d79a0c8ab2197bcaddb06edc4f6b320e830442028dfc802da65d7935411dc9ae",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:13:59.528Z",
+  "method": "Rechecked the previously verified native title, five paragraphs, original unlabeled-as-caption shoe illustration containing the embedded 紫外线 label, and closing 叶树滋 credit on PDF 66–67 / printed 53–54. Only the existing drawing's inline placement was corrected; original digital text, screen-reader-only description, all figure bytes, and source extent are unchanged.",
+  "pdf_pages": [
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig002 inline order",
+      "before": "The PDF66 shoe illustration was displayed after p004, even though p004 is entirely on PDF67.",
+      "after": "Moved the same existing scan-derived illustration between p003 and p004, after the text that wraps alongside it on PDF66 and before the next page's paragraph.",
+      "why": "Native PDF66 lower-right shoe drawing appears beside the ending of p003, while p004 begins at the top of PDF67."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed 53, Rect(46,96,670,950): title and p001–p003. Original ultraviolet/shoe image sits on the lower right beside the ending of p003; SVG asset embeds the same complete source shape and label."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed 54, Rect(46,98,670,755): p004 and p005 and original 叶树滋 credit followed by a separate steel-adhesive article title and figure."
+    }
+  ],
+  "images": []
+}

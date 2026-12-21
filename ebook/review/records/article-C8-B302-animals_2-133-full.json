@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B302-动物_2-133-full",
+  "kind": "article_transcription",
+  "article_id": "动物_2:133",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "019221bb0e80a2ea8eb7ae36bcf2a6ddf90b5cc14144c83970ac719cbee4d7ad",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:14:09.225799+00:00",
+  "method": "Inherits exact whole-article scan comparison in article-C6-B056-动物_2-133-4e52c578e5; independently verified the figure anchor on PDF236 / printed222 and original p002 continuity on PDF237. Figure bytes, accessible description, complete prose, and source extent unchanged.",
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig020",
+      "before": "after p002 through PDF237",
+      "after": "between p001 and p002",
+      "why": "Native snow-leopard drawing starts at the first line of p002 on PDF236, before p002 continues to denning details on the next folio. All original wording and image descriptions unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "Native PDF236: snow-leopard figure starts level with the first line of p002. The native printed mass 200公斤 is a historical factual error, not an OCR discrepancy; keep the print transcription and address only through a separate modern note if desired."
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "Native PDF237: p002 continues to denning and movement habits. No asset on the continuation page."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b302-snow-leopard-figure-anchor.png",
+      "sha256": "9b7fd0260ee040224fbf3c73bb398413175243b88d1972106c722dff3d2e7ef0",
+      "pdf_pages": [
+        236
+      ]
+    }
+  ]
+}

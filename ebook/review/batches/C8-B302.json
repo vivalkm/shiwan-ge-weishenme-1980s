@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B302",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:133"
+  ],
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:133": "4e52c578e5a597d2cacfb125f7e779dc121cb6e4709f7bffb8888c271a1d62b6"
+  },
+  "created_at": "2026-12-21T01:14:09.225799+00:00",
+  "completed": [
+    "动物_2:133"
+  ],
+  "sealed_articles": {
+    "动物_2:133": "article-C8-B302-动物_2-133-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/133.json",
+    "review/records/article-C8-B302-animals_2-133-full.json",
+    "review/batches/C8-B302.json",
+    "review/evidence/pilot/c8-b302-snow-leopard-figure-anchor.png"
+  ],
+  "reviewed_pdf_pages": [
+    236,
+    237
+  ],
+  "record_ids": [
+    "article-C8-B302-动物_2-133-full"
+  ],
+  "observations": [
+    "Existing snow-leopard figure moved to original anchor. Exact article text, historical number, image and accessibility description unchanged."
+  ],
+  "next_action": "Integrate this fidelity reseal in the regular reader build; separate any modern scientific correction from the original."
+}

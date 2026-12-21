@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B299-植物_2-029-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:029",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f2de286d4f1c3fcc56a3824061a2d95a11ad5b557c3774c589b104c8e24bcd69",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:12:44.810Z",
+  "method": "Targeted native illustration layout review on PDF72 / printed57, retaining previous complete scan comparison from article-C6-B235-植物_2-029-6a9e0e572c. Existing text and native schematic images remain unchanged; no rescan of textual categories is claimed.",
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cotton-narrow-row placement",
+      "before": "After p003 on printed58, separated from fig-cotton-wide-row.",
+      "after": "Immediately after fig-cotton-wide-row and before p003, both schematic panels from printed57 together.",
+      "why": "In the scan the narrow panel appears directly under the wide panel in the lower half of the same page. The reader must not defer it until after next-page prose; no printed paragraph was split."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Printed56 start and transcription carried forward from article-C6-B235-植物_2-029-6a9e0e572c, unchanged."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Printed57, Rect(75,515,670,925). Both planting diagrams are complete in the existing crops. Wide panel sits above narrow panel; no independent printed captions; original plot labeling stays in the figures."
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "Printed58 first lines finish p002, followed by p003 and 沈继丕's byline. Image pair is above this next-page paragraph in the native scan; following separate cottonseed title not included."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B300",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:125"
+  ],
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:125": "7a07b98844bd68daa93225bb18ed409ac861f9e3ce54b5a568ff9f0d29fd01b6"
+  },
+  "created_at": "2026-12-21T01:12:10.869953+00:00",
+  "completed": [
+    "动物_2:125"
+  ],
+  "sealed_articles": {
+    "动物_2:125": "article-C8-B300-动物_2-125-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/125.json",
+    "review/records/article-C8-B300-animals_2-125-full.json",
+    "review/batches/C8-B300.json",
+    "review/evidence/pilot/c8-b300-camel-head-anchor.png",
+    "review/evidence/pilot/c8-b300-camel-rider-anchor.png"
+  ],
+  "reviewed_pdf_pages": [
+    221,
+    222
+  ],
+  "record_ids": [
+    "article-C8-B300-动物_2-125-full"
+  ],
+  "observations": [
+    "Aligned both existing figures to their native context and proved exact text concatenation. No synthetic or new published illustrations."
+  ],
+  "next_action": "Integrate unique fidelity seal in normal reader checks; no shared gallery, coverage or notes edits."
+}

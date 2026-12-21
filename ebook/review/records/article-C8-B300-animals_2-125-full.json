@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B300-动物_2-125-full",
+  "kind": "article_transcription",
+  "article_id": "动物_2:125",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "a58a9acad6e64ea08cbb94485ae2e0adfd76aae6a8a6fe2ad5324d4333fe4ce0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:12:10.869953+00:00",
+  "method": "Inherits exact whole-article scan comparison in article-C6-B054-动物_2-125-7a07b98844; independently checked original figure positions on PDF221–222 / printed207–208. Original wording, image bytes and descriptions, and native extent unchanged.",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig006",
+      "before": "after p001 through PDF222",
+      "after": "after the rainfall description on PDF221",
+      "why": "Native camel head sits beside the landscape introduction between the end of the rainfall sentence and continuation of p001. Reader-only split preserves exact original prose."
+    },
+    {
+      "target": "fig007",
+      "before": "after p002",
+      "after": "between p001b and p002",
+      "why": "Native rider drawing spans the original p001 continuation and p002 opening; place at their boundary preserving text, artwork and accessible description."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "Native PDF221: camel head next to the rainfall end and dry/windy landscape opening; before the paragraph continues onto PDF222."
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Native PDF222: rider and camel next to the concluding lines of p001 and the early lines of p002, not after the body description."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b300-camel-head-anchor.png",
+      "sha256": "df8db9070a9b6eca749f9c323148a6a0c10eb6cf373e2d88a816c216268f6226",
+      "pdf_pages": [
+        221
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b300-camel-rider-anchor.png",
+      "sha256": "7d7dfec4466f64a18e87e263a9a05fa888e3ba8d7c9e7d81f7d73754fb5c1ec9",
+      "pdf_pages": [
+        222
+      ]
+    }
+  ]
+}
