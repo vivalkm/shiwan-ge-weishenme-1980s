@@ -2,6 +2,8 @@
 
 这是以 1980 年代版《十万个为什么》14 册扫描本为底本制作的电子版。按原书封面选册，按篇阅读经过扫描页校对的正文、图表和公式。阅读器支持全文拼音、跨册检索和相关篇目跳转，并为部分条目提供有出处的现代补注。
 
+本项目最初由上游仓库 fork 而来。复核早期版本时，我发现多处校对错漏，原有构建流程和数据结构也增加了逐篇校对和维护的难度。因此，我重新对照原始 PDF 校对，并重整了按篇管理底稿、注释和审校记录的数据结构。[原始项目](https://github.com/mazingyu/shiwan-ge-weishenme-1980s)
+
 **[打开在线书架](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/ebook/index.html)** · [查看校对与收录进度](docs/ocr-verification-status.md)
 
 ## 阅读与检索
