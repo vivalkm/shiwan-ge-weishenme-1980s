@@ -358,19 +358,20 @@
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
+  function articleSafetyLead(a, pyOn) {
+    var editorial = a.editorialModernNote;
+    // Contextual records already render the same warning at their affected blocks.
+    if (!editorial || editorial.placement === 'progress' || !editorial.warning ||
+        (a.blocks || []).some(function (b) { return b.notice === editorial.warning; })) return '';
+    return '<aside class="modern-note-safety article-safety-lead" role="note" aria-label="安全提示">' +
+      '<strong>' + rich('安全提示 · 非原书内容', pyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
+      '</strong><p>' + rich(editorial.warning, pyOn ? editorial.warningPy : null) + '</p></aside>';
+  }
   function contentHtml(a) {
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
     var pyOn = state.py;
-    var out = '', editorial = a.editorialModernNote;
-    // Keep distinct article-wide safety guidance before the prose, without a second note section.
-    // Contextual records already repeat the same warning at their affected blocks.
-    if (editorial && editorial.placement !== 'progress' && editorial.warning &&
-        !(a.blocks || []).some(function (b) { return b.notice === editorial.warning; })) {
-      out += '<aside class="modern-note-safety article-safety-lead" role="note" aria-label="安全提示">' +
-        '<strong>' + rich('安全提示 · 非原书内容', pyOn ? 'ān quán tí shì fēi yuán shū nèi róng' : null) +
-        '</strong><p>' + rich(editorial.warning, pyOn ? editorial.warningPy : null) + '</p></aside>';
-    }
+    var out = articleSafetyLead(a, pyOn);
     a.paras.forEach(function (txt, i) {
       out += bodyBlockHtml(a, txt, i, pyOn && a.py ? a.py[i] : null, {pronunciationOn:!!pyOn});
     });
@@ -700,7 +701,7 @@
     var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
       ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
       '<h1>' + esc(a.title) + '</h1>' +
-      '<h2>正文</h2>';
+      '<h2>正文</h2>' + articleSafetyLead(a, false);
     a.paras.forEach(function (txt, i) {
       var py = state.py && a.py ? a.py[i] : null;
       html += bodyBlockHtml(a, txt, i, historicalPrintPinyin(a, i, txt, py));

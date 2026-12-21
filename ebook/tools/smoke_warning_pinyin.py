@@ -118,9 +118,16 @@ PROBE = r'''
     }));
     if ($('btn-print')) $('btn-print').click();
     else window.dispatchEvent(new Event('beforeprint'));
-    const printed=[...$('print-area').querySelectorAll('.modern-note-safety')];
-    check(aid+' printed warnings plain and unchanged with toggle on',printed.length===s.blocks.length &&
-      printed.every((w,i)=>!w.querySelector('ruby,rt') && w.querySelector('p').textContent===visibleInline[i]));
+    const printArea=$('print-area');
+    const printed=[...printArea.querySelectorAll('.modern-note-safety')];
+    const printLead=printArea.querySelector('.article-safety-lead');
+    check(aid+' printed warnings plain and unchanged with toggle on',printed.length===visibleWarnings.length &&
+      printed.every((w,i)=>!w.querySelector('ruby,rt') && w.querySelector('p').textContent===visibleWarnings[i]));
+    check(aid+' printed lead appears once before the original only when needed',lead ?
+      printArea.querySelectorAll('.article-safety-lead').length===1 && printed[0]===printLead &&
+      printLead.previousElementSibling?.textContent==='正文' && printLead.getAttribute('role')==='note' &&
+      printLead.getAttribute('aria-label')==='安全提示' &&
+      printLead.querySelector('strong')?.textContent==='安全提示 · 非原书内容' : !printLead);
     $('btn-pinyin').click();
     s=warningSurfaces(a);
     check(aid+' heading and body plain when off',s.warns.every((w,i)=>!w.querySelector('ruby,rt') &&
