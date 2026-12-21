@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,863 |
 | Searchable reader entries | 1,863 |
 | Figures in the reader | 2,948 |
-| Dated modern notes bound to verified originals | 195 |
+| Dated modern notes bound to verified originals | 201 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 64 |
@@ -68,11 +68,12 @@ Use the stable article ID and current verified fingerprint.
 | MN-003 | `动物_1:010`–`动物_1:012` | Written and source-checked. |
 | MN-004 | `动物_1:013`–`动物_1:019` | Seven new notes. The references cover respiration, feeding, locomotion, pearl formation, boring and ink defense. |
 | MN-005 | `动物_1:020`–`动物_1:027` | Seven new notes. Rechecked `动物_1:023` against the original studies, retained its count and clarified the joint mechanism. |
-| MN-006 | Starts at `动物_1:028` | Check the explanation of color change in cooked shrimp and crabs against work on shell pigments and pigment-binding proteins. |
+| MN-006 | `动物_1:028`–`动物_1:033` | Six new dated notes. For `动物_1:029`, PDF 71 (printed 57), added a sourced warning before `p005` and excluded that block from search previews because it gives outdated wound care advice. |
+| MN-007 | Starts at `动物_1:034` | Read the verified article and compare its main claim and evidence with current sources. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The first five batches add 26, for 195 covered. The reader now has 1,863 articles,
-1,668 of them without a dated note. One of the 169 earlier notes has been
+The first six batches add 32, for 201 covered. The reader now has 1,863 articles,
+1,662 of them without a dated note. One of the 169 earlier notes has been
 reviewed against this pass's article-specific standard, leaving 168 to revisit.
 
 Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
