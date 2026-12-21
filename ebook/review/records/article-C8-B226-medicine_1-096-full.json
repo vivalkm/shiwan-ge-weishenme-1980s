@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B226-医学_1-096-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:096",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "303f78059d9701211025b111328dc01dadab81073a520312fceda602f1be80ea",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:20:18.751Z",
+  "method": "原扫描比对三页题目、四段正文、作者、两幅原图和相邻篇界。",
+  "pdf_pages": [
+    170,
+    171,
+    172
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "赵明森",
+      "why": "PDF172篇末署名清楚；原书上一篇是另一署名。"
+    },
+    {
+      "target": "p002/p004、正文原页绑定",
+      "before": "正常出牙与早萌段连在一起，原页未绑定",
+      "after": "恢复 PDF171 原段界，逐段绑定 PDF 页，正文措辞不改",
+      "why": "原书有独立段落。"
+    },
+    {
+      "target": "fig-newborn-infant/fig-developing-teeth-jaw",
+      "before": "缺两幅与本篇匹配的原图",
+      "after": "恢复婴儿图和牙槽骨图，无额外图注",
+      "why": "印刷第156及157页两幅原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "印刷第156页；本篇题头与开头，婴儿图坐标 [60,745,204,885] SHA-256 d90bf4c200a0cc23b6ddfc2bba39d0c8767eebf9e435f2205dde051a88fa3303。"
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "印刷第157页；中段及早萌段分段；牙槽骨图坐标 [493,113,670,226] SHA-256 bda17a6fef32330a71eb85eff048b09ba22b4beeb924a3b39b89d99c07480218。"
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "印刷第158页，仅页首续句和（赵明森）属于本篇；下方题头和换牙图属下一篇。"
+    }
+  ],
+  "images": []
+}

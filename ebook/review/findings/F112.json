@@ -1,6 +1,6 @@
 {
   "id": "F112",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -18,8 +18,16 @@
     "医学_1:096"
   ],
   "summary": "Unsafe historical infant feeding recommendations; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B226-医学_1-096-full",
+    "mapping-C8-B226-医学_1-folio-157"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:25:41.239227+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Native dental development article, credit and figures verified. Separate modern context corrects infant feeding and early tooth assumptions, and directs concerns to clinicians.",
+  "resolved_at": "2026-12-21T00:22:58.615198+00:00",
+  "resolved_article_ids": [
+    "医学_1:096"
+  ]
 }

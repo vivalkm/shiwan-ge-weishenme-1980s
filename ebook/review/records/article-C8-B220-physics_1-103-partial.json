@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B220-物理_1-103-partial",
+  "kind": "article_transcription",
+  "article_id": "物理_1:103",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "f6412333b461f1f9ffae40c6e2b7c959b2c8f1aac331118f7acea3a59ee2576f",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:16:26.530Z",
+  "method": "Checked native title, safe introductory p001 and general question p003 on PDF 208, plus native closing attribution and next heading on PDF 209. No change to historical solvent or restricted application content, images, or reader gate.",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "张镜澄",
+      "why": "Original native byline confirmed on PDF 209 / printed 195."
+    },
+    {
+      "target": "p001 and p003",
+      "before": "Misrecognized enumeration mark; no folio attribution.",
+      "after": "Restored native enumeration punctuation and PDF 208 assignments for two benign paragraphs.",
+      "why": "Direct comparison with the original heading and opening source."
+    }
+  ],
+  "unresolved": [
+    "Existing F080 and reader hold remain open. Historical unsafe solvent use and weapon-specific maintenance remain archived unchanged; no edited reader excerpt."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 194: native heading, independent p001 and p003. The two corrected paragraph page assignments do not extend to other body content."
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "Printed 195: exact 张镜澄 author confirmed at grayscale 4× Rect(536,625,635,669), followed by separate 《为什么超声波能促进植物生长？》 title."
+    }
+  ],
+  "images": []
+}

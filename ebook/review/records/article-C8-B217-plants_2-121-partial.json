@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B217-植物_2-121-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_2:121",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "5a47613904408e8ae24cc434fd049f161925da403d669630946815e5dc444338",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:16:21.792475+00:00",
+  "method": "Narrow comparison of ordinary botanical opening and the isolated original author signature. No hazardous historic chemical applications edited or transcribed.",
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "张德颐",
+      "why": "Independent original signature before next article on PDF 241."
+    },
+    {
+      "target": "p001",
+      "before": "这时果柄基部",
+      "after": "这时果柄的基部",
+      "why": "Recognizable omitted 的 in independent original botanical opening."
+    },
+    {
+      "target": "p002",
+      "before": "特殊生理功能",
+      "after": "特殊的生理功能",
+      "why": "Recognizable omitted 的 in independent original botanical opening."
+    }
+  ],
+  "unresolved": [
+    "F050: the measured historical plant-regulator solution/application in p004 is outside this partial OCR scope. Original archive, existing p004 and exclusion remain unchanged; no excerpt or whole review seal."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "Bounded native title and starting paragraph; p001 early botanical wording verified with local detail crop."
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "Independent top paragraph before practical instructions, p002 grammatical particle confirmed."
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "Isolated native signature crop separately checked; later applied details not reviewed."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b217-tomato-byline.png",
+      "sha256": "f018e19eaee1f7e7040aa7836fe24544faf2278aecf74f30bddf83b77eed084a",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b217-tomato-p001.png",
+      "sha256": "3afa38c65105abf6d2c86a5212e5e2c3e84aad88f3311bb27170246ae2383252",
+      "pdf_pages": [
+        239
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b217-tomato-p002.png",
+      "sha256": "b4c7aac99ece83ffe3ea9cb5851d7fc95ca41ea9f8030ef528b626b87bb71b19",
+      "pdf_pages": [
+        240
+      ]
+    }
+  ]
+}

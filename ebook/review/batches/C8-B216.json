@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B216",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:122"
+  ],
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:122": "1f465226d33b46335b84c3dafb49510ef119bfa44bc3659eb856f9f741bdf661"
+  },
+  "created_at": "2026-12-21T00:14:41.534Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:122"
+  ],
+  "findings": [
+    "F051"
+  ],
+  "unresolved": [
+    "保留原始档案和 F051 待审。后段特殊密闭气体环境和有害气体处理并非普通家用保存建议，不核对或复现有关操作。"
+  ],
+  "changed_files": [
+    "source/articles/plants_2/122.json",
+    "review/records/article-C8-B216-plants_2-122-partial.json",
+    "review/batches/C8-B216.json"
+  ],
+  "reviewed_pdf_pages": [
+    241,
+    243
+  ],
+  "record_ids": [
+    "article-C8-B216-植物_2-122-partial"
+  ],
+  "observations": [
+    "PDF241 印刷第226页有本篇题头，安全导入段有原印虚词和标点。",
+    "PDF243 印刷第228页尾段署名为金成忠；下一题头紧随其后。",
+    "明示危险处理的正文和相关图未改、未发布；无源页范围变化。"
+  ],
+  "next_action": "保持 F051 待审和阅读器现状。"
+}

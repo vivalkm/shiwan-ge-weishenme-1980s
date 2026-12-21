@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B225-医学_2-009-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:009",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "1f66da786dfc28da3241b71321f7a600e387c70e17ea5706842834d7008495c0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:21:21.457Z",
+  "method": "Verified the complete original article against native PDF 29–30 / printed 15–16, including title, byline, all continuations and original paragraph separation, two native illustrations, unchanged original treatment discussion and next article boundary. The historical eye-covering and surgery discussion is preserved in the original, not recommended as current care.",
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "Dropped printed particles and comma in the anatomy explanation.",
+      "after": "Restored 肌肉的牵引、失去平衡，这样、相反的肌肉.",
+      "why": "Original page 15 crosses into printed 16; both continuations checked."
+    },
+    {
+      "target": "p004 / p004a",
+      "before": "Three printed particles omitted and two original paragraphs joined.",
+      "after": "Restored relevant 的 and detached the independent weak-vision paragraph as p004a.",
+      "why": "Exact printed wording and visible indentation on PDF 30."
+    },
+    {
+      "target": "original artwork",
+      "before": "Only center/left partial tug image in gallery; child illustration omitted.",
+      "after": "Restored native full child and tug-of-war line art inline, retaining no invented captions.",
+      "why": "Both independent drawings are visible on PDF 29."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed 15: heading, p001–p002, p003 opening and both original uncaptioned illustrations."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed 16, observed by mapping-C8-B225: p003 continuation, p004 plus separately indented p004a, unchanged p005, 杨敬文 byline, then independent 《为什么会患沙眼？》 title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b225-eye-muscle-wording.png",
+      "sha256": "e381bd2acfb83d871a97a7793ddcb3541028eba4afe034b7ee86a9ba26c49dc1",
+      "pdf_pages": [
+        29
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b225-med2-p0030-folio.png",
+      "sha256": "390e572b45a71ee744ec60920b76374671e01e3348b96902c4dd0f448f2151ea",
+      "pdf_pages": [
+        30
+      ]
+    }
+  ]
+}

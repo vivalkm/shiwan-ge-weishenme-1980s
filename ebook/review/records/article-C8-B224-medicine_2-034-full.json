@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B224-医学_2-034-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:034",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "c1cc5489ab5d64755d3efa1b0cd8e03b7db1cbfbfb8c8c32d1198a35647a9712",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:22:27.394Z",
+  "method": "Compared the separate native dental article in full on PDF 66–68 / printed 52–54: native title, seven paragraphs, original four-panel illustration, printed 龋〔qǔ〕 pronunciation, 赵明森 credit and following independent article. Historic dental work is described as done by a dental professional; no new or self-treatment instructions were added. Separate dental advice belongs in modern metadata.",
+  "pdf_pages": [
+    66,
+    67,
+    68
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Native article boundary and author",
+      "before": "Legacy combined data appended the separately authored following article, left the current closing paragraph merged, and labeled current author 邱志芳.",
+      "after": "Retained the independent native article through PDF 68 / printed 54, restored final paragraph division and native 赵明森 credit. The following article already has its own independently verified stable ID 医学_2:126 with the correct 邱志芳 and its own illustration.",
+      "why": "Native separate heading below 赵明森 on PDF 68 and independent subsequent credited article through PDF 69; PDF 70 starts already verified 医学_2:035."
+    },
+    {
+      "target": "Body wording and printed gloss",
+      "before": "Dropped particles and punctuation; malformed inline gloss.",
+      "after": "Restored the original typography and wording, preserved native pronunciation in evidence without duplicating its bracket in running text, and attached exact paragraph spans.",
+      "why": "All body paragraphs compared directly with PDF 66–68."
+    },
+    {
+      "target": "Native illustration",
+      "before": "Legacy gallery had a clipped lower strip and an unrelated figure from the next article.",
+      "after": "Restored all four native panels inline from PDF 66, with no standalone printed caption; the following article's art remains in its own verified reader entry.",
+      "why": "Separate ownership confirmed on PDF 66 and 68."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed 52: native top heading, p001, p002 opening and 龋〔qǔ〕 pronunciation; native uncaptained four-panel diagram grayscale 2.1× Rect(66,693,624,925)."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed 53: p002 continuation, p003–p005 and p006 opening. Original discusses care carried out at a dental clinic."
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Printed 54: p006 final word, independent p007 paragraph, exact 赵明森 credit in Rect(60,120,650,329). Distinct heading 《为什么乳牙坏了也要医治？》 below it belongs to verified stable ID 医学_2:126."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C8-B224-medicine_2-034-closing.png",
+      "sha256": "6a43318a35ddcd294837be8b70db273ab2d6f2205358c4b803862fbb562323be",
+      "pdf_pages": [
+        68
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B218-植物_1-119-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_1:119",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b0ad713f5793048f711d83987e9d51c407d2ca8d7f17c40a7787df90bfa40bce",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:16:29.083Z",
+  "method": "Checked the original heading, independently harmless seed-size opening and closing author credit on native PDF 283–285 / printed 268–270. The original article continues onto PDF 285; the existing archive extent is unchanged.",
+  "pdf_pages": [
+    283,
+    284,
+    285
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "世界上最大的和最小种子是什么种子？",
+      "after": "世界上最大的和最小的种子是什么种子？",
+      "why": "Native second line of title includes 的 in print on PDF 283."
+    },
+    {
+      "target": "p001",
+      "before": "大些种子、大粒蚕豆千粒重",
+      "after": "大些的种子、大粒蚕豆的千粒重",
+      "why": "Both closely visible in the native safe botanical wording on PDF 284."
+    },
+    {
+      "target": "author",
+      "before": "Not recorded.",
+      "after": "黄智明",
+      "why": "Native final credit on PDF 285."
+    }
+  ],
+  "unresolved": [
+    "F027 remains open. The historically recommended oral remedy in p002 was outside bounded verification and remains unchanged; no full verification or reader admission. The original uncaptioned illustrations remain in their existing gallery and would need separate clean crops only for later full admission."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-title.png",
+      "sha256": "94f60e1a559d5be4d5ecf9c5573a6b98039a05a28ff8f559ed88d3743a50c1ec",
+      "pdf_pages": [
+        283
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-particles.png",
+      "sha256": "6f76ecd9bcae4a90c0c8711592f2d5d5fef4c22d273d715777d8f115718f049e",
+      "pdf_pages": [
+        284
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-author.png",
+      "sha256": "bca58feedcba8f5368f2e3b94dc242901cefa717a6c2f3030ac82dcbec567628",
+      "pdf_pages": [
+        285
+      ]
+    }
+  ]
+}

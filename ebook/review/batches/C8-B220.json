@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B220",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:103"
+  ],
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:103": "35b5a8ccf7c67eaef99407909c3054b96a536858b30d5128257fae2e6cc72930"
+  },
+  "created_at": "2026-12-21T00:16:26.530Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:103"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Existing F080 and reader hold remain open. Historical unsafe solvent use and weapon-specific maintenance remain archived unchanged; no edited reader excerpt."
+  ],
+  "changed_files": [
+    "source/articles/physics_1/103.json",
+    "review/records/article-C8-B220-physics_1-103-partial.json",
+    "review/batches/C8-B220.json"
+  ],
+  "reviewed_pdf_pages": [
+    208,
+    209
+  ],
+  "record_ids": [
+    "article-C8-B220-物理_1-103-partial"
+  ],
+  "observations": [
+    "Checked native title, safe introductory p001 and general question p003 on PDF 208, plus native closing attribution and next heading on PDF 209. No change to historical solvent or restricted application content, images, or reader gate."
+  ],
+  "next_action": "Keep F080 and the reader hold, preserve the archived original, and advance independent articles."
+}

@@ -1,6 +1,6 @@
 {
   "id": "F101",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,16 @@
     "医学_1:013"
   ],
   "summary": "Historical obsolete sedative and restraint recommendations are on editorial hold. Original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B227-医学_1-013-full",
+    "mapping-C8-B227-医学_1-folio-34"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:17:00.190256+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Native historical article and complete illustration verified. Separate visible safety notices reject obsolete sedatives and restraints; contemporary sensory explanation is distinct from original text.",
+  "resolved_at": "2026-12-21T00:22:58.615192+00:00",
+  "resolved_article_ids": [
+    "医学_1:013"
+  ]
 }

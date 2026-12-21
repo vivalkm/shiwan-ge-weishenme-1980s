@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B226",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:096"
+  ],
+  "pdf_pages": [
+    170,
+    171,
+    172
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:096": "e1aa873d1b3d8f9afc647133d4a9ab2c8dde33a8ce4a9b2fc4b6edb4f56e5b09"
+  },
+  "created_at": "2026-12-21T00:20:18.751Z",
+  "completed": [
+    "医学_1:096"
+  ],
+  "remaining": [],
+  "findings": [
+    "F112"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/096.json",
+    "assets/restored/medicine_1/096-newborn-infant.png",
+    "assets/restored/medicine_1/096-developing-teeth-jaw.png",
+    "review/findings/F112.json",
+    "review/records/article-C8-B226-medicine_1-096-full.json",
+    "review/records/mapping-C8-B226-medicine_1-folio-157.json",
+    "review/evidence/pilot/C8-B226-medicine_1-folio-157.png",
+    "review/batches/C8-B226.json"
+  ],
+  "reviewed_pdf_pages": [
+    170,
+    171,
+    172
+  ],
+  "record_ids": [
+    "article-C8-B226-医学_1-096-full",
+    "mapping-C8-B226-医学_1-folio-157"
+  ],
+  "sealed_articles": {
+    "医学_1:096": "article-C8-B226-医学_1-096-full"
+  },
+  "observations": [
+    "印刷第156–158页：恢复原书署名、段界、本文原图并记录页码证据。",
+    "婴儿喂养及早萌牙的历史叙述不作现行医疗建议；构建或发布前必须添加权威来源的现代说明。"
+  ],
+  "next_action": "同步页码记录并补有来源的现代喂养和早萌牙说明后再发布。"
+}

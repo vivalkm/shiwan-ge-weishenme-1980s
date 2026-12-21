@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》医学_2.pdf",
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "pdf_page_count": 223,
-  "source_extent_sha256": "3f79fb5533b48653f5fe0a3d9704d2ab7bdacbdb0346c2d2bcf8830b320a490f",
+  "source_extent_sha256": "30fddbc305ed3a3e22fd003ea65d34b0fee2d6d2acedd008538a3171d19406b7",
   "legacy_offset": 14,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -615,12 +615,14 @@
         "医学_2:009",
         "医学_2:010"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 16,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B225"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -700,12 +702,14 @@
       "candidate_article_ids": [
         "医学_2:012"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 20,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B223-医学_2-folio-34"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -718,7 +722,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 21,
       "candidate_article_ids": [
-        "医学_2:012",
         "医学_2:013"
       ],
       "classification": "body",
@@ -1402,12 +1405,14 @@
       "candidate_article_ids": [
         "医学_2:034"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 52,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B224-医学_2-folios-52-53"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -1422,12 +1427,14 @@
       "candidate_article_ids": [
         "医学_2:034"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 53,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B224-医学_2-folios-52-53"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -1463,7 +1470,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 55,
       "candidate_article_ids": [
-        "医学_2:034",
         "医学_2:126"
       ],
       "classification": "body",
@@ -1486,7 +1492,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 56,
       "candidate_article_ids": [
-        "医学_2:034",
         "医学_2:035"
       ],
       "classification": "body",

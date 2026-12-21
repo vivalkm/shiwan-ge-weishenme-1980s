@@ -1,6 +1,6 @@
 {
   "id": "F083",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "物理_1",
@@ -19,9 +19,16 @@
   ],
   "summary": "Applied missile example; archived original unchanged.",
   "evidence_record_ids": [
-    "article-C8-B027-物理_1-119-partial"
+    "article-C8-B027-物理_1-119-partial",
+    "article-C8-B221-物理_1-119-full",
+    "mapping-C8-B221"
   ],
   "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
   "recorded_at": "2026-12-18T01:00:29.998835+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "The native example is a hypothetical velocity comparison with no design, targeting or tactical procedure. Restored general printed formulas and native diagram; a separate modern note clarifies the limits of the thought experiment.",
+  "resolved_at": "2026-12-21T00:22:58.615185+00:00",
+  "resolved_article_ids": [
+    "物理_1:119"
+  ]
 }

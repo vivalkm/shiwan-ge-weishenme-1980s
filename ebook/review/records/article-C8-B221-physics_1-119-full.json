@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B221-物理_1-119-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:119",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "4ac42ccd9213e4a065ef29d1a99edb4be433ce18f9c3a95ed4e1d5fb66ae98e8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:19:12.527Z",
+  "method": "Compared all three native pages, prose, exact mathematical variables, signs and grouped denominator, both original sketches, distinct original heading/credit and next boundary. Restored one full native paired clip from PDF242 Rect(72,431,334,915), 1.13× grayscale. Preserved the actual historical content as transcription; modern explanatory context is separate.",
+  "pdf_pages": [
+    242,
+    243,
+    244
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "应兴国",
+      "why": "Original printed credit is visible on PDF244."
+    },
+    {
+      "target": "p001/p002/p002a",
+      "before": "Graphic OCR and merged prose; corrupted variables and missing 的 particles",
+      "after": "Native classical expression V＝V₁±V₂, original split and grammar restored",
+      "why": "Native headings, indents and both pages distinguish paragraphs and mark the printed variables."
+    },
+    {
+      "target": "p004",
+      "before": "V=-一 and corrupt subscripts in related prose",
+      "after": "V＝(V₁±V₂)/(1±V₁V₂/C²) with exact variable identities",
+      "why": "The printed fraction is legible; slash/parentheses encode the same numerator and denominator in plain text."
+    },
+    {
+      "target": "fig-velocity-comparison",
+      "before": "Legacy trailing figure fragments",
+      "after": "Full paired native velocity comparison drawings restored together at opening",
+      "why": "Retain only the source drawings, their internal symbols and the visual cross/check distinction."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "Printed p228: distinct heading after predecessor's credit, p001 and p002 opening. Restored both native velocity-comparison sketches as one exact clip with their original plaques, removing graphic OCR spill into the prose. General classical formula checked."
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "Printed p229: p002 continuation and distinct p002a vacuum light paragraph, then p003. The historical example is an idealized illustration of elementary relative motion; no operational procedure or specifications are introduced."
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "Printed p230: checked the complete relativistic formula and remaining paragraphs, original credit 应兴国, and following distinct heading. The modern note separately clarifies the impossibility of a rest frame at the speed of light."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b221-speed-heading.png",
+      "sha256": "7ce024b4de75e6095f49b285386e2df80ebd2fc389e475e8a3c70c749e7dfa13",
+      "pdf_pages": [
+        242
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b221-speed-byline.png",
+      "sha256": "e37ee89c88878be9d700529e4c209a8a85bf6b1cccdc7bfa5115f5ebdf3469b7",
+      "pdf_pages": [
+        244
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b221-speed-formula.png",
+      "sha256": "a6294a3470078fbcbe2b1a700867895c9685a8ff7365b562ca4a1cfb86f9c82c",
+      "pdf_pages": [
+        244
+      ]
+    }
+  ]
+}

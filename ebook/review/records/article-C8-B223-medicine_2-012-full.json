@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B223-医学_2-012-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:012",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f60db65f75dc41222ac5360075a1b22b855a22dd458e843bfdf83c8f0aaed030",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:18:39.392954+00:00",
+  "method": "Complete visual comparison of original text, title, native single-page extent, article boundaries and signed 杨敬文 on PDF34 / printed20. PDF35 is not part of this source article. No figures or formula/tables belong here. Preserves historical medical wording without endorsing it.",
+  "pdf_pages": [
+    34
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "21",
+      "after": "20",
+      "why": "Native article closes with signature on printed20. Printed21 opens a distinct article, 为什么眼皮会浮肿？. Historic legacy end-exclusive is unchanged."
+    },
+    {
+      "target": "p001",
+      "before": "人们“眼皮”",
+      "after": "人们的“眼皮”",
+      "why": "Exact native text and punctuation from original printed page20."
+    },
+    {
+      "target": "p002",
+      "before": "保护眼球作用",
+      "after": "保护眼球的作用",
+      "why": "Exact native text and punctuation from original printed page20."
+    },
+    {
+      "target": "p002",
+      "before": "“眼皮跳”现象",
+      "after": "“眼皮跳”的现象",
+      "why": "Exact native text and punctuation from original printed page20."
+    },
+    {
+      "target": "p003",
+      "before": "过度收缩引起缩张失常而产生；",
+      "after": "过度收缩，引起缩张失常而产生的；",
+      "why": "Exact native text and punctuation from original printed page20."
+    },
+    {
+      "target": "p003",
+      "before": "滴用缩小瞳孔药物",
+      "after": "滴用缩小瞳孔的药物",
+      "why": "Exact native text and punctuation from original printed page20."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Printed20 contains entire original titled article and author 杨敬文, p001–p004 on one leaf. PDF35 independently starts 为什么眼皮会浮肿？."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b223-eyelid-twitch-byline.png",
+      "sha256": "82488e2eebe55657702bc1c861b10a38c71615e907260170ef8e18ea32c32f3c",
+      "pdf_pages": [
+        34
+      ]
+    }
+  ]
+}

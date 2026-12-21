@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B227-医学_1-013-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:013",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "46809f39a143659091a9ae72cc0d060081dbb397df5bcd3d8fd6a34680a10c75",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:21:59.652611+00:00",
+  "method": "Complete visual comparison of original article PDF34–35 / printed20–21, exact heading, body and paragraph boundaries, complete uncaptioned figure and signed author. Original historical observations and incomplete advice are preserved as printed, not recommended.",
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "倪達",
+      "why": "Restore native signed author from the original PDF35 attribution crop."
+    },
+    {
+      "target": "fig-motion-sickness",
+      "before": "trailing, partially cropped original drawing",
+      "after": "assets/restored/医学_1/013-motion-sickness.png",
+      "why": "Native porthole illustration is complete on PDF34 and belongs next to p002, including the lower rim. No separate original caption."
+    },
+    {
+      "target": "p001",
+      "before": "有旅客就会",
+      "after": "有的旅客就会",
+      "why": "Restore native omitted 的 from printed original."
+    },
+    {
+      "target": "p006",
+      "before": "神经系统反应",
+      "after": "神经系统的反应",
+      "why": "Restore native omitted 的 from printed original."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 34,
+      "view": "full_page",
+      "note": "Printed20: title, p001–p005 and original porthole illustration adjacent p002. Existing historic gallery figure had its bottom rim cropped."
+    },
+    {
+      "pdf_page": 35,
+      "view": "full_page",
+      "note": "Printed21: p006 through p008 and author 倪達 before distinct next article title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b227-motion-sickness-byline.png",
+      "sha256": "b2a85e2c26a034e6e2048be3bb091aac02f8ae0a7f86b85ad4ac5253d507b04b",
+      "pdf_pages": [
+        35
+      ]
+    }
+  ]
+}

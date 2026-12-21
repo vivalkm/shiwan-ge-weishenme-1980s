@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B224",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:034"
+  ],
+  "pdf_pages": [
+    66,
+    67,
+    68
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:034": "ad1ffaa355abade2f256e360d3489ead7efa8930958e0818b4eb9a68aff9974f"
+  },
+  "created_at": "2026-12-21T00:22:27.394Z",
+  "completed": [
+    "医学_2:034"
+  ],
+  "sealed_articles": {
+    "医学_2:034": "article-C8-B224-医学_2-034-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/034.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B224-medicine_2-034-full.json",
+    "review/batches/C8-B224.json",
+    "review/records/mapping-C8-B224-medicine_2-folios-52-53.json",
+    "review/evidence/pilot/C8-B224-medicine_2-034-closing.png",
+    "review/evidence/pilot/C8-B224-medicine_2-folio-52.png",
+    "review/evidence/pilot/C8-B224-medicine_2-folio-53.png",
+    "assets/restored/medicine_2/034-dental-filling.png"
+  ],
+  "reviewed_pdf_pages": [
+    66,
+    67,
+    68
+  ],
+  "record_ids": [
+    "article-C8-B224-医学_2-034-full",
+    "mapping-C8-B224-医学_2-folios-52-53"
+  ],
+  "observations": [
+    "Compared the separate native dental article in full on PDF 66–68 / printed 52–54: native title, seven paragraphs, original four-panel illustration, printed 龋〔qǔ〕 pronunciation, 赵明森 credit and following independent article. Historic dental work is described as done by a dental professional; no new or self-treatment instructions were added. Separate dental advice belongs in modern metadata."
+  ],
+  "next_action": "Reconcile corrected shared extent/coverage and old finding before release; separately bind modern dental-care context. Keep the following article's existing verified entry."
+}

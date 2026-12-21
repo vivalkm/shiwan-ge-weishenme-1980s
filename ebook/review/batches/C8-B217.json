@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "C8-B217",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:121"
+  ],
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:121": "155eea6aab21c613e4e23060930973bc77529e19ad4ae9b67e29dbd002c034a5"
+  },
+  "created_at": "2026-12-21T00:16:21.792475+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_2:121"
+  ],
+  "findings": [
+    "F050"
+  ],
+  "unresolved": [
+    "F050: the measured historical plant-regulator solution/application in p004 is outside this partial OCR scope. Original archive, existing p004 and exclusion remain unchanged; no excerpt or whole review seal."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/121.json",
+    "review/records/article-C8-B217-plants_2-121-partial.json",
+    "review/batches/C8-B217.json",
+    "review/evidence/pilot/c8-b217-tomato-byline.png",
+    "review/records/mapping-C8-B217-plants_2-folios-240-241.json",
+    "review/evidence/mapping/c8-b217-plants-ii-folio-pdf-240.png",
+    "review/evidence/mapping/c8-b217-plants-ii-folio-pdf-241.png",
+    "review/evidence/pilot/c8-b217-tomato-p001.png",
+    "review/evidence/pilot/c8-b217-tomato-p002.png"
+  ],
+  "reviewed_pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "record_ids": [
+    "article-C8-B217-植物_2-121-partial",
+    "mapping-C8-B217-植物_2-folios-240-241"
+  ],
+  "observations": [
+    "Restored native signed author and independently visible missing particles only. Added proof of two native page folios without changing publication eligibility."
+  ],
+  "next_action": "Continue separate OCR queue; retain active hold and no reader excerpt."
+}

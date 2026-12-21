@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B225",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:009"
+  ],
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:009": "14f12e9a7120444046d7a1682e67f77820d2b43244e1543c293dd9f586dc1ce4"
+  },
+  "created_at": "2026-12-21T00:21:21.457Z",
+  "completed": [
+    "医学_2:009"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:009": "article-C8-B225-医学_2-009-full"
+  },
+  "findings": [
+    "F126"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/009.json",
+    "review/records/article-C8-B225-medicine_2-009-full.json",
+    "review/records/mapping-C8-B225.json",
+    "review/batches/C8-B225.json",
+    "source/context/illus.json",
+    "review/coverage/medicine_2.json",
+    "review/findings/F126.json",
+    "assets/restored/medicine_2/009-child-eye-alignment.png",
+    "assets/restored/medicine_2/009-eye-muscle-tug.png",
+    "review/evidence/pilot/c8-b225-eye-muscle-wording.png",
+    "review/evidence/pilot/c8-b225-med2-p0030-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    29,
+    30
+  ],
+  "record_ids": [
+    "article-C8-B225-医学_2-009-full",
+    "mapping-C8-B225"
+  ],
+  "observations": [
+    "Verified the complete original article against native PDF 29–30 / printed 15–16, including title, byline, all continuations and original paragraph separation, two native illustrations, unchanged original treatment discussion and next article boundary. The historical eye-covering and surgery discussion is preserved in the original, not recommended as current care.",
+    "Printed 15: heading, p001–p002, p003 opening and both original uncaptioned illustrations.",
+    "Printed 16, observed by mapping-C8-B225: p003 continuation, p004 plus separately indented p004a, unchanged p005, 杨敬文 byline, then independent 《为什么会患沙眼？》 title."
+  ],
+  "next_action": "Present sourced pediatric ophthalmology guidance before p005. Do not present the historical text as a home patching or surgical recommendation."
+}

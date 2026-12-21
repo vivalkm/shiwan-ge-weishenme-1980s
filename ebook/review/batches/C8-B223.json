@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B223",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:012"
+  ],
+  "pdf_pages": [
+    34
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:012": "8708b3c70595849173686ceac40bc2091b75b5ff21a9fc70c29ce48d8628f29a"
+  },
+  "created_at": "2026-12-21T00:18:39.392954+00:00",
+  "completed": [
+    "医学_2:012"
+  ],
+  "sealed_articles": {
+    "医学_2:012": "article-C8-B223-医学_2-012-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/012.json",
+    "review/coverage/medicine_2.json",
+    "review/records/article-C8-B223-medicine_2-012-full.json",
+    "review/batches/C8-B223.json",
+    "review/evidence/pilot/c8-b223-eyelid-twitch-byline.png",
+    "review/records/mapping-C8-B223-medicine_2-folio-34.json",
+    "review/evidence/mapping/c8-b223-medicine-ii-folio-pdf-34.png"
+  ],
+  "reviewed_pdf_pages": [
+    34
+  ],
+  "record_ids": [
+    "article-C8-B223-医学_2-012-full",
+    "mapping-C8-B223-医学_2-folio-34"
+  ],
+  "observations": [
+    "Corrected legacy overwide source extent to actual single page and exact original wording. F128 relates to historic nonspecific drug advice; add a conspicuous separate modern caution before release."
+  ],
+  "next_action": "Link folio proof, reconcile candidate page35 and coverage fingerprint, and validate article only with current medication safety context."
+}
