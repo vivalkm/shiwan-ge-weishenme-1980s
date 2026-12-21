@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B385-植物_2-154-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:154",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "e7945d5ff6f3524a406eab08a9825cb6b2b210eeb52ef41915878b4844c0e617",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:39:41.824Z",
+  "method": "Direct full native PDF97 page boundary check plus enlarged comparison of all text, individual picture labels/caption and printed byline within this one original standalone article. Preserved exact historic narrative; no new procedures added.",
+  "pdf_pages": [
+    97
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "standalone native article title and boundary",
+      "before": "Present only as the independently headed second text inside held legacy :042.",
+      "after": "Restored as :154 on one native printed page with distinct title and 谢云桂 original credit; no change to existing archive :042 or independent successors.",
+      "why": "The native question has its own heading, independently printed credit and neighboring distinct titles."
+    },
+    {
+      "target": "p002 / p003",
+      "before": "甘薯块根里；薯块会腐烂。",
+      "after": "甘薯的块根里；薯块会腐烂的。",
+      "why": "Both instances of 的 appear in the original and were omitted by legacy OCR."
+    },
+    {
+      "target": "p002 illustration and native caption",
+      "before": "Native cutaway not present in any standalone source.",
+      "after": "Complete original labeled art after p002, with separately printed caption transcribed exactly once.",
+      "why": "The whole illustrated cutaway and caption belong to the :154 article, not adjacent :043."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed p82/PDF97 opens with the independent titled question 《为什么甘薯会越藏越甜？》, then four prose paragraphs and the sole cutaway. The topic is distinctly separate from the preceding ridges article already live as :152, and ends with its own 谢云桂 credit before 《为什么会有僵甘薯？》/active :043. Directly checked the whole independent native article. Restore the printed 的 after 甘薯 in p002 and the final 的 before p003's stop; do not modernize the original science or reporting. Keep the word-specific historical explanation in original paragraphs."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b385-sweet-potato-original.png",
+      "sha256": "e936803f6150db3842e159c9f33056e9480da6d39f5fbe45c33499f2cf94c660",
+      "pdf_pages": [
+        97
+      ]
+    }
+  ]
+}

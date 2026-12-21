@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B384",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:082"
+  ],
+  "pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:082": "5a672a007c501fa83e3a1d2d2b5839d0b9c3954605f629f1ee8e154a62379581"
+  },
+  "created_at": "2026-12-21T02:39:30.619Z",
+  "completed": [
+    "医学_2:082"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:082": "article-C8-B384-医学_2-082-full"
+  },
+  "findings": [
+    "F153"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/082.json",
+    "review/records/article-C8-B384-医学_2-082-full.json",
+    "review/records/mapping-C8-B384.json",
+    "review/batches/C8-B384.json",
+    "assets/restored/医学_2/082-salt-crystallization.png",
+    "review/evidence/pilot/c8-b384-cloudy-urine-heading.png",
+    "review/evidence/pilot/c8-b384-cloudy-urine-byline.png",
+    "review/evidence/pilot/c8-b384-medicine-2-p0147-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "record_ids": [
+    "article-C8-B384-医学_2-082-full",
+    "mapping-C8-B384"
+  ],
+  "observations": [
+    "Folio132: compared exact separate title below previous closing credit and every visible word of p001 and opening p002; prior article credit 汪道新 is not the target credit.",
+    "Folio133: compared p002 continuation, p003 and start of p004. Complete unlabeled three-flask original belongs to p002 salt-crystallization demonstration, immediately at the PDF146–147 turn; placed adjacent to the complete paragraph without splitting the source sentence.",
+    "Folio134: compared p004 continuation, p005 and native recovered two-person credit 杜敏联　史镇洪. Next distinct enuresis title is outside article. Historical sample testing is documentary, not diagnostic guidance.",
+    "Reader admission requires accessible modern warnings before p004 and p005 explaining the unreliability of historical self-testing and the use of qualified healthcare evaluation."
+  ],
+  "next_action": "Link the new printed folio proof to coverage, resolve F153 against the modern note and original proof, check the figure occurs once in the rendered reader, and verify the p004 and p005 caution anchors."
+}

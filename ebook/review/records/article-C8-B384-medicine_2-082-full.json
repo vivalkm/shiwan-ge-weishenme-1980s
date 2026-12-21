@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B384-医学_2-082-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:082",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "d0a770a69b673a7931cb1474c057bc22db910342393c463b89ade57e4b2e8d1b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:39:30.619Z",
+  "method": "Compared full distinct original in native source PDF146–148 with digital title, native byline, body, exact extent, and illustration; no independent caption, explicit formula, or table. Attached a single complete native illustration to its own article. Stray previous-article author corrected. Whole archived wording preserved with separate modern correction for old diagnostic claims.",
+  "pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "汪道新",
+      "after": "杜敏联　史镇洪",
+      "why": "The native dual credit is printed at the end of the target on PDF148, before the next independently headed article; the prior attribution belongs to the previous article."
+    },
+    {
+      "target": "p005",
+      "before": "长期大量过多结晶尿",
+      "after": "长期大量过多的结晶尿",
+      "why": "Restored the native particle 的 on PDF148."
+    },
+    {
+      "target": "fig-salt-crystallization",
+      "before": "No inline original",
+      "after": "Complete native uncaptained three-flask illustration after p002, before p003",
+      "why": "Native PDF147 contains the original figure near the p002 continuation. Raster source [110,145,586,332] at 1.1× grayscale; no separate printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Folio132: compared exact separate title below previous closing credit and every visible word of p001 and opening p002; prior article credit 汪道新 is not the target credit."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Folio133: compared p002 continuation, p003 and start of p004. Complete unlabeled three-flask original belongs to p002 salt-crystallization demonstration, immediately at the PDF146–147 turn; placed adjacent to the complete paragraph without splitting the source sentence."
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Folio134: compared p004 continuation, p005 and native recovered two-person credit 杜敏联　史镇洪. Next distinct enuresis title is outside article. Historical sample testing is documentary, not diagnostic guidance."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b384-cloudy-urine-heading.png",
+      "sha256": "829e54f1f448ef968a64a9b233137e57f3ad8e22cdaa294e57eb87a3ff610758",
+      "pdf_pages": [
+        146
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b384-cloudy-urine-byline.png",
+      "sha256": "8a154b4b8adfd6da9e4b2ce841e678cab48df3eebe2f7c6b6c0385ab74e80579",
+      "pdf_pages": [
+        148
+      ]
+    }
+  ]
+}

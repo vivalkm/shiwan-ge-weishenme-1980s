@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,771 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,773 |
-| Figures in the reader | 2,806 |
+| Scan-verified original articles | 1,773 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,775 |
+| Figures in the reader | 2,808 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 145 |
+| Review-index entries without an available reader article | 144 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -157,6 +157,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 048 与 127。白斑篇按确认方案在两处加提示；《肌肉可以搬家吗？》按原书篇界独立，后接两篇仍存档。
 - 最近全文收录：植物 I 153。原书薄荷篇对照 PDF 238–239，恢复两幅原图，现代提示置于历史外用说法前。
 - 最近全文收录：医学 I 112。海水篇全文对照 PDF 195–196，保留原图，在过时求生说法前附安全提示。
+- 最近全文收录：医学 II 082。正文、实际署名和食盐类比图对照 PDF 146–148；原书试验前提示勿在家照做。
+- 最近全文收录：植物 II 154。甘薯储藏独立篇对照 PDF 97，恢复原窖图及图注，旧地窖前加安全说明。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
@@ -170,7 +172,7 @@ question for manual review rather than counting a partial fix as admission.
 | 数学 I 067 | 134 纸圈、135 逻辑加法 | 后接的电灯开关例 |
 | 气象 I 091 | 143 台风眼 | 后接的台风中心方位篇 |
 | 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
-| 植物 II 042 | 152 甘薯作垄 | 后接的甘薯储藏篇 |
+| 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇独立收录；其他原文仍留在旧合并档 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
 | 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
 | 植物 I 097 | 151 黄连、153 薄荷 | 两篇均按其原书篇界独立收录；旧合并档不重复收录 |
