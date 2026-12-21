@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,799 |
-| Searchable reader entries | 1,799 |
-| Figures in the reader | 2,851 |
+| Scan-verified original articles | 1,800 |
+| Searchable reader entries | 1,800 |
+| Figures in the reader | 2,852 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 124 |
+| Review-index entries without an available reader article | 123 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -184,6 +184,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 016。对照 PDF 39–40 核实杨敬文署名、全文及本篇原图。篇首说明化学品入眼应立即冲洗、不自行中和，旧处置段及原图旁加回链。
 - 最近全文收录：[C8-B438](../ebook/review/batches/C8-B438.json) — 医学 II 023《为什么挖耳是种坏习惯？》，PDF 48–49／原书 34–35。保留完整原图、署名和「耵聍」原注音；末段旧建议前加提示。
 - 最近全文收录：[C8-B437](../ebook/review/batches/C8-B437.json) — 医学 II 031《鲠了鱼刺怎么办？》，PDF 60–61／原书 46–47。还原两组原图和「鲠」原注音证据，旧处理段前放提示，后一处旧说法附回链。
+- 最近全文收录：[C8-B439](../ebook/review/batches/C8-B439.json) — 医学 II 052《桑毛虫皮炎是怎么回事？》，PDF 96–98／原书 82–84，恢复完整原图和原书篇界；旧防治与旧护理段前加提示及回链。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

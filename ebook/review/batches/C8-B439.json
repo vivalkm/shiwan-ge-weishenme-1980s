@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B439",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:052"
+  ],
+  "pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:052": "6d5863a648265d0c76cd7b30886c51bd2c6c3155f35bcb9abd17380d93ebdb33"
+  },
+  "created_at": "2026-12-21T05:30:18.719394+00:00",
+  "completed": [
+    "医学_2:052"
+  ],
+  "sealed_articles": {
+    "医学_2:052": "article-C8-B439-医学_2-052-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/052.json",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json",
+    "review/findings/F145.json",
+    "review/records/article-C8-B439-医学_2-052-full.json",
+    "review/records/mapping-C8-B439-医学_2-folios-83-84.json",
+    "review/batches/C8-B439.json",
+    "review/evidence/pilot/c8-b439-dermatitis-folio-83.png",
+    "review/evidence/pilot/c8-b439-dermatitis-folio-84.png",
+    "assets/restored/医学_2/052-windborne-caterpillar-hairs.png"
+  ],
+  "reviewed_pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "record_ids": [
+    "article-C8-B439-医学_2-052-full",
+    "mapping-C8-B439-医学_2-folios-83-84",
+    "mapping-folio-evidence-recheck-医学_2-wave1-2026-12-18"
+  ],
+  "observations": [
+    "Original title, 李树莱 credit and entire native text and illustration checked. Printed85 lies wholly in the adjacent piece. Separate approved warnings precede p004 and p005; source no longer uses the clipped gallery variant."
+  ],
+  "next_action": "Integrate two warnings and refreshed coverage, build frozen reader and verify article, art and notices in reading/search/print."
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B439-医学_2-052-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:052",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "ff24711663011fad89f2e900f20b13f8f9de1593f7fb5b6b7c8c67b8fb6b9e4f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:30:18.719394+00:00",
+  "method": "Visually checked all native text, exact ending/author and complete uncaptained illustration on PDF 96–98 / printed 82–84. The native text ends at 李树莱, not the following standalone bruise article. Modern health and pest control notes remain separate from the printed original.",
+  "pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001a, p003, p004",
+      "before": "OCR omitted the separator in the fruit list and three native 的 particles.",
+      "after": "Restored the original punctuation and possessives without changing sense or historical wording.",
+      "why": "Direct native comparison, PDF97–98."
+    },
+    {
+      "target": "fig-windborne-caterpillar-hairs",
+      "before": "Legacy gallery clipped the illustration to a fragment.",
+      "after": "Restored a complete original uncaptained image alongside its related original explanation.",
+      "why": "Direct native crop PDF97 / printed83. Accessibility description is not a printed caption."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "85",
+      "after": "84",
+      "why": "Native PDF98 / printed84 closes with 李树莱. PDF99 / printed85 begins the next distinct article."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 96,
+      "view": "full_page",
+      "note": "Printed 82: standalone heading and entire opening following the preceding author credit."
+    },
+    {
+      "pdf_page": 97,
+      "view": "full_page",
+      "note": "Printed 83: native text, uncaptained complete figure and continuation at the page end."
+    },
+    {
+      "pdf_page": 98,
+      "view": "full_page",
+      "note": "Printed 84: continuation, complete ending text and native author 李树莱."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b263-dermatitis-opening.png",
+      "sha256": "cc2b832d8bea45905ea860788b704131560fd41364f71a17bb3504cbb295ba65",
+      "pdf_pages": [
+        96
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b263-dermatitis-byline.png",
+      "sha256": "9cf0f8924071f9266723dddc0a9b0fc331fd3f208fd51fded1c837cf2094f892",
+      "pdf_pages": [
+        98
+      ]
+    }
+  ]
+}
