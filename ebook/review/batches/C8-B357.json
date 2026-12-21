@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "C8-B357",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:105"
+  ],
+  "pdf_pages": [
+    183,
+    184,
+    185
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:105": "505fef29ba20088039a078725414b74673781ed0e1f09f63865620b5d6c8ca27"
+  },
+  "created_at": "2026-12-21T02:19:03.965Z",
+  "completed": [
+    "医学_2:105"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:105": "article-C8-B357-医学_2-105-full"
+  },
+  "findings": [
+    "F164"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/105.json",
+    "review/records/article-C8-B357-medicine_2-105-full.json",
+    "review/records/mapping-C8-B357.json",
+    "review/batches/C8-B357.json",
+    "assets/restored/medicine_2/105-menstrual-historical-diet.png",
+    "review/evidence/pilot/c8-b357-menstruation-heading.png",
+    "review/evidence/pilot/c8-b357-menstruation-opening-p001.png",
+    "review/evidence/pilot/c8-b357-menstruation-ordinary-p002.png",
+    "review/evidence/pilot/c8-b357-menstruation-p004-historical-continuation.png",
+    "review/evidence/pilot/c8-b357-menstruation-numbered-paragraph-boundary.png",
+    "review/evidence/pilot/c8-b357-menstruation-native-ending.png",
+    "review/evidence/pilot/c8-b357-medicine-2-p0183-folio.png",
+    "review/evidence/pilot/c8-b357-medicine-2-p0184-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    183,
+    184,
+    185
+  ],
+  "record_ids": [
+    "article-C8-B357-医学_2-105-full",
+    "mapping-C8-B357"
+  ],
+  "observations": [
+    "Printed folio169: distinct title, p001–p003 and first numbered paragraph start. Native text and punctuation, with classical quote and ordinary physiology, checked.",
+    "Printed folio170: first numbered paragraph continues; original full illustration aligned beside it, and separate p004a starts with 第二. Verified Third paragraph p005 and opening of Fourth p006. Historical language intact, not current advice.",
+    "Printed folio171: p006 continuation, Fifth paragraph p007, verified 乐秀珍 byline, then distinct next heading 《吸烟对人体有哪些害处？》.",
+    "Modern clinical safety and historically outdated diet/hygiene context must precede the relevant original statements; do not present the archived prose or image as current health advice."
+  ],
+  "next_action": "Remove the trailing legacy gallery duplicate, reconcile the two folios, verify modern warnings appear before the relevant historical prose and art, and confirm availability in the reader."
+}

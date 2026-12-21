@@ -1,6 +1,6 @@
 {
   "id": "F164",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -18,8 +18,16 @@
     "医学_2:105"
   ],
   "summary": "Potentially harmful historical clinical reassurance; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B357-医学_2-105-full",
+    "mapping-C8-B357"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:37:09.744763+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Full native text and figure verified. Prominent sourced modern context addresses delayed menarche, prolonged bleeding, and hygiene. No original prose was removed.",
+  "resolved_at": "2026-12-21T02:20:15.618493+00:00",
+  "resolved_article_ids": [
+    "医学_2:105"
+  ]
 }

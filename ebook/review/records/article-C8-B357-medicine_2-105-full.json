@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B357-医学_2-105-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:105",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f0efc9ccaa5afc680260857701b35fe9f9e55d40950dcb0ae4adb3946eca7788",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:19:03.965Z",
+  "method": "Compared the complete native article, including all printed numbered paragraphs, original illustration and integral signs, title, byline, and next article boundary. No standalone formulas, tables or captions. Native illustration PDF184 Rect(39,131,284,324), grayscale 1.55×. Older clinical reassurance and hygiene interpretations remain original historical text, with separate modern evidence-based warnings before their affected contexts.",
+  "pdf_pages": [
+    183,
+    184,
+    185
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "祖国医学经典著作",
+      "after": "祖国医学的经典著作",
+      "why": "The exact original printed glyph or punctuation is visible in the native source crop."
+    },
+    {
+      "target": "p002",
+      "before": "感到恐惧和紧张弄得",
+      "after": "感到恐惧和紧张，弄得",
+      "why": "The exact original printed glyph or punctuation is visible in the native source crop."
+    },
+    {
+      "target": "p004",
+      "before": "有月经量多而崩",
+      "after": "有的月经量多而崩",
+      "why": "The exact original printed glyph or punctuation is visible in the native source crop."
+    },
+    {
+      "target": "p004",
+      "before": "除非有经量特别多",
+      "after": "除非有的经量特别多",
+      "why": "The exact original printed glyph or punctuation is visible in the native source crop."
+    },
+    {
+      "target": "p004",
+      "before": "初潮已二、三年了症况",
+      "after": "初潮已二、三年了，症况",
+      "why": "The exact original printed glyph or punctuation is visible in the native source crop."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "乐秀珍",
+      "why": "Exact original closing byline, PDF185/folio171."
+    },
+    {
+      "target": "p004 / p004a",
+      "before": "first and second numbered paragraphs merged",
+      "after": "first and second numbered paragraphs separated",
+      "why": "PDF184 has a separate indented 第二 paragraph. Preserve both printed parts and all historical propositions."
+    },
+    {
+      "target": "fig-menstrual-historical-diet",
+      "before": "trailing oversimplified legacy gallery crop",
+      "after": "one complete original inline picture after the first paragraph p004 and before p004a",
+      "why": "Original top-left PDF184 art is beside the continuation of the first numbered paragraph; original integral food-item signs retained and no invented caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 183,
+      "view": "full_page",
+      "note": "Printed folio169: distinct title, p001–p003 and first numbered paragraph start. Native text and punctuation, with classical quote and ordinary physiology, checked."
+    },
+    {
+      "pdf_page": 184,
+      "view": "full_page",
+      "note": "Printed folio170: first numbered paragraph continues; original full illustration aligned beside it, and separate p004a starts with 第二. Verified Third paragraph p005 and opening of Fourth p006. Historical language intact, not current advice."
+    },
+    {
+      "pdf_page": 185,
+      "view": "full_page",
+      "note": "Printed folio171: p006 continuation, Fifth paragraph p007, verified 乐秀珍 byline, then distinct next heading 《吸烟对人体有哪些害处？》."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-heading.png",
+      "sha256": "4b359f3c4dfd3a927e7250fef0d2ce356e5ee57ba3a6af2567a5a56f6d9b574d",
+      "pdf_pages": [
+        183
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-opening-p001.png",
+      "sha256": "d861577b280625fc4fc0a333df6612aa3ae17c0927e5f63cdaf3f775442c0cca",
+      "pdf_pages": [
+        183
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-ordinary-p002.png",
+      "sha256": "c1476dc5c17d23121c21b41f0572314c82c2e8b6c3cb2b7bff80a2f6092de72b",
+      "pdf_pages": [
+        183
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-p004-historical-continuation.png",
+      "sha256": "6e73e09f25c40149196e0f7fc684933f103e14eaed036f78cd9c2f699ada9f53",
+      "pdf_pages": [
+        184
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-numbered-paragraph-boundary.png",
+      "sha256": "f897cdb703990fafc1dc1ce8b321edce4cc5e4ce07a6e6bbc4d1bcba7cf97eec",
+      "pdf_pages": [
+        184
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-menstruation-native-ending.png",
+      "sha256": "7205ffa4c56b0b41217fff06f9e4dee961eee632f3364e3de48378b0f626d811",
+      "pdf_pages": [
+        185
+      ]
+    }
+  ]
+}

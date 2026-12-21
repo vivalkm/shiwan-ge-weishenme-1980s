@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B362",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:098"
+  ],
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:098": "bc6c1643e790b74e119406bd97ad0bfaa8cfd29099718f2c96eeac73862a7b07"
+  },
+  "created_at": "2026-12-21T02:17:08.762Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:098"
+  ],
+  "findings": [
+    "F023"
+  ],
+  "unresolved": [
+    "F023 remains open. Independently safe cultural/food-use opening spelling only; no review or change of the held medicinal material, extents, illustrations, or reader eligibility."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/098.json",
+    "review/records/article-C8-B362-plants_1-098-partial.json",
+    "review/batches/C8-B362.json"
+  ],
+  "reviewed_pdf_pages": [
+    239
+  ],
+  "record_ids": [
+    "article-C8-B362-植物_1-098-partial"
+  ],
+  "observations": [
+    "Native safe opening crop Rect(432,753,619,792), 2.7× gray rendered PNG SHA256 1e65b4b27b78c5f93fb24c63c6de02d616909720953c08955deee97efc699feb proves 药 on printed PDF239/224. One glyph only; no change in disclosure scope."
+  ],
+  "next_action": "Retain current publication hold and untouched later original wording."
+}

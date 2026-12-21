@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B357",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:19:03.965Z",
+  "method": "Read visible printed folios at 1.65× in PDF183 Rect(567,889,627,946) and PDF184 Rect(73,894,130,948); confirmed body classification separately.",
+  "observations": [
+    {
+      "pdf_page": 183,
+      "printed_page": 169,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Visible folio169 at lower right. Opens 医学_2:105."
+    },
+    {
+      "pdf_page": 184,
+      "printed_page": 170,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Visible folio170 at lower left. Interior continuation of 医学_2:105 from PDF183 into PDF185."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b357-medicine-2-p0183-folio.png",
+      "sha256": "00500690ced126c8dbf2fde387964e5b825ab88789d95b4066d509a7ee00ab30",
+      "pdf_pages": [
+        183
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b357-medicine-2-p0184-folio.png",
+      "sha256": "1c1ae1ba3b98b241da5bf4a51c3336c14b26ee712e00d0d6cbdd9bc7999c12b6",
+      "pdf_pages": [
+        184
+      ]
+    }
+  ]
+}
