@@ -1,6 +1,6 @@
 {
   "id": "F141",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -18,8 +18,16 @@
     "医学_2:045"
   ],
   "summary": "Unsafe blanket historical infant dietary and clinical guidance; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B394-医学_2-045-full",
+    "mapping-C8-B394-医学_2-folios-71-72"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:32:40.735987+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Full native original verified. The original historical food restriction and vaccinia advice are retained with a prominent modern correction and a repeat link; they are not instructions for routine infant diet or vaccination.",
+  "resolved_at": "2026-12-21T02:49:30.215753+00:00",
+  "resolved_article_ids": [
+    "医学_2:045"
+  ]
 }

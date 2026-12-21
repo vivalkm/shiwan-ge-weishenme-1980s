@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,776 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,778 |
+| Scan-verified original articles | 1,777 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,779 |
 | Figures in the reader | 2,813 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 141 |
+| Review-index entries without an available reader article | 140 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -162,6 +162,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 I 036。原书正文、署名和血型图对照 PDF 76–79；早期简化配血说法以前置现代提示与原文区分。
 - 最近全文收录：植物 II 108。原书 PDF 218–219 正文、原署名和三幅图逐项核对；旧试尝说法前加食用安全提示。
 - 最近全文收录：物理 I 012。正文、署名、原图对照 PDF 37–38；在开头及篇末标明旧后轮刹车说法不能套用于现代车辆。
+- 最近全文收录：医学 II 045。全文和署名对照 PDF 85–87；婴儿饮食和历史牛痘说法前各有现代提示或回链。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
@@ -173,6 +174,9 @@ question for manual review rather than counting a partial fix as admission.
 | 归档条目 | 已收录的独立条目 | 仍未收录的内容 |
 | --- | --- | --- |
 | 数学 I 067 | 134 纸圈、135 逻辑加法 | 后接的电灯开关例 |
+| 医学 I 029 | 137 蒙头睡觉 | 相邻归档内容 |
+| 物理 I 086 | 129 飞船返回地面 | 相邻归档内容 |
+| 植物 II 061 | 151 葵花向日 | 相邻归档内容 |
 | 气象 I 091 | 143 台风眼 | 后接的台风中心方位篇 |
 | 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
 | 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇独立收录；其他原文仍留在旧合并档 |

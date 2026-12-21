@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B394-医学_2-045-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:045",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "aa0d03f0307d8e331173ee4f1cf7397dadb6bb9eb1d2ee02c8203bb67e6263ca",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:48:05.862Z",
+  "method": "Compared the complete printed article on Medicine II PDF85–87 / printed71–73, from the distinct new heading below the preceding article's credit to the native 史镇洪 signature and next heading. Restored native title punctuation, author attribution, gaps in OCR and the printed numbered paragraph division. Original historical material is retained without modernization of claims, with two distinct current clarifications added separately by the editor.",
+  "pdf_pages": [
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "heading and author",
+      "before": "Heading lacked closing quote; OCR had attributed the preceding article's author 邱志芳 to this one.",
+      "after": "Restore 为什么有的婴儿会生“奶癣”？ and correct native author 史镇洪.",
+      "why": "PDF85 clearly shows previous 邱志芳 signature above this title, while PDF87 shows this title's own 史镇洪 credit before the next separate heading."
+    },
+    {
+      "target": "p002, p004 and p008 proofreading",
+      "before": "Several omitted grammatical characters, a missing separator and a glued numbered list item.",
+      "after": "Restore printed particles, native comma and the duplicated wash verb, preserve separate item 一 as p008 across PDF86–87 and item 二 as p008a on PDF87.",
+      "why": "Full visual comparison shows the original numbered list break and omitted glyphs. No original food, prevention or care assertion was modified."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed71. Author credit of the previous article appears directly above this article's independent heading. Current native heading, p001 and beginning of p002 occupy the lower part. There is no original artwork in this scope."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed72. Continuation of p002 and p003–p007, then item 一 begins at p008 and spans to PDF87. Plain text; original headings and examples do not constitute a clinical procedure."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed73. End of p008, separate dietary item 二 at p008a, historical smallpox-vaccine item 三 at p009, p010–p011 and own 史镇洪 credit, followed by the next independent title. No artwork. The two historical topics are anchored separately for modern editorial context."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C8-B394-医学_2-045-title.png",
+      "pdf_pages": [
+        85
+      ],
+      "sha256": "ee404b40934b5914a2217502fd13f5fdd533c237339c450a1930588e12ad382b"
+    },
+    {
+      "path": "review/evidence/pilot/C8-B394-医学_2-045-terminal.png",
+      "pdf_pages": [
+        87
+      ],
+      "sha256": "b2ddf5b54b57a3705df7fc584f668ac487fb784b516c2274be08d4c75a61d595"
+    }
+  ]
+}

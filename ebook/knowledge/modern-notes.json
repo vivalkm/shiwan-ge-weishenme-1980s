@@ -6905,7 +6905,11 @@
             "p008",
             "p011"
           ]
-        }
+        },
+        "protectedBlocks": [
+          "p009",
+          "p010"
+        ]
       }
     },
     {
@@ -6946,7 +6950,38 @@
             "p001",
             "p006"
           ]
-        }
+        },
+        "protectedBlocks": [
+          "p004"
+        ]
+      }
+    },
+    {
+      "articleId": "医学_2:045",
+      "articleTitle": "为什么有的婴儿会生“奶癣”？",
+      "contentSha256": "aa0d03f0307d8e331173ee4f1cf7397dadb6bb9eb1d2ee02c8203bb67e6263ca",
+      "note": {
+        "text": "婴儿湿疹与皮肤屏障、遗传和环境等因素有关。食物过敏可能同时存在，但是否需要调整饮食应由儿科医生评估。原书所说的「种牛痘」指当时的天花疫苗，对湿疹患者有特定风险，并不是对今天所有儿童疫苗的禁忌。",
+        "sources": [
+          {
+            "title": "美国儿科学会：儿童湿疹新版建议",
+            "url": "https://www.healthychildren.org/English/news/Pages/treating-eczema-aap-updates-recommendations-to-manage-common-yet-complex-skin-disease.aspx"
+          },
+          {
+            "title": "美国疾控中心：天花疫苗的特定禁忌",
+            "url": "https://www.cdc.gov/smallpox/hcp/vaccines/contraindications.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要仅因湿疹自行让婴儿忌口，也不要按原书对「种牛痘」的提醒自行推迟或跳过常规儿童疫苗；请咨询儿科医生。",
+          "affectedBlocks": [
+            "p008a",
+            "p009"
+          ]
+        },
+        "protectedBlocks": [
+          "p002"
+        ]
       }
     }
   ]
