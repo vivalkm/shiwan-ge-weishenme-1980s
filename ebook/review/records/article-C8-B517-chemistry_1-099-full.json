@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B517-化学_1-099-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:099",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "926e17dfaa1554eb8b4d52de4877bced27215f869ab3344f0af0ffa0e9098ad0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:06:40.154Z",
+  "method": "逐段对照 PDF 209–211（原书 195–197），核实五段正文、王缉民署名、唯一完整无独立图注的原图及篇界。原书说明玻璃装饰，不含化学制备、分离、扩散或施用于人体；工厂意外逸散是说明性文字。旧工艺和储存建议有重大危险，须另置现代警示，不新增处理条件。",
+  "pdf_pages": [
+    209,
+    210,
+    211
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "旧 OCR 有混入杂字及缺漏，署名重复在末段。",
+      "after": "按原页还原字符、虚词、末句和独立署名；未增工艺步骤或条件。",
+      "why": "PDF 210／原书 196。"
+    },
+    {
+      "target": "p005",
+      "before": "旧 OCR 有混入杂字及缺漏，署名重复在末段。",
+      "after": "按原页还原字符、虚词、末句和独立署名；未增工艺步骤或条件。",
+      "why": "PDF 211／原书 197。"
+    },
+    {
+      "target": "fig-historical-glass-etching",
+      "before": "旧篇末索引只保留上方元素和成品的裁片。",
+      "after": "恢复原书整幅竖排玻璃工艺插图，图内字样保留，不另造图注。",
+      "why": "PDF 210／印刷 196 插图属于本篇、与 p002 相邻。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "印刷 195：前篇李培俊署名后另起本题，p001 开头。"
+    },
+    {
+      "pdf_page": 210,
+      "view": "full_page",
+      "note": "印刷 196：p001 续、p002、p003 开头；左边唯一原图完整，无独立图注。图框（PDF 点）[54,365,257,890]，240 DPI 灰度。"
+    },
+    {
+      "pdf_page": 211,
+      "view": "full_page",
+      "note": "印刷 197：p003 续，p004、p005 与王缉民署名；下题为《玻璃能做成浑身是孔吗？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b517-chemistry-1-099-p0209-heading.png",
+      "sha256": "4e050c74e7e63365ef6f065599410a834eba26186236955ff2fd37ed2308ba88",
+      "pdf_pages": [
+        209
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b517-chemistry-1-099-p0211-byline.png",
+      "sha256": "8b668535802a5a3ec564545ac0d0c009ac3df9dabd815d625be9d1833b0a438a",
+      "pdf_pages": [
+        211
+      ]
+    }
+  ]
+}

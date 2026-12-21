@@ -8883,6 +8883,36 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "化学_1:099",
+      "articleTitle": "玻璃上的花纹是怎样刻出来的？",
+      "contentSha256": "926e17dfaa1554eb8b4d52de4877bced27215f869ab3344f0af0ffa0e9098ad0",
+      "note": {
+        "text": "磨砂效果来自玻璃表面的微小凹凸使光散射。原书介绍的氢氟酸蚀刻是专业工艺，不适合在家复现；要做有花纹的玻璃，日常可使用成品贴膜等不接触蚀刻剂的方案。",
+        "sources": [
+          {
+            "title": "美国国家职业安全卫生研究所：氟化氢及氢氟酸伤害",
+            "url": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750030.html"
+          },
+          {
+            "title": "内华达大学里诺分校：实验室氢氟酸安全",
+            "url": "https://www.unr.edu/ehs/program-areas/laboratory-safety/chemical-hygiene/hydrofluoric-acid"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家照做，也不要采用原书的旧容器做法。氢氟酸接触皮肤或进入眼睛、吸入蒸气都可能造成严重伤害，疼痛还可能延迟。怀疑接触时应立即联系当地急救或中毒咨询，不要等出现症状。",
+          "affectedBlocks": [
+            "p002",
+            "fig-historical-glass-etching",
+            "p005"
+          ]
+        },
+        "protectedBlocks": [
+          "p002",
+          "p005"
+        ]
+      }
     }
   ]
 }
