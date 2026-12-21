@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "C8-B481",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:156"
+  ],
+  "pdf_pages": [
+    246,
+    247,
+    248
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:156": "bf325b7b32ddc585b81cdf4f1b7d57628f71414e7dfb8f0ce8e3181903dd5024"
+  },
+  "created_at": "2026-12-21T17:21:16.304Z",
+  "completed": [
+    "植物_1:156"
+  ],
+  "sealed_articles": {
+    "植物_1:156": "article-C8-B481-植物_1-156-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/植物_1/156.json",
+    "source/volumes/植物_1.json",
+    "review/coverage/植物_1.json",
+    "review/records/article-C8-B481-植物_1-156-full.json",
+    "review/records/mapping-C8-B481-植物_1-folio-232.json",
+    "review/evidence/pilot/C8-B481-植物_1-247-folio.png",
+    "assets/restored/植物_1/156-poria-and-pine-root-sections.png",
+    "assets/restored/植物_1/156-poria-on-pine-roots.png",
+    "review/findings/F025.json",
+    "review/batches/C8-B481.json"
+  ],
+  "reviewed_pdf_pages": [
+    246,
+    247,
+    248
+  ],
+  "record_ids": [
+    "article-C8-B481-植物_1-156-full",
+    "mapping-C8-B481-植物_1-folio-232"
+  ],
+  "observations": [
+    "从 :100 的第二个独立原书篇界恢复茯苓篇，保留既有 :150 和旧合并归档。核实顺庆生署名、整段原文与两幅无图注原图；历史食药用真菌栽培的范围明确为采伐后残留松根，不是接种活树。PDF247 的原书页码为 232。"
+  ],
+  "next_action": "刷新源篇界与 PDF247 页映射，确认公开阅读、搜索和版式只收录 :150、:156 两篇原书文章，不重复收录旧 :100。"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B481-植物_1-156-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:156",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "bf325b7b32ddc585b81cdf4f1b7d57628f71414e7dfb8f0ce8e3181903dd5024",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-21T17:21:16.304Z",
+  "method": "Compared the separately headed original in the native scan from heading to signature, restoring its continuous paragraph across both page seams. Checked every line, both uncaptioned illustrations, and the separately signed articles on either side. The book describes ordinary cultivation on woody roots left after felling, not introduction into living standing pines. No printed pronunciation gloss, table or formula was present.",
+  "pdf_pages": [
+    246,
+    247,
+    248
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "article identity and byline",
+      "before": "Second article embedded in archived legacy 植物_1:100; attributed only by the shared record.",
+      "after": "Independent 植物_1:156《茯苓是植物的块根吗？》 (顺庆生).",
+      "why": "The standalone heading follows the independently signed :150; its own signed close precedes the :101 heading."
+    },
+    {
+      "target": "p001",
+      "before": "Legacy OCR split the opening at the folio turn, misrecognized 白霉 and omitted several original characters and punctuation.",
+      "after": "Complete continuous native paragraph from PDF 246–248, including the original historical wording.",
+      "why": "Direct native comparison fixes the OCR and preserves the exact paragraph seam."
+    },
+    {
+      "target": "illustrations",
+      "before": "Legacy gallery associates a partial PDF 247 image and erroneous prose pseudo-caption with :100.",
+      "after": "Two complete uncaptained source figure groups on PDF 247 under :156; no added caption or duplicate gallery.",
+      "why": "Restored the two independent portions at the closest paragraph boundary without splitting the sole original paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "Printed 231; exact standalone Poria heading follows the preceding signed Eucommia article. First line of p001 starts after the heading and continues over the folio turn."
+    },
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Printed 232; p001 continues without a paragraph break. Two uncaptained drawing groups: left cross-section pair (Rect(55,103,202,426)); lower-right roots (Rect(300,626,618,890)); both 2× gray, with no neighboring prose. Exact folio supported by separate mapping record."
+    },
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Printed 233; p001 continues and closes at signed 顺庆生 before the next independent heading 《天麻为什么无根无叶？》. In the cultivation passage the introduction explicitly limits the historical examples to the residual roots of felled trees."
+    }
+  ],
+  "images": []
+}

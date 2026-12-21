@@ -9,18 +9,18 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,830 |
-| Searchable reader entries | 1,830 |
-| Figures in the reader | 2,901 |
-| Sourced modern notes (not including contextual safety notes) | 178 |
+| Scan-verified original articles | 1,831 |
+| Searchable reader entries | 1,831 |
+| Figures in the reader | 2,903 |
+| Sourced modern notes (not including contextual safety notes) | 179 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 96 |
 
-Seven of these old IDs are complete splits whose originals are already readable.
+Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-88 legacy rows for review, not 88 confirmed independent missing originals.
+87 legacy rows for review, not 87 confirmed independent missing originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -236,6 +236,7 @@ question for manual review rather than counting a partial fix as admission.
 - 全文核对：[C8-B478](../ebook/review/batches/C8-B478.json) — 物理 I 082《火箭是怎样飞上天的？》，PDF 171–173／原书 157–159；核实徐青山署名、原篇界与正文，恢复火箭发射与作用力示意两幅原图。
 - 全文核对：[C8-B479](../ebook/review/batches/C8-B479.json) — 化学 I 080《为什么有些金属一遇水就会燃烧或爆炸？》，PDF 175–176／原书 161–162；确认刘有常署名、恢复三幅原图。课堂演示原文照录，另加现代实验室提示。
 - 全文核对：[C8-B480](../ebook/review/batches/C8-B480.json) — 气象 I 128《气压为什么时刻在变化？》，PDF 262–263／原书 247–248；核实束家欣署名、恢复三幅原图。托里拆利的历史实验原文照录，附汞蒸气风险和无汞气压计补注。
+- 全文核对：[C8-B481](../ebook/review/batches/C8-B481.json) — 植物 I 156《茯苓是植物的块根吗？》，PDF 246–248／原书 231–233；按原篇界独立收录顺庆生原文，恢复两组原图。旧合并条目 100 中的两篇均已分别收录。
 - Next: 优先复核未收录条目。标准课堂演示并非排除依据；按原页判断具体内容，将实验室安全说明放在相关段落旁，不改原文。疑点仍按篇名、原页和具体问题提交 Lincoln。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
@@ -258,7 +259,7 @@ question for manual review rather than counting a partial fix as admission.
 | 植物 I 097 | 151 黄连、153 薄荷 | 两篇均按其原书篇界独立收录；旧合并档不重复收录 |
 | 医学 II 120 | 127 肌肉可以搬家吗、128 为什么烫伤后不可以乱涂红药水或紫药水？、129 为什么人烫伤后，有的要包扎，有的不要包扎？ | 三篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 I 092 | 152 蟹爪水仙、154 水仙变色 | 两篇按原书篇界独立收录，旧合并档不重复收录 |
-| 植物 I 100 | 150 杜仲树皮 | 后接的茯苓篇 |
+| 植物 I 100 | 150 杜仲树皮、156 茯苓 | 两篇各按原书篇界收录，合并底稿不重复展示 |
 
 ## Review rules
 

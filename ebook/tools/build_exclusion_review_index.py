@@ -9,7 +9,7 @@ from verified_reader_scope import Frozen, PREFIX, dataset, require, sha, trusted
 BASE = 'f6f4e1007ae100353f8c8816759f192bfb05e40c'
 DIGEST = 'd584a521bb2a347410e3a1d95c43f0aef4539d0bebdced971818fbecaa975d87'
 # Complete native split coverage is confirmed; do not keep assigning the legacy ID.
-COMPLETE_LEGACY_SPLITS = {'医学_1:029','数学_1:067','植物_1:092','植物_1:097','植物_2:042','气象_1:091','医学_2:120'}
+COMPLETE_LEGACY_SPLITS = {'医学_1:029','数学_1:067','植物_1:092','植物_1:097','植物_1:100','植物_2:042','气象_1:091','医学_2:120'}
 # Owner's decision documented in docs/ocr-verification-status.md: keep only
 # the published upper-volume version of the same-title article.
 OWNER_ARCHIVE_ALTERNATIVES = {'医学_2:070': ('医学_1:105', '阅读上册版')}
@@ -170,7 +170,7 @@ def build(root,reader):
                         '医学_2:120': ('医学_2:127','医学_2:128','医学_2:129'),
                         '物理_1:086': ('物理_1:129',),
                         '医学_1:029': ('医学_1:137','医学_1:138'),
-                        '植物_1:100': ('植物_1:150',),
+                        '植物_1:100': ('植物_1:150','植物_1:156'),
                     }
                     if aid in restored_splits:
                         recovered=[]
