@@ -18,6 +18,9 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Review-index entries without an available reader article | 101 |
 
 Seven of these old IDs are complete splits whose originals are already readable.
+One more, Medicine II 070, is intentionally archived by the owner’s decision;
+the standard reader retains the verified Medicine I 105 version. This leaves
+93 legacy rows for review, not 93 confirmed independent missing originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -228,7 +231,7 @@ question for manual review rather than counting a partial fix as admission.
 - 正文插图归位：[C8-B473](../ebook/review/batches/C8-B473.json) — 气象 I 098，PDF 208／原书 193；完整的海陆风组图移至 p003 与 p004 之间，原文与图像不变。
 - 正文插图归位：[C8-B475](../ebook/review/batches/C8-B475.json) — 化学 I 002，PDF 20／原书 6；成分对照图移至对应举例后的段落间，不拆原段，不另造图注。
 - 待审索引采用已有原页证据中的确切篇名修正，不改变收录状态，也不开放待审正文。
-- Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
+- Next: 优先复核未收录条目。Lincoln 确认化学 I 080（PDF 175–176）与 126（PDF 264–266）属于原理或历史叙述；两篇分别按原页复核全文和图文，核实后再收录。其他条目继续分卷处理。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

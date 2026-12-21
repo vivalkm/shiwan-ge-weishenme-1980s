@@ -1,6 +1,9 @@
 import unittest
 
-from build_exclusion_review_index import PREFIX, archive_titles, sha
+from html import unescape
+from urllib.parse import parse_qs, urlparse
+
+from build_exclusion_review_index import PREFIX, archive_titles, owner_archive_link, sha
 
 
 class ArchiveTitleTests(unittest.TestCase):
@@ -64,6 +67,41 @@ class ArchiveTitleTests(unittest.TestCase):
         second.update(id='conflict', changes=[{'target':'title','before':self.old,'after':'冲突题名'}])
         self.objects[PREFIX + 'review/records/conflict.json'] = second
         self.assertEqual(self.corrections(), {})
+
+
+class OwnerArchiveLinkTests(unittest.TestCase):
+    archived = '医学_2:070'
+    target = '医学_1:105'
+
+    def setUp(self):
+        self.data = {
+            'meta': {'id': '《十万个为什么》医学_1'},
+            'historicalRoutes': {'byId': {self.target: {'n': 1}}},
+            'articles': [{'sourceId': self.target, 'verification': {'status': 'verified'}}],
+        }
+
+    def load_volume(self, volume):
+        self.assertEqual(volume, '医学_1')
+        return self.data
+
+    def test_links_only_to_verified_alternative(self):
+        link = owner_archive_link(self.archived, {self.target}, self.load_volume)
+        url = unescape(link.split('"')[1])
+        self.assertEqual(urlparse(url).path, 'index.html')
+        self.assertEqual(parse_qs(urlparse(url).fragment), {
+            'v': [self.data['meta']['id']], 'id': [self.target],
+        })
+        self.assertTrue(link.endswith('>阅读上册版</a>'))
+
+    def test_normal_unresolved_entries_get_no_link(self):
+        self.assertIsNone(owner_archive_link('医学_2:090', set(), self.load_volume))
+
+    def test_invalid_target_cannot_get_link(self):
+        with self.assertRaisesRegex(ValueError, 'not fully verified'):
+            owner_archive_link(self.archived, set(), self.load_volume)
+        self.data['articles'][0]['verification']['status'] = 'editorial_excerpt'
+        with self.assertRaisesRegex(ValueError, 'Missing normal route'):
+            owner_archive_link(self.archived, {self.target}, self.load_volume)
 
 
 if __name__ == '__main__':

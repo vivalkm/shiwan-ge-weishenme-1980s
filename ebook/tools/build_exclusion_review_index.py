@@ -10,6 +10,30 @@ BASE = 'f6f4e1007ae100353f8c8816759f192bfb05e40c'
 DIGEST = 'd584a521bb2a347410e3a1d95c43f0aef4539d0bebdced971818fbecaa975d87'
 # Complete native split coverage is confirmed; do not keep assigning the legacy ID.
 COMPLETE_LEGACY_SPLITS = {'医学_1:029','数学_1:067','植物_1:092','植物_1:097','植物_2:042','气象_1:091','医学_2:120'}
+# Owner's decision documented in docs/ocr-verification-status.md: keep only
+# the published upper-volume version of the same-title article.
+OWNER_ARCHIVE_ALTERNATIVES = {'医学_2:070': ('医学_1:105', '阅读上册版')}
+
+
+def reader_volume(reader, vid):
+    raw=(reader/'data/vols'/physical(f'{vid}.js')).read_text(encoding='utf8')
+    return json.loads(raw.split('=',1)[1].strip().removesuffix(';'))
+
+
+def owner_archive_link(aid, verified, load_volume):
+    choice=OWNER_ARCHIVE_ALTERNATIVES.get(aid)
+    if choice is None:
+        return None
+    target, label=choice
+    require(target in verified,'Owner-selected reading alternative is not fully verified')
+    data=load_volume(target.split(':',1)[0])
+    n=data['historicalRoutes']['byId'][target]['n']
+    require(type(n) is int and 0<n<=len(data['articles'])
+            and data['articles'][n-1]['sourceId']==target
+            and data['articles'][n-1]['verification']['status']=='verified',
+            'Missing normal route for owner-selected reading alternative')
+    url='index.html#'+urlencode({'v':data['meta']['id'],'id':target})
+    return f'<a href="{escape(url,quote=True)}">{escape(label)}</a>'
 
 def is_heading_crop(image, page):
     """Review-record v1 names the evidence scope in the PNG path."""
@@ -110,13 +134,14 @@ def build(root,reader):
         corrections=archive_titles(f,{aid:originals[aid] for aid in blocked.intersection(cohort) if aid in originals})
         for v in volumes:
             vid=v['id']
-            raw=(reader/'data/vols'/physical(f'{vid}.js')).read_text(encoding='utf8')
-            data=json.loads(raw.split('=',1)[1].strip().removesuffix(';'))
+            data=reader_volume(reader, vid)
             legacy={t[0]:t[1] for t in v['legacy_volume']['toc']}
             rows=[]
             for aid in cohort:
                 if not aid.startswith(vid+':'): continue
                 n=data['historicalRoutes']['byId'][aid]['n']
+                require(aid not in OWNER_ARCHIVE_ALTERNATIVES or n is None,
+                        'Owner-archived original unexpectedly has a normal route')
                 if n is not None:
                     require(type(n) is int and 0<n<=len(data['articles']),'Invalid route index')
                     a=data['articles'][n-1]
@@ -161,6 +186,10 @@ def build(root,reader):
                             title += '<br>已恢复独立原文：'+'、'.join(recovered)
                         if aid in COMPLETE_LEGACY_SPLITS and len(recovered)==len(restored_splits[aid]):
                             state='旧底稿：独立原文均已收录'
+                    alternative=owner_archive_link(aid, verified, lambda volume_id: reader_volume(reader, volume_id))
+                    if alternative:
+                        title += '<br>'+alternative
+                        state='按决定仅存档'
                 counts[state]+=1
                 rows.append(f'<tr><td>{escape(aid)}</td><td>{title}</td><td>{escape(reasons[aid])}</td><td>{state}</td></tr>')
             if rows:
