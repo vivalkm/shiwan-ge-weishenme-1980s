@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:18:03.582Z",
+  "id": "mapping-C8-B480-气象_1-folios-247-248",
+  "kind": "page_mapping",
+  "method": "核对 PDF262 与 PDF263 原页下端完整可见的印刷页码。",
+  "observations": [
+    {
+      "pdf_page": 262,
+      "printed_page": 247,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码247。"
+    },
+    {
+      "pdf_page": 263,
+      "printed_page": 248,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码248。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b480-folio-247.png",
+      "sha256": "56f96f1d823a342b65d241e3deb1b7c182738d25da986544a81ef063dac03480",
+      "pdf_pages": [
+        262
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b480-folio-248.png",
+      "sha256": "513b67a4e881bd690a14ae927ab44b2ba8d565e147ee88fd781079298ef27afa",
+      "pdf_pages": [
+        263
+      ]
+    }
+  ]
+}

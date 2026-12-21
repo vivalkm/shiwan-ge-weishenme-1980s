@@ -8084,6 +8084,34 @@
           "p006"
         ]
       }
+    },
+    {
+      "articleId": "气象_1:128",
+      "articleTitle": "气压为什么时刻在变化？",
+      "contentSha256": "0bdd9f169cb7bc458e3a6386ec00976ac94dca95fe8a779e96ff7f0aa52e7acc",
+      "note": {
+        "text": "托里拆利的历史实验说明大气有压力。今天测量气压不必使用水银；例如，无液气压计用密封金属盒随气压变化产生的形变来读数。",
+        "sources": [
+          {
+            "title": "美国环保署：汞及其蒸气的健康风险",
+            "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+          },
+          {
+            "title": "美国国家气象局：无液气压计",
+            "url": "https://www.weather.gov/media/epz/mesonet/CWOP-OfficialGuide.pdf"
+          }
+        ],
+        "safety": {
+          "warning": "原书在讲历史实验，不是让读者复做。水银在室温下就会蒸发，汞蒸气无色无味，吸入会伤害身体。不要在家仿制这套装置，也不要接触洒出的水银；观察气压可以用不含汞的气压计。",
+          "affectedBlocks": [
+            "p002",
+            "fig-historical-pressure-experiment"
+          ]
+        },
+        "protectedBlocks": [
+          "p002"
+        ]
+      }
     }
   ]
 }

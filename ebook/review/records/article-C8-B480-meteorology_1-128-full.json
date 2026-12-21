@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:18:03.582Z",
+  "id": "article-C8-B480-气象_1-128-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:128",
+  "content_sha256": "0bdd9f169cb7bc458e3a6386ec00976ac94dca95fe8a779e96ff7f0aa52e7acc",
+  "result": "verified",
+  "method": "逐段对照 PDF262–263（印刷247–248），核对篇名、束家欣署名、五段正文、历史单位和三幅无独立图注的原图；确认 PDF264 另起毫巴篇。历史叙述照录，现代提示不属于原书。",
+  "pdf_pages": [
+    262,
+    263
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "大气层边缘空气柱重量",
+      "after": "大气层边缘空气柱的重量",
+      "why": "原书印刷248有「的」。"
+    },
+    {
+      "target": "illustrations",
+      "before": "篇末旧图库包括两幅不完整图和一幅完整补图。",
+      "after": "重新按原页裁出完整的前两幅；复用第三幅，三图放回相应正文位置，无另造图注、无重复篇末图。",
+      "why": "PDF262右下、PDF263左上与左下三幅原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 262,
+      "view": "full_page",
+      "note": "印刷247：本篇标题，p001、p002 与右下原图。"
+    },
+    {
+      "pdf_page": 263,
+      "view": "full_page",
+      "note": "印刷248：p003 至 p005、束家欣署名及左侧上下两幅原图。本篇至署名止。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b184-pressure-author.png",
+      "sha256": "a4929f8881e1a9dbf7bde45d734d9d83e4d2f37e1cad69a0749d6cd35b6e84b9",
+      "pdf_pages": [
+        263
+      ]
+    }
+  ]
+}
