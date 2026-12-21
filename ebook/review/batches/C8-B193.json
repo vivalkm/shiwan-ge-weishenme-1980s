@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B193",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:137"
+  ],
+  "pdf_pages": [
+    279,
+    280,
+    281
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:137": "e59b366f7364a24ef704563849af2f908f9c2a387c16918f5c983367e04c49b1"
+  },
+  "created_at": "2026-12-21T00:00:12.932Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:137"
+  ],
+  "findings": [
+    "F065"
+  ],
+  "unresolved": [
+    "F065 remains open: the separate historical lightning-capture arrangement and its existing gallery content are outside this partial review and were not edited, reconstructed or admitted."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/137.json",
+    "review/records/article-C8-B193-meteorology_1-137-partial.json",
+    "review/batches/C8-B193.json",
+    "assets/restored/meteorology_1/137-tornado-illustration.png",
+    "review/evidence/pilot/c8-b193-atmospheric-energy-author.png"
+  ],
+  "reviewed_pdf_pages": [
+    279,
+    280,
+    281
+  ],
+  "record_ids": [
+    "article-C8-B193-气象_1-137-partial"
+  ],
+  "observations": [
+    "Checked the opening heading, independent weather-energy discussion, full tornado artwork and original byline on PDF 279–281 / printed 264–266. The tornado is a harmless meteorological illustration, bound inline with the paragraph it illustrates. No source extent changed."
+  ],
+  "next_action": "Keep F065 and full-article publication state unchanged. Native tornado drawing and authorship alone were fixed."
+}

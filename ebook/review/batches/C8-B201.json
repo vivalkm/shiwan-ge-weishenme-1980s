@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B201",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:069"
+  ],
+  "pdf_pages": [
+    166,
+    167
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:069": "f2dc42b64bbd4c38584e46df16b24b977feb0ceb69908a5f259ccccce263b695"
+  },
+  "created_at": "2026-12-21T00:05:43.665Z",
+  "completed": [
+    "植物_1:069"
+  ],
+  "remaining": [],
+  "findings": [
+    "F015"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/069.json",
+    "assets/restored/plants_1/069-cactus-root-forms.png",
+    "assets/restored/plants_1/069-cactus-saguaro-rider.png",
+    "review/findings/F015.json",
+    "review/records/article-C8-B201-plants_1-069-full.json",
+    "review/records/mapping-C8-B201-plants_1-folio-152.json",
+    "review/evidence/pilot/C8-B201-plants_1-folio-152.png",
+    "review/batches/C8-B201.json"
+  ],
+  "reviewed_pdf_pages": [
+    166,
+    167
+  ],
+  "record_ids": [
+    "article-C8-B201-植物_1-069-full",
+    "mapping-C8-B201-植物_1-folio-152"
+  ],
+  "sealed_articles": {
+    "植物_1:069": "article-C8-B201-植物_1-069-full"
+  },
+  "observations": [
+    "印刷第151–152页，附真实页脚152及三幅图；印刷第153页已经是下一篇。",
+    "原书旧式野外饮水说法不当作现行安全建议，发布前在 p004 加来源明确的现代警示。"
+  ],
+  "next_action": "核对范围后同步共享页码资料，添加现代安全提示再发布该篇。"
+}

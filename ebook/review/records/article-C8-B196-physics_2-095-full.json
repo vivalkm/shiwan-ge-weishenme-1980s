@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B196-物理_2-095-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:095",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "8bd9b1ff858668b792c921f3a65ae312967676c8c514855bf690ef57f860d3b7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:01:13.935181+00:00",
+  "method": "Visually checked complete original PDF 171–173 / printed 157–159 against all body paragraphs, heading, both original artwork groups, physical terms and numbers, distinct neighboring boundaries and signed authorship. Historical description of heating magnets is preserved as original, not suggested as an at-home experiment.",
+  "pdf_pages": [
+    171,
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "烧红的磁铁为什么吸不住铁町？",
+      "after": "烧红的磁铁为什么吸不住铁钉？",
+      "why": "Restore native title: printed last character is 钉."
+    },
+    {
+      "target": "author",
+      "before": "朱章",
+      "after": "周启",
+      "why": "朱章 signs the preceding article before this title on PDF 171. Current body is signed 周启 on PDF 173."
+    },
+    {
+      "target": "fig-magnet-nails",
+      "before": "missing original drawing",
+      "after": "assets/restored/物理_2/095-magnet-nails.png",
+      "why": "Restored original uncaptioned drawing next to the relevant original paragraph, without adding or altering a demonstration."
+    },
+    {
+      "target": "fig-heated-magnet",
+      "before": "missing original drawing",
+      "after": "assets/restored/物理_2/095-heated-magnet.png",
+      "why": "Restored original uncaptioned drawing next to the relevant original paragraph, without adding or altering a demonstration."
+    },
+    {
+      "target": "p004",
+      "before": "磁性？一切",
+      "after": "磁性？ 一切",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "分子组成。",
+      "after": "分子组成的。",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    },
+    {
+      "target": "p004",
+      "before": "但是由于",
+      "after": "但是，由于",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    },
+    {
+      "target": "p005",
+      "before": "运动产生磁效应",
+      "after": "运动产生的磁效应",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    },
+    {
+      "target": "p006",
+      "before": "一种是铁磁性材料在",
+      "after": "一种是铁磁性材料，在",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    },
+    {
+      "target": "p007",
+      "before": "铁钉磁化：相互",
+      "after": "铁钉磁化，相互",
+      "why": "Exact original wording, punctuation, or separate paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed 157: signature 朱章 belongs to prior article; current original title and p001–p004, opening p004b, and illustrated cold magnet."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Printed 158 confirmed by lower left source folio. p004b continuation, p005–p006 and start p007; original hot illustration, no separate captions."
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "Printed 159: p007 continuation then p008/p009 and signed 周启 before distinct next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b196-magnetic-heat-byline.png",
+      "sha256": "f70b41a2140dfcac6085262162cd1131c23015b3322d7e6e27d510de805c1473",
+      "pdf_pages": [
+        173
+      ]
+    }
+  ]
+}

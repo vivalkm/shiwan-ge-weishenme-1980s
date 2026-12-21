@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B193-气象_1-137-partial",
+  "kind": "article_transcription",
+  "article_id": "气象_1:137",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "ae95aacd877c1208aec9f8e5f664483f5608643c71408a8a2b239b0f51a7b502",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:00:12.932Z",
+  "method": "Checked the opening heading, independent weather-energy discussion, full tornado artwork and original byline on PDF 279–281 / printed 264–266. The tornado is a harmless meteorological illustration, bound inline with the paragraph it illustrates. No source extent changed.",
+  "pdf_pages": [
+    279,
+    280,
+    281
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王鹏飞 (preceding article)",
+      "after": "许以平",
+      "why": "Tight native crop of the actual ending credit on PDF 281."
+    },
+    {
+      "target": "fig-tornado-illustration",
+      "before": "Original PDF 280 weather figure missing.",
+      "after": "Full original uncaptioned illustration placed after p006.",
+      "why": "Native scan positions the figure alongside the tornado discussion and before the separate conclusion material."
+    }
+  ],
+  "unresolved": [
+    "F065 remains open: the separate historical lightning-capture arrangement and its existing gallery content are outside this partial review and were not edited, reconstructed or admitted."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b193-atmospheric-energy-author.png",
+      "sha256": "1c464d0b39993979b99dacff1cfbfebf71a5a6624c1ab54d317fbc6565f17bb3",
+      "pdf_pages": [
+        281
+      ]
+    }
+  ]
+}

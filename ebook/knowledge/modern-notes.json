@@ -5594,6 +5594,109 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "物理_2:065",
+      "articleTitle": "用冰能取火吗？",
+      "contentSha256": "5ad1104889eb5c0abf98d6a231bab85b605abd37d038f64a4643b467789b25ee",
+      "note": {
+        "text": "把光线会聚起来会让能量集中在更小的区域，这是原书要说明的光学原理，不是家庭取火的建议。",
+        "sources": [
+          {
+            "title": "美国 NASA：太阳观测的眼睛安全",
+            "url": "https://science.nasa.gov/eclipses/safety/"
+          }
+        ],
+        "safety": {
+          "warning": "不要照做书中的演示，也不要用任何会聚光线的物件对着太阳看或指向人。聚集的阳光能点燃物品、灼伤皮肤，也可能永久损伤眼睛。",
+          "affectedBlocks": [
+            "p004",
+            "p007"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:084",
+      "articleTitle": "保险丝为什么能保险？",
+      "contentSha256": "f07075711c6c579dd997ed4c546f63aa99b2fbfeb9d8409c8fc9f5c624c96d6f",
+      "note": {
+        "text": "电流过大时，合适的保险丝会熔断，从而切断电路。用普通铜丝代替就可能失去过流保护；保险丝反复熔断也可能是在提示电路有故障。",
+        "sources": [
+          {
+            "title": "美国消费品安全委员会：家庭线路与保险丝安全",
+            "url": "https://www.cpsc.gov/s3fs-public/518.pdf"
+          }
+        ],
+        "safety": {
+          "warning": "不要照原书自行拆开配电箱或换保险丝，也不能用铜丝等替代。仅关掉一个开关不能证明箱内处处无电；请让大人找持证电工检查。",
+          "affectedBlocks": [
+            "p001",
+            "p002"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:095",
+      "articleTitle": "烧红的磁铁为什么吸不住铁钉？",
+      "contentSha256": "8bd9b1ff858668b792c921f3a65ae312967676c8c514855bf690ef57f860d3b7",
+      "note": {
+        "text": "加热会打乱铁磁材料内部磁矩的有序排列。超过材料自身的居里温度后，它会失去铁磁性；不同材料的居里温度不同。",
+        "sources": [
+          {
+            "title": "加州理工学院《费曼物理学讲义》：磁性材料",
+            "url": "https://www.feynmanlectures.caltech.edu/II_37.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家加热磁铁或铁钉来验证。烧红的金属会严重烫伤人，也可能点燃周围物品。",
+          "affectedBlocks": [
+            "p002",
+            "p008"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "植物_1:053",
+      "articleTitle": "为什么花有各种不同的颜色？",
+      "contentSha256": "81ac40f3cfcaf003dd6150521c5d2cfb20f7cd389e52d520cfeaad7f43b0cc63",
+      "note": {
+        "text": "有些花青素的颜色会随周围酸碱度变化。花色还受色素种类、浓度和细胞环境的影响，并不是所有花遇酸都会变成同一种颜色。",
+        "sources": [
+          {
+            "title": "美国农业部农业研究局：色素与花色的研究",
+            "url": "https://agresearchmag.ars.usda.gov/1996/jul/pigment/"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家照原书给花汁加化学试剂。试剂有可能刺激或灼伤眼睛和皮肤。",
+          "affectedBlocks": [
+            "p005"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "植物_1:069",
+      "articleTitle": "仙人掌之类植物为什么多肉多刺？",
+      "contentSha256": "ba183f8bb173c7f1173918d6af6c118f8283eed1b348adca76c38ce2896c8cd3",
+      "note": {
+        "text": "肉质茎储水是仙人掌适应干旱的方式，不表示里面的液体适合喝。误饮某些仙人掌汁液可能引起呕吐或腹泻，让缺水更严重。",
+        "sources": [
+          {
+            "title": "亚利桑那-索诺拉沙漠博物馆：沙漠植物与仙人掌饮水误区",
+            "url": "https://www.desertmuseum.org/center/edu/faq_desert.php"
+          }
+        ],
+        "safety": {
+          "warning": "不要把野生仙人掌当作水源，也不要饮用或试吃不认识的野生植物。",
+          "affectedBlocks": [
+            "p004"
+          ]
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B200",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:086"
+  ],
+  "pdf_pages": [
+    155,
+    156
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:086": "e4480a6d9306ca9c5fbf9acb4bc2240eb3f1754a926f15f663a8f8f913db01be"
+  },
+  "created_at": "2026-12-21T00:03:42.053656+00:00",
+  "completed": [],
+  "remaining": [
+    "物理_2:086"
+  ],
+  "findings": [
+    "F094"
+  ],
+  "unresolved": [
+    "F094: hazardous historical mains-wiring procedure is outside partial OCR scope. Existing source body/publication state remains unchanged, no excerpt or full seal."
+  ],
+  "changed_files": [
+    "source/articles/physics_2/086.json",
+    "review/records/article-C8-B200-physics_2-086-partial.json",
+    "review/batches/C8-B200.json",
+    "review/evidence/pilot/c8-b200-fluorescent-title.png",
+    "review/records/mapping-C8-B200-physics_2-folio-156.json",
+    "review/evidence/mapping/c8-b200-physics-ii-folio-pdf-156.png"
+  ],
+  "reviewed_pdf_pages": [
+    155,
+    156
+  ],
+  "record_ids": [
+    "article-C8-B200-物理_2-086-partial",
+    "mapping-C8-B200-物理_2-folio-156"
+  ],
+  "observations": [
+    "Corrected an independent exact title OCR plus newly documented native page mapping; existing body, hold, and admission unchanged."
+  ],
+  "next_action": "Continue independent OCR queue. Do not reconstruct hazardous wiring or publish excerpts."
+}

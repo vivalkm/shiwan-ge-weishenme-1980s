@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B194",
+  "status": "blocked",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:006"
+  ],
+  "pdf_pages": [
+    21,
+    22
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:006": "ba0c58052d1b049c259a02db7d4630fe3fe30c075b257a08e0caa244fe65cafb"
+  },
+  "created_at": "2026-12-21T00:01:31.761Z",
+  "completed": [],
+  "remaining": [
+    "物理_2:006"
+  ],
+  "findings": [
+    "F086"
+  ],
+  "unresolved": [
+    "保留原始档案，原书压力容器操作与设备不作校对或转录发布，F086 仍开放。"
+  ],
+  "changed_files": [
+    "source/articles/physics_2/006.json",
+    "review/records/article-C8-B194-physics_2-006-partial.json",
+    "review/batches/C8-B194.json"
+  ],
+  "reviewed_pdf_pages": [
+    21,
+    22
+  ],
+  "record_ids": [
+    "article-C8-B194-物理_2-006-partial"
+  ],
+  "observations": [
+    "PDF21（印刷第7页）：仅核对原书篇名及导入问题。",
+    "PDF22（印刷第8页）：仅核对普通结尾食品科学段和原署名（俞乐）。",
+    "页码范围无变动；仅修正非操作性的漏字、标点和作者。"
+  ],
+  "next_action": "保持 F086 待审和当前阅读器状态，不复原或发布操作部分。"
+}

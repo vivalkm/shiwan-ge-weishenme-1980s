@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B198-植物_1-053-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:053",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "81ac40f3cfcaf003dd6150521c5d2cfb20f7cd389e52d520cfeaad7f43b0cc63",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:06:36.998Z",
+  "method": "Compared complete native title, seven paragraphs, all three illustration units and their original labels, and 叶永烈 byline against PDF 127–129 / printed 112–114. Native illustration material is fully restored while historical color-change discussion remains original, with current chemical safety and pigment science separate.",
+  "pdf_pages": [
+    127,
+    128,
+    129
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001, p002, p005",
+      "before": "A duplicated stem recognition around the first page turn and missing punctuation.",
+      "after": "Restored the printed ellipsis and exact closing clause at the first page turn, plus two original commas.",
+      "why": "Full native prose compared across PDF 127–129."
+    },
+    {
+      "target": "Illustrations and paragraph sources",
+      "before": "Three trailing incomplete gallery crops omitted embedded labels; no paragraph folio assignments.",
+      "after": "Restored full drawings and their original labels inline, and mapped each original body paragraph.",
+      "why": "Native page context confirms ownership, placement and all printed labels; no article extent change."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Printed 112, Rect(52,98,674,944): current native heading and p001 opening start below the previous credited article."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Printed 113, opening sentence continuation, p002–p004 and p005 start. Full trio 2.1× grayscale Rect(126,140,628,432), labels 石榴 / 梨花 / 迎春花 left to right."
+    },
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Printed 114: p005 continuation, p006–p007, closing 叶永烈 credit. Morning glory and hibiscus crops 2.1× grayscale Rect(82,111,285,315) and Rect(338,572,624,873), native 牵牛花 / 芙蓉花 labels."
+    }
+  ],
+  "images": []
+}

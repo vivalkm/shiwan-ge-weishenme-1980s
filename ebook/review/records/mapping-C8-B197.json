@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B197",
+  "kind": "page_mapping",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:01:44.072Z",
+  "method": "Read the visible native printed folios in page-specific 1.7× lower-margin evidence crops. Compared whole scans to identify the source article boundaries separately.",
+  "observations": [
+    {
+      "pdf_page": 152,
+      "printed_page": 138,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Lower-left margin clearly shows printed 138. The previous article concludes before the new heading for 物理_2:084, which starts here."
+    },
+    {
+      "pdf_page": 153,
+      "printed_page": 139,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Lower-right margin clearly shows printed 139. 物理_2:084 continues from PDF152 and concludes on this page. PDF154 starts separate 物理_2:085."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b197-physics-2-p0152-folio.png",
+      "sha256": "5940a778245e60badbbfb8deddf7ab5714e2b389da8d58b5091e7db41aed8cb4",
+      "pdf_pages": [
+        152
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b197-physics-2-p0153-folio.png",
+      "sha256": "0d96b913ce949500bcc401e8a04a23c3302185a37eac7b50fc6819ada463f0b7",
+      "pdf_pages": [
+        153
+      ]
+    }
+  ]
+}

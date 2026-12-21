@@ -1,6 +1,6 @@
 {
   "id": "F093",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "物理_2",
@@ -16,9 +16,17 @@
     "物理_2:084"
   ],
   "summary": "Unsafe historical mains fuse procedure; original archive unchanged.",
-  "evidence_record_ids": ["article-C8-B004-物理_2-084-partial"],
-
+  "evidence_record_ids": [
+    "article-C8-B004-物理_2-084-partial",
+    "article-C8-B197-物理_2-084-full",
+    "mapping-C8-B197"
+  ],
   "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
   "recorded_at": "2026-12-18T01:10:09.198442+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete original and narrower native extent confirmed, including printed gé and bì reading evidence, and the protection diagram. Modern advice before the original cautions against working inside electrical equipment or improvising fuses.",
+  "resolved_at": "2026-12-21T00:07:04.137886+00:00",
+  "resolved_article_ids": [
+    "物理_2:084"
+  ]
 }

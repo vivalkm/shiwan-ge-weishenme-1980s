@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B197-物理_2-084-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:084",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "f07075711c6c579dd997ed4c546f63aa99b2fbfeb9d8409c8fc9f5c624c96d6f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:02:45.973Z",
+  "method": "Compared native PDF 152–153 in full, from previous byline through :084's last line and original 吴麟初 credit. Checked PDF154 starts separate :085. Restored the explanatory two-panel overcurrent diagram from PDF153 Rect(122,536,610,707), 1.25× grayscale, with no invented caption. Verified printed pronunciation 镉〔gé〕 and 铋〔bì〕; removed malformed inline OCR as evidence is separately recorded and the current pinyin converter yields both readings. Historical household remarks are source transcription, not modern wiring or inspection advice.",
+  "pdf_pages": [
+    152,
+    153
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "不易烧断韵金属丝 … 代替它吗",
+      "after": "不易烧断的金属丝 … 代替它呢",
+      "why": "Source confirms character and final particle."
+    },
+    {
+      "target": "p002",
+      "before": "镉〔ge）、锡铋〔bi］、铅等金属合成前；切断强电流",
+      "after": "镉、锡、铋、铅等金属合成的；切断，强电流",
+      "why": "Native separator, suffix and sentence punctuation; printed gé and bì documented separately and retained by the reader pinyin toggle."
+    },
+    {
+      "target": "p004",
+      "before": "保险丝直径；通过电流有--定限度；立卸",
+      "after": "保险丝的直径；通过的电流有一定的限度；立即",
+      "why": "Exact native overcurrent prose."
+    },
+    {
+      "target": "fig-fuse-protection",
+      "before": "Omitted source artwork",
+      "after": "Native paired circuit illustrations inserted together just after associated p002",
+      "why": "The exact two-panel demonstration has no printed caption and is not a reader procedure."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "140",
+      "after": "139",
+      "why": "Distinct byline ends this article on PDF153; PDF154 begins independent :085."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "Printed p138: native title below predecessor's 山边石 credit, p001 begins. Lower-left printed folio independently bound by mapping-C8-B197."
+    },
+    {
+      "pdf_page": 153,
+      "view": "full_page",
+      "note": "Printed p139: p001 continues; p002–p005, both original scientific panels, printed glosses and 吴麟初 credit compared. This is the final :084 page. Checked PDF154 starts independent :085 with no continuation."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b197-fuse-heading.png",
+      "sha256": "b540426c7ad745d3e4b8ec5edff69653bd74dc418ac28b5a55f0cb8a01814b81",
+      "pdf_pages": [
+        152
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b197-fuse-byline.png",
+      "sha256": "5d82ee07b343a8ad5ce1395a7555f9754b7eec33f51e8f23f0eb0e31af87e42b",
+      "pdf_pages": [
+        153
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b197-cadmium-gloss.png",
+      "sha256": "01ce54118da0e0b082bc8fc753859a6cd42340f06b852a3faeb3af9d5a38392c",
+      "pdf_pages": [
+        153
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b004-bi-gloss.png",
+      "sha256": "f1cdc72314663c3704a555fdf9137fe1cae404deba48d88e93fcf902a0b28536",
+      "pdf_pages": [
+        153
+      ]
+    }
+  ]
+}

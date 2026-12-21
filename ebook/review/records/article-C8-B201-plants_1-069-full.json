@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B201-植物_1-069-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:069",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ba183f8bb173c7f1173918d6af6c118f8283eed1b348adca76c38ce2896c8cd3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:05:43.665Z",
+  "method": "原 PDF 两页逐段核对题头、语句、数字、署名、图和篇界；下一篇在下一页开头。",
+  "pdf_pages": [
+    166,
+    167
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "署名放在正文末尾",
+      "after": "许定发移入规范署名",
+      "why": "PDF167 可见独立署名。"
+    },
+    {
+      "target": "p002/p004/printed_last",
+      "before": "漏字；篇末标成第153页",
+      "after": "恢复「它喝的水」和「肉质多浆」；实际末页第152页",
+      "why": "PDF166–167核对正文；PDF168 已转入新题。"
+    },
+    {
+      "target": "figures",
+      "before": "文章正文没有三幅原图",
+      "after": "沿用原蒸腾图，补有根仙人掌和高大仙人掌原图",
+      "why": "逐幅按实际位置恢复，无独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 166,
+      "view": "full_page",
+      "note": "印刷第151页，题名和正文，留用同页已核的蒸腾比较图。"
+    },
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "印刷第152页；二图分别位于 [85,108,242,481]（SHA-256 633aa1d6a33d2caac9e4f0680a3fdb098d33773e10701ef4ccf60144d1631dc2）与 [423,624,610,904]（SHA-256 a4b2534b536637dd5365fcdfd25f6ce784c17e05e4b616e2e0ea08c32f1da9ca）；篇末作者为许定发。"
+    }
+  ],
+  "images": []
+}

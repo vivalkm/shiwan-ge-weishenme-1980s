@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B195-物理_2-065-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:065",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "5ad1104889eb5c0abf98d6a231bab85b605abd37d038f64a4643b467789b25ee",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:00:04.519Z",
+  "method": "Compared the complete original on PDF 115–116 / printed 101–102: native title, nine paragraphs, 徐青山 credit and adjacent independent heading. No original figures, formulas, tables or layout ownership changes. The historic example associated with optical refraction and focused sunlight is retained as printed and was not expanded into current fire or optical guidance.",
+  "pdf_pages": [
+    115,
+    116
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author and source pages",
+      "before": "Author omitted and paragraph PDF mappings missing.",
+      "after": "Restored native 徐青山 and exact paragraph coverage.",
+      "why": "Credit physically closes the article on PDF 116 above the next independent heading."
+    },
+    {
+      "target": "p003 / p003b",
+      "before": "The story lead and next paragraph were conflated; final noun character missing.",
+      "after": "Restored native colon, original paragraph separation and dropped character.",
+      "why": "Native indentation and wording direct from PDF 115."
+    },
+    {
+      "target": "p005 and p007",
+      "before": "Shortened particles and punctuation.",
+      "after": "Restored original particles and clauses without adding any instruction or illustration.",
+      "why": "Page transition and native wording confirmed on PDF 115–116."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 115,
+      "view": "full_page",
+      "note": "Printed 101, Rect(45,117,668,942): article heading, p001–p006 and start of p007. Separate native paragraph follows introduction to the story."
+    },
+    {
+      "pdf_page": 116,
+      "view": "full_page",
+      "note": "Printed 102, Rect(48,98,669,733): p007 continuation, p008, exact 徐青山 credit and separate heading 《为什么光可以用来控制电路？》."
+    }
+  ],
+  "images": []
+}
