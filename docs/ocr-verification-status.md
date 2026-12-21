@@ -132,6 +132,10 @@ Validation for the 001-058 re-review: the generated registry dropped from 231
 to 218 as expected. Edge verified the 13 article routes without dated notes
 and that retained notes still display at desktop and mobile widths.
 
+Validation for MN-011: Edge verified five new notes and the retained
+Morpho note with their citations at desktop and mobile widths. The two
+reviewed articles marked no note needed have no dated registry row.
+
 ## Scan follow-up checkpoint
 
 - [C8-B528](../ebook/review/batches/C8-B528.json) — 植物 I 099《洋金花为什么能麻醉？》对照 PDF 241–243（原书226–228），恢复独立原文六段、朱承伟署名、原书图及莨菪注音；另加曼陀罗中毒与现代用药补注，关闭 F024。
