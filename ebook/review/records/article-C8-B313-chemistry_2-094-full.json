@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B313-化学_2-094-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:094",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "485256b4d4801e995c4aa2b38678dd52da1d0a9d36f935685dbe1ea101a0a7c9",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:21:15.630Z",
+  "method": "Compared the already verified article with its exact native Chemistry II pages PDF196–197 / printed183–184 and inspected the two current embedded SVG rasters. Their contents and printed labels are complete. Restored their distinct native positions, keeping prose, figure bytes and screen-reader descriptions verbatim.",
+  "pdf_pages": [
+    196,
+    197
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig007 and fig008 inline order",
+      "before": "Both page 196 drawings appeared together after p003, even though p003 continues on the next page.",
+      "after": "Place fig007 after p001 and fig008 after p002, before p003. Use the same existing complete scan rasters and descriptions.",
+      "why": "On the native page, fig007 with its 喇叭纸盆 label is to the right of p001; fig008 with the 各种纸 label starts below p002, beside the initial lines of p003."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Printed183, Rect(45,93,670,947): native title, p001 with upper-right labeled speaker drawing, p002, and lower-left paper-products illustration beside p003 opening. Both existing SVG rasters match the complete art and printed labels."
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Printed184, Rect(45,92,668,788): p003 continuation and p004–p005, native 张镇芝 signature, followed by the next independent heading. Neither figure appears on this page."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B313",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:094"
+  ],
+  "pdf_pages": [
+    196,
+    197
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:094": "7f548539e61558c4b6280976603e61bbf1b5a8e4c044bf7a8564ce62be1ba70d"
+  },
+  "created_at": "2026-12-21T01:21:15.630Z",
+  "completed": [
+    "化学_2:094"
+  ],
+  "sealed_articles": {
+    "化学_2:094": "article-C8-B313-化学_2-094-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/094.json",
+    "review/records/article-C8-B313-chemistry_2-094-full.json",
+    "review/batches/C8-B313.json"
+  ],
+  "reviewed_pdf_pages": [
+    196,
+    197
+  ],
+  "record_ids": [
+    "article-C8-B313-化学_2-094-full"
+  ],
+  "observations": [
+    "Compared the already verified article with its exact native Chemistry II pages PDF196–197 / printed183–184 and inspected the two current embedded SVG rasters. Their contents and printed labels are complete. Restored their distinct native positions, keeping prose, figure bytes and screen-reader descriptions verbatim."
+  ],
+  "next_action": "Confirm the two existing art blocks each occur exactly once at the distinct positions corresponding to the printed upper and lower picture; retain the original split-page p003 intact."
+}

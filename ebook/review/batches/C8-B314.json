@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B314",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:119"
+  ],
+  "pdf_pages": [
+    283,
+    284,
+    285
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:119": "b0ad713f5793048f711d83987e9d51c407d2ca8d7f17c40a7787df90bfa40bce"
+  },
+  "created_at": "2026-12-21T01:22:04.479Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:119"
+  ],
+  "findings": [
+    "F027"
+  ],
+  "unresolved": [
+    "F027 remains open. Only two independently safe botany OCR gaps were compared. No verification or reformatting of the separately held passage, no whole-article review and no eligibility change."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/119.json",
+    "review/records/article-C8-B314-plants_1-119-partial.json",
+    "review/batches/C8-B314.json"
+  ],
+  "reviewed_pdf_pages": [
+    284,
+    285
+  ],
+  "record_ids": [
+    "article-C8-B314-植物_1-119-partial"
+  ],
+  "observations": [
+    "PDF284 / printed269, unrotated points Rect(104,717,452,804), 1.25× gray PNG SHA256 d5265c208b8ce490e18d5b2c1b5c7c303fff99d77cbfae4c5ab3336cc64ac5a0. Only safe source clause with comma and start of next printed line.",
+    "PDF285 / printed270, unrotated points Rect(245,117,605,183), 1.25× gray PNG SHA256 08932b046f67bf5ad61221da501988ef8b779e33dca4e850be52d60552517e37. Crop ends after the botanical sentence 子。, before the distinct held passage."
+  ],
+  "next_action": "Retain the existing transcription hold and no public release; do not treat partial corrections as a verified whole."
+}
