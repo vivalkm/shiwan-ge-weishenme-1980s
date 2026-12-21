@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B383-医学_1-036-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:036",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "dc0d0847e40fedb907753969df854a5414d754185b6c83d07c3cf19c856dc7d8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:41:54.557085+00:00",
+  "method": "Complete original scan verification of the title, signature, all paragraphs, ABO notation and one original chart from PDF76–79 / printed62–65. Verification is archival fidelity, not medical endorsement.",
+  "pdf_pages": [
+    76,
+    77,
+    78,
+    79
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "倪顺钧",
+      "after": "倪達",
+      "why": "Native two-glyph signature before the next article."
+    },
+    {
+      "target": "fig-abo-chart",
+      "before": "Former trailing gallery captioned with one internal chart label.",
+      "after": "Complete original chart inline after the paragraph it illustrates; original labels remain in image.",
+      "why": "The native image sits at the page turn within the same continuous paragraph, at a line break inside 红细胞. Preserve the unsplit word and paragraph, placing the chart immediately after that paragraph. The new short description is screen-reader-only."
+    },
+    {
+      "target": "p007",
+      "before": "任何类型血浆",
+      "after": "任何型的血浆",
+      "why": "Exact original wording, not new medical guidance."
+    },
+    {
+      "target": "p008",
+      "before": "任何类型血红细胞",
+      "after": "任何类型血的红细胞",
+      "why": "Exact original wording, not new medical guidance."
+    },
+    {
+      "target": "p008",
+      "before": "哪种类型血",
+      "after": "哪种类型的血",
+      "why": "Exact original wording, not new medical guidance."
+    },
+    {
+      "target": "p008",
+      "before": "全适受血者",
+      "after": "全适的受血者",
+      "why": "Exact original wording, not new medical guidance."
+    },
+    {
+      "target": "p011",
+      "before": "人类血液血型",
+      "after": "人类血液的血型",
+      "why": "Exact original wording, not new medical guidance."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 76,
+      "view": "full_page",
+      "note": "Printed62: independent title and opening paragraph."
+    },
+    {
+      "pdf_page": 77,
+      "view": "full_page",
+      "note": "Printed63: p002–p004, beginning of p005 and entire original internally labeled chart."
+    },
+    {
+      "pdf_page": 78,
+      "view": "full_page",
+      "note": "Printed64: p005 continues at the page turn, p006–p010 and the beginning of p011. Historical generalizations are not current guidance."
+    },
+    {
+      "pdf_page": 79,
+      "view": "full_page",
+      "note": "Printed65: conclusion of p011 and author 倪達 before the next unrelated title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b383-blood-type-heading.png",
+      "sha256": "58d6a19f4bd63827652f4be7ff1a3a01f29a91c023f08bae3fafcff89b9fd0b4",
+      "pdf_pages": [
+        76
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b383-blood-type-byline.png",
+      "sha256": "5a6e76255e0288a0e74cc3cf83a67319ecff4113d1cce4ae90b72e582d5742ea",
+      "pdf_pages": [
+        79
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b383-blood-type-next-heading.png",
+      "sha256": "fb11b9fc7e6b03a4a9dca13c140b416168f893cddcbe728e7b6bd54ce7cfa287",
+      "pdf_pages": [
+        79
+      ]
+    }
+  ]
+}

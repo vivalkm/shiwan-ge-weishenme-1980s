@@ -6863,7 +6863,7 @@
     {
       "articleId": "植物_2:154",
       "articleTitle": "为什么甘薯会越藏越甜？",
-      "contentSha256": "e7945d5ff6f3524a406eab08a9825cb6b2b210eeb52ef41915878b4844c0e617",
+      "contentSha256": "ba57ed53a4b3ae6a3efbb664366b6dfcb57b2330f954a63e546bc280d9c29caf",
       "note": {
         "text": "采后处理和储存期间，甘薯里的淀粉和糖含量会变化，因此有的品种放一段时间会更甜；变化也受到品种和储存条件影响。图中的地窖是旧式储藏场景，不是建造或进入的指南。",
         "sources": [
@@ -6881,6 +6881,28 @@
           "affectedBlocks": [
             "fig-sweet-potato-cellar",
             "p004"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "医学_1:036",
+      "articleTitle": "为什么血型不合就不能进行输血？",
+      "contentSha256": "dc0d0847e40fedb907753969df854a5414d754185b6c83d07c3cf19c856dc7d8",
+      "note": {
+        "text": "原书以 ABO 血型解释输血反应。现代临床还要考虑血液成分、RhD 血型和其他抗体，并按具体情况进行相容性评估。原书的「万能」是简化说法，不适用于所有情况。",
+        "sources": [
+          {
+            "title": "加拿大血液服务机构：输血前检查与相容性",
+            "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing"
+          }
+        ],
+        "safety": {
+          "warning": "不要凭 ABO 血型或原书描述的简单化验判断能否输血；现代输血相容性必须由医院评估。",
+          "affectedBlocks": [
+            "p004",
+            "p007",
+            "p011"
           ]
         }
       }
