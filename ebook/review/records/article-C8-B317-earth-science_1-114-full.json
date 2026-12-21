@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B317-地学_1-114-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:114",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "7efe7a5f653919ceef2db3fb98999e72972166ba42086a89f1b9ededb63e23cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:25:38.734Z",
+  "method": "Renewed C6-B132 full native check after structural-only placement correction. Visually matched both complete existing raster drawings and scan labels on PDF272–273. Original source wording, standalone caption, image assets, credit and boundaries remain unchanged.",
+  "pdf_pages": [
+    270,
+    271,
+    272,
+    273
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig010",
+      "before": "after p007 and adjacent to fig011",
+      "after": "after p006 and before p007; fig011 remains after p007",
+      "why": "Native PDF272 positions the cross-section by the beginning of p007; PDF273 has the distinct labeled coal-fold diagram beside that paragraph’s continuation. Place their unchanged images on each side of the whole paragraph instead of grouping them at its end."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 270,
+      "view": "full_page",
+      "note": "Printed page 257; original scan shows 地学_1:113 then 地学_1:114."
+    },
+    {
+      "pdf_page": 271,
+      "view": "full_page",
+      "note": "Printed page 258; original scan shows 地学_1:114."
+    },
+    {
+      "pdf_page": 272,
+      "view": "full_page",
+      "note": "Printed p259: the coal and conglomerate cross-section (fig010) sits in the lower left beside the opening of p007, after p006 ends. Both original integral labels and the existing image are intact."
+    },
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Printed p260: distinct folded coal bed drawing (fig011) and its printed 煤层折皱图 caption at top left support the continuation of p007. Target article ends before the following oil article; original fig011 remains after complete p007."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b317-coal-section-beside-opening.png",
+      "sha256": "9f9d5fd9bde8cb7dbeb8bde2c275a136c36e4160091d248b184fe0e7a32b6a9f",
+      "pdf_pages": [
+        272
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b317-coal-folding-along-continuation.png",
+      "sha256": "ae55befa120bbe3c21d6d3831cb9adb145bbce8ad8c99c96b12907c4f3ccceb5",
+      "pdf_pages": [
+        273
+      ]
+    }
+  ]
+}

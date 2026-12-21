@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B316",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:070"
+  ],
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:070": "a19bf196e9e2e17827deb1832df346445cbde1f9c86ef3e60744b06976572bf9"
+  },
+  "created_at": "2026-12-21T01:23:34.003Z",
+  "completed": [
+    "化学_2:070"
+  ],
+  "sealed_articles": {
+    "化学_2:070": "article-C8-B316-化学_2-070-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/070.json",
+    "review/records/article-C8-B316-chemistry_2-070-full.json",
+    "review/batches/C8-B316.json"
+  ],
+  "reviewed_pdf_pages": [
+    154,
+    155
+  ],
+  "record_ids": [
+    "article-C8-B316-化学_2-070-full"
+  ],
+  "observations": [
+    "Checked the previously verified native source and live text for Chemistry II PDF154–155 / printed141–142. The initial phrase in p004 had lost the original 的. Restore only this character, preserving all other text, captions and images, printed page mapping and the native 刘有常 credit."
+  ],
+  "next_action": "Verify that unified reader text contains the original 的 in p004 with other blocks unchanged."
+}

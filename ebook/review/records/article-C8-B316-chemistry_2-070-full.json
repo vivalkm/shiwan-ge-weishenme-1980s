@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B316-化学_2-070-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:070",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "d41cc014e84bb23dacd69c55dc092a16faeb45c62201b81c18ccc43f727bcd3a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:23:34.003Z",
+  "method": "Checked the previously verified native source and live text for Chemistry II PDF154–155 / printed141–142. The initial phrase in p004 had lost the original 的. Restore only this character, preserving all other text, captions and images, printed page mapping and the native 刘有常 credit.",
+  "pdf_pages": [
+    154,
+    155
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004 OCR",
+      "before": "因为各种水果糖香味和真的水果味几乎完全一样",
+      "after": "因为各种水果糖的香味和真的水果味几乎完全一样",
+      "why": "Clear original 的 after 糖 on PDF154 / printed141. Plain prose, no modernization."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 154,
+      "view": "full_page",
+      "note": "Printed141. Rect(91,581,425,717) clearly shows the original p004 passage including 水果糖的香味. The same article heading is above."
+    },
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed142. The continuation and original 刘有常 credit precede the next article. No changes to the blocks on this page."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B320",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:093"
+  ],
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:093": "60da48f6857c75aaf76de343830a6e59fd1e0e1425f7ff0403df0435ba72222e"
+  },
+  "created_at": "2026-12-21T01:24:39.179Z",
+  "completed": [
+    "化学_2:093"
+  ],
+  "sealed_articles": {
+    "化学_2:093": "article-C8-B320-化学_2-093-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/093.json",
+    "review/records/article-C8-B320-chemistry_2-093-full.json",
+    "review/batches/C8-B320.json"
+  ],
+  "reviewed_pdf_pages": [
+    194,
+    195
+  ],
+  "record_ids": [
+    "article-C8-B320-化学_2-093-full"
+  ],
+  "observations": [
+    "Compared the verified article and offline reader with exact native Chemistry II pages PDF194–195 / printed181–182. Moved the existing page-top weathering cartoon to its native position before p004 without changing any original prose, author, other figure, asset bytes, accessible descriptions, or article extent."
+  ],
+  "next_action": "Verify existing fig006 occurs once immediately before p004 after p003, retain native fig005, and rebind unchanged separate modern-note text to the new article digest."
+}

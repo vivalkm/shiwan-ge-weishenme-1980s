@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B318",
+  "status": "complete",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:003"
+  ],
+  "pdf_pages": [
+    22,
+    23,
+    24
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:003": "5bcd59ba3624b86f57e652cabfbdec437dc0e54cea9919f4706784b7e3146e4d"
+  },
+  "created_at": "2026-12-21T01:23:47.938Z",
+  "completed": [
+    "物理_1:003"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "物理_1:003": "article-C8-B318-物理_1-003-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/physics_1/003.json",
+    "review/records/article-C8-B318-physics_1-003-full.json",
+    "review/batches/C8-B318.json",
+    "source/context/illus.json"
+  ],
+  "reviewed_pdf_pages": [
+    22,
+    23,
+    24
+  ],
+  "record_ids": [
+    "article-C8-B318-物理_1-003-full"
+  ],
+  "observations": [
+    "Printed p8/PDF22: previous :002 ends at its credit, then distinct :003 heading and opening text through p002 start. No art belongs to :003 on this page.",
+    "Printed p9/PDF23: native air and vacuum balances sit in a single top-to-bottom right-margin comparison within :003. Upper artwork is beside p004; lower starts before the opening of p005, which spans the next PDF page. Preserve both complete existing images consecutively after p004, retaining embedded labels but no duplicate separate captions.",
+    "Printed p10/PDF24: p005 continues and :003 ends at the 山边石 credit above the independent :004 heading. No image or caption of :003 on this page."
+  ],
+  "next_action": "Rebuild and check both unchanged original comparative balance drawings appear once, together after p004 in native air→vacuum order."
+}

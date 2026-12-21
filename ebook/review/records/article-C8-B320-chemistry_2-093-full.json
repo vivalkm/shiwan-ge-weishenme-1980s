@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B320-化学_2-093-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:093",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "6864e1948bf77611d6cd28e274b222b165f8a3c0f52841f64e345bfcd453a9ff",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:24:39.179Z",
+  "method": "Compared the verified article and offline reader with exact native Chemistry II pages PDF194–195 / printed181–182. Moved the existing page-top weathering cartoon to its native position before p004 without changing any original prose, author, other figure, asset bytes, accessible descriptions, or article extent.",
+  "pdf_pages": [
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig006 inline order",
+      "before": "The reader placed the PDF195 weathering cartoon after its first prose paragraph, p004.",
+      "after": "Place the same fig006 immediately before p004 and after the preceding page's p003.",
+      "why": "Fig006 sits above all the article prose on PDF195; the native upper cartoon and p004 are directly separated by blank space."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed181, Rect(45,93,670,947): native article heading in lower half; opening prose with unchanged right-side reader cartoon fig005, followed by p003."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed182, Rect(49,84,668,945): fig006 atop the page before p004; then p004 through p007 followed by original 叶树滋 credit. Printed figure lettering and digital screen-reader text remain intact."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B319",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:101"
+  ],
+  "pdf_pages": [
+    206,
+    207
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:101": "a639f503a556d1cb2a7d7eedd978c18b763f3b32bdd6da3f201dcc2f4464809e"
+  },
+  "created_at": "2026-12-21T01:23:45.128Z",
+  "completed": [
+    "植物_2:101"
+  ],
+  "sealed_articles": {
+    "植物_2:101": "article-C8-B319-植物_2-101-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/101.json",
+    "review/records/article-C8-B319-plants_2-101-full.json",
+    "review/batches/C8-B319.json"
+  ],
+  "reviewed_pdf_pages": [
+    206,
+    207
+  ],
+  "record_ids": [
+    "article-C8-B319-植物_2-101-full"
+  ],
+  "observations": [
+    "Native PDF207/printed192 papaya flower appearance pair shows 雌花 followed below by 雄花. Reader now keeps the original imagery in that contiguous order at p004, not separated by the article ending."
+  ],
+  "next_action": "Check both botanical illustrations occur once in native order and the separate papaya tree image is unchanged."
+}

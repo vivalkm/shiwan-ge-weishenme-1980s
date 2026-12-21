@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B319-植物_2-101-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:101",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "7127358a6838555105cb54c67fa673ec63bf5622737e16f39de54d1012a80a41",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:23:45.128Z",
+  "method": "Targeted native inspection of the paired papaya flower morphology drawings and their printed labels. Whole-article source text, scope, byline and other categories carry forward from article-C6-B253-植物_2-101-a639f503a5; no safe source prose or artwork bytes edited.",
+  "pdf_pages": [
+    206,
+    207
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-papaya-male-flowers placement",
+      "before": "After p004, separated from the female-flower figure.",
+      "after": "Immediately after the female-flower figure and before p004.",
+      "why": "Printed192 puts the female flower above the male flowers in a single left column beside p004. Pair the untouched native illustrations in original order at the existing first figure anchor without breaking p004."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 206,
+      "view": "full_page",
+      "note": "Printed191, original title, opening paragraphs, papaya tree drawing and p003 beginning; unchanged prior full evidence."
+    },
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed192. In Rect(65,530,540,925) two appearance drawings sit on the left: 雌花 over 雄花. No independent replacement caption; original printed labels survive in both complete existing image crops. Closing 石兵 byline and prose unchanged."
+    }
+  ],
+  "images": []
+}
