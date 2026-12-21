@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B333-地学_1-049-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:049",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "50d7bc2ae6e6f331529146cd7a3e918cacb12b6fe2336261a7c242a1b5a234b1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:34:52.862Z",
+  "method": "Renewed C6-B119 full native verification for one directly observed extra character in the transcribed closing sentence. Exact scan comparison kept the other uses and punctuation unchanged. The rest of the previous complete review, figure and source extent remain intact.",
+  "pdf_pages": [
+    126,
+    127
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "都是建筑在河流的凹岸的。",
+      "after": "都是建筑在河流凹岸的。",
+      "why": "Native PDF127 omits the added 的 before 凹岸 in this final occurrence; earlier usage is printed with it."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 126,
+      "view": "full_page",
+      "note": "Printed page 113; original scan shows 地学_1:048 then 地学_1:049."
+    },
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Printed p114: the final cited sentence in p003 reads 都是建筑在河流凹岸的。 The earlier phrase on that page correctly contains 的 and remains untouched, as do byline and following distinct heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b333-concave-bank-final-phrase.png",
+      "sha256": "94c2eda0f1694d7c71132d37a7a0c10cc7252736dc0919f241c89540fde11e31",
+      "pdf_pages": [
+        127
+      ]
+    }
+  ]
+}

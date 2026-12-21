@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B334",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:111"
+  ],
+  "pdf_pages": [
+    195,
+    196,
+    197
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:111": "59d9b7fa8b95ab645933db0cb2f2da1ab612afac66cb80f1e6fab1502d75865b"
+  },
+  "created_at": "2026-12-21T01:36:58.716996+00:00",
+  "completed": [
+    "动物_2:111"
+  ],
+  "sealed_articles": {
+    "动物_2:111": "article-C8-B334-动物_2-111-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/111.json",
+    "review/records/article-C8-B334-animals_2-111-full.json",
+    "review/batches/C8-B334.json",
+    "review/evidence/pilot/c8-b334-porcupine-missing-de.png"
+  ],
+  "reviewed_pdf_pages": [
+    196
+  ],
+  "record_ids": [
+    "article-C8-B334-动物_2-111-full"
+  ],
+  "observations": [
+    "Only original 的 after 转化而来 was restored. Proved all other article blocks equal and no bound knowledge article data."
+  ],
+  "next_action": "Integrate ordinary fidelity change in regular reader build."
+}

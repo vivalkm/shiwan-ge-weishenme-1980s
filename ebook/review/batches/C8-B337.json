@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B337",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:007"
+  ],
+  "pdf_pages": [
+    28,
+    29,
+    30
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:007": "7a460c3954a804169bc7b1d012624217f6a3553d65c1fb404356ad33ea054645"
+  },
+  "created_at": "2026-12-21T01:37:21.006Z",
+  "completed": [
+    "植物_2:007"
+  ],
+  "sealed_articles": {
+    "植物_2:007": "article-C8-B337-植物_2-007-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/007.json",
+    "review/records/article-C8-B337-plants_2-007-full.json",
+    "review/batches/C8-B337.json"
+  ],
+  "reviewed_pdf_pages": [
+    29
+  ],
+  "record_ids": [
+    "article-C8-B337-植物_2-007-full"
+  ],
+  "observations": [
+    "Restored the native cotton comparison labels to the previously empty structured image text. The unchanged native bitmap itself remains the visual caption and illustration."
+  ],
+  "next_action": "Verify original diagram stays unchanged and its textual labels are readable for accessibility and indexed by search."
+}

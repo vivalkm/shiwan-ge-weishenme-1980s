@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B336-气象_1-032-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:032",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "336c4e53e48be2515314af867e248ae1dcd0e32a34f6c0096c74ee3920918214",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:35:20.033Z",
+  "method": "Rechecked all four full native pages against the previous complete seal and original layouts. A narrow enlarged PDF86 crop independently confirms the single missing glyph. No alteration to precipitation data or artwork.",
+  "pdf_pages": [
+    84,
+    85,
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006, PDF86 / printed p71",
+      "before": "大陆上罕见最大两场暴雨",
+      "after": "大陆上罕见的最大两场暴雨",
+      "why": "The original explicitly prints 的 after 罕见; this is a literal OCR restoration, not a grammar rewrite."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Printed p69/PDF84: distinct :032 heading follows the previous article's 林之光 signature and p001 begins on this page."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed p70/PDF85: p001 continuation, p002–p003 and original 火烧寮 illustration, unchanged."
+    },
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed p71/PDF86: p005, original 托克逊 illustration, and start of p006. The original reads 大陆上罕见的最大两场暴雨, as shown by enlarged PDF-point clip (85,875,625,918)."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed p72/PDF87: p006 continuation and p007 conclude at 林之光 before the next distinct :033 heading. Historical precipitation figures, original picture labels, author and extent unchanged."
+    }
+  ],
+  "images": []
+}

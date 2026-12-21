@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B335",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:043"
+  ],
+  "pdf_pages": [
+    104,
+    105
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:043": "b5ac01a1d28f3eba657ab695cc82d7abf6dbf247d5dc169afeb1ea415d39dd91"
+  },
+  "created_at": "2026-12-21T01:35:58.639Z",
+  "completed": [
+    "植物_1:043"
+  ],
+  "sealed_articles": {
+    "植物_1:043": "article-C8-B335-植物_1-043-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/043.json",
+    "review/records/article-C8-B335-plants_1-043-full.json",
+    "review/batches/C8-B335.json"
+  ],
+  "reviewed_pdf_pages": [
+    104
+  ],
+  "record_ids": [
+    "article-C8-B335-植物_1-043-full"
+  ],
+  "observations": [
+    "Restored exact native caption 气孔在呼吸 solely to the first figure's structured text after checking it is not accessible elsewhere. The bitmap already contains this visual label and remains untouched."
+  ],
+  "next_action": "Verify the single accessible label and existing visual art are retained, with no extra visible caption or unrelated edit."
+}

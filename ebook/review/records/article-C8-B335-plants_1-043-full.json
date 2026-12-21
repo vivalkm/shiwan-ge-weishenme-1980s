@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B335-植物_1-043-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:043",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "e9f0bc043c2af67c8687bd29192cc2bebe8714bbb98a3d660b40075da47b2a23",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:35:58.639Z",
+  "method": "Targeted native comparison of the printed leaf-stomata label and the exact unchanged original image. Full original transcription, extent and unrelated evidence inherited from article-C6-B204-植物_1-043-b5ac01a1d2. Add only the missing textual figure label for accessible reading and search; no visual duplicate.",
+  "pdf_pages": [
+    104,
+    105
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-leaf-stomata text",
+      "before": "",
+      "after": "气孔在呼吸",
+      "why": "Native printed89 has this exact five-character label under the figure, still present visually in the unchanged bitmap but missing from the figure's accessible text and all other article blocks."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "Printed89. Previous full source evidence unchanged. Targeted 3× grayscale crop, unrotated Rect(500,856,612,885), PNG SHA256 626b329df9d6f8a7b2b6b57deeff3f1824144f6ea8a28418127f9177a33a28ca. Original five glyphs read 气孔在呼吸."
+    },
+    {
+      "pdf_page": 105,
+      "view": "full_page",
+      "note": "Unchanged original ending and remaining evidence carried forward from article-C6-B204-植物_1-043-b5ac01a1d2. No figure or body edits on this page."
+    }
+  ],
+  "images": []
+}

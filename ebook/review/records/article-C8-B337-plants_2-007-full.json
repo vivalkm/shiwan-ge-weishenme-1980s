@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B337-植物_2-007-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:007",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "db9d14564ffc2693f84b35d08fd90d5202c767260b67c4210be3d6ce53e3003f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:37:21.006Z",
+  "method": "Targeted native comparison of static cotton illustration's printed parent and outcome labels and connectors. All prior original transcription, exact scope and other figure evidence carry forward from article-C8-DEC17-植物_2-007-7a460c3954. Newly enabled textual aid reproduces only information already visibly printed in this image.",
+  "pdf_pages": [
+    28,
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-upland-and-sea-island-cotton-hybrid text",
+      "before": "",
+      "after": "陆地棉 × 海岛棉 → 海陆杂种",
+      "why": "Native printed14 botanical comparison explicitly includes those three labels separated visually by × and →. Current asset visibly contains them but its structured text was missing; no art, placement, prose or explanatory claim changed."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 28,
+      "view": "full_page",
+      "note": "Prior complete opening and figure evidence from article-C8-DEC17-植物_2-007-7a460c3954, unchanged."
+    },
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "Printed14; prior full comparison carried forward. Targeted static caption/symbol check: unrotated Rect(82,647,608,835), 1.5× grayscale PNG SHA256 7fcb7ab6b38cc8a7f892f2448c4d8b22b920b6a42cadf03bc33722591da486ae. The figure literally shows labels 陆地棉, 海岛棉, 海陆杂种 and the × / → between their images."
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Unchanged ending and byline evidence carried forward from article-C8-DEC17-植物_2-007-7a460c3954."
+    }
+  ],
+  "images": []
+}

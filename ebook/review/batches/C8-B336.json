@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B336",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:032"
+  ],
+  "pdf_pages": [
+    84,
+    85,
+    86,
+    87
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:032": "849011942d6d53a4d3a88d32f689bd4ce1dfbf5b0bf726a5e0910af13be3798d"
+  },
+  "created_at": "2026-12-21T01:35:20.033Z",
+  "completed": [
+    "气象_1:032"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "气象_1:032": "article-C8-B336-气象_1-032-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/032.json",
+    "review/records/article-C8-B336-meteorology_1-032-full.json",
+    "review/batches/C8-B336.json"
+  ],
+  "reviewed_pdf_pages": [
+    84,
+    85,
+    86,
+    87
+  ],
+  "record_ids": [
+    "article-C8-B336-气象_1-032-full"
+  ],
+  "observations": [
+    "Printed p69/PDF84: distinct :032 heading follows the previous article's 林之光 signature and p001 begins on this page.",
+    "Printed p70/PDF85: p001 continuation, p002–p003 and original 火烧寮 illustration, unchanged.",
+    "Printed p71/PDF86: p005, original 托克逊 illustration, and start of p006. The original reads 大陆上罕见的最大两场暴雨, as shown by enlarged PDF-point clip (85,875,625,918).",
+    "Printed p72/PDF87: p006 continuation and p007 conclude at 林之光 before the next distinct :033 heading. Historical precipitation figures, original picture labels, author and extent unchanged."
+  ],
+  "next_action": "Check the original 的 appears in p006 in the reader. No note, knowledge-pilot or gallery binding changes needed."
+}
