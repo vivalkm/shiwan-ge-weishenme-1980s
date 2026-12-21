@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B309",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:091"
+  ],
+  "pdf_pages": [
+    191,
+    192
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:091": "f647e785d55e6d08743f89aa6427f79f244535520a1bd24b94656ba948da6599"
+  },
+  "created_at": "2026-12-21T01:18:50.358Z",
+  "completed": [
+    "化学_2:091"
+  ],
+  "sealed_articles": {
+    "化学_2:091": "article-C8-B309-化学_2-091-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/091.json",
+    "review/records/article-C8-B309-chemistry_2-091-full.json",
+    "review/batches/C8-B309.json"
+  ],
+  "reviewed_pdf_pages": [
+    191,
+    192
+  ],
+  "record_ids": [
+    "article-C8-B309-化学_2-091-full"
+  ],
+  "observations": [
+    "Compared the live reader figure order with the exact native pages for the previously verified article, PDF191–192 / printed178–179. Reordered the originally misplaced art only, preserving verbatim text, each accessible figure description and asset byte, native page associations, original boundary, and full coverage."
+  ],
+  "next_action": "Confirm the four existing scan-derived illustrations occur exactly once in printed figure order across the canonical reader. No other changes."
+}

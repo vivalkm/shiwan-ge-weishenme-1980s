@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B309-化学_2-091-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:091",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ffb60c37159e83ae92fd507a3029f8e3fe74818ae33998f70e42c6fa625e76c4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:18:50.358Z",
+  "method": "Compared the live reader figure order with the exact native pages for the previously verified article, PDF191–192 / printed178–179. Reordered the originally misplaced art only, preserving verbatim text, each accessible figure description and asset byte, native page associations, original boundary, and full coverage.",
+  "pdf_pages": [
+    191,
+    192
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig003 inline order",
+      "before": "The PDF192 drawing of a child wrapping a book preceded the PDF191 press-roll drawing in the reader.",
+      "after": "Moved fig003 after fig002, keeping p002 intact and unchanged.",
+      "why": "Native printed178 ends with the press-roll drawing. The child appears only at the upper right of printed179, where p002 continues. This keeps exact printed figure order, without splitting a paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Printed178, Rect(48,95,668,950): exact title; native upper-left fig001; p001 and the start of p002; lower fig002 near the folio, preceding all PDF192 illustrations."
+    },
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed179, Rect(48,95,668,950): upper-right fig003 next to continuation of p002, then p003 and p004; lower fig004 near the author credit 叶永烈."
+    }
+  ],
+  "images": []
+}

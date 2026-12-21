@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B307-地学_1-102-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:102",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "cce528f3a02fba83cb98c554edeff2eb0d878d8f4f50b99c03658d64faf3824f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:18:44.830Z",
+  "method": "Renewed C6-B130 native full verification after a structural-only placement correction. Visually matched the full current oasis raster to the native PDF247 panorama and checked the source continuation on PDF248. Text, captions, art assets and page boundaries are unchanged.",
+  "pdf_pages": [
+    247,
+    248
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig020",
+      "before": "after p001, before p002",
+      "after": "after p003, before p004",
+      "why": "Native PDF247 prints the figure below p002 and the initial text of p003, which continues on PDF248. The position before p004 preserves the native sequence and keeps the split sentence intact."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "Printed p234: title and opening text, then p002 and beginning of p003. The original oasis panorama is at the foot of the page beneath that text, with no standalone printed caption."
+    },
+    {
+      "pdf_page": 248,
+      "view": "full_page",
+      "note": "Printed p235: p003 continues at the top before the distinct question in p004. Native :102 conclusion and byline precede separate :103 heading. Keep complete p003 before the figure and p004 after it."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b307-oasis-figure-before-page-turn.png",
+      "sha256": "af9e830d2956f4f812d3aac7cd8a610ed7423bcb3ee41c10914d40446cdcaa97",
+      "pdf_pages": [
+        247
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b307-oasis-continued-paragraph.png",
+      "sha256": "09843ee3f63189216ce2d5adc756716a2248b66f6784f171bb645f3203a602cd",
+      "pdf_pages": [
+        248
+      ]
+    }
+  ]
+}

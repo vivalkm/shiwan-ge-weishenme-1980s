@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B311-植物_2-036-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:036",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f801bab43bae393e1b2216382ded3ea6c9d62924612943cf0a1c06d66241ba86",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:19:41.606Z",
+  "method": "Targeted native review of the paired appearance drawings and their printed labels on PDF86. Carries forward complete source review from article-C6-B236-植物_2-036-ef0855bd00; no image, wording, label, endpoint, or unrelated block changed.",
+  "pdf_pages": [
+    86,
+    87
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-cotton-root-system placement",
+      "before": "Rice-root drawing before p002 and cotton-root drawing after p002.",
+      "after": "Rice-root drawing immediately followed by cotton-root drawing before intact p002.",
+      "why": "Printed71 sets the two native root forms together down the right side of p002 (top rice, lower cotton). Retain their comparison and native upper-to-lower sequence at the reader's existing first figure anchor."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 86,
+      "view": "full_page",
+      "note": "Printed71. Rect(492,420,670,950) shows two right-side drawings beside p002, each with original baked-in label: 稻的根系 followed below by 棉花的根系. Existing full native art and these original labels are unchanged."
+    },
+    {
+      "pdf_page": 87,
+      "view": "full_page",
+      "note": "Printed72. Separate rotation field picture above the closing portion and 李琛 credit; prior exact source and figure record retained. The adjacent new corn/soybean question starts after the credit."
+    }
+  ],
+  "images": []
+}

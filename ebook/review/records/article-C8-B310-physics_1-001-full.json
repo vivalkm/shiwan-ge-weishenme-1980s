@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B310-物理_1-001-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:001",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "2843a96570bcf57c5b677434b36cbdea1670a047fc2f8865502062971de3ae32",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:19:53.906Z",
+  "method": "Rechecked all three original pages against previously verified content, and matched all three complete native illustrations individually to their previous gallery assets. Changes restricted to reading order; no new captions, image bytes, or source data.",
+  "pdf_pages": [
+    18,
+    19,
+    20
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "illustration reading order",
+      "before": "Space, mountain and force drawings trailing in the contextual article gallery.",
+      "after": "Space before p001, mountain after p002, force diagram after p005.",
+      "why": "The printed scan positions the three cited images at those points in the article, not as an end gallery."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Printed p4/PDF18: native astronaut/zero-weight drawing above this article's heading, and mountain-spring-scale figure beside its opening paragraphs. No separate caption; keep original picture labels and place at reader body opening and between p002/p003."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Printed p5/PDF19: gravity and centrifugal force diagram is inset into original p005; it follows p005 in linear reading order. The three existing complete native crops are clean of running prose and their hashes match."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed p6/PDF20: p006 ends at the native 山边石 credit followed by the independent :002 title; no art belongs to :001 on this page. Body, author and extent unchanged."
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B308-植物_1-037-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:037",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "98ff659caae0f5c8702c4c1d946c20bf2e6e1bcd13e3d858e162584628e92eb0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:18:04.235Z",
+  "method": "Focused native comparison of the upright-leaf picture and neighboring paragraph boundaries. Complete native text, pronunciation and scan extent remain as certified by article-C8-DEC17-植物_1-037-855138bada; move only one existing figure block.",
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-sun-and-upright-leaves",
+      "before": "After the full p003 upright-leaf explanation.",
+      "after": "After the earlier flat-leaf figure and immediately before p003.",
+      "why": "The art appears at upper right on PDF94/printed79 alongside the continuation of p002 and above the indented start of p003. In a linear reader it belongs immediately before that upright-leaf explanation; no text split or recrop."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed78. Original title and opening paragraphs plus lower-left flat-leaf figure, unchanged."
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "Printed79. Rect(60,75,650,480) shows upright-leaf figure at upper right, beside continuation of p002 and wholly above the first indented p003 line. Forest/conifer figure later on the same page remains untouched."
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "Printed80. Existing climbing foliage and 殷宏章 closing byline belong to this article before the next distinct heading; no change."
+    }
+  ],
+  "images": []
+}

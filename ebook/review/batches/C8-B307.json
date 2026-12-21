@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B307",
+  "status": "complete",
+  "volume_id": "地学_1",
+  "article_ids": [
+    "地学_1:102"
+  ],
+  "pdf_pages": [
+    247,
+    248
+  ],
+  "input_pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "input_article_sha256": {
+    "地学_1:102": "1379ee27cc7fc4c475f643f3bdaf957ba484d2c0fb5b89f0fea2a8d6917e71d3"
+  },
+  "created_at": "2026-12-21T01:18:44.830Z",
+  "completed": [
+    "地学_1:102"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "地学_1:102": "article-C8-B307-地学_1-102-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/earth-science_1/102.json",
+    "review/records/article-C8-B307-earth-science_1-102-full.json",
+    "review/batches/C8-B307.json",
+    "review/evidence/pilot/c8-b307-oasis-figure-before-page-turn.png",
+    "review/evidence/pilot/c8-b307-oasis-continued-paragraph.png"
+  ],
+  "reviewed_pdf_pages": [
+    247,
+    248
+  ],
+  "record_ids": [
+    "article-C8-B307-地学_1-102-full"
+  ],
+  "observations": [
+    "Printed p234: title and opening text, then p002 and beginning of p003. The original oasis panorama is at the foot of the page beneath that text, with no standalone printed caption.",
+    "Printed p235: p003 continues at the top before the distinct question in p004. Native :102 conclusion and byline precede separate :103 heading. Keep complete p003 before the figure and p004 after it."
+  ],
+  "next_action": "Verify exactly one instance of fig020 between p003 and p004 with all text and art bytes unchanged."
+}
