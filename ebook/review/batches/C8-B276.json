@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B276",
+  "status": "complete",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:107"
+  ],
+  "pdf_pages": [
+    215,
+    216
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:107": "c7340ac45d5b0a0bf9249579aa590cd012c2fe5116d29d0bd297e6ef5663c34c"
+  },
+  "created_at": "2026-12-21T00:57:36.603Z",
+  "completed": [
+    "物理_1:107"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "物理_1:107": "article-C8-B276-物理_1-107-full"
+  },
+  "findings": [
+    "F081"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/physics_1/107.json",
+    "review/records/article-C8-B276-physics_1-107-full.json",
+    "review/records/mapping-C8-B276.json",
+    "review/batches/C8-B276.json",
+    "review/evidence/pilot/c8-b276-storm-opening.png",
+    "review/evidence/pilot/c8-b276-storm-ending.png",
+    "review/evidence/pilot/c8-b276-physics1-p0216-folio.png",
+    "source/context/illus.json",
+    "review/coverage/physics_1.json",
+    "review/findings/F081.json"
+  ],
+  "reviewed_pdf_pages": [
+    215,
+    216
+  ],
+  "record_ids": [
+    "article-C8-B276-物理_1-107-full",
+    "mapping-C8-B276"
+  ],
+  "observations": [
+    "Compared complete native pages and article boundaries, title and byline, original wording/paragraphs and uncaptained illustration. Historical anecdote and claims about storm recognition are archival text, not current marine guidance. Exact, separately sourced reader warning precedes p006 and the original illustration.",
+    "Printed 201: preceding article ends with 周明德 byline; native separate title and p001 through p004 from the new article.",
+    "Printed 202: p005–p008, uncaptained native scene and closing 山边石 byline. PDF217/printed 203 starts a distinct train-whistle article."
+  ],
+  "next_action": "Before reader admission, add a prominent sourced marine-weather warning before p006. Readers should not reproduce the balloon observation or navigate by balloon behavior, ear sensations or animal signs; they should use official local marine forecasts and warnings."
+}

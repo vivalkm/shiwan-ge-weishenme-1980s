@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B275-医学_1-118-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:118",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "b04f126dadbea67553d3fd37e7c6af28a7d057b9d61a6f405624f3e8e50e615c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:55:29.411Z",
+  "method": "Rechecked previously verified printed title, four continuous native paragraphs, 叶永烈 credit and neighboring boundaries using original PDF 203–204 / printed 189–190. The legacy garlic/onion image is demonstrably above the current heading and belongs to the preceding unrelated article. No original words, byline, figure assets, or source extent changed.",
+  "pdf_pages": [
+    203,
+    204
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Wrong legacy gallery attribution",
+      "before": "Garlic/onion crop from preceding article attached to the current tofu-and-spinach article.",
+      "after": "Removed wrong gallery attachment from the current article. It has no native figure; the held preceding article and global original image archive are unchanged.",
+      "why": "Native PDF203 shows the garlic/onion drawing above the preceding article's closing credit, then the wholly separate current title. PDF204 continues the current prose without any figure before its own closing credit."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Printed 189, current title and p001 begin below the separate preceding 叶永烈 credit (Rect(173,716,650,936)). The earlier garlic and onion illustration is not owned by this article."
+    },
+    {
+      "pdf_page": 204,
+      "view": "full_page",
+      "note": "Printed 190, Rect(51,91,670,952): native p001 continued through p004, then title's own 叶永烈 credit and independent next heading 《为什么豆腐乳的味道比豆腐鲜美？》. No native illustration in the current scope."
+    }
+  ],
+  "images": []
+}

@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》物理_1.pdf",
   "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
   "pdf_page_count": 247,
-  "source_extent_sha256": "7bc2d8fc16b8850ed58b2e2e3e837a31f5a12fa63ac0e7496f2db8b28ddd4772",
+  "source_extent_sha256": "f7cc7ebbe9a4fc9f1c453bbf8f4c76d35703d955c0ae8d4331e6384260d66ead",
   "legacy_offset": 14,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -4772,12 +4772,14 @@
       "candidate_article_ids": [
         "物理_1:107"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 202,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B276"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -4790,7 +4792,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 203,
       "candidate_article_ids": [
-        "物理_1:107",
         "物理_1:108"
       ],
       "classification": "body",

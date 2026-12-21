@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B278-医学_1-072-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:072",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "289347b652620bb430b130ea39abbee822034516d83cf94131ed92d876e40c5c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:57:49.241Z",
+  "method": "Rechecked the previously verified original heading, three continuous paragraphs of optical explanation, closing 杨敬文 attribution and neighboring native headings on PDF 135–137 / printed 121–123. The preceding article’s winter picture was incorrectly carried in this article’s legacy gallery. Own verified scope is text-only.",
+  "pdf_pages": [
+    135,
+    136,
+    137
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Wrong legacy gallery figure",
+      "before": "A clipped winter-costumed person illustration from the previous article was shown in the optical accommodation article.",
+      "after": "Remove the false association from current article only; native full winter drawing remains inline in independently verified 医学_1:071. No new or moved asset.",
+      "why": "PDF 135 shows the drawing above :071’s separate credit and the current heading. PDF 136–137 show no art in the current written scope, and next article starts under its own heading after current credit."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "Printed 121, Rect(43,92,675,958): previous :071's winter figure and 倪达 credit precede the independent :072 heading; :072 opens with optical prose only."
+    },
+    {
+      "pdf_page": 136,
+      "view": "full_page",
+      "note": "Printed 122, Rect(46,96,675,953): continuous native optical text. No native art."
+    },
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Printed 123, Rect(47,94,671,605): :072 closes with 杨敬文 before separate :073 title. No artwork in the current native scope."
+    }
+  ],
+  "images": []
+}

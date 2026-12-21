@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "C8-B273",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:136"
+  ],
+  "pdf_pages": [
+    316,
+    317,
+    318
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:136": "bad4bbe3b9f3082b2bc1d0a63131d81c4a6f787e75f9ca2aac6c390ac8f32d3d"
+  },
+  "created_at": "2026-12-21T00:54:24.980471+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_1:136"
+  ],
+  "findings": [
+    "F030"
+  ],
+  "unresolved": [
+    "F030 historical chemical chromosome treatment in p007 remains outside this bounded review. Archival paragraph, title, extent and reader eligibility unchanged."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/136.json",
+    "review/records/article-C8-B273-plants_1-136-partial.json",
+    "review/batches/C8-B273.json",
+    "review/evidence/pilot/c8-b273-ploidy-description-pdf-317.png",
+    "review/evidence/pilot/c8-b273-ploidy-description-pdf-316.png",
+    "review/evidence/pilot/c8-b273-ploidy-ending-pdf-318.png",
+    "review/evidence/mapping/c8-b273-plants-i-folio-pdf-316.png",
+    "review/evidence/mapping/c8-b273-plants-i-folio-pdf-317.png",
+    "review/records/mapping-C8-B273-plants_1-folios-316-317.json"
+  ],
+  "reviewed_pdf_pages": [
+    316,
+    317,
+    318
+  ],
+  "record_ids": [
+    "article-C8-B273-植物_1-136-partial",
+    "mapping-C8-B273-植物_1-folios-316-317"
+  ],
+  "observations": [
+    "Restored native descriptive OCR and recognized the signature as the author already recorded, not body text. Kept p007 entirely unchanged and no reader admission."
+  ],
+  "next_action": "Link independently certified folios 301 and 302 if appropriate and continue other pending entries, retaining F030."
+}

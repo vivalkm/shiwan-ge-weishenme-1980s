@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B278",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:072"
+  ],
+  "pdf_pages": [
+    135,
+    136,
+    137
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:072": "626a0b738107a95d9a2c7c86db8a980413052fd71c382fe9fb8f1f0f3d3a9c77"
+  },
+  "created_at": "2026-12-21T00:57:49.241Z",
+  "completed": [
+    "医学_1:072"
+  ],
+  "sealed_articles": {
+    "医学_1:072": "article-C8-B278-医学_1-072-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/072.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B278-medicine_1-072-full.json",
+    "review/batches/C8-B278.json"
+  ],
+  "reviewed_pdf_pages": [
+    135,
+    136,
+    137
+  ],
+  "record_ids": [
+    "article-C8-B278-医学_1-072-full"
+  ],
+  "observations": [
+    "Rechecked the previously verified original heading, three continuous paragraphs of optical explanation, closing 杨敬文 attribution and neighboring native headings on PDF 135–137 / printed 121–123. The preceding article’s winter picture was incorrectly carried in this article’s legacy gallery. Own verified scope is text-only."
+  ],
+  "next_action": "Verify :072 remains a normal text-only entry and :071's existing scan-matched illustration remains in its original place."
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B269-植物_1-151-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:151",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "224b0328aa0ec05c0c1ac8bbd61dff8809ce88cdf5ddc616d5ac61d91c800679",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:55:00.004Z",
+  "method": "以单一原印篇题为界，逐段核对正文、署名、图和篇界，档案中的合并条目保持不动。",
+  "pdf_pages": [
+    236,
+    237
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "独立篇及正文",
+      "before": "旧合并档案 :097 同时收录本篇和另一篇薄荷文章",
+      "after": "新增独立原书黄连篇，正文止于褚瑞芝署名，旧档和薄荷篇不动",
+      "why": "印刷第221–222页已有明确篇名、原段落及署名。"
+    },
+    {
+      "target": "p002/p003/p004 及图",
+      "before": "虚词与段界缺失，原图未配入此独立源",
+      "after": "严格原文恢复虚词与植物碱段落、按位置补原图",
+      "why": "逐段目对，并从扫描图剔除邻接正文而不改图线。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 236,
+      "view": "full_page",
+      "note": "印刷第221页，下方出现独立篇头，核对开始的两段及跨页。"
+    },
+    {
+      "pdf_page": 237,
+      "view": "full_page",
+      "note": "印刷第222页，核对完整余文和（褚瑞芝）。原图两块 [55,108,286,232] 与 [55,232,373,406] 保留相对位置，合成只去掉邻接文字区域。图 SHA-256 06ebe32cf8be17cbd3f09cbdfd7f2e8eb0180f4844b3b3691570fb84f80c0207。"
+    }
+  ],
+  "images": []
+}
