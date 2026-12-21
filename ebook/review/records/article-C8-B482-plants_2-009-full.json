@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B482-植物_2-009-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:009",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "81b24642168a9cc9d5fb04a7be88306cf3db37b611d237ba2799b97566498ce3",
+  "result": "verified",
+  "reviewer": "Independent native scan comparison",
+  "reviewed_at": "2026-12-21T17:50:29.084Z",
+  "method": "Compared all six original paragraphs, opening title, printed signature, the full figure and its internal labels, cross-page paragraph seam, adjacent headings, and all printed numeric fields to the native leaves. Historical figures and observations refer to crop seeds; no device or radioactive source handling, shielding, geometry, setup, or human exposure direction is given. Modern context is separate from the original.",
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "19",
+      "after": "18",
+      "why": "PDF 33 / printed 18 ends at signed 李文安; PDF 34 / printed 19 opens the next independent article below blank space. Stable ID and starting folio are unchanged."
+    },
+    {
+      "target": "p002 and p004",
+      "before": "Y射线; OCR also dropped the commas after 在显微镜下 and 当核分裂的时候 in p004.",
+      "after": "γ射线; 在显微镜下，…当核分裂的时候，",
+      "why": "PDF32 directly shows the Greek letter γ and native punctuation."
+    },
+    {
+      "target": "fig-wheat-seed-comparison",
+      "before": "No source illustration.",
+      "after": "Restored native illustration immediately after p005 and before p006, with all internal labels and no external caption.",
+      "why": "PDF33 upper left drawing wraps p005; linear reader placement at the nearest intact paragraph boundary preserves figure order and avoids splitting the native paragraph."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed 17. The :009 heading follows the adjacent signed close; target covers p001–p004 and the opening of p005. Both occurrences are Greek γ. No native pronunciation gloss, equation or table."
+    },
+    {
+      "pdf_page": 33,
+      "view": "full_page",
+      "note": "Printed 18. Native p005 continues across the folio turn, alongside a single uncaptained four-row comparison of wheat seed outcomes (full crop x22–304,y109–353 at 3×). p006 follows and ends at the signed 李文安. All printed prose numbers were checked against the source and preserved. PDF34 has a separate :010 heading and no continuation of :009."
+    }
+  ],
+  "images": []
+}

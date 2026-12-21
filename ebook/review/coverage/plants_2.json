@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》植物_2.pdf",
   "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
   "pdf_page_count": 289,
-  "source_extent_sha256": "915852a092c593aadf60d4ec5b594eec43838b9136749f6ab811e134e44846bc",
+  "source_extent_sha256": "93f76387a4dc1ea6a0fa89d0f2d6a23437d68cadf59658b05ccfa038cac60f11",
   "legacy_offset": 15,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -648,12 +648,14 @@
         "植物_2:008",
         "植物_2:009"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 17,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B482-植物_2-folios-17-18"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -668,12 +670,14 @@
       "candidate_article_ids": [
         "植物_2:009"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 18,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B482-植物_2-folios-17-18"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -686,7 +690,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 19,
       "candidate_article_ids": [
-        "植物_2:009",
         "植物_2:010"
       ],
       "classification": "body",
@@ -2105,8 +2108,8 @@
       "candidate_printed_page": 82,
       "candidate_article_ids": [
         "植物_2:042",
-        "植物_2:043",
-        "植物_2:154"
+        "植物_2:154",
+        "植物_2:043"
       ],
       "classification": "body",
       "inclusion": "included",

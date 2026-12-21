@@ -8126,6 +8126,40 @@
           }
         ]
       }
+    },
+    {
+      "articleId": "植物_2:009",
+      "articleTitle": "为什么辐射能育种？",
+      "contentSha256": "81b24642168a9cc9d5fb04a7be88306cf3db37b611d237ba2799b97566498ce3",
+      "note": {
+        "text": "辐射诱变会增加种子或植物组织中出现遗传变异的机会。育种者再从后代中筛选有用的性状，并不是照射越多越好。原书用「伦琴」这个旧照射量单位，它与现代表示物体吸收了多少辐射能量的「戈瑞」不是同一个量。",
+        "sources": [
+          {
+            "title": "国际原子能机构：植物诱变育种",
+            "url": "https://www.iaea.org/interactive/world-of-na/download/07-plant-mutation-breeding.pdf"
+          },
+          {
+            "title": "美国核管会：辐射的测量与单位",
+            "url": "https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/measuring-radiation"
+          },
+          {
+            "title": "世界卫生组织：电离辐射及其健康影响",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects"
+          }
+        ],
+        "safety": {
+          "warning": "下面的数字是历史上的种子育种资料，不是操作指引，也不能用来判断人体照射是否安全。育种照射应由具备资质的机构在受控条件下进行，不能自行照射。",
+          "affectedBlocks": [
+            "p005",
+            "fig-wheat-seed-comparison",
+            "p006"
+          ]
+        },
+        "protectedBlocks": [
+          "p005",
+          "p006"
+        ]
+      }
     }
   ]
 }
