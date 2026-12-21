@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B358",
+  "status": "blocked",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:051"
+  ],
+  "pdf_pages": [
+    122,
+    123,
+    124
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:051": "9775a7aead0639a507e4818654bf815d70d8c0843be206b9d408dc8e57955c6d"
+  },
+  "created_at": "2026-12-21T02:14:48.536Z",
+  "completed": [],
+  "remaining": [
+    "植物_1:051"
+  ],
+  "findings": [
+    "F010"
+  ],
+  "unresolved": [
+    "F010 remains open; header-only correction does not review or release the independently held original passage. All existing source body, figures, article scope and eligibility remain unchanged."
+  ],
+  "changed_files": [
+    "source/articles/plants_1/051.json",
+    "review/records/article-C8-B358-plants_1-051-partial.json",
+    "review/batches/C8-B358.json"
+  ],
+  "reviewed_pdf_pages": [
+    122
+  ],
+  "record_ids": [
+    "article-C8-B358-植物_1-051-partial"
+  ],
+  "observations": [
+    "Title-only crop on native PDF122/printed107: unrotated Rect(172,146,511,190), 2.2× grayscale rendered PNG SHA256 faf2ebefee9170cbc425c25e04dae4957da4dbfb975bcd03a0f123c5bc240eae. Exact heading is 为什么植物的叶子也能吸收肥料？. The prior question already exists as :137 and concludes before this title on PDF121/printed106."
+  ],
+  "next_action": "Keep existing hold and unverified state; do not duplicate :137 or expand the archive's verified scope."
+}

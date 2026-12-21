@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B359",
+  "status": "blocked",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:081"
+  ],
+  "pdf_pages": [
+    168,
+    169,
+    170,
+    171
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:081": "399868dfb8dc34675ba74352ce269538f971e5a5f77d563d75b6bb97df96c71a"
+  },
+  "created_at": "2026-12-21T02:15:11.346Z",
+  "completed": [],
+  "remaining": [
+    "物理_1:081"
+  ],
+  "findings": [
+    "F075"
+  ],
+  "unresolved": [
+    "F075 remains open. This limited native title and boundary check is not full-content verification or reader admission."
+  ],
+  "changed_files": [
+    "source/articles/physics_1/081.json",
+    "review/records/article-C8-B359-physics_1-081-partial.json",
+    "review/batches/C8-B359.json"
+  ],
+  "reviewed_pdf_pages": [
+    168,
+    171
+  ],
+  "record_ids": [
+    "article-C8-B359-物理_1-081-partial"
+  ],
+  "observations": [
+    "Printed p154/PDF168 title-only view at PDF-point rectangle [180,737,488,842] independently shows both native 的 before the opening quotation mark and paired quotes enclosing 敌人.",
+    "Printed p157/PDF171 two separate scope-only crops show 谢础 credit at [530,742,641,776] and the next independent title at [229,806,475,857]. Byline and stored extent unchanged."
+  ],
+  "next_action": "Keep F075 and the existing gate; title now matches the native scan independently of withheld passages."
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B361-医学_2-070-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:070",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6bbb02bd9a953bff80d212aade564efe89897a062c33c8d8eeda9251427ddde2",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:15:45.002535+00:00",
+  "method": "Bounded visual verification of exact native heading and its unambiguous closing byline immediately above the distinct next native heading. No whole-article fidelity or safety claim.",
+  "pdf_pages": [
+    129,
+    130
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "蒋君退",
+      "after": "盛丹菁",
+      "why": "Exact native reading of the closing byline, not the name assigned by older OCR/metadata."
+    }
+  ],
+  "unresolved": [
+    "F150 remains open. Full article not compared; body, figures, coverage, and admission were not changed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b361-medicine-ii-070-heading.png",
+      "sha256": "ef972cf060b373bf656c27aaeb3ef9c2396cb8b591cb5850cf5b1fbd97c79f82",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b361-medicine-ii-070-byline.png",
+      "sha256": "87f107ff5eb291f44186e4e22631bd3db46871f9fd132e5bcfe0d9233c836e9d",
+      "pdf_pages": [
+        130
+      ]
+    }
+  ]
+}

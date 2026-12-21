@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B358-植物_1-051-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_1:051",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b24276516d8ff17c583064c5c9be4634e570fa75f18636846258eecf919fe421",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:14:48.536Z",
+  "method": "Targeted scan comparison of the complete native leaf-fertilizer article heading on PDF122 / printed107 and the independent prior signed ending on PDF121 / printed106. Only title metadata is corrected; no unsafe passage read for transcription.",
+  "pdf_pages": [
+    122
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "热天中午为什么不宜给花浇冷水为什么植物的叶子也能吸收肥料？",
+      "after": "为什么植物的叶子也能吸收肥料？",
+      "why": "The existing candidate extent begins on PDF122, where only the leaf-fertilizer heading is printed. The flower-watering title belongs to the prior, independently represented :137 ending on PDF121, not this source's headline."
+    }
+  ],
+  "unresolved": [
+    "F010 remains open; header-only correction does not review or release the independently held original passage. All existing source body, figures, article scope and eligibility remain unchanged."
+  ],
+  "evidence": [],
+  "images": []
+}
