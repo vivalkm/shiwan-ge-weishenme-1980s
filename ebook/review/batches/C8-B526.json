@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "C8-B526",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:118"
+  ],
+  "pdf_pages": [
+    213,
+    214,
+    215,
+    216
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:118": "45cbee74976fe34936934dcf43f0aef49ba51f974666f64987d27df94291664d"
+  },
+  "created_at": "2026-12-21T22:39:35.296546Z",
+  "completed": [
+    "医学_2:118"
+  ],
+  "sealed_articles": {
+    "医学_2:118": "article-C8-B526-医学_2-118-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F171"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "assets/restored/medicine_2/118-wrist-anatomy.png",
+    "assets/restored/medicine_2/118-bone-fixation.png",
+    "assets/restored/medicine_2/118-vessel-sutures.png",
+    "source/articles/medicine_2/118.json",
+    "source/context/illus.json",
+    "review/evidence/mapping/c8-b526-medicine-2-p0214-folio.png",
+    "review/evidence/mapping/c8-b526-medicine-2-p0215-folio.png",
+    "review/evidence/mapping/c8-b526-medicine-2-p0216-folio.png",
+    "review/coverage/medicine_2.json",
+    "review/evidence/pilot/c8-b526-medicine-2-118-title.png",
+    "review/evidence/pilot/c8-b526-medicine-2-118-author.png",
+    "review/records/mapping-C8-B526-medicine_2-folios-200-202.json",
+    "review/records/article-C8-B526-medicine_2-118-full.json",
+    "review/findings/F171.json",
+    "review/batches/C8-B526.json"
+  ],
+  "reviewed_pdf_pages": [
+    213,
+    214,
+    215,
+    216
+  ],
+  "record_ids": [
+    "article-C8-B526-医学_2-118-full",
+    "mapping-C8-B526-医学_2-folios-200-202"
+  ],
+  "observations": [
+    "复核 11 段、鲍约瑟署名和三组原图，印刷 202 页止；PDF 217 为下一篇。"
+  ],
+  "next_action": "验证正常阅读路由、全文检索、原图和线上部署。"
+}

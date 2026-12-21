@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T22:39:35.296546Z",
+  "id": "article-C8-B526-医学_2-118-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:118",
+  "content_sha256": "100fefa31bf2d1baf730a62f04e24e74225eb20d4fec0c4b3f6882652cf165eb",
+  "result": "verified",
+  "method": "对照 PDF 213–216 全页及 PDF 217 篇界，核对十一段、标题、署名和三组插图。原书无表格、公式或本篇独立注音。",
+  "pdf_pages": [
+    213,
+    214,
+    215,
+    216
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "失去血液供应那么",
+      "after": "失去血液供应，那么",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p003",
+      "before": "青年工人一只",
+      "after": "青年工人的一只",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p003",
+      "before": "用接上去断手",
+      "after": "用接上去的断手",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p005",
+      "before": "人手是由",
+      "after": "人的手是由",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p005",
+      "before": "所接受感觉",
+      "after": "所接受的感觉",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p005",
+      "before": "将轧坏组织",
+      "after": "将轧坏的组织",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p005",
+      "before": "带有缝针比头发",
+      "after": "带有缝针的比头发",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p010",
+      "before": "保持血流畅通手指",
+      "after": "保持血流畅通，手指",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p011",
+      "before": "问题能获得解决话医生",
+      "after": "问题能获得解决的话，医生",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "p011",
+      "before": "没有脚人接上真正手",
+      "after": "没有脚的人接上真正的手",
+      "why": "按原页恢复遗漏字词和标点"
+    },
+    {
+      "target": "source.printed_last",
+      "before": "203",
+      "after": "202",
+      "why": "第 202 页署名后全文结束，第 203 页另起《小腿抽筋会伤害身体吗？》。"
+    },
+    {
+      "target": "fig001–fig003",
+      "before": "旧篇末图残缺且图注混入正文邻行；未收录另两组图。",
+      "after": "补全手腕解剖图、骨固定图和一至四号血管缝合图，保留图中文字。",
+      "why": "PDF 213–215 原页直接裁图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "印刷 199：前篇结束后另起本篇标题，p001–p002 及 p003 首句开头；右侧有无独立图注的手腕解剖图。"
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "印刷 200：p003 续，p004、p005 起始；左侧骨固定及图注。"
+    },
+    {
+      "pdf_page": 215,
+      "view": "full_page",
+      "note": "印刷 201：p005 结尾，p006、p007 及 p008 起始；右侧血管缝合图（1）至（4）。"
+    },
+    {
+      "pdf_page": 216,
+      "view": "full_page",
+      "note": "印刷 202：p008 续，p009–p011 和鲍约瑟署名；PDF 217 独立起小腿抽筋篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b526-medicine-2-p0214-folio.png",
+      "sha256": "74b120a28fbd83cc9422255b25ea0637e052e579a3b32764e5c215c82d82212a",
+      "pdf_pages": [
+        214
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b526-medicine-2-p0215-folio.png",
+      "sha256": "a4a7033c0a411afbb6e40b37c7ea1941720240a1151c9828784a7829baee0f87",
+      "pdf_pages": [
+        215
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b526-medicine-2-p0216-folio.png",
+      "sha256": "576e4f1e1f66939e850a6b189b9fedd644324b016e2e80a60c5fbaf38101d428",
+      "pdf_pages": [
+        216
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b526-medicine-2-118-title.png",
+      "sha256": "8bb20c05ac6092dc4e8b2ee1023b1d0f6b32d992b35129981fd90242b9b36a1a",
+      "pdf_pages": [
+        213
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b526-medicine-2-118-author.png",
+      "sha256": "11258007995cda23bf53641197c2b17b8a695b2443c05b612963b497736fb458",
+      "pdf_pages": [
+        216
+      ]
+    }
+  ]
+}

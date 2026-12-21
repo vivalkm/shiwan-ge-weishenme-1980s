@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,862 |
-| Searchable reader entries | 1,862 |
-| Figures in the reader | 2,945 |
+| Scan-verified original articles | 1,863 |
+| Searchable reader entries | 1,863 |
+| Figures in the reader | 2,948 |
 | Dated modern notes bound to verified originals | 181 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 65 |
+| Review-index entries without an available reader article | 64 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-56 legacy rows for review, not a count of missing independent originals.
+55 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-212 now have a verified full-text route, 8 have their independent originals
+213 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 56 are still open (36 editorial holds and 20 earlier-batch
+owner. The other 55 are still open (35 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -69,7 +69,8 @@ Use the stable article ID and current verified fingerprint.
 | MN-004 | Starts at `动物_1:013` | Read the verified article, identify its main claim and evidence, and check current sources. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The first three batches add 12, for 181 covered and 1,681 without a dated note.
+The first three batches add 12, for 181 covered. The reader now has 1,863 articles,
+1,682 of them without a dated note.
 The 169 earlier notes await review against this pass's article-specific standard.
 
 Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
@@ -78,6 +79,8 @@ at desktop and mobile widths. The 169 pre-existing generated notes matched
 their previous records. Python and JavaScript regression tests passed.
 
 ## Scan follow-up checkpoint
+
+- [C8-B526](../ebook/review/batches/C8-B526.json) — 医学 II 118《为什么断手可以再植？》，PDF 213–216／印刷 199–202。逐段校订，核实鲍约瑟署名及邻篇篇界，恢复三组原图，关闭 F171。按本次编辑决定正常收录历史原文和原图。
 
 - [C8-B525](../ebook/review/batches/C8-B525.json) — 医学 II 112《什么叫针刺麻醉？》，对照 PDF 199–202（印刷185–188）校订十段、恢复两幅原图及图注，全文收录；历史临床叙述旁另加现代麻醉提示，关闭 F169。
 
