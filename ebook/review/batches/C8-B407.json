@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B407",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:095"
+  ],
+  "pdf_pages": [
+    167,
+    168,
+    169
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:095": "609f116eca2e0cd49509b3b15f4c7b1b6210a131942cf2eab0de206f2aeb7e94"
+  },
+  "created_at": "2026-12-21T02:57:18.705Z",
+  "completed": [
+    "医学_2:095"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:095": "article-C8-B407-医学_2-095-full"
+  },
+  "findings": [
+    "F157"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/095.json",
+    "review/records/article-C8-B407-医学_2-095-full.json",
+    "review/records/mapping-C8-B407.json",
+    "review/batches/C8-B407.json",
+    "assets/restored/医学_2/095-dietary-history-books.png",
+    "review/evidence/pilot/c8-b407-kidney-diet-heading.png",
+    "review/evidence/pilot/c8-b407-kidney-diet-byline.png",
+    "review/evidence/pilot/c8-b407-medicine-2-p0167-folio.png",
+    "review/evidence/pilot/c8-b407-medicine-2-p0168-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    167,
+    168,
+    169
+  ],
+  "record_ids": [
+    "article-C8-B407-医学_2-095-full",
+    "mapping-C8-B407"
+  ],
+  "observations": [
+    "Printed 153: directly compared distinct opening title, the true first body, the first separately indented dietary topic and p003 opening. Native printed captions or independent table/formula not present.",
+    "Printed 154: directly compared p003 continuation, second dietary topic, p005 and beginning of p006. Native open-book drawing belongs to this article, has integral marks without a separate caption, and is retained completely beside the p003 discussion (whole original paragraph preserved across the page turn).",
+    "Printed 155: compare p006 continuation and exact closing 刘胜泉 credit above distinct next edema article. No neighbor recast as part of this article. Original discusses a dietary historical perspective, not a current individualized care protocol.",
+    "Reader warns before p002 and p004 and treats p002–p006 as historically contextual, not standalone recommendations."
+  ],
+  "next_action": "Bind both modern dietary cautions, link PDF167/168 folio mapping, close F157 with verified original and caution, and remove only obsolete legacy key 95."
+}

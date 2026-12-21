@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B407-医学_2-095-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:095",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "a3ff30d13f2d9da3e64fcee2a747bf3ae64aa58147bd254e6b1f4f9124e99e7d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:57:18.705Z",
+  "method": "Full native comparison of separately headed article on PDF167–169 including heading, credit, entire body, the complete original uncaptained drawing and both true boundaries. Historical dietary prose preserved without modern changes inside source; individualized safety context is separate and mandatory.",
+  "pdf_pages": [
+    167,
+    168,
+    169
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "",
+      "after": "刘胜泉",
+      "why": "Native printed credit visible below closing sentence on PDF169."
+    },
+    {
+      "target": "p001",
+      "before": "肾炎特征",
+      "after": "肾炎的特征",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p001",
+      "before": "浮肿高血压",
+      "after": "浮肿、高血压",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p001",
+      "before": "它发病与",
+      "after": "它的发病与",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p003",
+      "before": "盐分丧失较多饮食中",
+      "after": "盐分丧失较多，饮食中",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p003",
+      "before": "限制饮食中食盐",
+      "after": "限制饮食中的食盐",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p003",
+      "before": "体内的盐增加了水肿",
+      "after": "体内的盐增加了，水肿",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p005",
+      "before": "影响健康蛋白质代谢产物",
+      "after": "影响健康的蛋白质代谢产物",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p006",
+      "before": "灵活掌握，在肾炎治疗过程中",
+      "after": "灵活掌握。在肾炎的治疗过程中",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "p006",
+      "before": "要吃“素淡”食物",
+      "after": "要吃“素淡”的食物",
+      "why": "Exact punctuation or missing grammatical particle as printed; no changed intake quantities or new recommendations."
+    },
+    {
+      "target": "fig-dietary-history-books",
+      "before": "Original drawing in the legacy gallery",
+      "after": "Single complete native open-book drawing after p003 and before p004",
+      "why": "Original uncaptained drawing PDF168 Rect(41,112,310,301), grayscale 1.32×; native adjacent reading sequence retains p003 intact."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 167,
+      "view": "full_page",
+      "note": "Printed 153: directly compared distinct opening title, the true first body, the first separately indented dietary topic and p003 opening. Native printed captions or independent table/formula not present."
+    },
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "Printed 154: directly compared p003 continuation, second dietary topic, p005 and beginning of p006. Native open-book drawing belongs to this article, has integral marks without a separate caption, and is retained completely beside the p003 discussion (whole original paragraph preserved across the page turn)."
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "Printed 155: compare p006 continuation and exact closing 刘胜泉 credit above distinct next edema article. No neighbor recast as part of this article. Original discusses a dietary historical perspective, not a current individualized care protocol."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b407-kidney-diet-heading.png",
+      "sha256": "4b7e0c194884ae7225e007d2cba7a839da8265c7659566045062c594849ae91f",
+      "pdf_pages": [
+        167
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b407-kidney-diet-byline.png",
+      "sha256": "b85bd392ea456e3e17014bfcabc7575e1439ac9b91f4d67133f9716c91b107c6",
+      "pdf_pages": [
+        169
+      ]
+    }
+  ]
+}

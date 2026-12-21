@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B407",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:57:18.705Z",
+  "method": "Read the visible printed folios from original PDF167 Rect(563,906,627,962) and PDF168 Rect(79,908,149,961), both grayscale 1.45×, confirming article starts and body continuation independently.",
+  "observations": [
+    {
+      "pdf_page": 167,
+      "printed_page": 153,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 153 visible lower right; exact distinct target starts on this leaf."
+    },
+    {
+      "pdf_page": 168,
+      "printed_page": 154,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed folio 154 visible lower left; exact target continues through both historical dietary topics on this leaf."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b407-medicine-2-p0167-folio.png",
+      "sha256": "c4e60a22c7ac4b9cc120491e65e8933a78644af74ab182516347ea64f2263e0b",
+      "pdf_pages": [
+        167
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b407-medicine-2-p0168-folio.png",
+      "sha256": "98d9d955a8f30489425d8970af0312e41492c37f2652d6f5ec6ea7918090ec06",
+      "pdf_pages": [
+        168
+      ]
+    }
+  ]
+}
