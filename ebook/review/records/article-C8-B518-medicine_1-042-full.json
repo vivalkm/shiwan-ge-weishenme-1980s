@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B518-医学_1-042-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:042",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "a51ba7302217fc872dc2d3793be888c2489b4ed4ece38a5896385111397dee9e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:08:47.185Z",
+  "method": "逐段对照 PDF88–90（印刷74–76），核对原书正文、标题、龚汉石署名、篇界、唯一无独立图注的插图。无公式、表格与原书注音。旧假死判别与复苏例子为临床叙述；不教读者自行实施，无给药剂量或施术步骤。原书与现代公众急救提示分开。",
+  "pdf_pages": [
+    88,
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "空缺",
+      "after": "龚汉石",
+      "why": "PDF90 本篇结束处署名直接可见。"
+    },
+    {
+      "target": "p002,p003,p004",
+      "before": "缺「的」、两处逗号",
+      "after": "按原书补回虚词和停顿",
+      "why": "对照正文行字，未改任何历史医学名词或原文主张。"
+    },
+    {
+      "target": "illustration",
+      "before": "旧图库只把缩略图附到篇末",
+      "after": "单幅原书医护床边场景恢复完整，在 p003 之后",
+      "why": "印刷75上部图文绕排；选相邻段界，不重复展示旧图库。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 88,
+      "view": "full_page",
+      "note": "印刷74：题名、p001、p002、p003首部；标题裁 [194,152,478,197]；印刷页码全可辨。"
+    },
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "印刷75：p003接续及p004起始；唯一无独立图注的临床场景裁 [386,106,654,423]，SHA-256 55fb77cc5c88d690f0171d8d2b8f110f31a1c0ba4ae760c13af89e2bb3ce0131。"
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "印刷76：p004续完后龚汉石署名（裁 [498,233,604,267]）；下一独立篇题「为什么人的身体早上比晚上长一些？」不纳入。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b518-medicine-1-042-title.png",
+      "sha256": "93c14ae126d8770ad66eb6058e0c97764c0ebbe541f01949d8cc812975cb95f5",
+      "pdf_pages": [
+        88
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b518-medicine-1-p0088-folio.png",
+      "sha256": "01ba3b731f3ea678bae9aba87f6ca062bf29eb95b881985e8f42f230e766dc9f",
+      "pdf_pages": [
+        88
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b518-medicine-1-p0089-folio.png",
+      "sha256": "c8a9b018f1a02171befe445ca8c7861d5e14391d354e698583ab1e3b4503e151",
+      "pdf_pages": [
+        89
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/medicine-i-folio-90-native-remediation.png",
+      "sha256": "dc7fe67950b498aa03cb2c503bb0b119c04ff13737c1b91330515b98a44b762e",
+      "pdf_pages": [
+        90
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b518-medicine-1-042-byline.png",
+      "sha256": "b6ae77cd3e0f9d14d39b87600ed5a6da86761c12e12cf6bda5e64a14b30df9f8",
+      "pdf_pages": [
+        90
+      ]
+    }
+  ]
+}

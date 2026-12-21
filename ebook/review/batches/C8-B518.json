@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "C8-B518",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:042"
+  ],
+  "pdf_pages": [
+    88,
+    89,
+    90
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:042": "997996237c47f3653501e3c3eb2435f58f89c09ff2b30e0658116be0fa2bc317"
+  },
+  "created_at": "2026-12-21T20:08:47.185Z",
+  "completed": [
+    "医学_1:042"
+  ],
+  "sealed_articles": {
+    "医学_1:042": "article-C8-B518-医学_1-042-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F104"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_1/042.json",
+    "source/context/illus.json",
+    "assets/restored/医学_1/042-clinical-illustration.png",
+    "review/findings/F104.json",
+    "review/coverage/医学_1.json",
+    "review/records/article-C8-B518-医学_1-042-full.json",
+    "review/records/mapping-C8-B518-医学_1-folios-74-75.json",
+    "review/batches/C8-B518.json",
+    "review/evidence/pilot/c8-b518-medicine-1-042-byline.png",
+    "review/evidence/pilot/c8-b518-medicine-1-042-title.png",
+    "review/evidence/mapping/c8-b518-medicine-1-p0088-folio.png",
+    "review/evidence/mapping/c8-b518-medicine-1-p0089-folio.png",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    88,
+    89,
+    90
+  ],
+  "record_ids": [
+    "article-C8-B518-医学_1-042-full",
+    "mapping-C8-B518-医学_1-folios-74-75"
+  ],
+  "observations": [
+    "原页确认四段、龚汉石署名、单幅无图注原图以及直接 folios 74–75。历史临床叙述与现代公众急救提示分列。"
+  ],
+  "next_action": "合并已实见的 folios 覆盖和去除旧图库重复项，验收阅读器全文、现代提示与检索。"
+}
