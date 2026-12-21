@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B340-植物_2-117-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:117",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "69243eb226eb0da2f743ddc16cb84613a023c6216ed688b4d0754bc660fef61b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:39:06.487Z",
+  "method": "Targeted native comparison of four exact printed static bamboo shoot figure labels. Carries forward complete verified original source, other art and extent from article-safe-art-qa-植物_2-117-2026-12-19; adds missing accessible figure text only.",
+  "pdf_pages": [
+    231,
+    232,
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-bamboo-shoot-types text",
+      "before": "",
+      "after": "冬笋、冬笋纵切、春笋、鞭笋",
+      "why": "Printed216 has the four labels in left-to-right order. The bitmap already shows these exact labels, but text for accessibility/search had been missing. Commas are list separators, not claimed as part of printed labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed216. Prior full comparison retained. Targeted native crop unrotated Rect(53,676,332,881), 1.8× grayscale PNG SHA256 e55ff2f4675df2497b069912e9cacf7908b36df0e6a8ea82752736ab6de8643c shows 冬笋, 冬笋纵切, 春笋, 鞭笋 clearly."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Original page and whole-article comparison carried forward from article-safe-art-qa-植物_2-117-2026-12-19; all underlying prose and art remain unchanged."
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Original page and whole-article comparison carried forward from article-safe-art-qa-植物_2-117-2026-12-19; all underlying prose and art remain unchanged."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Original page and whole-article comparison carried forward from article-safe-art-qa-植物_2-117-2026-12-19; all underlying prose and art remain unchanged."
+    }
+  ],
+  "images": []
+}

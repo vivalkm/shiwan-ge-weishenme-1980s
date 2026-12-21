@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B342-植物_1-057-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:057",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ecb32669b3e98bc79a852f86b1e90df96b178e70f911626af99bfdce6f7762bb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:41:44.955Z",
+  "method": "Targeted native printed byline comparison and article boundary check. Complete source transcription, matching artwork and extent remain as in article-safe-art-qa-植物_1-057-2026-12-19; change only the recognized middle glyph in the author metadata.",
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "卞味梅",
+      "after": "卞咏梅",
+      "why": "Native closing credit on PDF139/printed124 has 咏, with 永 on the right, not 味 with 未. The credit sits after this article's closing paragraph and above the following question heading."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "Original article opening and previous complete evidence retained from article-safe-art-qa-植物_1-057-2026-12-19."
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "Original middle text and illustration evidence unchanged from article-safe-art-qa-植物_1-057-2026-12-19."
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "Printed124. Native closing byline verified in unrotated Rect(509,354,631,395), 4× grayscale PNG SHA256 79138fe60b647ab1d44ebb1981c051598b899daeac464651531daefb3ba20acd. The entire printed byline is 卞咏梅, before the separate salt-tolerance heading."
+    }
+  ],
+  "images": []
+}

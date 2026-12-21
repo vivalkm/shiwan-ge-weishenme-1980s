@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B339-动物_2-120-full",
+  "kind": "article_transcription",
+  "article_id": "动物_2:120",
+  "volume_id": "动物_2",
+  "pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "content_sha256": "bd5184b6a17c3ca2fd26e03b9a95bfd27abc9f4ef234006ad2cf4b653f204ccb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:39:03.557097+00:00",
+  "method": "Inherits existing full source review in article-C6-B053-动物_2-120-3cf06e2898; only the independently verified incorrect OCR glyph 子 in the original zoological term 孑遗 was restored. Other paragraphs, asset bytes, labels and native extent unchanged.",
+  "pdf_pages": [
+    212,
+    213,
+    214
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005a",
+      "before": "古老的子遗动物",
+      "after": "古老的孑遗动物",
+      "why": "The native printed 孑 in 孑遗 has an ascending lower stroke and differs from OCR 子; visually checked on PDF214."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 212,
+      "view": "full_page",
+      "note": "Printed page 198; original scan shows 动物_2:119 then 动物_2:120."
+    },
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Printed page 199; original scan shows 动物_2:120."
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Printed page 200; original scan shows 动物_2:120 then 动物_2:121."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b339-baiji-relict-glyph.png",
+      "sha256": "16aba28210efc128ca4f804ff7e0bbd511b802cca94f9b0c2bff800c3d1c0ae4",
+      "pdf_pages": [
+        214
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B339",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:120"
+  ],
+  "pdf_pages": [
+    212,
+    213,
+    214
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:120": "3cf06e289859176b5b9f615fa657693bd2c28e11bc2db9c77abe0239fa87fccd"
+  },
+  "created_at": "2026-12-21T01:39:03.557097+00:00",
+  "completed": [
+    "动物_2:120"
+  ],
+  "sealed_articles": {
+    "动物_2:120": "article-C8-B339-动物_2-120-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/120.json",
+    "review/records/article-C8-B339-animals_2-120-full.json",
+    "review/batches/C8-B339.json",
+    "review/evidence/pilot/c8-b339-baiji-relict-glyph.png"
+  ],
+  "reviewed_pdf_pages": [
+    214
+  ],
+  "record_ids": [
+    "article-C8-B339-动物_2-120-full"
+  ],
+  "observations": [
+    "Only original 孑 in 孑遗 was restored. All other blocks equal and one existing modern note needs a digest rebind, without changing note content."
+  ],
+  "next_action": "Rebind the existing modern note to the exact new digest without changing its text, then integrate in the regular reader."
+}

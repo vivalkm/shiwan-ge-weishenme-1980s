@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B341-动物_1-107-full",
+  "kind": "article_transcription",
+  "article_id": "动物_1:107",
+  "volume_id": "动物_1",
+  "pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "content_sha256": "72cb5bfc37c87c677e8a9b6286979797668681f7fe0810755bee3deae4bee349",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:41:21.579179+00:00",
+  "method": "Inherits existing full source review in article-C6-B021-动物_1-107-1c75e7605c; only the independently verified incorrect author glyph 远 in printed byline 邵沅 was restored. Other paragraphs, asset bytes, labels and native extent unchanged.",
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "邵远",
+      "after": "邵沅",
+      "why": "Native PDF199 closing credit visibly uses the three-dot water radical before 元, confirming 邵沅, without retaining nonsemantic layout space."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "106 closes; 107 starts with its pond drawing."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "107 continues."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "107 ends and 108 begins beside deep-sea fish illustrations."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b341-ditch-fish-credit.png",
+      "sha256": "1c1a72b4f9025c9d8af3707a8af24e6ec748e7af694f94a6667558a7f9dc6959",
+      "pdf_pages": [
+        199
+      ]
+    }
+  ]
+}

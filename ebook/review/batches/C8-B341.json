@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B341",
+  "status": "complete",
+  "volume_id": "动物_1",
+  "article_ids": [
+    "动物_1:107"
+  ],
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "input_pdf_sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+  "input_article_sha256": {
+    "动物_1:107": "1c75e7605c8e5855d995893d59e5d3985d2e27c2ea78894ecce8b6fd5b4b7ecb"
+  },
+  "created_at": "2026-12-21T01:41:21.579179+00:00",
+  "completed": [
+    "动物_1:107"
+  ],
+  "sealed_articles": {
+    "动物_1:107": "article-C8-B341-动物_1-107-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_1/107.json",
+    "review/records/article-C8-B341-animals_1-107-full.json",
+    "review/batches/C8-B341.json",
+    "review/evidence/pilot/c8-b341-ditch-fish-credit.png"
+  ],
+  "reviewed_pdf_pages": [
+    199
+  ],
+  "record_ids": [
+    "article-C8-B341-动物_1-107-full"
+  ],
+  "observations": [
+    "Only original author 邵沅 restored. All source blocks equal; actual reader focused-search projection uses corrected author, title intact; no bound knowledge article data."
+  ],
+  "next_action": "Integrate ordinary fidelity change in regular reader build."
+}
