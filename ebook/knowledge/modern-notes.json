@@ -8471,6 +8471,35 @@
           }
         ]
       }
+    },
+    {
+      "articleId": "化学_2:026",
+      "articleTitle": "为什么钢铁也能用胶水粘合起来？",
+      "contentSha256": "5806ff4281991f9961254dbaa7902831be94f7903695948dea03bc0ee341adc0",
+      "note": {
+        "text": "金属胶接的承载能力取决于材料、接头形状和受力方式，原书吊车示意图不是安全载荷证明。涉及吊运或结构承重时，应由专业人员选择有相应额定载荷和验证的系统。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：起重设备额定载荷",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179"
+          },
+          {
+            "title": "美国职业安全卫生研究所：磷酸危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0506.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家照旧工艺配胶。腐蚀性液体溅到皮肤或眼睛可造成伤害；加热操作应在专业场所由受训人员做。",
+          "affectedBlocks": [
+            "p008",
+            "p009"
+          ]
+        },
+        "protectedBlocks": [
+          "p008",
+          "p009"
+        ]
+      }
     }
   ]
 }

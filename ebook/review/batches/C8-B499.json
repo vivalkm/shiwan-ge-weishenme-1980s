@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B499",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:026"
+  ],
+  "pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:026": "fd4fb963639f5b4ea2f4bd3145a5a36376fd16f53bcd393ec35d8b835120d6dc"
+  },
+  "created_at": "2026-12-21T19:22:18.398Z",
+  "completed": [
+    "化学_2:026"
+  ],
+  "sealed_articles": {
+    "化学_2:026": "article-C8-B499-化学_2-026-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/026.json",
+    "review/records/article-C8-B499-chemistry_2-026-full.json",
+    "review/batches/C8-B499.json",
+    "review/evidence/pilot/c8-b499-chemistry-2-026-p0067-heading.png",
+    "review/evidence/pilot/c8-b499-chemistry-2-026-p0070-byline.png",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "record_ids": [
+    "article-C8-B499-化学_2-026-full"
+  ],
+  "observations": [
+    "核对十一段全文及唯一原图；去除旧篇末的对应裁切重复，保留完整正文图。",
+    "mapping-C6-B091 已核实印刷 54–57；未改篇界或页码。"
+  ],
+  "next_action": "构建后核实正文、搜索、唯一完整原图和工业安全提示。"
+}

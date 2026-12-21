@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B499-化学_2-026-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:026",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "5806ff4281991f9961254dbaa7902831be94f7903695948dea03bc0ee341adc0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:22:18.398Z",
+  "method": "逐段对照 PDF 67–70（原书 54–57），核实陈尔春署名、十一段正文、原书记号及一幅无独立图注的原图。属民用材料及历史工业粘结工艺，不涉及武器操作；旧工艺中的腐蚀与高温危险由另置现代提示说明，未增配方参数。",
+  "pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "是比较老一辈",
+      "after": "是比较老的一辈",
+      "why": "PDF 68，逐字对照原页。"
+    },
+    {
+      "target": "p004",
+      "before": "象钢与铅、钢与铜",
+      "after": "象钢与铝、钢与铜",
+      "why": "PDF 68，逐字对照原页。"
+    },
+    {
+      "target": "p008",
+      "before": "筛子缔过",
+      "after": "筛子筛过",
+      "why": "PDF 69，逐字对照原页。"
+    },
+    {
+      "target": "p010",
+      "before": "在没有空气的地方；密封性好用在",
+      "after": "在没有空气地方；密封性好，用在",
+      "why": "PDF 70，逐字对照原页。"
+    },
+    {
+      "target": "p011",
+      "before": "接头形式；有的胶件材料；特别化学药品；在胶件钢表面",
+      "after": "接头的形式；有的胶件的材料；特别的化学药品；在胶件钢的表面",
+      "why": "PDF 70，逐字对照原页。"
+    },
+    {
+      "target": "fig-adhesive-crane",
+      "before": "旧篇末索引只有裁切重复图。",
+      "after": "沿用已恢复的完整原插图，仅显示一次；图内「胶粘剂」保留，无独立图注。",
+      "why": "印刷 54 原图与 p001 相邻。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "印刷 54：上篇叶树滋署名后另起本题，p001 开头及相邻原图；图内有「胶粘剂」标记，无独立图注。"
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "印刷 55：p001 续及 p002–p005；核对胶粘剂的历史、材料名称与机理。"
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "印刷 56：p006–p009；核对种类与旧工艺，原记号保留。"
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "印刷 57：p010–p011、陈尔春署名；下一独立标题为《为什么离子交换树脂能使海水变成淡水？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b499-chemistry-2-026-p0067-heading.png",
+      "sha256": "091af219e6fa371edda0a2b3e1c665c32186d9d9b9b82ecea4fc7317a617679e",
+      "pdf_pages": [
+        67
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b499-chemistry-2-026-p0070-byline.png",
+      "sha256": "9aa721517bfebcc8d386b46b17ef2fdef870b9b842dd789bbe8f1764d6d035a5",
+      "pdf_pages": [
+        70
+      ]
+    }
+  ]
+}
