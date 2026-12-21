@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B375-医学_2-048-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:048",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "11314bcf9e25a2fcd4d8947bf1b42f9bc2ffbf09148808de43fcab4072a3047e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:31:06.341772+00:00",
+  "method": "Complete exact native verification of heading, body, seven paragraphs and signature of the independent article on PDF90–91 / printed76–77. No article figures, tables, or glosses. Excludes unrelated PDF92. Aging medical explanation and brief historical drug reference are original, not current guidance.",
+  "pdf_pages": [
+    90,
+    91
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "78",
+      "after": "77",
+      "why": "The native article ends with 孙克锦 on PDF91. PDF92 is entirely the separate next heading and body. The legacy exclusive boundary is left unchanged."
+    },
+    {
+      "target": "p001",
+      "before": "发现有儿童脸部",
+      "after": "发现有的儿童脸部",
+      "why": "Exact original wording and punctuation."
+    },
+    {
+      "target": "p002",
+      "before": "这一片白斑形成",
+      "after": "这一片白斑的形成",
+      "why": "Exact original wording and punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "正常人皮肤",
+      "after": "正常人的皮肤",
+      "why": "Exact original wording and punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "非常细小黑色颗粒",
+      "after": "非常细小的黑色颗粒",
+      "why": "Exact original wording and punctuation."
+    },
+    {
+      "target": "p004",
+      "before": "由它数量多少来决定。它形成是",
+      "after": "由它的数量多少来决定的。它的形成是",
+      "why": "Exact original wording and punctuation."
+    },
+    {
+      "target": "p005",
+      "before": "这样在细菌集中的地方",
+      "after": "这样，在细菌集中的地方",
+      "why": "Exact original wording and punctuation."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Printed76: independent heading and first line of p001 at end of native page, preceding article not included."
+    },
+    {
+      "pdf_page": 91,
+      "view": "full_page",
+      "note": "Printed77: p001 continuation, p002–p007 and native signature 孙克锦. The original drug line is preserved exactly without adding instructions."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b375-facial-white-patches-byline.png",
+      "sha256": "a0cbfc631a6e291a853006170d9077512652daddeb3056c626f3f151b7722963",
+      "pdf_pages": [
+        91
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b375-facial-white-patches-heading.png",
+      "sha256": "bf40312a50853989343f2119743260914dee574f52f300eb8d17c1eca2bf1c73",
+      "pdf_pages": [
+        90
+      ]
+    }
+  ]
+}

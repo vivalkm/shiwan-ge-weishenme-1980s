@@ -1,6 +1,6 @@
 {
   "id": "F142",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -16,8 +16,16 @@
     "医学_2:048"
   ],
   "summary": "Unsafe historical medication recommendation; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B375-医学_2-048-full",
+    "mapping-C8-B375-医学_2-folio-91"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:32:40.740387+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete native original verified. In the reader a prominent contextual warning is placed before the historical cause attribution and is linked again before the old treatment claim, discouraging self-diagnosis and use of topical antibiotics.",
+  "resolved_at": "2026-12-21T02:33:38.997802+00:00",
+  "resolved_article_ids": [
+    "医学_2:048"
+  ]
 }

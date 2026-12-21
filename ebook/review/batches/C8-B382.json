@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B382",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:136"
+  ],
+  "pdf_pages": [
+    277
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:136": "f11d0ce3eb880ecc7cb72ea25c3cffd44b742c4d00cde324e4d136ec8b4a933a"
+  },
+  "created_at": "2026-12-21T02:33:22.965Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:136"
+  ],
+  "findings": [
+    "F064"
+  ],
+  "unresolved": [
+    "F064 remains open. No other source, caption, illustration, extent, or release eligibility changed. This is not full-text verification."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/136.json",
+    "review/records/article-C8-B382-meteorology_1-136-partial.json",
+    "review/batches/C8-B382.json",
+    "review/evidence/pilot/c8-b382-fog-definition.png"
+  ],
+  "reviewed_pdf_pages": [
+    277
+  ],
+  "record_ids": [
+    "article-C8-B382-气象_1-136-partial"
+  ],
+  "observations": [
+    "PDF277 / printed p262: isolated first sentence of p001, original PDF-point Rect(105,239,467,277), 2.2× grayscale. The missing 的 is visible after 悬浮; no later paragraph or illustration is in the evidence crop."
+  ],
+  "next_action": "Retain F064 and the existing release gate. This native wording fix concerns only the descriptive first sentence."
+}

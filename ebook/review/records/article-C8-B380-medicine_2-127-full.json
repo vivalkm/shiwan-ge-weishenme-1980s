@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B380-医学_2-127-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:127",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "8993742c875774b74596beaeafd16f89691c8719b499679fd0b1b1529c37d640",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:31:38.673Z",
+  "method": "Visually compared both native pages of the complete independent original 《肌肉可以搬家吗？》, printed205–206, for the original heading, five paragraphs, OCR particles and punctuation, author's own name, and scope. The original is historical reporting of professional reconstruction, not a technique guide. The two subsequent independent burn-treatment articles are outside this new record; the combined :120 archive is preserved byte-for-byte.",
+  "pdf_pages": [
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "standalone extent and authorship",
+      "before": "Legacy :120 combines three independently headed originals and carries a later credited writer name.",
+      "after": "The first original alone is represented as :127, with its own native 陶锦淳 credit and exact PDF219–220 extent.",
+      "why": "Own original signature precedes a distinct next heading on PDF220; leave all of the legacy archive untouched."
+    },
+    {
+      "target": "p002, p003 and p005 plain OCR",
+      "before": "There were missing grammatical particles and clause punctuation at the page transition and in one late sentence.",
+      "after": "Restored the original particles and punctuation only; no modern interpretation, gain in procedural detail, or therapeutic claim was added.",
+      "why": "Characters and clause punctuation are legible on PDF219–220."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "Printed205. Native title at the page top, p001 and p002, then p003 begins and continues across the page boundary. No artwork."
+    },
+    {
+      "pdf_page": 220,
+      "view": "full_page",
+      "note": "Printed206. p003 opens on this page with the final word continued, followed by p004 and p005. Native signature 陶锦淳 appears above a physically distinct burn-care article heading. No artwork in the first article's original scope."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C8-B380-医学_2-127-title.png",
+      "pdf_pages": [
+        219
+      ],
+      "sha256": "aae9e5ef4195c5ead88f405f3822bfb4cca90edba0fcccba25eb6d2ce929a789"
+    },
+    {
+      "path": "review/evidence/pilot/C8-B380-医学_2-127-terminal.png",
+      "pdf_pages": [
+        220
+      ],
+      "sha256": "41ae1853bb9703d79054e727d567deec8e9e656deb41d07abb93c9fc6ea60595"
+    }
+  ]
+}

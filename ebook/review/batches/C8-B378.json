@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "C8-B378",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:153"
+  ],
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:153": "4f9d83cd889b304bcf8c24dc8cebdf85ecc001cb175ea2466bdfc2307db6d1cf"
+  },
+  "created_at": "2026-12-21T02:33:32.000Z",
+  "completed": [
+    "植物_1:153"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/植物_1/153.json",
+    "assets/restored/植物_1/c8-b378-153-mint-plant.png",
+    "assets/restored/植物_1/c8-b378-153-mint-product.png",
+    "review/records/article-C8-B378-植物_1-153-full.json",
+    "review/records/mapping-C8-B378-植物_1-folio-223.json",
+    "review/records/mapping-C8-B378-植物_1-folio-224.json",
+    "review/evidence/pilot/c8-b378-植物_1-folio-223.png",
+    "review/evidence/pilot/c8-b378-植物_1-folio-224.png",
+    "review/evidence/pilot/c8-b378-植物_1-mint-gloss-sao.png",
+    "review/batches/C8-B378.json"
+  ],
+  "reviewed_pdf_pages": [
+    238,
+    239
+  ],
+  "record_ids": [
+    "article-C8-B378-植物_1-153-full",
+    "mapping-C8-B378-植物_1-folio-223",
+    "mapping-C8-B378-植物_1-folio-224"
+  ],
+  "sealed_articles": {
+    "植物_1:153": "article-C8-B378-植物_1-153-full"
+  },
+  "observations": [
+    "独立篇《薄荷为什么特别清凉？》来自 PDF238–239／印刷223–224，两张原图完整、题名与署名均有清楚证据。热度感知、旧书医用说法的区别需由独立来源补注解释。",
+    "p001 与 p005 的前置现代说明由主代理绑定；旧合并 :097 和 F022 不动。p003 是现代感知与成分说明的另一可用锚点。"
+  ],
+  "next_action": "主代理同步体积清单、两页覆盖映射、现代补注和统一 reader 输出后，再验证可见收录。"
+}

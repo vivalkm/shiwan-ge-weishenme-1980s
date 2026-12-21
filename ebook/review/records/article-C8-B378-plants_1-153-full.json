@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B378-植物_1-153-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:153",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "4f9d83cd889b304bcf8c24dc8cebdf85ecc001cb175ea2466bdfc2307db6d1cf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:33:32.000Z",
+  "method": "按独立原书题名和署名限定范围，逐段目对原扫描 PDF 238–239；勘误仅恢复原书印字、标点和两张原图。档案 :097 及其余篇目保持原状。历史医用说法留在原文，不作当代用药建议。",
+  "pdf_pages": [
+    238,
+    239
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "独立篇名、署名和篇界",
+      "before": "薄荷篇并入旧植物 I :097，无独立索引。",
+      "after": "独立原书条目 :153《薄荷为什么特别清凉？》，署名卞咏梅，原书第223–224页。",
+      "why": "第223页有独立题名，第224页署名后另起《甘草为什么这样甜？》。旧复合档案不改。"
+    },
+    {
+      "target": "正文、原注音与原图",
+      "before": "旧录有缺字、杂字，原书字音误作 sdo，两个旧图均为断裁。",
+      "after": "恢复五个自然段，保留原书瘙字读音 sào 的扫描证据；完图按所在正文位置归入同篇。",
+      "why": "原书两页逐行核对。图中包装小字是画面本身，无独立印刷图注，不猜录未清晰小字。"
+    },
+    {
+      "target": "现代注释分离",
+      "before": "原书包含历史用处与皮肤相关描述。",
+      "after": "保留原书原文，配独立现代说明；p001 与 p005 是历史用处上下文锚点。",
+      "why": "本记录仅核对原版，不另外编入任何处置、剂量或产品用法。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 238,
+      "view": "full_page",
+      "note": "印刷 223 页，有独立篇首。查完 p001–p003 与 p004 起首，瘙〔sào〕见同页注音裁图；植物原图 3×灰度 Rect(447,550,632,893)，无独立印刷图注，按与 p003、p004 的邻接位置归在两段之间。原页脚 223 已另记映射。"
+    },
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "印刷 224 页，接续 p004，p005 到（卞咏梅）署名为止。图为原书商品插图，3×灰度 Rect(65,82,270,288)，在 p004 与 p005 之间按文字阅读顺序呈现，无独立印刷图注。下方另题甘草不属于本篇。原页脚 224 已另记映射。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b378-植物_1-mint-gloss-sao.png",
+      "sha256": "2fdef059412cbe065f3990eb4a53baa7c97cd950f245e24336a2d895936900b0",
+      "pdf_pages": [
+        238
+      ]
+    }
+  ]
+}
