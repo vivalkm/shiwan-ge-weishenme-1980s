@@ -93,6 +93,9 @@ Validation for MN-006: the reader build emitted 201 dated notes. Edge verified
 all six note routes at both widths. The single warning precedes the historical
 passage in Animals I 029, and the passage is excluded from generated search data.
 
+Validation for MN-007: the reader build emitted 207 dated notes. Edge verified
+all seven routes and reference links at desktop and mobile widths.
+
 ## Scan follow-up checkpoint
 
 - [C8-B527](../ebook/review/batches/C8-B527.json) — 植物 II 123《为什么大蒜有抑菌作用？》对照 PDF 244–245（原书229–230），独立校对五段、卞咏梅署名和鱼与大蒜原图；旧健康说法另加现代补注，关闭 F052。
