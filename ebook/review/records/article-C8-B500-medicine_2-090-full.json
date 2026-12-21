@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:23:26.659Z",
+  "id": "article-C8-B500-医学_2-090-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:090",
+  "content_sha256": "2ab49f9c15ca87117d120a9ca36bbc0dd0a4f33c3d448320956b20b7f204c837",
+  "result": "verified",
+  "method": "逐段比对 PDF158–159／印刷144–145，核正文七段、篇名、署名、两端篇界及唯一原图。确认 PDF160 为独立下篇。无独立图注、原书印刷注音、公式或表格。内容是自然生活史和回避疫水的公共卫生科普，不含培养、提取、接种、传播或致害操作。",
+  "pdf_pages": [
+    158,
+    159
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "146",
+      "after": "145",
+      "why": "PDF159 有本篇蔡士椿落款；PDF160 已另起疟疾一篇。保持旧目录的历史结束位置。"
+    },
+    {
+      "target": "p002",
+      "before": "原有 OCR 漏字／漏标点",
+      "after": "恢复原页所见文字和标点",
+      "why": "在 PDF 158 核原字和段界；补回遗漏的助词和标点。"
+    },
+    {
+      "target": "p004",
+      "before": "原有 OCR 漏字／漏标点",
+      "after": "恢复原页所见文字和标点",
+      "why": "在 PDF 158–159 核原字和段界；补回遗漏的助词和标点。"
+    },
+    {
+      "target": "p005",
+      "before": "原有 OCR 漏字／漏标点",
+      "after": "恢复原页所见文字和标点",
+      "why": "在 PDF 159 核原字和段界；补回遗漏的助词和标点。"
+    },
+    {
+      "target": "p006",
+      "before": "原有 OCR 漏字／漏标点",
+      "after": "恢复原页所见文字和标点",
+      "why": "在 PDF 159 核原字和段界；补回遗漏的助词和标点。"
+    },
+    {
+      "target": "p007",
+      "before": "原有 OCR 漏字／漏标点",
+      "after": "恢复原页所见文字和标点",
+      "why": "在 PDF 159 核原字和段界；补回遗漏的助词和标点。"
+    },
+    {
+      "target": "illustrations",
+      "before": "未收原图",
+      "after": "恢复完整原生生活史图，排在跨页 p004 后",
+      "why": "PDF159 右上角是原书唯一图，无独立图注，图内原始标识保留。"
+    }
+  ],
+  "unresolved": [],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b500-medicine-2-p0158-folio.png",
+      "sha256": "c3c42355b20eaccce58b84f4c658f10342199e7247910e8f5b6dabc962b01f8d",
+      "pdf_pages": [
+        158
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b500-medicine-2-p0159-folio.png",
+      "sha256": "10842e6799dd3e8d4aecd144d1502213f567ef6c0a479536d7b0d37d27963047",
+      "pdf_pages": [
+        159
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b500-medicine-2-090-title.png",
+      "sha256": "869d6aca98f3abafd0fdbd54abc8af29d78c67e84c6bb3986a1c782fdcb58ae9",
+      "pdf_pages": [
+        158
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b500-medicine-2-090-byline.png",
+      "sha256": "d51bbee6c93c3430719f05cbc79126b91c65e42fba09c54b1069d0a0bc6ef520",
+      "pdf_pages": [
+        159
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 158,
+      "view": "full_page",
+      "note": "印刷144：题名后核对 p001–p003 和跨页 p004 前段；核实正文漏字。"
+    },
+    {
+      "pdf_page": 159,
+      "view": "full_page",
+      "note": "印刷145：校对 p004 后半和 p005–p007；见原署名蔡士椿。原生生活史图矩形 [332,142,615,399]，242 dpi 灰度 SHA-256 79a4af089c55666d10372df81587492dbfb6c679b699cea9c23fc2f46f8ecdbd，正文块在跨页段落后。PDF160 独立后篇标题另起。"
+    }
+  ]
+}

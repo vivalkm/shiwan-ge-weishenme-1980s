@@ -9,18 +9,18 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,846 |
-| Searchable reader entries | 1,846 |
-| Figures in the reader | 2,924 |
-| Sourced modern notes (not including contextual safety notes) | 183 |
+| Scan-verified original articles | 1,847 |
+| Searchable reader entries | 1,847 |
+| Figures in the reader | 2,925 |
+| Sourced modern notes (not including contextual safety notes) | 184 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 81 |
+| Review-index entries without an available reader article | 80 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-72 legacy rows for review, not 85 confirmed independent missing originals.
+71 legacy rows for review, not 85 confirmed independent missing originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -253,6 +253,7 @@ question for manual review rather than counting a partial fix as admission.
 - 全文核对：[C8-B497](../ebook/review/batches/C8-B497.json) — 植物 I 135，PDF313–316；核对九段正文，旧烟气与药剂试验旁加独立提示。
 - 全文核对：[C8-B498](../ebook/review/batches/C8-B498.json) — 物理 I 110，PDF221–222；恢复八段原文和一幅插图，另注声速与运动比较的适用条件。
 - 全文核对：[C8-B499](../ebook/review/batches/C8-B499.json) — 化学 II 026 钢铁胶接，PDF67–70；核实十一段原文和原图，另注旧工艺与承重注意事项。
+- 全文核对：[C8-B500](../ebook/review/batches/C8-B500.json) — 医学 II 090 钉螺与血吸虫病，PDF158–159／原书144–145；核对全文与一幅原图，文末另注现代预防信息。
 - Next: 优先复核未收录条目。标准课堂演示并非排除依据；按原页判断具体内容，将实验室安全说明放在相关段落旁，不改原文。疑点仍按篇名、原页和具体问题提交 Lincoln。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:23:26.659Z",
+  "id": "mapping-C8-B500-医学_2-folios-144-145",
+  "kind": "page_mapping",
+  "method": "逐页对照原 PDF 实见印刷页码 144、145，原生 PDF 点位依次为 [90,924,148,965]、[543,922,602,962]，用 PyMuPDF 242 dpi 灰度原页裁图。",
+  "observations": [
+    {
+      "pdf_page": 158,
+      "printed_page": 144,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 144，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 159,
+      "printed_page": 145,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 145，三个数字直接可见。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b500-medicine-2-p0158-folio.png",
+      "sha256": "c3c42355b20eaccce58b84f4c658f10342199e7247910e8f5b6dabc962b01f8d",
+      "pdf_pages": [
+        158
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b500-medicine-2-p0159-folio.png",
+      "sha256": "10842e6799dd3e8d4aecd144d1502213f567ef6c0a479536d7b0d37d27963047",
+      "pdf_pages": [
+        159
+      ]
+    }
+  ]
+}
