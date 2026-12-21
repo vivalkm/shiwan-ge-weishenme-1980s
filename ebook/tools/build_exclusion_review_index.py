@@ -9,7 +9,7 @@ from verified_reader_scope import Frozen, PREFIX, dataset, require, sha, trusted
 BASE = 'f6f4e1007ae100353f8c8816759f192bfb05e40c'
 DIGEST = 'd584a521bb2a347410e3a1d95c43f0aef4539d0bebdced971818fbecaa975d87'
 # Complete native split coverage is confirmed; do not keep assigning the legacy ID.
-COMPLETE_LEGACY_SPLITS = {'数学_1:067','植物_1:092','植物_1:097','植物_2:042','气象_1:091','医学_2:120'}
+COMPLETE_LEGACY_SPLITS = {'医学_1:029','数学_1:067','植物_1:092','植物_1:097','植物_2:042','气象_1:091','医学_2:120'}
 
 def original_reasons(baseline, cohort, findings):
     # Classify the frozen review cohort by one primary *recorded* reason.

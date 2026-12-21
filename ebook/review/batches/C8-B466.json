@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B466",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:112"
+  ],
+  "pdf_pages": [
+    202
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:112": "37a73b6b94f8ade0262d56b424df2e10bc958b86f6ead644d89e0f7be0ba449b"
+  },
+  "created_at": "2026-12-21T06:52:14.192532+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:112"
+  ],
+  "findings": [
+    "F169"
+  ],
+  "unresolved": [
+    "F169 不变；此次只有原书署名核对。"
+  ],
+  "changed_files": [
+    "source/articles/医学_2/112.json",
+    "review/records/article-C8-B466-医学_2-112-partial.json",
+    "review/batches/C8-B466.json",
+    "review/evidence/pilot/c8-b466-med-112-author.png"
+  ],
+  "reviewed_pdf_pages": [
+    202
+  ],
+  "record_ids": [
+    "article-C8-B466-医学_2-112-partial"
+  ],
+  "observations": [
+    "仅核对 PDF 202／印刷188 的原页紧裁（PDF点位 505,202,605,231），不更改正文、配图、篇界或发布状态。"
+  ],
+  "next_action": "阅读器收录状态不变；不重复复核已确定的事实。"
+}

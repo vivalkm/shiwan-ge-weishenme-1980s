@@ -9,14 +9,15 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,822 |
-| Searchable reader entries | 1,822 |
-| Figures in the reader | 2,887 |
+| Scan-verified original articles | 1,823 |
+| Searchable reader entries | 1,823 |
+| Figures in the reader | 2,889 |
 | Sourced modern notes (not including contextual safety notes) | 175 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 104 |
+| Review-index entries without an available reader article | 103 |
 
+Seven of these old IDs are complete splits whose originals are already readable.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -216,6 +217,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B461](../ebook/review/batches/C8-B461.json) — 气象 I 135《人工能影响台风吗？》，PDF 275–276／原书 260–261。恢复两幅原图，现代补注区分当年试验与后来证据，不加通用警示。
 - 最近全文收录：[C8-B462](../ebook/review/batches/C8-B462.json) — 物理 II 119《为什么能在一小块硅片上制作成千上万个元件？》，PDF 219–223／原书 205–209。确认张柏泉署名并恢复三组原图；普通工业科普照录，不加提示。
 - 最近全文收录：[C8-B463](../ebook/review/batches/C8-B463.json) — 植物 II 132《为什么年年打药治虫还年年有虫害？》，PDF 263–265／原书 248–250。恢复原段界和两组昆虫图；历史施用量前加提示，不作为当代用量。
+- 归档元数据更正：[C8-B464](../ebook/review/batches/C8-B464.json) 核实医学 II 110 篇名中的「筋骨」；[C8-B466](../ebook/review/batches/C8-B466.json) 补医学 II 112 原署名徐明光。两篇正文与收录状态不变。
+- 最近全文收录：[C8-B465](../ebook/review/batches/C8-B465.json) — 物理 I 081《为什么机场附近的飞鸟，会成为喷气式飞机的“敌人”？》，PDF 168–171／原书 154–157。恢复两幅原图、注音证据和原段界，撤销不符合原文的旧标记。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

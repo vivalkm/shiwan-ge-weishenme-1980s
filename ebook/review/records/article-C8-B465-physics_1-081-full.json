@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:52:54.064059+00:00",
+  "id": "article-C8-B465-物理_1-081-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:081",
+  "content_sha256": "9918940fd164d8638f28776496e245dc81e17d07676ad455d42aae90f7f1705a",
+  "result": "verified",
+  "method": "逐页逐行核对原书 PDF 168–171；核实谢础署名、篇界、原始数字、九段正文及两幅无独立图注的插图。原书椋〔liáng〕保留为证据，正文不重复展示。",
+  "pdf_pages": [
+    168,
+    169,
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002–p009",
+      "before": "漏字、少量错识、原书注音残括号及末两段合并。",
+      "after": "据扫描补正，恢复独立末段；数字和历史叙述照录。",
+      "why": "PDF169–171 原文。"
+    },
+    {
+      "target": "fig-bird-strike-flight / fig-bird-strike-engine",
+      "before": "旧尾图只覆盖其中一幅。",
+      "after": "原书两幅无独立印刷图注的图按正文顺序回填，无重复。",
+      "why": "PDF169 与 PDF170 原图清晰可辨。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 168,
+      "view": "full_page",
+      "note": "印刷154。篇名及首段开头；上部插图属前篇。"
+    },
+    {
+      "pdf_page": 169,
+      "view": "full_page",
+      "note": "印刷155。复核源书注音与飞鸟插图。"
+    },
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "印刷156。续 p004、p005–p007 及后段开头；保留原发动机进气示意图。"
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "印刷157。证实最后两个段落、谢础署名及下篇边界；飞机事故和机场防鸟史非武器教程。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b465-flight.png",
+      "sha256": "ad895b099020690fe7262804c69bbb5e9fa99b1c16093f1dabb7f44a0b205516",
+      "pdf_pages": [
+        169
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b465-engine.png",
+      "sha256": "056570afc5f50c7d00dfc6d9221a871452290dbfd447a6295203457374edd662",
+      "pdf_pages": [
+        170
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b465-gloss.png",
+      "sha256": "d8aa115999ea5cf5a50cbe6d4505513dca658823f2aaf3794d100693fe657faf",
+      "pdf_pages": [
+        169
+      ]
+    }
+  ]
+}

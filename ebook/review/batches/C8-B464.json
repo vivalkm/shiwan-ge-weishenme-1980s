@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B464",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:110"
+  ],
+  "pdf_pages": [
+    195
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:110": "cd61553705ee346b23ecd4a09a5ef68f4a3590f80fc5310f114fb7bad7589764"
+  },
+  "created_at": "2026-12-21T06:52:14.192532+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:110"
+  ],
+  "findings": [
+    "F167"
+  ],
+  "unresolved": [
+    "F167 不变；此次只有原书篇名核对。"
+  ],
+  "changed_files": [
+    "source/articles/医学_2/110.json",
+    "review/records/article-C8-B464-医学_2-110-partial.json",
+    "review/batches/C8-B464.json",
+    "review/evidence/pilot/c8-b464-med-110-title.png"
+  ],
+  "reviewed_pdf_pages": [
+    195
+  ],
+  "record_ids": [
+    "article-C8-B464-医学_2-110-partial"
+  ],
+  "observations": [
+    "仅核对 PDF 195／印刷181 的原页紧裁（PDF点位 215,313,515,353），不更改正文、配图、篇界或发布状态。"
+  ],
+  "next_action": "阅读器收录状态不变；不重复复核已确定的事实。"
+}
