@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B434",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:097"
+  ],
+  "pdf_pages": [
+    170,
+    171
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:097": "5ca8bc879752953cf4e15cb96c8ccdfca3c7168437bd3c4e0697a0b2b9d8c3ed"
+  },
+  "created_at": "2026-12-21T04:32:31.252997+00:00",
+  "completed": [
+    "医学_2:097"
+  ],
+  "sealed_articles": {
+    "医学_2:097": "article-C8-B434-医学_2-097-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/097.json",
+    "review/records/article-C8-B434-医学_2-097-full.json",
+    "review/records/mapping-C8-B434-医学_2-folio-171.json",
+    "review/batches/C8-B434.json",
+    "review/findings/F158.json",
+    "assets/restored/医学_2/097-historical-nurse.png",
+    "assets/restored/医学_2/097-historical-syringe.png",
+    "review/evidence/pilot/c8-b434-injection-heading.png",
+    "review/evidence/pilot/c8-b434-injection-byline.png",
+    "review/evidence/pilot/c8-b434-injection-next-heading.png",
+    "review/evidence/mapping/c8-b434-medicine-ii-folio-157.png",
+    "review/coverage/医学_2.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    170,
+    171
+  ],
+  "record_ids": [
+    "article-C8-B434-医学_2-097-full",
+    "mapping-C8-B434-医学_2-folio-171"
+  ],
+  "observations": [
+    "Full native original from PDF170–171 with two uncaptioned original figures, corrected byline and authentic printed paragraph boundary. No change to article extent or stable identity."
+  ],
+  "next_action": "Integrate native printed157 mapping and two user-approved modern safety anchors (p001b, p002); exclude those passages from search excerpts, validate and build."
+}

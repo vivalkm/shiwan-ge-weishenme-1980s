@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B434-医学_2-097-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:097",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "23fbbc40c222d1a843000bdbd670de66dc807c770b0c15a5268cab40270cd85f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:32:31.252997+00:00",
+  "method": "Direct line-by-line comparison of PDF170–171 / printed156–157 at full resolution, with isolated heading, byline, following heading and the two uncaptioned original illustrations inspected separately. Original historical clinician narrative is preserved, not new medical instruction.",
+  "pdf_pages": [
+    170,
+    171
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "曹凤岗",
+      "why": "Native byline on printed157; 盛丹菁 signs the previous article on printed156."
+    },
+    {
+      "target": "p001/p001b",
+      "before": "Opening ending was clipped and merged into the next paragraph; missing 的.",
+      "after": "Restore full original opening question and paragraph split; recover printed particle.",
+      "why": "Paragraph break and original glyphs visible on native PDF170."
+    },
+    {
+      "target": "fig-historical-nurse and fig-historical-syringe",
+      "before": "Both uncaptioned original illustrations were omitted from the source.",
+      "after": "Restore both native figures adjacent to the associated original prose.",
+      "why": "Native PDF170 lower right and PDF171 upper right; no standalone captions."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 170,
+      "view": "full_page",
+      "note": "Printed156. Begins after preceding article and its 盛丹菁 signature; independent two-line heading, opening paragraph and uncaptioned illustration followed by beginning of second paragraph."
+    },
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed157. Continuation of p001b and p002 risk explanation with second uncaptioned illustration; ends at 曹凤岗 signature before independent next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b434-injection-heading.png",
+      "sha256": "73bc12b760ff99e4759af9ab6ca80e0bd6ab621b2d316a9412adef6367d99bfc",
+      "pdf_pages": [
+        170
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b434-injection-byline.png",
+      "sha256": "59570d8c98b7a3f15dc7a5700e27fabbdb22d4ff1cd898d1ca5ef055cd38079c",
+      "pdf_pages": [
+        171
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b434-injection-next-heading.png",
+      "sha256": "b9224e7550c0f0e00d88a60aa1d90b4ae64bb933612d7a2434c6e0ed515cbafc",
+      "pdf_pages": [
+        171
+      ]
+    }
+  ]
+}

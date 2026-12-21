@@ -4,7 +4,7 @@
   "volume_id": "物理_2",
   "legacy_n": 86,
   "title": "为什么有的荧光灯可以不用镇流器和启动器？",
-  "author": "俞乐",
+  "author": "林哲夫",
   "blocks": [
     {
       "id": "p001",
@@ -19,15 +19,25 @@
       "pdf_pages": null
     },
     {
+      "id": "fig-legacy-fluorescent-schematic",
+      "kind": "illustration",
+      "text": "原书传统荧光灯电路示意图。",
+      "pdf_pages": [
+        156
+      ],
+      "asset": "assets/restored/物理_2/086-legacy-fluorescent-schematic.png",
+      "asset_sha256": "c951fedbe132980b81c7887d83d4b5dacbe7a3ebc5ee06430c8d8c312ebf57c5"
+    },
+    {
       "id": "p003",
       "kind": "paragraph",
-      "text": "灯音长久以来，搞灯具照明的科学技术人员一直在研究能不能把荧光灯的两条“尾巴”—镇流器和启动器革掉。因为荧光灯有时发生故障的主要病根，就出在这两大附件上。",
+      "text": "长久以来，搞灯具照明的科学技术人员一直在研究能不能把荧光灯的两条“尾巴”——镇流器和启动器革掉。因为荧光灯有时发生故障的主要病根，就出在这两大附件上。",
       "pdf_pages": null
     },
     {
       "id": "p004",
       "kind": "paragraph",
-      "text": "荧光灯用的启动器，实际上是荧光灯电路中的自动开关。在点亮荧光灯一瞬间，它帮助接通电路，并且激发镇流器产生400伏到600伏左右的瞬时高电压，从而点亮荧光灯。待到荧光灯发光后，启动器就不再起作用了。这时镇流立即担当起限制荧光灯电流不断增大的作用。",
+      "text": "荧光灯用的启动器，实际上是荧光灯电路中的自动开关。在点亮荧光灯的一瞬间，它帮助接通电路，并且激发镇流器产生400伏到600伏左右的瞬时高电压，从而点亮荧光灯。待到荧光灯发光后，启动器就不再起作用了。这时镇流器立即担当起限制荧光灯电流不断增大的作用。",
       "pdf_pages": null
     },
     {
@@ -37,15 +47,25 @@
       "pdf_pages": null
     },
     {
+      "id": "fig-integrated-fluorescent-lamp",
+      "kind": "illustration",
+      "text": "原书一体式荧光灯管的内部结构。",
+      "pdf_pages": [
+        157
+      ],
+      "asset": "assets/restored/物理_2/086-integrated-fluorescent-lamp.png",
+      "asset_sha256": "25a44bb5c5151d01bf08d6c1a03642e9639687656af0de6dbfc81e9138aac1e2"
+    },
+    {
       "id": "p006",
       "kind": "paragraph",
-      "text": "这样的荧光灯已经有了。这种新型荧光灯不用钨丝灯丝，而是用冷阴极放电的原理来激发灯管内壁上涂的荧光粉发光；并且在灯管外壁有一层透明的导电层，利用导电层固有的电阻来限制灯管的电流，起了镇流的作用。",
+      "text": "这样的荧光灯已经有了。这种新型荧光灯不用钨丝灯丝，而是用冷阴极放电的原理来激发灯管内壁上涂的荧光粉发光；并且在灯管外壁有一层透明的导电层，利用导电层固有的电阻来限制灯管的电流，起了镇流器的作用。",
       "pdf_pages": null
     },
     {
       "id": "p007",
       "kind": "paragraph",
-      "text": "为什么可以不用启动器呢？关键在灯管的“身材”上面，用短一些和胖一些的粗管取代瘦长的细管，这样就使得220伏市电足够点燃灯管的冷阴极去激发荧光粉了。",
+      "text": "为什么可以不用启动器呢？关键在灯管的“身材”上面：用短一些和胖一些的粗管取代瘦长的细管，这样就使得220伏的市电足够点燃灯管的冷阴极去激发荧光粉了。",
       "pdf_pages": null
     },
     {
@@ -96,8 +116,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B433-物理_2-086-full"
+    ]
   },
   "publication": {
     "cids": [

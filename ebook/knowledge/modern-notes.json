@@ -7384,6 +7384,61 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "物理_2:086",
+      "articleTitle": "为什么有的荧光灯可以不用镇流器和启动器？",
+      "contentSha256": "93cf07aab54eda8693bc19689ea283f253722170ff99ba90baa815c24311cee6",
+      "note": {
+        "text": "荧光灯启动需要合适的电压和电流，工作时也要限制电流。不同设计把这些功能布置在不同部件内；看不到外置镇流器，不表示灯不需要限制电流。",
+        "sources": [
+          {
+            "title": "美国能源部：荧光灯镇流器的启动与限流功能",
+            "url": "https://www.energy.gov/cmei/buildings/fluorescent-lamp-ballasts"
+          },
+          {
+            "title": "美国职业安全与健康管理局：电气作业安全",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+          }
+        ],
+        "safety": {
+          "warning": "这两幅原书插图只解释旧灯具的原理，不是住宅接线或改装指南。不要照图接线、拆修灯具或接触内部线路；市电和旧式灯具启动电路有触电危险。应由合格人员处理电气作业。",
+          "affectedBlocks": [
+            "fig-legacy-fluorescent-schematic",
+            "fig-integrated-fluorescent-lamp"
+          ]
+        },
+        "protectedBlocks": [
+          "p002",
+          "p004",
+          "p007",
+          "p008"
+        ]
+      }
+    },
+    {
+      "articleId": "医学_2:097",
+      "articleTitle": "为什么打针前先要把针筒里的药水射掉一点？",
+      "contentSha256": "23fbbc40c222d1a843000bdbd670de66dc807c770b0c15a5268cab40270cd85f",
+      "note": {
+        "text": "给药途径、药物和注射器的设计有别，器具如何准备应以该产品的正式说明及专业医护的指导为准。原书对进气风险的比较反映了当时的讲解方式，不能据此判断某次注射是否安全。",
+        "sources": [
+          {
+            "title": "美国食品药品监督管理局：预装注射器因产品而异的正式说明",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761458s000lblCorrection.pdf"
+          }
+        ],
+        "safety": {
+          "warning": "原文是对当年医护工作的观察，不是注射操作指南。不要照旧图或旧说法准备、调整针筒，也不要用文中的比较自行判断风险。请遵循专业医护指导和具体药物、器具的现行说明。",
+          "affectedBlocks": [
+            "p001b",
+            "p002"
+          ]
+        },
+        "protectedBlocks": [
+          "p001"
+        ]
+      }
     }
   ]
 }

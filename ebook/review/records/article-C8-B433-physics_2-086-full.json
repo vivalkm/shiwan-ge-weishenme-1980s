@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B433-物理_2-086-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:086",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "93cf07aab54eda8693bc19689ea283f253722170ff99ba90baa815c24311cee6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:32:24.111201+00:00",
+  "method": "Compared all nine native paragraphs, independent title, byline, two uncaptioned original drawings, their order, and both neighboring article boundaries on PDF 155–157 / printed 141–143. The drawings are unmodified native crops; historical context warning is separate.",
+  "pdf_pages": [
+    155,
+    156,
+    157
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "俞乐",
+      "after": "林哲夫",
+      "why": "Original signed closing on PDF157 / printed143. 俞乐 signs the preceding article on PDF155."
+    },
+    {
+      "target": "p003",
+      "before": "OCR picked up figure lettering before the opening; dash shortened.",
+      "after": "Removed spurious 灯音 and restored native double dash.",
+      "why": "Native PDF156 figure and distinct following paragraph."
+    },
+    {
+      "target": "p004, p006, p007",
+      "before": "Several native 的 / 器 missing; sentence transition normalized.",
+      "after": "Restored exact original wording and colon.",
+      "why": "Native PDF156–157."
+    },
+    {
+      "target": "fig-legacy-fluorescent-schematic and fig-integrated-fluorescent-lamp",
+      "before": "Native drawings not present in structured article or gallery.",
+      "after": "Restored both separate, uncaptioned source drawings at the original paragraph boundaries.",
+      "why": "Native PDF156 and 157; block text describes the source image for accessibility, not a printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 155,
+      "view": "full_page",
+      "note": "Printed 141: exact heading begins after previous article and prior 俞乐 signature."
+    },
+    {
+      "pdf_page": 156,
+      "view": "full_page",
+      "note": "Printed 142: opening continues; the original diagram lies between p002 and p003."
+    },
+    {
+      "pdf_page": 157,
+      "view": "full_page",
+      "note": "Printed 143: original lamp section drawing precedes p006; text ends in 林哲夫 signature before the next title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b433-fluorescent-heading.png",
+      "sha256": "d8b294315420c4512bda8cbe9ad303611e430d8efc46a52e9eef12e3f6ca7535",
+      "pdf_pages": [
+        155
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b433-fluorescent-byline.png",
+      "sha256": "d3b42907aad60be5cd8750f146da2e93a1079bffcb73a976e94c9769689947c4",
+      "pdf_pages": [
+        157
+      ]
+    }
+  ]
+}
