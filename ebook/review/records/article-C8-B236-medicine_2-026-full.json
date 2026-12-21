@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B236-医学_2-026-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:026",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "8c81211a236427c895df56288d130158097e6488ab1b638a31f7c59bad82866b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:27:50.398866+00:00",
+  "method": "Complete direct scan verification of body, native title, exact numerical/scientific paragraphs, full uncaptained figure and signature on PDF52–53 / printed38–39. Retained historical explanation as original, not endorsement of outdated advice.",
+  "pdf_pages": [
+    52,
+    53
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "吴顺德",
+      "why": "Native printed signature PDF53 before the distinct next title."
+    },
+    {
+      "target": "fig-hearing-thunder",
+      "before": "trailing, incomplete lower fragment of original illustration",
+      "after": "assets/restored/医学_2/026-hearing-thunder.png",
+      "why": "Restored complete original uncaptained drawing beside p001, adding no instructions."
+    },
+    {
+      "target": "p001",
+      "before": "一声巨响常常",
+      "after": "一声巨响，常常",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p003",
+      "before": "一块小地方好象",
+      "after": "一块小地方，好象",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p003",
+      "before": "照相馆里“暗室”",
+      "after": "照相馆里的“暗室”",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p003",
+      "before": "收进来先震动",
+      "after": "收进来，先震动",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p003",
+      "before": "传到耳蜗，耳蜗",
+      "after": "传到耳蜗；耳蜗",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p003",
+      "before": "“人体司令部”",
+      "after": "“人体的司令部”",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p004",
+      "before": "强声刺激",
+      "after": "强声的刺激",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p004",
+      "before": "耳内出血鼓膜",
+      "after": "耳内出血、鼓膜",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p004",
+      "before": "人听力",
+      "after": "人的听力",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p005",
+      "before": "在鼓室里的前下方有一根",
+      "after": "在鼓室里的前下方，有一根",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p005",
+      "before": "直通鼻腔后方",
+      "after": "直通鼻腔的后方",
+      "why": "Exact confirmed native original punctuation or wording."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 52,
+      "view": "full_page",
+      "note": "Printed38: native heading, p001–opening p004 and full original illustration adjacent to p001."
+    },
+    {
+      "pdf_page": 53,
+      "view": "full_page",
+      "note": "Printed39: continued p004 and p005, signature 吴顺德 before separate next title. Native printed 听小管 in p005 retained, not silently transposed."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b236-hearing-protection-byline.png",
+      "sha256": "f30f9426406ff32ec5b5808a0ada6e9e6d2f83dc50b79ae9fb9ee13a4ba88775",
+      "pdf_pages": [
+        53
+      ]
+    }
+  ]
+}

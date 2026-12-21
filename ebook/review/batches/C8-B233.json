@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B233",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:021"
+  ],
+  "pdf_pages": [
+    46,
+    47
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:021": "7292ab2bb35ccc1c89bcc676f7c7ad336cd0db4f0f0535eb5cfe3055da75c7e8"
+  },
+  "created_at": "2026-12-21T00:27:38.146Z",
+  "completed": [
+    "医学_2:021"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:021": "article-C8-B233-医学_2-021-full"
+  },
+  "findings": [
+    "F132"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/021.json",
+    "review/records/article-C8-B233-medicine_2-021-full.json",
+    "review/records/mapping-C8-B233.json",
+    "review/batches/C8-B233.json",
+    "source/context/illus.json",
+    "assets/restored/medicine_2/021-welding-eye-protection.png",
+    "review/evidence/pilot/c8-b233-welding-heading.png",
+    "review/evidence/pilot/c8-b233-welding-byline.png",
+    "review/evidence/pilot/c8-b233-medicine-2-p0046-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    46,
+    47
+  ],
+  "record_ids": [
+    "article-C8-B233-医学_2-021-full",
+    "mapping-C8-B233"
+  ],
+  "observations": [
+    "Printed p32: checked exact title, p001, p002 and the start of p003. Restored the full uncaptained PPE drawing in original reading flow; there is no table or formula.",
+    "Printed p33: compared p003 continuation and 杨敬文 credit before the next独立标题《为什么眼睛的角膜能移植？》. Historical end paragraph stored verbatim, not updated medical guidance.",
+    "The leading modern note explains that the historic timing is not a safe exposure threshold and ordinary glasses don't replace rated protection; later notice directs symptomatic readers to professional evaluation rather than relying on historical self-treatment."
+  ],
+  "next_action": "Confirm the reader shows both safety note placements and one full native eye-protection drawing."
+}

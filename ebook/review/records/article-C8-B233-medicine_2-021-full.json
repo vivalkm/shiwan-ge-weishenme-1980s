@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B233-医学_2-021-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:021",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "707781af2529b37f921a698a01bdd843c976cbd11b586c0c01d04112eaab55d4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:27:38.146Z",
+  "method": "Compared both original source pages, precise heading and author, all three paragraphs and paragraph continuity, native PPE illustration and nearby article boundary. Restored the complete original drawing from PDF 46 Rect(17,574,260,900), 1.37× grayscale. The historical symptom/recovery discussion and final clinical paragraph are original text, not modern exposure limits or treatment advice.",
+  "pdf_pages": [
+    46,
+    47
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么电焊工人要戴面單？",
+      "after": "为什么电焊工人要戴面罩？",
+      "why": "Native heading and standard Chinese glyph 罩 confirmed."
+    },
+    {
+      "target": "author",
+      "before": "",
+      "after": "杨敬文",
+      "why": "Native printed byline clearly visible on PDF47."
+    },
+    {
+      "target": "p001–p002",
+      "before": "Missing punctuation/particles and garbled phrase 产性象上面所讲那种“电光生眼炎”",
+      "after": "Native punctuation/particles and printed prose 产生象上面所讲的那种“电光性眼炎”",
+      "why": "Native PDF46 shows the exact descriptive phrasing."
+    },
+    {
+      "target": "fig-welding-eye-protection",
+      "before": "Legacy trailing crop",
+      "after": "Complete native uncaptained inline original drawing",
+      "why": "The scanned illustration is beside the original eye-protection discussion."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 46,
+      "view": "full_page",
+      "note": "Printed p32: checked exact title, p001, p002 and the start of p003. Restored the full uncaptained PPE drawing in original reading flow; there is no table or formula."
+    },
+    {
+      "pdf_page": 47,
+      "view": "full_page",
+      "note": "Printed p33: compared p003 continuation and 杨敬文 credit before the next独立标题《为什么眼睛的角膜能移植？》. Historical end paragraph stored verbatim, not updated medical guidance."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b233-welding-heading.png",
+      "sha256": "06d1773172292a9fa245e6e7189e14922a10c6d3b904270b8645be5f29f9deab",
+      "pdf_pages": [
+        46
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b233-welding-byline.png",
+      "sha256": "9ebd4745dd1f1a2797438b99ee2cb03441f4f8693da2bb96c4d1b397c9ab8c72",
+      "pdf_pages": [
+        47
+      ]
+    }
+  ]
+}

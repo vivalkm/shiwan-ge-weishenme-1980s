@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_1:110",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "b4dc9662e231b977fb281115f896093a7b6f845b4816101c726c9037c0d1462a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:28:05.019Z",
+  "method": "Compared article text, paragraph boundaries, both original figures and inline labels, opening and ending with the native scan. Historical infant-sleep advice is unchanged and must be distinguished from current AAP safe-sleep guidance with always-visible adjacent warnings.",
+  "pdf_pages": [
+    191,
+    192,
+    193
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "戴伊",
+      "after": "史镇洪",
+      "why": "Printed 177 prior article closes with 戴伊; printed 179 closes this article with 史镇洪."
+    },
+    {
+      "target": "p001 / p001a",
+      "before": "Printed comma omitted and consecutive paragraphs concatenated.",
+      "after": "Restore comma after 内 and separate the second, visibly indented paragraph as p001a.",
+      "why": "Native printed 177–178, anchored through both pages."
+    },
+    {
+      "target": "fig-stomach-shape / fig-awake-bottle-feeding",
+      "before": "One trailing legacy crop with false adjacent prose caption.",
+      "after": "Restore both independently bounded original illustrations, with printed labels retained inside art and no duplicated caption.",
+      "why": "Both complete drawings appear on printed 178."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Printed 177: preceding independent article closes with 戴伊 byline; new heading and p001 opening. Restored the printed comma after 内."
+    },
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "Printed 178: p001 continuation, separately indented p001a, p002 start, and the complete stomach-shape and awake bottle-feeding drawings. Both drawings retain their embedded original labels; no independent caption occurs."
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed 179: p002 continuation, p003, historical p004 unchanged, and p005 ending with 史镇洪 before the independent 多吃零食为什么不好？ heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b234-infant-byline.png",
+      "sha256": "f6ac898fb31b0f68164351b32d181579bbafdba4474c088182be37171c5aad8d",
+      "pdf_pages": [
+        193
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b234-med1-p0192-folio.png",
+      "sha256": "e627959caa16eeeedfba695b714a38933367e7d440ea3908d06d27dfd13a0a9d",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b234-infant-heading.png",
+      "sha256": "443e7f3b2ed27a4146864aab39aa2536bbaf3f9a08dc09522d9b82fb9bc76034",
+      "pdf_pages": [
+        191
+      ]
+    }
+  ],
+  "id": "article-C8-B234-医学_1-110-full"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B230",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:043"
+  ],
+  "pdf_pages": [
+    82,
+    83,
+    84
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:043": "cc91563837884b2571ea0a1e6fd65abca664c9f0a06899a1164b1c5713604772"
+  },
+  "created_at": "2026-12-21T00:24:37.787Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:043"
+  ],
+  "findings": [
+    "F139"
+  ],
+  "unresolved": [
+    "F139 remains open. The historical suggestion to use an improvised sharp instrument in p003 is outside the bounded correction, left unchanged and not admitted."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/043.json",
+    "review/records/article-C8-B230-medicine_2-043-partial.json",
+    "review/batches/C8-B230.json",
+    "assets/restored/medicine_2/043-toothpick-vignette.png",
+    "assets/restored/medicine_2/043-teeth-spacing.png",
+    "review/evidence/pilot/c8-b230-dental-wording.png"
+  ],
+  "reviewed_pdf_pages": [
+    82,
+    83,
+    84
+  ],
+  "record_ids": [
+    "article-C8-B230-医学_2-043-partial"
+  ],
+  "observations": [
+    "Native PDF 82–83 / printed 68–69 compared for title, p001–p002 descriptions of toothpick problems, the two harmless uncaptioned drawings and closing 赵明森 credit. PDF 84 / printed 70 begins independent 《为什么有的人会口臭？》; archive stored extent is unchanged."
+  ],
+  "next_action": "Keep the existing hold and archival extent. Modern guidance should not recommend sharp or pointed tools for removing trapped food."
+}

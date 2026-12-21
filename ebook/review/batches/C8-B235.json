@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B235",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:062"
+  ],
+  "pdf_pages": [
+    119,
+    120
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:062": "c0d5c84b6e29912b758d006437ce6be2b9a7637afad14ff7260bf3f4dea04074"
+  },
+  "created_at": "2026-12-21T00:27:01.939Z",
+  "completed": [],
+  "remaining": [
+    "医学_1:062"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F108 remains open. The native final paragraph includes directly actionable obsolete prescription guidance; the mixed archived p002 and existing reader exclusion are unchanged."
+  ],
+  "changed_files": [
+    "source/articles/medicine_1/062.json",
+    "review/records/article-C8-B235-medicine_1-062-partial.json",
+    "review/batches/C8-B235.json"
+  ],
+  "reviewed_pdf_pages": [
+    119,
+    120
+  ],
+  "record_ids": [
+    "article-C8-B235-医学_1-062-partial"
+  ],
+  "observations": [
+    "Compared the independently benign native opening and sebaceous gland paragraph on PDF 119 and the exact printed attribution on PDF 120. The mixed clinical/prescribing block, figure and archive gate were left untouched."
+  ],
+  "next_action": "Keep F108 and current exclusion; advance independent source articles."
+}

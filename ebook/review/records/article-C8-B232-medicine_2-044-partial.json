@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B232-医学_2-044-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:044",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "94c9400682b624c0d22bb869eab81c4a430bd9ed229e5461373f5f9673325ed3",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:24:28.505Z",
+  "method": "Checked the independent native heading, descriptive p001–p004 and closing p006 plus printed attribution. The intervening obsolete pediatric treatment is unchanged and not reproduced. No artwork, source extent or release changes.",
+  "pdf_pages": [
+    84,
+    85
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "邱志芳",
+      "why": "Native attribution is printed above the next distinct title on PDF 85."
+    },
+    {
+      "target": "p001 and p004",
+      "before": "Dropped 的 and garbled sentence transition.",
+      "after": "Corrected to the printed description and closing wording in the benign introductory material.",
+      "why": "Verified original typography and phrasing on PDF 84."
+    },
+    {
+      "target": "p001–p004 and p006",
+      "before": "No source page assignment.",
+      "after": "Safe p001–p004 mapped to PDF84 and p006 to PDF85.",
+      "why": "Two native folios cover independent article opening and closing."
+    }
+  ],
+  "unresolved": [
+    "F140 stays open. Native historical pediatric chemical treatment has direct actionable hazardous instructions; archived original and reader hold remain unchanged."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 84,
+      "view": "full_page",
+      "note": "Printed 70, native heading and benign first four paragraphs; no change to nearby original images."
+    },
+    {
+      "pdf_page": 85,
+      "view": "full_page",
+      "note": "Printed 71, exact 邱志芳 credit and concluding independent p006 above next distinct heading. Middle body and historical treatment untouched."
+    }
+  ],
+  "images": []
+}

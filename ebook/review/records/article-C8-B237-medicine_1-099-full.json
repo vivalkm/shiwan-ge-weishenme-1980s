@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B237-医学_1-099-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:099",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "ff8a7a9ca794046289b53a4d6f803b6389fa1c5ea07a1b9b4f6365583124d634",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:27:41.421Z",
+  "method": "对照印刷第161–162页检查题名、署名、全文段落、原数值、插图和邻篇界线；不以原书断言作现代医学建议。",
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003/p004",
+      "before": "问题只剩「处呢？」；另有漏「的」",
+      "after": "复原「那么，吃哪些食物对牙齿有好处呢？」并补虚词",
+      "why": "PDF176原印完整。"
+    },
+    {
+      "target": "source.printed_last 及段落",
+      "before": "末页含第163页；正文未绑定原页",
+      "after": "末页改为实际结束的162页，绑定各段原页",
+      "why": "PDF176末尾为本篇署名，PDF177开始下一篇。"
+    },
+    {
+      "target": "fig-foods-and-tooth",
+      "before": "缺原书图",
+      "after": "恢复食物与牙齿图，不另添图注",
+      "why": "PDF176左侧原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "印刷第161页。上篇结尾以后为本篇题名和前两段。"
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "印刷第162页。核对问题、食物诸段、末页署名（吴顺德）；原图坐标 [51,145,259,486] SHA-256 7ac1170f16bb3f863e18296ebf36acae55697972c631b497f7eaf771578928fd。"
+    }
+  ],
+  "images": []
+}

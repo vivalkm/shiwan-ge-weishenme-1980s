@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B231-医学_1-113-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:113",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "e30dd128c117cf749157e1e7e4662d07291a7ba26f30db04ef168256a3887827",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:24:47.416299+00:00",
+  "method": "Complete visual comparison of original article with signed author, all original text, the illustration and native limits on PDF196–197 / printed182–183. Ordinarily reported historical nutrition and health claims remain original and must not be mistaken for treatment guidance.",
+  "pdf_pages": [
+    196,
+    197
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "184",
+      "after": "183",
+      "why": "Entire original article ends with signature on printed183. Printed184 opens a distinct article, 维生素对人体有哪些好处？. Legacy end-exclusive remains as originally recorded."
+    },
+    {
+      "target": "fig-tea-set",
+      "before": "trailing cropped illustration",
+      "after": "assets/restored/医学_1/113-tea-set.png",
+      "why": "Restored the full native figure including the steam curls at original p001/p002 location."
+    },
+    {
+      "target": "p001",
+      "before": "在处方上",
+      "after": "在药方上",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    },
+    {
+      "target": "p003",
+      "before": "喝太浓的茶却",
+      "after": "喝太浓的茶，却",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "白色结晶体",
+      "after": "白色的结晶体",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "一种利尿剂。茶叶",
+      "after": "一种利尿剂。 茶叶",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    },
+    {
+      "target": "p004",
+      "before": "黄色粉末",
+      "after": "黄色的粉末",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    },
+    {
+      "target": "p005",
+      "before": "有一定好处",
+      "after": "有一定的好处",
+      "why": "Exact native scan comparison of original wording or paragraph boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Printed182: native title, p001, start of p002 and entire tea set figure including original steam."
+    },
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Printed183: end of p002, p003–p007 with separate original p004b, signature 叶永烈. PDF198 begins another title and has no current-article content."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b231-strong-tea-byline.png",
+      "sha256": "bd4802acac5c53f3674ead4a730eab71118bddf87cfcef3dc1435bef6804485b",
+      "pdf_pages": [
+        197
+      ]
+    }
+  ]
+}

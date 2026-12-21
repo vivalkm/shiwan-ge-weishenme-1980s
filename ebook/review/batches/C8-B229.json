@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B229",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:112"
+  ],
+  "pdf_pages": [
+    195,
+    196
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:112": "4cef6ad45647c323331aaf82e3723c2df1d7509eeff9f075b5b272cc3de9b762"
+  },
+  "created_at": "2026-12-21T00:22:58.761Z",
+  "completed": [],
+  "remaining": [
+    "医学_1:112"
+  ],
+  "findings": [
+    "F117"
+  ],
+  "unresolved": [
+    "保留原书存档和 F117 待审；末段的实际海水饮用方案不做转录校对、不修改或发布。"
+  ],
+  "changed_files": [
+    "source/articles/medicine_1/112.json",
+    "assets/restored/medicine_1/112-seawater-salt-cartoon.png",
+    "review/records/article-C8-B229-medicine_1-112-partial.json",
+    "review/batches/C8-B229.json"
+  ],
+  "reviewed_pdf_pages": [
+    195,
+    196
+  ],
+  "record_ids": [
+    "article-C8-B229-医学_1-112-partial"
+  ],
+  "observations": [
+    "PDF195/印刷181：原书标题和安全说明；含盐漫画坐标 [429,238,650,434]，SHA-256 c22ffcc8726ad9beea7a08c72bed031bbc182be4b27ea808aac5f8146d1162b3。",
+    "PDF196/印刷182：只核对段首普及生理和独立作者署名（封根泉）；带风险的末段原文照旧不转录、不发布。",
+    "篇目范围与档案待审状态不变。"
+  ],
+  "next_action": "保留 F117 和阅读器待审状态。"
+}

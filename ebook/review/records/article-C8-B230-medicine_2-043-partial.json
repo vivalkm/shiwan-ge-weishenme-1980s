@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B230-医学_2-043-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:043",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "b08e3b541b1579aea644582bb2f95717834a9330a88d7ee2dbb971d25a82691b",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:24:37.787Z",
+  "method": "Native PDF 82–83 / printed 68–69 compared for title, p001–p002 descriptions of toothpick problems, the two harmless uncaptioned drawings and closing 赵明森 credit. PDF 84 / printed 70 begins independent 《为什么有的人会口臭？》; archive stored extent is unchanged.",
+  "pdf_pages": [
+    82,
+    83,
+    84
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "纤细木刺、精工制作牙签、来剔牙时候",
+      "after": "纤细的木刺、精工制作的牙签、来剔牙的时候",
+      "why": "Three printed particles are legible in the original harmless descriptive lines on PDF 83."
+    },
+    {
+      "target": "fig-toothpick-vignette / fig-teeth-spacing",
+      "before": "Both native illustrations missing from article and gallery.",
+      "after": "Restored both complete native line drawings in sequence with their corresponding introductory or descriptive paragraphs.",
+      "why": "The first is beside p001 on PDF 82, and the second is beside p002 on PDF 83. Neither has an original caption."
+    }
+  ],
+  "unresolved": [
+    "F139 remains open. The historical suggestion to use an improvised sharp instrument in p003 is outside the bounded correction, left unchanged and not admitted."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b230-dental-wording.png",
+      "sha256": "37851246492ec1ac1b53ee7a9de0c91b2f7621a2a45d9be128802535bcd317b3",
+      "pdf_pages": [
+        83
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B228-医学_2-023-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:023",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "d2c0c8c49cac89f51dde3028a34a8f0b2c196bf1e27c3f3cddee72b3adac5807",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:23:55.984Z",
+  "method": "Compared only original title/credit and bounded punctuation and printed pronunciation loci in ordinary anatomy on PDF48 / printed34. Verified the printed two-acute gloss [díngníng] separately and retained it as evidence, rather than keeping its malformed untoned OCR text. Existing reader pypinyin outputs dīng níng and is not modified. Author credit at the end of PDF49 is 王国忠, embedded in the held original block; no author move or body reconstruction.",
+  "pdf_pages": [
+    48,
+    49
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "“耵聍”「dingning］",
+      "after": "“耵聍”",
+      "why": "Original tone-marked Roman gloss [díngníng] is retained in the native image evidence instead of malformed inline OCR."
+    },
+    {
+      "target": "p001",
+      "before": "早已挖尽但还是",
+      "after": "早已挖尽，但还是",
+      "why": "Visible native line-end comma."
+    },
+    {
+      "target": "p003",
+      "before": "油腻腻的如果",
+      "after": "油腻腻的，如果",
+      "why": "Visible native line-end comma."
+    }
+  ],
+  "unresolved": [
+    "F133 remains open. The invasive historical ear-canal handling passage and legacy illustration are unchanged. The article has no new public admission or transcript seal.",
+    "Keep the original printed gloss as evidence; reader-facing pronunciation choice can be considered separately if any future clean excerpt is requested."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-heading.png",
+      "sha256": "a0f96d0adf6c0210cbd89a507647a5a15da12e72ce5313525d87fef861721569",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-byline.png",
+      "sha256": "a0dbd77ef35b45e855f98f77c95223aa456e1db3c6b8b4062c31bb317ccfa100",
+      "pdf_pages": [
+        49
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-gloss.png",
+      "sha256": "f808e57af05bc55f0ad5081dcd00edf7182e7b54f6e7b35478c7e6e22cc9412b",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-opening-comma.png",
+      "sha256": "61a52a2bba867e1bb7be145c4605c4f3eb984a9836a52718b60d07669a0484a7",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-anatomy-comma.png",
+      "sha256": "7f3bd603e6e71409ae2ce9610d229b277c2751c0a7ae4ff02480bb008312c19c",
+      "pdf_pages": [
+        48
+      ]
+    }
+  ]
+}

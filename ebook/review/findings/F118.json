@@ -1,6 +1,6 @@
 {
   "id": "F118",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,16 @@
     "医学_1:113"
   ],
   "summary": "Unsafe historical therapeutic claims for serious conditions remain on editorial hold. Original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B231-医学_1-113-full",
+    "mapping-C8-B231-医学_1-folios-196-197"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:26:57.832578+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Native tea discussion and exact end verified. Source-linked warning precedes the historical therapeutic claims and directs readers away from giving tea or delaying emergency care.",
+  "resolved_at": "2026-12-21T00:29:03.505303+00:00",
+  "resolved_article_ids": [
+    "医学_1:113"
+  ]
 }

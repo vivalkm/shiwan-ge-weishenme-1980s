@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B236",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:026"
+  ],
+  "pdf_pages": [
+    52,
+    53
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:026": "247429efdfd3f0cd8469850387980e8066389d58ff35eb4755f3cbb761c58d7e"
+  },
+  "created_at": "2026-12-21T00:27:50.398866+00:00",
+  "completed": [
+    "医学_2:026"
+  ],
+  "sealed_articles": {
+    "医学_2:026": "article-C8-B236-医学_2-026-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/026.json",
+    "review/coverage/medicine_2.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B236-medicine_2-026-full.json",
+    "review/batches/C8-B236.json",
+    "review/evidence/pilot/c8-b236-hearing-protection-byline.png",
+    "review/records/mapping-C8-B236-medicine_2-folio-52.json",
+    "review/evidence/mapping/c8-b236-medicine-ii-folio-pdf-52.png",
+    "assets/restored/medicine_2/026-hearing-thunder.png"
+  ],
+  "reviewed_pdf_pages": [
+    52,
+    53
+  ],
+  "record_ids": [
+    "article-C8-B236-医学_2-026-full",
+    "mapping-C8-B236-医学_2-folio-52"
+  ],
+  "observations": [
+    "Restored native attribution, omitted grammar, and complete original illustration. Original thunder/noise claims require conspicuous independent current guidance at p001/p005, not changed within the original."
+  ],
+  "next_action": "Link folio, remove legacy gallery association and resolve F135 only with visible authoritative modern lightning and hearing warnings."
+}

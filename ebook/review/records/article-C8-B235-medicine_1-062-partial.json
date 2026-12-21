@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B235-医学_1-062-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_1:062",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "33d2ceec1440b0570806bb04c7077186eba6b3c2dec02aa3e0e283500ea84cf3",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:27:01.939Z",
+  "method": "Compared the independently benign native opening and sebaceous gland paragraph on PDF 119 and the exact printed attribution on PDF 120. The mixed clinical/prescribing block, figure and archive gate were left untouched.",
+  "pdf_pages": [
+    119,
+    120
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "皮脂腺 (drawing label)",
+      "after": "孙克锦",
+      "why": "Native byline separate from body on PDF 120 / printed 106."
+    },
+    {
+      "target": "p001 and p001b",
+      "before": "The native title phrase 青年痤疮 and the beginning of a separate anatomy paragraph were conflated and partly lost.",
+      "after": "Restored the complete printed phrase and original paragraph separation, correct grammatical particles and PDF 119 attribution.",
+      "why": "The independent paragraph starts visibly on printed 105 before the native anatomy illustration."
+    }
+  ],
+  "unresolved": [
+    "F108 remains open. The native final paragraph includes directly actionable obsolete prescription guidance; the mixed archived p002 and existing reader exclusion are unchanged."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed 105: native heading and independently benign p001 and p001b; native paragraph separation visible before the original anatomy figure."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed 106: native author 孙克锦 verified at grayscale 3× Rect(474,411,602,457), ahead of the distinct next heading. Historical prescribing text not changed."
+    }
+  ],
+  "images": []
+}

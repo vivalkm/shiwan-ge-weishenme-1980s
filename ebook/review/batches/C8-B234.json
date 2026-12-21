@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "C8-B234",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:110"
+  ],
+  "pdf_pages": [
+    191,
+    192,
+    193
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:110": "4ec733c0ef06c2582dc71bb38be73c05b92b10c173a05c910f3fde53dfa5af33"
+  },
+  "created_at": "2026-12-21T00:28:05.019Z",
+  "completed": [
+    "医学_1:110"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_1:110": "article-C8-B234-医学_1-110-full"
+  },
+  "findings": [
+    "F116"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/110.json",
+    "review/records/article-C8-B234-medicine_1-110-full.json",
+    "review/records/mapping-C8-B234.json",
+    "review/batches/C8-B234.json",
+    "assets/restored/medicine_1/110-stomach-shape.png",
+    "assets/restored/medicine_1/110-awake-bottle-feeding.png",
+    "review/evidence/pilot/c8-b234-infant-byline.png",
+    "review/evidence/pilot/c8-b234-med1-p0192-folio.png",
+    "review/evidence/pilot/c8-b234-infant-heading.png",
+    "source/context/illus.json",
+    "review/coverage/medicine_1.json",
+    "review/findings/F116.json"
+  ],
+  "reviewed_pdf_pages": [
+    191,
+    192,
+    193
+  ],
+  "record_ids": [
+    "article-C8-B234-医学_1-110-full",
+    "mapping-C8-B234"
+  ],
+  "observations": [
+    "Compared article text, paragraph boundaries, both original figures and inline labels, opening and ending with the native scan. Historical infant-sleep advice is unchanged and must be distinguished from current AAP safe-sleep guidance with always-visible adjacent warnings.",
+    "Printed 177: preceding independent article closes with 戴伊 byline; new heading and p001 opening. Restored the printed comma after 内.",
+    "Printed 178: p001 continuation, separately indented p001a, p002 start, and the complete stomach-shape and awake bottle-feeding drawings. Both drawings retain their embedded original labels; no independent caption occurs.",
+    "Printed 179: p002 continuation, p003, historical p004 unchanged, and p005 ending with 史镇洪 before the independent 多吃零食为什么不好？ heading."
+  ],
+  "next_action": "Before admission, bind always-visible sourced AAP safe-sleep warnings before p001 and p004. Distinguish awake feeding from sleep, and never present the old sleeping recommendation as current guidance."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B232",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:044"
+  ],
+  "pdf_pages": [
+    84,
+    85
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:044": "70c9d6fc7c7be0a24fb599b7cc0203ca98420203e626d52f5035a585ddee4d2f"
+  },
+  "created_at": "2026-12-21T00:24:28.505Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:044"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F140 stays open. Native historical pediatric chemical treatment has direct actionable hazardous instructions; archived original and reader hold remain unchanged."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/044.json",
+    "review/records/article-C8-B232-medicine_2-044-partial.json",
+    "review/batches/C8-B232.json"
+  ],
+  "reviewed_pdf_pages": [
+    84,
+    85
+  ],
+  "record_ids": [
+    "article-C8-B232-医学_2-044-partial"
+  ],
+  "observations": [
+    "Checked the independent native heading, descriptive p001–p004 and closing p006 plus printed attribution. The intervening obsolete pediatric treatment is unchanged and not reproduced. No artwork, source extent or release changes."
+  ],
+  "next_action": "Retain F140 and existing reader exclusion; advance the independent verification queue."
+}
