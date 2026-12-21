@@ -17,6 +17,11 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 118 |
 
+The review-index count tracks old IDs without a public route, not missing
+independent articles. Old combined records can remain archived after their
+verified component articles have been published; the index links those articles
+without publishing the old record again.
+
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
 labeled, reviewed excerpt without admitting an archived full text.
