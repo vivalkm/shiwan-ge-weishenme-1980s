@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,865 |
 | Searchable reader entries | 1,865 |
 | Figures in the reader | 2,950 |
-| Dated modern notes bound to verified originals | 234 |
+| Dated modern notes bound to verified originals | 236 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 62 |
@@ -81,10 +81,12 @@ transcription for this pass and leave scan review to the separate OCR workstream
 
 **Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
 
+**Parallel modern-context review (MN-P02, 2026-12-21):** added dated notes for 天文 I 008 (circumpolar stars) and 气象 I 001 (the age of Earth and the rise of atmospheric oxygen). No original text or admission status changed.
+
 The dated registry started this pass with 169 of 1,862 reader articles covered.
 The reader now has 1,865 articles and 240 dated notes. The first thirteen
 batches have 65 retained additions after the re-review, with eight further
-articles reviewed with no note needed. The parallel review added six notes
+articles reviewed with no note needed. The parallel reviews added eight notes
 outside Animals I. Three of the 169 earlier notes have
 been reviewed in this pass, leaving 166 to revisit.
 
