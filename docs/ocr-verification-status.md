@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,862 |
 | Searchable reader entries | 1,862 |
 | Figures in the reader | 2,945 |
-| Dated modern notes bound to verified originals | 174 |
+| Dated modern notes bound to verified originals | 178 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 65 |
@@ -64,10 +64,11 @@ Use the stable article ID and current verified fingerprint.
 | Batch | Article IDs | Status |
 | --- | --- | --- |
 | MN-001 | `动物_1:001`–`动物_1:005` | Written and source-checked. |
-| MN-002 | Starts at `动物_1:006` | Read the original and check its evidence before drafting the next note. |
+| MN-002 | `动物_1:006`–`动物_1:009` | Written and source-checked. |
+| MN-003 | Starts at `动物_1:010` | Check the explanation of salt exposure and verify present-day guidance for the passage about an attached leech. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-This batch adds five, for 174 covered and 1,688 without a dated note. The 169
+The first two batches add nine, for 178 covered and 1,684 without a dated note. The 169
 earlier notes await review against this pass's article-specific standard.
 
 ## Scan follow-up checkpoint
