@@ -34,6 +34,7 @@ class El extends EventTarget{
  prepend(e){this.children.unshift(e);}
  setAttribute(key,value){this[key]=value;}
  getBoundingClientRect(){return {top:0,bottom:100,height:100};}
+ contains(el){return el===this||this.children.includes(el);}
  blur(){}
  focus(){this.focused=true;}
  removeChild(e){this.children=this.children.filter(x=>x!==e);}
@@ -104,7 +105,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   async note(n,e){el('notes').querySelectorAll('.link-row')[n].onclick(e);await idle();},
   async locateResult(q){const field=el('search');field.value=q;field.oninput();
     const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();return el('toc-list').innerHTML;},
-  async clearSearch(){el('search').onkeydown({key:'Escape'});await idle();},
+  async clearSearch(){el('search').onkeydown({key:'Escape',preventDefault(){}});await idle();},
   async startComposing(q){const f=el('search');f.dispatchEvent(new Event('compositionstart'));f.value=q;
     f.oninput({isComposing:true});
     // The registered start event must guard even an input lacking the composition flag.
@@ -117,7 +118,9 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   get printHtml(){return el('print-area').innerHTML;},
   get exportLink(){return el('export-index');},
   get original(){return el('content').innerHTML;},
-  async button(k){el(k).onclick();await idle();},
+  async button(k,event){el(k).onclick(event);await idle();},
+  async pickToc(n,event){el('toc-list').querySelectorAll('.toc-item')[n-1].onclick(event);await idle();},
+  get directory(){return {button:el('btn-toc'),sidebar:el('sidebar'),search:el('search'),title:el('article-title')};},
   print(){handlers.beforeprint();},
   release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
   get title(){return el('article-title').textContent;},get hashValue(){return loc.hash;},
@@ -709,4 +712,26 @@ test('the reader toolbar and sidebar omit the retired controls',()=>{
   for(const id of ['btn-pinyin','btn-notes','search','toc-list']){
     assert.match(index,new RegExp('id="'+id+'"'));
   }
+});
+
+test('the contents uses stable article links and keyboard focus follows disclosure and selection',async()=>{
+  const a=await setup(H(A,id('动物_1:143')),[],verifiedFixture());
+  const {button,sidebar,search,title}=a.directory;
+  assert.match(a.searchHtml,/class="toc-item active"[^>]+id=[^"]+&amp;n=3" aria-current="page"/);
+  assert.match(a.searchHtml,new RegExp('id='+encodeURIComponent('动物_1:080')));
+  assert.equal(button['aria-expanded'],'true');
+  await a.button('btn-toc',{detail:0});
+  assert.equal(sidebar.inert,true);
+  assert.equal(button['aria-expanded'],'false');
+  assert.equal(button.focused,true);
+  await a.button('btn-toc',{detail:0});
+  assert.equal(sidebar.inert,false);
+  assert.equal(button['aria-expanded'],'true');
+  assert.equal(search.focused,true);
+  await a.pickToc(2,{button:0,ctrlKey:true,preventDefault(){assert.fail('modified click was intercepted');}});
+  assert.equal(a.title,'Shared exact');
+  await a.pickToc(2,{button:0,detail:0,preventDefault(){}});
+  assert.equal(a.title,'Shared first');
+  assert.equal(title.focused,true);
+  assert.match(a.hashValue,new RegExp('id='+encodeURIComponent('动物_1:080')));
 });

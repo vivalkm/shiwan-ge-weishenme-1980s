@@ -188,7 +188,7 @@ question for manual review rather than counting a partial fix as admission.
 
 Continue in the existing Git worktree on `master`. The root entry opens the bookshelf at `ebook/index.html`. Each volume opens at its first available article, and existing article links still open the reader directly. The site and offline reader use the same verified data. Historical preview and browser-test folders are local artifacts. Leave evidence and unknown folders in place until an inventory identifies their purpose.
 
-The article toolbar offers pinyin, text size and related reading. The sidebar offers search and the volume contents. The older `kids` URL option is ignored while its article link remains valid.
+The article toolbar offers pinyin, text size and related reading. On phones, the previous and next article buttons share one row with the article number. The sidebar offers search and keyboard-accessible contents links. Escape closes the directory and returns focus to its toggle when the search field is empty or focus is on a contents link. The older `kids` URL option is ignored while its article link remains valid.
 
 The pre-migration replacement patches and generated static exports were retired from the working tree. Their last complete Git snapshot is `813e8335`.
 
