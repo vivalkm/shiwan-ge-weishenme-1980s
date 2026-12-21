@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B376-医学_2-113-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:113",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "c90f0ddb65d17cf3ed7c698a52525de77c3d15ae9ff81ff57a970410bebf52c4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:27:59.321Z",
+  "method": "Compared the entire independently titled original on PDF202–203 against the current source, including complete original prose, opening and closing boundaries, diagrams, caption, labels and printed credit. Unfounded inherited attribution removed from reader metadata; exact credited native wording retained in visual evidence. No standalone equation or table. Original historical clinical claims preserved, with separate modern correction required before the corresponding passages.",
+  "pdf_pages": [
+    202,
+    203
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "这是错误命名",
+      "after": "这是错误的命名",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p002",
+      "before": "盲肠内后方",
+      "after": "盲肠的内后方",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p002",
+      "before": "粗至1厘米以阑尾",
+      "after": "粗至1厘米以上的。阑尾",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p004",
+      "before": "阑尾管腔很小很容易",
+      "after": "阑尾管腔很小，很容易",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p005",
+      "before": "腹痛的性质和轻重主要",
+      "after": "腹痛的性质和轻重，主要",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p006",
+      "before": "同时伴有高烧按摸",
+      "after": "同时伴有高烧，按摸",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p007",
+      "before": "可用中草药针刺",
+      "after": "可用中草药、针刺",
+      "why": "Compare the exact printed original glyphs and punctuation on PDF202–203."
+    },
+    {
+      "target": "p002 / p002a",
+      "before": "merged into one paragraph",
+      "after": "second paragraph begins with 阑尾不但会发炎",
+      "why": "Native PDF202 starts a visibly separate indented paragraph after the anatomical measurement sentence."
+    },
+    {
+      "target": "author metadata",
+      "before": "徐明光",
+      "after": "",
+      "why": "The inherited tag conflicts with the printed closing credit. Remove unsupported displayed metadata; the exact native original printed byline is retained only in the scan proof."
+    },
+    {
+      "target": "figures",
+      "before": "one legacy trailing crop",
+      "after": "two complete native diagrams in reading order",
+      "why": "PDF202 has separate upper fecalith illustration with a printed caption and lower anatomy illustration with integral label only, alongside respective original text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "Printed folio188: visually compared the target below its distinct title, p001–p003 and opening p004. Upper original anatomical drawing labeled 阑尾腔内粪石 and lower anatomical locator with integral 阑尾 are distinct and complete. Prior article text on the shared page is not part of this article."
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "Printed folio189: compared continuation of p004, complete p005–p007, and closing native credit 盛丹菁 before independent next heading. Printed credit is retained in narrow scan evidence; incorrect inherited digital credit omitted. Historical diagnostic and treatment claims are preserved as archival wording, not current care guidance."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b376-appendicitis-heading.png",
+      "sha256": "3ea2bc5e7808d02f84f91f34c4ee1cde0846340af03754468ab2e18d01f17d92",
+      "pdf_pages": [
+        202
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b376-appendicitis-opening-anatomy.png",
+      "sha256": "47439d2625fdb81bc9e9882234c2c1a4cddd7b868a1ff764870cfcb93d2f9569",
+      "pdf_pages": [
+        202
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b376-appendicitis-native-caption.png",
+      "sha256": "56a184639771c7ef5eaac6e2a71a6508c9eff161e08e7865a7ccdbcc1681a221",
+      "pdf_pages": [
+        202
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b376-appendicitis-byline-only.png",
+      "sha256": "a93fe3e2d4e9b1725b480c837f028012f2254edd08c376d4511cb622d0b271f7",
+      "pdf_pages": [
+        203
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b376-appendicitis-symptom-punctuation.png",
+      "sha256": "62a904cb1803286b5585b95eb49e97a3b71dc7c5b19c6a7cdf7f2e34c91c7791",
+      "pdf_pages": [
+        203
+      ]
+    }
+  ]
+}

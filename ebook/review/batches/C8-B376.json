@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B376",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:113"
+  ],
+  "pdf_pages": [
+    202,
+    203
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:113": "4916985464cbbf3c22c25d7267bcfb5d553a7ef237f82f76598b8a1dd594cf76"
+  },
+  "created_at": "2026-12-21T02:27:59.321Z",
+  "completed": [
+    "医学_2:113"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:113": "article-C8-B376-医学_2-113-full"
+  },
+  "findings": [
+    "F170"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/113.json",
+    "review/records/article-C8-B376-medicine_2-113-full.json",
+    "review/records/mapping-C8-B376.json",
+    "review/batches/C8-B376.json",
+    "assets/restored/medicine_2/113-appendix-fecalith.png",
+    "assets/restored/medicine_2/113-appendix-location.png",
+    "review/evidence/pilot/c8-b376-appendicitis-heading.png",
+    "review/evidence/pilot/c8-b376-appendicitis-opening-anatomy.png",
+    "review/evidence/pilot/c8-b376-appendicitis-native-caption.png",
+    "review/evidence/pilot/c8-b376-appendicitis-byline-only.png",
+    "review/evidence/pilot/c8-b376-appendicitis-symptom-punctuation.png",
+    "review/evidence/pilot/c8-b376-medicine-2-p0202-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    202,
+    203
+  ],
+  "record_ids": [
+    "article-C8-B376-医学_2-113-full",
+    "mapping-C8-B376"
+  ],
+  "observations": [
+    "Printed folio188: visually compared the target below its distinct title, p001–p003 and opening p004. Upper original anatomical drawing labeled 阑尾腔内粪石 and lower anatomical locator with integral 阑尾 are distinct and complete. Prior article text on the shared page is not part of this article.",
+    "Printed folio189: compared continuation of p004, complete p005–p007, and closing native credit 盛丹菁 before independent next heading. Printed credit is retained in narrow scan evidence; incorrect inherited digital credit omitted. Historical diagnostic and treatment claims are preserved as archival wording, not current care guidance.",
+    "For ordinary reader admission use separately sourced, prominent modern caution before p006 and p007. Preserve historical original prose, not self-diagnosis or treatment advice."
+  ],
+  "next_action": "Remove only legacy duplicate gallery key 113, reconcile PDF202/folio188 mapping, bind modern warning to p006/p007, and validate both native anatomical diagrams and full text in the rebuilt reader."
+}

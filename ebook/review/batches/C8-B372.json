@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B372",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:135"
+  ],
+  "pdf_pages": [
+    275,
+    276,
+    277
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:135": "daa95a8689ec84c03b51101e48abdc7b6896c4ec8c3ac0a33116d07190fab3ef"
+  },
+  "created_at": "2026-12-21T02:25:22.738Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:135"
+  ],
+  "findings": [
+    "F063"
+  ],
+  "unresolved": [
+    "F063 remains open on PDF275–276. The body and original artwork were not reviewed or changed, and no release approval is implied."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/135.json",
+    "review/records/article-C8-B372-meteorology_1-135-partial.json",
+    "review/batches/C8-B372.json",
+    "review/evidence/pilot/c8-b372-typhoon-closing-credit-folio.png",
+    "review/evidence/pilot/c8-b372-next-fog-heading.png",
+    "review/coverage/meteorology_1.json"
+  ],
+  "reviewed_pdf_pages": [
+    275,
+    276,
+    277
+  ],
+  "record_ids": [
+    "article-C8-B372-气象_1-135-partial"
+  ],
+  "observations": [
+    "PDF275 / printed p260: title-only PDF-point crop [210,441,493,485] identifies 《人工能影响台风吗？》 as distinct after previous article. Title unchanged.",
+    "PDF276 / printed p261: crop [510,865,636,936] at 2.2× grayscale shows full existing author 王鹏飞 and separately printed folio 261 in its closing position; no narrative or illustration in crop.",
+    "PDF277 / printed p262: crop [204,159,540,218] at 2.2× grayscale confirms the distinct next heading 《为什么人工可以消雾？》 at page opening. This is not part of :135.",
+    "Source `printed_last` becomes 261; legacy end exclusive remains 262. Candidate pages now [275,276]. No current body/figure, verification field, or public eligibility change."
+  ],
+  "next_action": "Reconcile PDF277 association to :136 only while preserving every other page observation. Keep F063 and the :135 reader gate unchanged."
+}
