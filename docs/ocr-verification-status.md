@@ -76,13 +76,14 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-010 | `动物_1:059`–`动物_1:066` | Seven new notes. `动物_1:061` reviewed with no note needed for its account of sumac, moss and gall formation. For `动物_1:066`, added a warning at `p001` and protected `p001`–`p003` from search previews because the historical text invites observation with a dead bird and describes handling animal carcasses. |
 | MN-011 | `动物_1:067`–`动物_1:074` | Five new notes. `动物_1:070` and `动物_1:072` reviewed with no note needed for basking and adult butterfly diets. Rechecked `动物_1:071` against Giraldo et al.'s 16-species comparison and retained the note. |
 | MN-012 | `动物_1:075`–`动物_1:082` | Five new notes. `动物_1:078`, `动物_1:080`, and `动物_1:081` reviewed with no note needed for larval reserves, adult feeding, and bag construction. Added adjacent safety context and protected the dated advice in `动物_1:077` `p008` and `动物_1:082` `p002`–`p003` from search previews. |
-| MN-013 | Starts at `动物_1:083` | Check whether the account of fly and mosquito overwintering distinguishes species, climate, and the stage that survives winter. |
+| MN-013 | `动物_1:083`–`动物_1:090` | Six new notes. `动物_1:086` and `动物_1:089` reviewed with no note needed for flesh fly larviposition and mosquito mating swarms. |
+| MN-014 | Starts at `动物_1:091` | Review the invitation to handle wasps and recheck the existing honey bee dance note in `动物_1:093`. |
 
 **Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 234 dated notes. The first twelve
-batches have 59 retained additions after the re-review, with six further
+The reader now has 1,865 articles and 240 dated notes. The first thirteen
+batches have 65 retained additions after the re-review, with eight further
 articles reviewed with no note needed. The parallel review added six notes
 outside Animals I. Three of the 169 earlier notes have
 been reviewed in this pass, leaving 166 to revisit.
