@@ -161,18 +161,14 @@
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
-  function rich(text, py, rare) {
+  function rich(text, py) {
     if (!py) return esc(text);
-    var syl = py ? py.split(' ') : [], i = 0, out = '';
-    for (var k = 0; k < text.length; k++) {
-      var ch = text[k];
-      if (/[\u4e00-\u9fff]/.test(ch)) {
-        var rt = syl[i++] || '';
-        // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
-        out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
-      } else out += esc(ch);
-    }
-    return out;
+    var formatter = window.SWHY_READER_PINYIN;
+    if (formatter && formatter.format) return formatter.format(text, py);
+    var syllables = py.split(' '), index = 0;
+    return esc(text).replace(/[\u4e00-\u9fff]/g, function (ch) {
+      return '<ruby>' + ch + '<rt>' + esc(syllables[index++] || '') + '</rt></ruby><wbr>';
+    });
   }
 
   /* ---------- 渲染 ---------- */

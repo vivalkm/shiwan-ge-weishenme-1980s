@@ -1,7 +1,19 @@
 'use strict';
 const assert=require('node:assert/strict'),{test}=require('node:test');
 const R=require('../assets/reader-pinyin.js');
-function rt(ch,py){return '<ruby>'+ch+'<rt>'+py+'</rt></ruby><wbr>';}
+function rt(ch,py,before='',after=''){
+ const ruby='<ruby>'+ch+'<rt>'+py+'</rt></ruby>';
+ return (before||after?'<span class="ruby-unit">'+before+ruby+after+'</span>':ruby)+'<wbr>';
+}
+test('ordinary pinyin keeps opening marks and trailing punctuation in the same wrapping unit',()=>{
+ const text='“甲”，乙 （ 丙）… &<丁>、戊';
+ assert.equal(R.format(text,'jiǎ yǐ bǐng dīng wù'),
+   rt('甲','jiǎ','“','”，')+rt('乙','yǐ')+' '+rt('丙','bǐng','（ ','）…')+
+   ' &amp;'+rt('丁','dīng','&lt;','&gt;、')+rt('戊','wù'));
+ assert.equal(R.format('甲 ，乙','jiǎ yǐ'),rt('甲','jiǎ','',' ，')+rt('乙','yǐ'));
+ assert.equal(R.format('甲。\n（乙）','jiǎ yǐ'),rt('甲','jiǎ','','。')+'\n'+rt('乙','yǐ','（','）'));
+ assert.equal(R.format(text,''),'“甲”，乙 （ 丙）… &amp;&lt;丁&gt;、戊');
+});
 test('single marked gloss overrides one slot only, brackets omitted when prose pinyin off',()=>{
  assert.equal(R.render('是鳖〔biē〕吗','shì bié ma',true,'动物_1:001'),rt('是','shì')+rt('鳖','biē')+rt('吗','ma'));
  assert.equal(R.render('是鳖〔biē〕吗','shì bié ma',false,'动物_1:001'),'是鳖吗');
@@ -65,13 +77,13 @@ test('independently flagged different-base OCR ambiguities keep printed literals
 test('the inline printed gloss in the Dongting Lake quotation stays in source and both ruby slots read shāng',()=>{
  const text='浩浩汤〔shāng〕汤，横';
  const py='hào hào shāng shāng héng';
- assert.equal(R.render(text,py,true,'地学_1:125'),rt('浩','hào')+rt('浩','hào')+rt('汤','shāng')+rt('汤','shāng')+'，'+rt('横','héng'));
+ assert.equal(R.render(text,py,true,'地学_1:125'),rt('浩','hào')+rt('浩','hào')+rt('汤','shāng')+rt('汤','shāng','','，')+rt('横','héng'));
  assert.equal(R.render(text,py,false,'地学_1:125'),'浩浩汤汤，横');
 });
 
 test('the Animal II :088 printed gloss covers two quoted supplementary characters without shifting adjacent pinyin',()=>{
  const text='叫“𫘝𫘨”〔juétí〕。和',py='jiào hé',id='动物_2:088';
- assert.equal(R.render(text,py,true,id),rt('叫','jiào')+'“'+rt('𫘝','jué')+rt('𫘨','tí')+'”。'+rt('和','hé'));
+ assert.equal(R.render(text,py,true,id),rt('叫','jiào')+rt('𫘝','jué','“')+rt('𫘨','tí','','”。')+rt('和','hé'));
  assert.equal(R.render(text,py,false,id),'叫“𫘝𫘨”。和');
  assert.equal(R.render(text,py,true,'动物_2:089'),null);
  for(const literal of ['𫘝𫘨”〔juétí〕','“𫘝𫘨”〔jué tí〕','“𫘨𫘝”〔juétí〕','“𫘝𫘨”〔juétí〕〔juétí〕']) {
@@ -82,7 +94,7 @@ test('the Animal II :088 printed gloss covers two quoted supplementary character
 test('Math I :056 retains the printed gloss and suppresses only its conflicting generated slot',()=>{
   const text='𩽾称“盈朒（róu）”，另有朒。',py='chēng yíng nǜ lìng yǒu nǜ',id='数学_1:056';
   assert.equal(R.render(text,py,true,id),
-    '𩽾'+rt('称','chēng')+'“'+rt('盈','yíng')+'朒（róu）”，'+rt('另','lìng')+rt('有','yǒu')+rt('朒','nǜ')+'。');
+    '𩽾'+rt('称','chēng')+rt('盈','yíng','“')+'朒（róu）”，'+rt('另','lìng')+rt('有','yǒu')+rt('朒','nǜ','','。'));
   assert.equal(R.render(text,py,false,id),text);
   assert.equal(R.render(text,py,true,'数学_1:055'),null);
   assert.equal(R.render('盈朒（róu）','yíng nǜ',true,id),null);
@@ -92,7 +104,7 @@ test('Math I :056 retains the printed gloss and suppresses only its conflicting 
 test('Animal I :006 suppresses only the quoted proverb slot and preserves ordinary gloss handling',()=>{
   const text='“葡蛇〔zhà〕”、鳖〔biē〕，蛇',py='pú shé bié shé',id='动物_1:006';
   assert.equal(R.render(text,py,true,id),
-    '“'+rt('葡','pú')+'蛇〔zhà〕”、'+rt('鳖','biē')+'，'+rt('蛇','shé'));
+    rt('葡','pú','“')+'蛇〔zhà〕”、'+rt('鳖','biē','','，')+rt('蛇','shé'));
   assert.equal(R.render(text,py,false,id),'“葡蛇〔zhà〕”、鳖，蛇');
   assert.equal(R.render('葡蛇〔zhà〕','pú shé',true,id),null);
 });

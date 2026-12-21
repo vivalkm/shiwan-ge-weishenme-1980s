@@ -141,7 +141,55 @@
     return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
   }
 
-  // Null means the caller should use its unchanged ordinary rendering path.
+  const OPEN_PUNCTUATION = /^[（【〔《〈「『［〖｛“‘(\[{<]$/;
+  const CLOSE_PUNCTUATION = /^[、，。！？；：％）】〕》〉」』］〗｝”’.,!?;:%)\]}>·‧・\/／…—]$/;
+  const INLINE_SPACE = /^[ \t\u00a0\u3000]$/;
+
+  function rubyHtml(points, annotations) {
+    let out = '';
+    for (let i = 0; i < points.length;) {
+      const start = i;
+      while (i < points.length &&
+             (OPEN_PUNCTUATION.test(points[i]) || (i > start && INLINE_SPACE.test(points[i])))) i++;
+      const reading = annotations[i];
+      if (reading == null) {
+        out += esc(points.slice(start, ++i).join(''));
+        continue;
+      }
+      const ruby = '<ruby>' + esc(points[i]) + '<rt>' + esc(reading) + '</rt></ruby>';
+      let end = i + 1;
+      for (let next = end; next < points.length; next++) {
+        if (CLOSE_PUNCTUATION.test(points[next])) end = next + 1;
+        else if (!INLINE_SPACE.test(points[next])) break;
+      }
+      const before = points.slice(start, i).join(''), after = points.slice(i + 1, end).join('');
+      // Keep punctuation and its neighbour together without adding characters to the text.
+      out += (before || after ? '<span class="ruby-unit">' + esc(before) + ruby + esc(after) + '</span>' : ruby) + '<wbr>';
+      i = end;
+    }
+    return out;
+  }
+
+  function annotate(points, generated, skip, readings, suppressedAt, conflicting) {
+    const visible = [], annotations = [];
+    let slot = 0;
+    for (let i = 0; i < points.length; i++) {
+      if (skip?.has(i)) { i = skip.get(i); continue; }
+      const ch = points[i], index = BASIC_HAN.test(ch) ? slot++ : -1;
+      const reading = readings?.get(i);
+      const suppress = i === suppressedAt && generated?.[index] === conflicting;
+      visible.push(ch);
+      annotations.push(!suppress && (reading != null || (generated && index >= 0)) ?
+        reading ?? (generated[index] || '') : null);
+    }
+    return rubyHtml(visible, annotations);
+  }
+
+  function format(text, py) {
+    return py ? annotate(Array.from(text), py.split(' ')) : esc(text);
+  }
+
+  // Null leaves paragraphs without an original gloss to the ordinary formatter.
   function render(text, py, show, articleId) {
     if (typeof text !== 'string') return null;
     const literal = LITERAL_WITHOUT_CONFLICT.get(articleId);
@@ -156,19 +204,7 @@
     const generated = typeof py === 'string' && py ? py.split(' ') : null;
     const {skip, readings} = printedGlosses(points, articleId, generated);
     if (!skip.size && suppressedAt < 0) return null;
-    let out = '', slot = 0;
-    for (let i = 0; i < points.length; i++) {
-      if (skip.has(i)) { i = skip.get(i); continue; }
-      const ch = points[i], basic = BASIC_HAN.test(ch);
-      const index = basic ? slot++ : -1;
-      const reading = readings.get(i);
-      const suppress = i === suppressedAt && generated?.[index] === literal[2];
-      if (show && !suppress && (reading != null || (generated && index >= 0))) {
-        const rt = reading == null ? (generated[index] || '') : reading;
-        out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
-      } else out += esc(ch);
-    }
-    return out;
+    return annotate(points, show ? generated : null, skip, show ? readings : null, suppressedAt, literal?.[2]);
   }
-  return Object.freeze({render});
+  return Object.freeze({render, format});
 });

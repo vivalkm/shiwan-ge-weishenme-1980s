@@ -638,7 +638,7 @@ test('verified screen converts recognized printed gloss to one ruby, toggle off 
  assert.match(a.original,/<ruby>字<rt>zì<\/rt><\/ruby>/);
  assert.match(a.original,/<pre[^>]*>地方台表〔xuǎn〕<\/pre>/);
  assert.match(a.original,/对照样式〔1〕/);
- assert.match(a.original,/<h3>&lt;<ruby>演<rt>yǎn<\/rt><\/ruby><wbr>&gt;<\/h3>/);
+ assert.match(a.original,/<h3><span class="ruby-unit">&lt;<ruby>演<rt>yǎn<\/rt><\/ruby>&gt;<\/span><wbr><\/h3>/);
  await a.button('btn-pinyin');
  assert.match(a.original,/<p>鳖字（原书）<\/p>/);
  assert.doesNotMatch(a.original,/<rt>|biē/);
@@ -684,7 +684,7 @@ test('print keeps the verified historical 壑 gloss without contradictory ruby',
  q.blocks=[{id:'p006',kind:'paragraph'},{id:'p007',kind:'paragraph'}];
  const a=await setup(H(P,'n=1&py=1'),[],{data:{...D,[P]:vol([q])},rows,verified:true});
  a.print();
- assert.match(a.printHtml,/<ruby>壑<rt><\/rt><\/ruby><wbr>〔huò〕<ruby>深<rt>shēn/);
+ assert.match(a.printHtml,/<ruby>壑<rt><\/rt><\/ruby><wbr>〔huò〕<span class="ruby-unit"><ruby>深<rt>shēn/);
  assert.equal((a.printHtml.match(/〔huò〕/g)||[]).length,2);
  assert.equal((a.printHtml.match(/<rt>hè<\/rt>/g)||[]).length,1);
  await a.button('btn-pinyin');a.print();
