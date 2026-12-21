@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B430-化学_2-095-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:095",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "0313ce041a27b3a67b0c22d9419ed997d5e9021f6cbdc504dbf7ca9d4be298de",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:16:43.754348+00:00",
+  "method": "Compared full pages 184–186 (PDF 197–199) including original heading, all paragraphs, original illustrations with labels and author/independent following heading. Editorial safety notices are separate.",
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "起到防火作用",
+      "after": "起到防火的作用",
+      "why": "Exact reading on PDF 199 / printed page 186; no new wording or procedures."
+    },
+    {
+      "target": "p007",
+      "before": "防火剂处理纸",
+      "after": "防火剂处理的纸",
+      "why": "Exact reading on PDF 199 / printed page 186; no new wording or procedures."
+    },
+    {
+      "target": "p008",
+      "before": "人们用卤化物",
+      "after": "人们用溴化物",
+      "why": "Exact reading on PDF 199 / printed page 186; no new wording or procedures."
+    },
+    {
+      "target": "fig-open-flame-fiber",
+      "before": "No complete native inline image.",
+      "after": "assets/restored/化学_2/095-open-flame-fiber.png",
+      "why": "Native grayscale PDF crop at 140 dpi (x,y,w,h): [782, 1115, 445, 345]; no separate printed caption; inserted accessible image description as editorial text."
+    },
+    {
+      "target": "fig-open-flame-heat",
+      "before": "No complete native inline image.",
+      "after": "assets/restored/化学_2/095-open-flame-heat.png",
+      "why": "Native grayscale PDF crop at 140 dpi (x,y,w,h): [798, 1488, 418, 253]; no separate printed caption; inserted accessible image description as editorial text."
+    },
+    {
+      "target": "fig-industrial-roller",
+      "before": "No complete native inline image.",
+      "after": "assets/restored/化学_2/095-industrial-roller.png",
+      "why": "Native grayscale PDF crop at 140 dpi (x,y,w,h): [300, 216, 669, 281]; no separate printed caption; inserted accessible image description as editorial text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Printed 184: heading near lower page, following another signed article, and start of p001."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Printed 185: p001 completion and p002–p006 start, two vertically stacked native comparison drawings beside the latter paragraphs; no separate captions."
+    },
+    {
+      "pdf_page": 199,
+      "view": "full_page",
+      "note": "Printed 186: original industrial process illustration above continuation, p006 close and p007–p009. Signed 张镇芝 before 《合成纸是怎么制成的？》; no separate caption."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B104-化学_2-095-heading.png",
+      "sha256": "fd248a4b624e4517575699ab0a6cfc97dbe24344c2cbd532106cb309e7471377",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B104-化学_2-095-byline.png",
+      "sha256": "4f611d224ad9714e3d0d535f1ad8a711818bd95455ffc061432111ab75bd1c9c",
+      "pdf_pages": [
+        199
+      ]
+    }
+  ]
+}
