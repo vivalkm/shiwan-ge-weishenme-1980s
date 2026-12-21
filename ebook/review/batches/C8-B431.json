@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B431",
+  "status": "complete",
+  "volume_id": "数学_1",
+  "article_ids": [
+    "数学_1:136"
+  ],
+  "pdf_pages": [
+    193,
+    194,
+    195
+  ],
+  "input_pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "input_article_sha256": {
+    "数学_1:136": "3be82aa3bc8c2fde6e245594037c4c5523c501473ce4a439be46e15d266ecac2"
+  },
+  "created_at": "2026-12-21T04:22:43.995399+00:00",
+  "completed": [
+    "数学_1:136"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "数学_1:136": "article-C8-B431-数学_1-136-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/数学_1/136.json",
+    "knowledge/modern-notes.json",
+    "review/records/article-C8-B431-数学_1-136-full.json",
+    "review/records/mapping-C8-B431-数学_1-folios-179-180.json",
+    "review/batches/C8-B431.json",
+    "review/evidence/pilot/c8-b431-switch-heading.png",
+    "review/evidence/pilot/c8-b431-switch-byline.png",
+    "review/evidence/pilot/c8-b431-folio-179.png",
+    "review/evidence/pilot/c8-b431-folio-180.png",
+    "assets/restored/数学_1/136-staircase-sequence.png",
+    "assets/restored/数学_1/136-switch-logic-circuit.png",
+    "assets/restored/数学_1/136-switch-logic-formula.png",
+    "assets/restored/数学_1/136-switch-logic-table.png"
+  ],
+  "reviewed_pdf_pages": [
+    193,
+    194,
+    195
+  ],
+  "record_ids": [
+    "article-C8-B431-数学_1-136-full",
+    "mapping-C8-B431-数学_1-folios-179-180",
+    "mapping-C6-B180"
+  ],
+  "observations": [
+    "Native signed third article from unopened archive :067 is independent and represented by stable :136, without replicating published :134 or :135. Original diagrams, formula and four-row truth table are source crops. Historical wiring context requires separate warnings, with attached contextual reminder by the schematic."
+  ],
+  "next_action": "Register :136 in coverage/index; attach approved warnings; verify normal reader, search, pinyin and print from frozen source."
+}

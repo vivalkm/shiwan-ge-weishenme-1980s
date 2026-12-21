@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B431-数学_1-136-full",
+  "kind": "article_transcription",
+  "article_id": "数学_1:136",
+  "volume_id": "数学_1",
+  "pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "content_sha256": "3be82aa3bc8c2fde6e245594037c4c5523c501473ce4a439be46e15d266ecac2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:22:43.995399+00:00",
+  "method": "Visually compared the independently titled complete native article on PDF 193–195 / printed 179–181, including the opening and original staircase drawing, following schematic and exact formula, native truth table, concluding prose, author credit and following-title boundary. Historical equipment context remains original, not modern guidance.",
+  "pdf_pages": [
+    193,
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title and source boundary",
+      "before": "Third independent title absorbed into legacy article 067, with OCR misreading the title numerals.",
+      "after": "Restored original independent heading and 张莫宙 credit without changing the legacy archive.",
+      "why": "PDF 193 starts headline; PDF 195 author credit precedes the separate scale article."
+    },
+    {
+      "target": "p026a, p026b, p027a, eq-staircase-switch, p027c, table-staircase-switch, p028",
+      "before": "Paragraphs merged, variable subscripts corrupted, table labels inserted into concluding sentence.",
+      "after": "Restored actual paragraph divisions, legible variable references, native equation/table and intact ending.",
+      "why": "Compared native PDF 194–195, including the four exact truth-table rows."
+    },
+    {
+      "target": "fig-staircase-sequence, fig-staircase-circuit",
+      "before": "Missing from the independent source article.",
+      "after": "Restored the two uncaptioned original images, without drawing a new diagram.",
+      "why": "Native PDF 193–194."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "Printed 179: complete independent heading, first prose and native staircase sequence."
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "Printed 180: source continuation, binary labels, original drawing and formula."
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed 181: four-row native truth table and conclusion, Zhang Mozhou credit, followed by a new article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b431-switch-heading.png",
+      "sha256": "8d203a2f1c529894126c53da1d474b3b2fe37f3e96c582c69d04a0ae7a6e737c",
+      "pdf_pages": [
+        193
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b431-switch-byline.png",
+      "sha256": "d9c12a74a6f2d320202c68ee96b774dabbeee18b46b576b03a067bf99db17f65",
+      "pdf_pages": [
+        195
+      ]
+    }
+  ]
+}

@@ -7319,6 +7319,30 @@
           "p004"
         ]
       }
+    },
+    {
+      "articleId": "数学_1:136",
+      "articleTitle": "为什么1与0可以表示电灯开关和灯亮的关系？",
+      "contentSha256": "3be82aa3bc8c2fde6e245594037c4c5523c501473ce4a439be46e15d266ecac2",
+      "note": {
+        "text": "原书用 0 和 1 记录开关或灯的两种状态。真值表把所有输入组合逐行列出，显示每种组合对应的输出；读图的重点是找出什么条件下灯会亮，而不是学装电线。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：电气设备和线路作业的安全要求",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+          }
+        ],
+        "safety": {
+          "warning": "下面的旧接线说法和线路图只用于讲 0 和 1 的逻辑，不是住宅接线指南。不要照图接线、拆开现有开关或碰电线；灯关了也不等于线路已经断电。电气作业请交给合格的电工。",
+          "affectedBlocks": [
+            "p022",
+            "fig-staircase-circuit"
+          ]
+        },
+        "protectedBlocks": [
+          "p023"
+        ]
+      }
     }
   ]
 }
