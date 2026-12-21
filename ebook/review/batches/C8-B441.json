@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B441",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:125"
+  ],
+  "pdf_pages": [
+    213,
+    214
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:125": "b16c85c456eec35d705f058cb5693ee2bfe6bbac06edb39eb24a9757a1de9093"
+  },
+  "created_at": "2026-12-21T05:32:24.682036+00:00",
+  "completed": [
+    "医学_1:125"
+  ],
+  "sealed_articles": {
+    "医学_1:125": "article-C8-B441-医学_1-125-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_1/125.json",
+    "review/records/article-C8-B441-医学_1-125-full.json",
+    "review/batches/C8-B441.json",
+    "review/findings/F121.json",
+    "assets/restored/医学_1/125-washing-bayberries.png",
+    "review/evidence/pilot/c8-b441-bayberry-heading.png",
+    "review/evidence/pilot/c8-b441-bayberry-byline.png",
+    "review/evidence/pilot/c8-b441-bayberry-next-heading.png",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    213,
+    214
+  ],
+  "record_ids": [
+    "article-C8-B441-医学_1-125-full"
+  ],
+  "observations": [
+    "Four physical paragraphs and complete single uncaptioned figure compared with native PDF213–214. Original signature proof retained; no unsupported author spelling."
+  ],
+  "next_action": "Remove only previous gallery key 125 and add owner-approved modern caution at p003, protecting its text from context-free search, before validating and building."
+}

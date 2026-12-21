@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B441-医学_1-125-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:125",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "d5cf38d16090680a38dc7a4c42f05c98a126a98b11fce54e7385e7bb99660a1c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:32:24.682036+00:00",
+  "method": "Direct line-by-line comparison with PDF213–214 / printed199–200, with original title, article ending, source illustration, following heading and original signature inspected separately. Signature crop shows 朱 and 延; its middle glyph remains uncertain and the author field intentionally stays blank under the agreed byline rule. No new food or treatment advice is added to the original.",
+  "pdf_pages": [
+    213,
+    214
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p001b",
+      "before": "Opening and second paragraph merged; OCR read 功效 and dropped two 的.",
+      "after": "Restore the native paragraph boundary, 功能 and both 的.",
+      "why": "Independent visual comparison on printed199; second paragraph continues to the top of printed200."
+    },
+    {
+      "target": "p003 and byline",
+      "before": "Dropped a printed 的; uncertain OCR signature embedded in running prose.",
+      "after": "Recover the printed particle and bind the original signature image without guessing the middle glyph or inserting it into the running text.",
+      "why": "Printed200 explicitly separates signature from the final body sentence."
+    },
+    {
+      "target": "fig-washing-bayberries",
+      "before": "Legacy figure was in the trailing gallery, not beside its source passage.",
+      "after": "Recover the complete native illustration in correct adjacency to p001b.",
+      "why": "Original has no independent caption; entire group visible at right of printed199."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 213,
+      "view": "full_page",
+      "note": "Printed199. Article starts below prior author signature. Native heading, first paragraph, beginning of second paragraph and one original scene without captions."
+    },
+    {
+      "pdf_page": 214,
+      "view": "full_page",
+      "note": "Printed200. End of p001b, separate p002 and p003, then distinct 朱□延 original signature followed by unrelated next article heading. Center glyph retained in proof crop, not inferred."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b441-bayberry-heading.png",
+      "sha256": "ff699b6178deabbce561906ebcdfb3df2ecf5fc1fd248d2bb7706459cd97b39c",
+      "pdf_pages": [
+        213
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b441-bayberry-byline.png",
+      "sha256": "bbf5c7b37615bbadea2b751623fd287de6df499a8d94f3dcc7b0fb234ca851c3",
+      "pdf_pages": [
+        214
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b441-bayberry-next-heading.png",
+      "sha256": "aa6c13c4a9d138682b78bd6fb10e7706b21627929bc9fde4421c5b8ce1b62b28",
+      "pdf_pages": [
+        214
+      ]
+    }
+  ]
+}

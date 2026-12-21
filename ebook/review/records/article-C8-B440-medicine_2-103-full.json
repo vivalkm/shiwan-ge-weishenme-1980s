@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B440-医学_2-103-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:103",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "7619388a9123fd77baf498e61b9e5bd633379f4f6639040beb96a342331d605e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:31:34.093397+00:00",
+  "method": "按原书 PDF 179–181／印刷 165–167 逐行核对独立题名、七段正文、湜介署名、篇界与一幅无独立图注的原画；旧试验与用药旧说保留原文并单列现代警示。无源书括注、表或公式。",
+  "pdf_pages": [
+    179,
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002、p005、p006 及逐段原页",
+      "before": "原转录遗漏五处「的」和一处逗号，段页未标。",
+      "after": "原页补足六处字词标点，记录段落跨页位置。",
+      "why": "原书印刷165–167段内各标清楚。"
+    },
+    {
+      "target": "fig-tea-medicine",
+      "before": "原文章无图库条目，PDF180原图未入正文。",
+      "after": "恢复 p006 左侧的完整原画；无原印图注，无新增图注文字混入原文。",
+      "why": "本图仅属该篇印刷166页，置于其旁所接 p006 与 p007 之间。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "印刷 165：上一问署名后开始本篇独立题目；p001及p002开头。"
+    },
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "印刷 166：接p002、p003–p006；旧演示在p004。p006旁有本篇唯一未印图注插图。"
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "印刷 167：接p006，p007和作者湜介；下面另题《为什么有些病要注意“忌口”？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b440-tea-heading.png",
+      "sha256": "0c45bea94a8891e99c03cc1db4e961d6339ebf2bfb4a9d7097ddf37b815d016d",
+      "pdf_pages": [
+        179
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b440-tea-byline.png",
+      "sha256": "8889a9bc3322ee5e6b3e34391ce329b8b8a702f5ecd4219363d57986487a821c",
+      "pdf_pages": [
+        181
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b440-tea-next-heading.png",
+      "sha256": "23bcf62c30cb9487a71ab940204da212cfa4b6b94069819bfb633106d2643ebc",
+      "pdf_pages": [
+        181
+      ]
+    }
+  ]
+}

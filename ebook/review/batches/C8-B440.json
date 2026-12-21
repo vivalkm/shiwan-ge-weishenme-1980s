@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B440",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:103"
+  ],
+  "pdf_pages": [
+    179,
+    180,
+    181
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:103": "8d871215e0be85efee37933c2192fe9ab1642828693c9bedc739490dbe420c17"
+  },
+  "created_at": "2026-12-21T05:31:34.093397+00:00",
+  "completed": [
+    "医学_2:103"
+  ],
+  "sealed_articles": {
+    "医学_2:103": "article-C8-B440-医学_2-103-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F163"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/103.json",
+    "review/records/article-C8-B440-医学_2-103-full.json",
+    "review/records/mapping-C8-B440-医学_2-folio-166.json",
+    "review/batches/C8-B440.json",
+    "review/findings/F163.json",
+    "review/evidence/pilot/c8-b440-tea-heading.png",
+    "review/evidence/pilot/c8-b440-tea-byline.png",
+    "review/evidence/pilot/c8-b440-tea-next-heading.png",
+    "review/evidence/pilot/c8-b440-tea-folio-166.png",
+    "assets/restored/医学_2/103-tea-medicine.png"
+  ],
+  "reviewed_pdf_pages": [
+    179,
+    180,
+    181
+  ],
+  "record_ids": [
+    "article-C8-B440-医学_2-103-full",
+    "mapping-C8-B440-医学_2-folio-166"
+  ],
+  "observations": [
+    "七段原文、一幅原图和篇界、署名已核对。PDF180 印刷166完整页码另立证据。"
+  ],
+  "next_action": "集成时绑定 PDF180 页证，并于旧演示及旧用药结论前显示独立现代安全说明。"
+}
