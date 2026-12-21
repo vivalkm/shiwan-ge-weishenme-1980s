@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B437",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:031"
+  ],
+  "pdf_pages": [
+    60,
+    61
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:031": "a7fcf2789895b3beace8acd2644ad698ef68d5d21d7dd9a2a6966e9703956261"
+  },
+  "created_at": "2026-12-21T05:25:43.986133+00:00",
+  "completed": [
+    "医学_2:031"
+  ],
+  "sealed_articles": {
+    "医学_2:031": "article-C8-B437-医学_2-031-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F137"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/031.json",
+    "review/records/article-C8-B437-医学_2-031-full.json",
+    "review/records/mapping-C8-B437-医学_2-folio-46.json",
+    "review/batches/C8-B437.json",
+    "review/findings/F137.json",
+    "review/evidence/pilot/c8-b437-fishbone-heading.png",
+    "review/evidence/pilot/c8-b437-fishbone-pinyin.png",
+    "review/evidence/pilot/c8-b437-fishbone-byline.png",
+    "review/evidence/pilot/c8-b437-fishbone-next-heading.png",
+    "review/evidence/pilot/c8-b437-fishbone-folio-46.png",
+    "assets/restored/医学_2/031-fishbone-exam.png",
+    "assets/restored/医学_2/031-fishbone-anatomy.png"
+  ],
+  "reviewed_pdf_pages": [
+    60,
+    61
+  ],
+  "record_ids": [
+    "article-C8-B437-医学_2-031-full",
+    "mapping-C8-B437-医学_2-folio-46"
+  ],
+  "observations": [
+    "完整核实五段原文、原题、署名、原注音和两组原图。PDF60页码46专门留证。保留原图相对顺序；不把旧图库错拼正文作图注。"
+  ],
+  "next_action": "集成时绑定 PDF60 页证并移除旧图库 31 以避免重复；于 p003 前呈现必要的醒目现代警示，p004 前回链。"
+}

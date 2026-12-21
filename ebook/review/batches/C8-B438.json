@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B438",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:023"
+  ],
+  "pdf_pages": [
+    48,
+    49
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:023": "d2c0c8c49cac89f51dde3028a34a8f0b2c196bf1e27c3f3cddee72b3adac5807"
+  },
+  "created_at": "2026-12-21T05:25:23.742327+00:00",
+  "completed": [
+    "医学_2:023"
+  ],
+  "sealed_articles": {
+    "医学_2:023": "article-C8-B438-医学_2-023-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/023.json",
+    "review/records/article-C8-B438-医学_2-023-full.json",
+    "review/batches/C8-B438.json",
+    "review/findings/F133.json",
+    "assets/restored/医学_2/023-earwax-caution-cartoon.png",
+    "review/evidence/pilot/c8-b438-earwax-next-heading.png",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    48,
+    49
+  ],
+  "record_ids": [
+    "article-C8-B438-医学_2-023-full"
+  ],
+  "observations": [
+    "Original scanned PDF48–49 with six paragraphs, 王国忠 byline and complete uncaptioned figure group. Printed native glossary retained in scan proof."
+  ],
+  "next_action": "Remove only old gallery key 23, add adjacent current caution before p006, and protect p006 from context-free excerpts. Validate and build."
+}

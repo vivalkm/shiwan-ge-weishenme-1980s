@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B438-医学_2-023-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:023",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "f27e2cf616139939f626aee5f1086c0d48d5f4329a570048b5c91c5a56a9f6f3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:25:23.742327+00:00",
+  "method": "Direct complete visual comparison with PDF48–49 / printed34–35 at full resolution, including paragraph boundaries, original two-acute romanized gloss [díngníng], original uncaptured combined illustration, byline and next title. No malformed OCR gloss is printed as extra running text.",
+  "pdf_pages": [
+    48,
+    49
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "王国忠 appended to p006 OCR",
+      "after": "王国忠 in byline field only",
+      "why": "Printed byline distinct from the final sentence at the right of PDF49."
+    },
+    {
+      "target": "p001/p003/p006",
+      "before": "Missing native grammatical particles and final-paragraph comma.",
+      "after": "Restore five 的 and one comma while retaining original wording.",
+      "why": "Exact visual verification on printed34–35."
+    },
+    {
+      "target": "fig-earwax-caution-cartoon",
+      "before": "Legacy gallery had only a clipped part of the people, without ear insert or full feet.",
+      "after": "Restore full uncaptured group in original adjacency to p003.",
+      "why": "Complete scene and inset are a single original group on PDF48; no caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 48,
+      "view": "full_page",
+      "note": "Printed34: native heading, p001 with 耵聍〔díngníng〕 printed in the scan, independent question p002 and beginning of p003 beside the complete combined illustration."
+    },
+    {
+      "pdf_page": 49,
+      "view": "full_page",
+      "note": "Printed35: finishes p003, then p004–p006 and original 王国忠 signature; only after that is the next distinct article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-heading.png",
+      "sha256": "a0f96d0adf6c0210cbd89a507647a5a15da12e72ce5313525d87fef861721569",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-gloss.png",
+      "sha256": "f808e57af05bc55f0ad5081dcd00edf7182e7b54f6e7b35478c7e6e22cc9412b",
+      "pdf_pages": [
+        48
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b228-earwax-byline.png",
+      "sha256": "a0dbd77ef35b45e855f98f77c95223aa456e1db3c6b8b4062c31bb317ccfa100",
+      "pdf_pages": [
+        49
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b438-earwax-next-heading.png",
+      "sha256": "e31103544a66e14acb54a411b26869b787d220223af5825a78feb67b112c247f",
+      "pdf_pages": [
+        49
+      ]
+    }
+  ]
+}

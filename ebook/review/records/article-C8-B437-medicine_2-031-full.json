@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B437-医学_2-031-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:031",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "2dd386b19d6a23f6c56ad7c622515cbf216d69c343ea9a55ca3fca3ac40786b8",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:25:43.986133+00:00",
+  "method": "逐行对照原书 PDF 60–61／印刷 46–47，核实篇题、五段正文、原书注音、薛林英署名、篇界与两组无独立图注插图。原有自处置说明作为历史文本，另以现代安全提示区分。",
+  "pdf_pages": [
+    60,
+    61
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "原书鲠字注音只纳入了局部校对记录。",
+      "after": "以统一的原书注音标记恢复鲠〔gěng〕。",
+      "why": "PDF60首段原页和注音专用裁图。"
+    },
+    {
+      "target": "p002、p003 及逐段原页",
+      "before": "原转录漏有七处助词、标点或字；未著录段页。",
+      "after": "按照原扫页补回文字与标点；保留原书用字「潴留」，并记录段页。",
+      "why": "两页正文逐行目对扫描。"
+    },
+    {
+      "target": "fig-fishbone-exam、fig-fishbone-anatomy",
+      "before": "只作为旧图库索引；下图图注混有邻近正文。",
+      "after": "按原版顺序恢复上部检查图和下部两联解剖图；无另印的图注，保留原印解剖标签。",
+      "why": "PDF60两处图与本篇文字相邻，图无独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 60,
+      "view": "full_page",
+      "note": "印刷 46：篇题，p001–p002及p003开头；鲠〔gěng〕印在p001；上方检查图与下方两联解剖（扁桃体、会厌、食管、气管）均属本篇。"
+    },
+    {
+      "pdf_page": 61,
+      "view": "full_page",
+      "note": "印刷 47：p003续接、p004–p005，止于薛林英署名；其下另起《为什么有的人牙齿不整齐？》。本页无本篇插图。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b437-fishbone-heading.png",
+      "sha256": "b2b2a568d0411a77a84fe0cc0476e34cd12d810f16a4a64491c7da3d0d0007b1",
+      "pdf_pages": [
+        60
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b437-fishbone-pinyin.png",
+      "sha256": "ce71694cbe4db1210596c6c8bebdebf67431a5780a68a71771bde576367b5da0",
+      "pdf_pages": [
+        60
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b437-fishbone-byline.png",
+      "sha256": "8f69c01e27439467a8472d7f608cfb696f93d828eb4e7738772d2bc15f5c5f32",
+      "pdf_pages": [
+        61
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b437-fishbone-next-heading.png",
+      "sha256": "bffefe0b13a189d4243b388e2fd579d124c82babdaab903c9af1c1a0c96852f7",
+      "pdf_pages": [
+        61
+      ]
+    }
+  ]
+}
