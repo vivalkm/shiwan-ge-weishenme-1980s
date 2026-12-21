@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C8-B444",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:111"
+  ],
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:111": "5a308b8f5fa17a7e23d4ae9a1c1449340e67372b52e5c1a500022af1db8f6194"
+  },
+  "created_at": "2026-12-21T05:49:08.236669+00:00",
+  "completed": [
+    "医学_2:111"
+  ],
+  "sealed_articles": {
+    "医学_2:111": "article-C8-B444-医学_2-111-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/111.json",
+    "review/records/article-C8-B444-医学_2-111-full.json",
+    "review/records/mapping-C8-B444-医学_2-folios-197-198.json",
+    "review/batches/C8-B444.json",
+    "review/findings/F168.json",
+    "assets/restored/医学_2/111-historical-pediatric-massage.png",
+    "review/evidence/pilot/c8-b444-pediatric-diarrhea-heading.png",
+    "review/evidence/pilot/c8-b444-pediatric-diarrhea-gloss-ai.png",
+    "review/evidence/pilot/c8-b444-pediatric-diarrhea-gloss-di.png",
+    "review/evidence/pilot/c8-b444-pediatric-diarrhea-byline.png",
+    "review/evidence/pilot/c8-b444-pediatric-diarrhea-next-heading.png",
+    "review/evidence/mapping/c8-b444-medicine-ii-folio-183.png",
+    "review/evidence/mapping/c8-b444-medicine-ii-folio-184.png",
+    "source/context/illus.json",
+    "review/coverage/医学_2.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "record_ids": [
+    "article-C8-B444-医学_2-111-full",
+    "mapping-C8-B444-医学_2-folios-197-198"
+  ],
+  "observations": [
+    "Verified five native paragraphs, 严隽陶 signature, two printed pronunciation glosses and all four original illustrations forming one ordered page group. Printed185 has a distinct heading, excluded from this edition."
+  ],
+  "next_action": "Refresh the extent; link native folios on PDF197/198, remove only old gallery key 111, and add owner-approved lead and contextual caution before original figure and procedural material. Validate and build."
+}

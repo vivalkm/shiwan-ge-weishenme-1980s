@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B444-医学_2-111-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:111",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "c55a434b5ebb4dab30d065941916d20177b32e2d41383cb38c728a74f9c728a1",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:49:08.236669+00:00",
+  "method": "Direct line-by-line visual review of PDF197–198 / printed183–184 at full resolution, with proof of native title, distinct signature, all four uncaptioned drawings, printed 嗌〔ài〕 and 骶〔dí〕 and next independent heading on PDF199. The historical approach is documented separately from modern pediatric advice.",
+  "pdf_pages": [
+    197,
+    198,
+    199
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "185",
+      "after": "184",
+      "why": "Native author signs on printed184. The distinct next article starts on printed185."
+    },
+    {
+      "target": "p001/p002/p003",
+      "before": "Dropped native punctuation and particles; malformed untoned OCR gloss.",
+      "after": "Restore original commas and 的; validated printed 嗌〔ài〕 is retained as evidence without carrying malformed duplicate text.",
+      "why": "Exact native printing on PDF197; p003 continues to PDF198."
+    },
+    {
+      "target": "p004/p004b",
+      "before": "Historical text had OCR omissions, merged final paragraph and malformed gloss.",
+      "after": "Restore original characters and punctuation and separate native final paragraph. Retain native 骶〔dí〕 in proof.",
+      "why": "Exactly compared against original PDF198, independently of the editorial status of the old material."
+    },
+    {
+      "target": "fig-historical-pediatric-massage",
+      "before": "Old trailing gallery had an incomplete crop.",
+      "after": "Complete four uncaptioned native drawings restored as one ordered group, adjacent to their discussion.",
+      "why": "The four originals occupy the same left-hand column of printed184."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 197,
+      "view": "full_page",
+      "note": "Printed183 has independent title under former article credit, p001–p002 and starts p003, including native 嗌〔ài〕."
+    },
+    {
+      "pdf_page": 198,
+      "view": "full_page",
+      "note": "Printed184 completes p003, contains one group of four uncaptioned historical illustrations beside p004–p004b, original 骶〔dí〕 and signature 严隽陶. Following article starts on PDF199."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b444-pediatric-diarrhea-heading.png",
+      "sha256": "ff3030271b647333902062bbd2c6924bff51c4f10aad967e14bf4a9db8fc6372",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b444-pediatric-diarrhea-gloss-ai.png",
+      "sha256": "07b6ae5ab7fb71105bdb068ab7c40942a33923994177425802109188db6fe4bf",
+      "pdf_pages": [
+        197
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b444-pediatric-diarrhea-gloss-di.png",
+      "sha256": "c723224a6ab245670b3ab8efcfbce9f4d0bdf6c1e13a3a342df943e733d86a94",
+      "pdf_pages": [
+        198
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b444-pediatric-diarrhea-byline.png",
+      "sha256": "a6b91799d7effe667051658ca31af447f06c006cbe3c58dec236d14a24f39f6b",
+      "pdf_pages": [
+        198
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b444-pediatric-diarrhea-next-heading.png",
+      "sha256": "a24c8c2e822b018eec87ef39a233ebc1533e2177a7dcf6b3c0a83b72f9f2e59a",
+      "pdf_pages": [
+        199
+      ]
+    }
+  ]
+}
