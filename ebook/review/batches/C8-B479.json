@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B479",
+  "status": "complete",
+  "volume_id": "化学_1",
+  "article_ids": [
+    "化学_1:080"
+  ],
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "input_pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "input_article_sha256": {
+    "化学_1:080": "9cf8f48ecf3c40faf1233e16fa7ec6355977b70a7b99726668513f8a6e2d0ea3"
+  },
+  "created_at": "2026-12-21T17:09:03.409Z",
+  "completed": [
+    "化学_1:080"
+  ],
+  "sealed_articles": {
+    "化学_1:080": "article-C8-B479-化学_1-080-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_1/080.json",
+    "review/records/article-C8-B479-chemistry_1-080-full.json",
+    "review/batches/C8-B479.json",
+    "assets/restored/chemistry_1/080-potassium-symbol.png",
+    "assets/restored/chemistry_1/080-sodium-symbol.png",
+    "assets/restored/chemistry_1/080-classroom-demonstration.png",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    175,
+    176
+  ],
+  "record_ids": [
+    "article-C8-B479-化学_1-080-full"
+  ],
+  "observations": [
+    "逐段核实六段原文，恢复三组原图，按印刷页与段落关系排版。课堂演示及历史接触建议正文不删减，现代安全说明与原文分开。",
+    "使用 mapping-C6-B074 已核实的原书页码 161–162；没有改变篇目边界或候选页，不需重建页映射。"
+  ],
+  "next_action": "构建后验证全文、目录、搜索、三幅图各显示一次、提示与回链。"
+}

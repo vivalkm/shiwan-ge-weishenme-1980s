@@ -124,6 +124,12 @@ actually says and whether it enables harm, not how readers might feel
 about the subject. Keep historical examples that name an application
 without teaching a harmful method.
 
+- **Distinguish ordinary classroom demonstrations from harmful instructions.**
+  A standard school demonstration is not excluded merely because it can be
+  repeated or needs supervision. Check the actual scale, purpose and context
+  in the scan. Preserve the original when appropriate; where home imitation
+  presents a risk, explain it beside the text and identify the supervised
+  classroom or laboratory setting.
 - **Make the issue visible at the point of reading.** Keep the article in its
   normal contents and reader route. Place a conspicuous, always-visible
   `安全提示 · 非原书内容` immediately before the statement or illustration a

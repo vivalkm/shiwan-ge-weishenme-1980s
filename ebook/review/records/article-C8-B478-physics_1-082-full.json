@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B478-物理_1-082-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:082",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "bc64b959b661c4456087071b57822371ae060fe002b31d773346a2ea169d7710",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:10:30.392Z",
+  "method": "对照原书 PDF 171–173／印刷157–159，仅核本篇独立范围及下篇标题的篇界。逐段核实正文、原段界、题名、作者和两幅原图。未见独立印刷图注、注音、公式或表格；作用力图的图内标注随原图保留。下篇正文未读取。",
+  "pdf_pages": [
+    171,
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "谢础",
+      "after": "徐青山",
+      "why": "谢础是上一篇作者；本篇署名在 PDF173 末段后、下一题前。"
+    },
+    {
+      "target": "p002",
+      "before": "火箭为什么会飞行，道理",
+      "after": "火箭为什么会飞行的道理",
+      "why": "PDF172 原句补回「的」，不在「飞行」后断开。"
+    },
+    {
+      "target": "p003",
+      "before": "怎样飞行呢／前进。",
+      "after": "怎样飞行的呢／前进的。",
+      "why": "PDF172 补回两处「的」。"
+    },
+    {
+      "target": "p004",
+      "before": "合并数个原段，局部漏字",
+      "after": "恢复原书段界，并保持反作用力段横跨 PDF172–173 为同一段",
+      "why": "按原书缩进和跨页接续复核，补回各处「的」，并修正「爆竹便急速上升了」。"
+    },
+    {
+      "target": "p005",
+      "before": "燃气反冲前进",
+      "after": "燃气的反冲力前进",
+      "why": "PDF173 补回漏字。"
+    },
+    {
+      "target": "illustrations",
+      "before": "旧图两张只保留局部，挂在篇末",
+      "after": "原页左侧升空图、下部作用力图恢复完整并置入正文",
+      "why": "PDF172 原页两图均无独立图注；作用力图放在跨页段之后的最近段界。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "印刷157：页下明确另起本篇标题及 p001；本篇范围约 [44,805,690,985]。印刷157沿用 B465 已核原页页码。"
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "印刷158：核实 p002、p003、爆竹例子、问句、过渡句和反作用力跨页段前半。原页两图按 PyMuPDF 2.4× 灰度裁回：升空 [95,138,242,481] SHA-256 100a9e74530620650bdc7f5413f0edada4c9961f747e2b1c3c9e7a763fc15991；作用力 [108,775,551,900] SHA-256 ffc3d9a68bacc512c118c3953a84b2c008e4694fa7e027723a5fc607390a402d。确认为原理示意，不含设计尺寸、操作步骤或技术参数。"
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "印刷159：核实反作用力段续、末两段和徐青山署名；下一题另起，记录裁图不延伸到下一篇正文。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b478-physics-1-p0172-folio.png",
+      "sha256": "bf1d5a706d25ceaef870a521ff1e544dce76cced51ba8e5d3d0b6869e1161ea3",
+      "pdf_pages": [
+        172
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b478-physics-1-p0173-folio.png",
+      "sha256": "7b699ea2f1a9e2d896aac6af29d964cb45997af6b0da4391055b1fc810b43dc8",
+      "pdf_pages": [
+        173
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b478-byline-next-heading.png",
+      "sha256": "345b6cbd4644c904cee1c2ff6e235dd3d67f7474c0988ebfec87db42a3dfc1f7",
+      "pdf_pages": [
+        173
+      ]
+    }
+  ]
+}

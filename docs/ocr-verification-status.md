@@ -9,18 +9,18 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,827 |
-| Searchable reader entries | 1,827 |
-| Figures in the reader | 2,893 |
-| Sourced modern notes (not including contextual safety notes) | 176 |
+| Scan-verified original articles | 1,829 |
+| Searchable reader entries | 1,829 |
+| Figures in the reader | 2,898 |
+| Sourced modern notes (not including contextual safety notes) | 177 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 99 |
+| Review-index entries without an available reader article | 97 |
 
 Seven of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-91 legacy rows for review, not 91 confirmed independent missing originals.
+89 legacy rows for review, not 89 confirmed independent missing originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -233,7 +233,9 @@ question for manual review rather than counting a partial fix as admission.
 - 待审索引采用已有原页证据中的确切篇名修正，不改变收录状态，也不开放待审正文。
 - 全文核对：[C8-B476](../ebook/review/batches/C8-B476.json) — 化学 I 126《火柴为什么一擦就着火？》，PDF 264–266／原书 250–252；核实叶永烈署名、原篇界与正文，恢复完整原图。
 - 全文核对：[C8-B477](../ebook/review/batches/C8-B477.json) — 医学 II 100《为什么人一生要种几次牛痘？》，PDF 175–176／原书 161–162；核实蒋君遐署名和原文，旧接种安排前加现代提示并在末段前设回链。
-- Next: 优先复核未收录条目。化学 I 080 的原理段已与操作段区分（PDF 175）；不改原档、不计入全文收录。其他条目继续分卷处理。
+- 全文核对：[C8-B478](../ebook/review/batches/C8-B478.json) — 物理 I 082《火箭是怎样飞上天的？》，PDF 171–173／原书 157–159；核实徐青山署名、原篇界与正文，恢复火箭发射与作用力示意两幅原图。
+- 全文核对：[C8-B479](../ebook/review/batches/C8-B479.json) — 化学 I 080《为什么有些金属一遇水就会燃烧或爆炸？》，PDF 175–176／原书 161–162；确认刘有常署名、恢复三幅原图。课堂演示原文照录，另加现代实验室提示。
+- Next: 优先复核未收录条目。标准课堂演示并非排除依据；按原页判断具体内容，将实验室安全说明放在相关段落旁，不改原文。疑点仍按篇名、原页和具体问题提交 Lincoln。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

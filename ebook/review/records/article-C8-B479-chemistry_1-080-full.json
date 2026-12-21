@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B479-化学_1-080-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:080",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "89929377c55f0b7146afdf2d6a5c235f372fccdb23bb75c171cf5832a95ffd80",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T17:09:03.409Z",
+  "method": "逐段对照原扫描 PDF 175–176（原书 161–162），从本篇标题至刘有常署名，并核实下一标题。核实六段正文、三组原书插图及边界，修正抄录漏字与破折号。原书介绍碱金属和水反应的课堂演示与旧式实验室处置说法；正文完整，现代安全提示另列。不含单独印出的注音、公式或表格。",
+  "pdf_pages": [
+    175,
+    176
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "「实心金属」「出气口似」「氢气燃点」；一字形破折号。",
+      "after": "「实心的金属」「出气口似的」「氢气的燃点」；原书破折号。",
+      "why": "印刷 161–162，补回漏掉的三个「的」，并复原破折号。"
+    },
+    {
+      "target": "p005",
+      "before": "「水一—水蒸汽」「淘气家伙」",
+      "after": "「水——水蒸汽」「淘气的家伙」",
+      "why": "印刷 162 正文；保留原书「水蒸汽」用字。"
+    },
+    {
+      "target": "blocks.illustrations",
+      "before": "源文件与旧篇末索引均无这三组原图。",
+      "after": "恢复钾、钠元素卡及一幅两部分演示图；图内标记保持原样，没有独立图注。",
+      "why": "原书印刷 161 的左栏两张卡片放在相邻段落间；印刷 162 左栏的组合演示图紧随 p004。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "印刷 161：页内另起本篇，p001–p003、p004 起；对应左栏两幅图的归一化框为 [0.184,0.311,0.429,0.470] 与 [0.184,0.498,0.429,0.648]，250 DPI灰度。"
+    },
+    {
+      "pdf_page": 176,
+      "view": "full_page",
+      "note": "印刷 162：p004 续、p005、p006 和刘有常署名；独立下题为《什么金属最轻？》。左栏组合演示图归一化框 [0.086,0.124,0.326,0.482]，250 DPI灰度。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B074-化学_1-080-p0175-175-heading.png",
+      "sha256": "5e4378f4da91fa870083c2215b7ebcf8c0bb51da3c3771e3f521627b552ccdf5",
+      "pdf_pages": [
+        175
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B074-化学_1-080-p0176-176-credit.png",
+      "sha256": "3ace0c6b4ada3f830100ab082a844f924b01c5c564ff01b5f3910abe1fc43003",
+      "pdf_pages": [
+        176
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B074-化学_1-080-p0176-176-heading.png",
+      "sha256": "b00c4f163e7a5ba8b8c5cf00593135a03135ba63d318ee9e99b2aefe5f8f2600",
+      "pdf_pages": [
+        176
+      ]
+    }
+  ]
+}
