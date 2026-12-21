@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B459-植物_1-155-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:155",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "2c4dfec5b2ffec2622efea9bdb5e961be1fb19a0d0b555576694ecae7adbe5b6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:30:28.951640+00:00",
+  "method": "只核对独立原篇《地黄与洋地黄有什么不同？》PDF243–245／印刷228–230。核实独立题名、五段、两组原插图及原图内标注、朱承伟署名与邻篇界。传统药用和旧分类按原书保留；现代分类及误食风险另附说明。未复原或混入前篇麻醉文章。",
+  "pdf_pages": [
+    243,
+    244,
+    245
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "篇界、题名、署名",
+      "before": "第二篇作为旧 :099 合并稿的后半，标题和署名混在段落。",
+      "after": "独立录入原题和朱承伟署名。",
+      "why": "PDF243上篇署名后有本篇独立题头；PDF245本篇署名后另起杜仲篇。"
+    },
+    {
+      "target": "p003–p005",
+      "before": "原 OCR 漏三处「的」，并将末尾署名当作正文。",
+      "after": "据原页恢复三个助词，正确区分正文和署名。",
+      "why": "印刷229–230清晰；没有增删传统药学内容。"
+    },
+    {
+      "target": "fig-dihuang-plant、fig-dihuang-flowers",
+      "before": "无本篇独立正文插图。",
+      "after": "恢复完整植物图和两花对照图组；左右标签按原图保留。",
+      "why": "印刷229两组图与本篇并排；图组保留原有标签，不把正文当图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "印刷 228 本篇标题与 p001，自上一问署名后另起。"
+    },
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "印刷 229 p002–p004开始。与 p003/p004 并排的整株图和两花图皆属本篇；花图标为怀庆地黄花、洋地黄花，无额外独立图注。"
+    },
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "印刷 230 p004续、p005和本篇朱承伟署名；后接下篇杜仲的独立题名。本篇无印刷注音、公式或表格。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b459-dihuang-heading.png",
+      "sha256": "ddac6fee74a56be07fca8dee67005a818204c633133c8b0a70db3a293085aa11",
+      "pdf_pages": [
+        243
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b459-dihuang-byline.png",
+      "sha256": "6869333c555e1cafd56d8a7c423e92c2aba04360000a00606a64400ae92020db",
+      "pdf_pages": [
+        245
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b459-dihuang-next-heading.png",
+      "sha256": "2129063e990da3f87e381ee38cd778e023430bbf5d3829bd2435e8d5b661161c",
+      "pdf_pages": [
+        245
+      ]
+    }
+  ]
+}

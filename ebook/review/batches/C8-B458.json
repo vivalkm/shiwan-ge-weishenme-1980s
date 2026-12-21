@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B458",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:051"
+  ],
+  "pdf_pages": [
+    122,
+    123
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:051": "b24276516d8ff17c583064c5c9be4634e570fa75f18636846258eecf919fe421"
+  },
+  "created_at": "2026-12-21T06:29:38.643126+00:00",
+  "completed": [
+    "植物_1:051"
+  ],
+  "remaining": [],
+  "findings": [
+    "F010"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "review/evidence/pilot/c8-b458-leaf-fertilizer-heading.png",
+    "review/evidence/pilot/c8-b458-leaf-fertilizer-byline.png",
+    "review/evidence/pilot/c8-b458-leaf-fertilizer-folio-107.png",
+    "review/evidence/pilot/c8-b458-leaf-fertilizer-folio-108.png",
+    "assets/restored/植物_1/051-leaf-observation.png",
+    "assets/restored/植物_1/051-root-observation-image.png",
+    "assets/restored/植物_1/051-leaf-cross-section.png",
+    "source/articles/植物_1/051.json",
+    "review/records/article-C8-B458-植物_1-051-full.json",
+    "review/records/mapping-C8-B458-植物_1-folios-107-108.json",
+    "review/findings/F010.json",
+    "review/batches/C8-B458.json"
+  ],
+  "reviewed_pdf_pages": [
+    122,
+    123
+  ],
+  "record_ids": [
+    "article-C8-B458-植物_1-051-full",
+    "mapping-C8-B458-植物_1-folios-107-108"
+  ],
+  "sealed_articles": {
+    "植物_1:051": "article-C8-B458-植物_1-051-full"
+  },
+  "observations": [
+    "本篇与前一已上线的「热天中午为什么不宜给花浇冷水？」独立；八段全文、庄恩及署名、三个原版图组。",
+    "历史放射示踪只作原书保留；由主代理维护现代警示和搜索上下文。"
+  ],
+  "next_action": "移除图库键51，更新覆盖和现代补注，再构建确认安全提示与三个原图。"
+}

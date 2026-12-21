@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,816 |
-| Searchable reader entries | 1,816 |
-| Figures in the reader | 2,873 |
-| Sourced modern notes (not including contextual safety notes) | 172 |
+| Scan-verified original articles | 1,819 |
+| Searchable reader entries | 1,819 |
+| Figures in the reader | 2,880 |
+| Sourced modern notes (not including contextual safety notes) | 174 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 109 |
+| Review-index entries without an available reader article | 107 |
 
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
@@ -209,6 +209,9 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B453](../ebook/review/batches/C8-B453.json) — 医学 II 067《什么叫细菌，什么叫病毒？》，PDF 123–126／原书 109–112。原文及两组原图全核；补注区分旧细胞术语和当代用药知识。
 - 最近全文收录：[C8-B456](../ebook/review/batches/C8-B456.json) — 气象 I 136《为什么人工可以消雾？》，PDF 277–279／原书 262–264。恢复署名、七段原文和两组原图；专业研究说明照录，无额外提示。
 - 最近全文收录：[C8-B455](../ebook/review/batches/C8-B455.json) — 植物 I 095《为什么人参有滋补作用？》，PDF 233–234／原书 218–219。恢复两幅原图及双署名，旧急症用途段前加现代提示。
+- 最近全文收录：[C8-B457](../ebook/review/batches/C8-B457.json) — 气象 I 134《为什么人工可以降雨？》，PDF 273–275／原书 258–260。恢复两组原图及双署名；民用增雨原理和历史研究按原文收录，无额外提示。
+- 最近全文收录：[C8-B458](../ebook/review/batches/C8-B458.json) — 植物 I 051《为什么植物的叶子也能吸收肥料？》，PDF 122–123／原书 107–108。恢复三组原图；专业示踪研究历史说明前加安全提示。
+- 最近全文收录：[C8-B459](../ebook/review/batches/C8-B459.json) — 植物 I 新编号 155《地黄与洋地黄有什么不同？》，PDF 243–245／原书 228–230。按原书篇界独立收录，恢复两组原图；补注现代分类与洋地黄误食风险。旧合并底稿及前篇状态不变。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

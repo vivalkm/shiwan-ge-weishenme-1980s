@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B458-植物_1-051-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:051",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "9d7cb1a3886d14e6662118fa8dc0682af280a9d35103da7e9da103092badd0e2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:29:38.643126+00:00",
+  "method": "对照原书独立篇名、印刷107–108 页的八段和三个无独立图注的原图组、署名与下一篇边界；完整保留原书科学叙述，不扩写历史示踪试验。现代安全提醒另列。",
+  "pdf_pages": [
+    122,
+    123
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p008",
+      "before": "盐类选择",
+      "after": "盐类的选择",
+      "why": "PDF 123 倒数数行原书有「的」。"
+    },
+    {
+      "target": "原书插图与次序",
+      "before": "旧图库仅有两个条目且没有段落锚点。",
+      "after": "PDF122上部历史观察线图和下部原版图像为两个不同的图组；PDF123为叶片横切图。分别落在 p002、p004、p005 后，保留原有标签且无添加图注。",
+      "why": "目验全部原版图组边界和正文，不挪用相邻篇图片。"
+    },
+    {
+      "target": "原书篇幅",
+      "before": "旧范围含印刷109页。",
+      "after": "印刷107–108，下一篇自109页开始。",
+      "why": "PDF123/印刷108以庄恩及署名结束，PDF124/印刷109另题，不纳入本篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "印刷107；独立题名与 p001–p004；右上示意图与左下图像均属于本篇，无独立图注。左上相邻篇不在本篇。"
+    },
+    {
+      "pdf_page": 123,
+      "view": "full_page",
+      "note": "印刷108；p005–p008、叶片横切原图及署名庄恩及。PDF124／印刷109 为独立下一题《植物体内也有动物激素吗？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b458-leaf-fertilizer-heading.png",
+      "sha256": "5828cd73fa60a1abab740b99e9d63a66538cfcaa6f976b73945dc55f5607caee",
+      "pdf_pages": [
+        122
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b458-leaf-fertilizer-byline.png",
+      "sha256": "2c667346de8e6ddae83ea5d5088c8162fc6026c3bc77801a990f169ca3af83c6",
+      "pdf_pages": [
+        123
+      ]
+    }
+  ]
+}

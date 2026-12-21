@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B457",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:134"
+  ],
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:134": "76b85904ed4617fe1bf34503a3e140c0766f3a015482618b5660cafcb6994c03"
+  },
+  "created_at": "2026-12-21T06:28:34.515755+00:00",
+  "completed": [
+    "气象_1:134"
+  ],
+  "sealed_articles": {
+    "气象_1:134": "article-C8-B457-气象_1-134-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/气象_1/134.json",
+    "source/context/illus.json",
+    "review/findings/F062.json",
+    "review/records/article-C8-B457-气象_1-134-full.json",
+    "review/records/mapping-C8-B457-气象_1-folios-259-260.json",
+    "review/batches/C8-B457.json",
+    "review/evidence/pilot/c8-b457-rain-heading.png",
+    "review/evidence/pilot/c8-b457-rain-byline.png",
+    "review/evidence/pilot/c8-b457-rain-folio-259.png",
+    "review/evidence/pilot/c8-b457-rain-folio-260.png",
+    "assets/restored/气象_1/134-original-airborne-rain-cloud.png",
+    "assets/restored/气象_1/134-original-ground-rain-cloud.png"
+  ],
+  "reviewed_pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "record_ids": [
+    "article-C8-B457-气象_1-134-full",
+    "mapping-C8-B457-气象_1-folios-259-260",
+    "mapping-C8-B454-气象_1-folios-256-258"
+  ],
+  "observations": [
+    "Complete independently signed article and both PDF274 figures verified. Current article notes the limits of rainfall enhancement, so no generic safety annotation is added."
+  ],
+  "next_action": "Integrate only the two new native folio mappings and remove legacy gallery duplicate, then validate frozen reader/search/print."
+}

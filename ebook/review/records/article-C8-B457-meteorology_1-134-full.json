@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B457-气象_1-134-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:134",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "5f4e18fab23de2a7b2a8e167c1021d4fac7601f74474f0033712ae512cc859ee",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:28:34.515755+00:00",
+  "method": "Visually compared the entire native original on PDF273–275 / printed258–260, checking exact native heading, full ten printed paragraphs, two original uncaptained cloud illustrations and their labels, independent signed ending and next native title. The text is a conceptual civilian research description, not an operational setup. The limitation in original prose is preserved.",
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004, p005, p005b, p006–p009",
+      "before": "Several printed particles and punctuation marks were missing; two paragraphs were merged.",
+      "after": "Restored the native paragraph divisions, exact punctuation and printed particles.",
+      "why": "Compared contiguous PDF273–275, including cross-page p005 and distinctly indented following paragraph."
+    },
+    {
+      "target": "fig-airborne-rain-cloud and fig-ground-rain-cloud",
+      "before": "One incomplete legacy image with text from the adjacent paragraph as a caption.",
+      "after": "Restored both native uncaptioned images in their original order with clean crop boundaries.",
+      "why": "Both original images are on PDF274 / printed259; the only image text consists of native internal labels."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Printed 258: independently titled article starts after prior signature."
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "Printed 259: crossing paragraph, two native cloud figures and original internal labels."
+    },
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "Printed 260: final paragraphs and both original bylines followed by a separate article title."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b457-rain-heading.png",
+      "sha256": "999c2661dc24a794c850fb825e5224c8e0707ad48b57478e343c846d5290425e",
+      "pdf_pages": [
+        273
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b457-rain-byline.png",
+      "sha256": "947bd6a11e9015070a496be4f6a96bcb90ce7e401fe40dd5a642f4b10fa3c04c",
+      "pdf_pages": [
+        275
+      ]
+    }
+  ]
+}
