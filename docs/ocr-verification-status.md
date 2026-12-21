@@ -72,6 +72,11 @@ The dated registry started this pass with 169 of 1,862 reader articles covered.
 The first three batches add 12, for 181 covered and 1,681 without a dated note.
 The 169 earlier notes await review against this pass's article-specific standard.
 
+Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
+Edge displayed the correct article, note and citation links on all 12 routes
+at desktop and mobile widths. The 169 pre-existing generated notes matched
+their previous records. Python and JavaScript regression tests passed.
+
 ## Scan follow-up checkpoint
 
 - [C8-B525](../ebook/review/batches/C8-B525.json) — 医学 II 112《什么叫针刺麻醉？》，对照 PDF 199–202（印刷185–188）校订十段、恢复两幅原图及图注，全文收录；历史临床叙述旁另加现代麻醉提示，关闭 F169。
