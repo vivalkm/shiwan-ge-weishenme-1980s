@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B389",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:112"
+  ],
+  "pdf_pages": [
+    195,
+    196
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:112": "0c1f99e98d4f7fff8181cf9d26dd9de2ac28d2338ea2a0edd8466e33df1281c3"
+  },
+  "created_at": "2026-12-21T02:37:57.931Z",
+  "completed": [
+    "医学_1:112"
+  ],
+  "sealed_articles": {
+    "医学_1:112": "article-C8-B389-医学_1-112-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_1/112.json",
+    "review/records/article-C8-B389-医学_1-112-full.json",
+    "review/records/mapping-C8-B389-医学_1-folio-181.json",
+    "review/batches/C8-B389.json",
+    "review/evidence/pilot/C8-B389-医学_1-112-title.png",
+    "review/evidence/pilot/C8-B389-医学_1-112-byline.png",
+    "review/evidence/pilot/C8-B389-医学_1-112-next-heading.png",
+    "review/evidence/pilot/C8-B389-医学_1-folio-181.png"
+  ],
+  "reviewed_pdf_pages": [
+    195,
+    196
+  ],
+  "record_ids": [
+    "article-C8-B389-医学_1-112-full",
+    "mapping-C8-B389-医学_1-folio-181"
+  ],
+  "observations": [
+    "Compared native PDF195–196 / printed181–182 for the complete historical article: original title, four paragraphs, one existing cartoon including the original lettering 盐, and 封根泉 credit before the separate tea title. Restored two neutral grammatical omissions in p003 and source folios. The historical final paragraph is preserved verbatim as authorized; it is not presented as current guidance and needs the separate prominent safety context.",
+    "PDF196 already inherits confirmed folio mapping. Do not duplicate the existing figure or reproduce the historical closing recommendations in the note."
+  ],
+  "next_action": "After shared mapping and gate updates, preserve the separate current safety warning before p004, with original article text unchanged apart from p003 OCR. Validate the reader, search and print artifact."
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B389-医学_1-112-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:112",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "268fdd00b416a1006d3f7254063f3a16999fde88c418623a9f862f664c101543",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:37:57.931Z",
+  "method": "Compared native PDF195–196 / printed181–182 for the complete historical article: original title, four paragraphs, one existing cartoon including the original lettering 盐, and 封根泉 credit before the separate tea title. Restored two neutral grammatical omissions in p003 and source folios. The historical final paragraph is preserved verbatim as authorized; it is not presented as current guidance and needs the separate prominent safety context.",
+  "pdf_pages": [
+    195,
+    196
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003 textbook prose",
+      "before": "Two missing grammatical 的 characters in the explanation of fluid composition and body water.",
+      "after": "Restored the exact original particles without modifying examples or historical recommendations.",
+      "why": "The original p003 wording is legible on printed181."
+    },
+    {
+      "target": "whole article and existing artwork",
+      "before": "The complete archived article and single inline original art were present without paragraph-level source pages.",
+      "after": "Verified all four paragraphs and recorded native page anchors. Existing illustration, lettering, placement, historical end paragraph and author's credit remain intact.",
+      "why": "PDF195–196 contain the complete independent article; separate title follows the author's line."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "Printed181. Original centered heading, p001 with existing right-side cartoon labeled 盐, p002, and beginning of p003. No independent printed art caption. The existing inline figure is the complete original artwork (see C8-B229)."
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "Printed182. p003 continuation and p004 end before the native 封根泉 signature. The following centered tea heading is independent. Historical p004 was verified in the scan and kept unchanged without reconstructing it in the review changes."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C8-B389-医学_1-112-title.png",
+      "pdf_pages": [
+        195
+      ],
+      "sha256": "25bc0d07be5946486ba387a74b9130c8c4355fd144566a65a9aea28fa70546f4"
+    },
+    {
+      "path": "review/evidence/pilot/C8-B389-医学_1-112-byline.png",
+      "pdf_pages": [
+        196
+      ],
+      "sha256": "8fe79d1993fbd5de613133a5ec3b00ef5e8848eacec9f2cdefa5d5bcf8808ab7"
+    },
+    {
+      "path": "review/evidence/pilot/C8-B389-医学_1-112-next-heading.png",
+      "pdf_pages": [
+        196
+      ],
+      "sha256": "884e51b3fe5c3fd9465b845883e14ce683810b2339ae34e38aff36ae339e67a0"
+    }
+  ]
+}

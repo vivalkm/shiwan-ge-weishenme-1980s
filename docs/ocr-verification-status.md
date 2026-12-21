@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,770 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,772 |
-| Figures in the reader | 2,805 |
+| Scan-verified original articles | 1,771 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,773 |
+| Figures in the reader | 2,806 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 146 |
+| Review-index entries without an available reader article | 145 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -156,6 +156,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 113 与植物 I 152。阑尾炎篇按确认方案保留全文、两幅原图和行内现代提示；蟹爪水仙独立篇对照 PDF 221–226，新旧篇界以原书署名为准。
 - 最近全文收录：医学 II 048 与 127。白斑篇按确认方案在两处加提示；《肌肉可以搬家吗？》按原书篇界独立，后接两篇仍存档。
 - 最近全文收录：植物 I 153。原书薄荷篇对照 PDF 238–239，恢复两幅原图，现代提示置于历史外用说法前。
+- 最近全文收录：医学 I 112。海水篇全文对照 PDF 195–196，保留原图，在过时求生说法前附安全提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
