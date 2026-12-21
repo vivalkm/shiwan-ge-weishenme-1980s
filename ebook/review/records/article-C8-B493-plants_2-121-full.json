@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:18:25.921Z",
+  "id": "article-C8-B493-植物_2-121-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:121",
+  "content_sha256": "9c627f92949446ca92ecd3579767ff0c847c223aa092e99aa57066339133c0b4",
+  "result": "verified",
+  "method": "对照原生扫描逐行核对 PDF 239–241（印刷224–226）标题、四段正文、张德颐署名和三幅原书无独立图注的插图。保留原书数字、药名与历史措辞；原书无独立表格及印刷注音。",
+  "pdf_pages": [
+    239,
+    240,
+    241
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title/author",
+      "before": "已有篇名和张德颐署名",
+      "after": "原样保留",
+      "why": "核对 PDF239 两行篇名及 PDF241 正文末右侧署名。"
+    },
+    {
+      "target": "p004",
+      "before": "果柄基部几层细胞／阻止离层形成／结出果实当然",
+      "after": "果柄基部的几层细胞／阻止离层的形成／结出的果实当然",
+      "why": "原页续段有三个漏录的『的』，只补原书文字；不现代化正文措辞。"
+    },
+    {
+      "target": "illustrations",
+      "before": "篇末旧图系同页上方的前篇南瓜叶片，本篇三图均缺",
+      "after": "按原页从上到下，恢复完整花朵处理示意图、结果植株图、整果与切面图，用无独立图注的正文插图块",
+      "why": "PDF239 上方插图位于本篇标题前、前篇正文范围内；本篇三幅图都在 PDF240 右侧，各归相邻的 p002、p003、p004。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 239,
+      "view": "full_page",
+      "note": "印刷224：前篇南瓜插图和唐锡华署名都在本题前。本题标题原生点位 [235,626,440,708]，下方为 p001 首部；不接前篇图文。"
+    },
+    {
+      "pdf_page": 240,
+      "view": "full_page",
+      "note": "印刷225：上端续 p001，随后为 p002–p004。右侧三幅原图没有独立图注。按原版垂直位置关联段落。2.8× 灰度裁点和各资产 SHA-256：flower-treatment (476, 298, 646, 526) 8527edc6920ec63cc0dfeb48cf7955a6531b13aa7e94c3b9a1bdd2f703c0e696；plant (465, 553, 664, 790) a1a6bc23c203572c168c5410c0494b14b85dfccc74030c378a145c6461df2b17；fruit (474, 822, 645, 905) b2a858f48a34947edd6961eb1952c920df9dbf3ce5a3ef3b4c33cf38b3f6a4db"
+    },
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "印刷226：顶部续 p004 至张德颐署名 [493,315,594,350]；后续独立标题《为什么“隔夜愁”的番茄能变成“百日鲜”？》在其下，正文不属本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b493-plants-2-p0239-folio.png",
+      "sha256": "f38022ce8e7aab831c86551f531fc7a079cb70ab8c74476a8c4ab2b1bf87ff04",
+      "pdf_pages": [
+        239
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b493-plants-2-p0240-folio.png",
+      "sha256": "0bf9c5e29b3ecbe6a0836ed2c8d1d8167269afab7d797a72a022e6f21edfcdb6",
+      "pdf_pages": [
+        240
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b493-plants-2-p0241-folio.png",
+      "sha256": "1b5e425817fdbd1397ff60f25d52f3542946db2c619416a607a3843eb5cd4cd2",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b493-tomato-title.png",
+      "sha256": "1938f43da6e9e1f06caf183ad5a44bd661d7390e042e91ae83830edc5114dae2",
+      "pdf_pages": [
+        239
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b493-tomato-byline.png",
+      "sha256": "3bfcd6fab58b43d077bc49bf60dad66f37dbda07dc005f61f6f9c069d50fcfae",
+      "pdf_pages": [
+        241
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:19:02.049Z",
+  "id": "article-C8-B495-化学_2-045-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:045",
+  "content_sha256": "ae25416b7db93f9f200dcc084707fe31723197494da390e8df0492f95f47ba7e",
+  "result": "verified",
+  "method": "逐行核对 PDF 106–108（印刷 93–95）的标题、八段正文、署名和全部原图；核实与两侧篇目的独立边界，无单独图注、表格、公式或原书注音。三页已映射，由 mapping-C6-B094/B095 支撑。",
+  "pdf_pages": [
+    106,
+    107,
+    108
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005/p008",
+      "before": "末句漏掉 99%，且与下一段误合；三处漏标点或助词",
+      "after": "恢复页首 99%。和独立段界；补逗号和两个「的」",
+      "why": "原页以 99%。完成天然气段，再以新段讲旧农业背景。"
+    },
+    {
+      "target": "p007",
+      "before": "“宝贝”咧",
+      "after": "“宝贝”啊",
+      "why": "印刷第 95 页按原书字形。"
+    },
+    {
+      "target": "fig-pond-gas-demonstration/fig-boating",
+      "before": "首图在篇末旧画廊，第二图已有原页裁图",
+      "after": "原页两部分的首图完整内嵌于 p001 与 p002 之间；第二图保持与新恢复段落相邻",
+      "why": "PDF107 页首为成组无题注图，PDF108 划船图邻正文；仅各显示一次。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "印刷 93：上篇结束后，另起清楚篇题并见 p001。"
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "印刷 94：页首完整双联图，裁 [155,130,528,316]，SHA-256 42209d8d99f7e656510d1f55e4b6ab59d5985f51b9870b4c362d07cc6b223b50。p002 为旧明火展示，需醒目标注；后续为沼气的普通科学解释和传统能源历史，无武器、攻击或病原操作。"
+    },
+    {
+      "pdf_page": 108,
+      "view": "full_page",
+      "note": "印刷 95：顶端是上一段百分比句尾，下一段独立；原划船图核验完整。工业用途一般列举，无制造指引。结语和叶永烈署名后另起《桐油为什么有股特殊的气味？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b495-pond-bubbles-title.png",
+      "sha256": "9ab7156f0528b0d3ab4d8fbd387f17f2040347f4255b1cae641be46368582419",
+      "pdf_pages": [
+        106
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b495-pond-bubbles-folio94.png",
+      "sha256": "155a5f38964d1598ca250323cb98cec938439bd083d5a400f1ed0fa281c91abb",
+      "pdf_pages": [
+        107
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b495-ye-yonglie-byline.png",
+      "sha256": "46b836c6bc69d459f95cda1cdf5b5c2d0db87325c1b9da9dbaa4237dbc5b208c",
+      "pdf_pages": [
+        108
+      ]
+    }
+  ]
+}

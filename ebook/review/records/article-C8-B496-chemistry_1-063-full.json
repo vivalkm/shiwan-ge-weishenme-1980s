@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B496-化学_1-063-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:063",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "ea9b0a94929295995949e2cddba4b824064bc61ff3536c4ffd304f17abe62301",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:18:53.507Z",
+  "method": "逐段对照 PDF 142–143（原书 128–129），从本篇题头至叶永烈署名。核实 5 段正文、古代金银符号、两幅无独立图注的原图和篇目边界。旧书用强腐蚀性混合物解释贵金属的例外，并记录当时的银铜器清洗说法；保留原文，现代解说与安全提示另列。",
+  "pdf_pages": [
+    142,
+    143
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004/p005",
+      "before": "旧底稿把金的反应与后面的银器内容并在一段。",
+      "after": "在「银比金要活泼些」处另起 p005。",
+      "why": "印刷 129 有明显首行缩进，正文不截断。"
+    },
+    {
+      "target": "p005",
+      "before": "黑色硫化银；古代银器表面；擦洗银；发黑表面",
+      "after": "黑色的硫化银；古代银器的表面；擦洗银器；发黑的表面",
+      "why": "印刷 129 复核了旧 OCR 的四处漏字。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "印刷 128：前篇叶树滋署名后另起本题；p001–p003、p004 开头。左栏原书金元素卡完整，无独立图注。"
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "印刷 129：上方为完整三联金属漫画，无独立图注；p004 续及 p005，叶永烈署名；下一独立标题为《为什么用银器盛的食物不容易腐败？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b496-chemistry-1-063-p0142-heading.png",
+      "sha256": "f637a48382200f405581e5291dcf16bc670f8250aab86cacf44405b56d10c1ff",
+      "pdf_pages": [
+        142
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b496-chemistry-1-063-p0143-byline.png",
+      "sha256": "9d0e7331b4f786f9f449b22d220eed218f842cdd947fff1d3f0cbce4eae7d882",
+      "pdf_pages": [
+        143
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B494-植物_1-136-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:136",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "9141661afc93fbb6dea04f09e706e0e0cdde4f29225f9031244b01f11b8fd948",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:18:08.297735+00:00",
+  "method": "逐行核对 PDF316–318（印刷301–303）原书篇名、八段正文及张德颐署名，核实与前篇篇界。无插图、图注、公式、表格或原书单列注音。保留原书植物倍性与历史育种表述。",
+  "pdf_pages": [
+    316,
+    317,
+    318
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "多倍体小麦籽粒",
+      "after": "多倍体小麦的籽粒",
+      "why": "PDF318 清晰印有「的」；未改历史段落。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "印刷301：前一篇署名后独立标题；p001–p003 与 p004 前半，页码先前已核实。"
+    },
+    {
+      "pdf_page": 317,
+      "view": "full_page",
+      "note": "印刷302：p004 续文、p005、p006 与 p007 开篇。历史植物育种只概述应用；未给配方、浓度或处理条件。"
+    },
+    {
+      "pdf_page": 318,
+      "view": "full_page",
+      "note": "印刷303：p007 续文复原「的」，p008 后见张德颐署名，余页为空。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b273-ploidy-description-pdf-317.png",
+      "sha256": "4ba931574c4b0615cda71a3aabf0ee84ff97ea09069976a5fb1265b63abe9554",
+      "pdf_pages": [
+        317
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b273-ploidy-description-pdf-316.png",
+      "sha256": "5087a9e00378e0ff8acdad4daf1d09111d490070f778412fec0d3d0ee17797e6",
+      "pdf_pages": [
+        316
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b273-ploidy-ending-pdf-318.png",
+      "sha256": "9f08452155e4ae6d8553b8d90b199d00c427cbbe0f3b7e0a5d66d078e49b3651",
+      "pdf_pages": [
+        318
+      ]
+    }
+  ]
+}
