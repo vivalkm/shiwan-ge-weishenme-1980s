@@ -1,6 +1,6 @@
 {
   "id": "F108",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,15 @@
     "医学_1:062"
   ],
   "summary": "Obsolete clinical treatment instructions; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B442-医学_1-062-full"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:20:53.081365+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "None.",
+  "resolution": "Exact complete original, anatomy drawing and source byline verified. Owner requests prominent modern clinical warning before the restored closing p002-treatment and no extraction of that historical guidance into context-free search snippets.",
+  "resolved_at": "2026-12-21T05:34:07.797125+00:00",
+  "resolved_article_ids": [
+    "医学_1:062"
+  ]
 }

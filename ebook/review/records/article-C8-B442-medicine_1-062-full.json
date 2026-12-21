@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B442-医学_1-062-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:062",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "60b86f15989fc3034a3f39a438acbc8b27a8a757e5a0ab58b41c0f0a07523b08",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T05:34:07.797125+00:00",
+  "method": "Visually compared all four printed paragraphs, anatomy image labels, standalone heading, true 孙克锦 credit and both native boundaries on PDF119–120 / printed105–106. Historical context is preserved; modern warning remains an independent reader annotation.",
+  "pdf_pages": [
+    119,
+    120
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "Embedded figure label interrupts the anatomy prose; one printed 的 missing.",
+      "after": "Restored the source prose and separated internal drawing label from original body.",
+      "why": "Printed105 / PDF119."
+    },
+    {
+      "target": "p002-treatment",
+      "before": "Closing native paragraph merged into the preceding anatomy block.",
+      "after": "Restored the exact final paragraph boundary above the existing historical care prose.",
+      "why": "Printed106 / PDF120 visibly begins a new paragraph after the cross-page anatomy continuation."
+    },
+    {
+      "target": "fig-acne-follicle",
+      "before": "Legacy gallery contained a clipped and mislabeled version.",
+      "after": "Restored uncaptioned full original figure and internal labels as native image.",
+      "why": "Original PDF119; accessibility description is not presented as a scan caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed105: independent heading, origination of the anatomy passage and complete labeled native drawing."
+    },
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed106: anatomy continuation and distinct closing paragraph; original credit ends this title before the next heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b442-acne-heading.png",
+      "sha256": "4a808676b6853cc7af4a4985e223d795508cb82a926f777f83ea0153d326aa7f",
+      "pdf_pages": [
+        119
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b442-acne-byline.png",
+      "sha256": "a9bbc760c9378ec0b7411398b1eef8215cc895dee855f7cf10e71b4daced09df",
+      "pdf_pages": [
+        120
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "C8-B442",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:062"
+  ],
+  "pdf_pages": [
+    119,
+    120
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:062": "33d2ceec1440b0570806bb04c7077186eba6b3c2dec02aa3e0e283500ea84cf3"
+  },
+  "created_at": "2026-12-21T05:34:07.797125+00:00",
+  "completed": [
+    "医学_1:062"
+  ],
+  "sealed_articles": {
+    "医学_1:062": "article-C8-B442-医学_1-062-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_1/062.json",
+    "source/context/illus.json",
+    "knowledge/modern-notes.json",
+    "review/findings/F108.json",
+    "review/records/article-C8-B442-医学_1-062-full.json",
+    "review/records/mapping-C8-B442-医学_1-folio-105.json",
+    "review/batches/C8-B442.json",
+    "review/evidence/pilot/c8-b442-acne-heading.png",
+    "review/evidence/pilot/c8-b442-acne-byline.png",
+    "review/evidence/pilot/c8-b442-acne-folio-105.png",
+    "assets/restored/医学_1/062-original-follicle-anatomy.png"
+  ],
+  "reviewed_pdf_pages": [
+    119,
+    120
+  ],
+  "record_ids": [
+    "article-C8-B442-医学_1-062-full",
+    "mapping-C8-B442-医学_1-folio-105",
+    "mapping-医学_1-initial"
+  ],
+  "observations": [
+    "Native title, one anatomy illustration with original label text, true 孙克锦 attribution and both boundaries verified. Restored the independently printed final paragraph for a separate approved safety notice."
+  ],
+  "next_action": "Refresh native folio coverage, remove legacy clipped gallery variant, bind the safety notice, and validate frozen reader/search/print."
+}
