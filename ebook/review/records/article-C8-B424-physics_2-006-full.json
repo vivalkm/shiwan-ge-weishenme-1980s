@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B424-物理_2-006-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:006",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "086ecda11f993388f3c437ee6715a11c34eba77114a31732d0116a730caae176",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:10:09.463319+00:00",
+  "method": "Visually compared full native article on PDF 21–22 / printed 7–8, including heading, all five source paragraphs, two uncaptained native figure groups, original byline and end boundary above 007. Modern contextual warnings belong outside the original text.",
+  "pdf_pages": [
+    21,
+    22
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 / p001-equipment / p001-analogy",
+      "before": "Three native paragraphs had been joined; the historical description lacked its ending 了。",
+      "after": "Restored the two paragraph breaks and source ending 了。",
+      "why": "PDF 21 / printed 7."
+    },
+    {
+      "target": "p002",
+      "before": "米粒爆成米花道理",
+      "after": "米粒爆成米花的道理",
+      "why": "Native 的 is visible near the foot of PDF 21 / printed 7."
+    },
+    {
+      "target": "fig-grain-expansion / fig-street-rice-puffing",
+      "before": "Both article figure groups absent from structured text and gallery.",
+      "after": "Restored both uncaptained native figure groups next to their related original prose.",
+      "why": "PDF 21 / printed 7 and PDF 22 / printed 8. First figure includes original internal 气压 label; there is no separate printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Printed 7: native title and original paragraph breaks; inline uncaptained figure wraps between the historical equipment description and analogy."
+    },
+    {
+      "pdf_page": 22,
+      "view": "full_page",
+      "note": "Printed 8: cross-page paragraph resumes beside the uncaptained street scene; final paragraph and 俞乐 credit precede the following standalone article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b424-rice-puffs-heading.png",
+      "sha256": "439b3507131b1dcd9d73491b1682a1c72a7982fb28b53ddaa8e4459b58a7ef8d",
+      "pdf_pages": [
+        21
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b424-rice-puffs-byline.png",
+      "sha256": "783a2ff6c88e89c48f43016f9517baa87a75c8c1c1d99f5c1467deb04cac5669",
+      "pdf_pages": [
+        22
+      ]
+    }
+  ]
+}
