@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B425-化学_1-087-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:087",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "1750e38357e10f2b3b5fd67601493166c4d8fb88058ba1089b49cf39ea09b4ef",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:11:41.238575+00:00",
+  "method": "Compared full native printed pages 174–176 (PDF 188–190) to the source, including opening, prose, artwork and adjacent heading. Kept original historical wording intact; modern context is a separate note.",
+  "pdf_pages": [
+    188,
+    189,
+    190
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "天天受着墨水冲刷",
+      "after": "天天受着墨水的冲刷",
+      "why": "The second printed line of the surviving ink passage has 的 before 冲刷."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 188,
+      "view": "full_page",
+      "note": "Printed 174: native heading, opening through first part of p006, and the grouped Ir, Ru and Os cards beside the opening. No separate printed caption."
+    },
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Printed 175: p006 continues before p007–p009, followed by the original nib illustration with a printed in-image alloy label but no separate caption."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Printed 176: p010 ends with 叶永烈 before the next independent heading. No art on this page belongs to 087."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-p0188-heading.png",
+      "sha256": "ef2ac2357bf69922c062f93d7833fd5e7936be68a82479df22b75c9c5c431ecb",
+      "pdf_pages": [
+        188
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-byline.png",
+      "sha256": "c93c8eb1d16822a29ccf26d8cc9af5a581f201b3897f103ed1e5c60b4f2341ed",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/C6-B075-化学_1-087-p0190-heading.png",
+      "sha256": "6be30b0728ca7664c71a31284d0112c21558fd4f5f047968c0461750d16d5851",
+      "pdf_pages": [
+        190
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b425-ink-paragraph.png",
+      "sha256": "e53cc110f4cedc360fce343ba17b613a16c44632d58a86b550bcf4ef9fd168ce",
+      "pdf_pages": [
+        189
+      ]
+    }
+  ]
+}

@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,785 |
-| Searchable reader entries | 1,785 |
+| Scan-verified original articles | 1,786 |
+| Searchable reader entries | 1,786 |
 | Figures in the reader | 2,826 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 135 |
+| Review-index entries without an available reader article | 134 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -170,6 +170,7 @@ question for manual review rather than counting a partial fix as admission.
 - 两篇旧标「节选」的天文上册 056、062 已对照 PDF 核实全篇、原图与注音，改为全文；原有观测风险提示与引用继续保留。
 - 最近全文收录：医学 I 082。对照 PDF 148–149 核实全文、杨敬文署名及原插图；在旧用药段前加醒目的现代提示，旧建议不进入独立搜索片段。
 - 最近全文收录：物理 II 006。对照 PDF 21–22 核实俞乐署名、全文与两组原图；恢复原段落，旧压力设备说明前加现代安全提示。
+- 最近全文收录：化学 I 087。对照 PDF 188–190 确认叶永烈署名与两幅原图，补回一处「的」；强腐蚀性例子前加现代安全提示，不进入独立搜索片段。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
