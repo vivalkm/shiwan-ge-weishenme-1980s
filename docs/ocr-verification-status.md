@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,865 |
 | Searchable reader entries | 1,865 |
 | Figures in the reader | 2,950 |
-| Dated modern notes bound to verified originals | 231 |
+| Dated modern notes bound to verified originals | 218 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 62 |
@@ -77,9 +77,22 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-011 | Starts at `动物_1:067` | Check the firefly light reaction and the claim about differences in light color. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 231 dated notes. The first ten batches
-added 62 notes and recorded one article reviewed with no note needed. Two of
-the 169 earlier notes have been reviewed in this pass, leaving 167 to revisit.
+The reader now has 1,865 articles and 218 dated notes. The first ten batches
+have 49 retained additions after the re-review, plus one article reviewed with
+no note needed. Two of the 169 earlier notes have been reviewed in this pass,
+leaving 167 to revisit.
+
+Re-review of Animals I 001–058: checked all 57 dated notes against the
+corresponding verified text. Retained 44 that correct a substantive point,
+supply important evidence, or address an outdated practice. Removed 13 whose
+main purpose was to repeat or expand on explanations the book already gives.
+
+| Removed article IDs in Animals I | Reason |
+| --- | --- |
+| 004, 011, 012, 015 | Sponge feeding, development in the mother snail, and locomotion of snails and mussels were already explained. |
+| 021, 022, 025 | The old notes mainly restated shrimp development, crab foaming, and mitten crab migration. |
+| 035, 037, 038 | The added detail did not change how the original distinguishes spiders from insects or explains insect senses and sound. |
+| 046, 048, 051 | The original already distinguishes the dragonfly's two movements, covers the mayfly stages, and explains termite dispersal. |
 
 Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
 Edge displayed the correct article, note and citation links on all 12 routes
