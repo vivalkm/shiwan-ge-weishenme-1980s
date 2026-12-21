@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B474",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:100"
+  ],
+  "pdf_pages": [
+    176
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:100": "41c7702298a37c9ba0f3759d9196bdca30f397f6deed29019eb68ba6b76d9ae6"
+  },
+  "created_at": "2026-12-21T16:47:32.589967+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:100"
+  ],
+  "findings": [
+    "F161"
+  ],
+  "unresolved": [
+    "F161 仍开放；仅核对署名，正文、篇界与收录状态不变。"
+  ],
+  "changed_files": [
+    "source/articles/医学_2/100.json",
+    "review/records/article-C8-B474-医学_2-100-partial.json",
+    "review/batches/C8-B474.json"
+  ],
+  "reviewed_pdf_pages": [
+    176
+  ],
+  "record_ids": [
+    "article-C8-B474-医学_2-100-partial"
+  ],
+  "observations": [
+    "仅核对原版扫描 PDF 第 176 页（印刷第 162 页）篇末署名，补回原书所印「蒋君遐」。 原始 PDF 是持久证据。可复现的原页署名紧裁：以 PyMuPDF 1.26.7 在第 176 页用 PDF 点坐标 [499, 700, 593, 727] 裁切，2× 灰度渲染，PNG SHA-256 25dc7668ad1ee1b0f43ea58be59695e511f8c05653b0790e555001961c6e06b0；末字以 [507, 698, 586, 729] 的 4× 灰度紧裁确认，PNG SHA-256 874d1b5006d7bdca978fb6a275386a569c07f56b23709addc14018c077259afb。只看署名紧裁，不把该页记为全文证据。"
+  ],
+  "next_action": "保留待审；不重复核对 B470 已确认的篇名和本批已确认的署名。"
+}

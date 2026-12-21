@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B473-气象_1-098-1ddbe5ee13",
+  "kind": "article_transcription",
+  "article_id": "气象_1:098",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "1ddbe5ee133005f51a1f994cd4e45973d96bf09cc0c11aa1018671d25a2a492e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T16:47:52.138Z",
+  "method": "Bounded placement amendment only: inspected PDF 208 (printed 193) and both existing illustration panels against the scanned page. All unaffected full-article checks carry forward from immutable record article-source-qa-气象_1-098-cbb1e9ba8d, valid before this structural amendment. No new whole-article review or recrop claimed.",
+  "pdf_pages": [
+    207,
+    208
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "blocks.fig-land-and-sea-breeze-comparison",
+      "before": "after p004 (article end)",
+      "after": "after p003, before p004",
+      "why": "PDF 208 opens with the continuation of p003's land-breeze explanation beside the beginning of the figure. The comparison group stays alongside the prose, ending before p004 returns to full width and before the credit. The nearest intact text boundary is between p003 and p004. Both panels and the printed 海风 label remain unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 207,
+      "view": "full_page",
+      "note": "Printed 192. Opening and continuation into printed 193 carry forward from article-source-qa-气象_1-098-cbb1e9ba8d."
+    },
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "Printed 193. Native composite occupies x=1365, y=490, width=780, height=1335 at 250 DPI, as previously attested. Original page visually rechecked; comparison starts alongside p003; p004 starts partway down the composite and concludes below it with the existing credit."
+    }
+  ],
+  "images": []
+}

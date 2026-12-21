@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "C8-B473",
+  "status": "done",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:098"
+  ],
+  "pdf_pages": [
+    208
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:098": "cbb1e9ba8da8e051eda722ebef2ea7c56cb917231b9c88d749cb67b97a765326"
+  },
+  "created_at": "2026-12-21T16:47:52.138Z",
+  "completed": [
+    "气象_1:098"
+  ],
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/098.json",
+    "review/records/article-C8-B473-meteorology_1-098-1ddbe5ee13.json",
+    "review/batches/C8-B473.json"
+  ],
+  "reviewed_pdf_pages": [
+    208
+  ],
+  "record_ids": [
+    "article-C8-B473-气象_1-098-1ddbe5ee13"
+  ],
+  "sealed_articles": {
+    "气象_1:098": "article-C8-B473-气象_1-098-1ddbe5ee13"
+  },
+  "observations": [
+    "Restored native paragraph-relative position of the two-panel sea/land breeze comparison (PDF 208, printed 193). Artwork and all wording remain unchanged. The article was already fully verified; the reviewed count does not increase."
+  ],
+  "next_action": "Verify the existing composite occurs once between p003 and p004 in refreshed reader data."
+}
