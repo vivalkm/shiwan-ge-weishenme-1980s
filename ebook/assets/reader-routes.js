@@ -22,7 +22,7 @@
       const cut = pair.indexOf('=');
       if (cut < 1) return;
       const key = pair.slice(0, cut);
-      if (!/^(?:v|id|p|n|py|size|notes|kids|toc)$/.test(key)) return;
+      if (!/^(?:v|id|p|n|py|size|notes|toc)$/.test(key)) return;
       try { values[key] = decodeURIComponent(pair.slice(cut + 1)); }
       catch (_) { /* Ignore only malformed fields; preserve remaining legacy route. */ }
     });
@@ -36,7 +36,7 @@
       if (matching.length === 1) target = matching[0];
     }
     const prefs = Object.create(null);
-    ['py', 'notes', 'kids', 'toc'].forEach(k => {
+    ['py', 'notes', 'toc'].forEach(k => {
       if (values[k] === '0' || values[k] === '1') prefs[k] = Number(values[k]);
     });
     if (values.size === '1' || values.size === '2') prefs.size = Number(values.size);
@@ -129,7 +129,7 @@
     const id = article && sourceId(article.sourceId);
     if (id) pairs.push(['id', id]);
     // Writing n keeps older versions able to open the page; new versions prefer id.
-    pairs.push(['n', positiveInt(article && article.historicalOrdinal) || state.n], ['py', state.py], ['size', state.size], ['notes', state.notes], ['kids', state.kids]);
+    pairs.push(['n', positiveInt(article && article.historicalOrdinal) || state.n], ['py', state.py], ['size', state.size], ['notes', state.notes]);
     return '#' + pairs.map(pair => pair[0] + '=' + encodeURIComponent(pair[1])).join('&');
   }
 

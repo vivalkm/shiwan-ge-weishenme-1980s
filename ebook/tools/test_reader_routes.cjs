@@ -5,9 +5,7 @@ const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8')
 const appJS=fs.readFileSync(require.resolve(app),'utf8');
 const pinyinJS=fs.readFileSync(require.resolve('../assets/reader-pinyin.js'),'utf8');
 const modernJS=fs.readFileSync(require.resolve('../assets/reader-modern-notes.js'),'utf8');
-const bookmarkJS=fs.readFileSync(require.resolve('../assets/reader-bookmarks.js'),'utf8');
 const {TextEncoder}=require('node:util');
-const pilotJS=fs.readFileSync(require.resolve('../assets/reader-knowledge.js'),'utf8');
 const searchJS=fs.readFileSync(require.resolve('../assets/reader-search.js'),'utf8');
 const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const A='《十万个为什么》动物_1',P='《十万个为什么》物理_1',C='《十万个为什么》化学_1',U='《十万个为什么》目录_2';
@@ -49,7 +47,6 @@ class El extends EventTarget{
  querySelectorAll(s){
  if(this.map.has(s))return this.map.get(s);
  const cfg={'.link-row':[/class="link-row" data-i="(\d+)"/g,'i'],'.global-item':[/class="global-item" data-hit="(\d+)"/g,'hit'],
- '.bookmark-remove':[/class="bookmark-remove" data-id="([^"]+)"/g,'id'],
  '.toc-item':[/class="toc-item[^"]*" data-n="(\d+)"/g,'n']}[s];
  const list=cfg?Array.from(this._html.matchAll(cfg[0]),m=>{const e=new El();e.dataset[cfg[1]]=m[1];return e;}):[];
  this.map.set(s,list);return list;
@@ -62,14 +59,11 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
  if(fixture.verified){M.sourceMode='verified-reader-v1';M.verification={scanFilesIncluded:false};}
  if(fixture.fieldsVersion!=null)M.searchFieldsVersion=fixture.fieldsVersion;
  if(fixture.modernVersion!=null)M.modernNotesVersion=fixture.modernVersion;
- if(fixture.pilotVersion!=null)M.knowledgePilotVersion=fixture.pilotVersion;
  const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:'swhy-'+files[v]+'.pdf',subject:'fixture',offset:14}])),
  SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
- let storageReads=0;
- Object.defineProperty(window,'localStorage',{get(){storageReads++; if(fixture.blockStorage)throw new Error('denied'); return fixture.storage;}});
  const loc={hash};
  const el=k=>{
-   if(!elements.has(k)){const e=new El();if(['export-index','pilot-shell','pilot-panel','pilot-related','modern-notes-toggle','modern-notes','bookmark-save','bookmark-toggle','bookmark-panel','bookmark-empty'].includes(k))e.hidden=true;elements.set(k,e);}
+   if(!elements.has(k)){const e=new El();if(['export-index','modern-notes-toggle','modern-notes'].includes(k))e.hidden=true;elements.set(k,e);}
    return elements.get(k);
  };
  const document={body:new El('body'),createElement:t=>new El(t),activeElement:new El(),querySelectorAll:()=>[],addEventListener(){},getElementById:el,
@@ -89,18 +83,6 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
        if(fixture.modernData===undefined){s.onerror();return;}
        window.SWHY_MODERN_NOTES=fixture.modernData;
      }
-     else if(src==='assets/reader-bookmarks.js'){
-       if(fixture.noBookmarkHelper){s.onerror();return;}
-       vm.runInContext(bookmarkJS,ctx,{filename:'reader-bookmarks.js'});
-     }
-     else if(src==='assets/reader-knowledge.js') {
-       if(fixture.noPilotHelper){s.onerror();return;}
-       vm.runInContext(pilotJS,ctx,{filename:'reader-knowledge.js'});
-     }
-     else if(src==='data/knowledge-pilot.js'){
-       if(fixture.pilotData==null){s.onerror();return;}
-       window.SWHY_KNOWLEDGE_PILOT=fixture.pilotData;
-     }
      else if(src==='data/manifest.js')window.SWHY_MANIFEST=M;
      else {const k=Object.keys(fixture.data).find(v=>src.endsWith(files[v]+'.js'));if(!k){s.onerror();return;}window.SWHY_VOL[k]=fixture.data[k];}
      s.onload();
@@ -108,9 +90,7 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
    if(delays.has(src)){if(!queued.has(src))queued.set(src,[]);queued.get(src).push(dispatch);}else dispatch();
  }}};
  let next=0;
- const exportData=[];
- const ctx={window,document,TextEncoder,Blob:class {constructor(parts){this.parts=parts;}},
- URL:{createObjectURL(blob){exportData.push(blob.parts.join(''));return 'blob:fixture';},revokeObjectURL(){}},location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;},pushState(_,__,h){loc.hash=h;}},
+ const ctx={window,document,TextEncoder,location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;},pushState(_,__,h){loc.hash=h;}},
  setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
  vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
  vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});
@@ -135,27 +115,10 @@ async function setup(hash,initialDelays=[], fixture={data:D,rows}){
   get searchHtml(){return el('toc-list').innerHTML;},
   get modern(){return {toggle:el('modern-notes-toggle'),section:el('modern-notes'),status:el('modern-notes-status').textContent};},
   get printHtml(){return el('print-area').innerHTML;},
-  get bookmarks(){return {
-    save:el('bookmark-save'), toggle:el('bookmark-toggle'), panel:el('bookmark-panel'),
-    heading:el('bookmark-heading'), status:el('bookmark-status').textContent,
-    list:el('bookmark-list').innerHTML, exportData, storageReads
-  };},
-  async importBookmark(json, size=50){
-    const input=el('bookmark-import');input.files=[{size,text:async()=>json}];
-    input.onchange();await idle();
-  },
-  clickNow(k){el(k).onclick();},
-  get bookmarkControls(){return {export:el('bookmark-export'),import:el('bookmark-import')};},
-  async removeBookmark(){el('bookmark-list').querySelectorAll('.bookmark-remove')[0].onclick();await idle();},
   get exportLink(){return el('export-index');},
   get original(){return el('content').innerHTML;},
-  get pilot(){return {
-    shell:el('pilot-shell'),panel:el('pilot-panel'),toggle:el('pilot-toggle'),
-    status:el('pilot-status').textContent,topics:el('pilot-topics').innerHTML,
-    provenance:el('pilot-provenance').textContent,related:el('pilot-related')
-  };},
-  filterPilot(q){const f=el('pilot-query');f.value=q;f.oninput();},
   async button(k){el(k).onclick();await idle();},
+  print(){handlers.beforeprint();},
   release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
   get title(){return el('article-title').textContent;},get hashValue(){return loc.hash;},
   get printed(){return el('page-foot').innerHTML;},get inlineScan(){return el('page-foot').children.find(e=>e.id==='scan-fallback');},
@@ -174,7 +137,7 @@ test('shared start without pageMap retains first manifest article',()=>assert.eq
 test('folio gaps use latest preceding source start',()=>assert.equal(R.resolve(D[A],{p:138}),1));
 test('out-of-range legacy hit ordinal uses printed page',()=>assert.equal(R.resolve(D[A],{p:140,n:999,preferOrdinal:true}),2));
 test('stable hash keeps old ordinal for older readers',()=>{
- const h=R.toHash({v:A,n:3,py:1,size:1,notes:1,kids:0},D[A].articles[2]);
+ const h=R.toHash({v:A,n:3,py:1,size:1,notes:1},D[A].articles[2]);
  assert.ok(h.includes(id('动物_1:143')));assert.match(h,/&n=3&/);
 });
 test('ID-only boot infers unambiguous known volume stem',async()=>assert.equal((await setup('#'+id('化学_1:136'))).title,'Split second'));
@@ -211,7 +174,7 @@ test('related exact ID and page-only link resolve distinctly',async()=>{
 });
 test('modern notes appear before both related-reading sections in the reader shell',()=>{
  const modern=index.indexOf('id="modern-notes"');
- assert.ok(modern>=0&&modern<index.indexOf('id="notes"')&&modern<index.indexOf('id="pilot-related"'));
+ assert.ok(modern>=0&&modern<index.indexOf('id="notes"'));
 });
 test('related reading keeps printed provenance without repeating the article introduction',async()=>{
  const source=art(1,'物理_1:121',1,'Physics opening',[
@@ -225,7 +188,7 @@ test('related reading keeps printed provenance without repeating the article int
  const original=a.original;
  await a.button('btn-notes');assert.equal(a.notes,'');assert.equal(a.original,original);
  await a.button('btn-notes');assert.match(a.notes,/延伸阅读 · 相关篇目/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/延伸阅读 · 相关篇目/);
  assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')>=0);
  assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')<a.printHtml.indexOf('<h2>延伸阅读 · 相关篇目</h2>'));
@@ -240,7 +203,7 @@ test('related reading keeps printed provenance without repeating the article int
 test('verified article without related links has no empty guide panel',async()=>{
  const a=await setup(H(P,id('物理_1:001')),[],{data:D,rows,verified:true});
  assert.equal(a.notes,'');assert.match(a.original,/Synthetic harmless fixture/);
- await a.button('btn-print');assert.doesNotMatch(a.printHtml,/延伸阅读 · 相关篇目|知识导读|核心概念/);
+ a.print();assert.doesNotMatch(a.printHtml,/延伸阅读 · 相关篇目|知识导读|核心概念/);
 });
 const scan='../swhy-mathematics_1.pdf#page=26';
 test('legacy search row in non-built volume opens original scan',async()=>{
@@ -251,7 +214,7 @@ test('non-built related link opens scan without fetching reader volume',async()=
  const a=await setup(H(A,'n=1'));await a.note(0);assert.deepEqual(a.scans,[scan]);
  assert.ok(!a.loads.some(x=>x.endsWith('目录_2.js')));
 });
-test('next and cross-volume previous maintain stable bookmarks',async()=>{
+test('next and cross-volume previous maintain stable article links',async()=>{
  const a=await setup(H(P,'n=1'));await a.button('btn-next');
  assert.ok(a.hashValue.includes(id('物理_1:001')));await a.button('btn-next');assert.equal(a.title,'Earlier');
  await a.button('btn-prev');assert.equal(a.title,'Physics second');assert.ok(a.hashValue.includes(id('物理_1:001')));
@@ -372,7 +335,7 @@ test('live scan-only hash preserves reader and same inline action without popup'
  test('withheld request stays visible and shares same hash after preference toggles',async()=>{
    const a=await setup(H(P,'n=2'),[],approved);
    const hash=a.hashValue;
-   for(const id of ['btn-pinyin','btn-notes','btn-kids']){
+   for(const id of ['btn-pinyin','btn-notes']){
      await a.button(id);assert.ok(a.blocked);assert.equal(a.hashValue,hash);
      assert.deepEqual(a.blocked.children,[]);
    }
@@ -464,92 +427,9 @@ test('live scan-only hash preserves reader and same inline action without popup'
    await a.finishComposing();assert.match(a.searchHtml,/data-match="author"/);
  });
 
- const pilotFixture=()=>{
-   const f=structuredClone(approved), a=f.data[P].articles[0], b=f.data[A].articles[2];
-   f.pilotVersion=1;
-   for(const [v,art] of [[P,a],[A,b]]){
-     art.verification={status:'verified'};
-     if(!f.data[v].historicalRoutes)f.data[v].historicalRoutes={byId:{}};
-     f.data[v].historicalRoutes.byId[art.sourceId]={n:art.n,page:art.page};
-   }
-   f.pilotData={
-     schemaVersion:1,sourceRevision:'d'.repeat(40),
-     provenance:{origin:'assistant',basis:'verified-title',labelZh:'由助手依据已校对篇名；不是原书内容，未经人工审定。'},
-     concepts:[{id:'solar-terms',type:'topic',label:'节气',aliases:['廿四个节气']}],
-     articleTags:[a,b].map(art=>({
-       articleId:art.sourceId,conceptId:'solar-terms',title:art.title,printedPage:art.page,
-       decision:'approved',evidence:'verified-title',contentSha256:'a'.repeat(64)
-     })),
-     edges:[{sourceId:a.sourceId,targetId:b.sourceId,type:'same_topic_different_angle',rationaleZh:'试验 <strong>理由</strong>。',decision:'candidate'}]
-   };
-   return f;
- };
- const pilotRequests=a=>a.loads.filter(n=>n==='assets/reader-knowledge.js'||n==='data/knowledge-pilot.js');
- test('default and legacy-mode marked reader leave Stage 3 inactive with no requests',async()=>{
-   for(const fixture of [approved,{...pilotFixture(),verified:false}]){
-     const a=await setup(H(P,'n=1&pilot=1'),[],fixture);
-     assert.equal(a.pilot.shell.hidden,true);
-     assert.equal(a.pilot.related.hidden,true);
-     assert.deepEqual(pilotRequests(a),[]);
-   }
- });
- test('explicit pilot opt-in validates registered active IDs and preserves original prose and legacy notes',async()=>{
-   const a=await setup(H(P,'n=1&pilot=1'),[],pilotFixture());
-   assert.equal(a.pilot.shell.hidden,false);
-   assert.equal(a.pilot.panel.hidden,true);
-   assert.deepEqual(pilotRequests(a),[]);
-   const prose=a.original, notes=a.notes, hash=a.hashValue;
-   await a.button('pilot-toggle');
-   assert.equal(a.pilot.panel.hidden,false);
-   assert.equal(a.pilot.toggle['aria-expanded'],'true');
-   assert.equal(a.pilot.related.hidden,false);
-   assert.match(a.pilot.related.innerHTML,/编辑试验 · 非原书内容/);
-   assert.match(a.pilot.related.innerHTML,/&lt;strong&gt;理由&lt;\/strong&gt;/);
-   assert.doesNotMatch(a.pilot.related.innerHTML,/<strong>/);
-   assert.match(a.pilot.provenance,/未经人工审定/);
-   assert.equal(a.original,prose);assert.equal(a.notes,notes);assert.equal(a.hashValue,hash);
-   assert.deepEqual(pilotRequests(a),['assets/reader-knowledge.js','data/knowledge-pilot.js']);
-   await a.button('pilot-toggle');
-   assert.equal(a.pilot.panel.hidden,true);assert.equal(a.pilot.related.hidden,true);
-   assert.equal(a.original,prose);
-   await a.button('pilot-toggle');assert.equal(pilotRequests(a).length,2);
- });
- test('topic aliases filter without search-index or article changes; native stable href has no page fallback',async()=>{
-   const a=await setup(H(P,'n=1'),[],pilotFixture());
-   await a.button('pilot-toggle');
-   a.filterPilot('廿四个节气');
-   assert.match(a.pilot.topics,/Physics opening/);assert.match(a.pilot.topics,/Shared exact/);
-   assert.ok(!a.loads.includes('data/search.js'));assert.ok(!a.loads.includes('data/search-fields.js'));
-   const href=a.pilot.topics.match(/href="([^"]+)">Shared exact/)[1].split('href="').pop().replace(/&amp;/g,'&');
-   assert.ok(href.includes(id('动物_1:143')));assert.doesNotMatch(href,/&[np]=/);
-   await a.hash(href);assert.equal(a.title,'Shared exact');
-   assert.equal(a.pilot.related.hidden,false);
-   a.filterPilot('太阳日');assert.equal(a.pilot.topics,'');assert.match(a.pilot.status,/没有匹配/);
- });
- test('missing sidecar or an unverified destination shows no editorial links and leaves original visible',async()=>{
-   for(const failure of ['missing','unverified']){
-     const f=pilotFixture();
-     if(failure==='missing')delete f.pilotData;else f.data[A].articles[2].verification.status='pending';
-     const a=await setup(H(P,'n=1'),[],f), before=a.original;
-     await a.button('pilot-toggle');
-     assert.match(a.pilot.status,/暂不可用/);
-     assert.equal(a.pilot.topics,'');assert.equal(a.pilot.related.hidden,true);
-     assert.equal(a.original,before);
-   }
- });
- test('closing the pilot during a lazy request cannot show editorial content after it resolves',async()=>{
-   const a=await setup(H(P,'n=1'),['data/knowledge-pilot.js'],pilotFixture());
-   await a.button('pilot-toggle');assert.match(a.pilot.status,/正在/);
-   await a.button('pilot-toggle');a.release('data/knowledge-pilot.js');await idle();
-   assert.equal(a.pilot.panel.hidden,true);assert.equal(a.pilot.related.hidden,true);
-   await a.button('pilot-toggle');assert.equal(a.pilot.related.hidden,false);
-   assert.equal(pilotRequests(a).length,2);
- });
 }
 
-
-/* Bookmarks compose with the real app shell, using only synthetic approved IDs. */
-function bookmarkFixture(options={}) {
+function verifiedFixture(options={}) {
  const base=structuredClone(D);
  for(const d of Object.values(base)) {
    d.articles.forEach(a=>a.verification={status:'verified'});
@@ -567,120 +447,8 @@ function bookmarkFixture(options={}) {
  base[C].historicalRoutes.byPage[10]='化学_1:099';
  return {data:base,rows,verified:true,...options};
 }
-function bookmarkStorage(initial=null){
- return {value:initial, writes:0, getItem(){return this.value;},setItem(key,text){
-  assert.equal(key,'swhy-bookmarks-v1');this.writes++;this.value=text;
- }};
-}
-test('bookmark verified boot is dormant; first explicit save stores exact split stable ID only',async()=>{
- const storage=bookmarkStorage(), a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
- const original=a.original, hash=a.hashValue;
- assert.equal(a.bookmarks.storageReads,0);
- assert.ok(!a.loads.includes('assets/reader-bookmarks.js'));
- assert.equal(a.bookmarks.save.hidden,false);assert.equal(a.bookmarks.save.disabled,false);
- await a.button('bookmark-save');assert.deepEqual(JSON.parse(storage.value),{version:1,ids:['化学_1:136']});
- assert.equal(storage.writes,1);assert.equal(a.bookmarks.save['aria-pressed'],'true');
- await a.button('bookmark-toggle');
- assert.equal(a.bookmarks.heading.focused,true);
- assert.match(a.bookmarks.list,new RegExp('href="[^"]*&amp;'+id('化学_1:136')+'"'));
- assert.doesNotMatch(a.bookmarks.list,/Split first/);
- assert.equal(a.original,original);assert.equal(a.hashValue,hash);
- assert.equal(a.loads.filter(x=>x==='assets/reader-bookmarks.js').length,1);
- await a.removeBookmark();assert.deepEqual(JSON.parse(storage.value).ids,[]);
-});
-test('persisted exact ID survives fresh page, initial unpressed Save cannot remove it',async()=>{
- const storage=bookmarkStorage('{"version":1,"ids":["化学_1:136"]}');
- const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
- assert.equal(a.bookmarks.save['aria-pressed'],'false');
- await a.button('bookmark-save');
- assert.deepEqual(JSON.parse(storage.value).ids,['化学_1:136']);
- assert.equal(storage.writes,0);assert.equal(a.bookmarks.save['aria-pressed'],'true');
-});
-test('never save held, unknown, wrong-volume, malformed, missing legacy or external fallbacks',async()=>{
- const storage=bookmarkStorage(), a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
- for(const hash of [
-  H(C,id('化学_1:099')),H(C,id('化学_1:999')+'&n=2'),H(C,id('动物_1:079')+'&n=2'),
-  H(C,'id=%FF&n=2'),H(C,'id=&n=2'),H(C,id('化学_1:136')+'&id=%FF'),
-  H(C,'p=10'),H(C,'p=999'),H(C,'n=19'),H(C,'n=999'),H('未知卷',id('化学_1:136')),
-  H(U,'p=12')
- ]){
-   await a.hash(hash);assert.equal(a.bookmarks.save.disabled,true,hash);
-   await a.button('bookmark-save');
- }
- assert.equal(storage.writes,0);assert.equal(a.bookmarks.storageReads,0);
- await a.hash(H(C,'p=2'));assert.equal(a.bookmarks.save.disabled,false);
- await a.hash(H(C,'n=2'));assert.equal(a.bookmarks.save.disabled,false);
-});
-test('verified manifest without exact approved article proof cannot save',async()=>{
- const f=bookmarkFixture({storage:bookmarkStorage()});f.data[C].articles[1].verification.status='pending';
- const a=await setup(H(C,id('化学_1:136')),[],f);
- assert.equal(a.bookmarks.save.disabled,true);
- await a.button('bookmark-save');assert.equal(f.storage.writes,0);
-});
-test('pending load or navigation during helper initialization never saves stale article',async()=>{
- const fixture=bookmarkFixture({storage:bookmarkStorage()});
- const a=await setup(H(C,id('化学_1:136')),['assets/reader-bookmarks.js','data/vols/animals_1.js'],fixture);
- await a.button('bookmark-save');await a.hash(H(A,id('动物_1:079')));
- assert.equal(a.bookmarks.save.disabled,true);
- a.release('assets/reader-bookmarks.js');await idle();
- assert.equal(fixture.storage.writes,0);
- a.release('data/vols/animals_1.js');await idle();
- assert.equal(a.bookmarks.save.disabled,false);
- await a.button('bookmark-save');assert.deepEqual(JSON.parse(fixture.storage.value).ids,['动物_1:079']);
-});
-test('portable JSON merges exact approved IDs; omits held/unknown refs and exports no text',async()=>{
- const storage=bookmarkStorage('{"version":1,"ids":["化学_1:099","化学_1:136"]}');
- const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture({storage}));
- await a.button('bookmark-toggle');
- assert.match(a.bookmarks.status,/1 条书签在当前版本不可用/);
- await a.importBookmark('{"version":1,"ids":["动物_1:143","化学_1:999","化学_1:136"]}');
- assert.match(a.bookmarks.status,/导入 1 条；跳过 2 条/);
- assert.doesNotMatch(a.bookmarks.list,/099|999|Synthetic/);
- await a.button('bookmark-export');
- assert.deepEqual(JSON.parse(a.bookmarks.exportData[0]),{version:1,ids:['化学_1:136','动物_1:143']});
- const before=storage.value;
- await a.importBookmark('{"version":1,"ids":["动物_1:080"],"title":"not allowed"}');
- assert.match(a.bookmarks.status,/书签文件无效/);assert.equal(storage.value,before);
- await a.importBookmark('{"version":1,"ids":["动物_1:080"]}',32769);
- assert.match(a.bookmarks.status,/32 KB/);assert.equal(storage.value,before);
-});
-test('denied browser access and writes fall back to explicit memory-only book marks',async()=>{
- for(const options of [
-  {blockStorage:true}, {storage:{getItem(){return null;},setItem(){throw new Error('blocked');}}}
- ]){
-  const a=await setup(H(C,id('化学_1:136')),[],bookmarkFixture(options));
-  await a.button('bookmark-save');await a.button('bookmark-toggle');
-  assert.equal(a.bookmarks.save['aria-pressed'],'true');
-  assert.match(a.bookmarks.status,/只在此标签页有效/);assert.match(a.bookmarks.list,/Split second/);
-  await a.button('bookmark-export');
-  assert.deepEqual(JSON.parse(a.bookmarks.exportData[0]).ids,['化学_1:136']);
- }
-});
-test('legacy reader never activates bookmark controls or optional helper',async()=>{
- const a=await setup(H(C,id('化学_1:136')));
- assert.equal(a.bookmarks.save.hidden,true);assert.equal(a.bookmarks.toggle.hidden,true);
- assert.equal(a.bookmarks.storageReads,0);assert.ok(!a.loads.includes('assets/reader-bookmarks.js'));
-});
-
-test('opening bookmark list disables existing rows immediately during revalidation',async()=>{
- const storage=bookmarkStorage('{"version":1,"ids":["化学_1:136"]}');
- const a=await setup(H(C,id('化学_1:136')),['data/vols/animals_1.js'],bookmarkFixture({storage}));
- await a.button('bookmark-toggle');assert.doesNotMatch(a.bookmarks.list,/ disabled/);
- await a.button('bookmark-close');
- storage.value='{"version":1,"ids":["化学_1:136","动物_1:143"]}';
- a.clickNow('bookmark-toggle');
- assert.equal(a.bookmarkControls.export.disabled,true);
- assert.equal(a.bookmarkControls.import.disabled,true);
- assert.match(a.bookmarks.list,/class="bookmark-remove"[^>]+ disabled/);
- a.release('data/vols/animals_1.js');await idle();
- assert.equal(a.bookmarkControls.export.disabled,false);
- await a.removeBookmark();
- assert.deepEqual(JSON.parse(storage.value).ids,['动物_1:143']);
-});
-
-
 function modernFixture(options={}) {
- const f=bookmarkFixture({modernVersion:1});
+ const f=verifiedFixture({modernVersion:1});
  const note=(id,articleId,articleTitle)=>({id,articleId,articleTitle,title:'现代补注小标题',contentSha256:'b'.repeat(64),
   asOf:'2026-12-17',text:'Sourced fixture & plain text.\nSecond line.',
   sources:[{title:'Source & context',url:'https://science.nasa.gov/test-page',published:'2024-03'}]});
@@ -714,7 +482,7 @@ test('automatic notes stay separate from original and print, with citations and 
  assert.equal(a.original,before);assert.equal(a.notes,originalNotes);assert.equal(a.hashValue,originalHash);
  assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
  assert.ok(!a.loads.some(x=>x.startsWith('http')));
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/Synthetic harmless fixture/);
  assert.doesNotMatch(a.printHtml,/Sourced fixture|参考来源|现代补注/);
  await a.hash(H(C,id('化学_1:001')));assert.equal(a.modern.section.hidden,true);
@@ -752,7 +520,7 @@ test('verified source errata stay in one always-on note section without leaking 
  assert.equal(a.modern.section.innerHTML,notes);
  assert.doesNotMatch(a.original,/排印勘误|Source-only errata/);
  assert.doesNotMatch(await a.locateResult('Source-only errata'),/化学_1:136|errata &lt;b/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/Synthetic harmless fixture/);
  assert.doesNotMatch(a.printHtml,/排印勘误|Source-only errata/);
  for(const query of [id('化学_1:001'),id('化学_1:099'),id('化学_1:999')+'&n=2','p=777']){
@@ -776,11 +544,9 @@ test('archive and annotated excerpt routes do not receive verified source errata
  assert.match(excerpt.modern.section.innerHTML,/Normal excerpt note/);
  assert.doesNotMatch(excerpt.modern.section.innerHTML,/原书勘误|hidden correction/);
 });
-test('modern notes are not searchable or coupled to bookmark or topic controls',async()=>{
- const f=modernFixture();f.pilotVersion=1;
+test('modern notes are excluded from full-text search',async()=>{
+ const f=modernFixture();
  const a=await setup(H(C,id('化学_1:136')),[],f);
- assert.ok(!a.loads.some(x=>x.includes('reader-knowledge')||x.includes('knowledge-pilot')||x.includes('reader-bookmarks')));
- assert.equal(a.pilot.panel.hidden,true);assert.equal(a.bookmarks.storageReads,0);
  assert.doesNotMatch(await a.locateResult('Sourced fixture'),/Sourced fixture/);
  assert.equal(a.modern.section.hidden,false);
 });
@@ -810,7 +576,7 @@ test('an edited reading uses a regular route and displays a distinct safety note
  assert.match(a.original,/Synthetic harmless fixture/);
  assert.ok(a.original.indexOf('Do not imitate') >= 0);
  assert.ok(a.original.indexOf('Do not imitate') < a.original.indexOf('Synthetic harmless fixture'));
- await a.button('btn-print');
+ a.print();
  assert.ok(a.printHtml.indexOf('Do not imitate') >= 0);
  assert.ok(a.printHtml.indexOf('Do not imitate') < a.printHtml.indexOf('Synthetic harmless fixture'));
  assert.match(a.original,/class="modern-note-safety article-safety-lead"[^>]*aria-label="安全提示"/);
@@ -845,7 +611,7 @@ test('a footer-placed editorial note stays visible at notes=0 and leaves inline 
  assert.match(a.original,/<p>注意<\/p>/);
  assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
  assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/<p>注意<\/p>/);
  await a.button('btn-notes');
  assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
@@ -855,7 +621,7 @@ test('a footer-placed editorial note stays visible at notes=0 and leaves inline 
 });
 
 function pinyinFixture(options={}) {
- const f=bookmarkFixture(options);
+ const f=verifiedFixture(options);
  const a=f.data[A].articles[0];
  a.paras=['鳖〔biē〕字（原书）','地方台表〔xuǎn〕','<演〔yǎn〕>','对照样式〔1〕','补充〔zhū rú解释〕'];
  a.py=['bié zì yuán shū','dì fāng tái biǎo','yán','duì zhào yàng shì','bǔ chōng jiě shì'];
@@ -874,8 +640,9 @@ test('verified screen converts recognized printed gloss to one ruby, toggle off 
  assert.match(a.original,/<p>鳖字（原书）<\/p>/);
  assert.doesNotMatch(a.original,/<rt>|biē/);
  assert.match(a.original,/补充〔zhū rú解释〕/);
- await a.button('btn-kids');
- assert.match(a.original,/<ruby>鳖<rt>biē<\/rt><\/ruby>/);
+ await a.hash(H(A,id('动物_1:079')+'&py=0&kids=1'));
+ assert.doesNotMatch(a.original,/<rt>|kids-card/);
+ assert.doesNotMatch(a.hashValue,/kids=/);
 });
 test('Math I vertical addition stays aligned in the scrollable reader without changing print text',async()=>{
  const q=art(1,'数学_1:120',75,'Vertical arithmetic');
@@ -886,7 +653,7 @@ test('Math I vertical addition stays aligned in the scrollable reader without ch
  const a=await setup(H(P,'n=1'),[],{data,rows});
  assert.match(a.original,/<pre class="body-structured body-structured-aligned" tabindex="0" role="region"[^>]*>  1  50\n100  51<\/pre>/);
  assert.match(a.original,/<pre class="body-structured">Other equation<\/pre>/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/<pre class="body-structured">  1  50\n100  51<\/pre>/);
  assert.doesNotMatch(a.printHtml,/body-structured-aligned/);
 });
@@ -897,7 +664,7 @@ test('monthly rabbit counts keep the original column pairs at narrow widths',asy
  const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
  assert.match(a.original,/<th scope="col">12（去年）<\/th><th scope="col">1<\/th><th scope="col">12<\/th>/);
  assert.match(a.original,/<th scope="row">兔子的对数<\/th><td>1<\/td><td>1<\/td><td>233<\/td>/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/<pre class="body-structured">/);
  assert.doesNotMatch(a.printHtml,/body-table-scroll/);
 });
@@ -913,18 +680,18 @@ test('print keeps the verified historical 壑 gloss without contradictory ruby',
  q.py=['gōu hè shēn','gōu hè shēn'];
  q.blocks=[{id:'p006',kind:'paragraph'},{id:'p007',kind:'paragraph'}];
  const a=await setup(H(P,'n=1&py=1'),[],{data:{...D,[P]:vol([q])},rows,verified:true});
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/<ruby>壑<rt><\/rt><\/ruby><wbr>〔huò〕<ruby>深<rt>shēn/);
  assert.equal((a.printHtml.match(/〔huò〕/g)||[]).length,2);
  assert.equal((a.printHtml.match(/<rt>hè<\/rt>/g)||[]).length,1);
- await a.button('btn-pinyin');await a.button('btn-print');
+ await a.button('btn-pinyin');a.print();
  assert.equal((a.printHtml.match(/沟壑〔huò〕深。/g)||[]).length,2);
  assert.doesNotMatch(a.printHtml,/<rt>/);
 });
 test('verified print preserves historical inline pronunciation while legacy display is unchanged',async()=>{
  const a=await setup(H(A,id('动物_1:079')+'&py=0'),[],pinyinFixture());
  assert.doesNotMatch(a.original,/〔biē〕/);
- await a.button('btn-print');
+ a.print();
  assert.match(a.printHtml,/鳖〔biē〕/);
  assert.match(a.printHtml,/地方台表〔xuǎn〕/);
  const legacy=await setup(H(A,id('动物_1:079')),[],pinyinFixture({verified:false}));
@@ -932,4 +699,14 @@ test('verified print preserves historical inline pronunciation while legacy disp
  assert.match(legacy.original,/<ruby>鳖<rt>bié<\/rt><\/ruby>/);
  const oldShell=await setup(H(A,id('动物_1:079')),[],pinyinFixture({noPinyinHelper:true}));
  assert.match(oldShell.original,/〔biē〕/);
+});
+
+
+test('the reader toolbar and sidebar omit the retired controls',()=>{
+  for(const id of ['btn-kids','bookmark-save','bookmark-toggle','btn-print','btn-share','pilot-shell']){
+    assert.doesNotMatch(index,new RegExp('id="'+id+'"'));
+  }
+  for(const id of ['btn-pinyin','btn-notes','search','toc-list']){
+    assert.match(index,new RegExp('id="'+id+'"'));
+  }
 });

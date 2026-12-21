@@ -3,18 +3,17 @@
   'use strict';
   var M = window.SWHY_MANIFEST, C = window.SWHY_CONCEPTS, CAT = window.SWHY_CATALOG;
   var $ = function (id) { return document.getElementById(id); };
-  var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, kids: 0, toc: 1 };
+  var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, toc: 1 };
   var routes = window.SWHY_ROUTES, readerSearch = window.SWHY_READER_SEARCH;
   var navSerial = 0, routeMessage = null, scanNotice = null, searchRevision = 0, readerBound = false;
   var searchView = {q:'', state:'idle'}, paintedSearch = null, paintedSearchVolume = '';
   // A verified-only bundle does not ship archive PDFs or static unverified exports.
+  var routeIsExact = false, pendingArticleNavigation = false;
   var verifiedMode = M.sourceMode === 'verified-reader-v1';
   var archiveLinks = !verifiedMode && !(M.verification && M.verification.scanFilesIncluded === false);
-  var bookmarkEnabled = verifiedMode && !!M.verification && M.verification.scanFilesIncluded === false;
-  var modernNotesEnabled = bookmarkEnabled && M.modernNotesVersion === 1;
+  var verifiedReader = verifiedMode && !!M.verification && M.verification.scanFilesIncluded === false;
+  var modernNotesEnabled = verifiedReader && M.modernNotesVersion === 1;
   var modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
-  var pilotEnabled = M.knowledgePilotVersion === 1 && !archiveLinks;
-  var pilotOpen = false, pilotData = null, pilotLoading = null, pilotError = false;
   var conceptMap = {};
   C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
   var volCache = {}, searchData = null, loadingSearch = null;
@@ -101,7 +100,7 @@
   }
   function readHash() {
     var request = routes.parse(location.hash, state.v, M.builtIds, Object.keys(CAT));
-    if (bookmarkEnabled) request.bookmarkInvalid = bookmarkRawRouteInvalid(location.hash);
+    if (verifiedReader) request.invalidRoute = invalidVerifiedRoute(location.hash);
     return request;
   }
   function writeHash(push) {
@@ -114,7 +113,7 @@
   }
   function navigate(request) {
     var v = request.v, serial = ++navSerial;
-    bookmarkPendingNav = true; refreshBookmarkSave(); renderModernNotes();
+    pendingArticleNavigation = true; renderModernNotes();
     if (M.builtIds.indexOf(v) < 0) {
       if (request.userGesture) {
         openPdf(v, request.p);
@@ -135,8 +134,8 @@
         (external && !scan ? {v: external.v, request: external, outcome: {}} : null);
       scanNotice = scan ? {v: external.v, p: external.p, url: scan} : null;
       state.n = resolved.n;
-      bookmarkPendingNav = false;
-      bookmarkEligibleRoute = bookmarkExactRoute(request, resolved, d);
+      pendingArticleNavigation = false;
+      routeIsExact = isExactVerifiedRoute(request, resolved, d);
       writeHash(request.userGesture && (v !== previousVolume || state.n !== previousArticle));
       if (!readerBound) { bind(); readerBound = true; }
       render(); $('main').scrollTop = 0;
@@ -288,12 +287,6 @@
     }).join('');
     var html = rows ? '<section class="note-card related-reading" aria-labelledby="related-reading-heading">' +
       '<h2 id="related-reading-heading">延伸阅读 · 相关篇目</h2>' + rows + '</section>' : '';
-    if (state.kids) {
-      html += '<div class="kids-card"><b>一句话说清：</b>' + esc(a.summary) +
-        (a.rare && a.rare.length ? '<br><b>难字提示：</b>' + a.rare.slice(0, 6).map(function (c) {
-          return '<span class="rare">' + esc(c) + '</span>';
-        }).join('') + '（打开拼音就能读出它们）' : '') + '</div>';
-    }
     return html;
   }
   function illusOf(a) {
@@ -347,7 +340,7 @@
     var tag = kind === 'heading' ? 'h3' : 'p';
     // Printed pronunciation glosses are a verified on-screen presentation only.
     // Originals, saved text, typed evidence and the print path remain untouched.
-    var pronunciation = readerView && bookmarkEnabled && window.SWHY_READER_PINYIN && (kind === 'paragraph' || kind === 'heading') ?
+    var pronunciation = readerView && verifiedReader && window.SWHY_READER_PINYIN && (kind === 'paragraph' || kind === 'heading') ?
       window.SWHY_READER_PINYIN.render(txt, a.py && a.py[i], readerView.pronunciationOn, a.sourceId) : null;
     return '<' + tag + '>' + (pronunciation == null ? rich(txt, py) : pronunciation) + '</' + tag + '>';
   }
@@ -365,7 +358,7 @@
   function contentHtml(a) {
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
-    var pyOn = state.py || state.kids;
+    var pyOn = state.py;
     var out = '', editorial = a.editorialModernNote;
     // Keep distinct article-wide safety guidance before the prose, without a second note section.
     // Contextual records already repeat the same warning at their affected blocks.
@@ -417,14 +410,12 @@
     $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
     $('notes').innerHTML = state.notes ? relatedReadingHtml(a) : '';
     var content = $('content');
-    content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
+    content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.py ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
     // Do not let browser-native printing reuse a previous article's rendered page.
     var printArea = $('print-area');
     if (printArea) printArea.innerHTML = '';
     renderUnavailable(content);
-    renderPilotRelated(a);
-    refreshBookmarkSave();
     renderModernNotes();
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
@@ -438,10 +429,9 @@
     $('side-foot').textContent = (archiveLinks ? '文本由扫描件识别生成 · 可对照原页' : '只收录已校对篇目') +
       ' · 版本 ' + (M.stamp || '—');
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
-    $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
+    $('btn-pinyin').className = 'tool' + (state.py ? ' on' : '');
     $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
     $('btn-notes').setAttribute('aria-pressed', String(!!state.notes));
-    $('btn-kids').className = 'tool' + (state.kids ? ' on' : '');
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.classList.toggle('active', +b.dataset.size === state.size);
     });
@@ -490,8 +480,8 @@
     if (!box || !status) return;
     var verified = activeVerifiedArticle();
     var data = volCache[state.v];
-    var a = bookmarkEnabled ? verified :
-      (data && !bookmarkPendingNav && !routeMessage && !scanNotice ? currentArticle(data) : null);
+    var a = verifiedReader ? verified :
+      (data && !pendingArticleNavigation && !routeMessage && !scanNotice ? currentArticle(data) : null);
     var cards = a ? legacyModernNotes(a, state.v) : [];
     if (a && a.editorialModernNote) cards.unshift(editorialModernNote(a.editorialModernNote));
     cards.push.apply(cards, sourceErratumCards(verified));
@@ -514,109 +504,7 @@
     });
   }
 
-  function ensurePilot() {
-    if (pilotData) return Promise.resolve(pilotData);
-    if (pilotLoading) return pilotLoading;
-    var helper = window.SWHY_READER_KNOWLEDGE ? Promise.resolve() : loadScript('assets/reader-knowledge.js');
-    pilotLoading = Promise.all([helper, loadScript('data/knowledge-pilot.js')]).then(function () {
-      var api = window.SWHY_READER_KNOWLEDGE;
-      var model = api.read(window.SWHY_KNOWLEDGE_PILOT, M.builtIds);
-      return Promise.all(model.volumes.map(function (v) {
-        return getVol(v).then(function (data) { return [v, data]; });
-      })).then(function (pairs) { return api.confirm(model, new Map(pairs)); });
-    }).then(function (model) {
-      pilotData = model;
-      return model;
-    }).catch(function (error) {
-      pilotLoading = null;
-      throw error;
-    });
-    return pilotLoading;
-  }
-  function pilotHref(article) {
-    // Native anchors keep browser history and share only an exact verified identity.
-    return articleHref(article.volume, article.id, null, null);
-  }
-  function renderPilotTopics() {
-    if (!pilotEnabled || !pilotOpen) return;
-    var query = $('pilot-query'), status = $('pilot-status'), box = $('pilot-topics');
-    query.disabled = !pilotData;
-    if (!pilotData) {
-      $('pilot-provenance').textContent = '';
-      status.textContent = pilotError ? '主题试验暂不可用。原书阅读不受影响。重新打开可重试。' : '正在核对试验导航…';
-      box.innerHTML = '';
-      return;
-    }
-    $('pilot-provenance').textContent = pilotData.provenance;
-    var shown = window.SWHY_READER_KNOWLEDGE.topics(pilotData, query.value);
-    status.textContent = shown.length ? '显示 ' + shown.length + ' 个主题' : '没有匹配的主题。';
-    box.innerHTML = shown.map(function (topic) {
-      var names = topic.aliases.length ? '<p class="pilot-aliases">别名：' + esc(topic.aliases.join('、')) + '</p>' : '';
-      return '<section class="pilot-topic"><h3>' + esc(topic.label) + '</h3>' + names + '<ul>' +
-        topic.articles.map(function (a) {
-          return '<li><a class="pilot-topic-link" href="' + esc(pilotHref(a)) + '">' + esc(a.title) + '</a></li>';
-        }).join('') + '</ul></section>';
-    }).join('');
-    Array.prototype.forEach.call(box.querySelectorAll('.pilot-topic-link'), function (link) {
-      link.onclick = function (e) {
-        // Do not hijack native hash navigation or modifier-clicks.
-        if (window.innerWidth < 900 && e && !e.defaultPrevented && e.button === 0 &&
-            !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
-          setToc(false);
-          $('btn-toc').focus();
-        }
-      };
-    });
-  }
-  function renderPilotRelated(a) {
-    if (!pilotEnabled) return;
-    var box = $('pilot-related');
-    var rows = pilotOpen && pilotData && a && !routeMessage ?
-      window.SWHY_READER_KNOWLEDGE.related(pilotData, a.sourceId) : [];
-    box.hidden = !rows.length;
-    box.innerHTML = rows.length ? '<h2 id="pilot-related-heading">编辑试验 · 非原书内容</h2>' +
-      '<p class="pilot-provenance">' + esc(pilotData.provenance) + '</p><ul>' +
-      rows.map(function (entry) {
-        var kind = entry.type === 'same_topic_different_angle' ? '同主题，不同角度' : '由背景到延伸';
-        return '<li><a class="pilot-related-link" href="' + esc(pilotHref(entry.article)) + '">' +
-          esc(entry.article.title) + '</a><span class="pilot-relation-kind">' + kind +
-          '</span><p>' + esc(entry.rationaleZh) + '</p></li>';
-      }).join('') + '</ul>' : '';
-  }
-  function refreshPilotRelated() {
-    var data = volCache[state.v];
-    renderPilotRelated(data && currentArticle(data));
-  }
-  function bindPilot() {
-    if (!pilotEnabled) return;
-    var toggle = $('pilot-toggle'), panel = $('pilot-panel');
-    $('pilot-shell').hidden = false;
-    $('pilot-query').oninput = renderPilotTopics;
-    toggle.onclick = function () {
-      pilotOpen = !pilotOpen;
-      toggle.setAttribute('aria-expanded', String(pilotOpen));
-      panel.hidden = !pilotOpen;
-      if (pilotOpen) {
-        pilotError = false;
-        renderPilotTopics();
-        if (!pilotData) ensurePilot().then(function () {
-          if (pilotOpen) { renderPilotTopics(); refreshPilotRelated(); }
-        }).catch(function () {
-          pilotError = true;
-          if (pilotOpen) { renderPilotTopics(); refreshPilotRelated(); }
-        });
-      }
-      refreshPilotRelated();
-    };
-  }
-
-
-  /* Personal bookmarks: explicit local actions, no navigation recording. */
-  var bookmarkOpen = false, bookmarkApi = null, bookmarkLoading = null, bookmarkStore = null;
-  var bookmarkEligibleRoute = false, bookmarkPendingNav = false, bookmarkBusy = false;
-  var bookmarkRows = new Map(), bookmarkPendingVerifications = new Map();
-  var bookmarkMessage = '', bookmarkSaved = [];
-  function bookmarkRawRouteInvalid(hash) {
+  function invalidVerifiedRoute(hash) {
     var seen = new Set();
     return String(hash || '').replace(/^#/, '').split('&').some(function (pair) {
       var parts = /^(v|id|p|n)(?:=(.*))?$/.exec(pair);
@@ -630,16 +518,16 @@
       return !/^\d+$/.test(value) || !Number.isSafeInteger(+value) || +value < 1;
     });
   }
-  function bookmarkExactArticle(data, id) {
+  function verifiedArticleById(data, id) {
     var byId = data && data.historicalRoutes && data.historicalRoutes.byId;
     if (!byId || !Object.hasOwn(byId, id)) return null;
     var entry = byId[id], a = entry && Number.isSafeInteger(entry.n) && data.articles[entry.n - 1];
     return a && a.sourceId === id && a.verification && (a.verification.status === 'verified' || a.verification.status === 'editorial_excerpt' && a.editorialModernNote) ? a : null;
   }
-  function bookmarkExactRoute(request, resolved, data) {
-    if (!bookmarkEnabled || request.bookmarkInvalid || request.externalRoute || resolved.blocked) return false;
+  function isExactVerifiedRoute(request, resolved, data) {
+    if (!verifiedReader || request.invalidRoute || request.externalRoute || resolved.blocked) return false;
     var a = data.articles[resolved.n - 1];
-    if (!a || bookmarkExactArticle(data, a.sourceId) !== a) return false;
+    if (!a || verifiedArticleById(data, a.sourceId) !== a) return false;
     if (request.id != null) return request.id === a.sourceId;
     if (request.last === true) return resolved.n === data.articles.length;
     var h = data.historicalRoutes, n = request.n, p = request.p;
@@ -651,220 +539,10 @@
     return n == null || matchesNumber();
   }
   function activeVerifiedArticle() {
-    if (!bookmarkEnabled || !bookmarkEligibleRoute || bookmarkPendingNav || routeMessage || scanNotice) return null;
+    if (!verifiedReader || !routeIsExact || pendingArticleNavigation || routeMessage || scanNotice) return null;
     var d = volCache[state.v], a = d && currentArticle(d);
-    return a && bookmarkExactArticle(d, a.sourceId) === a ? a : null;
+    return a && verifiedArticleById(d, a.sourceId) === a ? a : null;
   }
-  function refreshBookmarkSave() {
-    if (!bookmarkEnabled) return;
-    var button = $('bookmark-save');
-    if (!button) return;
-    var a = activeVerifiedArticle(), yes = !!(a && bookmarkSaved.indexOf(a.sourceId) >= 0);
-    button.disabled = !a || bookmarkBusy;
-    button.setAttribute('aria-pressed', String(yes));
-    button.textContent = yes ? '已收藏' : '收藏本篇';
-  }
-  function ensureBookmarks() {
-    if (bookmarkApi) return Promise.resolve(bookmarkApi);
-    if (bookmarkLoading) return bookmarkLoading;
-    var loaded = window.SWHY_BOOKMARKS ? Promise.resolve() : loadScript('assets/reader-bookmarks.js');
-    bookmarkLoading = loaded.then(function () {
-      var api = window.SWHY_BOOKMARKS;
-      if (!api || !['read', 'parse', 'setSaved', 'importBookmarks', 'exportBookmarks'].every(function (k) {
-        return typeof api[k] === 'function';
-      })) throw new Error('invalid bookmarks helper');
-      try { bookmarkStore = window.localStorage; } catch (_) { bookmarkStore = null; }
-      bookmarkApi = api;
-      var read = api.read(bookmarkStore);
-      if (!read.available) useBookmarkMemory(read.ids);
-      if (read.reason === 'invalid') bookmarkMessage = '既有书签记录格式无效，未覆盖该记录。';
-      bookmarkSaved = read.ids;
-      return resolveBookmarkIds(read.ids).then(function () { return api; });
-    }).catch(function (error) {
-      bookmarkApi = null; bookmarkLoading = null;
-      throw error;
-    });
-    return bookmarkLoading;
-  }
-  var bookmarkMemory = false;
-  function useBookmarkMemory(ids) {
-    var snapshot = bookmarkApi.exportBookmarks(ids || []);
-    bookmarkStore = {
-      getItem: function () { return snapshot; },
-      setItem: function (_, next) { snapshot = next; }
-    };
-    bookmarkMemory = true;
-  }
-  function resolveBookmarkIds(ids) {
-    return Promise.all(ids.map(function (id) {
-      if (bookmarkRows.has(id)) return id;
-      var stem = id.split(':')[0], v = '《十万个为什么》' + stem;
-      if (M.builtIds.indexOf(v) < 0) return null;
-      if (!bookmarkPendingVerifications.has(v)) {
-        bookmarkPendingVerifications.set(v, getVol(v).catch(function () { return null; }));
-      }
-      return bookmarkPendingVerifications.get(v).then(function (d) {
-        if (!d) bookmarkPendingVerifications.delete(v);
-        var a = bookmarkExactArticle(d, id);
-        if (!a) return null;
-        bookmarkRows.set(id, {id:id, v:v, title:a.title});
-        return id;
-      });
-    })).then(function (checked) { return checked.filter(Boolean); });
-  }
-  function renderBookmarkList() {
-    refreshBookmarkSave();
-    if (!bookmarkEnabled) return;
-    var list = $('bookmark-list');
-    var saved = bookmarkSaved.filter(function (id) { return bookmarkRows.has(id); });
-    var unavailable = bookmarkSaved.length - saved.length;
-    var status = [
-      bookmarkMessage,
-      bookmarkMemory ? '浏览器无法保存书签，当前只在此标签页有效。请导出以保留。' : '',
-      unavailable ? unavailable + ' 条书签在当前版本不可用，未显示。' : ''
-    ].filter(Boolean).join(' ');
-    $('bookmark-announcement').textContent = bookmarkOpen ? '' : status;
-    if (!bookmarkOpen) return;
-    $('bookmark-status').textContent = status;
-    $('bookmark-export').disabled = bookmarkBusy || !saved.length;
-    $('bookmark-import').disabled = bookmarkBusy || !bookmarkApi;
-    list.innerHTML = saved.map(function (id) {
-      var a = bookmarkRows.get(id);
-      return '<li><a class="bookmark-link" href="' + esc(articleHref(a.v, a.id, null, null)) + '">' +
-        esc(a.title) + '</a><button type="button" class="bookmark-remove" data-id="' + esc(a.id) +
-        '" aria-label="移除书签：' + esc(a.title) + '"' + (bookmarkBusy ? ' disabled' : '') + '>移除</button></li>';
-    }).join('');
-    $('bookmark-empty').hidden = saved.length > 0 || bookmarkBusy;
-    Array.prototype.forEach.call(list.querySelectorAll('.bookmark-link'), function (link) {
-      link.onclick = function (event) {
-        if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
-            event.ctrlKey || event.shiftKey || event.altKey) return;
-        toggleBookmarkPanel(false);
-      };
-    });
-    Array.prototype.forEach.call(list.querySelectorAll('.bookmark-remove'), function (button) {
-      button.onclick = function () {
-        var nextFocus = $('bookmark-toggle');
-        bookmarkAction(function () {
-          return changeBookmark(button.dataset.id, false);
-        }).then(function () { if (bookmarkOpen) nextFocus.focus(); });
-      };
-    });
-  }
-  function bookmarkMutation(action) {
-    var old = bookmarkApi.read(bookmarkStore), next = action();
-    if (!next.available || next.reason === 'storage') {
-      useBookmarkMemory(old.ids);
-      next = action();
-    }
-    bookmarkSaved = next.ids;
-    return next;
-  }
-  function changeBookmark(id, saved) {
-    var a = activeVerifiedArticle();
-    if (saved && (!a || a.sourceId !== id)) return;
-    if (saved) bookmarkRows.set(id, {id:id, v:state.v, title:a.title});
-    var result = bookmarkMutation(function () {
-      return bookmarkApi.setSaved(bookmarkStore, id, saved, function (key) { return bookmarkRows.has(key); });
-    });
-    if (result.reason) {
-      bookmarkMessage = result.reason === 'limit' ? '书签已满，请先移除一条。' : '未能更改书签。';
-    } else bookmarkMessage = saved ? '已收藏本篇。' : '已移除书签。';
-  }
-  function bookmarkAction(action, waiting) {
-    if (bookmarkBusy) return Promise.resolve();
-    bookmarkBusy = true;
-    bookmarkMessage = waiting || '';
-    renderBookmarkList();
-    return ensureBookmarks().then(action).catch(function () {
-      bookmarkMessage = '暂时无法读取或更改书签。原书阅读不受影响。';
-    }).finally(function () {
-      bookmarkBusy = false;
-      if (waiting && bookmarkMessage === waiting) bookmarkMessage = '';
-      renderBookmarkList();
-    });
-  }
-  function toggleBookmarkPanel(open) {
-    bookmarkOpen = open;
-    $('bookmark-panel').hidden = !open;
-    var toggle = $('bookmark-toggle');
-    toggle.setAttribute('aria-expanded', String(open));
-    if (!open) { toggle.focus(); return; }
-    $('main').scrollTop = 0;
-    $('bookmark-heading').focus();
-    if (bookmarkApi) {
-      bookmarkAction(function () {
-        var read = bookmarkApi.read(bookmarkStore);
-        if (!read.available) useBookmarkMemory(bookmarkSaved);
-        else bookmarkSaved = read.ids;
-        if (read.reason === 'invalid') bookmarkMessage = '既有书签记录格式无效，未覆盖该记录。';
-        return resolveBookmarkIds(bookmarkSaved);
-      }, '正在读取书签…');
-    } else {
-      bookmarkAction(function () {}, '正在读取书签…');
-    }
-  }
-  function bindBookmarks() {
-    if (!bookmarkEnabled || !$('bookmark-save')) return;
-    var save = $('bookmark-save'), toggle = $('bookmark-toggle');
-    save.hidden = toggle.hidden = false;
-    save.onclick = function () {
-      var a = activeVerifiedArticle(), nav = navSerial;
-      if (!a) return;
-      var id = a.sourceId, alreadyShown = bookmarkSaved.indexOf(id) >= 0;
-      bookmarkAction(function () {
-        if (nav !== navSerial || activeVerifiedArticle() !== a) return;
-        // A new tab has intentionally not touched storage. An initially unpressed
-        // Save must be idempotent, never remove a saved article unseen by the user.
-        changeBookmark(id, !alreadyShown);
-        toast(bookmarkMessage + (bookmarkMemory ? ' 当前仅在此标签页有效。' : ''));
-      });
-    };
-    toggle.onclick = function () { toggleBookmarkPanel(!bookmarkOpen); };
-    $('bookmark-close').onclick = function () { toggleBookmarkPanel(false); };
-    $('bookmark-panel').onkeydown = function (event) {
-      if (event.key === 'Escape') { event.preventDefault(); toggleBookmarkPanel(false); }
-    };
-    $('bookmark-export').onclick = function () {
-      if (bookmarkBusy || !bookmarkApi) return;
-      try {
-        var ids = bookmarkSaved.filter(function (id) { return bookmarkRows.has(id); });
-        if (!ids.length) return;
-        var url = URL.createObjectURL(new Blob([bookmarkApi.exportBookmarks(ids)], {type:'application/json'}));
-        var link = document.createElement('a');
-        link.href = url; link.download = '十万个为什么-书签.json';
-        document.body.appendChild(link);
-        try { link.click(); }
-        finally { document.body.removeChild(link); setTimeout(function () { URL.revokeObjectURL(url); }, 1000); }
-        bookmarkMessage = '已请求下载书签文件。';
-      } catch (_) { bookmarkMessage = '无法下载书签文件。'; }
-      renderBookmarkList();
-    };
-    $('bookmark-import').onchange = function () {
-      var file = this.files && this.files[0];
-      this.value = '';
-      if (!file) return;
-      bookmarkAction(function () {
-        if (file.size > 32768 || typeof file.text !== 'function') {
-          bookmarkMessage = '请选择不超过 32 KB 的书签 JSON 文件。';
-          return;
-        }
-        return file.text().then(function (json) {
-          var incoming;
-          try { incoming = bookmarkApi.parse(json).ids; }
-          catch (_) { bookmarkMessage = '书签文件无效。没有更改现有书签。'; return; }
-          return resolveBookmarkIds(incoming).then(function () {
-            var result = bookmarkMutation(function () {
-              return bookmarkApi.importBookmarks(bookmarkStore, json, function (id) { return bookmarkRows.has(id); });
-            });
-            if (result.reason && result.reason !== 'limit') bookmarkMessage = '未能导入书签。';
-            else bookmarkMessage = '导入 ' + result.added + ' 条；跳过 ' + result.skipped + ' 条重复、超限或不可用的书签。';
-          });
-        });
-      });
-    };
-  }
-
   function go(n, allowPreviousBoundary) {
     var d = volCache[state.v]; if (!d) return;
     n = +n;
@@ -874,7 +552,7 @@
     if (n < 1 && i > 0) { switchVol(ids[i - 1], 1, 0); return; }   // 上一篇跨到上一册末篇
     if (n > d.articles.length && i < ids.length - 1) { switchVol(ids[i + 1], 1, 1); return; }
     navSerial++;
-    bookmarkPendingNav = false; bookmarkEligibleRoute = exactDense;
+    pendingArticleNavigation = false; routeIsExact = exactDense;
     routeMessage = scanNotice = null;
     state.n = Math.max(1, Math.min(d.articles.length, n));
     writeHash(true); render(); $('main').scrollTop = 0;
@@ -1010,16 +688,16 @@
     syllables[at] = '';
     return syllables.join(' ');
   }
-  function printArticle() {
-    if (routeMessage) { toast('请先选择一篇已收录的文章'); return; }
+  function preparePrint() {
+    if ($('app').hidden || routeMessage) return;
     var d = volCache[state.v], a = currentArticle(d);
-    if (!a) { toast('当前页没有可打印的篇目'); return; }
+    if (!a) return;
     var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
       ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
     a.paras.forEach(function (txt, i) {
-      var py = (state.py || state.kids) && a.py ? a.py[i] : null;
+      var py = state.py && a.py ? a.py[i] : null;
       html += bodyBlockHtml(a, txt, i, historicalPrintPinyin(a, i, txt, py));
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
@@ -1046,15 +724,6 @@
       }).join('；') + '</div>';
     }
     $('print-area').innerHTML = html;
-    // 等插图加载完再打印，保证「另存为 PDF」时不丢图
-    var pics = [].slice.call($('print-area').querySelectorAll('img'));
-    var left = pics.filter(function (i) { return !i.complete; }).length, done = false;
-    function doPrint() { if (!done) { done = true; window.print(); } }
-    if (!left) { setTimeout(doPrint, 30); return; }
-    pics.forEach(function (i) {
-      i.onload = i.onerror = function () { if (--left <= 0) setTimeout(doPrint, 60); };
-    });
-    setTimeout(doPrint, 3000);
   }
 
   /* ---------- 事件 ---------- */
@@ -1063,8 +732,7 @@
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
   }
   function bind() {
-    bindPilot();
-    bindBookmarks();
+    window.addEventListener('beforeprint', preparePrint);
     bindModernNotes();
     var exportIndex = $('export-index');
     if (archiveLinks && exportIndex) {
@@ -1079,22 +747,9 @@
     $('btn-toc').onclick = function () { setToc(!state.toc); };
     $('btn-pinyin').onclick = function () { state.py = state.py ? 0 : 1; writeHash(); render(); };
     $('btn-notes').onclick = function () { state.notes = state.notes ? 0 : 1; writeHash(); render(); };
-    $('btn-kids').onclick = function () {
-      state.kids = state.kids ? 0 : 1; if (state.kids) state.notes = 1;
-      writeHash(); render();
-      toast(state.kids ? '已切换到少儿版：自动标注拼音、放大字号、给出一句话说清' : '已退出少儿版');
-    };
     Array.prototype.forEach.call(document.querySelectorAll('.size-btn'), function (b) {
       b.onclick = function () { state.size = +b.dataset.size; writeHash(); render(); };
     });
-    $('btn-print').onclick = printArticle;
-    $('btn-share').onclick = function () {
-      var url = location.href;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () { toast('链接已复制，可分享本页'); },
-          function () { fallbackCopy(url); });
-      } else fallbackCopy(url);
-    };
     var timer, composing = false, input = $('search');
     function scheduleSearch(now) {
       clearTimeout(timer);
@@ -1128,8 +783,7 @@
       input.value = ''; renderSidebar(volCache[state.v]); input.blur();
     };
     document.addEventListener('keydown', function (e) {
-      if ($('app').hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName) ||
-          (bookmarkOpen && $('bookmark-panel').contains(document.activeElement))) return;
+      if ($('app').hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
       if (e.key === '/') { e.preventDefault(); $('search').focus(); $('search').select(); }
       else if (e.key === 'ArrowLeft') go(state.n - 1, true);
       else if (e.key === 'ArrowRight') go(state.n + 1);
@@ -1164,12 +818,6 @@
       if (narrow !== wasNarrow) { wasNarrow = narrow; setToc(!narrow); }
     });
   }
-  function fallbackCopy(text) {
-    var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t);
-    t.select(); try { document.execCommand('copy'); toast('链接已复制，可分享本页'); }
-    catch (e) { toast('链接：' + text); } document.body.removeChild(t);
-  }
-
   function renderShelf() {
     var list = $('shelf-books');
     if (list.firstChild) return;

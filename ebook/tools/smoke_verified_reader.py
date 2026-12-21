@@ -246,7 +246,7 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
     const pilotButton=document.getElementById('pilot-toggle');
     const pilotShell=document.getElementById('pilot-shell');
     const pilotData=()=>performance.getEntriesByType('resource').filter(x=>new URL(x.name).pathname.endsWith('/data/knowledge-pilot.js')).length;
-    if(knowledgePilotVersion===1){
+    if(knowledgePilotVersion===1&&pilotShell){
       const astronomy=E['天文_1:129'], weather=E['气象_1:045'];
       const topicHits=()=>Array.from(document.querySelectorAll('a.pilot-topic-link[href]'));
       const contains=(a,sid)=>a.getAttribute('href').includes(id(sid));
@@ -327,14 +327,10 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
         await run('modern notes display automatically apart from the original',()=>select(moon),
           ()=>original(moon)&&evidence('2020','www.nasa.gov'));
       }
-      let printCalls=0;
-      const nativePrint=window.print; window.print=()=>{printCalls++;};
-      try{
-        await run('print path still contains only the original article, not modern notes',()=>document.getElementById('btn-print').click(),
-          ()=>printCalls===1&&document.getElementById('print-area').textContent.includes(moon.title)&&
-          !document.getElementById('print-area').textContent.includes('月面向阳处的水分子')&&
-          !document.getElementById('print-area').querySelector('.modern-note-source'));
-      }finally{window.print=nativePrint;}
+      await run('print path still contains only the original article, not modern notes',()=>{ const button=document.getElementById('btn-print'); if(button) button.click(); else window.dispatchEvent(new Event('beforeprint')); },
+        ()=>document.getElementById('print-area').textContent.includes(moon.title)&&
+        !document.getElementById('print-area').textContent.includes('月面向阳处的水分子')&&
+        !document.getElementById('print-area').querySelector('.modern-note-source'));
       await run('classification note follows Pluto exact stable ID',()=>select(pluto),
         ()=>original(pluto)&&evidence('2006','www.iau.org')&&!modernSection.textContent.includes('克拉维乌斯'));
       await run('black-hole imaging note has the research collaboration citation',()=>select(black),
@@ -365,12 +361,8 @@ probe='window.PROBE='+js(proof)+';\n'+r'''
       },()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubyPair('玛','mǎ','瑙','nǎo'));
       await run('pinyin off hides the recognized gloss in the reader without deleting its characters',()=>toggle.click(),
         ()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubies().length===0);
-      let printCalls=0;
-      const nativePrint=window.print; window.print=()=>{printCalls++;};
-      try{
-        await run('pinyin display does not remove the original printed gloss from print',()=>document.getElementById('btn-print').click(),
-          ()=>printCalls===1&&document.getElementById('print-area').textContent.includes('玛瑙〔mǎnǎo〕'));
-      }finally{window.print=nativePrint;}
+      await run('pinyin display does not remove the original printed gloss from print',()=>{ const button=document.getElementById('btn-print'); if(button) button.click(); else window.dispatchEvent(new Event('beforeprint')); },
+        ()=>document.getElementById('print-area').textContent.includes('玛瑙〔mǎnǎo〕'));
       await run('toggle on restores the literal joined readings without a duplicate',()=>toggle.click(),
         ()=>sourceExact(agate,'玛瑙〔mǎnǎo〕','玛瑙')&&rubyPair('玛','mǎ','瑙','nǎo'));
       await run('a second joined gloss preserves the two adjacent Han positions',()=>select(slug,'&py=1'),

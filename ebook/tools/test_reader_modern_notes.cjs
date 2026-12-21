@@ -80,7 +80,7 @@ function appFixture({verified=true, legacyTopic=false}={}) {
   window.renderNoteFixture = function(article, raw, options) {
     volCache[state.v]={articles:[article],historicalRoutes:{byId:{[article.sourceId]:{n:1}}}};
     state.n=1; state.py=options.py; state.notes=options.notes;
-    bookmarkEligibleRoute=!options.blocked;
+    routeIsExact=!options.blocked;
     routeMessage=options.blocked ? {} : null;
     modernNotesData=raw ? window.SWHY_READER_MODERN_NOTES.read(raw,M.builtIds) : null;
     renderModernNotes();

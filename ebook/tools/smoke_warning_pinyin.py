@@ -15,8 +15,6 @@ PROBE = r'''
 (async function () {
  const $=id=>document.getElementById(id);
  const log=document.createElement('pre'); log.id='warning-probe'; document.body.append(log);
- let prints=0;
- window.print=()=>{ prints++; };
  const tests=[];
  const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  function check(name,result) {
@@ -118,7 +116,8 @@ PROBE = r'''
       const next=s.inline[i].nextElementSibling;
       return b.asset?next.tagName==='IMG' && next.getAttribute('alt')===b.text:next.tagName==='BLOCKQUOTE' && base(next)===b.text;
     }));
-    $('btn-print').click();
+    if ($('btn-print')) $('btn-print').click();
+    else window.dispatchEvent(new Event('beforeprint'));
     const printed=[...$('print-area').querySelectorAll('.modern-note-safety')];
     check(aid+' printed warnings plain and unchanged with toggle on',printed.length===s.blocks.length &&
       printed.every((w,i)=>!w.querySelector('ruby,rt') && w.querySelector('p').textContent===visibleInline[i]));

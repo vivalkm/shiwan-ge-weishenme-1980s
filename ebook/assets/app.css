@@ -87,13 +87,9 @@ button{font-family:inherit;cursor:pointer}
 .progress-item.own{background:#fffdf4;border:1px solid #f1e6c4;border-radius:3px;padding:8px 10px;margin-bottom:8px}
 .progress-item.compact{font-size:12px;color:#6b644f;line-height:1.7}
 .progress-item.compact .ptext{display:inline;font-size:12px;color:#6b644f;margin:0}
-.kids-card{background:#fff8f2;border:1px solid #f6e2cf;border-left:4px solid #e08b45;border-radius:4px;padding:14px 18px;margin-bottom:18px;font-size:13px;line-height:1.8;color:#6b4c31}
-.kids-card b{color:#9a5720}
-.rare{display:inline-block;background:#fdebdc;border-radius:3px;padding:0 6px;margin:0 3px;font-family:var(--kai);font-size:15px;color:#a25d20}
 .article-title{font-family:var(--ui);font-size:22px;font-weight:600;color:#263a33;text-align:center;line-height:1.6;margin:26px 0 24px;letter-spacing:.02em}
 .content{font-family:var(--kai);font-size:var(--body-size);line-height:2.05;color:#23282a;letter-spacing:.01em;text-align:justify}
 .content.size2{--body-size:31px}
-.content.kids{--body-size:30px;line-height:2.25}
 .content p{margin:0 0 .75em;text-indent:2em;white-space:pre-wrap}
 .body-structured{white-space:pre-wrap;overflow-x:auto;font-family:monospace;text-align:left}
 .body-structured-aligned{white-space:pre;max-width:100%;font-family:Consolas,"Courier New",monospace}
@@ -162,7 +158,8 @@ rt{font-family:"PingFang SC",var(--ui);font-size:.46em;color:#2b6f9c;letter-spac
 }
 @media print{
   body{overflow:visible;background:#fff}
-  #app,.topbar,.layout,#toast,#read-progress{display:none !important}
+  #app{display:block;height:auto}
+  .topbar,.layout,#toast,#read-progress{display:none !important}
   #print-area{display:block;font-family:var(--kai);color:#000}
   #print-area h1{font-family:var(--ui);font-size:18pt;text-align:center}
   #print-area h2{font-family:var(--ui);font-size:11pt;color:#444;margin:14pt 0 6pt}
@@ -185,48 +182,6 @@ a.link-row:focus-visible, a.global-item:focus-visible { outline:2px solid var(--
 #export-index[hidden] { display:none }
 
 .global-item .match-kind { color:var(--green-d) }
-
-/* Optional editorial navigation; no box or tab stop while the pilot is unavailable. */
-#pilot-shell[hidden], #pilot-panel[hidden], #pilot-related[hidden] { display:none }
-.pilot-shell { padding:0 16px 8px; font:13px/1.5 var(--ui); color:var(--ink) }
-#pilot-toggle { background:var(--green-l); color:var(--green-d); border:1px solid var(--line);
-  border-radius:5px; font:inherit; padding:5px 9px }
-#pilot-panel { max-height:min(34vh,235px); overflow:auto; margin-top:7px; padding:7px 6px;
-  border:1px solid var(--line); border-radius:5px; background:var(--paper) }
-#pilot-panel label { display:block; font-size:12px }
-#pilot-query { display:block; width:100%; padding:5px 6px; font:inherit; color:var(--ink);
-  background:var(--paper); border:1px solid var(--muted); border-radius:4px }
-.pilot-topic { margin:8px 0 0; border-top:1px solid var(--line); padding-top:5px }
-.pilot-topic h3, .pilot-related h2 { margin:0; font-size:14px; color:var(--green-d) }
-.pilot-provenance, .pilot-aliases, .pilot-status { margin:3px 0 6px; font-size:12px }
-.pilot-topic ul, .pilot-related ul { margin:4px 0 0; padding-inline-start:20px }
-.pilot-topic li, .pilot-related li { margin-block:3px }
-.pilot-topic-link, .pilot-related-link { color:var(--green-d); text-underline-offset:2px }
-.pilot-topic-link:focus-visible, .pilot-related-link:focus-visible, #pilot-toggle:focus-visible,
-#pilot-query:focus-visible { outline:2px solid var(--green); outline-offset:2px }
-.pilot-related { margin:22px 0 12px; padding:12px 13px; border:1px dashed var(--muted);
-  border-radius:6px; font:14px/1.55 var(--ui); color:var(--ink); background:var(--bg) }
-.pilot-related p { margin:4px 0 6px }
-.pilot-relation-kind { margin-inline-start:7px; font-size:12px }
-
-/* Personal bookmarks remain separate from the historical article. */
-#bookmark-save[hidden], #bookmark-toggle[hidden], #bookmark-panel[hidden] { display:none }
-#bookmark-save[aria-pressed="true"] { font-weight:700 }
-#bookmark-save:disabled { cursor:not-allowed }
-.bookmark-panel { max-height:52vh; overflow:auto; margin:12px auto; padding:14px 18px;
-  width:min(94%, 820px); background:#fff; border:1px solid var(--line);
-  border-radius:8px; overflow-wrap:anywhere }
-.bookmark-heading,.bookmark-actions,#bookmark-list li { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
-.bookmark-heading { justify-content:space-between }
-.bookmark-heading h2 { font-size:1.12em; margin:0 }
-.bookmark-panel p { margin:8px 0 }
-.bookmark-help { font-size:.9em }
-#bookmark-import { max-width:100% }
-#bookmark-list { margin:8px 0 0; padding:0; list-style:none }
-#bookmark-list li { margin-bottom:6px }
-.bookmark-link { flex:1 1 12rem }
-.bookmark-announcement { position:absolute; width:1px; height:1px; padding:0; margin:-1px;
-  overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0 }
 
 /* Sourced modern notes: deliberately separate from original prose and notes. */
 #modern-notes-toggle[hidden], #modern-notes[hidden], #modern-notes-status:empty { display:none }
