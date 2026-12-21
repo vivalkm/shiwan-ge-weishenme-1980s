@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,865 |
 | Searchable reader entries | 1,865 |
 | Figures in the reader | 2,950 |
-| Dated modern notes bound to verified originals | 223 |
+| Dated modern notes bound to verified originals | 228 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 62 |
@@ -75,11 +75,12 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-009 | `动物_1:049`–`动物_1:058` | Nine new notes for 050–058. The reader does not admit 049 while [F183](../ebook/review/findings/F183.json) remains open. After checking PDF 118 (printed 104), added a warning at `动物_1:058` `p005` and excluded the historical pesticide advice from search previews. |
 | MN-010 | `动物_1:059`–`动物_1:066` | Seven new notes. `动物_1:061` reviewed with no note needed for its account of sumac, moss and gall formation. For `动物_1:066`, added a warning at `p001` and protected `p001`–`p003` from search previews because the historical text invites observation with a dead bird and describes handling animal carcasses. |
 | MN-011 | `动物_1:067`–`动物_1:074` | Five new notes. `动物_1:070` and `动物_1:072` reviewed with no note needed for basking and adult butterfly diets. Rechecked `动物_1:071` against Giraldo et al.'s 16-species comparison and retained the note. |
-| MN-012 | Starts at `动物_1:075` | Review the distinction between a local neural response and coordinated behavior. |
+| MN-012 | `动物_1:075`–`动物_1:082` | Five new notes. `动物_1:078`, `动物_1:080`, and `动物_1:081` reviewed with no note needed for larval reserves, adult feeding, and bag construction. Added adjacent safety context and protected the dated advice in `动物_1:077` `p008` and `动物_1:082` `p002`–`p003` from search previews. |
+| MN-013 | Starts at `动物_1:083` | Read the verified article, check its main claim against current sources, and record whether a note is needed. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 223 dated notes. The first eleven
-batches have 54 retained additions after the re-review, with three further
+The reader now has 1,865 articles and 228 dated notes. The first twelve
+batches have 59 retained additions after the re-review, with six further
 articles reviewed with no note needed. Three of the 169 earlier notes have
 been reviewed in this pass, leaving 166 to revisit.
 
