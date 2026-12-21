@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B490-化学_1-065-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:065",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "b347e677b221679f12b2b37cdff97257202d99a0659399660445f539be51c43a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:16:53.988Z",
+  "method": "逐段对照 PDF 145–148（原书 131–134），核实篇名、叶永烈署名、17 段正文、数字记号、两幅无独立图注的原图和起止范围。旧镀汞工艺为历史叙述，银镜反应是标准化学演示；旧书提示的危险残渣是应避免的副反应，不是演示目的。现代提示与原书正文分开。",
+  "pdf_pages": [
+    145,
+    146,
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "表面变得灰蒙蒙。",
+      "after": "表面变得灰蒙蒙的。",
+      "why": "PDF 145 / 印刷 131，恢复原书形容语末的「的」。"
+    },
+    {
+      "target": "p009",
+      "before": "亮闪闪银层—银镜制成啦。",
+      "after": "亮闪闪的银层——银镜制成啦。",
+      "why": "PDF 147 / 印刷 133，恢复「的」及原书破折号。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 145,
+      "view": "full_page",
+      "note": "印刷 131：前篇刘有常署名后另起本题；本篇 p001–p002 和 p003 开头。"
+    },
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "印刷 132：p003 续、p004–p007 和 p008 开头。p003 旁为两种镜子的完整原图，无图注；复用已核对的 c6 图件。"
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "印刷 133：p008 续、p009–p012、p013 起。p009–p010 相邻位置为无图注圆桌工厂原图；复用已核对的 c6 图件。"
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "印刷 134：p013 续、p014–p017，叶永烈署名，上下篇界清楚。下一独立标题为《照相胶卷为什么一定要用黑纸包起来？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b490-chemistry_1-065-p0145-heading.png",
+      "sha256": "97ee8f964c064ec47e6f27a712fddbbf9aac78aa00bcce7752d3e1cba38d42db",
+      "pdf_pages": [
+        145
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b490-chemistry_1-065-p0148-byline.png",
+      "sha256": "eb86739d7a8d5f5166851417762c9555a09531fcb32dcb4639a51ee34782492c",
+      "pdf_pages": [
+        148
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B491-物理_2-083-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:083",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "c75914c37b8ebbd7783a1d9ff4a90fdc81020bd15ea25bf635a9e7952d26df79",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:17:19.173Z",
+  "method": "逐行对照原生扫描 PDF 151–152（印刷137–138）及同页前后篇界，核对两段正文、署名和唯一插图。扫描中没有原书注音、公式、表格或独立图注。带电接触的旧说法照原书抄录，不作为安全指导；现代说明另置。",
+  "pdf_pages": [
+    151,
+    152
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "另一条不接地叫作火线或相线",
+      "after": "另一条不接地的叫作火线或相线",
+      "why": "印刷137末行实见「的」字。"
+    },
+    {
+      "target": "p001/p002.pdf_pages",
+      "before": "未注明逐段页序",
+      "after": "p001:151；p002:151–152",
+      "why": "第二段自印刷137末两行跨至印刷138文末。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "印刷137：篇名在相邻篇落款之后；p001 后紧跟无图注的鸟线插图（原裁图 SHA-256 b5118e4a85c14a73b5582f546ba6634bcf00d875c246cad6195ba630e1cd4262），p002 在图后跨页。"
+    },
+    {
+      "pdf_page": 152,
+      "view": "full_page",
+      "note": "印刷138：p002 续完后署名山边石，随后另起《保险丝为什么能保险？》，不属本篇。署名裁剪原生点位 [493,670,590,707]。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b001-birds-title.png",
+      "sha256": "a84a61d6f3addbf720dd5336c322e6164386100b2ef03a13a7dc412ee383a902",
+      "pdf_pages": [
+        151
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/physics-ii-folio-151-tight-remediation.png",
+      "sha256": "d8928fa09e619de327dc211caf4ad091ae19ef089d9fd2583afb6349cd4ee200",
+      "pdf_pages": [
+        151
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b197-physics-2-p0152-folio.png",
+      "sha256": "5940a778245e60badbbfb8deddf7ab5714e2b389da8d58b5091e7db41aed8cb4",
+      "pdf_pages": [
+        152
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b491-physics-2-083-byline.png",
+      "sha256": "c5e8c2cab8c47d9e11316fa4746ea3c189c7f5eb94b30a2d72525ad4a524f291",
+      "pdf_pages": [
+        152
+      ]
+    }
+  ]
+}

@@ -8223,6 +8223,95 @@
           }
         ]
       }
+    },
+    {
+      "articleId": "化学_1:065",
+      "articleTitle": "镜子背面镀的是银还是水银？",
+      "contentSha256": "b347e677b221679f12b2b37cdff97257202d99a0659399660445f539be51c43a",
+      "note": {
+        "text": "原书区分了早期水银镜和后来把金属银沉积在玻璃上的银镜。银镜反应可以说明银离子如何变成金属银，但不适合在家制作。",
+        "sources": [
+          {
+            "title": "美国环境保护署：汞的基本知识",
+            "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+          },
+          {
+            "title": "华盛顿大学化学系：银镜演示的安全与废物处理",
+            "url": "https://chem.washington.edu/lecture-demos/tollens-test-aldehydes"
+          }
+        ],
+        "safety": {
+          "warning": "不要照原书在家制镜。水银在室温也会放出无色无味的有毒蒸气；银镜试剂的残留物也可能变得不稳定，必须由受训人员在实验室处理。",
+          "affectedBlocks": [
+            "p005",
+            "p008",
+            "p014",
+            "p016",
+            "p017"
+          ]
+        },
+        "protectedBlocks": [
+          "p005",
+          "p008",
+          "p009",
+          "p014",
+          "p017"
+        ]
+      }
+    },
+    {
+      "articleId": "物理_2:083",
+      "articleTitle": "鸟儿停在电线上为什么不会触电？",
+      "contentSha256": "c75914c37b8ebbd7783a1d9ff4a90fdc81020bd15ea25bf635a9e7952d26df79",
+      "note": {
+        "text": "小鸟站在同一根电线上时，两脚之间的电压差通常很小。如果同时碰到另一根电线或接地物，就不再是这种情况。这一原理不能用来判断人接触电线是否安全。",
+        "sources": [
+          {
+            "title": "西雅图电力局：停电与断落电线安全",
+            "url": "https://www.seattle.gov/city-light/outages/outage-safety"
+          },
+          {
+            "title": "美国职业安全与健康管理局：带电工作安全规范",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+          }
+        ],
+        "safety": {
+          "warning": "不要模仿下面的旧说法。不能把普通鞋、梯凳或家用物品当作防触电工具。不要接触或靠近裸露、断落的电线；电气检修应交给具备资质的专业人员。",
+          "affectedBlocks": [
+            "p002"
+          ]
+        },
+        "protectedBlocks": [
+          "p002"
+        ]
+      }
+    },
+    {
+      "articleId": "化学_2:052",
+      "articleTitle": "为什么红印泥不褪色？",
+      "contentSha256": "05c6de2d5cded3e3186987d5381b1588f137d60012a456128d6a2e032a8790f0",
+      "note": {
+        "text": "传统印泥的颜色来自固体颜料，油帮助颜料附着在纸上。原书列举的是历史材料，不代表今天的印泥仍用这些成分。",
+        "sources": [
+          {
+            "title": "美国环境保护署：汞的基本知识",
+            "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+          },
+          {
+            "title": "美国有毒物质与疾病登记署：无机砷的健康风险",
+            "url": "https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/arsenic.html"
+          }
+        ],
+        "safety": {
+          "warning": "原书接下来介绍含汞、含砷的历史颜料。不要自行研磨、加热或配制；这些物质可能因粉尘、误食或加热后释放的有害物质造成暴露。",
+          "affectedBlocks": [
+            "p003"
+          ]
+        },
+        "protectedBlocks": [
+          "p003"
+        ]
+      }
     }
   ]
 }

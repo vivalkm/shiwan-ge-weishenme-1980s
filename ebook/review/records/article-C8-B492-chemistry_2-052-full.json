@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:16:48.889Z",
+  "id": "article-C8-B492-化学_2-052-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:052",
+  "content_sha256": "05c6de2d5cded3e3186987d5381b1588f137d60012a456128d6a2e032a8790f0",
+  "result": "verified",
+  "method": "逐行核对 PDF 121–122（印刷 108–109）的原题、九段正文、两幅原图及作者；相邻署名和后续篇名分别确认，本文无公式、表格或原书标音；页码沿用实见记录 mapping-C6-B096。",
+  "pdf_pages": [
+    121,
+    122
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "红色朱砂",
+      "after": "红色的朱砂",
+      "why": "印刷第 108 页原书清楚可见助词。"
+    },
+    {
+      "target": "fig-seal-ink-workshop",
+      "before": "篇末遗留旧画廊插图",
+      "after": "以完整、无独立图注的原图置于 p003 与 p004 之间",
+      "why": "第二幅图原在 PDF 122 页首、p004 之前；只有未标注的作坊场景，无工艺标注或数据。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "承接前篇两人署名后另起全文篇名；核对 p001–003 和印盒、印章原图，首幅图在 p001 旁且在 p002 前结束。旧材料叙述与现代安全提醒分开。"
+    },
+    {
+      "pdf_page": 122,
+      "view": "full_page",
+      "note": "原页先为无独立图注的作坊插图，再为 p004–009，结束于叶树滋署名。图裁 [172,101,610,287]；SHA-256 7b6f0359d704bb1f8d8bd3e32e6b5c236c1974ac7966ca2cdbebcc094195c3a1。仅提及水银与朱砂的来源关系，不说明提炼方法；PDF 123 是独立《糯米纸是用糯米做的吗？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b492-red-seal-ink-title.png",
+      "sha256": "33c697d7d5a30725553fbb19899685ee6845c90c36124decec1f9094472aaf98",
+      "pdf_pages": [
+        121
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b492-ye-shuzi-byline.png",
+      "sha256": "bf268f0069d97a122371434865f4939cb1c59e3026b4d783a6bc89f6ffb6aafe",
+      "pdf_pages": [
+        122
+      ]
+    }
+  ]
+}
