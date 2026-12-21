@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B523",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:123"
+  ],
+  "pdf_pages": [
+    244
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:123": "8decc2b491a1c219e822425ed104fb8400219a86a6afa6545c1e284237f2871f"
+  },
+  "created_at": "2026-12-21T21:43:30.740239+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_2:123"
+  ],
+  "findings": [
+    "F052"
+  ],
+  "unresolved": [
+    "F052 remains open; no body, admission or earlier split was changed."
+  ],
+  "changed_files": [
+    "review/records/article-C8-B523-plants_2-123-partial.json",
+    "review/batches/C8-B523.json",
+    "review/evidence/pilot/c8-b523-plants-2-123-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    244
+  ],
+  "record_ids": [
+    "article-C8-B523-植物_2-123-partial"
+  ],
+  "observations": [
+    "Independently headed outstanding original: 为什么大蒜有抑菌作用？ PDF 244 / print 229, exact heading verified. Previously admitted companion remains linked."
+  ],
+  "next_action": "Use the verified heading to identify the still-unavailable independent original, without reassigning its already readable companion."
+}
