@@ -126,13 +126,13 @@ of the OCR tracker.
 
 ## Delivery sequence
 
-**Current delivery.** The private, article-only offline reader uses stable
-article IDs, an in-memory SQLite build projection, and static search. It has
-local bookmarks, a limited concept and related-reading pilot, and sourced
-modern notes that stay visible and separate from the original text. See the
-[verification tracker](ocr-verification-status.md) for live counts and issues.
-Seven ambiguous legacy pointers remain inactive. The broader search comparison,
-discovery features, navigation redesign, and publication are not complete.
+**Current delivery.** The online and offline readers use stable article IDs,
+an in-memory SQLite build projection and static cross-volume search. Readers
+choose volumes on the bookshelf, then use the contents, pinyin and related
+reading controls. Sourced modern notes stay visible and separate from the
+original text. The topic experiment records are kept for editorial work.
+See the [verification tracker](ocr-verification-status.md) for live counts
+and issues. Seven ambiguous legacy pointers remain inactive.
 
 The original sequence below records planned scope, including proposals superseded
 by the current delivery decisions above. Regression cases include the split
