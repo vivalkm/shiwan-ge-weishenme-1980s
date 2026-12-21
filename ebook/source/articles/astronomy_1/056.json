@@ -7,9 +7,9 @@
   "author": "石工",
   "blocks": [
     {
-      "id": "p129-1",
+      "id": "p129-opening",
       "kind": "paragraph",
-      "text": "人类看到太阳黑子的最早记载，是我国史册《汉书·五行志》中所记：“三月乙未（据考证，“乙未”应为“己未”），日出黄，有黑气大如钱，居日中央。”这是汉成帝河平元年（公元前28年5月10日）观测到的一次太阳黑子的记录。这要比欧洲人发现黑子早八百多年。",
+      "text": "光辉的太阳有时也会出现黑色的斑点，在漫天烟雾和风沙蔽日、阳光减弱的日子里，甚至用肉眼就能看见。",
       "pdf_pages": [
         129
       ]
@@ -17,12 +17,20 @@
     {
       "id": "fig-sunspot-pair",
       "kind": "illustration",
-      "text": "",
+      "text": "太阳黑子，原书插图（第115页）",
       "pdf_pages": [
         129
       ],
       "asset": "assets/restored/天文_1/056-sunspot-pair.png",
       "asset_sha256": "112fe4803457895a5ee862c3b393ec396ae2a37703dfaed1e382f3b5c8c39688"
+    },
+    {
+      "id": "p129-1",
+      "kind": "paragraph",
+      "text": "人类看到太阳黑子的最早记载，是我国史册《汉书·五行志》中所记：“三月乙未（据考证，“乙未”应为“己未”），日出黄，有黑气大如钱，居日中央。”这是汉成帝河平元年（公元前28年5月10日）观测到的一次太阳黑子的记录。这要比欧洲人发现黑子早八百多年。",
+      "pdf_pages": [
+        129
+      ]
     },
     {
       "id": "p129-2",
@@ -57,6 +65,16 @@
       ]
     },
     {
+      "id": "fig-sunspot-detail",
+      "kind": "illustration",
+      "text": "太阳黑子近景，原书插图（第116页）",
+      "pdf_pages": [
+        130
+      ],
+      "asset": "assets/restored/天文_1/056-printed-sunspot-detail.png",
+      "asset_sha256": "87f288cd4955be0a450196e0c27fb39f5d5bde248ee1a55779e0db86101cdb4f"
+    },
+    {
       "id": "p002",
       "kind": "paragraph",
       "text": "目前，大家认为黑子是太阳表面上的风暴，其实，它是一个巨大的旋涡状气流。一个发展完全的黑子，有个较暗的，近于圆形的中央核，叫做“本影”，在它的外面绕着一圈较亮的，纤维状的影子，叫做“半影”。",
@@ -79,6 +97,16 @@
       "pdf_pages": [
         130
       ]
+    },
+    {
+      "id": "fig-historical-observation",
+      "kind": "illustration",
+      "text": "原书历史观测插图（第116页）",
+      "pdf_pages": [
+        130
+      ],
+      "asset": "assets/restored/天文_1/056-historical-observation-drawing.png",
+      "asset_sha256": "881fda4cd8de703bb197c51b691f49ddc22afaf8aebd86b0f0b7dba35ba822e9"
     },
     {
       "id": "p005",
@@ -148,8 +176,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B420-天文_1-056-full"
+    ]
   },
   "publication": {
     "cids": [

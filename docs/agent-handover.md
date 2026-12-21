@@ -31,7 +31,7 @@ git log -3 --oneline
 
 新增文件和目录用 ASCII 名称。篇目 ID 如 `物理_2:084` 是稳定标识，继续使用原值。旧审校记录中的逻辑路径由 `ebook/tools/repo_paths.py` 转到实际文件。批量改写这些记录中的路径会改变证据所依赖的哈希。
 
-已校对篇目的篇末补注统一写入 `ebook/knowledge/modern-notes.json`。每条的 `note` 保存正文和来源，可附 `safety`，注明警示文字和对应块 ID。`protectedBlocks` 用于继续限制历史风险段落进入搜索片段，即使该段不重复展示完整警示。编辑版正文仍在 `editorial-excerpts.json`，其 `note` 使用同样的正文和来源字段，原有就地警示留在编辑版正文块中。修改这些源文件后，从已提交的版本运行带 `--sync-site-data` 的阅读器更新命令，并一并提交有变化的网站生成数据。
+已校对篇目的篇末补注统一写入 `ebook/knowledge/modern-notes.json`。每条的 `note` 保存正文和来源，可附 `safety`，注明警示文字和对应块 ID。`protectedBlocks` 用于继续限制历史风险段落进入搜索片段，即使该段不重复展示完整警示。此前的两篇编辑版现已归入核实全文；保留其历史记录于 Git，不再维护独立的正文副本。修改这些源文件后，从已提交的版本运行带 `--sync-site-data` 的阅读器更新命令，并一并提交有变化的网站生成数据。
 
 ## 一批校对怎么做
 

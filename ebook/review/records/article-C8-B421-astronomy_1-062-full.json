@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B421-天文_1-062-full",
+  "kind": "article_transcription",
+  "article_id": "天文_1:062",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "9d0c4f1ec60a979623a5e4faa6e107dbb7d2ba36d3082cfd0ea9faaa38b537dc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T03:17:45.132Z",
+  "method": "Full native article compare against PDF146–148; exact seven paragraphs, two printed glosses, title, author, neighboring boundaries, and all three intact native illustrations. No separate figure captions, equations or tables. Safety text remains modern independent context, not source. Existing native rasters are reused once each.",
+  "pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "例如太阳大气",
+      "after": "例如，太阳大气",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "p005",
+      "before": "叫做日珥，",
+      "after": "叫做日珥〔ěr〕，",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "p005",
+      "before": "日冕是太阳大气最外层",
+      "after": "日冕是太阳大气的最外层",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "p006",
+      "before": "地球上天气变化",
+      "after": "地球上的天气变化",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "p006",
+      "before": "千里迢迢",
+      "after": "千里迢〔tiáo〕迢",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "p007",
+      "before": "地球和月球运动规律",
+      "after": "地球和月球的运动规律",
+      "why": "Exact printed punctuation, grammatical particle, or pronunciation gloss restored from the native PDF."
+    },
+    {
+      "target": "fig-prominence-panels",
+      "before": "After p004",
+      "after": "After p003, before p004",
+      "why": "Three extant native uncaptained panels end above the separate p004 prompt on PDF147; same complete original raster."
+    },
+    {
+      "target": "fig-historical-observation-drawing",
+      "before": "Separately scoped historical figure plus clipped legacy gallery derivative",
+      "after": "One complete uncaptained inline figure after p004, adjacent to complete p005",
+      "why": "Visually matched the already preserved full native PDF147 raster; reuse existing file without editing art or original prose. Keep scoped original solar-viewing warning as reader metadata."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 146,
+      "view": "full_page",
+      "note": "Printed 132: preceding :061 closes above separate native :062 heading. Visually compared p001 and p002 opening and the intact uncaptained Sun sketch; figure belongs to p001."
+    },
+    {
+      "pdf_page": 147,
+      "view": "full_page",
+      "note": "Printed 133: visually compared p002 continuation, p003, p004, and p005 opening with native 日珥〔ěr〕 gloss. All three prominence panels are intact and have no separate caption, and end before p004. The complete historical observation cartoon is placed directly adjacent to the intact p005 paragraph; article-wide solar safety and an in-flow reminder are modern metadata, not native prose."
+    },
+    {
+      "pdf_page": 148,
+      "view": "full_page",
+      "note": "Printed 134: visually compared p005 continuation, p006 with exact native 千里迢〔tiáo〕迢 gloss, p007 and original 南天 credit before unrelated next title. No prose, graphics or native gloss omitted."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b421-eclipse-observation-heading.png",
+      "sha256": "1a4836fe55a955996088118c60719d8bb02de0789f7e93eb39dfc6bae6c0c99e",
+      "pdf_pages": [
+        146
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b421-eclipse-observation-byline.png",
+      "sha256": "845c8a7d6b041e0c195e26f5dd6148daa3e2e61907afaa49ff8c66c19d8e6395",
+      "pdf_pages": [
+        148
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b421-eclipse-observation-er-gloss.png",
+      "sha256": "2e80af3f9a8c9923982ac7e437e8c9cac14c7bd8763b6cfcaf0d2cc9559afa7b",
+      "pdf_pages": [
+        147
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b421-eclipse-observation-tiao-gloss.png",
+      "sha256": "8d0960b37e3b8d84da1378f03a911e93861c5549ff5140f296e970418a56c843",
+      "pdf_pages": [
+        148
+      ]
+    }
+  ]
+}

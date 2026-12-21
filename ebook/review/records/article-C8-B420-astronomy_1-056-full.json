@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B420-天文_1-056-full",
+  "kind": "article_transcription",
+  "article_id": "天文_1:056",
+  "volume_id": "天文_1",
+  "pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "content_sha256": "a304d4da5c52a9a3c5ae64fe68b463c4e0d41ee58a904891c94eda12346e3ed0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T03:17:33.463440+00:00",
+  "method": "Full comparison of exact native heading, signed byline, all thirteen original paragraphs, all three original uncaptained artwork groups and terminal boundary. Preserve period text and separate all present-day eye-safety guidance.",
+  "pdf_pages": [
+    129,
+    130,
+    131
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p129-opening",
+      "before": "Native opening existed only in the editorial version.",
+      "after": "Exact heading-following original paragraph restored to canonical text without changing native wording.",
+      "why": "Reader output was already complete; complete the canonical representation without adding a duplicate or losing inline safety."
+    },
+    {
+      "target": "fig-sunspot-pair",
+      "before": "Inline after the second original paragraph.",
+      "after": "Inline beside the restored opening.",
+      "why": "The uncaptained paired image is next to the opening on PDF129; editorial accessibility text is not a printed caption."
+    },
+    {
+      "target": "fig-sunspot-detail",
+      "before": "Main canonical block sequence lacked this verified image.",
+      "after": "Place existing exact uncaptained PDF130 upper illustration after p001.",
+      "why": "Keep art within its native passage and drop legacy trailing duplication."
+    },
+    {
+      "target": "fig-historical-observation",
+      "before": "Main canonical block sequence lacked this verified native illustration.",
+      "after": "Place the existing exact uncaptained lower PDF130 drawing immediately after intact p004.",
+      "why": "The drawing sits alongside the ending lines of p004; preserve the original paragraph intact and retain prominent historical safety warning before image."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "Printed115: native heading, opening, paired upper illustration without separate caption and four later paragraphs."
+    },
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "Printed116: next four original paragraphs, detail image and separate lower historical drawing; neither image has a native printed caption."
+    },
+    {
+      "pdf_page": 131,
+      "view": "full_page",
+      "note": "Printed117: final four original paragraphs, closes with native signature 石工. Printed118/PDF132 starts different article; next heading was independently visually checked but lies outside article evidence scope."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b420-sunspots-heading.png",
+      "sha256": "b235919efc09e22732a4a7b4d06239723946602ca7ec590bad14bbb51bc50827",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b420-sunspots-byline.png",
+      "sha256": "67cd275382a695a69dbb9c41cfd66f9b07feb3b06345886d16932610069f0d6b",
+      "pdf_pages": [
+        131
+      ]
+    }
+  ]
+}

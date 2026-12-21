@@ -163,8 +163,8 @@ PROBE = r'''
   }
   try {
     await test('地学_1:061','verified');
-    await test('天文_1:062','editorial_excerpt');
-    await test('天文_1:056','editorial_excerpt',true);
+    await test('天文_1:062','verified');
+    await test('天文_1:056','verified');
     if(window.SWHY_MANIFEST?.contextNoteArticleIds?.includes('地学_1:035')) {
       await test('地学_1:035','verified');
     }

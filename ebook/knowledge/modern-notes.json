@@ -7073,6 +7073,65 @@
           "p001"
         ]
       }
+    },
+    {
+      "articleId": "天文_1:056",
+      "articleTitle": "太阳上的黑子是什么？",
+      "contentSha256": "a304d4da5c52a9a3c5ae64fe68b463c4e0d41ee58a904891c94eda12346e3ed0",
+      "note": {
+        "text": "原书用“旋涡状气流”描述黑子。现代太阳物理学把黑子解释为光球上磁场集中的较冷区域，所以它们在周围更亮的光球衬托下显得较暗。黑子数量确实有约11年的周期，但每个周期的长短并不完全一样。",
+        "sources": [
+          {
+            "title": "美国天文学会：太阳观测的眼睛安全",
+            "url": "https://eclipse.aas.org/eye-safety"
+          },
+          {
+            "title": "NASA：太阳黑子",
+            "url": "https://science.nasa.gov/sun/sunspots/"
+          },
+          {
+            "title": "美国天文学会：光学投影及设备与眼睛的风险",
+            "url": "https://eclipse.aas.org/eye-safety/projection"
+          }
+        ],
+        "safety": {
+          "warning": "不要按原书的旧方法看太阳。烟雾、风沙、云层、涂黑或有色玻璃、普通太阳镜都不是安全滤镜；太阳看起来不刺眼，也可能造成不一定会疼的永久视力损伤。太阳亮面只要还露出一部分，就不要裸眼直视。原书的光学投影图只作历史说明，不要照图自行搭设，也不要从未加专用防护的光学设备里看太阳：聚焦的阳光会伤眼，也可能损坏仪器。",
+          "affectedBlocks": [
+            "p129-opening",
+            "p001",
+            "fig-historical-observation"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "天文_1:062",
+      "articleTitle": "天文学家为什么要观测日食和月食？",
+      "contentSha256": "9d0c4f1ec60a979623a5e4faa6e107dbb7d2ba36d3082cfd0ea9faaa38b537dc",
+      "note": {
+        "text": "日全食时，月球遮住明亮的光球，研究人员就能看到靠近太阳表面的微弱日冕。现在天文学家也用日冕仪遮挡明亮的日面，在日食以外持续研究日冕；日全食仍能提供独特的近太阳观测机会。",
+        "sources": [
+          {
+            "title": "美国天文学会：太阳观测的眼睛安全",
+            "url": "https://eclipse.aas.org/eye-safety"
+          },
+          {
+            "title": "NASA：科学家为何研究日食",
+            "url": "https://science.nasa.gov/helio-and-you-studying-eclipses-near-and-far/"
+          }
+        ],
+        "safety": {
+          "warning": "日食不等于可以直视太阳。只有月球完全挡住太阳明亮表面的短暂全食阶段，才有裸眼观看的例外；日偏食和日环食没有这个例外。不能确定亮面已完全遮住，就不要取下专用观测镜。望远镜会聚集阳光，未经专门防护可能迅速、永久地伤害视网膜；戴日食眼镜不能替代仪器本身的专用太阳滤镜，普通太阳镜或有色玻璃也不能代替。不要照原书插图自行搭设。",
+          "affectedBlocks": [
+            "p001",
+            "p002",
+            "fig-historical-observation-drawing"
+          ]
+        },
+        "protectedBlocks": [
+          "p003"
+        ]
+      }
     }
   ]
 }

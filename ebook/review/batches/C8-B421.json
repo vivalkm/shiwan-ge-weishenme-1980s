@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B421",
+  "status": "complete",
+  "volume_id": "天文_1",
+  "article_ids": [
+    "天文_1:062"
+  ],
+  "pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "input_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "input_article_sha256": {
+    "天文_1:062": "cad40bb1e77082e905818521f7285c1232522510b731ec9ab2d5594527c5cab5"
+  },
+  "created_at": "2026-12-21T03:17:45.132Z",
+  "completed": [
+    "天文_1:062"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "天文_1:062": "article-C8-B421-天文_1-062-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/天文_1/062.json",
+    "review/records/article-C8-B421-天文_1-062-full.json",
+    "review/batches/C8-B421.json",
+    "review/evidence/pilot/c8-b421-eclipse-observation-heading.png",
+    "review/evidence/pilot/c8-b421-eclipse-observation-byline.png",
+    "review/evidence/pilot/c8-b421-eclipse-observation-er-gloss.png",
+    "review/evidence/pilot/c8-b421-eclipse-observation-tiao-gloss.png"
+  ],
+  "reviewed_pdf_pages": [
+    146,
+    147,
+    148
+  ],
+  "record_ids": [
+    "article-C8-B421-天文_1-062-full"
+  ],
+  "observations": [
+    "Printed 132: preceding :061 closes above separate native :062 heading. Visually compared p001 and p002 opening and the intact uncaptained Sun sketch; figure belongs to p001.",
+    "Printed 133: visually compared p002 continuation, p003, p004, and p005 opening with native 日珥〔ěr〕 gloss. All three prominence panels are intact and have no separate caption, and end before p004. The complete historical observation cartoon is placed directly adjacent to the intact p005 paragraph; article-wide solar safety and an in-flow reminder are modern metadata, not native prose.",
+    "Printed 134: visually compared p005 continuation, p006 with exact native 千里迢〔tiáo〕迢 gloss, p007 and original 南天 credit before unrelated next title. No prose, graphics or native gloss omitted.",
+    "Existing verified folio mapping-C6-B146 already covers all three pages. Reader must keep a conspicuous modern solar safety warning at p001 and reminders at p002 and figure, and preserve those warnings in print."
+  ],
+  "next_action": "Integrate consolidated modern warning, remove only redundant excerpt registry and legacy gallery key 62, and verify exact native glosses, three visible illustrations, and safe search/print on the normal reader route."
+}

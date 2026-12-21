@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B420",
+  "status": "complete",
+  "volume_id": "天文_1",
+  "article_ids": [
+    "天文_1:056"
+  ],
+  "pdf_pages": [
+    129,
+    130,
+    131
+  ],
+  "input_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "input_article_sha256": {
+    "天文_1:056": "2e26aa1b2be22e71de107975e2ea70a9c1d81535bc67a00f4382d3cde711196c"
+  },
+  "created_at": "2026-12-21T03:17:33.463440+00:00",
+  "completed": [
+    "天文_1:056"
+  ],
+  "sealed_articles": {
+    "天文_1:056": "article-C8-B420-天文_1-056-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/天文_1/056.json",
+    "source/context/illus.json",
+    "knowledge/editorial-excerpts.json",
+    "knowledge/modern-notes.json",
+    "review/records/article-C8-B420-天文_1-056-full.json",
+    "review/batches/C8-B420.json",
+    "review/evidence/pilot/c8-b420-sunspots-heading.png",
+    "review/evidence/pilot/c8-b420-sunspots-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    129,
+    130,
+    131
+  ],
+  "record_ids": [
+    "article-C8-B420-天文_1-056-full"
+  ],
+  "observations": [
+    "Full native source matched. All thirteen paragraphs and three art groups previously visible in the editorial edition now match the canonical representation."
+  ],
+  "next_action": "No page mapping change. Drop only duplicate gallery key 56, transfer the sourced modern note and all eye-safety meanings into canonical reader warnings at p129-opening, p001, and fig-historical-observation, protect search, then remove the obsolete editorial route after validation."
+}
