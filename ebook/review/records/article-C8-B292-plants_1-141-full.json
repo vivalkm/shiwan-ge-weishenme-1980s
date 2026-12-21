@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B292-植物_1-141-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:141",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "2091c80da38abeca6e8b5b7811fb60fd5168966200912ba1861ad463281672a2",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:09:33.633Z",
+  "method": "Targeted native comparison of the two already-restored uncaptained illustrations and their linear order. The body, author, pronunciation, original image content, source extent and full previous scan comparison are unchanged; evidentiary details are carried forward from article-C8-DEC19-植物_1-141-dfeb625a94.",
+  "pdf_pages": [
+    174,
+    175
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "illustration block order",
+      "before": "p001 → hydrated plant (PDF 175) → p002 → dry plant (PDF 174) → p003",
+      "after": "p001 → dry plant (PDF 174) → p002 → hydrated plant (PDF 175) → p003",
+      "why": "The first scan page shows the curled dry foliage at lower right. The next scan shows the spread plant above the water vessel at upper left. Correct the transposed before/after sequence while preserving each source asset and original paragraphs."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 174,
+      "view": "full_page",
+      "note": "Printed 159. The new title follows the prior article's closing byline; the dry curled plant lies at lower right beside p002 on this page. Original p002 spelling and 蕨〔jué〕 evidence remain in the prior scan record."
+    },
+    {
+      "pdf_page": 175,
+      "view": "full_page",
+      "note": "Printed 160. The opened plant and water vessel lie upper left, alongside the continuation of p002 and p003; 赵同芳 closes the article before the new tropical root heading. Original p003 and its exact source pronunciation evidence remain unchanged in the prior scan record."
+    }
+  ],
+  "images": []
+}

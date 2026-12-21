@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B293-植物_1-104-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:104",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "990f9b29d39a570b500498dba32b47430b7493552290f4aeb41814c37284cb7b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:08:27.588588+00:00",
+  "method": "Inherits the exact whole-article scan comparison in article-C6-B219-植物_1-104-7bc621b0af; independently checked the figure alignment against original PDF255 and the uninterrupted paragraph continuation on PDF256. Figure bytes, caption, original prose and extent unchanged.",
+  "pdf_pages": [
+    254,
+    255,
+    256,
+    257
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-changbai-zones",
+      "before": "after the last climatic sentence of p001 on PDF256",
+      "after": "between p001 and p001b, next to the visible 2000-meter tundra transition on PDF255",
+      "why": "Native figure sits next to the first half of the uninterrupted original paragraph. The two reader blocks only place the figure correctly; they preserve the exact original text and do not assert an original paragraph break."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 254,
+      "view": "full_page",
+      "note": "Full PDF page 254, printed 239, including the part of article 104 and its figures."
+    },
+    {
+      "pdf_page": 255,
+      "view": "full_page",
+      "note": "Native PDF255: existing plate spans the early paragraph next to the rise and entry into the 2000-meter alpine tundra; native climatic text continues alongside."
+    },
+    {
+      "pdf_page": 256,
+      "view": "full_page",
+      "note": "Native PDF256: the same uninterrupted paragraph continues well beneath/after the PDF255 plate; retaining these clauses after the figure restores reading order."
+    },
+    {
+      "pdf_page": 257,
+      "view": "full_page",
+      "note": "Full PDF page 257, printed 242, including the part of article 104 and its figures."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b293-changbai-figure-anchor-byline.png",
+      "sha256": "5cc394cd823c78ff79bd47d544459f6384bf1fdf43aa4dbd749fd1aa4a71c19e",
+      "pdf_pages": [
+        255
+      ]
+    }
+  ]
+}

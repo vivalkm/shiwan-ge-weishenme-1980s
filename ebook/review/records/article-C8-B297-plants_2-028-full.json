@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B297-植物_2-028-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:028",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "a32b850eb8645d29e660e48d4ea0679497d44a988d270951568b4ae7fe1d33af",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:10:06.069976+00:00",
+  "method": "Inherits exact whole-article scan comparison in article-C6-B234-植物_2-028-0b36e1391d; independently checked both original same-page figure alignments on PDF70 and the original uninterrupted paragraph continuation on PDF71. Art bytes, original text, captions and source extent unchanged.",
+  "pdf_pages": [
+    70,
+    71
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig-mountain-rye-weather-hardy",
+      "before": "after p002 through PDF71",
+      "after": "after the winter-hardiness explanation on PDF70",
+      "why": "Native upper image runs beside the rye comparison, not after the chromosome count on the next page."
+    },
+    {
+      "target": "fig-triticale-growth-habit",
+      "before": "after p002 through PDF71",
+      "after": "after the question about a new wheat cultivar, before p002c",
+      "why": "Native lower image sits beside the breeding discussion on PDF70. These reader-only splits do not add an original paragraph break or change the text."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Native PDF70: upper winter-hardy illustration appears beside rye tolerance, and lower plant illustration appears by the cultivar question and early answer."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Native PDF71: original paragraph continues with the highland cultivar and its chromosome comparison. Both drawings are on the earlier page."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b297-triticale-art-anchor.png",
+      "sha256": "63576991be78b00ec620178347c0118282c0e69af670c36fac6a178b9e3f9df1",
+      "pdf_pages": [
+        70
+      ]
+    }
+  ]
+}

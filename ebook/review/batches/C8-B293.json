@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B293",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:104"
+  ],
+  "pdf_pages": [
+    254,
+    255,
+    256,
+    257
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:104": "7bc621b0af68d4ab872aabb0441c7df9257c01ced9e290f088e7e47b2ca49f8c"
+  },
+  "created_at": "2026-12-21T01:08:27.588588+00:00",
+  "completed": [
+    "植物_1:104"
+  ],
+  "sealed_articles": {
+    "植物_1:104": "article-C8-B293-植物_1-104-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/104.json",
+    "review/records/article-C8-B293-plants_1-104-full.json",
+    "review/batches/C8-B293.json",
+    "review/evidence/pilot/c8-b293-changbai-figure-anchor-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    255,
+    256
+  ],
+  "record_ids": [
+    "article-C8-B293-植物_1-104-full"
+  ],
+  "observations": [
+    "One native illustration now appears at the first relevant sentence about reaching alpine tundra, before the unrelated later measured climate conditions. Exact concatenation of split reader blocks equals the original paragraph. No reuse of figures, new wording, or caption changes."
+  ],
+  "next_action": "Use this fidelity reseal in existing reader build, no coverage change required."
+}

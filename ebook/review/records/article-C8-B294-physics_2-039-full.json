@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B294-物理_2-039-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:039",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "b8d45d7fc6436d420922af77be795ef9eeab5ca7238ad711424c1a9ee11aa57c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:08:24.428Z",
+  "method": "Rechecked the established review of the native ultrahigh-pressure article on PDF 70–72 / printed 56–58: independent heading, seven uninterrupted body blocks, printed 路明 attribution and subsequent prism article heading. No native figure belongs to the current scope. The legacy maglev drawing belongs above the preceding article's closing attribution and is already correctly placed in that separate article.",
+  "pdf_pages": [
+    70,
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Incorrect legacy maglev gallery attribution",
+      "before": "One clipped neighboring maglev image was attached to the verified ultrahigh-pressure article.",
+      "after": "Remove only the erroneous gallery association from current article. Keep the exact existing native maglev drawing in verified preceding 物理_2:038, without duplicating or editing any figure.",
+      "why": "PDF70 shows the maglev illustration within the preceding low-temperature article, above its native credit and the current distinct heading. PDF71–72 contain current prose only through the independent next title."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Printed 56, Rect(50,92,667,950): prior maglev drawing and original preceding credit visibly precede the current independent high-pressure title."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Printed 57, Rect(49,93,670,948): continuous current article print with no native illustration."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Printed 58, Rect(48,94,671,950): closing current explanation and 路明 credit appear before independent prism article heading. No figure in current scope."
+    }
+  ],
+  "images": []
+}
