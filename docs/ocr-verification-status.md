@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,863 |
 | Searchable reader entries | 1,863 |
 | Figures in the reader | 2,948 |
-| Dated modern notes bound to verified originals | 181 |
+| Dated modern notes bound to verified originals | 188 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 64 |
@@ -66,11 +66,12 @@ Use the stable article ID and current verified fingerprint.
 | MN-001 | `动物_1:001`–`动物_1:005` | Written and source-checked. |
 | MN-002 | `动物_1:006`–`动物_1:009` | Written and source-checked. |
 | MN-003 | `动物_1:010`–`动物_1:012` | Written and source-checked. |
-| MN-004 | Starts at `动物_1:013` | Read the verified article, identify its main claim and evidence, and check current sources. |
+| MN-004 | `动物_1:013`–`动物_1:019` | Seven new notes. The references cover respiration, feeding, locomotion, pearl formation, boring and ink defense. |
+| MN-005 | Starts at `动物_1:020` | Check the Cambrian timeline, the fossil percentage claim and the paleogeographic inference. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The first three batches add 12, for 181 covered. The reader now has 1,863 articles,
-1,682 of them without a dated note.
+The first four batches add 19, for 188 covered. The reader now has 1,863 articles,
+1,675 of them without a dated note.
 The 169 earlier notes await review against this pass's article-specific standard.
 
 Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
