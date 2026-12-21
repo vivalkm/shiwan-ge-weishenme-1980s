@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,809 |
-| Searchable reader entries | 1,809 |
-| Figures in the reader | 2,861 |
+| Scan-verified original articles | 1,811 |
+| Searchable reader entries | 1,811 |
+| Figures in the reader | 2,864 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 116 |
+| Review-index entries without an available reader article | 114 |
 
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
@@ -202,6 +202,8 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：[C8-B446](../ebook/review/batches/C8-B446.json) — 化学 II 018《发光塑料为什么能发光？》，PDF 51–53／原书 38–40。恢复原图、原段及印刷细节；旧材料段前加提示，历史用途保留原文。
 - 最近全文收录：[C8-B448](../ebook/review/batches/C8-B448.json) — 医学 II 新编号 129《为什么人烫伤后，有的要包扎，有的不要包扎？》，PDF 222–223／原书 208–209。按原书独立收录；早期旧护理概括前加提示，后两段加回链。
 - 署名校正：[C8-B452](../ebook/review/batches/C8-B452.json) — 医学 II 098，按 PDF 173／原书 159 的署名更正为李树荣；正文、图片及公开状态不变。
+- 最近全文收录：[C8-B450](../ebook/review/batches/C8-B450.json) — 植物 I 119《世界上最大的和最小的种子是什么种子？》，PDF 283–285／原书 268–270。恢复三段及两幅原图，旧医疗说法前加提示。
+- 最近全文收录：[C8-B454](../ebook/review/batches/C8-B454.json) — 气象 I 133《为什么人工可以消雹？》，PDF 271–273／原书 256–258。原文、原图及篇界全核；原书已说明研究不确定性，无额外提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

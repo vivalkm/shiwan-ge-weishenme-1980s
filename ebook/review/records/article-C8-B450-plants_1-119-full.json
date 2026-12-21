@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B450-植物_1-119-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:119",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "7ba00622cfd046b1f555eaea3e9da1808f10d7843ca4cebf71d30866434a3a2c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:19:39.778863+00:00",
+  "method": "Directly compared all three exact native PDF pages including the two signed neighboring boundaries, original text and numbers, both original drawings, and original closing attribution.",
+  "pdf_pages": [
+    283,
+    284,
+    285
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 / p003",
+      "before": "Two distinct native paragraphs merged by OCR.",
+      "after": "Original paragraph boundary restored, with p003 separately addressable.",
+      "why": "PDF 285 / printed 270 shows a separate indentation following the full stop. Original sentence remains exactly as printed, without edits."
+    },
+    {
+      "target": "fig-double-coconut-palms",
+      "before": "Legacy gallery grouped clipped art.",
+      "after": "assets/restored/植物_1/119-double-coconut-palms.png",
+      "why": "Exact native grayscale crop at 140 dpi (x,y,w,h) [914, 1027, 375, 701]; complete illustration without a stand-alone printed caption."
+    },
+    {
+      "target": "fig-double-coconut-fruit",
+      "before": "Legacy gallery grouped clipped art.",
+      "after": "assets/restored/植物_1/119-double-coconut-fruit.png",
+      "why": "Exact native grayscale crop at 140 dpi (x,y,w,h) [541, 1470, 362, 236]; complete illustration without a stand-alone printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 283,
+      "view": "full_page",
+      "note": "Printed page 268: preceding article signature, native title and opening of p001 at foot."
+    },
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "Printed page 269: p001 continuation, beginning of p002 and both native drawings. Neither drawing has a separate printed caption."
+    },
+    {
+      "pdf_page": 285,
+      "view": "full_page",
+      "note": "Printed page 270: p002 ends, original indented p003 and closing 黄智明 signature. The tall tree belongs to the following article under its separate heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-title.png",
+      "sha256": "94f60e1a559d5be4d5ecf9c5573a6b98039a05a28ff8f559ed88d3743a50c1ec",
+      "pdf_pages": [
+        283
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-particles.png",
+      "sha256": "6f76ecd9bcae4a90c0c8711592f2d5d5fef4c22d273d715777d8f115718f049e",
+      "pdf_pages": [
+        284
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b218-seed-size-author.png",
+      "sha256": "bca58feedcba8f5368f2e3b94dc242901cefa717a6c2f3030ac82dcbec567628",
+      "pdf_pages": [
+        285
+      ]
+    }
+  ]
+}

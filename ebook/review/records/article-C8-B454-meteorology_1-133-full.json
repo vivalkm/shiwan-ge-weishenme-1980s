@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B454-气象_1-133-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:133",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "287d4b85a1ee833841012a7b04a9d5ccea5f58bdefd963c144680f5b0f0e99c0",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:20:41.099436+00:00",
+  "method": "Visually compared entire independent original on PDF271–273 / printed256–258. Included exact title and 王鹏飞 byline, all printed paragraphs and original uncaptained instructional cloud figure. The native text explains professional research and uncertainty conceptually, rather than furnishing operational specifications. No independent modern note needed.",
+  "pdf_pages": [
+    271,
+    272,
+    273
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001, p003, p003b",
+      "before": "Missing printed comma and native characters, OCR confusion 霍/雹 and two paragraphs conflated.",
+      "after": "Restored 雹胚, exact original sentence end and a separate original conclusion paragraph.",
+      "why": "Native PDF271 / printed256."
+    },
+    {
+      "target": "p004, p004-first, p004-second, p005, p006, p008",
+      "before": "Separate passage lines merged and several printed grammatical particles missing.",
+      "after": "Restored exact paragraph divisions, cross-page continuation and original punctuation/particles.",
+      "why": "Native PDF271–273."
+    },
+    {
+      "target": "fig-hail-cloud-original",
+      "before": "Only legacy clipped image with garbled OCR caption.",
+      "after": "Uncaptioned full original figure restored from scan, with preserved original 0°C marker.",
+      "why": "Native PDF271 positions art beside p003/p003b."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 271,
+      "view": "full_page",
+      "note": "Printed 256: standalone headline after previous signature, full cloud drawing and independent introductory paragraphs."
+    },
+    {
+      "pdf_page": 272,
+      "view": "full_page",
+      "note": "Printed 257: continuation and separately indented discussion of professional research and uncertainty."
+    },
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "Printed 258: conclusion and 王鹏飞 credit; next different article title immediately follows."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b454-hail-heading.png",
+      "sha256": "d8db1ef50ef2f4abb09caf32d0d1e2e65d8329307c40938c4833ebac018da13f",
+      "pdf_pages": [
+        271
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b370-hail-article-credit-only.png",
+      "sha256": "cd216bab2812c3cae3b08a1e7e7f933cdb61d2c04cb9ef201e331a8d7e3d34a2",
+      "pdf_pages": [
+        273
+      ]
+    }
+  ]
+}
