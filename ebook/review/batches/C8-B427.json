@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "C8-B427",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:050"
+  ],
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:050": "6f096b2d64ec9340fc0f656586ce9ca9ea4f94c7cefbf2c49e0db5c2d67c8aeb"
+  },
+  "created_at": "2026-12-21T04:14:51.277498+00:00",
+  "completed": [
+    "医学_2:050"
+  ],
+  "sealed_articles": {
+    "医学_2:050": "article-C8-B427-医学_2-050-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F144"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/050.json",
+    "review/records/article-C8-B427-医学_2-050-full.json",
+    "review/batches/C8-B427.json",
+    "review/findings/F144.json",
+    "assets/restored/医学_2/050-urticaria-bedside.png",
+    "review/evidence/pilot/c8-b427-urticaria-heading.png",
+    "review/evidence/pilot/c8-b427-urticaria-byline.png",
+    "review/evidence/pilot/c8-b427-urticaria-next-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "record_ids": [
+    "article-C8-B427-医学_2-050-full"
+  ],
+  "observations": [
+    "全文逐段核对 PDF 93–95／印刷79–81，保留历史原文；独立病床皮疹原图从 PDF93 恢复，邻篇图排除。"
+  ],
+  "next_action": "合并前清除 50 旧图库重复项；明示现代警示并保护 p007 不出现在脱离上下文的搜索片段。"
+}

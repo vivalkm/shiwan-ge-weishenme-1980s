@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B427-医学_2-050-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:050",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6502cec04754cd7e33d1fea1d67ce038b4f92f6fabdaf4124f911e07d634d25e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:14:51.277498+00:00",
+  "method": "对照原书 PDF 93–95／印刷 79–81 页逐段核对篇名、八段正文、署名、篇界与配图。原书列举历史药物，未作现行用药建议。",
+  "pdf_pages": [
+    93,
+    94,
+    95
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007 与 p008",
+      "before": "末两段有三处虚词脱漏，未分配原页。",
+      "after": "按原书补齐三处虚词并记入 PDF 95。",
+      "why": "原书印刷第 81 页。"
+    },
+    {
+      "target": "fig-urticaria-bedside",
+      "before": "原图只列在篇末旧图库。",
+      "after": "原书单幅无独立图注的床边皮疹图恢复到 p001 附近。",
+      "why": "PDF 93 原图与首段同版，PDF 95 页下方图属于下一篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "上一问署名后独立标题；p001 从本页起，旁有一幅无独立图注的病床和皮疹图。"
+    },
+    {
+      "pdf_page": 94,
+      "view": "full_page",
+      "note": "承接 p001，依次是 p002–p006；印刷 80 页已有 C8-B266 专项页证。"
+    },
+    {
+      "pdf_page": 95,
+      "view": "full_page",
+      "note": "承接 p006；p007–p008 后署名李长恒。下一问独立题名和其插图未纳入。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b427-urticaria-heading.png",
+      "sha256": "1469d18aa616e67d01667b22a0b5a140a89c6d0cebdcc444ce14e3a74cc4e6a3",
+      "pdf_pages": [
+        93
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b427-urticaria-byline.png",
+      "sha256": "281d4e282b6fd067e250f8b861eeefce9605e236722f8fb123e2d59633d5bba9",
+      "pdf_pages": [
+        95
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b427-urticaria-next-heading.png",
+      "sha256": "ff1600a383c75f86d2ee72546e2f79f83555d7af378c55c27245ca1aa3eeacd9",
+      "pdf_pages": [
+        95
+      ]
+    }
+  ]
+}
