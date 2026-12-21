@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B497-植物_1-135-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:135",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "27075a9d4cf4c880fd2975273acfe6dbd3fd6509068e7657873b7ff207b0c2c3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:21:17.079805+00:00",
+  "method": "逐行核对 PDF 313–316（印刷298–301）原书篇名、九段正文及蒋有条署名，确认与前后篇篇界。无插图、图注、表格、公式或单列原书注音。保留原书历史农业记录，现代安全提示独立。",
+  "pdf_pages": [
+    313,
+    314,
+    315,
+    316
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "有困难的而",
+      "after": "有困难的，而",
+      "why": "PDF 315 该处印有逗号。"
+    },
+    {
+      "target": "p008",
+      "before": "（Ppm意思",
+      "after": "（ppm意思",
+      "why": "PDF 315 的缩略单位为小写。"
+    },
+    {
+      "target": "p008",
+      "before": "PPm",
+      "after": "ppm",
+      "why": "PDF 315 的缩略单位为小写。"
+    },
+    {
+      "target": "p009",
+      "before": "而大麻纤维拉力",
+      "after": "而大麻纤维的拉力",
+      "why": "PDF 316 这处原有「的」。"
+    },
+    {
+      "target": "p009",
+      "before": "雄株产量比雌株",
+      "after": "雄株的产量比雌株",
+      "why": "PDF 316 这处原有「的」。"
+    },
+    {
+      "target": "p009",
+      "before": "但雄株笋粗壮",
+      "after": "但雌株笋粗壮",
+      "why": "PDF 316 该处写明「雌株」。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 313,
+      "view": "full_page",
+      "note": "印刷298：前篇有唐锡华署名；本篇独立标题及 p001 首行。"
+    },
+    {
+      "pdf_page": 314,
+      "view": "full_page",
+      "note": "印刷299：p001 续文字直至 p005，下一段起于本页尾部。古旧有毒气体段仅报告农学观察，不说明构建、生成或施用装置。"
+    },
+    {
+      "pdf_page": 315,
+      "view": "full_page",
+      "note": "印刷300：p006 续文、p007–p008 和 p009 开篇；旧作物调节剂段与有毒气体历史研究相互独立。"
+    },
+    {
+      "pdf_page": 316,
+      "view": "full_page",
+      "note": "印刷301：p009 续文和蒋有条署名，随后是独立的单倍体和多倍体篇名，非本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b497-plants-1-p0314-folio.png",
+      "sha256": "efa1096dd1931c886fb5300a61e3f7edc4e866b7a017c98c01b35be03a2bfc14",
+      "pdf_pages": [
+        314
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b497-plants-1-p0315-folio.png",
+      "sha256": "82d10638ca98b3f9ebb2ac065945e4f9364d4866c6217e3c2916bb584c76cb9d",
+      "pdf_pages": [
+        315
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b497-sex-expression-title.png",
+      "sha256": "1f350f6bbb87109783c81089f9caa5e524a9400db22628210ece054f431cf0e5",
+      "pdf_pages": [
+        313
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b497-jiang-you-tiao-byline.png",
+      "sha256": "e09f1a13e83efd3c364e71cf0b9559441f67670ff21bde81e27e54ef007761a6",
+      "pdf_pages": [
+        316
+      ]
+    }
+  ]
+}

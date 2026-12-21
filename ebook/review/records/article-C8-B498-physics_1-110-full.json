@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B498-物理_1-110-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:110",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "cbaeda202b5771d23fc860f885eaeaa0a8d994bf179db67c0216d32b452a3e54",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:21:12.633Z",
+  "method": "逐行对照 PDF 221–222 原生扫描（印刷207–208），核对独立篇界、篇名、八段原书正文、唯一示意插图与署名。比较示例的原印数字及示意图标注照原书。不含实际袭击叙述、武器型号、使用操作、技术改进或战术步骤。",
+  "pdf_pages": [
+    221,
+    222
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "缺失",
+      "after": "王燮山",
+      "why": "印刷208本篇结尾另有与上篇相同的独立署名，不借用上篇。"
+    },
+    {
+      "target": "paragraph_boundaries",
+      "before": "六个 OCR 段；两处合并",
+      "after": "八个原书段；第四段末补回「吧！」",
+      "why": "按印刷207段落缩进与行尾标点重建；不改原书数字。"
+    },
+    {
+      "target": "p003/p006/p008",
+      "before": "存量 OCR 漏了逗号和四个「的」",
+      "after": "按原页补回逗号和四个「的」",
+      "why": "对照印刷207的段尾与段首，以及印刷208的跨页续文和末段。"
+    },
+    {
+      "target": "figure",
+      "before": "缺失",
+      "after": "PDF222完整无图注原图，在第二阶段跨页段之前",
+      "why": "图在印刷208首部，紧邻第二阶段续文。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 221,
+      "view": "full_page",
+      "note": "印刷207：本篇题名前有上篇终署，p001–005 和 p006 起始均在本页。题名裁 [259,255,475,298]。"
+    },
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "印刷208：第二阶段续文前有完整无图注示意图（裁 [110,169,570,288]，SHA-256 2a6ba1616397b5e68b2383c013cf276aa6e18058687a0aa25ddfeef1066fb431），后续两段止于王燮山署名（裁 [498,538,599,584]）；下方独立题名《为什么声音在水中传播的速度，比空气中快？》不属本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/physics-i-folio-221-tight-final-seven-remediation.png",
+      "sha256": "2b1547a8eb9fb1b425201f961338419c470f29c3fece0f12adac4d9f0167846c",
+      "pdf_pages": [
+        221
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/physics-i-folio-222-tight-final-seven-remediation.png",
+      "sha256": "708daf4fd093f31befd16a6ae112615d9ab10ff681062f9ee5edf379f76fb5d8",
+      "pdf_pages": [
+        222
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b498-physics-1-110-title.png",
+      "sha256": "8bd837f04db17bcd2d012749012b3ed1e58fc0554fc8a4f2dc3bdbd6f94d1886",
+      "pdf_pages": [
+        221
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b498-physics-1-110-byline.png",
+      "sha256": "d95af4936f1b6e95309293f525ec105b78cce10ba4a1c3ba9713cda380590a80",
+      "pdf_pages": [
+        222
+      ]
+    }
+  ]
+}

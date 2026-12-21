@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:21:17.079805+00:00",
+  "id": "mapping-C8-B497-植物_1-folios-314-315",
+  "kind": "page_mapping",
+  "method": "直接对照 PDF314/315 的完整原生印刷数字。2.8× 灰度矩形分别为 [550,908,617,945] 与 [90,900,151,946]；前后页已有核对记录。",
+  "observations": [
+    {
+      "pdf_page": 314,
+      "printed_page": 299,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "印刷页码三位数字均完整可辨。"
+    },
+    {
+      "pdf_page": 315,
+      "printed_page": 300,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "印刷页码三位数字均完整可辨。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b497-plants-1-p0314-folio.png",
+      "sha256": "efa1096dd1931c886fb5300a61e3f7edc4e866b7a017c98c01b35be03a2bfc14",
+      "pdf_pages": [
+        314
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b497-plants-1-p0315-folio.png",
+      "sha256": "82d10638ca98b3f9ebb2ac065945e4f9364d4866c6217e3c2916bb584c76cb9d",
+      "pdf_pages": [
+        315
+      ]
+    }
+  ]
+}
