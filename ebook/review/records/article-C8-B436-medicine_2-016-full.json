@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B436-医学_2-016-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:016",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "e6aa6173ab03bd86d3d88fe25eae35195dfa6e925138030d54e69a433a77176c",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:43:51.225127+00:00",
+  "method": "Direct complete visual comparison with PDF39–40 / printed25–26 at full resolution, inspecting every paragraph, uncropped original illustration and original heading and signature separately. Preserve historical wording; modern guidance remains visibly separate.",
+  "pdf_pages": [
+    39,
+    40
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Missing",
+      "after": "杨敬文",
+      "why": "Original printed signature on PDF40, below this article and immediately before independent next heading."
+    },
+    {
+      "target": "p001",
+      "before": "Two dropped particles and a missing comma.",
+      "after": "Restore both printed 的 and original comma.",
+      "why": "Native publication text on printed25."
+    },
+    {
+      "target": "p005/p006",
+      "before": "Missing comma, misplaced punctuation, and one omitted particle.",
+      "after": "Restore original comma, semicolon and 的; no treatment information added.",
+      "why": "Native publication punctuation and wording on printed26."
+    },
+    {
+      "target": "fig-historical-eye-care",
+      "before": "Original figure omitted from the source.",
+      "after": "Recovered complete, uncaptioned original artwork beside the eye-care discussion.",
+      "why": "Picture in upper left of printed26 belongs to :016, before 杨敬文 and next independent title."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 39,
+      "view": "full_page",
+      "note": "Printed25. Independent heading; completes p001–p003, starts p004."
+    },
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "Printed26. Ends p004, with one uncaptured original illustration by p004/p005. Continues p005 and p006, ending at 杨敬文 before independent red-eye article heading."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b250-eye-injury-heading.png",
+      "sha256": "a8c7ed16da9d850e5ff75b3625cfce2c357f1655fc689022e93b49947ad52aa2",
+      "pdf_pages": [
+        39
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b250-eye-injury-byline.png",
+      "sha256": "7f2e5f722cf1c584b738029f51f13241c33f60b7c3c555352098436d6132968e",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b436-eye-injury-next-heading.png",
+      "sha256": "b16342eac4f474af927167882be4d40f1ccc055df4d7a74b7f51813f3e40cc00",
+      "pdf_pages": [
+        40
+      ]
+    }
+  ]
+}
