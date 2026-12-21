@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,774 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,776 |
-| Figures in the reader | 2,809 |
+| Scan-verified original articles | 1,775 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,777 |
+| Figures in the reader | 2,812 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 143 |
+| Review-index entries without an available reader article | 142 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -160,6 +160,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 082。正文、实际署名和食盐类比图对照 PDF 146–148；原书试验前提示勿在家照做。
 - 最近全文收录：植物 II 154。甘薯储藏独立篇对照 PDF 97，恢复原窖图及图注，旧地窖前加安全说明。
 - 最近全文收录：医学 I 036。原书正文、署名和血型图对照 PDF 76–79；早期简化配血说法以前置现代提示与原文区分。
+- 最近全文收录：植物 II 108。原书 PDF 218–219 正文、原署名和三幅图逐项核对；旧试尝说法前加食用安全提示。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

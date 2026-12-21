@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B388-植物_2-108-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:108",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "b64dcc322ca253f496b8a24009610663c2bc0060f6ff3e6f817b59aa11ae4390",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T03:24:00.000Z",
+  "method": "逐段目对原书 PDF 218–219，并核对插图、完整印刷页码及后续独立篇界。旧识别建议原文保留，另以前置现代食品安全提示明确不建议尝味；原文与现代说明分开。",
+  "pdf_pages": [
+    218,
+    219
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "篇界",
+      "before": "印刷 203–205 页／PDF 218–220。",
+      "after": "印刷 203–204 页／PDF 218–219。",
+      "why": "第 204 页篇末署名熊助功；印刷 205 页另起韭菜题。"
+    },
+    {
+      "target": "正文原段与误字",
+      "before": "第二自然段误在“野生种”后拆开，p004 误将显性录作最佳，并有虚词与标点漏识。",
+      "after": "合并同一自然段；恢复印字显性与缺漏虚词、标点。",
+      "why": "原页在“野生种”后未另起段；p004 末三行和 p005 并列名词分隔由原扫描可辨。"
+    },
+    {
+      "target": "原图",
+      "before": "篇末含完整瓠瓜图与断裁的黄瓜藤，缺下方单独黄瓜画。",
+      "after": "完整瓠瓜、黄瓜藤与单独黄瓜三幅原图依原页正文邻接位置归入正文，无独立印刷图注。",
+      "why": "均是 PDF218 印刷203 的本篇题下原图；不重绘。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "印刷203：题名为《为什么有的瓠瓜、黄瓜会发苦？》，原第一段、第二段开头在本页。既存完整瓠瓜图在首段右侧、按移动阅读顺序接首段；黄瓜藤与单独瓜图在第二段左下及下方，按阅读顺序接该段。藤 2× 灰度 Rect(100,607,388,852)，空白覆盖仅去除旁栏正文；单瓜 2×灰度 Rect(277,849,494,900)。三者无独立印刷图注。"
+    },
+    {
+      "pdf_page": 219,
+      "view": "full_page",
+      "note": "印刷204：承接第二自然段后到末段及熊助功署名；确认显性基因和次段词句。p005 历史食用辨别说法，读者版在此段前放现代食品安全提示，不改变原文。次页印刷205独立韭菜题，不纳入。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-original-title.png",
+      "sha256": "43456f157e05e5e2542203d781b12f521ce742c121d7510f729625958424e3b6",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-grower-particle.png",
+      "sha256": "eac421b5c347a994f324f883224e8d1cb9a35b1f73726f8c8f2b60b649cf3789",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-ending-credit.png",
+      "sha256": "d488f061af5f29e0a66b1ae47778d2db3351f345ffe033f2c80b57d00278e762",
+      "pdf_pages": [
+        219
+      ]
+    }
+  ]
+}
