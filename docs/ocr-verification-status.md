@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,729 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,731 |
+| Scan-verified original articles | 1,730 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,732 |
 | Figures in the reader | 2,758 |
 | Sourced modern notes (not including contextual safety notes) | 169 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 183 |
+| Review-index entries without an available reader article | 182 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -138,12 +138,24 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B130/B131/B136 — 化学 II 012／017／024 全文核实，恢复五幅原图的正文位置；工业乙烯、聚四氟乙烯和煤油实验的说明独立附后。
 - C8-B138/B140/B141 — 化学 II 034／037／038 全文校对，核实褪色篇篇名、恢复三幅图在正文中的位置；原书强碱脱脂和含汞绝缘涂料另加现代安全补注。
 - [C8-B142](../ebook/review/batches/C8-B142.json) — 化学 II 039 全文及两幅原图核实，船底防污漆的环境影响和现行公约另作补注。026 只修正无关危险工艺的独立段落并恢复吊车原图。
-- 最近全文收录：气象 I 119，物理 I 034、035、046，物理 II 004、015、019、034。按原书还原图文、补 PDF 页码证据；潜水、航行、水银及保温瓶说明作为现代提示，不改原文。
 - 最近全文收录：物理 II 065、084、095 与植物 I 053、069。保留原书正文、注音证据和插图，安全说明另列。
 - 最近全文收录：植物 I 063、080、083、124 和植物 II 047。原书原文保留，各篇在相应位置解释旧式安全说法。植物 II 042 的种植原文已有独立版，归档合并底稿不重复发布。
-- Next: 植物 II 066、092、108 等继续按扫描原页核对。
+- 最近全文收录：植物 II 092《为什么柿子有的涩有的不涩？》，恢复原书本篇页界与署名，旧工艺加现代说明。066、108 的独立 OCR 校订已归档，全文暂不收录。
+- Next: 植物 I 100、119 和植物 II 054、121、122 的核对正在推进，之后转向物理、医学中能直接核实的篇目。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
+
+## 已确认有独立阅读版的归档条目
+
+这些旧条目是合并底稿。上面的未收录数字按目录 ID 计，不等于同样数量的独立原文缺失；不要再把已上线篇目从底稿复制一次。
+
+| 归档条目 | 已收录的独立条目 | 仍未收录的内容 |
+| --- | --- | --- |
+| 数学 I 067 | 134 纸圈、135 逻辑加法 | 后接的电灯开关例 |
+| 气象 I 091 | 143 台风眼 | 后接的台风中心方位篇 |
+| 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
+| 植物 II 042 | 152 甘薯作垄 | 后接的甘薯储藏篇 |
+| 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
 
 ## Review rules
 

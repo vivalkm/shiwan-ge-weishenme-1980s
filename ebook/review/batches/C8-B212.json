@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B212",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:108"
+  ],
+  "pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:108": "9ca42c73db64512d0ec7d8a96078be708af89174fd072a2a73ac545295c1cfb7"
+  },
+  "created_at": "2026-12-21T00:12:58.354Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:108"
+  ],
+  "findings": [
+    "F049"
+  ],
+  "unresolved": [
+    "F049 remains open; the historical propagation experiment and food safety advice were outside the correction scope. No toxin-related method or setting changed, and no full verification or promotion."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/108.json",
+    "review/records/article-C8-B212-plants_2-108-partial.json",
+    "review/batches/C8-B212.json",
+    "review/evidence/pilot/c8-b212-gourd-original-title.png",
+    "review/evidence/pilot/c8-b212-gourd-grower-particle.png",
+    "review/evidence/pilot/c8-b212-gourd-ending-credit.png"
+  ],
+  "reviewed_pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "record_ids": [
+    "article-C8-B212-植物_2-108-partial"
+  ],
+  "observations": [
+    "Checked only the original heading, selected ordinary wording, closing credit and following title on native PDF 218–220 / printed 203–205. The standalone original ends with its 熊助功 credit on PDF 219 / printed 204. PDF 220 / printed 205 begins the independent 韭菜 article; this partial batch does not modify the archive's stored page extent."
+  ],
+  "next_action": "Keep F049, original stored page extent, and reader eligibility unchanged. Only the printed title, byline and safe wording were corrected."
+}

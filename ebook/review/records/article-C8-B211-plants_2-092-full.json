@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B211-植物_2-092-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:092",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "45db63834e4db09c674a1c34423c485cc01fc8e11cc50308b53e7c4c87e78e6b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:13:19.145Z",
+  "method": "Compared the original heading, exact botanical explanation, section breaks, full original historical food-treatment prose, author credit and neighboring title. Method parameters and strong-treatment paragraphs were not rewritten; the modern safety note is a separate editorial element, not updated handling guidance.",
+  "pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "甜果实",
+      "after": "甜柿果实",
+      "why": "Native PDF 190 gives 甜柿果实."
+    },
+    {
+      "target": "p006a / p009",
+      "before": "Merged introductory title and missing heading punctuation",
+      "after": "Separate original methods heading and its printed punctuation; stored method details unchanged",
+      "why": "Printed PDF191 indent and colon are visible."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "177",
+      "after": "176",
+      "why": "Native article ends at its printed credit on PDF191; PDF192 starts a new, unrelated piece."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Printed p174: checked title below preceding article, p001 and start of p002."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Printed p175: p002 continuation and p003–p005 verified. Corrected a missing 柿 in the ordinary tannin discussion."
+    },
+    {
+      "pdf_page": 191,
+      "view": "full_page",
+      "note": "Printed p176: compared the native headings, stored treatment paragraphs and 王汉良 credit. No original diagrams or standalone captions belong to this article. PDF192 starts the independent next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b211-persimmon-heading.png",
+      "sha256": "f9831ab43c6e6791a677a8aee985bba1a2b35d479bae481e91a5de7ec7d45593",
+      "pdf_pages": [
+        189
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b211-persimmon-byline.png",
+      "sha256": "26ec6f8c0d7b3bce146c35c11733ac8fe5264078e79c9ef37b68393fe5475824",
+      "pdf_pages": [
+        191
+      ]
+    }
+  ]
+}

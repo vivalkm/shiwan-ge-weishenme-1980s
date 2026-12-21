@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B212-植物_2-108-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_2:108",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "81865e202f38349bd02c97d950f0d4a8ad774d3215a40a994ffbadeca2ba2dea",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:12:58.354Z",
+  "method": "Checked only the original heading, selected ordinary wording, closing credit and following title on native PDF 218–220 / printed 203–205. The standalone original ends with its 熊助功 credit on PDF 219 / printed 204. PDF 220 / printed 205 begins the independent 韭菜 article; this partial batch does not modify the archive's stored page extent.",
+  "pdf_pages": [
+    218,
+    219,
+    220
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有瓠瓜、黄瓜会发苦？",
+      "after": "为什么有的瓠瓜、黄瓜会发苦？",
+      "why": "Native heading on PDF 218 clearly includes 的."
+    },
+    {
+      "target": "author",
+      "before": "Not recorded.",
+      "after": "熊助功",
+      "why": "Native final credit on PDF 219."
+    },
+    {
+      "target": "p001 / p006",
+      "before": "The scan's particles were omitted from the ordinary descriptions.",
+      "after": "Restored 种瓜的人、苦味瓜的出现、必要的措施.",
+      "why": "Visible in the relevant native rows on PDF 218 and 219."
+    }
+  ],
+  "unresolved": [
+    "F049 remains open; the historical propagation experiment and food safety advice were outside the correction scope. No toxin-related method or setting changed, and no full verification or promotion."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-original-title.png",
+      "sha256": "43456f157e05e5e2542203d781b12f521ce742c121d7510f729625958424e3b6",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-grower-particle.png",
+      "sha256": "eac421b5c347a994f324f883224e8d1cb9a35b1f73726f8c8f2b60b649cf3789",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b212-gourd-ending-credit.png",
+      "sha256": "d488f061af5f29e0a66b1ae47778d2db3351f345ffe033f2c80b57d00278e762",
+      "pdf_pages": [
+        219
+      ]
+    }
+  ]
+}

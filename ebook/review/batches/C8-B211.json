@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B211",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:092"
+  ],
+  "pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:092": "6bf69da2203305350617628b48ab83bb540918224c76f5f6c4a8fe3a3d6bb79b"
+  },
+  "created_at": "2026-12-21T00:13:19.145Z",
+  "completed": [
+    "植物_2:092"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "植物_2:092": "article-C8-B211-植物_2-092-full"
+  },
+  "findings": [
+    "F046"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/092.json",
+    "review/records/article-C8-B211-plants_2-092-full.json",
+    "review/records/mapping-C8-B211.json",
+    "review/batches/C8-B211.json",
+    "review/evidence/pilot/c8-b211-persimmon-heading.png",
+    "review/evidence/pilot/c8-b211-persimmon-byline.png",
+    "review/evidence/pilot/c8-b211-plants-2-p0190-folio.png",
+    "review/evidence/pilot/c8-b211-plants-2-p0191-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    189,
+    190,
+    191
+  ],
+  "record_ids": [
+    "article-C8-B211-植物_2-092-full",
+    "mapping-C8-B211"
+  ],
+  "observations": [
+    "Printed p174: checked title below preceding article, p001 and start of p002.",
+    "Printed p175: p002 continuation and p003–p005 verified. Corrected a missing 柿 in the ordinary tannin discussion.",
+    "Printed p176: compared the native headings, stored treatment paragraphs and 王汉良 credit. No original diagrams or standalone captions belong to this article. PDF192 starts the independent next article.",
+    "Historical caustic and commercial treatments require adjacent sourced safety warnings; keep old wording distinctly historical and do not recommend following it."
+  ],
+  "next_action": "Verify the reader presents the historical original with modern warnings and consistent inline/search/print safeguards."
+}

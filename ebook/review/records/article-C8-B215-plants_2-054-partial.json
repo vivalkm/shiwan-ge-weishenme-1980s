@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B215-植物_2-054-partial",
+  "kind": "article_transcription",
+  "article_id": "植物_2:054",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "93d6c848021348d0e38e5538bb1f1097c4b17411f23578473f2ba0cbeac82c00",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:13:38.940Z",
+  "method": "Checked the native PDF 117 heading, independent opening p001–p002, and native PDF 119 storage-prevention paragraph, byline and adjacent heading. Central material and artwork remain untouched; checked only the nature of the existing scope hold.",
+  "pdf_pages": [
+    117,
+    118,
+    119
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "张健仪",
+      "why": "The native byline closes the article on PDF 119 / printed 104."
+    },
+    {
+      "target": "p001–p002 and p007",
+      "before": "No folio assignment; one dropped storage-wording particle.",
+      "after": "Mapped introductory paragraphs to PDF 117 and storage paragraph to PDF 119; restored 的 in 干燥冷凉的地方.",
+      "why": "Independent safe portions directly visible on the two native pages."
+    }
+  ],
+  "unresolved": [
+    "F038 remains open. PDF 118 includes specific toxin-production-enabling information; preserved original archived material and existing reader gate without an excerpt."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 117,
+      "view": "full_page",
+      "note": "Printed 102: native separate heading starts below preceding article credit, and original p001–p002 at Rect(49,445,670,666)."
+    },
+    {
+      "pdf_page": 119,
+      "view": "full_page",
+      "note": "Printed 104, Rect(49,96,666,461): original p007, native 张健仪, and distinct next heading 《油菜开花时放蜂有什么好处？》."
+    }
+  ],
+  "images": []
+}
