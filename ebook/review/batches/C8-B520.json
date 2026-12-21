@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B520",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:057"
+  ],
+  "pdf_pages": [
+    106
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:057": "db4316c32bb863af39ee67b255d6c9d29703cece019c56fcb0e72cb1da2388bf"
+  },
+  "created_at": "2026-12-21T20:29:28.043Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:057"
+  ],
+  "findings": [
+    "F147"
+  ],
+  "unresolved": [
+    "F147 remains open. No body or publication state changed."
+  ],
+  "changed_files": [
+    "review/records/article-C8-B520-medicine_2-057-partial.json",
+    "review/batches/C8-B520.json",
+    "review/evidence/pilot/c8-b520-medicine-2-057-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    106
+  ],
+  "record_ids": [
+    "article-C8-B520-医学_2-057-partial"
+  ],
+  "observations": [
+    "Native title only, PDF 106 / print 92: 为什么有的人会生灰指甲？ Verified index heading; no new reader article."
+  ],
+  "next_action": "Keep the verified index title and compare another independently titled original; do not count the title proof as whole-text review."
+}

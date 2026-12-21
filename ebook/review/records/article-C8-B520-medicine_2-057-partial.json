@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B520-医学_2-057-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:057",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "db4316c32bb863af39ee67b255d6c9d29703cece019c56fcb0e72cb1da2388bf",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:29:28.043Z",
+  "method": "Compared only the isolated native gray-nail heading, PDF page 106 / printed page 92, grayscale at 3x (Rect(202,310,457,348) in PDF points). No article body was reviewed or reproduced.",
+  "pdf_pages": [
+    106
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有些病要生热疮：为什么有的人会生灰指甲？",
+      "after": "为什么有的人会生灰指甲？",
+      "why": "The legacy index combines two separate originals. The isolated printed heading names only the gray-nail article. The preceding hot-sore original remains available separately as 医学_2:123."
+    }
+  ],
+  "unresolved": [
+    "F147 remains open; this proof corrects the local archive display title only. No article text, publication status, or existing reader route was changed."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b520-medicine-2-057-heading.png",
+      "sha256": "da4bd41fcb1d05aa364ae67586155965f27386ef7fd68e1eca4c8f373bd8d021",
+      "pdf_pages": [
+        106
+      ]
+    }
+  ]
+}

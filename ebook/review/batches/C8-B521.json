@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "C8-B521",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:137"
+  ],
+  "pdf_pages": [
+    280
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:137": "ae95aacd877c1208aec9f8e5f664483f5608643c71408a8a2b239b0f51a7b502"
+  },
+  "created_at": "2026-12-21T20:30:25.065808+00:00",
+  "completed": [],
+  "remaining": [
+    "气象_1:137"
+  ],
+  "findings": [
+    "F065"
+  ],
+  "unresolved": [
+    "F065 remains open. This batch verifies the folio only, not the transcription or admission."
+  ],
+  "changed_files": [
+    "review/records/mapping-C8-B521-meteorology_1-folio-265.json",
+    "review/coverage/meteorology_1.json",
+    "review/batches/C8-B521.json",
+    "review/evidence/pilot/c8-b521-weather-folio-265.png"
+  ],
+  "reviewed_pdf_pages": [
+    280
+  ],
+  "record_ids": [
+    "mapping-C8-B521-气象_1-folio-265"
+  ],
+  "observations": [
+    "Read native footer 265 on PDF 280. Adjacent PDF 279 and 281 already carry direct observations."
+  ],
+  "next_action": "Keep text and publication status unchanged; use native folios in subsequent review."
+}
