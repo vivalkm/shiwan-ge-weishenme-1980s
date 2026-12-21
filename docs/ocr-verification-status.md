@@ -84,6 +84,9 @@ Validation for MN-004: the reader build emitted 188 dated notes, and Edge
 verified the seven article routes, note text, and reference links at desktop
 and mobile widths.
 
+Validation for MN-005: the reader build emitted 195 dated notes. Edge verified
+all eight routes, including the updated crab locomotion note, at both widths.
+
 ## Scan follow-up checkpoint
 
 - [C8-B526](../ebook/review/batches/C8-B526.json) — 医学 II 118《为什么断手可以再植？》，PDF 213–216／印刷 199–202。逐段校订，核实鲍约瑟署名及邻篇篇界，恢复三组原图，关闭 F171。按本次编辑决定正常收录历史原文和原图。
