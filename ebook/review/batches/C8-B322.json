@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B322",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:042"
+  ],
+  "pdf_pages": [
+    95,
+    96,
+    97
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:042": "bba14ab5072c3af7efa98896873c277041eb9599eb576512c8095381e0a63212"
+  },
+  "created_at": "2026-12-21T01:26:23.149Z",
+  "completed": [],
+  "remaining": [
+    "植物_2:042"
+  ],
+  "findings": [
+    "F035"
+  ],
+  "unresolved": [
+    "F035 is unchanged. Only the independent soil-temperature clause was compared; no full verification, source extent change, or publication change."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/042.json",
+    "review/records/article-C8-B322-plants_2-042-partial.json",
+    "review/batches/C8-B322.json"
+  ],
+  "reviewed_pdf_pages": [
+    96
+  ],
+  "record_ids": [
+    "article-C8-B322-植物_2-042-partial"
+  ],
+  "observations": [
+    "Native PDF96 / printed81 unrotated Rect(107,453,648,526) at 1.70× grayscale, rendered PNG SHA256 ba45dd12dc792ded448dccd978023557540dfede47ddca43e0f2cd5eb132fd86. Crop isolates the ordinary p004 soil-temperature lines. Only the dropped 的 was restored."
+  ],
+  "next_action": "Retain the existing hold and unverified reader disposition; later corrections require independently checked source."
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B325-地学_1-024-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:024",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "8c4e2eb8cd277a0bae336009d4261b79417769d6fdddb829999b709a8ed72a8f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:28:39.484Z",
+  "method": "Renewed the complete C6-B114 native check for a structural-only correction. Confirmed the panorama under the title in native PDF65, visually matched the complete original raster, and left wording, descriptive labels, all artwork files, credits and extent unchanged.",
+  "pdf_pages": [
+    65,
+    66,
+    67
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig023",
+      "before": "after p001",
+      "after": "before p001, immediately below the title",
+      "why": "PDF65 prints the full panorama between the two-line heading and the opening paragraph. The existing raster and its accessible description are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 65,
+      "view": "full_page",
+      "note": "Printed p52: the Himalayan panorama is printed directly below the two-line title and above the first line of p001. The full existing raster corresponds to the source, with mountain and cloud edges intact. The other artwork and text on this page remain in their existing order."
+    },
+    {
+      "pdf_page": 66,
+      "view": "full_page",
+      "note": "Printed page 53; original scan shows 地学_1:024."
+    },
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed page 54; original scan shows 地学_1:024 then 地学_1:025."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b325-himalaya-panorama-under-title.png",
+      "sha256": "18194577ba6fc32fddcd2c50eec32b45f670826e37a35d4fbcfdccd55bc56b64",
+      "pdf_pages": [
+        65
+      ]
+    }
+  ]
+}

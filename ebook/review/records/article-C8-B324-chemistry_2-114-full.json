@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B324-化学_2-114-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:114",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "8c5834caf481ec51fb4e12599c85cd114bfb75c87aa05ed5e348b9097a5d422d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:27:49.168Z",
+  "method": "Compared the live figure position and accessible description with the original PDF233–234 / printed220–221 for an already verified article. Relocated the existing upper-right drawing to its native paragraph and included its literal labels for screen readers. Kept original prose, page extent, figure bytes, and printed art unchanged.",
+  "pdf_pages": [
+    233,
+    234
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig007 inline order and accessible description",
+      "before": "The generic 牛奶不透明的示意 description lacked original visible labels, and the image came after p003, at the end of the article.",
+      "after": "Placed fig007 between p002 and p003; neutral accessible description: 牛奶滴示意，标有“光”“奶油滴”和“酪素”。",
+      "why": "Native PDF234 places the illustration beside the earlier text, before p003. The three stated labels are readable on the original drawing and no inferred arrow mechanism or new visible caption was added."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "Printed220, Rect(44,545,667,948): native title and opening paragraph, then p001a begins and will carry over to next page."
+    },
+    {
+      "pdf_page": 234,
+      "view": "full_page",
+      "note": "Printed221, Rect(48,88,666,930) shows figure beside the p001a continuation and p002, above p003 and original 叶永烈 credit. Rect(374,105,625,357) gives readable 光、奶油滴、酪素 printed in the native drawing. Next article begins underneath."
+    }
+  ],
+  "images": []
+}

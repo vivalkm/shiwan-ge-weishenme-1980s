@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B323",
+  "status": "complete",
+  "volume_id": "动物_2",
+  "article_ids": [
+    "动物_2:035"
+  ],
+  "pdf_pages": [
+    74,
+    75,
+    76,
+    77
+  ],
+  "input_pdf_sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+  "input_article_sha256": {
+    "动物_2:035": "16e1215f8f91bb723408accfaf858be3d94e8dec0008f29a2e06c9914f8bb820"
+  },
+  "created_at": "2026-12-21T01:26:38.640278+00:00",
+  "completed": [
+    "动物_2:035"
+  ],
+  "sealed_articles": {
+    "动物_2:035": "article-C8-B323-动物_2-035-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/animals_2/035.json",
+    "review/records/article-C8-B323-animals_2-035-full.json",
+    "review/batches/C8-B323.json",
+    "review/evidence/pilot/c8-b323-seabirds-anchor.png"
+  ],
+  "reviewed_pdf_pages": [
+    74,
+    75
+  ],
+  "record_ids": [
+    "article-C8-B323-动物_2-035-full"
+  ],
+  "observations": [
+    "Existing early seabird illustration returned to its native format-relative paragraph anchor. Exact text concatenation and asset hash confirmed."
+  ],
+  "next_action": "Integrate the fidelity reseal in normal reader build, no shared registry updates."
+}
