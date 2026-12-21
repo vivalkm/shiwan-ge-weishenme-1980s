@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B392-物理_1-012-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:012",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "2919764ca993ed705d0ff2035a0efd28fc5298521d0b69c69a89f9e36e9e611d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T02:45:09.952Z",
+  "method": "Compared complete single native article on PDF37–38 including title, body, original paired figure, byline and adjacent boundaries. Neither formula nor separate figure caption appears. Exact scanned illustration previously checked in C8-B054 and reused without pixel change. Historical driving claims are archived prose; use a prominent separate modern correction.",
+  "pdf_pages": [
+    37,
+    38
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "支持车身平衡",
+      "after": "支持车身的平衡",
+      "why": "Restored the single grammatical particle 的 that is visible in native copy."
+    },
+    {
+      "target": "p004",
+      "before": "立刻停住时候",
+      "after": "立刻停住的时候",
+      "why": "Restored the single grammatical particle 的 that is visible in native copy."
+    },
+    {
+      "target": "p004",
+      "before": "如果汽车刹车",
+      "after": "如果汽车的刹车",
+      "why": "Restored the single grammatical particle 的 that is visible in native copy."
+    },
+    {
+      "target": "p005",
+      "before": "才把汽车后轮",
+      "after": "才把汽车的后轮",
+      "why": "Restored the single grammatical particle 的 that is visible in native copy."
+    },
+    {
+      "target": "fig-braking-cartoons",
+      "before": "Standalone article gallery copy of the verified image",
+      "after": "Same verified native paired image inline at PDF37 turn after p003/before p004",
+      "why": "Printed at the lower foot of folio23, no separately printed caption. Exact existing validated binary reused; remove only redundant legacy gallery entry."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 37,
+      "view": "full_page",
+      "note": "Printed folio 23: compared the distinct native title and all p001–p003 prose. Scanned lower-page uncaptained paired illustrations are complete and belong only to this article. Reused the exact native artwork previously validated in C8-B054 after p003, ahead of the next leaf."
+    },
+    {
+      "pdf_page": 38,
+      "view": "full_page",
+      "note": "Printed folio 24: compared all p004–p006 prose and original 王燮山 credit before a distinct next heading. Historical claim remains exactly documentary, not modern driving or bicycle guidance."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b392-braking-heading.png",
+      "sha256": "a824d05575ee64290c87f04dbe2aef5ccbea7906d763e76c60d4a7719d21202f",
+      "pdf_pages": [
+        37
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b392-braking-byline.png",
+      "sha256": "e4ea595008c4fd3bf54d5802f562845976c361e898aa12e0b47060e6a8af82a3",
+      "pdf_pages": [
+        38
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b392-braking-balance-ocr.png",
+      "sha256": "eb227141bc9245f6417aa0b27d5779c660171841bee715fae0412b8caef682e8",
+      "pdf_pages": [
+        37
+      ]
+    }
+  ]
+}
