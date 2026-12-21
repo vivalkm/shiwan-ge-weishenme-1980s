@@ -9,18 +9,18 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,854 |
-| Searchable reader entries | 1,854 |
-| Figures in the reader | 2,935 |
+| Scan-verified original articles | 1,857 |
+| Searchable reader entries | 1,857 |
+| Figures in the reader | 2,939 |
 | Sourced modern notes (not including contextual safety notes) | 184 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 73 |
+| Review-index entries without an available reader article | 70 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-64 legacy rows for review, not a count of missing independent originals.
+61 legacy rows for review, not a count of missing independent originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -261,6 +261,9 @@ question for manual review rather than counting a partial fix as admission.
 - 全文核对：[C8-B507](../ebook/review/batches/C8-B507.json) — 天文 I 096 陨石鉴定，PDF229–231／原书215–217；核对十二段、署名和原图，实验室鉴定方法旁加现代提示。
 - 全文核对：[C8-B509](../ebook/review/batches/C8-B509.json) — 植物 II 008 棉花育种，PDF30–31／原书15–16；核对五段、署名与两幅原图，恢复同位素标记并补注安全语境。
 - 全文核对：[C8-B506](../ebook/review/batches/C8-B506.json) — 化学 I 014 水的组成，PDF49–52／原书35–38；恢复原书分段、署名和完整实验图，旧演示旁加现代提示。
+- 全文核对：[C8-B510](../ebook/review/batches/C8-B510.json) — 植物 II 030 棉籽脱绒，PDF73–75／原书58–60；恢复杨春珍署名及完整原图，补记录印刷第59页，专业加工段另加提示。
+- 全文核对：[C8-B511](../ebook/review/batches/C8-B511.json) — 化学 I 089 煤气灯纱罩，PDF192–193／原书178–179；核对八段、署名和两幅原图，说明旧式纱罩的材料风险。
+- 全文核对：[C8-B513](../ebook/review/batches/C8-B513.json) — 植物 II 095 无籽西瓜，PDF194–196／原书179–181；核对六段及谢云桂署名，恢复完整对照图，历史试剂段加补注。
 - Next: 优先复核未收录条目。标准课堂演示并非排除依据；按原页判断具体内容，将实验室安全说明放在相关段落旁，不改原文。疑点仍按篇名、原页和具体问题提交 Lincoln。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。

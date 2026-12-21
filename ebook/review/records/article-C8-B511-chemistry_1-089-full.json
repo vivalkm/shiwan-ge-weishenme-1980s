@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B511-化学_1-089-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:089",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "e8336fb93a6f25c1993cd7c051fe1315f9bd955cde311e058fb6b2c02ecd6515",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:59:20.190Z",
+  "method": "逐行对照原页 PDF192–193（印刷178–179），核实独立标题、八段原文、叶永烈署名、两幅无独立图注的插图及篇界。文中是民用灯具材料旧例、一般工业应用及原料常识，没有化学提取、浓缩、核燃料制造路线、反应堆控制或武器操作。原书注音、公式及表格均无。",
+  "pdf_pages": [
+    192,
+    193
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003,p004",
+      "before": "苧麻、两处标点和虚词漏缺",
+      "after": "恢复原页「苎麻」及逗号和「的」",
+      "why": "复核PDF192正文和跨页 193 开头。"
+    },
+    {
+      "target": "p008",
+      "before": "纯净钍、银白色金属",
+      "after": "纯净的钍、银白色的金属",
+      "why": "PDF193文末两处「的」原印可辨。"
+    },
+    {
+      "target": "illustrations",
+      "before": "两旧图库条目，第二条将材料名误作另列图注",
+      "after": "恢复完整原图并置回段落附近；原图内标字不重作图注",
+      "why": "第一幅在印刷178左下，第二幅在印刷179上方，旧图库并入正文避免重复。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 192,
+      "view": "full_page",
+      "note": "印刷178：上半邻篇已结束后另起本题。p001–003 和 p004前部；原煤油灯图裁 [41,649,205,893]，SHA-256 da858749823694fdeded397f31569b398368b29e04a71f7c21a58df206e878c7。"
+    },
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "印刷179：第二幅原书过程示意含图内文字、不另印图注，裁 [162,168,622,326]、SHA-256 bb9ef9a8bfb1ae39b9dcf3d7d36db81336238fa7b08f29d10ae1c3cd0e6b4d43。p004 接续，再至 p008 与叶永烈署名；PDF194 另起蓝黑墨水篇不纳入。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b511-chemistry-1-089-heading.png",
+      "sha256": "4ebdb19d314e96a1be2fc92d3dfdca225428397da47fa40f7ef2571231a0aead",
+      "pdf_pages": [
+        192
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b511-chemistry-1-089-byline.png",
+      "sha256": "07db6f5c8e98bebe7312028d4e6c758be425778c6e92d53a1cf258b666862b0f",
+      "pdf_pages": [
+        193
+      ]
+    }
+  ]
+}

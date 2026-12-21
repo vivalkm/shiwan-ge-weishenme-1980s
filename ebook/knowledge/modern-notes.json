@@ -8738,6 +8738,93 @@
           "p023b"
         ]
       }
+    },
+    {
+      "articleId": "植物_2:030",
+      "articleTitle": "为什么棉籽脱绒播种有好处？",
+      "contentSha256": "6de307cc851ea6f2dc36466f7085fd8f751db334e373f9fdcd88856013fa3005",
+      "note": {
+        "text": "「脱绒」去的是棉籽表面的短绒。原书介绍的是过去的专业种子加工，不是家庭播种指南。处理种子应选有明确用途标签的产品，不要自行复配旧式处理药剂。",
+        "sources": [
+          {
+            "title": "美国国家职业安全卫生研究所：硫酸的接触危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0577.html"
+          },
+          {
+            "title": "美国环境保护署：农药标签与安全用法",
+            "url": "https://www.epa.gov/pesticide-labels/introduction-pesticide-labels"
+          }
+        ],
+        "safety": {
+          "warning": "下面文字与插图说明的是专业加工。浓硫酸和飞溅的酸液会严重灼伤皮肤和眼睛，酸雾也会伤及呼吸道。不要照原书处理种子，也不要自行配用后文的旧式药剂。",
+          "affectedBlocks": [
+            "p002",
+            "fig-historical-delinting",
+            "p003"
+          ]
+        },
+        "protectedBlocks": [
+          "p002",
+          "p003"
+        ]
+      }
+    },
+    {
+      "articleId": "化学_1:089",
+      "articleTitle": "煤气灯纱罩为什么烧不坏？",
+      "contentSha256": "e8336fb93a6f25c1993cd7c051fe1315f9bd955cde311e058fb6b2c02ecd6515",
+      "note": {
+        "text": "白炽纱罩发出的亮光主要来自被火焰加热的固体，而非放射性本身。某些旧式纱罩含有放射性的钍；原书讲的是历史用料和用途，不代表现代同类产品都含钍。",
+        "sources": [
+          {
+            "title": "美国环境保护署：消费品及旧钍纱罩的辐射",
+            "url": "https://www.epa.gov/radiation/frequent-questions-radiation-sources"
+          },
+          {
+            "title": "美国环境保护署：钍及吸入粉尘的危害",
+            "url": "https://www.epa.gov/radiation/radionuclides"
+          }
+        ],
+        "safety": {
+          "warning": "下段及插图记述旧式纱罩生产和点灯，不是家庭实验。旧纱罩可能含钍，不要拆开、磨碎或加热来试验，避免吸入或吞入粉尘。",
+          "affectedBlocks": [
+            "p004",
+            "fig002"
+          ]
+        },
+        "protectedBlocks": [
+          "p004"
+        ]
+      }
+    },
+    {
+      "articleId": "植物_2:095",
+      "articleTitle": "怎样培育无籽西瓜？",
+      "contentSha256": "d07cdc6984a7add60fb5ad8b6d4faed87abb5efb95e331acd42fe59e031f405e",
+      "note": {
+        "text": "无籽西瓜通常是二倍体与四倍体杂交得来的三倍体。三倍体不容易形成成熟种子，但开花后仍需授粉才能正常结果。果肉中的白色软片多是未发育成熟的种皮。",
+        "sources": [
+          {
+            "title": "伊利诺伊大学推广部：三倍体西瓜和未发育的种皮",
+            "url": "https://extension.illinois.edu/gardening/watermelon"
+          },
+          {
+            "title": "美国中毒控制中心：秋水仙碱中毒风险",
+            "url": "https://www.poison.org/articles/gout-medicines-they-stop-the-pain-but-watch-out-for-toxicity"
+          }
+        ],
+        "safety": {
+          "warning": "下文记述专业育种史，不是家庭种植方法。秋水仙碱有严重中毒风险，不要自行配制、接触或用它处理种子。想种无籽西瓜，应选正规的无籽品种种子或种苗。",
+          "affectedBlocks": [
+            "p003",
+            "p004"
+          ]
+        },
+        "protectedBlocks": [
+          "p003",
+          "p004"
+        ]
+      }
     }
   ]
 }

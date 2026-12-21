@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B510",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:030"
+  ],
+  "pdf_pages": [
+    73,
+    74,
+    75
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:030": "c416dab2fad64556d2471ad189546fee97529f2cbe27f8f2444e6a7f1825fb93"
+  },
+  "created_at": "2026-12-21T19:59:23.729Z",
+  "completed": [
+    "植物_2:030"
+  ],
+  "sealed_articles": {
+    "植物_2:030": "article-C8-B510-植物_2-030-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F034"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/030.json",
+    "review/records/article-C8-B510-plants_2-030-full.json",
+    "review/records/mapping-C8-B510-plants-2-74-folio.json",
+    "review/findings/F034.json",
+    "review/batches/C8-B510.json",
+    "assets/restored/plants_2/030-cottonseed-delinting.png",
+    "review/evidence/pilot/c8-b510-plants-2-030-p0075-byline.png",
+    "review/evidence/pilot/c8-b510-plants-2-030-p0074-folio.png",
+    "source/context/illus.json",
+    "review/coverage/plants_2.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    73,
+    74,
+    75
+  ],
+  "record_ids": [
+    "article-C8-B510-植物_2-030-full",
+    "mapping-C8-B510-plants-2-74-folio"
+  ],
+  "observations": [
+    "核对五段正文及原书署名，归回完整原图；旧重复图不进入阅读器。",
+    "PDF 74 印刷 59 由本批单独核实，既有 PDF 73 / 75 印刷页码保留。"
+  ],
+  "next_action": "确认阅读器全文、插图及针对旧浓酸工艺和旧种子处理说法的安全提示。"
+}

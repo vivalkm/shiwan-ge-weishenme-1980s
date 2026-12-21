@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B510-植物_2-030-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:030",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "6de307cc851ea6f2dc36466f7085fd8f751db334e373f9fdcd88856013fa3005",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:59:23.729Z",
+  "method": "逐段对照 PDF 73–75（原书 58–60），核实五段正文、历史数字、杨春珍署名、唯一完整原图及篇目边界。原书集中介绍民用棉种加工和播种；涉及浓酸工业工艺及旧农药说法，需另置现代安全说明，不给原文新增条件。",
+  "pdf_pages": [
+    73,
+    74,
+    75
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "沈继丕",
+      "after": "杨春珍",
+      "why": "印刷 60 本文结尾署名；沈继丕在印刷 58 为上篇作者。"
+    },
+    {
+      "target": "p001",
+      "before": "脱绒方法很多",
+      "after": "脱绒的方法很多",
+      "why": "PDF [73] 原书逐字比对。"
+    },
+    {
+      "target": "p003",
+      "before": "硫酸脱绒好处很多",
+      "after": "硫酸脱绒的好处很多",
+      "why": "PDF [73, 74] 原书逐字比对。"
+    },
+    {
+      "target": "p004",
+      "before": "硫酸脱绒第二个好处",
+      "after": "硫酸脱绒的第二个好处",
+      "why": "PDF [74] 原书逐字比对。"
+    },
+    {
+      "target": "p005",
+      "before": "硫酸脱绒第三个好处；断奎或塔餅花",
+      "after": "硫酸脱绒的第三个好处；断垄或塔饼花",
+      "why": "PDF [74, 75] 原书逐字比对。"
+    },
+    {
+      "target": "fig-historical-delinting",
+      "before": "旧索引仅有页底裁片，误收邻近正文为图注。",
+      "after": "恢复一幅完整左下加右栏构图，原图文字保留；不另造图注。",
+      "why": "印刷 59 的各图块构成同一原图；保留相对位置并去掉相邻正文。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "印刷 58：上篇沈继丕署名后另起本题；p001、p002、p003 开头。"
+    },
+    {
+      "pdf_page": 74,
+      "view": "full_page",
+      "note": "印刷 59：p003 续、p004、p005 起；右栏与页底为唯一原图。保留 PDF 点 [508,195,647,800] 与 [299,800,647,914] 中的原图像素，合并坐标 [299,195,647,914]，2.2 倍灰度；未移动各图块。"
+    },
+    {
+      "pdf_page": 75,
+      "view": "full_page",
+      "note": "印刷 60：p005 续及杨春珍署名；下题为《棉花育苗移栽有什么好处？》。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b033-cotton-title.png",
+      "sha256": "42f8a900a74a16ad044fad799dd5526d1c8d117eba40ca9206c7c8c6e39b3feb",
+      "pdf_pages": [
+        73
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b510-plants-2-030-p0075-byline.png",
+      "sha256": "d9af1c9e3634027a2484af201b4e1f862bbcb1bef7f4949f337752578fa3dd8a",
+      "pdf_pages": [
+        75
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b510-plants-2-030-p0074-folio.png",
+      "sha256": "6d9f4d14ee70779f42ad8bfa0d1db5a739df19a17cbb8b003881442eee852a1a",
+      "pdf_pages": [
+        74
+      ]
+    }
+  ]
+}

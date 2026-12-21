@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C8-B513",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:095"
+  ],
+  "pdf_pages": [
+    194,
+    195,
+    196
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:095": "48741f4921d08fd4aedc515cf6fe5dc1e51755b8a32d3315f61ccef34cbe7b45"
+  },
+  "created_at": "2026-12-21T20:00:46.495Z",
+  "completed": [
+    "植物_2:095"
+  ],
+  "sealed_articles": {
+    "植物_2:095": "article-C8-B513-植物_2-095-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F048"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/植物_2/095.json",
+    "review/findings/F048.json",
+    "source/context/illus.json",
+    "review/coverage/植物_2.json",
+    "assets/restored/植物_2/095-watermelon-ploidy-comparison.png",
+    "review/evidence/mapping/c8-b513-plants-2-p0194-folio.png",
+    "review/evidence/mapping/c8-b513-plants-2-p0195-folio.png",
+    "review/evidence/mapping/c8-b513-plants-2-p0196-folio.png",
+    "review/evidence/pilot/c8-b513-plants-2-095-title.png",
+    "review/evidence/pilot/c8-b513-plants-2-095-byline.png",
+    "review/evidence/pilot/c8-b513-plants-2-095-next-heading.png",
+    "review/records/article-C8-B513-植物_2-095-full.json",
+    "review/records/mapping-C8-B513-植物_2-folios-179-181.json",
+    "review/batches/C8-B513.json"
+  ],
+  "reviewed_pdf_pages": [
+    194,
+    195,
+    196
+  ],
+  "record_ids": [
+    "article-C8-B513-植物_2-095-full",
+    "mapping-C8-B513-植物_2-folios-179-181"
+  ],
+  "observations": [
+    "校对六个原段和唯一原图，清除旧图误归属，保留正文原有育种历史；范围不涉及任何针对人或病原体的使用，F048 由专项复核及独立风险补注取代。"
+  ],
+  "next_action": "确认侧栏、原文、图、原文和补注区分及两篇相邻文章不变。"
+}

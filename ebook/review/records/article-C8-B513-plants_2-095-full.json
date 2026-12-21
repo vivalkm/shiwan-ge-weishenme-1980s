@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:00:46.495Z",
+  "id": "article-C8-B513-植物_2-095-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:095",
+  "content_sha256": "d07cdc6984a7add60fb5ad8b6d4faed87abb5efb95e331acd42fe59e031f405e",
+  "result": "verified",
+  "method": "逐段比对 PDF194–196／印刷179–181 的独立题名、六原段、署名、跨页、省漏及唯一原图。确认无独立原书注音、公式或表格。该段仅陈述西瓜种子或幼芽的历史植物育种处理，不涉及意图使人暴露、试剂制备、病原体或有害生物传播；危险试剂的专业限制另置现代补注。",
+  "pdf_pages": [
+    194,
+    195,
+    196
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "旧 OCR 有漏字或标点偏差",
+      "after": "原页助词与标点已恢复",
+      "why": "对照 PDF 195。保留原书的育种内容及历史判断，不把补注混进正文。"
+    },
+    {
+      "target": "p003",
+      "before": "旧 OCR 有漏字或标点偏差",
+      "after": "原页助词与标点已恢复",
+      "why": "对照 PDF 195。保留原书的育种内容及历史判断，不把补注混进正文。"
+    },
+    {
+      "target": "p004",
+      "before": "旧 OCR 有漏字或标点偏差",
+      "after": "原页助词与标点已恢复",
+      "why": "对照 PDF 196。保留原书的育种内容及历史判断，不把补注混进正文。"
+    },
+    {
+      "target": "p006",
+      "before": "旧 OCR 有漏字或标点偏差",
+      "after": "原页助词与标点已恢复",
+      "why": "对照 PDF 196。保留原书的育种内容及历史判断，不把补注混进正文。"
+    },
+    {
+      "target": "illustrations",
+      "before": "旧图夹入上一篇两份插画及无关正文 OCR",
+      "after": "本篇仅保留一幅完整倍性比较原图，在 p002 后显示",
+      "why": "PDF194 两幅瓜果环境图均属 :094，已经正确显示。PDF195 图是唯一全套比较图，三个倍性标签原样保留，无独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b513-plants-2-p0194-folio.png",
+      "sha256": "c1606e72f03fcf3c15131cb4e90e25db390cef70cfe26d09b5795d48d718b28f",
+      "pdf_pages": [
+        194
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b513-plants-2-p0195-folio.png",
+      "sha256": "43c411fe090a2089e570aab01b268132204d326a5aadcb423c1c13024375a2d3",
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b513-plants-2-p0196-folio.png",
+      "sha256": "cb71340e002f9bef1245a329b5654c0de555183bfcda3b2e070d74d5a9720bd5",
+      "pdf_pages": [
+        196
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b513-plants-2-095-title.png",
+      "sha256": "f1fc6d1e3b61f66617aa80618d7bbd4108907bee19bfa0e1206652b4401721f3",
+      "pdf_pages": [
+        194
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b513-plants-2-095-byline.png",
+      "sha256": "44badc46d4deaa558d3e499cb8dd9c4fefa31e42a36a0cd6a51de5ff8389bca5",
+      "pdf_pages": [
+        196
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b513-plants-2-095-next-heading.png",
+      "sha256": "b2cab32249e2eed25c9b96121c8a9a406265ee0a060b8361d237ff45f57ec9a4",
+      "pdf_pages": [
+        196
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "印刷179：前篇署名及两图之后另起本篇题名，核实 p001 起首。前篇两图不纳入本篇。"
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "印刷180：核实 p001 续、p002、p003；唯一原图原生 PDF 矩形 [44,363,350,574]，242 dpi 灰度 SHA-256 22a51718e673bd511bb625342eaed9cdadec507b8a39ef46155a9c82585f216a。"
+    },
+    {
+      "pdf_page": 196,
+      "view": "full_page",
+      "note": "印刷181：核实 p004–p006、谢云桂署名及下篇《怎样鉴别西瓜的生熟？》的篇界。"
+    }
+  ]
+}
