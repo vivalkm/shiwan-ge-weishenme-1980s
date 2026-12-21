@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B527-植物_2-123-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:123",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "ff18dee197c9f2e20ff1ee1948bc79157b5bd7168e4e7c906899080293b53090",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T22:53:29.817895Z",
+  "method": "逐段对照 PDF244–245／印229–230；恢复独立题名、五段、卞咏梅署名、一幅原书插图及篇界。无独立图注、公式表格或原书注音。原页的旧食品保存、健康及体外抑菌说法保留并独立作注。",
+  "pdf_pages": [
+    244,
+    245
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title,source,blocks,author",
+      "before": "旧底稿合并菜叶与大蒜，署名误作卞味梅",
+      "after": "大蒜独立原篇、五段与卞咏梅署名",
+      "why": "PDF244–245，菜叶篇已独立为 :153。"
+    },
+    {
+      "target": "fig001",
+      "before": "混有前一篇插图和错误图注",
+      "after": "恢复鱼和大蒜图，无原图注",
+      "why": "PDF244按原页裁图"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 244,
+      "view": "full_page",
+      "note": "印229：标题、首段及第二段开头；鱼和大蒜图裁 [389,796,641,891]，SHA-256 06372725b2bc346bcba9c30c1388cf3510709091b92832e1c84024f0b14acf44。"
+    },
+    {
+      "pdf_page": 245,
+      "view": "full_page",
+      "note": "印230：第二段其余、第三至第五段、卞咏梅署名及原页页码。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b527-plants-2-123-title.png",
+      "sha256": "02ed99a6ba1ac4c5c6ad566ca70a36340c5cca18c18b7b92b9331be249b3de77",
+      "pdf_pages": [
+        244
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b527-plants-2-123-author.png",
+      "sha256": "f0edf9c7b40aa8576c637ad966e419f71ecaca34e05ee03dd2cf2eedcb405ad8",
+      "pdf_pages": [
+        245
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b527-plants-2-p0245-folio.png",
+      "sha256": "88c062972d15ca65fd4b752e3bf9bb060d12b1d3395fcadd034618fa836051bd",
+      "pdf_pages": [
+        245
+      ]
+    }
+  ]
+}

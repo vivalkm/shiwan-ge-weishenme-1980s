@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,863 |
-| Searchable reader entries | 1,863 |
-| Figures in the reader | 2,948 |
+| Scan-verified original articles | 1,864 |
+| Searchable reader entries | 1,864 |
+| Figures in the reader | 2,949 |
 | Dated modern notes bound to verified originals | 201 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 64 |
+| Review-index entries without an available reader article | 63 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-55 legacy rows for review, not a count of missing independent originals.
+54 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-213 now have a verified full-text route, 8 have their independent originals
+214 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 55 are still open (35 editorial holds and 20 earlier-batch
+owner. The other 54 are still open (34 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -93,6 +93,8 @@ all six note routes at both widths. The single warning precedes the historical
 passage in Animals I 029, and the passage is excluded from generated search data.
 
 ## Scan follow-up checkpoint
+
+- [C8-B527](../ebook/review/batches/C8-B527.json) — 植物 II 123《为什么大蒜有抑菌作用？》对照 PDF 244–245（原书229–230），独立校对五段、卞咏梅署名和鱼与大蒜原图；旧健康说法另加现代补注，关闭 F052。
 
 - [C8-B526](../ebook/review/batches/C8-B526.json) — 医学 II 118《为什么断手可以再植？》，PDF 213–216／印刷 199–202。逐段校订，核实鲍约瑟署名及邻篇篇界，恢复三组原图，关闭 F171。按本次编辑决定正常收录历史原文和原图。
 

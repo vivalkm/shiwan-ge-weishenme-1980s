@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B527",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:123"
+  ],
+  "pdf_pages": [
+    244,
+    245
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:123": "8decc2b491a1c219e822425ed104fb8400219a86a6afa6545c1e284237f2871f"
+  },
+  "created_at": "2026-12-21T22:53:29.817895Z",
+  "completed": [
+    "植物_2:123"
+  ],
+  "sealed_articles": {
+    "植物_2:123": "article-C8-B527-植物_2-123-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F052"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/123.json",
+    "source/context/illus.json",
+    "review/coverage/plants_2.json",
+    "review/findings/F052.json",
+    "knowledge/modern-notes.json",
+    "review/records/article-C8-B527-植物_2-123-full.json",
+    "review/records/mapping-C8-B527-植物_2-folio-230.json",
+    "review/batches/C8-B527.json",
+    "assets/restored/植物_2/123-garlic-fish.png",
+    "review/evidence/pilot/c8-b527-plants-2-123-title.png",
+    "review/evidence/pilot/c8-b527-plants-2-123-author.png",
+    "review/evidence/mapping/c8-b527-plants-2-p0245-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    244,
+    245
+  ],
+  "record_ids": [
+    "article-C8-B527-植物_2-123-full",
+    "mapping-C8-B527-植物_2-folio-230"
+  ],
+  "observations": [
+    "从旧合并稿中校出大蒜篇，两页五段、一图与卞咏梅署名。食品及健康旧说附现代注。"
+  ],
+  "next_action": "构建并验证阅读器全文、原图与补注。"
+}
