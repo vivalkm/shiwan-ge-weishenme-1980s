@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:04:31.415Z",
+  "id": "article-C8-B516-化学_2-041-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:041",
+  "content_sha256": "eb89fea14f6dc9c499f8c31cf7d92097eadf2260c07943d97f035d19f905c213",
+  "result": "verified",
+  "method": "逐行核对 PDF 99–101（印刷 86–88）的七段正文、原题与实际篇界。两处跨页段已定位，原文无插图、表格、单独公式或注音。署名末字在原印仍不够明确，按书编约定以留空处理并保留署名裁图。",
+  "pdf_pages": [
+    99,
+    100,
+    101
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001/p007",
+      "before": "开篇两段并为一段，原印数字和数处助词不精确",
+      "after": "恢复七段结构；按原印改数字并恢复助词",
+      "why": "PDF99 以原印数字为准，PDF100 明示下一段缩进。"
+    },
+    {
+      "target": "p002–p006",
+      "before": "个别错字、漏字及误增助词",
+      "after": "恢复 PDF100–101 的原字和段界",
+      "why": "逐行比对，不现代表述、不改原文史料立场。"
+    },
+    {
+      "target": "author",
+      "before": "空值",
+      "after": "空值",
+      "why": "PDF101 原署名前两字可见，末字无法排除相似字形；不猜录或继承前篇作者。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "印刷86：原题跨两行，无逗号，完整中文问号；在祝沛然署名之后另起，p001 开头向下一页延续。"
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "印刷87：核对 p001 续文与其后独立缩进。全文是卫星入轨和热防护的一般解释，旧材料列举无配方用量、涂层参数或制造测试设置。"
+    },
+    {
+      "pdf_page": 101,
+      "view": "full_page",
+      "note": "印刷88：p004 续完后另起 p005、p006，末句为一般应用列举，无武器结构及操作；保留署名证据但不猜末字，随后另起萤火虫篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b516-chemistry-2-041-title.png",
+      "sha256": "0d2a10903f206950f03d6ca290d567c36b44761f7f2c357a1d2b2046b50d6449",
+      "pdf_pages": [
+        99
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b516-chemistry-2-041-folio87.png",
+      "sha256": "190a7d64da9ed03d8eaf1e64f13369e7e7bda0bfe927684a48fc3a21680396c4",
+      "pdf_pages": [
+        100
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b516-chemistry-2-041-byline.png",
+      "sha256": "53ff5a621c9647778314ef4c685b6f3613933606424226bdf7d04b836e1c8bed",
+      "pdf_pages": [
+        101
+      ]
+    }
+  ]
+}

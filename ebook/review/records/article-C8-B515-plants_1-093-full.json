@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B515-植物_1-093-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:093",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "3355a0aafc1b2d2d4a23817eedcb9db1ff1ba05a74dd0e50dce437ff6a59f433",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T20:03:55.315086+00:00",
+  "method": "逐行核对 PDF228–229（印刷213–214）原书篇名、五段正文、卞咏梅署名及有图内标签的两幅图。前后篇界独立；无独立公式、表格或原书单列注音。原书民俗与历史农艺说法另外加现代提示。",
+  "pdf_pages": [
+    228,
+    229
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "很久历史",
+      "after": "很久的历史",
+      "why": "PDF228 印有「的」。"
+    },
+    {
+      "target": "p003",
+      "before": "天南星科植物多年生",
+      "after": "天南星科植物，多年生",
+      "why": "PDF228 印有逗号。"
+    },
+    {
+      "target": "p003",
+      "before": "可挥发芳香油",
+      "after": "可挥发的芳香油",
+      "why": "PDF228 印有「的」。"
+    },
+    {
+      "target": "p004",
+      "before": "有名针灸",
+      "after": "有名的针灸",
+      "why": "PDF229 印有「的」。"
+    },
+    {
+      "target": "p005",
+      "before": "简单土农药",
+      "after": "简单的土农药",
+      "why": "PDF229 印有「的」。"
+    },
+    {
+      "target": "p005",
+      "before": "它们里面化学物质",
+      "after": "它们里面的化学物质",
+      "why": "PDF229 印有「的」。"
+    },
+    {
+      "target": "figures",
+      "before": "两图归在篇末",
+      "after": "全图与原图内标签保留，分别在相邻段落恢复。",
+      "why": "原图与正文环排；标签在原图内，避免第二份可见图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 228,
+      "view": "full_page",
+      "note": "印刷213：篇首、p001–p002 与 p003 前半；两幅原图的图内标签艾和菖蒲保留。全艾图复用 B058 裁；菖蒲完整原图 PDF Rect(443,548,637,879) 2.8× 灰度 SHA-256 62d063500420a091fcc8fe5f6d464487a462aeeed573be1e28da7e9ca6354f62。"
+    },
+    {
+      "pdf_page": 229,
+      "view": "full_page",
+      "note": "印刷214：p003 续文，p004、p005、卞咏梅署名；随后的冬虫夏草另有独立篇名，不属本篇。页码已有 mapping-C6-B216-229-folio。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b515-plants-1-p0228-folio.png",
+      "sha256": "56d4f30743f5e1fe2d5ee1f9654e3c7051a3d67b4736284395c0098cecb200b8",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b515-mugwort-title.png",
+      "sha256": "6733057e0e38b5be3e7e0c1e599cd257dcfe57ae928497bc230b7439a8c4ede0",
+      "pdf_pages": [
+        228
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b515-bian-yongmei-byline.png",
+      "sha256": "48c54b0436317b0dfc0acb2e5f44b21ac5e46975cfce2e3db603fb8fdd6ae201",
+      "pdf_pages": [
+        229
+      ]
+    }
+  ]
+}
