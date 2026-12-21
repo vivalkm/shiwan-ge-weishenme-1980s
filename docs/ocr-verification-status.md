@@ -9,9 +9,9 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,789 |
-| Searchable reader entries | 1,789 |
-| Figures in the reader | 2,834 |
+| Scan-verified original articles | 1,790 |
+| Searchable reader entries | 1,790 |
+| Figures in the reader | 2,835 |
 | Sourced modern notes (not including contextual safety notes) | 172 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
@@ -174,6 +174,7 @@ question for manual review rather than counting a partial fix as admission.
 - 最近全文收录：医学 II 093。对照 PDF 163–164 核实原文、徐新民署名及两幅原图；历史加碘和口服补碘两段前均标注风险，另列现代来源。
 - 最近全文收录：医学 II 050。对照 PDF 93–95 核实荨麻疹篇全文、李长恒署名及原图；在旧药物段前添加现代用药与急症提示。
 - 最近全文收录：化学 II 095。对照 PDF 197–199 核实张镇芝署名、全文及三幅原图；明火、石棉、旧工业阻燃处理依原文位置加编者提示。
+- 最近全文收录：气象 I 144。邬正明的台风方位篇据 PDF 193–195 单独恢复，保留原地图；开头注明旧经验不能替代官方预报和航行警报。
 - Next: 并行逐篇核对；收录或去重有疑问时列明篇目、原页及具体选择，其他篇继续。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
@@ -188,7 +189,7 @@ question for manual review rather than counting a partial fix as admission.
 | 医学 I 029 | 137 蒙头睡觉 | 相邻归档内容 |
 | 物理 I 086 | 129 飞船返回地面 | 相邻归档内容 |
 | 植物 II 061 | 151 葵花向日 | 相邻归档内容 |
-| 气象 I 091 | 143 台风眼 | 后接的台风中心方位篇 |
+| 气象 I 091 | 143 台风眼、144 台风中心方位 | 两篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
 | 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇独立收录；其他原文仍留在旧合并档 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |

@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》气象_1.pdf",
   "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
   "pdf_page_count": 281,
-  "source_extent_sha256": "cb4cf898a288a3d4c5afe4fa075a7ab3b02f15a7a10226388a08df28e5c01bdb",
+  "source_extent_sha256": "b5441bb68a30a8ecc0193b06a874655dca0489e8e6aa30d129cf56eae76e93ea",
   "legacy_offset": 15,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -4280,7 +4280,8 @@
       "candidate_printed_page": 178,
       "candidate_article_ids": [
         "气象_1:091",
-        "气象_1:143"
+        "气象_1:143",
+        "气象_1:144"
       ],
       "classification": "body",
       "inclusion": "included",
@@ -4288,7 +4289,8 @@
       "observed_printed_page": 178,
       "mapping_status": "verified",
       "mapping_record_ids": [
-        "mapping-safe-typhoon-eye-气象_1-2026-12-18"
+        "mapping-safe-typhoon-eye-气象_1-2026-12-18",
+        "mapping-C8-B428-气象_1-folios-178-179"
       ],
       "transcription_status": "unreviewed"
     },
@@ -4302,14 +4304,17 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 179,
       "candidate_article_ids": [
-        "气象_1:091"
+        "气象_1:091",
+        "气象_1:144"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 179,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B428-气象_1-folios-178-179"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -4323,6 +4328,7 @@
       "candidate_printed_page": 180,
       "candidate_article_ids": [
         "气象_1:091",
+        "气象_1:144",
         "气象_1:092"
       ],
       "classification": "body",

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "气象_1:144",
+  "volume_id": "气象_1",
+  "legacy_n": 144,
+  "title": "为什么根据风向能够判定台风中心的方位？",
+  "author": "邬正明",
+  "blocks": [
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "text": "长期战斗在海洋上的海员和渔业工人，有着战台风斗恶浪的丰富经验，他们根据风向，能够判定台风中心在哪里；掌握了台风中心的方位，就能及时采取主动，防避台风。",
+      "pdf_pages": [
+        193,
+        194
+      ]
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "text": "一个简便的判定台风中心方位的经验是：当船舶受到台风边缘影响时，让人站到四周空旷的甲板上，测定风向和风力，这时使背部受风，以正前方为0度，则左边45～90度的方向内，就是台风中心所在的方位。若风力小，台风中心接近45度；风力大，台风中心接近90度。通常风力在6级以下时，台风中心方向可取45度；风力8级时，取67.5度；风力达10级以上时，则取90度。",
+      "pdf_pages": [
+        194
+      ]
+    },
+    {
+      "id": "fig-typhoon-center-bearing-map",
+      "kind": "illustration",
+      "text": "台风中心及周边位置的原书地图。",
+      "pdf_pages": [
+        194
+      ],
+      "asset": "assets/restored/气象_1/144-typhoon-center-bearing-map.png",
+      "asset_sha256": "8a2cd08bd42ff268394e05d87af2707432e79bfbca6f342f9cbd810895be0f64"
+    },
+    {
+      "id": "p003",
+      "kind": "paragraph",
+      "text": "为什么用上面的方法根据风向就能判定出台风中心的方位呢？",
+      "pdf_pages": [
+        194
+      ]
+    },
+    {
+      "id": "p004",
+      "kind": "paragraph",
+      "text": "这是因为夏秋季节影响到我国沿海的台风，直径大多达到1000公里以上。在这样大的水平范围内，各处风向的分布，却是很有规律的。台风是低气压，它的中心气压最低；当空气从四周向台风中心集中时，要受到地球自转的影响，因此风向要偏转一个角度。这种偏转，使台风内的风总是以反时针方向从四周吹向中心。但因愈接近台风的中心，切向风力愈大，那里的风愈近于以台风中心为圆心作圆周运动，因此风向与圆周切线之间的夹角较小；根据这个道理，就可得出，不论你站在台风区中的哪一个地方，只要你背风而立，台风的中心一定在你的左前方45～90度的方向内。",
+      "pdf_pages": [
+        194,
+        195
+      ]
+    }
+  ],
+  "source": {
+    "pdf_path": "《十万个为什么》气象_1.pdf",
+    "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "printed_start": 178,
+    "printed_last": 180,
+    "legacy_end_exclusive": 181,
+    "pdf_offset": 15,
+    "mapping_status": "unverified"
+  },
+  "provenance": {
+    "baseline_path": "docs/migration/baseline.json",
+    "published_path": null,
+    "published_article_sha256": null,
+    "original_keys": [],
+    "origin": "scan_transcription"
+  },
+  "verification": {
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B428-气象_1-144-full"
+    ]
+  },
+  "publication": {
+    "cids": [],
+    "core": [],
+    "links": [],
+    "notes": [],
+    "progress": []
+  },
+  "legacy_generated": {
+    "py": [],
+    "summary": "",
+    "rare": [],
+    "easy": false,
+    "ratio": 0,
+    "chars": 0
+  }
+}

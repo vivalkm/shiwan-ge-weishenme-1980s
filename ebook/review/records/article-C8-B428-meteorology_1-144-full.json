@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B428-气象_1-144-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:144",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "682af6ed0d4585e3d0c0077052714b2eeacb7c31af56bb8897ed88a34ea98ce7",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:17:36.107801+00:00",
+  "method": "逐行核对原书独立题名、四段正文、地图、署名及篇界；与原书印刷 178–180 页一致。仅校订原文漏字，不加入现代操作；现代安全提醒另列。",
+  "pdf_pages": [
+    193,
+    194,
+    195
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "篇题、署名、篇界",
+      "before": "原题和正文并入旧档 :091；OCR 篇题漏「的」，未按题名和署名独立。",
+      "after": "为什么根据风向能够判定台风中心的方位？；邬正明；独立 ID 气象_1:144。",
+      "why": "PDF 193 印刷 178 另起题；PDF 195 印刷 180 署名止，下一题仍属 :092。"
+    },
+    {
+      "target": "正文 p004",
+      "before": "各处风向分布；台风中心一定",
+      "after": "各处风向的分布；台风的中心一定",
+      "why": "PDF 194／195 两处「的」均见原书。"
+    },
+    {
+      "target": "原图位置和图注",
+      "before": "旧 :091 图库将相邻两篇的三幅图合列。",
+      "after": "按原书独立恢复 PDF 194 的台风地图，放在对应正文 p002 后；无独立图注。",
+      "why": "PDF 194 地图在该段右侧，另外两幅仅属台风眼篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 193,
+      "view": "full_page",
+      "note": "印刷 178；始于台风眼篇束家欣署名之后的独立两行题名；p001 从页底起。"
+    },
+    {
+      "pdf_page": 194,
+      "view": "full_page",
+      "note": "印刷 179；p001 续段，p002 与右侧地图为同一原版版面，p003 独立设问，p004 起于页底；地图无独立图注。"
+    },
+    {
+      "pdf_page": 195,
+      "view": "full_page",
+      "note": "印刷 180；p004 结束后署名邬正明，以下是另一篇台风预报类型的独立题名。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b428-typhoon-bearing-heading.png",
+      "sha256": "ac842cc41fe7ba6be676527fa704b73840a0daa802ba8ecf460abe52d551e13d",
+      "pdf_pages": [
+        193
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b428-typhoon-bearing-byline.png",
+      "sha256": "f37f16f85eba12e2e66587c165827dbd71682b0ea787c779b35d472e8d36e94b",
+      "pdf_pages": [
+        195
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b428-typhoon-bearing-next-heading.png",
+      "sha256": "df1d483c71bcffea47fd94a4a2f97ef9d44a949f68ca894bca519cd20f2c1db2",
+      "pdf_pages": [
+        195
+      ]
+    }
+  ]
+}
