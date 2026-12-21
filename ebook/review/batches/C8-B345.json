@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "C8-B345",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:075"
+  ],
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:075": "19ef8eb0b7fe42ad51584af5abc45260f6381ad6c59e455e9334537695e6c7a1"
+  },
+  "created_at": "2026-12-21T01:43:09.569Z",
+  "completed": [
+    "植物_2:075"
+  ],
+  "sealed_articles": {
+    "植物_2:075": "article-C8-B345-植物_2-075-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/075.json",
+    "review/records/article-C8-B345-plants_2-075-full.json",
+    "review/batches/C8-B345.json"
+  ],
+  "reviewed_pdf_pages": [
+    161
+  ],
+  "record_ids": [
+    "article-C8-B345-植物_2-075-full"
+  ],
+  "observations": [
+    "Verified actual :075 closing byline 湜介 before the following article's heading. Corrected author OCR only, retaining all article content and artwork."
+  ],
+  "next_action": "Ensure author display and search consume the corrected metadata from the verified source."
+}

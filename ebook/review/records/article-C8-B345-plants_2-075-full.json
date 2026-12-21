@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B345-植物_2-075-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:075",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "862fa671bc281c5d5de114ac41393a37707a877dd7bc8553122bda97379cb892",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:43:09.569Z",
+  "method": "Targeted native closing-credit and next-heading comparison; complete previous transcription, art and extent carried forward from article-safe-art-qa-植物_2-075-2026-12-19. Only author OCR changed.",
+  "pdf_pages": [
+    160,
+    161
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "混介",
+      "after": "湜介",
+      "why": "PDF161/printed146 signs the final paragraph of 为什么甘蔗老头甜？ as 湜介, before the separate next question. First character is 氵 alongside 是, not 昆."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 160,
+      "view": "full_page",
+      "note": "Opening source, artwork and complete preceding comparison retained from article-safe-art-qa-植物_2-075-2026-12-19."
+    },
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "Printed146. Tight original byline in unrotated Rect(502,729,607,772), 4× grayscale PNG SHA256 62177af905f8bad73cf81915dea0eb242b7a489df71e068f85192964e8456baa. Boundary cross-check Rect(64,639,651,880), 1.03× grayscale PNG SHA256 ad252de278e271a6f390271188f010829bc908fefd9fdd92d4a05cf8458ea677 shows the signed closing prose above the next distinct heading."
+    }
+  ],
+  "images": []
+}

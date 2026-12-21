@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B347",
+  "status": "blocked",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:134"
+  ],
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:134": "596d71e29254920dabeb22a2fd7c990e081a98fc6a82f1ee01bc8fdaa223bedc"
+  },
+  "created_at": "2026-12-21T01:46:00.699Z",
+  "completed": [],
+  "remaining": [
+    "气象_1:134"
+  ],
+  "findings": [
+    "F062"
+  ],
+  "unresolved": [
+    "F062 remains open. This isolated title and credit review is not a full-content or safety admission; later historical intervention context was not ratified or edited."
+  ],
+  "changed_files": [
+    "source/articles/meteorology_1/134.json",
+    "review/records/article-C8-B347-meteorology_1-134-partial.json",
+    "review/batches/C8-B347.json"
+  ],
+  "reviewed_pdf_pages": [
+    273,
+    275
+  ],
+  "record_ids": [
+    "article-C8-B347-气象_1-134-partial"
+  ],
+  "observations": [
+    "Printed p258/PDF273 exact native heading 《为什么人工可以降雨？》 in PDF-point rectangle [201,239,510,277]; no title change.",
+    "Printed p260/PDF275 native joint credit 叶永烈 王鹏飞 in isolated PDF-point rectangle [391,388,600,419], above the independent next heading 人工能影响台风吗？; canonical previously listed only the latter author. No prose of either article copied or changed."
+  ],
+  "next_action": "Retain F062 and the existing gate. The byline correction is verified only as an independently scoped finding; body, plot, gallery and source extent are untouched."
+}
