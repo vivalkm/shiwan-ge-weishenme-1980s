@@ -12,7 +12,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Scan-verified original articles | 1,864 |
 | Searchable reader entries | 1,864 |
 | Figures in the reader | 2,949 |
-| Dated modern notes bound to verified originals | 215 |
+| Dated modern notes bound to verified originals | 224 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 63 |
@@ -71,11 +71,12 @@ Use the stable article ID and current verified fingerprint.
 | MN-006 | `动物_1:028`–`动物_1:033` | Six new dated notes. For `动物_1:029`, PDF 71 (printed 57), added a sourced warning before `p005` and excluded that block from search previews because it gives outdated wound care advice. |
 | MN-007 | `动物_1:034`–`动物_1:040` | Six new notes. Rechecked and updated `动物_1:039` against the flight study and added evidence on color discrimination. |
 | MN-008 | `动物_1:041`–`动物_1:048` | Eight new notes. After checking the scan, added contextual warnings and excluded unsafe historical advice from search previews for `动物_1:041` (`p006`, PDF 91 / printed 77) and `动物_1:045` (`p004`–`p005`, PDF 97–98 / printed 83–84). |
-| MN-009 | `动物_1:049` onward | Check reader eligibility at 049 before proceeding to 050. |
+| MN-009 | `动物_1:049`–`动物_1:058` | Nine new notes for 050–058. The reader does not admit 049 while [F183](../ebook/review/findings/F183.json) remains open. After checking PDF 118 (printed 104), added a warning at `动物_1:058` `p005` and excluded the historical pesticide advice from search previews. |
+| MN-010 | Starts at `动物_1:059` | Check the original claim that ants always appear where aphids are abundant against research on honeydew and ant attendance. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The first eight batches add 46, for 215 covered. The reader now has 1,864 articles,
-1,649 of them without a dated note. Two of the 169 earlier notes have been
+The first nine batches add 55, for 224 covered. The reader now has 1,864 articles,
+1,640 of them without a dated note. Two of the 169 earlier notes have been
 reviewed against this pass's article-specific standard, leaving 167 to revisit.
 
 Validation for MN-001 through MN-003: the reader build emitted 181 dated notes.
