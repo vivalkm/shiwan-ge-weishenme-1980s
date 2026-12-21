@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B261-医学_2-049-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:049",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "59b656c7db0ac3eada32dc0854ed944669c9bc639a3f896370982f3c2fee4567",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:46:17.254Z",
+  "method": "Compared exact native title, eight paragraphs, original uncaptained winter-runners illustration, 秦立模 credit, and adjacent original heading on PDF 92–93 / printed 78–79. Historical physiology and generic handling suggestion were preserved as book text, not expanded or presented as current care. No home chemical or medical formulation appears.",
+  "pdf_pages": [
+    92,
+    93
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "秦立模",
+      "why": "Native byline closes the article on PDF 93 / printed 79."
+    },
+    {
+      "target": "p004–p007 and paragraph sources",
+      "before": "Printed particles and punctuation dropped; no native folio attribution.",
+      "after": "Restored exact native particles/punctuation with paragraph source mapping. Final historical p008 text retained byte-for-byte at the string level.",
+      "why": "Direct visual confirmation on both original printed pages."
+    },
+    {
+      "target": "fig-winter-runners",
+      "before": "Incomplete trailing gallery crop with an OCR sentence fragment as a caption.",
+      "after": "Restored full uncaptained original figure, placed inline at its native occurrence between p004/p005.",
+      "why": "The original illustration surrounds the transition into the winter activity example on PDF 92."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 92,
+      "view": "full_page",
+      "note": "Printed 78, Rect(45,97,670,949): top title, p001–p004, p005 opening, complete uncaptained runners illustration crop at 2.1× grayscale Rect(333,521,613,913)."
+    },
+    {
+      "pdf_page": 93,
+      "view": "full_page",
+      "note": "Printed 79, Rect(46,93,671,951): remainder of p005 through final p008, native 秦立模 credit, and separate following title 《为什么会生风疹块？》."
+    }
+  ],
+  "images": []
+}

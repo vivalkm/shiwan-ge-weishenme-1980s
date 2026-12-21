@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B258",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:119"
+  ],
+  "pdf_pages": [
+    217,
+    218,
+    219
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:119": "371a158233f455b7dfa703c9a6ce3918e082b8d936cd3935f82aeefa255544b1"
+  },
+  "created_at": "2026-12-21T00:43:58.828Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:119"
+  ],
+  "findings": [
+    "F172"
+  ],
+  "unresolved": [
+    "F172 remains open, covering the old animal-tissue experiment and accompanying drawing. Neither the original text that contains the experiment nor the art, source extent, verification, or admission is changed."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/119.json",
+    "review/records/article-C8-B258-medicine_2-119-partial.json",
+    "review/batches/C8-B258.json",
+    "review/evidence/pilot/c8-b258-cramp-safe-wording.png"
+  ],
+  "reviewed_pdf_pages": [
+    218
+  ],
+  "record_ids": [
+    "article-C8-B258-医学_2-119-partial"
+  ],
+  "observations": [
+    "Direct tightly scoped crop of safe p005 prose in native PDF218 / printed 204, point space [60,167,599,284]. The original article begins on PDF217/printed203 and ends on PDF218/printed204 with 刘胜泉 byline; PDF219/printed205 starts independent 肌肉可以搬家吗？. Preserve existing archive extents while held.",
+    "The native article is not live under its standalone title; no alternative released alias was found. The p005 original is historical context, not current water-safety or medical guidance."
+  ],
+  "next_action": "Retain F172 and do not improve or reproduce the historical experiment or drawing. If a later release decision permits independently suitable content, distinguish ordinary brief cramps from persistent symptoms and use current water-safety guidance."
+}

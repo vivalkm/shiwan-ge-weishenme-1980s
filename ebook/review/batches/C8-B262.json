@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B262",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:076"
+  ],
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:076": "374b3d4146dbef14d7a743788f6f2674b4690d407b794cd05a4f0451b4a1e7a2"
+  },
+  "created_at": "2026-12-21T00:48:00.649Z",
+  "completed": [
+    "医学_2:076"
+  ],
+  "remaining": [],
+  "findings": [
+    "F152"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/076.json",
+    "assets/restored/medicine_2/076-rooftop-heat-exposure.png",
+    "assets/restored/medicine_2/076-window-shade.png",
+    "review/findings/F152.json",
+    "review/records/article-C8-B262-medicine_2-076-full.json",
+    "review/records/mapping-C8-B262-medicine_2-folio-124.json",
+    "review/evidence/pilot/C8-B262-medicine_2-folio-124.png",
+    "review/batches/C8-B262.json"
+  ],
+  "reviewed_pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "record_ids": [
+    "article-C8-B262-医学_2-076-full",
+    "mapping-C8-B262-医学_2-folio-124"
+  ],
+  "sealed_articles": {
+    "医学_2:076": "article-C8-B262-医学_2-076-full"
+  },
+  "observations": [
+    "印刷第123–125页，核实作者、两幅原图与小处漏字，范围未变。",
+    "需要发布前在 p001 前加有来源的热射病急救警示，且在 p006 补充勿凭症状缓解立即恢复活动的现代说明。"
+  ],
+  "next_action": "先整合共享页码与现代急救提示，然后构建或发布。"
+}

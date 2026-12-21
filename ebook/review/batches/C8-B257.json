@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B257",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:107"
+  ],
+  "pdf_pages": [
+    189,
+    190
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:107": "5124d865df9242e601e16c2be38ad8f6874f6219e3d1318938ee55cbbef03770"
+  },
+  "created_at": "2026-12-21T00:43:14.663Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:107"
+  ],
+  "findings": [],
+  "unresolved": [
+    "F165 remains open. Historical unsafe medical radiation exposure guidance remains archived unchanged and is not released or newly reproduced."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/107.json",
+    "review/records/article-C8-B257-medicine_2-107-partial.json",
+    "review/batches/C8-B257.json",
+    "review/records/mapping-C8-B257-medicine_2-folio-175.json",
+    "review/evidence/pilot/C8-B257-medicine_2-folio-175.png"
+  ],
+  "reviewed_pdf_pages": [
+    189,
+    190
+  ],
+  "record_ids": [
+    "article-C8-B257-医学_2-107-partial",
+    "mapping-C8-B257-医学_2-folio-175"
+  ],
+  "observations": [
+    "Checked the native title, independent introductory p001 and exact closing attribution on PDF 189–190 / printed 175–176. The original operative historical exposure claims remain unchanged and unquoted, as does gallery/trailing image metadata and release eligibility."
+  ],
+  "next_action": "Retain F165 and existing exclusion, preserving the original archive; advance independent source articles."
+}

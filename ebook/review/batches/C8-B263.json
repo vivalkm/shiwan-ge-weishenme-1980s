@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B263",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:052"
+  ],
+  "pdf_pages": [
+    96,
+    97,
+    98,
+    99
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:052": "5168f9d9d0be24927bed3095a773f8b6957c393346a89d59a8c3a57d1cee3da1"
+  },
+  "created_at": "2026-12-21T00:47:13.305Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:052"
+  ],
+  "findings": [
+    "F145"
+  ],
+  "unresolved": [
+    "F145 remains open for unsafe historical local treatment and medication advice. No changes to p003 onward, old artwork, archived page range or publication eligibility."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/052.json",
+    "review/records/article-C8-B263-medicine_2-052-partial.json",
+    "review/batches/C8-B263.json",
+    "review/evidence/pilot/c8-b263-dermatitis-opening.png",
+    "review/evidence/pilot/c8-b263-dermatitis-natural-history.png",
+    "review/evidence/pilot/c8-b263-dermatitis-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "record_ids": [
+    "article-C8-B263-医学_2-052-partial"
+  ],
+  "observations": [
+    "Scoped native-safe opening and natural-history text, paragraph boundary and isolated author credit only: PDF96 / printed 82 heading and opening [62,689,612,908]; PDF97 / printed 83 separate fauna paragraph and life-cycle wording [115,120,645,405]; PDF98 / printed 84 isolated native byline [492,872,591,904]. The article ends on PDF98; PDF99 starts the independent bruise article. Existing archival extent retained.",
+    "The legacy illustration crop misses part of the original benign explanatory scene; preserve existing gallery while held rather than adding a duplicate."
+  ],
+  "next_action": "Preserve F145 and original historical treatment as an unverified archive. If a later reader treatment is approved, source current poison-center guidance, keep it separate, and do not present the old intervention or drug direction as current advice."
+}

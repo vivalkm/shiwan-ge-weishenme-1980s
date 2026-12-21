@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B262-医学_2-076-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:076",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "1dd77c24684088c6845062a0f686f4af89e8559ab7b10a60e7afac77400e2687",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:48:00.649Z",
+  "method": "按原书扫描全文核对篇头、署名、段落、篇界、原图和虚词、标点；旧说法不是现代急救建议。",
+  "pdf_pages": [
+    137,
+    138,
+    139
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "蒋君遐",
+      "after": "湜介",
+      "why": "PDF139本篇末端原署名明确。"
+    },
+    {
+      "target": "p001/p003/p004/p005/p006",
+      "before": "少量「的」和逗号识别缺失，段落未绑定原页",
+      "after": "按各页补漏字和标点，绑定段落，无改写急救或复工建议",
+      "why": "印刷第123–125页逐段及跨页核对。"
+    },
+    {
+      "target": "fig-rooftop-heat-exposure/fig-window-shade",
+      "before": "缺两幅原书插图",
+      "after": "恢复两幅原图，附在对应上下文，不造图注",
+      "why": "原图位于印刷第123、124页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 137,
+      "view": "full_page",
+      "note": "印刷第123页，下半为本篇题头与开头；屋顶原图 [450,750,666,906] SHA-256 6222b4021b3926856a5df0a6100b874d27553e5035bcb41281c77cdba0a14317。"
+    },
+    {
+      "pdf_page": 138,
+      "view": "full_page",
+      "note": "印刷第124页，正文跨页与防护内容；窗户原图 [72,125,213,554] SHA-256 39846ba8d477f84305780ff32887e1e3eb4e0d67b1b8a30870ab7f2029512ce0。"
+    },
+    {
+      "pdf_page": 139,
+      "view": "full_page",
+      "note": "印刷第125页页首续句与原署名（湜介）；下方生姜篇题开始另一篇。"
+    }
+  ],
+  "images": []
+}

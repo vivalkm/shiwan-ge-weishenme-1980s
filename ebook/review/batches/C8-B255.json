@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B255",
+  "status": "blocked",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:125"
+  ],
+  "pdf_pages": [
+    213,
+    214
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:125": "118158bfc95d0e18182e86521aa38cf53da88d45e5697a98281478000d94dc59"
+  },
+  "created_at": "2026-12-21T00:43:06.031091+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_1:125"
+  ],
+  "findings": [],
+  "unresolved": [
+    "The quantified historical chemical-disinfection passage in p003 was excluded from this bounded review. Its source text, gallery, eligibility and article extent are unchanged. No full seal or excerpt was produced."
+  ],
+  "changed_files": [
+    "source/articles/medicine_1/125.json",
+    "review/records/article-C8-B255-medicine_1-125-partial.json",
+    "review/batches/C8-B255.json",
+    "review/evidence/pilot/c8-b255-bayberry-ocr-pdf-213.png",
+    "review/evidence/pilot/c8-b255-bayberry-ocr-pdf-214.png"
+  ],
+  "reviewed_pdf_pages": [
+    213,
+    214
+  ],
+  "record_ids": [
+    "article-C8-B255-医学_1-125-partial"
+  ],
+  "observations": [
+    "Repaired only independent literal OCR errors; no change to p003 or any gallery and no article admission."
+  ],
+  "next_action": "Keep current eligibility and continue independent queue."
+}

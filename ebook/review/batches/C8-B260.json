@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "C8-B260",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:093"
+  ],
+  "pdf_pages": [
+    163,
+    164
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:093": "9b21c6ae2349c116e893c4c0871e3f765593ad4ca1ccc771cabeef8db48d1ccc"
+  },
+  "created_at": "2026-12-21T00:45:56.478621+00:00",
+  "completed": [],
+  "remaining": [
+    "医学_2:093"
+  ],
+  "findings": [],
+  "unresolved": [
+    "Historical quantified fortification and old treatment in p004/p005 outside verification scope. Existing extent and gallery unchanged; native boundary observed before unrelated PDF165. No full seal, no reader admission."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/093.json",
+    "review/records/article-C8-B260-medicine_2-093-partial.json",
+    "review/batches/C8-B260.json",
+    "review/evidence/pilot/c8-b260-goiter-body-pdf-164.png",
+    "review/evidence/pilot/c8-b260-goiter-title-pdf-163.png",
+    "review/evidence/mapping/c8-b260-medicine-ii-folio-pdf-164.png",
+    "review/records/mapping-C8-B260-medicine_2-folio-164.json"
+  ],
+  "reviewed_pdf_pages": [
+    163,
+    164
+  ],
+  "record_ids": [
+    "article-C8-B260-医学_2-093-partial",
+    "mapping-C8-B260-医学_2-folio-164"
+  ],
+  "observations": [
+    "Corrected native heading, body omissions and printed pronunciation evidence. Kept p004/p005, existing gallery and article extent intact."
+  ],
+  "next_action": "Link independently verified native folio if appropriate; leave held article in review."
+}

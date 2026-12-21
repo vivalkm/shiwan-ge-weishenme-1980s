@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B256-医学_1-131-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:131",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "838a54a1cb3e9d0225ae95e2d9bf0e477e646b10a4742865649eab3769956510",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:44:30.456Z",
+  "method": "Compared native PDF 222–224 against the complete transcribed article, with focused native crops for printed heading, byline, pinyin and the missing artwork. No tables or displayed formulas. Original historical claims and recommendation kept untouched, with reader-facing modern context maintained separately.",
+  "pdf_pages": [
+    222,
+    223,
+    224
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "林中华",
+      "after": "吕望山",
+      "why": "The last line on printed p210 gives the actual credit; 林中华 is the previous article's author."
+    },
+    {
+      "target": "p003",
+      "before": "苷〔gan］",
+      "after": "苷",
+      "why": "Remove malformed duplicate running-text gloss; native 苷〔gān〕 retained in exact crop and standard pinyin layer agrees."
+    },
+    {
+      "target": "fig-exercise-sore-leg",
+      "before": "missing",
+      "after": "uncaptained illustration adjacent to p002 on PDF223, inserted before p003",
+      "why": "Restored complete image from PDF223 at Rect(522,130,652,292), grayscale 1.15×; no independent printed caption."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 222,
+      "view": "full_page",
+      "note": "Printed p208: verified exact title and p001 below the previous article and its 林中华 byline."
+    },
+    {
+      "pdf_page": 223,
+      "view": "full_page",
+      "note": "Printed p209: verified p002–p003, restored associated uncaptained seated-person drawing, and compared p004 beginning; native 苷〔gān〕 preserved as scan evidence."
+    },
+    {
+      "pdf_page": 224,
+      "view": "full_page",
+      "note": "Printed p210: compared continuation of p004 and p005–p006. Verified 吕望山 attribution and next independent heading; next article's illustration not included."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b256-exercise-heading.png",
+      "sha256": "301989f7e08a978753d215a4d235a7fabf9761187fa65129e590fb31aab58276",
+      "pdf_pages": [
+        222
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b256-exercise-byline.png",
+      "sha256": "a3b7690b34d99bd0977f734a3081401364a50e8068090ecf74ec1345d9dde12e",
+      "pdf_pages": [
+        224
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b256-exercise-gan-gloss.png",
+      "sha256": "bbd9b70c09908444a92ea552e2c1c61e2c999829beac8c6a05a8f669febb1bb4",
+      "pdf_pages": [
+        223
+      ]
+    }
+  ]
+}

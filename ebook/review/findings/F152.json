@@ -1,6 +1,6 @@
 {
   "id": "F152",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -18,8 +18,16 @@
     "医学_2:076"
   ],
   "summary": "Unsafe historical acute heat-illness guidance; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B262-医学_2-076-full",
+    "mapping-C8-B262-医学_2-folio-124"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:35:09.781412+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete original text with two restored native figures, byline and exact folio. A sourced alert before the opening and before historical return-to-activity wording differentiates suspected heatstroke and milder heat illness.",
+  "resolved_at": "2026-12-21T00:48:29.049997+00:00",
+  "resolved_article_ids": [
+    "医学_2:076"
+  ]
 }

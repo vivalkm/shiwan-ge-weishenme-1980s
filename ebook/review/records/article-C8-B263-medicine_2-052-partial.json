@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_2:052",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "6d5863a648265d0c76cd7b30886c51bd2c6c3155f35bcb9abd17380d93ebdb33",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:47:13.305Z",
+  "method": "Scoped native-safe opening and natural-history text, paragraph boundary and isolated author credit only: PDF96 / printed 82 heading and opening [62,689,612,908]; PDF97 / printed 83 separate fauna paragraph and life-cycle wording [115,120,645,405]; PDF98 / printed 84 isolated native byline [492,872,591,904]. The article ends on PDF98; PDF99 starts the independent bruise article. Existing archival extent retained.",
+  "pdf_pages": [
+    96,
+    97,
+    98
+  ],
+  "checks": {
+    "title_author": false,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": false
+  },
+  "changes": [
+    {
+      "target": "p001 / p001a",
+      "before": "Opening ending clipped and merged into a different paragraph.",
+      "after": "Restored native 桑毛虫皮炎。 ending, independent 桑毛虫又叫…… paragraph and 果树的叶子 wording.",
+      "why": "Opening ends on printed 82 and separate paragraph starts printed 83."
+    },
+    {
+      "target": "p002",
+      "before": "卵块每个卵块",
+      "after": "卵块，每个卵块",
+      "why": "Native comma clearly visible in the safe printed 83 crop."
+    },
+    {
+      "target": "author",
+      "before": "素立模",
+      "after": "李树莱",
+      "why": "Native isolated byline on printed 84 (PDF98)."
+    }
+  ],
+  "unresolved": [
+    "F145 remains open for unsafe historical local treatment and medication advice. No changes to p003 onward, old artwork, archived page range or publication eligibility."
+  ],
+  "evidence": [],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b263-dermatitis-opening.png",
+      "sha256": "cc2b832d8bea45905ea860788b704131560fd41364f71a17bb3504cbb295ba65",
+      "pdf_pages": [
+        96
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b263-dermatitis-natural-history.png",
+      "sha256": "3974a63c0bb3f591919af0acea09729515f0d18d6dfbeb88cf6af909686777ce",
+      "pdf_pages": [
+        97
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b263-dermatitis-byline.png",
+      "sha256": "9cf0f8924071f9266723dddc0a9b0fc331fd3f208fd51fded1c837cf2094f892",
+      "pdf_pages": [
+        98
+      ]
+    }
+  ],
+  "id": "article-C8-B263-医学_2-052-partial"
+}

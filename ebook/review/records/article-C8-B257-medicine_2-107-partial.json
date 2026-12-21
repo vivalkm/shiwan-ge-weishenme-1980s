@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B257-医学_2-107-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_2:107",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "66ac45de0eebdc4a20f0bdfbd9500b5f05d644e3b63c6043c5fb68dea4f8cc42",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:43:14.663Z",
+  "method": "Checked the native title, independent introductory p001 and exact closing attribution on PDF 189–190 / printed 175–176. The original operative historical exposure claims remain unchanged and unquoted, as does gallery/trailing image metadata and release eligibility.",
+  "pdf_pages": [
+    189,
+    190
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "Omitted",
+      "after": "蔡宝贤",
+      "why": "The native byline visibly closes the article on PDF190 before the separate following title."
+    },
+    {
+      "target": "p001",
+      "before": "应用X射线范围; no native PDF attribution.",
+      "after": "应用X射线的范围; paragraph mapped to PDF189.",
+      "why": "Restored directly from the independently checked introductory printed paragraph."
+    }
+  ],
+  "unresolved": [
+    "F165 remains open. Historical unsafe medical radiation exposure guidance remains archived unchanged and is not released or newly reproduced."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 189,
+      "view": "full_page",
+      "note": "Printed 175: distinct native top heading and independent introductory p001."
+    },
+    {
+      "pdf_page": 190,
+      "view": "full_page",
+      "note": "Printed 176: original 蔡宝贤 attribution verified at grayscale 3× Rect(498,366,617,416), followed by separate heading 《为什么中医把脉可以诊断疾病？》."
+    }
+  ],
+  "images": []
+}

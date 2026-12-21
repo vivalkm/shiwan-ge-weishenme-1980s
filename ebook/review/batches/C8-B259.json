@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "C8-B259",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:074"
+  ],
+  "pdf_pages": [
+    134,
+    135
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:074": "24b7b626222712c8fc493502600ea7aed289545965d9f040def19e898b028314"
+  },
+  "created_at": "2026-12-21T00:44:27.669Z",
+  "completed": [
+    "医学_2:074"
+  ],
+  "remaining": [],
+  "findings": [
+    "F151"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/074.json",
+    "assets/restored/medicine_2/074-common-cold-sneeze.png",
+    "assets/restored/medicine_2/074-common-cold-micrograph.png",
+    "review/findings/F151.json",
+    "review/records/article-C8-B259-medicine_2-074-full.json",
+    "review/batches/C8-B259.json"
+  ],
+  "reviewed_pdf_pages": [
+    134,
+    135
+  ],
+  "record_ids": [
+    "article-C8-B259-医学_2-074-full"
+  ],
+  "sealed_articles": {
+    "医学_2:074": "article-C8-B259-医学_2-074-full"
+  },
+  "observations": [
+    "印刷第120–121页，恢复本篇原署名、原图、段落原页绑定，正文均未变。",
+    "须在旧病因和训练说法之前放置有来源的现代说明：感冒来自病毒，冷水洗浴并未证明能防感冒，不应照做旧建议。"
+  ],
+  "next_action": "添加现代提示后再构建或发布该篇；保留历史原文不变。"
+}

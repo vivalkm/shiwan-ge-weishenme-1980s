@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B256",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:131"
+  ],
+  "pdf_pages": [
+    222,
+    223,
+    224
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:131": "e1c982e1c1cc5272a03445071c61f969e3066c15fca8b190f99fcd1bf2249be8"
+  },
+  "created_at": "2026-12-21T00:44:30.456Z",
+  "completed": [
+    "医学_1:131"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_1:131": "article-C8-B256-医学_1-131-full"
+  },
+  "findings": [
+    "F122"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/131.json",
+    "review/records/article-C8-B256-medicine_1-131-full.json",
+    "review/records/mapping-C8-B256.json",
+    "review/batches/C8-B256.json",
+    "assets/restored/medicine_1/131-exercise-sore-leg.png",
+    "review/evidence/pilot/c8-b256-exercise-heading.png",
+    "review/evidence/pilot/c8-b256-exercise-byline.png",
+    "review/evidence/pilot/c8-b256-exercise-gan-gloss.png",
+    "review/evidence/pilot/c8-b256-medicine-1-p0223-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    222,
+    223,
+    224
+  ],
+  "record_ids": [
+    "article-C8-B256-医学_1-131-full",
+    "mapping-C8-B256"
+  ],
+  "observations": [
+    "Printed p208: verified exact title and p001 below the previous article and its 林中华 byline.",
+    "Printed p209: verified p002–p003, restored associated uncaptained seated-person drawing, and compared p004 beginning; native 苷〔gān〕 preserved as scan evidence.",
+    "Printed p210: compared continuation of p004 and p005–p006. Verified 吕望山 attribution and next independent heading; next article's illustration not included.",
+    "Legacy soreness mechanism and historical topical recommendation remain original; use prominent source-linked modern correction before p004."
+  ],
+  "next_action": "Verify the reader shows the original illustration once and the safety warning before p004, with separately labeled sourced physiology context."
+}

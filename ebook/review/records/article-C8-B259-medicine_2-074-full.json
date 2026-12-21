@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B259-医学_2-074-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:074",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "bfbe54eb8f11cee097a86c16e06030257ee5b03de93754fe1333c87ac12061cd",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:44:27.669Z",
+  "method": "通读原书双页，核对题头、署名、原文、数字、插图与上下篇界；原段落文字均维持原样。",
+  "pdf_pages": [
+    134,
+    135
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "盛丹菁",
+      "after": "余孝基",
+      "why": "印刷第121页本篇独立署名。"
+    },
+    {
+      "target": "正文页码和插图",
+      "before": "没有原页绑定且缺两幅图",
+      "after": "逐段绑定两页并按原位置恢复两幅插图，p006 原文不变",
+      "why": "印刷第120–121页无另印图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "印刷第120页，从上一篇结束转入本篇；原漫画坐标 [57,385,166,533]，SHA-256 b14e3322bf537551f6b75a665b7e61b3a0d057581c58dafab8a40f2b9507c1b2。"
+    },
+    {
+      "pdf_page": 135,
+      "view": "full_page",
+      "note": "印刷第121页，核对续文、独立署名（余孝基）和邻篇；无注的原圆图 [461,139,635,308]，SHA-256 bd2472b13cc26ea3b3d1c1c8cc7cee7b61da345a417ee0dae5885ce010a7b885。"
+    }
+  ],
+  "images": []
+}
