@@ -77,18 +77,19 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-011 | `动物_1:067`–`动物_1:074` | Five new notes. `动物_1:070` and `动物_1:072` reviewed with no note needed for basking and adult butterfly diets. Rechecked `动物_1:071` against Giraldo et al.'s 16-species comparison and retained the note. |
 | MN-012 | `动物_1:075`–`动物_1:082` | Five new notes. `动物_1:078`, `动物_1:080`, and `动物_1:081` reviewed with no note needed for larval reserves, adult feeding, and bag construction. Added adjacent safety context and protected the dated advice in `动物_1:077` `p008` and `动物_1:082` `p002`–`p003` from search previews. |
 | MN-013 | `动物_1:083`–`动物_1:090` | Six new notes. `动物_1:086` and `动物_1:089` reviewed with no note needed for flesh fly larviposition and mosquito mating swarms. |
-| MN-014 | Starts at `动物_1:091` | Review the invitation to handle wasps and recheck the existing honey bee dance note in `动物_1:093`. |
+| MN-014 | `动物_1:091`–`动物_1:098` | Three new dated notes. Retained `动物_1:093` after checking the original dance study. Added a contextual warning before `动物_1:091` `p004` and protected that block from search previews. `动物_1:092`, `动物_1:096`, and `动物_1:098` reviewed with no note needed for honey bee stings, parasitoid wasps, and ant navigation. |
+| MN-015 | Starts at `动物_1:099` | Review how ants recognize nestmates and recheck the fish scale age note in `动物_1:104`. |
 
 **Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
 
 **Parallel modern-context review (MN-P02, 2026-12-21):** added dated notes for 天文 I 008 (circumpolar stars) and 气象 I 001 (the age of Earth and the rise of atmospheric oxygen). No original text or admission status changed.
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 240 dated notes. The first thirteen
-batches have 65 retained additions after the re-review, with eight further
+The reader now has 1,865 articles and 245 dated notes. The first fourteen
+batches have 68 retained additions after the re-review, with eleven further
 articles reviewed with no note needed. The parallel reviews added eight notes
-outside Animals I. Three of the 169 earlier notes have
-been reviewed in this pass, leaving 166 to revisit.
+outside Animals I. Four of the 169 earlier notes have been reviewed in the
+Animals I pass, leaving 165 on that checklist.
 
 Re-review of Animals I 001–058: checked all 57 dated notes against the
 corresponding verified text. Retained 44 that correct a substantive point,
