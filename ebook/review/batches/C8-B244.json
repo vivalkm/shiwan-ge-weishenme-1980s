@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B244",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:091"
+  ],
+  "pdf_pages": [
+    161,
+    162
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:091": "c7a434c113dda42e0acb54de7d8ed25c2e8ce0ac198e1f7760abd3f5dff62c49"
+  },
+  "created_at": "2026-12-21T00:33:28.239Z",
+  "completed": [
+    "医学_1:091"
+  ],
+  "remaining": [],
+  "findings": [
+    "F111"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/091.json",
+    "assets/restored/medicine_1/091-swimming-breath-sequence.png",
+    "review/findings/F111.json",
+    "review/records/article-C8-B244-medicine_1-091-full.json",
+    "review/records/mapping-C8-B244-medicine_1-folio-147.json",
+    "review/evidence/pilot/C8-B244-medicine_1-folio-147.png",
+    "review/batches/C8-B244.json"
+  ],
+  "reviewed_pdf_pages": [
+    161,
+    162
+  ],
+  "record_ids": [
+    "article-C8-B244-医学_1-091-full",
+    "mapping-C8-B244-医学_1-folio-147"
+  ],
+  "sealed_articles": {
+    "医学_1:091": "article-C8-B244-医学_1-091-full"
+  },
+  "observations": [
+    "印刷第147–148页，恢复原书署名、图区及误入正文的图中文字。",
+    "原书有关误吸水的说法须在 p004 前配现代泳水安全警示后再构建或发布。"
+  ],
+  "next_action": "添加有来源的防溺水说明并整合原印页码后再发布。"
+}

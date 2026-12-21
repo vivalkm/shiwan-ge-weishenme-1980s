@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B247",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:025"
+  ],
+  "pdf_pages": [
+    50,
+    51
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:025": "c30d7b761219263a5b78564526cff1ad5343b980a83c560865e0ca25b664bba8"
+  },
+  "created_at": "2026-12-21T00:36:32.124Z",
+  "completed": [
+    "医学_2:025"
+  ],
+  "remaining": [],
+  "findings": [
+    "F134"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/025.json",
+    "assets/restored/medicine_2/025-ear-examination.png",
+    "review/findings/F134.json",
+    "review/records/article-C8-B247-medicine_2-025-full.json",
+    "review/records/mapping-C8-B247-medicine_2-folio-37.json",
+    "review/evidence/pilot/C8-B247-medicine_2-folio-37.png",
+    "review/batches/C8-B247.json"
+  ],
+  "reviewed_pdf_pages": [
+    50,
+    51
+  ],
+  "record_ids": [
+    "article-C8-B247-医学_2-025-full",
+    "mapping-C8-B247-医学_2-folio-37"
+  ],
+  "sealed_articles": {
+    "医学_2:025": "article-C8-B247-医学_2-025-full"
+  },
+  "observations": [
+    "印刷第36–37页。核对篇界，恢复缺字与耳部检查图并保留原页码证据。",
+    "p009 原医疗建议正文未改，须在之前添加有来源的防自行处理及尽快就医提示。"
+  ],
+  "next_action": "共享页码和现代安全补注完成后才发布。"
+}

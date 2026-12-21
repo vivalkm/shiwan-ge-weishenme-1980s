@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B244-医学_1-091-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:091",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "6c2ac8c34b586316ea3b5e7763681f83d206fba86aba6c8097e492a1a8d7e8e3",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:33:28.239Z",
+  "method": "按原扫描逐段核对原书题头、署名、正文、图中标注和邻接篇界；旧说法与现代安全指导分别。",
+  "pdf_pages": [
+    161,
+    162
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author / p003 / p004",
+      "before": "漏署名、图中文字混入生理段、少量虚词及标点失落",
+      "after": "恢复盛丹菁，纠正「两道防线」并还原原书其他文字",
+      "why": "印刷147–148页原文和署名清楚。"
+    },
+    {
+      "target": "fig-swimming-breath-sequence",
+      "before": "缺原来泳姿图，图标注误混正文",
+      "after": "恢复原图，把原标注只留在图内",
+      "why": "原书第147页本篇有图，无附加图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 161,
+      "view": "full_page",
+      "note": "印刷第147页；题头、前三段起始与游泳呼吸图。图区 [56,765,707,926] SHA-256 3a33511ca6dc0b5bd2dc735abd74f432ad8bae291d47e41e86cc03ecf2cbc225。"
+    },
+    {
+      "pdf_page": 162,
+      "view": "full_page",
+      "note": "印刷第148页；续接正文至（盛丹菁），随即出现下篇题头。"
+    }
+  ],
+  "images": []
+}

@@ -1,6 +1,6 @@
 {
   "id": "F111",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_1",
@@ -16,8 +16,16 @@
     "医学_1:091"
   ],
   "summary": "Misleading and unsafe historical swimming advice; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B244-医学_1-091-full",
+    "mapping-C8-B244-医学_1-folio-147"
+  ],
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "recorded_at": "2026-12-18T01:25:25.455193+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete original swimming physiology diagram and text verified. Source-linked warnings address aspiration and water safety rather than endorsing the inaccurate historical reassurance.",
+  "resolved_at": "2026-12-21T00:37:11.676071+00:00",
+  "resolved_article_ids": [
+    "医学_1:091"
+  ]
 }

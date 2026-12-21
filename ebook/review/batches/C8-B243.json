@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B243",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:051"
+  ],
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:051": "ceb5682f1f37f58de645c77117b5db06ca1f1a602c527cab0196167cf13b8351"
+  },
+  "created_at": "2026-12-21T00:34:16.588Z",
+  "completed": [
+    "医学_1:051"
+  ],
+  "sealed_articles": {
+    "医学_1:051": "article-C8-B243-医学_1-051-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/051.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B243-medicine_1-051-full.json",
+    "review/batches/C8-B243.json",
+    "review/records/mapping-C8-B243-medicine_1-folio-89.json",
+    "review/evidence/pilot/C8-B243-medicine_1-folio-89.png",
+    "assets/restored/medicine_1/051-stove-warning.png"
+  ],
+  "reviewed_pdf_pages": [
+    102,
+    103
+  ],
+  "record_ids": [
+    "article-C8-B243-医学_1-051-full",
+    "mapping-C8-B243-医学_1-folio-89"
+  ],
+  "observations": [
+    "Compared the native title, six paragraphs, original uncaptioned stove drawing and exact 秦立模 credit against PDF 102–103 / printed 88–89. The historical first-aid statements are retained as printed without additions and are not current treatment advice; a separate conspicuous modern safety notice is required. The preceding skin diagram and following polydactyly article belong to separate original entries."
+  ],
+  "next_action": "Reconcile corrected source extent, gallery and folio; display an always-on authoritative frostbite warning before both initial and final advice in the standard reader."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B245",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:063"
+  ],
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:063": "489b0414579a31d8f0fe3552a17ce21df8340f6fb3c6f5a1e9b1872d4e9d07b7"
+  },
+  "created_at": "2026-12-21T00:35:18.061Z",
+  "completed": [
+    "医学_1:063"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_1:063": "article-C8-B245-医学_1-063-full"
+  },
+  "findings": [
+    "F109"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/063.json",
+    "review/records/article-C8-B245-medicine_1-063-full.json",
+    "review/records/mapping-C8-B245.json",
+    "review/batches/C8-B245.json",
+    "assets/restored/medicine_1/063-beach-sun-historical.png",
+    "review/evidence/pilot/c8-b245-sun-exposure-heading.png",
+    "review/evidence/pilot/c8-b245-sun-exposure-byline.png",
+    "review/evidence/pilot/c8-b245-med1-p0121-folio.png",
+    "source/context/illus.json",
+    "review/coverage/medicine_1.json",
+    "review/findings/F109.json"
+  ],
+  "reviewed_pdf_pages": [
+    120,
+    121
+  ],
+  "record_ids": [
+    "article-C8-B245-医学_1-063-full",
+    "mapping-C8-B245"
+  ],
+  "observations": [
+    "Compared the complete native article and boundaries, exact title, body and paragraph separation, original illustration and byline. Historical infant sun-exposure advice remains unchanged and must not be presented as current guidance; its correction belongs to the early always-visible note and directly before p002a.",
+    "Printed 106: native heading 为什么儿童最好多晒太阳？, opening p001 and complete original uncaptained beach illustration. Previous article ends before this heading.",
+    "Printed 107: p001 continuation, two separate original paragraphs p002/p002a, p003 and closing 蒋君遐 credit. The next printed page, PDF122 / folio 108, begins independent 冬天的皮肤为什么比较干燥？."
+  ],
+  "next_action": "Before reader admission, bind always-visible AAP/CDC guidance before p001 and p002a about infant sun protection and modern vitamin D nutrition. Make clear that deliberate exposure is not a way to meet an infant’s needs."
+}

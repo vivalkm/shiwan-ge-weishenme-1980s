@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》医学_2.pdf",
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "pdf_page_count": 223,
-  "source_extent_sha256": "3b9d482a3d590429bb0c2d88a6fc29ee5b81e2ab3b7d573b17afd711ba9bfc30",
+  "source_extent_sha256": "d3b2a021d9b59122fd258e8c2116536d3570abfdd0bd1ad205cea0e76f0c2351",
   "legacy_offset": 14,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -833,12 +833,14 @@
         "医学_2:016",
         "医学_2:017"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 26,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B246"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -853,12 +855,14 @@
       "candidate_article_ids": [
         "医学_2:017"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 27,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B246"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -1077,12 +1081,14 @@
       "candidate_article_ids": [
         "医学_2:025"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 37,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B247-医学_2-folio-37"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -1095,7 +1101,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 38,
       "candidate_article_ids": [
-        "医学_2:025",
         "医学_2:026"
       ],
       "classification": "body",

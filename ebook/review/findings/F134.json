@@ -1,6 +1,6 @@
 {
   "id": "F134",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -16,8 +16,16 @@
     "医学_2:025"
   ],
   "summary": "Obsolete unsafe ear-discharge procedure; archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B247-医学_2-025-full",
+    "mapping-C8-B247-医学_2-folio-37"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:31:18.131532+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete original descriptive medicine text and clinical picture verified, with exact native page end. Modern adjacent NHS guidance rejects putting substances/tools into an ear or using drops without evaluation.",
+  "resolved_at": "2026-12-21T00:37:11.676077+00:00",
+  "resolved_article_ids": [
+    "医学_2:025"
+  ]
 }

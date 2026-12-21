@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "mapping-C8-B246",
+  "kind": "page_mapping",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:35:53.642Z",
+  "method": "Checked original native page layout and read printed folios from 1.8× bounded lower-margin evidence crops. Mapping alone is not a transcription seal or a publication decision.",
+  "observations": [
+    {
+      "pdf_page": 40,
+      "printed_page": 26,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed 26 is visible at lower left. The new heading for 医学_2:017 follows the prior article on this page."
+    },
+    {
+      "pdf_page": 41,
+      "printed_page": 27,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "Printed 27 is visible at lower right. 医学_2:017 continues across the page and into PDF42."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b246-medicine-2-p0040-folio.png",
+      "sha256": "ed23720d9c07f315f1796f6f82aba4cdbafb5bdb1160de0b5cb92e00c75661fa",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b246-medicine-2-p0041-folio.png",
+      "sha256": "d594425464832068eb0a880d87f49bef083b6a2245232e8747211f372347bd3f",
+      "pdf_pages": [
+        41
+      ]
+    }
+  ]
+}

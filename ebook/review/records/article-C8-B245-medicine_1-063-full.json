@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_1:063",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "8b5341eac4848732ae87768f03697abe59eeb8235df93d6957948d519c2394bb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:35:18.061Z",
+  "method": "Compared the complete native article and boundaries, exact title, body and paragraph separation, original illustration and byline. Historical infant sun-exposure advice remains unchanged and must not be presented as current guidance; its correction belongs to the early always-visible note and directly before p002a.",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么儿童最好多晒太？",
+      "after": "为什么儿童最好多晒太阳？",
+      "why": "The complete native heading is visible on printed 106."
+    },
+    {
+      "target": "p001",
+      "before": "Several connective particles omitted or inserted; compare to native passage.",
+      "after": "Restored 我们的皮肤、存在的一些、对健康的重要 and native 有接触阳光机会.",
+      "why": "Exact wording observed across printed 106 and 107."
+    },
+    {
+      "target": "p002 / p002a",
+      "before": "Original paragraphs concatenated; important words clipped/misread.",
+      "after": "Restored 各部门发展的需要 and 制造骨骼的重要原料, native punctuation and separated original p002a without changing its historic wording.",
+      "why": "Printed 107 contains a visibly indented separate paragraph after the rickets sentence."
+    },
+    {
+      "target": "fig-historical-beach-sun",
+      "before": "Trailing legacy crop captioned with adjacent running prose.",
+      "after": "Complete original uncaptioned artwork placed at the associated original content, no false caption.",
+      "why": "Native PDF120 shows complete uncaptioned illustration alongside p001."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "108 (PDF122)",
+      "after": "107 (PDF121)",
+      "why": "Article concludes with byline on printed 107; printed 108 starts a different article."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 120,
+      "view": "full_page",
+      "note": "Printed 106: native heading 为什么儿童最好多晒太阳？, opening p001 and complete original uncaptained beach illustration. Previous article ends before this heading."
+    },
+    {
+      "pdf_page": 121,
+      "view": "full_page",
+      "note": "Printed 107: p001 continuation, two separate original paragraphs p002/p002a, p003 and closing 蒋君遐 credit. The next printed page, PDF122 / folio 108, begins independent 冬天的皮肤为什么比较干燥？."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b245-sun-exposure-heading.png",
+      "sha256": "277e6f6a021484cb20c890209d9587d827082da2d7ff8253860b4764a089d64e",
+      "pdf_pages": [
+        120
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b245-sun-exposure-byline.png",
+      "sha256": "05a0f63633a29c632e25940441e0659856d157e23235cab8ea79f416a303955b",
+      "pdf_pages": [
+        121
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b245-med1-p0121-folio.png",
+      "sha256": "27134ec4af283d3c38e947cba3bd1968b575f54f7ffbab961c2affc5dfb3fdf9",
+      "pdf_pages": [
+        121
+      ]
+    }
+  ],
+  "id": "article-C8-B245-医学_1-063-full"
+}

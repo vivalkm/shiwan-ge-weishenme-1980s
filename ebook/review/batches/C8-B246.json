@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "C8-B246",
+  "status": "blocked",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:017"
+  ],
+  "pdf_pages": [
+    40,
+    41,
+    42
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:017": "5e995b3ae22defc0e3de000b23c62ab7651996e8038d88eaaec721139977f9b3"
+  },
+  "created_at": "2026-12-21T00:36:18.580Z",
+  "completed": [],
+  "remaining": [
+    "医学_2:017"
+  ],
+  "findings": [
+    "F131"
+  ],
+  "unresolved": [
+    "F131 remains open. The old treatment and corresponding actual source illustration are separate from this bounded transcription; no full seal or reader admission is claimed.",
+    "The existing legacy gallery crop on PDF40 sits above the title and belongs to the preceding article. Its shared reference is unchanged pending separate ownership review."
+  ],
+  "changed_files": [
+    "source/articles/medicine_2/017.json",
+    "review/records/article-C8-B246-medicine_2-017-partial.json",
+    "review/batches/C8-B246.json",
+    "review/records/mapping-C8-B246.json",
+    "review/evidence/pilot/c8-b246-medicine-2-p0040-folio.png",
+    "review/evidence/pilot/c8-b246-medicine-2-p0041-folio.png",
+    "review/evidence/pilot/c8-b246-pink-eye-heading.png",
+    "review/evidence/pilot/c8-b246-pink-eye-byline.png",
+    "review/evidence/pilot/c8-b246-pink-eye-ordinary-prose-a.png",
+    "review/evidence/pilot/c8-b246-pink-eye-ordinary-prose-b.png"
+  ],
+  "reviewed_pdf_pages": [
+    40,
+    41,
+    42
+  ],
+  "record_ids": [
+    "article-C8-B246-医学_2-017-partial",
+    "mapping-C8-B246"
+  ],
+  "observations": [
+    "Compared the exact PDF40/printed26 title, bounded PDF41/printed27 p001–p004 wording and PDF42/printed28 杨敬文 byline. Original treatment content was not changed or added to this record."
+  ],
+  "next_action": "Retain the original article on editorial hold; no unsupported historical self-treatment recommendation."
+}

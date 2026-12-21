@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B243-医学_1-051-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:051",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "d98af2a3e9c9b12a7c50ec7b48bb6b8890916fdee11596d67babe695e69b4207",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:34:16.588Z",
+  "method": "Compared the native title, six paragraphs, original uncaptioned stove drawing and exact 秦立模 credit against PDF 102–103 / printed 88–89. The historical first-aid statements are retained as printed without additions and are not current treatment advice; a separate conspicuous modern safety notice is required. The preceding skin diagram and following polydactyly article belong to separate original entries.",
+  "pdf_pages": [
+    102,
+    103
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002 / p002b / p002c",
+      "before": "Three native paragraphs were conflated and the first paragraph ending truncated.",
+      "after": "Restored exact native first ending and both original paragraph separations, while preserving legitimate original wording.",
+      "why": "The native continuation and subsequent separate indents are present on PDF 103."
+    },
+    {
+      "target": "Source article boundary and folios",
+      "before": "Canonical extent ran through the following article on PDF 104 with no paragraph page assignments.",
+      "after": "Restricted the native article to PDF 102–103 and mapped each text block; the following article remains verified under its own ID 医学_1:052.",
+      "why": "Original text and 秦立模 credit end on printed 89; printed 90 starts the independent next article."
+    },
+    {
+      "target": "Native figure",
+      "before": "Legacy trailing image was clipped and accompanied by a preceding article's unrelated skin figure.",
+      "after": "Restored complete uncaptained child/stove drawing inline beside its original general warning discussion; no unrelated drawing appears.",
+      "why": "Direct comparison with the complete native picture on PDF 103."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 102,
+      "view": "full_page",
+      "note": "Printed 88, Rect(48,110,671,950): native article starts below preceding separate byline; p001 and p002 opening. Nearby labeled skin illustration belongs to preceding :050."
+    },
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "Printed 89, Rect(48,92,671,948): p002 continuation and separate original paragraphs through p004 and 秦立模 credit. Native figure grayscale 2.1× Rect(423,103,649,369). Subsequent PDF 104 opens verified separate :052."
+    }
+  ],
+  "images": []
+}
