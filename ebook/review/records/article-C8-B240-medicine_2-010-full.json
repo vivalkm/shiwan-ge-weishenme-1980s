@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B240-医学_2-010-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:010",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "2cf09325fb3794611ce6a6aced0804e61059fc48b749e960b76665bcb8ae5932",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:31:56.289Z",
+  "method": "Compared all native original pages, heading/credit, descriptive paragraphs, publication boundary and two original framed pathology figures with independent captions. Restored only exact scan-backed descriptive OCR and missing artwork. The historic medical paragraph p005 is unchanged; a separate modern note rejects self-medication and states current clinical context without adding a regimen.",
+  "pdf_pages": [
+    30,
+    31,
+    32
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001–p004",
+      "before": "Missing grammatical particles and OCR 发轧",
+      "after": "Native descriptive particles and printed 发扎 restored",
+      "why": "PDF31–32 confirm the exact original description. The original historical spelling 依原体 is not changed."
+    },
+    {
+      "target": "p006",
+      "before": "杨敬文 repeated as a parenthetical in body in addition to author metadata",
+      "after": "Original author retained once, in the existing author field",
+      "why": "The native byline at article end is a credit, not part of the preceding paragraph."
+    },
+    {
+      "target": "fig-trachoma-organism/fig-trachoma-clinical-signs",
+      "before": "Two original figures missing",
+      "after": "Both full native framed images restored with original separate captions",
+      "why": "Native PDF31 contains two distinct framed illustrations and individually printed captions."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "Printed p16: verified article heading after previous credit and start of p001."
+    },
+    {
+      "pdf_page": 31,
+      "view": "full_page",
+      "note": "Printed p17: verified p001 continuation, p002, p003 opening, and both framed original pathology drawings with separately printed captions; original historical spelling 依原体 retained."
+    },
+    {
+      "pdf_page": 32,
+      "view": "full_page",
+      "note": "Printed p18: verified p003 continuation, p004–p006 and original 杨敬文 line before the next distinct article. The historical medication paragraph is unchanged, not a current treatment recommendation."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b240-trachoma-heading.png",
+      "sha256": "04545a3723574de033ee2512b3edffa1faad29eb0053aa18177b8e8a42a5e6e4",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b240-trachoma-byline.png",
+      "sha256": "5df0bdce6892899497c6c52c821618aea7531e542166ffc4b945e45de17001a4",
+      "pdf_pages": [
+        32
+      ]
+    }
+  ]
+}

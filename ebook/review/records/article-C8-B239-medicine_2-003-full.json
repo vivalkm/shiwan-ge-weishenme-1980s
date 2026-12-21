@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B239-医学_2-003-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:003",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "0fd940ea4f2d40adf91ad0e9f6b582aa45202eb7072500ef200fded79582da31",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:31:34.205648+00:00",
+  "method": "Complete direct visual verification of the native title, body, signature and boundaries on PDF18–19 / printed4–5. No artwork, tables or native ruby in this article. Historical text retained as original, not current medical guidance.",
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title",
+      "before": "为什么有的近视眼叫做“假性近视？",
+      "after": "为什么有的近视眼叫做“假性近视”？",
+      "why": "Scan PDF18 retains a closing quotation mark before the question mark."
+    },
+    {
+      "target": "author",
+      "before": "unattributed",
+      "after": "杨敬文",
+      "why": "Native printed signature PDF19 directly before the next independent heading."
+    },
+    {
+      "target": "p001",
+      "before": "超过了24毫米正常长度",
+      "after": "超过了24毫米的正常长度",
+      "why": "Exact confirmed native original punctuation or wording."
+    },
+    {
+      "target": "p001",
+      "before": "等等使眼睛里",
+      "after": "等等，使眼睛里",
+      "why": "Exact confirmed native original punctuation or wording."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 18,
+      "view": "full_page",
+      "note": "Printed4: article starts after the preceding signed text. Native closing title quotation mark and first part of p001."
+    },
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Printed5: continued p001 and 杨敬文 signature closed before a separate heading; did not merge next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b239-pseudomyopia-byline.png",
+      "sha256": "58f5a4d28615cd56f321cdecadbfec7aa9b17ffca163e69ca2b77866d711a884",
+      "pdf_pages": [
+        19
+      ]
+    }
+  ]
+}

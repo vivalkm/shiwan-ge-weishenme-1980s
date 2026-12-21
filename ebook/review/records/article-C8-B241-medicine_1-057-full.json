@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B241-医学_1-057-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:057",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "7386b860c416d62a2caf69fa5a55a20795193d04041eea5636f6fbb09565a7cf",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:30:48.890Z",
+  "method": "双页逐段核对篇头、作者、原文、插图与篇界；历史建议段正文保持原样，不作为现代指导。",
+  "pdf_pages": [
+    111,
+    112
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author / p004",
+      "before": "吴顺德；大脑皮质的兴奋",
+      "after": "刘胜泉；大脑皮质的兴奋性",
+      "why": "印刷第98页原署名、印刷第97页生理解释原印漏字。"
+    },
+    {
+      "target": "正文页码及原图",
+      "before": "原段落没有原页绑定，缺原洗浴图",
+      "after": "绑定印刷第97–98页，恢复人物毛巾及盆图",
+      "why": "PDF112确有该图，无单独图注。历史建议 p005 原字未变。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "印刷第97页；核对题头、开头及跨页正文。"
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "印刷第98页；核对原文和（刘胜泉）署名，确认下篇题头。原图坐标 [53,117,330,383] SHA-256 7bcb78a72eae3233595c4607d783146a945f2b64a393e3f672a939ace32a2dda。"
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "医学_2:004",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "0976bc675e8d39119b81e2e484b9012587bd8c8b935e7f83443091ea875fb709",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:31:43.208Z",
+  "method": "Compared complete native opening, title, body, paragraph/section divisions, exact typeset counts, labeled art, gloss and byline to PDF 19–21. Retained the historical text and recorded its glossary reading separately; modern evidence must be prominent before the historical claims and not incorporated into source prose.",
+  "pdf_pages": [
+    19,
+    20,
+    21
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "Missing printed particle in concluding sentence.",
+      "after": "Restored 的 in the closing phrase.",
+      "why": "Physically visible in PDF20 near the end of the paragraph."
+    },
+    {
+      "target": "p003a / p004 / p005 / p005a / p006",
+      "before": "Section lead glued to first section; second and third section merged with a lost line/ending; typeset repetition marks corrupted.",
+      "after": "Restored original lead and separate numbered paragraphs, omitted close and native multiplication signs.",
+      "why": "Printed 7 uses separately indented text and complete endings."
+    },
+    {
+      "target": "p006 native gloss",
+      "before": "Malformed duplicate OCR bracket left in body.",
+      "after": "Removed inline gloss markup; native PDF21 prints 瞳子髎〔liáo〕. Preserve liáo on 髎 for the unified pinyin toggle.",
+      "why": "Verified against the native gloss crop."
+    },
+    {
+      "target": "figure art and captions",
+      "before": "Four loose partially cropped gallery images with garbled labels and extracted running prose.",
+      "after": "Restored five independently bounded original figures inline beside their related paragraphs; native labels stay within art; no duplicated or reconstructed captions.",
+      "why": "PDF20 contains the labeled overview and first two panels; PDF21 contains remaining two panels."
+    },
+    {
+      "target": "source.printed_last",
+      "before": "8 (PDF22)",
+      "after": "7 (PDF21)",
+      "why": "Original article ends with byline on PDF21; PDF22 opens a different article. Original legacy exclusive extent remains 8."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 19,
+      "view": "full_page",
+      "note": "Printed 5: prior independent article ends, and the native heading 为什么眼保健操能预防近视眼？ begins, with p001 continuing onto printed 6."
+    },
+    {
+      "pdf_page": 20,
+      "view": "full_page",
+      "note": "Printed 6: p001 continuation, p002 and p003 opening, plus the face diagram and two separately captioned native figures. Figure labels and captions are embedded in the art."
+    },
+    {
+      "pdf_page": 21,
+      "view": "full_page",
+      "note": "Printed 7: p003 ending, separate section lead, four original numbered sections and remaining two labeled figures, native p006 gloss 瞳子髎〔liáo〕 and closing 杨敬文 byline. Native page 8 / PDF22 starts the next article."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b242-med2-p0020-folio.png",
+      "sha256": "e3eabb464884ac7f2c0ae6f66d3192a4d26d5afdafb80faa1d0d126cd6909965",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b242-med2-p0021-folio.png",
+      "sha256": "30cb1668bed54a01550423443f8c5b087fbd52778d24e6ff52684aa8f5f4c7cd",
+      "pdf_pages": [
+        21
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b242-eye-exercise-heading.png",
+      "sha256": "f9541dac1bb87d4a4f4c5933448e1b91912f858ccca37d53eaeff43852ca8ef6",
+      "pdf_pages": [
+        19
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b242-liao-gloss.png",
+      "sha256": "62cdea0ef592a297d43ca30e9fe43d579e1c2a9f9f9d45956cdaaf87258c2605",
+      "pdf_pages": [
+        21
+      ]
+    }
+  ],
+  "id": "article-C8-B242-医学_2-004-full"
+}

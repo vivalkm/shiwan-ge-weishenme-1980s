@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "C8-B240",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:010"
+  ],
+  "pdf_pages": [
+    30,
+    31,
+    32
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:010": "a41b8d9555b5e9b5b6587b446cd559c464baf9515d6b3566208a06af8bddd739"
+  },
+  "created_at": "2026-12-21T00:31:56.289Z",
+  "completed": [
+    "医学_2:010"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "医学_2:010": "article-C8-B240-医学_2-010-full"
+  },
+  "findings": [
+    "F127"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/010.json",
+    "review/records/article-C8-B240-medicine_2-010-full.json",
+    "review/records/mapping-C8-B240.json",
+    "review/batches/C8-B240.json",
+    "assets/restored/medicine_2/010-trachoma-organism.png",
+    "assets/restored/medicine_2/010-trachoma-clinical-signs.png",
+    "review/evidence/pilot/c8-b240-trachoma-heading.png",
+    "review/evidence/pilot/c8-b240-trachoma-byline.png",
+    "review/evidence/pilot/c8-b240-medicine-2-p0031-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    30,
+    31,
+    32
+  ],
+  "record_ids": [
+    "article-C8-B240-医学_2-010-full",
+    "mapping-C8-B240"
+  ],
+  "observations": [
+    "Printed p16: verified article heading after previous credit and start of p001.",
+    "Printed p17: verified p001 continuation, p002, p003 opening, and both framed original pathology drawings with separately printed captions; original historical spelling 依原体 retained.",
+    "Printed p18: verified p003 continuation, p004–p006 and original 杨敬文 line before the next distinct article. The historical medication paragraph is unchanged, not a current treatment recommendation.",
+    "Modern prevention note and an explicit warning against relying on the old medication passage should precede their respective contexts; source pathology diagrams are not self-examination directions."
+  ],
+  "next_action": "Verify both original captions render once and the modern note is accessible before the historical treatment paragraph."
+}

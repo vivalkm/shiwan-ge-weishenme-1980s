@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B239",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:003"
+  ],
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:003": "6fe7adfd68ebeb48deb728dae647d9418e4170b80a809d0c7161e10959d50d26"
+  },
+  "created_at": "2026-12-21T00:31:34.205648+00:00",
+  "completed": [
+    "医学_2:003"
+  ],
+  "sealed_articles": {
+    "医学_2:003": "article-C8-B239-医学_2-003-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/003.json",
+    "review/coverage/medicine_2.json",
+    "review/records/article-C8-B239-medicine_2-003-full.json",
+    "review/batches/C8-B239.json",
+    "review/evidence/pilot/c8-b239-pseudomyopia-byline.png",
+    "review/records/mapping-C8-B239-medicine_2-folio-18.json",
+    "review/evidence/mapping/c8-b239-medicine-ii-folio-pdf-18.png"
+  ],
+  "reviewed_pdf_pages": [
+    18,
+    19
+  ],
+  "record_ids": [
+    "article-C8-B239-医学_2-003-full",
+    "mapping-C8-B239-医学_2-folio-18"
+  ],
+  "observations": [
+    "Native closing title quotation mark, author and two OCR omissions corrected. No figures to migrate, no extent change. Distinguish older recommendations from present clinical assessment in modern note."
+  ],
+  "next_action": "Link native folio proof for PDF18 and add independently sourced clinical context."
+}

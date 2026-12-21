@@ -1,6 +1,6 @@
 {
   "id": "F123",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "医学_2",
@@ -16,8 +16,16 @@
     "医学_2:003"
   ],
   "summary": "Unsafe historical prescription eye treatment advice; original archive unchanged.",
-  "evidence_record_ids": [],
+  "evidence_record_ids": [
+    "article-C8-B239-医学_2-003-full",
+    "mapping-C8-B239-医学_2-folio-18"
+  ],
   "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
   "recorded_at": "2026-12-18T01:29:52.867970+00:00",
-  "next_action": "Preserve original archive unchanged; resolve reader-facing treatment without reconstructing hazardous information."
+  "next_action": "No remaining task for this finding. Preserve the original scan and scoped review evidence.",
+  "resolution": "Complete native article is historical optics and clinician-directed discussion, not a prescription regimen. Adjacent sourced notice rejects self-treatment and explains evaluation of accommodative blur and myopia.",
+  "resolved_at": "2026-12-21T00:33:23.756544+00:00",
+  "resolved_article_ids": [
+    "医学_2:003"
+  ]
 }

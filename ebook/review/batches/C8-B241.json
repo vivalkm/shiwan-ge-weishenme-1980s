@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "C8-B241",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:057"
+  ],
+  "pdf_pages": [
+    111,
+    112
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:057": "cf672ea67f44050c8c850d55def6759bf4f0b049dacae652b98ba13d8475dc9e"
+  },
+  "created_at": "2026-12-21T00:30:48.890Z",
+  "completed": [
+    "医学_1:057"
+  ],
+  "remaining": [],
+  "findings": [
+    "F106"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/057.json",
+    "assets/restored/medicine_1/057-cold-wash-basin.png",
+    "review/findings/F106.json",
+    "review/records/article-C8-B241-medicine_1-057-full.json",
+    "review/batches/C8-B241.json"
+  ],
+  "reviewed_pdf_pages": [
+    111,
+    112
+  ],
+  "record_ids": [
+    "article-C8-B241-医学_1-057-full"
+  ],
+  "sealed_articles": {
+    "医学_1:057": "article-C8-B241-医学_1-057-full"
+  },
+  "observations": [
+    "印刷第97–98页，原文核对、署名及原图恢复；历史建议正文未改。",
+    "构建或发布之前在 p005 前加入明确不建议照做、区分研究证据与旧防病说法的权威来源现代提示。"
+  ],
+  "next_action": "补当前可信来源的现代说明，确保 p005 前可见，再构建或发布。"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B238-医学_1-102-partial",
+  "kind": "article_transcription",
+  "article_id": "医学_1:102",
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "content_sha256": "a7a412d6dca930e5cd8bde9d9177690f405d0e185bfd7ed7b3badfa5bf06d636",
+  "result": "draft",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T00:30:29.484Z",
+  "method": "Compared the separate native heading through exact 叶永烈 credit on PDF 180–181 / printed 166–167 and observed the different already-indexed article heading on PDF 182. The narrow corrections apply only to the independent descriptive wording of p004/p009; existing archival extent associations, intermediate experimental passage and obsolete treatment claim are untouched.",
+  "pdf_pages": [
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": false,
+    "formulas_tables": false,
+    "figures_captions": false,
+    "omissions_duplicates": false,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004 and p009",
+      "before": "Dropped one 的 particle in each independent descriptive paragraph; no page attribution.",
+      "after": "Restored the native particles and recorded PDF 180 / PDF 181 respectively.",
+      "why": "Exact source wording and distinct paragraph boundaries visible on native pages."
+    }
+  ],
+  "unresolved": [
+    "F114 remains open. The native historical animal intervention and outdated treatment statement are preserved unchanged. No reader excerpt or eligibility change; archived candidate extent remains unchanged despite proven native end on PDF 181."
+  ],
+  "evidence": [
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "Printed 166: native article heading, generic introductory digestion paragraphs and p004 descriptive wording, Rect(54,97,667,946). Footer independently mapped."
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "Printed 167: source p009 and exact 叶永烈 credit end this independent article; no continuation on PDF 182, where separate verified 医学_1:103 begins."
+    }
+  ],
+  "images": []
+}
