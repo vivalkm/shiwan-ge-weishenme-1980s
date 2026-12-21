@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T06:56:53.531890+00:00",
+  "id": "article-C8-B467-植物_2-126-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:126",
+  "content_sha256": "e5a6a18b7a7f992505148defdb88ae9015c4c53ded735a4eefc5f5ad35a5d037",
+  "result": "verified",
+  "method": "逐段核对原页 PDF 250–253（印刷235–238），核实八段原文、柳可久署名、两幅无独立图注的原图以及两处原书注音。",
+  "pdf_pages": [
+    250,
+    251,
+    252,
+    253
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "药层",
+      "after": "柳可久",
+      "why": "PDF253 篇末原署名。"
+    },
+    {
+      "target": "p003–p008",
+      "before": "旧 OCR 图中文字串入正文，另有漏字、错字、注音错识。",
+      "after": "据原页更正；原书注音藜 lí、蓼 liǎo 在裁图证据中保留。",
+      "why": "逐段对照原页。"
+    },
+    {
+      "target": "fig-herbicide-corn / fig-herbicide-cotton",
+      "before": "旧图库把附近正文当作图注。",
+      "after": "恢复两幅无独立印刷图注的原图；放至对应段落旁，不拆开原自然段。",
+      "why": "PDF250、252 原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 250,
+      "view": "full_page",
+      "note": "印刷235：原题、前两段和第三段首、第一图。"
+    },
+    {
+      "pdf_page": 251,
+      "view": "full_page",
+      "note": "印刷236：第三段续、第四五段、六段首。"
+    },
+    {
+      "pdf_page": 252,
+      "view": "full_page",
+      "note": "印刷237：第六段续、第二图及七段首。"
+    },
+    {
+      "pdf_page": 253,
+      "view": "full_page",
+      "note": "印刷238：第七段续、末段、柳可久署名；下图归下一篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b467-corn.png",
+      "sha256": "583f3f96faed0dafa825a6d77a8b34c9f4d08b5978699c4357ffc08789b0c81d",
+      "pdf_pages": [
+        250
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b467-cotton.png",
+      "sha256": "9c0fcb4485b32c199d3ba78d2e425c06b0f4ff82e2ddb8a7887f4457b38302ff",
+      "pdf_pages": [
+        252
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b467-gloss.png",
+      "sha256": "8ee5d38d47c69ac947fd3aef2c51b1491cb90eeec1b617523bb73178bcae2950",
+      "pdf_pages": [
+        251
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b467-credit.png",
+      "sha256": "b1442ca8934d33c41667ae6d955f542c6b2387f40aa20ad23db0a77075fa3c94",
+      "pdf_pages": [
+        253
+      ]
+    }
+  ]
+}
