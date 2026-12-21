@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B296-地学_1-025-full",
+  "kind": "article_transcription",
+  "article_id": "地学_1:025",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "e5a3163ba8a9abfb9ab5cc14ce639b4847be8f6d0e24c202a3d8f33ebe940064",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:14:57.160Z",
+  "method": "Renewed C6-B114 full native verification after a structural-only correction on PDF69, checked against native PDF69–70. Independently decoded and matched both existing diagram rasters to the native page; the two original illustrations and prose are unchanged.",
+  "pdf_pages": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig029",
+      "before": "after p008 immediately before fig030",
+      "after": "after p007 and before p008; fig030 remains after p008",
+      "why": "The upper field-team image is beside p007's final line and p008's opening lines; the lower survey-team image accompanies the latter part of p008. The revised order preserves both distinct original locations without splitting p008 across the page turn."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 67,
+      "view": "full_page",
+      "note": "Printed page 54; original scan shows 地学_1:024 then 地学_1:025."
+    },
+    {
+      "pdf_page": 68,
+      "view": "full_page",
+      "note": "Printed page 55; original scan shows 地学_1:025."
+    },
+    {
+      "pdf_page": 69,
+      "view": "full_page",
+      "note": "Printed p56: upper field-survey drawing (fig029) sits beside the close of p007 and the introduction of p008; distinct lower expedition-group drawing (fig030) accompanies the later p008 prose. Full existing assets matched; no new caption."
+    },
+    {
+      "pdf_page": 70,
+      "view": "full_page",
+      "note": "Printed p57: p008 completes in its short first line, then p009 starts. The two drawings on the previous page must not be grouped after the complete p008."
+    },
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "Printed page 58; original scan shows 地学_1:025."
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "Printed page 59; original scan shows 地学_1:025 then 地学_1:026."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b296-everest-upper-field-team-placement.png",
+      "sha256": "4c4b2bebf64a43af96b9122905dd6cdd1d851b182b50ff7c4845bddbdb991a54",
+      "pdf_pages": [
+        69
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b296-everest-lower-survey-team-placement.png",
+      "sha256": "b53dae45fec11fb2523bf0cb0405db179af1ff77ae45b2b0a2fc8ec312a9e698",
+      "pdf_pages": [
+        69
+      ]
+    }
+  ]
+}

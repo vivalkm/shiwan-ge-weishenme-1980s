@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B303-植物_1-146-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:146",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "41a1b6d040ee146d1d912be4cd6e3e2f5f8ab772f9a28951f19985dcc09ec061",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:14:23.173Z",
+  "method": "Focused native comparison of the two already-restored illustrations and their sequence. Carries forward the previous complete source transcription and work on the original image crops from article-safe-art-qa-植物_1-146-2026-12-19; moves only two image blocks.",
+  "pdf_pages": [
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "two inline illustration placements",
+      "before": "p002 → variable form (PDF232) → p003 → fruiting bodies (PDF231) → p004",
+      "after": "p002 → fruiting bodies (PDF231) → p003 → variable form (PDF232) → p004",
+      "why": "Native printed216 lower-left compact cluster comes before native printed217 upper-right forms beside a rock. The linear reader's two existing assets were transposed across those two pages; paragraphs and image assets are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "Printed216. Native article starts under its own heading. The lower-left uncaptained compact grouping shows the first fruiting bodies alongside p003; compare the unchanged full PDF231 asset."
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "Printed217. Native upper-right uncaptained art shows several bodies by a rock with distinct forms. Scan order places it second, alongside the p003 continuation and p004. Existing ending and byline are unchanged."
+    }
+  ],
+  "images": []
+}

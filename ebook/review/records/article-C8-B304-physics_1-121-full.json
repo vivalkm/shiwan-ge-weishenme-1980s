@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B304-物理_1-121-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:121",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "b2f7198e10362d75cfe48fa3223779f1d3a47145aaa38bbbd92381759053c564",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:17:35.645Z",
+  "method": "Compared the three complete native PDF views to the existing C5 seal; additionally viewed all six existing illustration crops individually and checked SHA-256. Preserved factual historical wording and quantities.",
+  "pdf_pages": [
+    15,
+    16,
+    17
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003 (PDF15 / printed p1)",
+      "before": "倘要是",
+      "after": "但要是",
+      "why": "The original printed glyph is 但, not 倘."
+    },
+    {
+      "target": "illustrations (PDF16 / printed p2)",
+      "before": "Six states-of-matter drawings appended as a contextual gallery.",
+      "after": "Same six intact art assets, in printed order directly after p005 and before p006; no separate visible caption.",
+      "why": "The drawings form one original left-margin strip inside the article. Each label is already within its native art crop; old trailing entries would duplicate them."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 15,
+      "view": "full_page",
+      "note": "Printed p1/PDF15: the opening volume article title and p001–p005 opening agree with the original, except native p003 但要是 versus 旧录倘要是."
+    },
+    {
+      "pdf_page": 16,
+      "view": "full_page",
+      "note": "Printed p2/PDF16: all six drawings, including embedded labels, form one ordered left-margin strip beside the continuation of p005 and p006–p009. The exact existing crops contain complete drawings and no running prose; there is no independent printed caption. The reader anchors the ordered strip after p005."
+    },
+    {
+      "pdf_page": 17,
+      "view": "full_page",
+      "note": "Printed p3/PDF17: p009 continuation and p010–p013 end unequivocally at 王燮山; next separate article begins on PDF18. No source extent, content other than p003, or original image byte changes."
+    }
+  ],
+  "images": []
+}

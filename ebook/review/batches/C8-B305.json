@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "C8-B305",
+  "status": "complete",
+  "volume_id": "化学_2",
+  "article_ids": [
+    "化学_2:121"
+  ],
+  "pdf_pages": [
+    177,
+    178,
+    179
+  ],
+  "input_pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "input_article_sha256": {
+    "化学_2:121": "d3e2ac22151abfe4ab80d12c7493895ce1165794d942f0bb8a5c80a021371a4a"
+  },
+  "created_at": "2026-12-21T01:17:10.004Z",
+  "completed": [
+    "化学_2:121"
+  ],
+  "sealed_articles": {
+    "化学_2:121": "article-C8-B305-化学_2-121-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/chemistry_2/121.json",
+    "review/records/article-C8-B305-chemistry_2-121-full.json",
+    "review/batches/C8-B305.json"
+  ],
+  "reviewed_pdf_pages": [
+    177,
+    178,
+    179
+  ],
+  "record_ids": [
+    "article-C8-B305-化学_2-121-full"
+  ],
+  "observations": [
+    "Compared the live reader block sequence, verified source article and exact native Chemistry II scan, PDF 177–179 / printed 164–166. The two drawings on PDF178 were both rendered before p003 from PDF177; reordered only the existing figure blocks. Retained all original text, accessible descriptions, three asset bytes, source extent and verification coverage."
+  ],
+  "next_action": "Verify each of the existing figures is emitted exactly once in the canonical order and retain all unchanged accessible figure descriptions."
+}

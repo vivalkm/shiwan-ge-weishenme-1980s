@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B305-化学_2-121-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:121",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "ced66a956682f679cd72255d831dcc99c40c33c986d9647d3a5c51109c31561b",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:17:10.004Z",
+  "method": "Compared the live reader block sequence, verified source article and exact native Chemistry II scan, PDF 177–179 / printed 164–166. The two drawings on PDF178 were both rendered before p003 from PDF177; reordered only the existing figure blocks. Retained all original text, accessible descriptions, three asset bytes, source extent and verification coverage.",
+  "pdf_pages": [
+    177,
+    178,
+    179
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig009 and fig010 inline order",
+      "before": "Both source PDF178 illustrations appeared before the final article paragraph on PDF177.",
+      "after": "fig009 now follows p003 and precedes p004; fig010 follows p005 and precedes p006. fig011 remains between p006 and p007.",
+      "why": "The upper composite belongs beside the PDF178 opening text, the lower mixing/saccharification drawing begins near p006 on PDF178, and the concentration drawing is on PDF179. Keep the original prose paragraph intact at the figure boundary."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 177,
+      "view": "full_page",
+      "note": "Printed 164. The previous article ends before the 麦芽糖 title; the three opening paragraphs p001–p003 are on this page without either PDF178 illustration."
+    },
+    {
+      "pdf_page": 178,
+      "view": "full_page",
+      "note": "Printed 165, Rect(48,95,670,952): upper fig009 next to p004/p005; lower fig010 near the start of p006. Both figures are after all PDF177 prose."
+    },
+    {
+      "pdf_page": 179,
+      "view": "full_page",
+      "note": "Printed 166. fig011 during the continuation of p006, before the last p007 and native 叶永烈 credit; remains in original reader position."
+    }
+  ],
+  "images": []
+}

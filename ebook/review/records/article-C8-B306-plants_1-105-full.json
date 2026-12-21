@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B306-植物_1-105-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:105",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "ec160e881031a109a1aba693dd7809e37e8e5827440bce0ba0eceef6253be04e",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:15:59.346Z",
+  "method": "Targeted comparison of two exact existing native appearance drawings and their placement on PDF260. Unchanged source reading, byline and extent carry forward from article-C6-B219-植物_1-105-425f000d28. This figure-placement correction does not re-evaluate or provide husbandry or treatment advice.",
+  "pdf_pages": [
+    259,
+    260,
+    261
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "appearance drawings' attachment",
+      "before": "Normal p004 followed by the water-mold drawing and the goldfish drawing at article end, after p004 continues onto PDF261.",
+      "after": "p003 followed by the two original PDF260 appearance drawings (morphology then goldfish), then unsplit p004.",
+      "why": "Native printed245 locates the pair alongside the opening p004 description of the goldfish's appearance. Attaching both in front of p004 keeps them near the relevant observation rather than pushing them past PDF261. Art and paragraphs are unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 259,
+      "view": "full_page",
+      "note": "Printed244 article opening/heading evidence carried forward from article-C6-B219-植物_1-105-425f000d28; unchanged."
+    },
+    {
+      "pdf_page": 260,
+      "view": "full_page",
+      "note": "Printed245. Rect(60,580,450,900) shows separate diagnostic-appearance drawings: tall water-mold morphology at left and affected goldfish to its right; original drawings do not depict a method or show standalone captions. They accompany opening p004 while distinct green-turtle drawing remains in place."
+    },
+    {
+      "pdf_page": 261,
+      "view": "full_page",
+      "note": "Printed246, original p004 continuation and byline before the following seaweed heading, previous exact source evidence from article-C6-B219-植物_1-105-425f000d28 unchanged."
+    }
+  ],
+  "images": []
+}
