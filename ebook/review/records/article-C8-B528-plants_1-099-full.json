@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B528-植物_1-099-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:099",
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "content_sha256": "b9fc4554d9a6e620e9ba9ab4e82ca381e09d210bd4e4ff216b5fc3606a1f2fcb",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T23:09:07.178061Z",
+  "method": "逐段对照 PDF241–243（印刷226–228），核对六段、朱承伟署名、独立篇界和唯一无图注的植物原图。原书莨菪注音由统一拼音开关呈现。没有表格、公式或制备和给药指引。",
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source,author,body",
+      "before": "旧合并稿附有续篇与续篇图，注音残缺且混在正文",
+      "after": "只收洋金花独立原文，署名朱承伟；原书莨菪〔làng dàng〕另存证据",
+      "why": "依原页六段、两题拆分与结束署名。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "原书226：原题、首段、p002 起、唯一无独立图注的原书植物图，裁 [58,594,274,876]，SHA-256 95e02a99d0cac0960f1ffd7221166185827fdb287e4b5c35b830a7c57ae7c4fb。"
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "原书227：第二段续至第五段起，「莨菪」印注 làng dàng。"
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "原书228：第五段续、第六段、朱承伟署名。下方《地黄与洋地黄有什么不同？》另篇已收录。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b528-plants-1-099-title.png",
+      "sha256": "a97991de172aca6ece97eb3d0ad09c0ee4ae693e7096d78d5b09e560d27bef7f",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b528-plants-1-099-gloss.png",
+      "sha256": "ceb08d1062bef7d1ad37b68c43c3b913b3b99f98a675cc9ed5f7db0146d583ea",
+      "pdf_pages": [
+        242
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b528-plants-1-099-author.png",
+      "sha256": "a28123220ed40209555a47bfaeb92e53328dbebcd161877c3feb45f425346ecf",
+      "pdf_pages": [
+        243
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b528-plants-1-p0242-folio.png",
+      "sha256": "716cdb98f02c051801a4fca9e42baa0008093991cdadb5fe9edaec8e833c73cb",
+      "pdf_pages": [
+        242
+      ]
+    }
+  ]
+}

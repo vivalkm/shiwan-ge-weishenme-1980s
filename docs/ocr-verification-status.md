@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,864 |
-| Searchable reader entries | 1,864 |
-| Figures in the reader | 2,949 |
+| Scan-verified original articles | 1,865 |
+| Searchable reader entries | 1,865 |
+| Figures in the reader | 2,950 |
 | Dated modern notes bound to verified originals | 224 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 63 |
+| Review-index entries without an available reader article | 62 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-54 legacy rows for review, not a count of missing independent originals.
+53 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-214 now have a verified full-text route, 8 have their independent originals
+215 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 54 are still open (34 editorial holds and 20 earlier-batch
+owner. The other 53 are still open (33 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -109,6 +109,8 @@ warning before the historical advice, which is absent from search data. Animals
 I 049 still resolves only to a held identity.
 
 ## Scan follow-up checkpoint
+
+- [C8-B528](../ebook/review/batches/C8-B528.json) — 植物 I 099《洋金花为什么能麻醉？》对照 PDF 241–243（原书226–228），恢复独立原文六段、朱承伟署名、原书图及莨菪注音；另加曼陀罗中毒与现代用药补注，关闭 F024。
 
 - [C8-B527](../ebook/review/batches/C8-B527.json) — 植物 II 123《为什么大蒜有抑菌作用？》对照 PDF 244–245（原书229–230），独立校对五段、卞咏梅署名和鱼与大蒜原图；旧健康说法另加现代补注，关闭 F052。
 

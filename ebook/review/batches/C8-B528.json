@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "C8-B528",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:099"
+  ],
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:099": "7478b2b3a6133c102ad6fe988c780dd675f92316cf1c912a4f7aeb6d4903d629"
+  },
+  "created_at": "2026-12-21T23:09:07.178061Z",
+  "completed": [
+    "植物_1:099"
+  ],
+  "sealed_articles": {
+    "植物_1:099": "article-C8-B528-植物_1-099-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F024"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/099.json",
+    "source/context/illus.json",
+    "review/coverage/plants_1.json",
+    "review/findings/F024.json",
+    "knowledge/modern-notes.json",
+    "review/records/article-C8-B528-植物_1-099-full.json",
+    "review/records/mapping-C8-B528-植物_1-folio-227.json",
+    "review/batches/C8-B528.json",
+    "tools/pinyin_glosses.py",
+    "assets/restored/植物_1/099-datura-plant.png",
+    "review/evidence/pilot/c8-b528-plants-1-099-title.png",
+    "review/evidence/pilot/c8-b528-plants-1-099-gloss.png",
+    "review/evidence/pilot/c8-b528-plants-1-099-author.png",
+    "review/evidence/mapping/c8-b528-plants-1-p0242-folio.png"
+  ],
+  "reviewed_pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "record_ids": [
+    "article-C8-B528-植物_1-099-full",
+    "mapping-C8-B528-植物_1-folio-227"
+  ],
+  "observations": [
+    "原书三页，六段、一幅植物图及朱承伟署名；历史药理原文保留，另补中毒提示。"
+  ],
+  "next_action": "构建验收全文、原图、拼音和现代提醒。"
+}
