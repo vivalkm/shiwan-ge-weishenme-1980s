@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B486-物理_2-125-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:125",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "d9ba500678fa9c8d9f7dcc21178314907c198bdfbdc6f7ca04cd85aa21e23990",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T18:10:08.716Z",
+  "method": "在原生扫描窄裁内独立核对 PDF 232–233（印刷218–219）篇名、三段正文、署名和唯一插图。分开核实 PDF234 后续篇名，不读取后续正文。原图没有独立图注；本篇无表格、公式和原书注音。",
+  "pdf_pages": [
+    232,
+    233
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "title/author",
+      "before": "原可编辑篇名、吴桂刚署名",
+      "after": "原样保留",
+      "why": "对照 PDF232 分行标题与 PDF233 文末签名。"
+    },
+    {
+      "target": "p002",
+      "before": "大气用韵／降间产空韵／儿百米商商宝等错识，并漏掉并列分句",
+      "after": "大气压的／瞬间产生的／几百米的高空；复原“一面上升，一面……扩展”",
+      "why": "逐行对照 PDF232 和跨页至 PDF233 的原段，补回漏字和印刷标点。"
+    },
+    {
+      "target": "p003",
+      "before": "破坏力最大是／掉下石块／权主义者／乌鼠等 OCR 缺字或误字",
+      "after": "破坏力最大的是／掉下的石块／霸权主义者／鸟鼠",
+      "why": "原文历史说法和原印年代照录；现代事实核实另作补注，不改历史原文。"
+    },
+    {
+      "target": "illustration",
+      "before": "旧篇末图连同误当图注的正文片段",
+      "after": "单幅原页云柱插图恢复完整，无独立图注，置正文最近段界",
+      "why": "图在印刷219右侧，末段文字原版绕排。唯一该图，清整旧画廊键。"
+    },
+    {
+      "target": "source.printed_last",
+      "before": "220",
+      "after": "219",
+      "why": "PDF233 已在吴桂刚署名处结束；PDF234 是独立下篇，旧路由排他界线220保留。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "印刷218：本篇标题分两行，原生 PDF [228,464,453,559]；首问 [70,606,606,673]、第二段首部 [69,681,608,925]；紧裁与邻篇正文隔离。"
+    },
+    {
+      "pdf_page": 233,
+      "view": "full_page",
+      "note": "印刷219：上部为 p002 续文；p003 延至文末吴桂刚署名，历史试验及生态叙述不含操作或武器参数。独立插图原生 PDF 点位 [346,470,621,919]，2.4× 灰度 PNG SHA-256 ab16bfb5522ef419192c0a837bac21daef1a9ac2ca6321335ce3d4c505623b04。署名裁 [211,887,335,922]；PDF234 另起篇名已确认但不属本篇。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b486-physics-2-p0232-folio.png",
+      "sha256": "c0dace9548dedf5753c8f6feeb53ebbd60ebaf1f2497c7c6521bbd1c369f6a69",
+      "pdf_pages": [
+        232
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b486-physics-2-p0233-folio.png",
+      "sha256": "a158743e771c286aa99cb09710f746f03fa849c8252bbc021cfedeb99514347a",
+      "pdf_pages": [
+        233
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b486-mushroom-cloud-title.png",
+      "sha256": "4e364ed6d15f6a3a2aab1d7323f1ee54bf91ce0f174551437fae5d246691e766",
+      "pdf_pages": [
+        232
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b486-wu-guigang-byline.png",
+      "sha256": "bc3a5eff68a36bbd040b06ff8794936b00197ccc3ebb1c22fff8e46e98cb2aa6",
+      "pdf_pages": [
+        233
+      ]
+    }
+  ]
+}

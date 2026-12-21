@@ -9,18 +9,18 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,832 |
-| Searchable reader entries | 1,832 |
-| Figures in the reader | 2,904 |
-| Sourced modern notes (not including contextual safety notes) | 180 |
+| Scan-verified original articles | 1,833 |
+| Searchable reader entries | 1,833 |
+| Figures in the reader | 2,905 |
+| Sourced modern notes (not including contextual safety notes) | 181 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 95 |
+| Review-index entries without an available reader article | 94 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-86 legacy rows for review, not 86 confirmed independent missing originals.
+85 legacy rows for review, not 85 confirmed independent missing originals.
 The review-index count tracks old IDs without a public route, not missing
 independent articles. Old combined records can remain archived after their
 verified component articles have been published; the index links those articles
@@ -239,6 +239,7 @@ question for manual review rather than counting a partial fix as admission.
 - 全文核对：[C8-B481](../ebook/review/batches/C8-B481.json) — 植物 I 156《茯苓是植物的块根吗？》，PDF 246–248／原书 231–233；按原篇界独立收录顺庆生原文，恢复两组原图。旧合并条目 100 中的两篇均已分别收录。
 - 全文核对：[C8-B482](../ebook/review/batches/C8-B482.json) — 植物 II 009《为什么辐射能育种？》，PDF 32–33／原书 17–18；核实李文安署名和篇界，恢复小麦幼苗原图。历史数字照录，另注明不可作自行照射或人体安全依据。
 - 待审目录篇名复核：植物 II 059「播种前」（PDF 129）、化学 I 062「金属的溶剂」（PDF 140）、化学 II 048「防霉」（PDF 113），见 [C8-B483](../ebook/review/batches/C8-B483.json)、[C8-B484](../ebook/review/batches/C8-B484.json)、[C8-B485](../ebook/review/batches/C8-B485.json)。仅更正题名，不改三篇的收录状态。
+- 全文核对：[C8-B486](../ebook/review/batches/C8-B486.json) — 物理 II 125《原子弹爆炸后，为什么会形成蘑菇状烟云？》，PDF 232–233／原书 218–219；核实吴桂刚署名、恢复烟云原图，末尾核试验观察另加史实与环境背景补注。
 - Next: 优先复核未收录条目。标准课堂演示并非排除依据；按原页判断具体内容，将实验室安全说明放在相关段落旁，不改原文。疑点仍按篇名、原页和具体问题提交 Lincoln。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
