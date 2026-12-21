@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:33:02.997Z",
+  "id": "mapping-C8-B504-医学_2-folios-203-204",
+  "kind": "page_mapping",
+  "method": "逐页直接看见三位印刷页码 203 和 204；原生 PDF 点位 [566,913,627,957]、[75,915,131,958]，用 PyMuPDF 242 dpi 灰度原页裁图。",
+  "observations": [
+    {
+      "pdf_page": 217,
+      "printed_page": 203,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 203，三个数字直接可见。"
+    },
+    {
+      "pdf_page": 218,
+      "printed_page": 204,
+      "classification": "body",
+      "inclusion": "included",
+      "note": "原书印刷页码 204，三个数字直接可见。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b504-medicine-2-p0217-folio.png",
+      "sha256": "8a8d666664436bd07f5fe7e3eb4872b92e8023eaa504fcb3527b7d7838f8fc18",
+      "pdf_pages": [
+        217
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b504-medicine-2-p0218-folio.png",
+      "sha256": "2fd16718323914bbc7638297652328f335cb7ae23cf3f54a5a388fb7af26642d",
+      "pdf_pages": [
+        218
+      ]
+    }
+  ]
+}

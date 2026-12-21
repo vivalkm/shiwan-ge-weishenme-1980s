@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T19:33:02.997Z",
+  "id": "article-C8-B504-医学_2-119-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:119",
+  "content_sha256": "56ce6ae2b29a8cb60335a5e129d4317cb2d2898248d45784d66c96fd36bc96bf",
+  "result": "verified",
+  "method": "逐段比对 PDF217–218／印刷203–204 的篇名、原段界、署名、图文和下篇边界。核实十一段原文；无独立图注、印刷注音、公式或表格。原书讨论离体组织的肌肉收缩，未描述如何取得标本或对完整活体进行操作。",
+  "pdf_pages": [
+    217,
+    218
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "205",
+      "after": "204",
+      "why": "PDF218 本篇以刘胜泉落款收尾；PDF219 别起《肌肉可以搬家吗？》。"
+    },
+    {
+      "target": "p001",
+      "before": "在「小腿为什么会」后直接合到下一段",
+      "after": "恢复「抽筋？小腿抽筋会不会伤害身体？」并分段",
+      "why": "PDF217 原页还在「所发生」后有「的」。"
+    },
+    {
+      "target": "p001-experiment",
+      "before": "并在 p001，漏逗号",
+      "after": "另起原段并恢复逗号",
+      "why": "与 PDF217 缩进一致；不增加原书没有的实验内容。"
+    },
+    {
+      "target": "p004",
+      "before": "人们小腿抽筋大多",
+      "after": "人们小腿抽筋，大多",
+      "why": "PDF217 原逗号。"
+    },
+    {
+      "target": "p008",
+      "before": "极短促剧痛",
+      "after": "极短促的剧痛",
+      "why": "PDF218 原页助词；旧说法作为原书文本保留。"
+    },
+    {
+      "target": "illustrations",
+      "before": "旧版附在篇末",
+      "after": "完整原书双图合为一个正文图块，置于 p002 与 p003 之间",
+      "why": "PDF217 原图与 p003、p004 并排，靠近原书段界。无独立图注，保留图内标识。"
+    }
+  ],
+  "unresolved": [],
+  "images": [
+    {
+      "path": "review/evidence/mapping/c8-b504-medicine-2-p0217-folio.png",
+      "sha256": "8a8d666664436bd07f5fe7e3eb4872b92e8023eaa504fcb3527b7d7838f8fc18",
+      "pdf_pages": [
+        217
+      ]
+    },
+    {
+      "path": "review/evidence/mapping/c8-b504-medicine-2-p0218-folio.png",
+      "sha256": "2fd16718323914bbc7638297652328f335cb7ae23cf3f54a5a388fb7af26642d",
+      "pdf_pages": [
+        218
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b504-medicine-2-119-title.png",
+      "sha256": "208544b7b8bc0c1c70e262472c15c0ade51faffbdc82fa94e730dded9baa05f4",
+      "pdf_pages": [
+        217
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b504-medicine-2-119-byline.png",
+      "sha256": "584bed291a64627c654a74952a3411e786ac302ba4dd385e534d973a8e64f75e",
+      "pdf_pages": [
+        218
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "pdf_page": 217,
+      "view": "full_page",
+      "note": "印刷203：核实完整题名、p001、p001-experiment、p002、p003 和 p004 前半，完整原图矩形 [343,655,647,903]，242 dpi 灰度 SHA-256 f5c91c74b97e3ba70fd0f859eabad38ed176b105d620a86df22deeeac3d04c06。"
+    },
+    {
+      "pdf_page": 218,
+      "view": "full_page",
+      "note": "印刷204：p004 接续，校对 p005–p010 和刘胜泉署名。下页 PDF219《肌肉可以搬家吗？》是独立篇目，不纳入本篇。"
+    }
+  ]
+}

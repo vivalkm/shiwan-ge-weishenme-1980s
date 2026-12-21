@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B504",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:119"
+  ],
+  "pdf_pages": [
+    217,
+    218
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:119": "cb2ec91d15580202bb49a109508706cea3354c45c059393302e84db29dd8dc19"
+  },
+  "created_at": "2026-12-21T19:33:02.997Z",
+  "completed": [
+    "医学_2:119"
+  ],
+  "sealed_articles": {
+    "医学_2:119": "article-C8-B504-医学_2-119-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F172"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/119.json",
+    "review/findings/F172.json",
+    "source/context/illus.json",
+    "review/coverage/医学_2.json",
+    "assets/restored/医学_2/119-muscle-response-figure.png",
+    "review/evidence/mapping/c8-b504-medicine-2-p0217-folio.png",
+    "review/evidence/mapping/c8-b504-medicine-2-p0218-folio.png",
+    "review/evidence/pilot/c8-b504-medicine-2-119-title.png",
+    "review/evidence/pilot/c8-b504-medicine-2-119-byline.png",
+    "review/records/article-C8-B504-医学_2-119-full.json",
+    "review/records/mapping-C8-B504-医学_2-folios-203-204.json",
+    "review/batches/C8-B504.json",
+    "knowledge/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    217,
+    218
+  ],
+  "record_ids": [
+    "article-C8-B504-医学_2-119-full",
+    "mapping-C8-B504-医学_2-folios-203-204"
+  ],
+  "observations": [
+    "核实为两页独立原文，恢复首段漏句、原段界及完整图；开篇普通离体组织反应不涉及活体取材，撤销 F172。历史处置说明由现代补注另列。"
+  ],
+  "next_action": "核实当前阅读器的完整正文与唯一插图；将历史处置与现代说明分开，确认下一篇状态不变。"
+}
