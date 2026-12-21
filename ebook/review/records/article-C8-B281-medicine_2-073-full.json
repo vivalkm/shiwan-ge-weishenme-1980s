@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B281-医学_2-073-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:073",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "bfd1e9d19e40950bef470351fc1ec1919246395d05b649f09a4a7097536b8764",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:00:37.180Z",
+  "method": "Rechecked the already verified native title, five continuous paragraphs, original 盛丹菁 credit and adjacent headings on PDF 132–134 / printed 118–120. The historical caregiver illustration above the preceding article's credit did not belong to this article and is already correctly restored in its independent reader position. Current text and verified extent are unchanged.",
+  "pdf_pages": [
+    132,
+    133,
+    134
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "Wrong legacy gallery attribution",
+      "before": "A cropped drawing of a caregiver giving water to a child was attached to the current hiccups article.",
+      "after": "Removed the false gallery association from this text-only original. The complete original drawing remains in verified preceding 医学_2:072, and the following :074 figure remains independent.",
+      "why": "The native drawing appears before the prior :072 credit on PDF132, whereas current article begins below that credit and ends on PDF134 before the separate :074 heading."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 132,
+      "view": "full_page",
+      "note": "Printed 118, Rect(49,94,671,950): current article starts after the independent :072 credit. The caregiver figure is above that credit and belongs to :072."
+    },
+    {
+      "pdf_page": 133,
+      "view": "full_page",
+      "note": "Printed 119, Rect(46,96,668,956): current article continuous printed text only."
+    },
+    {
+      "pdf_page": 134,
+      "view": "full_page",
+      "note": "Printed 120, Rect(46,94,671,673): final native current lines and author are followed by separate 《为什么冬天容易得感冒？》 heading and its own artwork, not :073."
+    }
+  ],
+  "images": []
+}

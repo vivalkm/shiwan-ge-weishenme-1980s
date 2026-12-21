@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B283-气象_1-082-full",
+  "kind": "article_transcription",
+  "article_id": "气象_1:082",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "b91484b3f615fd3401550999c0e166f51d8d6098e3fc6f6397e1cf173fbf9a98",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:01:01.860Z",
+  "method": "Renewed the complete C6-B284 native scan verification for unchanged text and article extent. Rematched PDF171–172 title, previous/next boundaries and the legacy fragment against the already complete :081 inline asset.",
+  "pdf_pages": [
+    171,
+    172
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "legacy illustrations",
+      "before": "assets/illus/气象_1/p156_0.jpg",
+      "after": "no gallery",
+      "why": "The legacy fragment belongs to :081's complete sunlight-and-snowmelt picture, already bound to that article. :082 begins below :081's printed credit."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "Printed p156: the complete original sunlight-and-snowmelt figure comes alongside the concluding prose of :081, above its 束家欣 credit. The independent :082 heading follows the credit, then p001 and the start of p002. No illustration belongs to :082."
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "Printed p157: p002 continuation, p003 and :082's 李叔廷 credit, then the separate heading 《为什么下雪天也会打雷？》. No table, displayed formula, image or caption belongs to :082."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b283-snowmelt-sleet-ownership.png",
+      "sha256": "7ea79d71136851048c2462bf66a8ffb33e39f6658a3e8018a36b59bcc0995734",
+      "pdf_pages": [
+        171
+      ]
+    }
+  ]
+}

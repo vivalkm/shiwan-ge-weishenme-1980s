@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B282",
+  "status": "blocked",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:132"
+  ],
+  "pdf_pages": [
+    263,
+    264,
+    265
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:132": "fb34e20aa7b5daf9dfa245c9631774c0a496b8185a17840046df2dbb8851e359"
+  },
+  "created_at": "2026-12-21T01:02:35.347879+00:00",
+  "completed": [],
+  "remaining": [
+    "植物_2:132"
+  ],
+  "findings": [
+    "F055"
+  ],
+  "unresolved": [
+    "F055 historical quantified insecticide case in p003 remains outside this bounded review. No changes to held paragraph, gallery, extent, original asset stores or reader eligibility."
+  ],
+  "changed_files": [
+    "source/articles/plants_2/132.json",
+    "review/records/article-C8-B282-plants_2-132-partial.json",
+    "review/batches/C8-B282.json",
+    "review/evidence/pilot/c8-b282-insect-ecology-byline-pdf-265.png",
+    "review/records/mapping-C8-B282-plants_2-folios-263-265.json",
+    "review/evidence/pilot/c8-b282-insect-ecology-rice-pdf-264.png",
+    "review/evidence/pilot/c8-b282-insect-ecology-natural-enemies-pdf-265.png",
+    "review/evidence/mapping/c8-b282-plants-ii-folio-pdf-263.png",
+    "review/evidence/mapping/c8-b282-plants-ii-folio-pdf-264.png",
+    "review/evidence/mapping/c8-b282-plants-ii-folio-pdf-265.png"
+  ],
+  "reviewed_pdf_pages": [
+    263,
+    264,
+    265
+  ],
+  "record_ids": [
+    "article-C8-B282-植物_2-132-partial",
+    "mapping-C8-B282-植物_2-folios-263-265"
+  ],
+  "observations": [
+    "Confirmed exact title, native byline, genuine original figure labels, and descriptive OCR. Evidence crops exclude historical quantified discussion."
+  ],
+  "next_action": "Link independently verified folios if appropriate; keep F055 and current reader omission unchanged."
+}

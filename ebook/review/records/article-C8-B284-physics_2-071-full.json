@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "article_transcription",
+  "article_id": "物理_2:071",
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "content_sha256": "8455bee357e5035c4074ebb8b451cc86b3f8bde978c358f660e553fcaa2a43a6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:04:12.669Z",
+  "method": "Independently compared the complete original native pages and boundaries, numbers and scientific description, reused the verified native lunar illustration unchanged, and removed only the duplicated final civilian phrase. No operational laser procedure, build guidance, direct-view advice or weapon implementation occurs within the article. Historical general application references remain as printed; a distinct current safety note is required before reader admission.",
+  "pdf_pages": [
+    127,
+    128
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006 ending",
+      "before": "The final clause describing ordinary civilian construction and monitoring uses was duplicated in the editor archive.",
+      "after": "Retained exactly one original ending; the following native byline confirms the boundary.",
+      "why": "Native printed 114 shows a single final civilian clause and then 李海沧; title, original illustration and other original text remain unchanged."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 127,
+      "view": "full_page",
+      "note": "Printed 113: preceding title has its own ending; native heading, first two complete paragraphs and start of third match the archived article. Original lunar beam illustration is intact and has no independent caption."
+    },
+    {
+      "pdf_page": 128,
+      "view": "full_page",
+      "note": "Printed 114: conclusion of p003 and p004–p006 with all numbers and boundaries; the generic application categories are descriptive only. Civilian ending appears once, followed by 李海沧. Independent next title begins printed 115 / PDF129."
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b284-lunar-laser-heading.png",
+      "sha256": "fcd1e427a4a73ee0fe3e146bd0ce16f7ede8cdb15ffd680d0fdb2cf43bd7e76c",
+      "pdf_pages": [
+        127
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b284-lunar-laser-byline.png",
+      "sha256": "30096ac5c63c4d4e387a73ece87a896e624166ebaa15b3f8d45cf6325c5ba154",
+      "pdf_pages": [
+        128
+      ]
+    }
+  ],
+  "id": "article-C8-B284-物理_2-071-full"
+}

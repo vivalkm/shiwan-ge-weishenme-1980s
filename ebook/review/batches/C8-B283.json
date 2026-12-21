@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B283",
+  "status": "complete",
+  "volume_id": "气象_1",
+  "article_ids": [
+    "气象_1:082"
+  ],
+  "pdf_pages": [
+    171,
+    172
+  ],
+  "input_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "input_article_sha256": {
+    "气象_1:082": "654533825dc6bf017b55cd5cfc043ad429423ee0b967166939086c747743b6aa"
+  },
+  "created_at": "2026-12-21T01:01:01.860Z",
+  "completed": [
+    "气象_1:082"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "气象_1:082": "article-C8-B283-气象_1-082-full"
+  },
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/meteorology_1/082.json",
+    "review/records/article-C8-B283-meteorology_1-082-full.json",
+    "review/batches/C8-B283.json",
+    "review/evidence/pilot/c8-b283-snowmelt-sleet-ownership.png",
+    "source/context/illus.json"
+  ],
+  "reviewed_pdf_pages": [
+    171,
+    172
+  ],
+  "record_ids": [
+    "article-C8-B283-气象_1-082-full"
+  ],
+  "observations": [
+    "Printed p156: the complete original sunlight-and-snowmelt figure comes alongside the concluding prose of :081, above its 束家欣 credit. The independent :082 heading follows the credit, then p001 and the start of p002. No illustration belongs to :082.",
+    "Printed p157: p002 continuation, p003 and :082's 李叔廷 credit, then the separate heading 《为什么下雪天也会打雷？》. No table, displayed formula, image or caption belongs to :082."
+  ],
+  "next_action": "Confirm :082 shows no legacy illustration and the complete native artwork remains once in :081. Both remain verified."
+}

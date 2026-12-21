@@ -6506,6 +6506,59 @@
           ]
         }
       }
+    },
+    {
+      "articleId": "物理_2:038",
+      "articleTitle": "为什么超低温会改变物质的性质？",
+      "contentSha256": "4172f8dafcfe8d86d1893936ba8e6f7e8c4d67db829c0839b9cc5d88f30bc6a6",
+      "note": {
+        "text": "水银是汞。汞蒸气看不见也闻不到，吸入会伤害身体；极低温液体还可能造成冻伤。原书介绍的是研究历史，不是动手实验。现代研究发现，不同超导材料有不同的临界温度，并不需要达到绝对零度。",
+        "sources": [
+          {
+            "title": "美国能源部：超导现象",
+            "url": "https://www.energy.gov/science/doe-explainssuperconductivity"
+          },
+          {
+            "title": "美国环保署：汞暴露为什么有害",
+            "url": "https://www.epa.gov/mercury/health-effects-exposures-mercury"
+          },
+          {
+            "title": "康奈尔大学：极低温材料实验室安全",
+            "url": "https://ehs.cornell.edu/research-safety/chemical-safety/laboratory-safety-manual/chapter-16-physical-hazards/1610"
+          }
+        ],
+        "safety": {
+          "warning": "不要在家重做原书的实验，也不要自行接触汞或极低温液体。",
+          "affectedBlocks": [
+            "p002",
+            "p005"
+          ]
+        }
+      }
+    },
+    {
+      "articleId": "物理_2:071",
+      "articleTitle": "为什么激光能射到月球上去？",
+      "contentSha256": "8455bee357e5035c4074ebb8b451cc86b3f8bde978c358f660e553fcaa2a43a6",
+      "note": {
+        "text": "今天研究人员仍用月球激光测距：专门的地面设备测量光来回所用的时间，利用月面反射器推算距离。这不是用普通激光笔就能做的实验。激光射进眼睛，可能损伤视网膜。",
+        "sources": [
+          {
+            "title": "美国食品药品管理局：激光安全",
+            "url": "https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/frequently-asked-questions-about-lasers"
+          },
+          {
+            "title": "NASA：月球激光测距",
+            "url": "https://ilrs.gsfc.nasa.gov/about/Overview.html"
+          }
+        ],
+        "safety": {
+          "warning": "不要直视激光束，也不要用激光照射别人或指向飞机。",
+          "affectedBlocks": [
+            "p001"
+          ]
+        }
+      }
     }
   ]
 }

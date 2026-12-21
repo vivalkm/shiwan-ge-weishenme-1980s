@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "C8-B281",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:073"
+  ],
+  "pdf_pages": [
+    132,
+    133,
+    134
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:073": "537a0fc3b8944bd26c0efaea5bd3089bd0f2d26313f8af6db58b38bdd8df8267"
+  },
+  "created_at": "2026-12-21T01:00:37.180Z",
+  "completed": [
+    "医学_2:073"
+  ],
+  "sealed_articles": {
+    "医学_2:073": "article-C8-B281-医学_2-073-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_2/073.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B281-medicine_2-073-full.json",
+    "review/batches/C8-B281.json"
+  ],
+  "reviewed_pdf_pages": [
+    132,
+    133,
+    134
+  ],
+  "record_ids": [
+    "article-C8-B281-医学_2-073-full"
+  ],
+  "observations": [
+    "Rechecked the already verified native title, five continuous paragraphs, original 盛丹菁 credit and adjacent headings on PDF 132–134 / printed 118–120. The historical caregiver illustration above the preceding article's credit did not belong to this article and is already correctly restored in its independent reader position. Current text and verified extent are unchanged."
+  ],
+  "next_action": "Verify :073 remains a normal text-only entry and :072’s existing original inline picture is unique and preserved."
+}

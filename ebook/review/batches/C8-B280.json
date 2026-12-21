@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B280",
+  "status": "complete",
+  "volume_id": "物理_2",
+  "article_ids": [
+    "物理_2:038"
+  ],
+  "pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "input_pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "input_article_sha256": {
+    "物理_2:038": "4172f8dafcfe8d86d1893936ba8e6f7e8c4d67db829c0839b9cc5d88f30bc6a6"
+  },
+  "created_at": "2026-12-21T01:00:26.136Z",
+  "completed": [
+    "物理_2:038"
+  ],
+  "remaining": [],
+  "sealed_articles": {
+    "物理_2:038": "article-C6-B336-物理_2-038-4172f8dafc"
+  },
+  "findings": [
+    "F177"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "review/batches/C8-B280.json",
+    "review/findings/F177.json",
+    "source/context/modern-notes.json"
+  ],
+  "reviewed_pdf_pages": [
+    67,
+    68,
+    69,
+    70
+  ],
+  "record_ids": [
+    "article-C6-B336-物理_2-038-4172f8dafc"
+  ],
+  "observations": [
+    "Re-read native PDF67–70/printed 53–56, including the matching separate heading, closing 周肩 byline, and distinct next article. Existing scan-verified source bytes and all four native inline image hashes are unchanged; the valid C6-B336 full review covers every page. No duplicate proof, figures, or new source translation.",
+    "Rechecked F177 against the actual historical picture and surrounding text on PDF68. The old illustration is a schematic for the measured low-temperature result, not a cryogenic apparatus design or instruction for bringing the material or apparatus to those conditions. Treat the mercury and cryogenic experiment as historical laboratory context, not a home activity.",
+    "The existing verification gate reported only F177. In-memory resolution of F177 produced verified with no outstanding technical issues; no shared source/article or page mapping change is needed."
+  ],
+  "next_action": "Before reader admission, add an always-visible modern safety note before p002 and, if needed, repeat at p005 before the historical experiment illustration. State that mercury is toxic and historical cryogenic observations are not home demonstrations; keep source wording and original images unchanged."
+}

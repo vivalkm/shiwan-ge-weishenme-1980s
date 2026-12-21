@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B279-植物_2-038-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:038",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "03a27dccdb8fe5a2d85eacaf02c0a8f30f5b640cfba70d23e0cfc3fb73dacd11",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T01:00:40.468Z",
+  "method": "Targeted native full-page review of article boundaries and figure ownership on PDF 89–90. Carries forward complete source text and native pronunciation verification from article-C6-B237-植物_2-038-b6b1cb7575 and article-C8-DEC19-植物_2-038-a530944d37. No article-source edits.",
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "legacy gallery entry 38",
+      "before": "assets/illus/植物_2/p074_0.jpg",
+      "after": "",
+      "why": "The image at the top of PDF 89 / printed 74 is the earlier article 037's corn/soybean intercropping illustration. The original article 038 begins below that prior article's signed ending, and contains no illustration on PDF 89–90. Article 037 already contains the complete native image inline; the legacy asset is a clipped duplicate, not a new source figure."
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 89,
+      "view": "full_page",
+      "note": "Printed 74. Upper left, the sun and corn/soybean intercropping diagram are above the preceding article 037's closing paragraph and credit. Rect(66,112,580,790) shows the diagram and article break; the printed article 038 title and opening paragraph are below that credit's final line."
+    },
+    {
+      "pdf_page": 90,
+      "view": "full_page",
+      "note": "Printed 75. Top continues article 038's opening text; prose ends with the 马炜梁 byline, with no intervening illustration. Native p002 gloss 稃〔fū〕 remains recorded in article-C8-DEC19-植物_2-038-a530944d37."
+    }
+  ],
+  "images": []
+}

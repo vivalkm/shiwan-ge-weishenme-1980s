@@ -9,13 +9,13 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,758 |
-| Searchable reader entries, including two explicitly labeled edited excerpts | 1,760 |
-| Figures in the reader | 2,793 |
+| Scan-verified original articles | 1,760 |
+| Searchable reader entries, including two explicitly labeled edited excerpts | 1,762 |
+| Figures in the reader | 2,795 |
 | Sourced modern notes (not including contextual safety notes) | 170 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 155 |
+| Review-index entries without an available reader article | 153 |
 
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
@@ -138,10 +138,10 @@ question for manual review rather than counting a partial fix as admission.
 - C8-B130/B131/B136 — 化学 II 012／017／024 全文核实，恢复五幅原图的正文位置；工业乙烯、聚四氟乙烯和煤油实验的说明独立附后。
 - C8-B138/B140/B141 — 化学 II 034／037／038 全文校对，核实褪色篇篇名、恢复三幅图在正文中的位置；原书强碱脱脂和含汞绝缘涂料另加现代安全补注。
 - [C8-B142](../ebook/review/batches/C8-B142.json) — 化学 II 039 全文及两幅原图核实，船底防污漆的环境影响和现行公约另作补注。026 只修正无关危险工艺的独立段落并恢复吊车原图。
-- 最近全文收录：医学 II 076，恢复两幅原图，附热射病和热衰竭的现代区分。医学 II 052 局部校订，仍未收录。
-- 最近全文收录：植物 I 090、110，恢复五幅原图。医学 II 007 移除属于独立 121 篇的重复插图，两个原篇仍分别可读。
 - 最近全文收录：植物 I 151（黄连独立篇）、物理 I 107。另核正眼睛调焦、豆腐菠菜和日出观测篇的错配插图，不改正文。
-- Next: 继续清理尚未收录的独立原篇及已收录篇的图文归属。
+- 最近全文收录：物理 II 038，保留原书四图并附低温和汞的现代提示。玉米籽粒、打噎及雨夹雪三篇移除属于邻篇的重复图。
+- 最近全文收录：物理 II 071（月球激光），去掉 OCR 重复句，保留原图。植物 II 132 校订生态说明和页码，仍未收录。
+- Next: 核对余下篇目及已收录篇目的原图位置。
 - **源文件与阅读器状态分开记录。** C8-B044–B056 的插图已对照原 PDF 修复并保存到源文件。后续全文审校已收录 B045（化学 II 024）、B049（化学 I 075）和 B053（化学 II 012）对应的篇目。其余篇目仍按各自的审校状态处理。
 - **校验范围。** `review.py status` 校验结构化裁图文件及其 SHA-256 和 PDF 页码范围，不代替原页比对。
 

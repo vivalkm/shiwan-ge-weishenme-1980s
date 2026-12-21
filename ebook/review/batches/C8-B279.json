@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "C8-B279",
+  "status": "complete",
+  "volume_id": "植物_2",
+  "article_ids": [
+    "植物_2:038"
+  ],
+  "pdf_pages": [
+    89,
+    90
+  ],
+  "input_pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "input_article_sha256": {
+    "植物_2:038": "a530944d379e978896ee57ff0f0a748d2a44ccc4ff3baa9e816fe597635bb072"
+  },
+  "created_at": "2026-12-21T01:00:40.468Z",
+  "completed": [
+    "植物_2:038"
+  ],
+  "sealed_articles": {
+    "植物_2:038": "article-C8-B279-植物_2-038-full"
+  },
+  "remaining": [],
+  "findings": [],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_2/038.json",
+    "source/context/illus.json",
+    "review/records/article-C8-B279-plants_2-038-full.json",
+    "review/batches/C8-B279.json"
+  ],
+  "reviewed_pdf_pages": [
+    89,
+    90
+  ],
+  "record_ids": [
+    "article-C8-B279-植物_2-038-full"
+  ],
+  "observations": [
+    "植物 II 038 is text-only. The gallery's clipped intercropping art belongs to 037, which already retains full PDF89 native art with sun as fig-soybean-corn-interplanting. Removed legacy duplicate only; no change to 037."
+  ],
+  "next_action": "Verify 038 remains admitted without an illustration and its neighboring 037 retains the complete native image exactly once."
+}
