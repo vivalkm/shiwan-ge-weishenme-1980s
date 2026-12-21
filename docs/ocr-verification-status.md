@@ -27,7 +27,8 @@ placing it back in the queue.
 The baseline scan pass is complete with documented exceptions. Keep open
 findings distinct from reader availability: a route can show an explicitly
 labeled, reviewed excerpt without admitting an archived full text.
-Process the missing reader entries in review-index order, one at a time. If
+Assign distinct unresolved originals in review-index order to parallel reviewers.
+Admit each verified original as it clears review, then assign the next. If
 the next article cannot be completed from the scans, record the exact page and
 question for manual review rather than counting a partial fix as admission.
 
@@ -231,11 +232,11 @@ question for manual review rather than counting a partial fix as admission.
 | 植物 II 061 | 151 葵花向日 | 相邻归档内容 |
 | 气象 I 091 | 143 台风眼、144 台风中心方位 | 两篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
-| 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇独立收录；其他原文仍留在旧合并档 |
+| 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
 | 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
 | 植物 I 097 | 151 黄连、153 薄荷 | 两篇均按其原书篇界独立收录；旧合并档不重复收录 |
-| 医学 II 120 | 127 肌肉可以搬家吗 | 后接两篇仍存档 |
+| 医学 II 120 | 127 肌肉可以搬家吗、128 为什么烫伤后不可以乱涂红药水或紫药水？、129 为什么人烫伤后，有的要包扎，有的不要包扎？ | 三篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 I 092 | 152 蟹爪水仙、154 水仙变色 | 两篇按原书篇界独立收录，旧合并档不重复收录 |
 | 植物 I 100 | 150 杜仲树皮 | 后接的茯苓篇 |
 
