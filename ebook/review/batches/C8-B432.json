@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "C8-B432",
+  "status": "complete",
+  "volume_id": "医学_2",
+  "article_ids": [
+    "医学_2:017"
+  ],
+  "pdf_pages": [
+    40,
+    41,
+    42
+  ],
+  "input_pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "input_article_sha256": {
+    "医学_2:017": "d68477afc5013c61cdc6e9b62f5eaff03d43e701bc3ba30973ac2ef72961e09d"
+  },
+  "created_at": "2026-12-21T04:32:13.462982+00:00",
+  "completed": [
+    "医学_2:017"
+  ],
+  "sealed_articles": {
+    "医学_2:017": "article-C8-B432-医学_2-017-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F131"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/医学_2/017.json",
+    "review/records/article-C8-B432-医学_2-017-full.json",
+    "review/batches/C8-B432.json",
+    "review/findings/F131.json",
+    "assets/restored/医学_2/017-historical-eye-care.png",
+    "review/evidence/pilot/c8-b432-red-eye-next-heading.png"
+  ],
+  "reviewed_pdf_pages": [
+    40,
+    41,
+    42
+  ],
+  "record_ids": [
+    "article-C8-B432-医学_2-017-full"
+  ],
+  "observations": [
+    "原书 PDF40–42 全文、杨敬文署名与本篇唯一无题注图核实；错挂旧图库图属于上篇。"
+  ],
+  "next_action": "发布构建前移除篇目 17 的错挂图库引用；于 p005 段前加现代警示，图旁回链，保护该段不进入搜索摘句。"
+}

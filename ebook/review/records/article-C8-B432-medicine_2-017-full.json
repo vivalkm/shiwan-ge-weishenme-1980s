@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B432-医学_2-017-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:017",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "4923aae6e181d7151e0f7663773cd3e947711b179a446839e68e0424638ba835",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-21T04:32:13.462982+00:00",
+  "method": "逐段对照原书 PDF 40–42／印刷 26–28 页，核对篇名、杨敬文署名、上下篇界、五段正文和原插图。旧眼部护理及用药描述按原书保留，作为历史文本而非当代医疗建议。",
+  "pdf_pages": [
+    40,
+    41,
+    42
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 及各段原页",
+      "before": "开头有「的」和逗号脱漏；逐段原页尚未记录。",
+      "after": "按扫描补回两个字符并记每段实际所在页。",
+      "why": "印刷 26 页后段和印刷 27 页首部。"
+    },
+    {
+      "target": "p005",
+      "before": "百分号为半角转录。",
+      "after": "按原书扫描恢复标点宽度。",
+      "why": "印刷 28 页原段；未添加或更改旧护理说法。"
+    },
+    {
+      "target": "fig-historical-eye-care",
+      "before": "曾将 PDF 40 题名前的图错挂至本篇。",
+      "after": "PDF42 本篇无独立图注的历史护理画放回 p005 附近。",
+      "why": "图在末段右侧和署名上方；其下的角膜图属于下一篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 40,
+      "view": "full_page",
+      "note": "印刷 26：原篇标题出现在上一问的署名与插图之后，p001 从该标题下开始。"
+    },
+    {
+      "pdf_page": 41,
+      "view": "full_page",
+      "note": "印刷 27：接 p001，依次 p002、p003 和 p004 前半。"
+    },
+    {
+      "pdf_page": 42,
+      "view": "full_page",
+      "note": "印刷 28：接 p004，p005 后接杨敬文署名；右侧唯一原图无独立图注，下一篇题名和角膜图排除。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b246-pink-eye-heading.png",
+      "sha256": "d707594348af3e0b26f84a3abeabcd77be906607e8763ce6ca0f29df98177978",
+      "pdf_pages": [
+        40
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b246-pink-eye-byline.png",
+      "sha256": "546839f1eb8844576477a6379020955545a0f97ea9c025caed2868151866b81d",
+      "pdf_pages": [
+        42
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b432-red-eye-next-heading.png",
+      "sha256": "b5d7593e764e2505b7c1db103566eb20cccfdc879e238e04fea45fc9f58184b9",
+      "pdf_pages": [
+        42
+      ]
+    }
+  ]
+}
