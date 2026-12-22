@@ -1881,7 +1881,22 @@
           "sourceId": "植物_1:038",
           "historicalOrdinal": 38
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：今天的零度经线还穿过那台望远镜吗？",
+        "text": "1884年会议采用的本初子午线，通过格林尼治天文台的中星仪，当时靠观测恒星、参考当地铅垂线来定方向。卫星导航采用以地球质心为原点的坐标系统。由于当地铅垂线会受重力分布影响，格林尼治的历史线和卫星导航的零度经线并不重合，后者约偏东102米。",
+        "sources": [
+          {
+            "title": "Malys 等：格林尼治历史子午线与现代零度经线",
+            "url": "https://link.springer.com/article/10.1007/s00190-015-0844-y"
+          },
+          {
+            "title": "国际地球自转和参考系服务：国际地球参考系统",
+            "url": "https://www.iers.org/iers/en/dataproducts/itrs/itrs"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "地学_1:011",
@@ -2014,19 +2029,23 @@
         }
       ],
       "note": {
-        "title": "地震波怎样探到地心最深处？",
-        "text": "原书把固态内核的半径写成约1000公里。常用的地球参考模型给出的半径约为1220公里。2023年，研究人员把多个地震台的记录叠加，找到了多次穿越地心的微弱地震波。地震波从不同方向穿过内核时走得有快有慢；这些记录支持一种解释：内核最中心的区域和外侧区域，传波的特点并不一样。两部分之间有没有清楚的分界，还需要更多观测。",
+        "title": "现代补注：地震波怎样探到地心最深处？",
+        "text": "常用的地球参考模型给出的固态内核半径约为1220公里，地心密度约为水的13倍。地震波在不同材料里的传播速度不同，科学家据此推断地下结构。2023年，研究人员把多台仪器的记录叠加，辨认出多次穿过地心的微弱地震波。这些波沿不同方向穿过内核时快慢不同，提示内核最深处和外部的结构有差别。两部分之间是否有清楚的分界，还需更多观测。",
         "sources": [
           {
-            "title": "Dziewonski & Anderson (1981): Preliminary reference Earth model",
-            "url": "https://www.sciencedirect.com/science/article/pii/0031920181900467"
+            "title": "Dziewonski 与 Anderson：初步地球参考模型",
+            "url": "https://doi.org/10.1016/0031-9201(81)90046-7"
           },
           {
-            "title": "Phạm & Tkalčić (2023): Up-to-fivefold reverberating waves through the Earth’s center",
+            "title": "地震学研究通讯：内核参数及其测量",
+            "url": "https://pubs.geoscienceworld.org/ssa/srl/article/97/1/451/661090/Revisiting-Seismological-Discoveries-of-the-Inner"
+          },
+          {
+            "title": "Phạm 与 Tkalčić：多次穿过地心的地震波",
             "url": "https://www.nature.com/articles/s41467-023-36074-2"
           }
         ],
-        "asOf": "2026-12-19"
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -2124,7 +2143,26 @@
           "sourceId": "物理_2:003",
           "historicalOrdinal": 3
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：地下有热，为什么有些地方仍不适合发电？",
+        "text": "岩石随深度变热，但在离地面几十公里的地方，岩石并非普遍熔化。能否用地热发电，要看钻井能到多深、那里有多热、地下水能否持续提供足够的热量。有些温度较低的热水也可通过换热，让另一种沸点更低的液体变成蒸气来带动发电机。地球总体热量很大，单个热储仍可能因为开采而压力降低、产量下降，常需要把取热后的水回灌。",
+        "sources": [
+          {
+            "title": "美国地质调查局：地幔大部分是固态岩石",
+            "url": "https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma"
+          },
+          {
+            "title": "美国能源部：地热发电方式",
+            "url": "https://www.energy.gov/hgeo/geothermal/geothermal-electricity-generation"
+          },
+          {
+            "title": "美国能源部：地热储层与发电的常见问题",
+            "url": "https://www.energy.gov/hgeo/geothermal/geothermal-faqs"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "地学_1:013",
@@ -2243,7 +2281,22 @@
           "sourceId": "物理_2:080",
           "historicalOrdinal": 84
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：指南针顺着什么转动？",
+        "text": "磁针会转向所在地磁场的水平方向。它通常大致指向南北，但磁偏角随地点而变，靠近磁极时，地磁场接近直立，普通指南针甚至难以指示方向。地磁场主要来自液态外核：以铁为主、能够导电的液体流动时产生电流，维持地球的磁场。这一过程称为地球发电机。",
+        "sources": [
+          {
+            "title": "美国国家环境信息中心：指南针和当地磁场的水平方向",
+            "url": "https://www.ncei.noaa.gov/products/magnetic-declination"
+          },
+          {
+            "title": "美国地质调查局：地核怎样产生磁场",
+            "url": "https://www.usgs.gov/faqs/how-does-earths-core-generate-a-magnetic-field"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "地学_1:014",
