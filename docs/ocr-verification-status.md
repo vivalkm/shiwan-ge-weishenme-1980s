@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,873 |
-| Searchable reader entries | 1,873 |
+| Scan-verified original articles | 1,874 |
+| Searchable reader entries | 1,874 |
 | Figures in the reader | 2,959 |
 | Dated modern notes bound to verified originals | 245 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 54 |
+| Review-index entries without an available reader article | 53 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-45 legacy rows for review, not a count of missing independent originals.
+44 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-223 now have a verified full-text route, 8 have their independent originals
+224 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 45 are still open (27 editorial holds and 18 earlier-batch
+owner. The other 44 are still open (26 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,873 篇全文，无节选。以下是当前 45 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,874 篇全文，无节选。以下是当前 44 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 27 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 26 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
@@ -93,11 +93,10 @@ question for manual review rather than counting a partial fix as admission.
 
 - `118` 为什么地球资源卫星能侦察地球资源？
 
-### 植物上册（3）
+### 植物上册（2）
 
 - `007` 为什么说分类知识能帮助寻找新的有用植物？
 - `055` 为什么有些植物有毒？
-- `060` 有些植物的乳汁是什么东西？
 
 ### 植物下册（7）
 
@@ -132,6 +131,8 @@ question for manual review rather than counting a partial fix as admission.
 **原页复核（2026-12-21 晚，太平洋时间）**：这轮以正文和图的语境复核旧标签，不以题名或关键词定性。化学上册 081（PDF 176–178）确有具体武器技术段，紧接的钛篇已是独立收录；化学上册 024（PDF 71–73）的问题是末段与图直接示范危险入窖判断，不是缺氧原理。物理上册 059（PDF 115–117）的蛋壳和屋顶受力原理无碍，但篇首文字和原图明确邀请在活龟身上做负重演示，并非单纯观察。植物下册 054（PDF 117–119）整体是防霉科普，但中段额外给出足以用于产毒霉菌生长的定量条件；059–060（PDF 129–132）分别含具体的出苗预处理和成熟种子采收操作，**两篇没有教提取毒素**，PDF 132 的毒理正文属于相邻 061。另核对化学上册 061（PDF 138–139）：所指段落确为可照做的爆炸实验，并非事故回顾。医学上册 102（PDF 180–181）确实以历史叙述写成，并未直接要求读者模仿，但含可复做的活体实验；原篇止于印刷第 167 页叶永烈署名处，旧篇界多列了一页。以上未更改原文，不另造节选，也不计入收录进展。
 
 **C8-B536：医学上册 102 全文收录。** PDF 180–181（原书166–167）核对十三段、署名及篇尾，补两处漏字；末段单独附现代反流和旧用药提示，保留全文。
+
+**C8-B537：植物上册 060 全文收录。** PDF 142–144（原书127–129）独立恢复褚瑞芝的八段原文，补两处漏字。两篇已上线的相邻夜花文章不改，不把它们的插图错挂到本篇。
 
 ## Work queue
 
@@ -513,7 +514,7 @@ data.
 | 物理 I 086 | 129 飞船返回地面 | 相邻归档内容 |
 | 植物 II 061 | 151 葵花向日 | 相邻归档内容 |
 | 气象 I 091 | 143 台风眼、144 台风中心方位 | 两篇各按原书篇界上线，合并底稿不重复收录 |
-| 植物 I 060 | 148 夜花香、149 夜花颜色 | 本篇植物乳汁原文 |
+| 植物 I 060 | 060 植物乳汁、148 夜花香、149 夜花颜色 | 三篇均按原书独立篇界收录 |
 | 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
 | 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
