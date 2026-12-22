@@ -11202,7 +11202,22 @@
           "sourceId": "天文_1:104",
           "historicalOrdinal": 104
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：白糖和冰糖靠不同的结晶条件制成",
+        "text": "甘蔗原糖带有颜色，精炼时可用活性炭等手段脱色，再把糖液中的蔗糖结晶分离出来。市售红糖可以是另一种成品，白糖生产并不需要先做成市售红糖。冰糖的大颗粒也不是白糖晒干的结果，而是让蔗糖从浓糖液中慢慢长成较大的晶体。",
+        "sources": [
+          {
+            "title": "美国环境保护署：甘蔗制糖和原糖精炼",
+            "url": "https://www.epa.gov/sites/default/files/2020-10/documents/b9s10-1a.pdf"
+          },
+          {
+            "title": "澳大利亚国立大学：糖溶液中的晶体生长",
+            "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/how-make-rock-candy"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:082",
@@ -11380,6 +11395,21 @@
           "p007",
           "p008"
         ]
+      },
+      "note": {
+        "title": "现代补注：同样有甜味，分子可以很不一样",
+        "text": "木糖醇属于糖醇，化学结构和蔗糖不同。两者都能让味觉系统感到甜。常见的测定结果里，木糖醇的甜度与蔗糖接近，比较结果会随浓度和测定方法改变，原文的 120 并非固定比值。",
+        "sources": [
+          {
+            "title": "《食品与药物分析杂志》：糖醇的性质和相对甜度",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9261844/"
+          },
+          {
+            "title": "美国食品科技学会期刊：甜度的测量",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8924649/"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -11729,7 +11759,22 @@
           "sourceId": "物理_2:068",
           "historicalOrdinal": 70
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：白糖受热先焦糖化，过火还会继续分解",
+        "text": "白糖受热会发生一连串反应，产生带焦香的挥发成分，也会形成使颜色变深的成分。加热过头，分解继续发生，焦苦味变重，留下富含碳的黑色残渣。原文把这一过程简化为只剩碳，同时把甜度归于羟基数量。实际上，多种结构不同的分子都能激活甜味受体。",
+        "sources": [
+          {
+            "title": "《芬尼马食品化学》：碳水化合物与褐变反应",
+            "url": "https://www.routledge.com/rsc/downloads/Fennemas_Food_Chemistry.pdf"
+          },
+          {
+            "title": "《细胞》：哺乳动物的甜味受体",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0092867401004512"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:086",
@@ -11813,7 +11858,36 @@
           "sourceId": "植物_2:062",
           "historicalOrdinal": 68
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：调味用的糖不能让熟肉耐放",
+        "text": "糖渍食品借助足够高的糖浓度降低微生物可利用的水。烧肉时加少量糖改变的是味道，剩菜仍须及时冷藏。原文说豆浆、牛奶加糖后也能放得更久，这同样不能作为家庭保存食品的依据。",
+        "sources": [
+          {
+            "title": "美国农业部食品安全检验局：如何安全存放剩菜",
+            "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely"
+          },
+          {
+            "title": "《芬尼马食品化学》：碳水化合物与褐变反应",
+            "url": "https://www.routledge.com/rsc/downloads/Fennemas_Food_Chemistry.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "调味加糖不能替代冷藏。",
+        "warning": "别把加过糖的熟肉、牛奶或豆浆长时间放在室温下。",
+        "blocks": [
+          "p002",
+          "p004"
+        ],
+        "sources": [
+          {
+            "label": "美国农业部食品安全检验局：如何安全存放剩菜",
+            "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_2:087",
@@ -12001,6 +12075,17 @@
           "fig-sugar-dehydration",
           "p013"
         ]
+      },
+      "note": {
+        "title": "现代补注：从烤香到烤焦，发生了多种变化",
+        "text": "饼正常烤熟时，糖可以焦糖化，有些糖也会与面粉蛋白质里的氨基成分发生美拉德反应，形成香气和棕色。继续过度受热，糖、淀粉和蛋白质都会分解，形成挥发物和富碳的焦黑残渣。这个过程不能用原文的“只失去水”来解释。",
+        "sources": [
+          {
+            "title": "《芬尼马食品化学》：碳水化合物与褐变反应",
+            "url": "https://www.routledge.com/rsc/downloads/Fennemas_Food_Chemistry.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -12102,7 +12187,18 @@
           "sourceId": "动物_2:114",
           "historicalOrdinal": 117
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：杯壁上的茶渍也受水质影响",
+        "text": "茶多酚氧化确实会使留下的污渍颜色变深。研究人员在杯壁上的红茶渍中还检测到含钙的矿物成分。水里含有哪些矿物质，会影响沉积层的形成，难以把所有茶渍归结为同一种“鞣酐”。",
+        "sources": [
+          {
+            "title": "《食品化学》：茶杯和茶壶上红茶渍的结构变化",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0308814606006042"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:089",
@@ -12236,6 +12332,17 @@
           "p004",
           "p006"
         ]
+      },
+      "note": {
+        "title": "现代补注：施尿素也会影响土壤酸碱度",
+        "text": "尿素施入土壤后会转化，其中产生的铵在进一步变成硝酸盐时可使土壤变酸。尿素的增产效果也取决于作物、土壤原有的供氮能力和施用方式。原书的单位用量增产数字不能推广到不同田块。",
+        "sources": [
+          {
+            "title": "明尼苏达大学农业推广：尿素的肥效与对土壤的影响",
+            "url": "https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/fertilizer-urea"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -12381,7 +12488,22 @@
           "sourceId": "医学_1:036",
           "historicalOrdinal": 40
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：道路污染不能用一组固定数字衡量",
+        "text": "煤焦油与石油沥青来源不同，其中的多环芳烃含量也可能相差很大。原文列出的含量不能套用到各种路面，也不能据此断定吃了路晒粮食就会得某一种癌症。公路晒粮依然有交通和卫生风险，轮胎磨损颗粒、路尘和车辆滴漏物都可能混进粮食。晾晒可用清洁的专用场地或设备。",
+        "sources": [
+          {
+            "title": "美国地质调查局：煤焦油、沥青与道路尘中的多环芳烃",
+            "url": "https://pubs.usgs.gov/fs/2016/3017/fs20163017.pdf"
+          },
+          {
+            "title": "联合国粮农组织：粮食的干燥与污染控制",
+            "url": "https://www.fao.org/4/v5380e/v5380e06.htm"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:091",
