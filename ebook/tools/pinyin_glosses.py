@@ -8,6 +8,8 @@ HAN_RUN = re.compile(r'[\u4e00-\u9fff]+')
 # The standalone gloss stays in the review record, not the reading text.
 # Plant I :001, p004, PDF 17 / printed 2: 萎蔫〔wěi niān〕.
 PROSE_GLOSSES = {
+    # Plant I :055, original printed glosses, PDF 133–135.
+    '植物_1:055': (('芫荽', ('yán', 'sui')), ('甙', ('gān',)), ('羟', ('qiǎng',)), ('氰', ('qíng',)), ('莨菪', ('làng', 'dàng'))),
     # Plant I :099, PDF 242 / printed 227: 东莨菪〔làng dàng〕碱.
     '植物_1:099': (('莨菪', ('làng', 'dàng')),),
     # Medicine II :111 PDF 197–198 / printed 183–184: 嗌〔ài〕, 骶〔dí〕.

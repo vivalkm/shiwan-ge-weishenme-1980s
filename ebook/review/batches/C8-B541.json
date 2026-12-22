@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B541",
+  "status": "complete",
+  "volume_id": "物理_1",
+  "article_ids": [
+    "物理_1:103"
+  ],
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "input_pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "input_article_sha256": {
+    "物理_1:103": "f6412333b461f1f9ffae40c6e2b7c959b2c8f1aac331118f7acea3a59ee2576f"
+  },
+  "created_at": "2026-12-22T02:23:45.543835+00:00",
+  "completed": [
+    "物理_1:103"
+  ],
+  "sealed_articles": {
+    "物理_1:103": "article-C8-B541-物理_1-103-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F080"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/physics_1/103.json",
+    "review/batches/C8-B541.json",
+    "review/findings/F080.json",
+    "review/records/article-C8-B541-physics_1-103-full.json",
+    "knowledge/modern-notes.json",
+    "source/context/illus.json",
+    "assets/restored/physics_1/103-ultrasonic-cleaner.png",
+    "review/evidence/pilot/c8-b541-ultrasonic-cleaner.png",
+    "assets/restored/physics_1/103-ultrasound-original-diagram.png",
+    "review/evidence/pilot/c8-b541-ultrasound-original-diagram.png",
+    "assets/restored/physics_1/103-cavitation-illustration.png",
+    "review/evidence/pilot/c8-b541-cavitation-illustration.png",
+    "review/evidence/pilot/c8-b541-physics-i-103-title.png",
+    "review/evidence/pilot/c8-b541-physics-i-103-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    208,
+    209
+  ],
+  "record_ids": [
+    "article-C8-B541-物理_1-103-full"
+  ],
+  "observations": [
+    "张镜澄、五段、三幅原图和下一篇分界，恢复原文末句漏字。"
+  ],
+  "next_action": "构建并核对线上全文、原图、文末补注与搜索。"
+}

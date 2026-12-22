@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B541-物理_1-103-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:103",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "5270a7c4e8aa8aaf87ff3ba4ca355259e53293be2ca78246222a1eafd0669ce4",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:23:45.543835+00:00",
+  "method": "逐段对照 PDF 208–209（原书194–195）：张镜澄、五段、三幅原图和下一篇分界，恢复原文末句漏字。",
+  "pdf_pages": [
+    208,
+    209
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "等）缸子里",
+      "after": "等）的缸子里",
+      "why": "对照原书原字和标点。"
+    },
+    {
+      "target": "p005",
+      "before": "超声波干起来挺出",
+      "after": "超声波干起来挺出色。",
+      "why": "对照原书原字和标点。"
+    },
+    {
+      "target": "p004",
+      "before": "冲刷着零件每一个角落",
+      "after": "冲刷着零件的每一个角落",
+      "why": "原书195页有“的”。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 208,
+      "view": "full_page",
+      "note": "按原页排列核对正文、图文归属、署名及篇界。"
+    },
+    {
+      "pdf_page": 209,
+      "view": "full_page",
+      "note": "按原页排列核对正文、图文归属、署名及篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b541-physics-i-103-title.png",
+      "sha256": "9fe8767bbc6a88a027c306190a0bda0f0f9cb165f8951ab0f80d48d259a20d4a",
+      "pdf_pages": [
+        208
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b541-physics-i-103-byline.png",
+      "sha256": "28c1365a7906b9b6e5d9abcd2869e9c4a556960f284bd865608af003feff42f5",
+      "pdf_pages": [
+        209
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b541-ultrasonic-cleaner.png",
+      "sha256": "48b97270cdbba55f32891909ee20211d6aece58b660bd3204ed96714830c5a8f",
+      "pdf_pages": [
+        208
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b541-ultrasound-original-diagram.png",
+      "sha256": "68f9405c56adbb76f24427a85516c1ba813c706a7b154fef1e7226105a5e9a48",
+      "pdf_pages": [
+        208
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b541-cavitation-illustration.png",
+      "sha256": "27c4f4e521716bb502b8b99115b334010f094b1ee13486564b4cef57a6cbdd81",
+      "pdf_pages": [
+        209
+      ]
+    }
+  ]
+}
