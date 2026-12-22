@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,887 |
-| Searchable reader entries | 1,887 |
-| Figures in the reader | 2,979 |
-| Dated modern notes bound to verified originals | 289 |
+| Scan-verified original articles | 1,888 |
+| Searchable reader entries | 1,888 |
+| Figures in the reader | 2,981 |
+| Dated modern notes bound to verified originals | 290 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 40 |
+| Review-index entries without an available reader article | 39 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-31 legacy rows for review, not a count of missing independent originals.
+30 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-237 now have a verified full-text route, 8 have their independent originals
+238 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 31 are still open (16 editorial holds and 15 earlier-batch
+owner. The other 30 are still open (16 editorial holds and 14 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,887 篇全文，无节选。以下是当前 31 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,888 篇全文，无节选。以下是当前 30 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 16 条、早期批次例外 15 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 16 条、早期批次例外 14 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
 
 ### 动物上册（1）
 
@@ -67,10 +67,9 @@ question for manual review rather than counting a partial fix as admission.
 - `128` 鞭炮点燃后，为什么就噼噼啪啪地响？
 - `129` 为什么焰火有各种各样的颜色？
 
-### 化学下册（4）
+### 化学下册（3）
 
 - `036` 棉花为什么能制炸药？
-- `048` 防霉剂为什么能防霉？
 - `061` 汽油、酒精能结冻吗？
 - `073` 甘油为什么能润肤？
 
@@ -104,13 +103,15 @@ question for manual review rather than counting a partial fix as admission.
 - `126` 原子弹和氢弹有什么不同？
 - `127` 什么是中子弹？
 
-本轮用原 PDF 逐篇重核正文与图文，并在篇目实际进入阅读器后更新清单。旧审校结论不作为采信依据。下一篇从化学上册 108 的 PDF 第 229 页开始，逐页确认正文、原图和篇界。
+本轮用原 PDF 逐篇重核正文与图文，并在篇目实际进入阅读器后更新清单。旧审校结论不作为采信依据。化学上册 108 已独立查看 PDF 229–231，按读者指示跳过，仍留在清单。续接时先从化学上册 125 的 PDF 第 262 页核对正文和篇界，再判断能否全文收录。
 
 **C8-B548：地学 118 全文收录。** 独立逐页比对 PDF 280–284（原书 267–271），分开误并的两段，恢复一张完整的卫星数据流程原图。通过桌面和手机阅读器验证，已进入目录和搜索数据。
 
 **C8-B549：化学上册 024 全文收录。** 独立核对 PDF 71–73（原书 57–59），补三处漏字，将重复署名移出正文，并恢复两幅原图。历史进窖建议及相关图旁展示现代安全说明，相关正文可检索。桌面和手机均通过验收。
 
 **C8-B550：气象 137 全文收录。** 独立核对 PDF 279–281（原书 264–266），补五处漏字，分开一处合并的段落，将两幅原图恢复到对应段落旁。桌面和手机均核实原图与行内提示，相关正文可检索。
+
+**C8-B551：化学下册 048 全文收录。** 对照 PDF 113–114（原书 100–101）核实全篇五段和史山署名，修正四处文字或标点。保留两幅原图，将第二幅放回对应段落旁，删去旧图集中的重复图和误图注。桌面和手机均通过原图、拼音与补注验收，并核实目录与搜索索引。
 
 化学下册 061（PDF 137–139）及 073（PDF 159–160）复核到可操作的武器或爆炸内容，暂留清单。
 
@@ -192,7 +193,7 @@ paragraphs when useful. Remove notes that repeat an adequate explanation.
 | MN-R02 | Animals I 059–098 | Rechecked 28 dated notes. Revised 085 (carriage versus infection), 093 (how the dance encodes location), 094 (queen longevity and worker reproduction), and 095 (self-pollination, fruit set, and the field comparison). Removed 075 because the original already describes local nerve function and identifies the long survival time as a single observation. Retained the other 23 and the contextual safety rows. Resume MN-015 at 099. Edge verified the four revised cards and the cleared 075 route at desktop and mobile widths. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,887 articles and 289 dated notes. The first twenty
+The reader now has 1,888 articles and 290 dated notes. The first twenty
 batches have 100 retained additions after the re-review, with eighteen further
 articles reviewed with no note needed. The parallel reviews added eight notes
 outside Animals I. Eight of the 169 earlier notes have been reviewed in the
