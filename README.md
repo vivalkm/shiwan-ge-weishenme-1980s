@@ -42,8 +42,8 @@ python -m http.server 8000 --bind 127.0.0.1
 | `ebook/data/library/` | 已收录文章的唯一数据源，含段落、原图位置、拼音、补注和链接 |
 | `ebook/source/articles/` | 尚未进入书架的历史底稿 |
 | `ebook/review/` | 旧审校资料和未结问题，供查阅 |
-| `ebook/index.html`、`ebook/assets/` | 书架和阅读界面、原书封面与插图 |
+| `ebook/index.html`、`ebook/assets/` | 书架和阅读界面、原书封面与插图。恢复的插图主要在 `assets/restored/`，少量篇目仍直接引用 `assets/illus/` |
 | `ebook/tools/` | 历史迁移、校对及回归工具 |
 | `ebook/.work/` | 本地临时资料，Git 忽略 |
 
-[校对计划](docs/ocr-verification-plan.md)记录各阶段的验收依据。[知识库路线图](docs/knowledge-library-plan.md)记录基于稳定篇目 ID 的主题、搜索和关联设计。现有阅读器使用静态数据。
+[知识库路线图](docs/knowledge-library-plan.md)记录基于稳定篇目 ID 的主题、搜索和关联设计。
