@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B549-化学_1-024-59d40a9b77",
+  "kind": "article_transcription",
+  "article_id": "化学_1:024",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "59d40a9b7709c7744dd142a222ccb590513af8888ef683cb43b7aafdb667ab6d",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T04:10:20.076932+00:00",
+  "method": "独立逐页比对原 PDF，不以旧审校记录作转录依据。\ntitle_author: PDF 71 标题与 PDF 73 署名叶永烈。\nbody: PDF 71–73 的六段正文按印刷段落核读。\nformulas_tables: 无公式表格。\nfigures_captions: PDF 72 的两幅原图均无独立印刷图题。\nomissions_duplicates: 补回三处「的」，署名从重复正文移出，恢复全部原图。\narticle_boundaries: 起于 PDF 71 的题名，止于 PDF 73 叶永烈署名，前后分别为冷气机和汽水篇。",
+  "pdf_pages": [
+    71,
+    72,
+    73
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "最简单办法",
+      "after": "最简单的办法",
+      "why": "按 PDF 72–73 正文恢复漏字，篇末署名单独保存。"
+    },
+    {
+      "target": "p005",
+      "before": "进去时候",
+      "after": "进去的时候",
+      "why": "按 PDF 72–73 正文恢复漏字，篇末署名单独保存。"
+    },
+    {
+      "target": "p005",
+      "before": "二氧化碳很多话",
+      "after": "二氧化碳很多的话",
+      "why": "按 PDF 72–73 正文恢复漏字，篇末署名单独保存。"
+    },
+    {
+      "target": "p005",
+      "before": "（叶永烈）",
+      "after": "",
+      "why": "按 PDF 72–73 正文恢复漏字，篇末署名单独保存。"
+    },
+    {
+      "target": "original figures",
+      "before": "篇末只挂一张旧图",
+      "after": "正文按原页顺序保存两张图",
+      "why": "PDF 72 有两幅原图，均无独立图题。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 71,
+      "view": "full_page",
+      "note": "印刷 57，前篇署名、本篇标题、第一段及峡谷解释段落开头。"
+    },
+    {
+      "pdf_page": 72,
+      "view": "full_page",
+      "note": "印刷 58，峡谷解释末尾、菜窖成因、两幅原图及历史下窖建议开头。"
+    },
+    {
+      "pdf_page": 73,
+      "view": "full_page",
+      "note": "印刷 59，历史建议续段、叶永烈署名及下篇汽水标题。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/c8/chemistry-1-024-p072-vegetables.png",
+      "sha256": "7c9dd80b1da43f7d959098f9db4053b5d9305b3f580cd2de18eb05bec5b9eeee",
+      "pdf_pages": [
+        72
+      ]
+    },
+    {
+      "path": "review/evidence/c8/chemistry-1-024-p072-cellar.png",
+      "sha256": "7fce383b282beebead2c194e9e5f92168c240797b4146aac64962648fbc4708b",
+      "pdf_pages": [
+        72
+      ]
+    }
+  ]
+}

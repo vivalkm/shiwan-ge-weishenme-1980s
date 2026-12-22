@@ -12120,6 +12120,31 @@
           }
         ]
       }
+    },
+    {
+      "articleId": "化学_1:024",
+      "articleTitle": "菜窖为什么会闷死人？",
+      "contentSha256": "59d40a9b7709c7744dd142a222ccb590513af8888ef683cb43b7aafdb667ab6d",
+      "note": {
+        "text": "菜窖可能同时缺氧、积聚二氧化碳。进窖前应由受过训练的人员从外部用校准的仪器检测空气，并在作业期间监测。仅凭通风也不能确认已经达到安全条件。有人在窖内倒下时，请立即呼叫专业救援，切勿自行下窖施救。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：受限空间进入、气体监测和救援",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146"
+          }
+        ],
+        "safety": {
+          "warning": "蜡烛和鸟笼无法判断菜窖是否安全。未经专业检测确认，请勿下窖。有人在里面昏倒时，应呼叫专业救援。",
+          "affectedBlocks": [
+            "p005",
+            "fig-cellar"
+          ]
+        },
+        "protectedBlocks": [
+          "p005",
+          "fig-cellar"
+        ]
+      }
     }
   ]
 }
