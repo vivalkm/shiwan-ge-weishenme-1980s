@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:56:53.571158+00:00",
+  "id": "article-C8-B546-植物_2-059-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:059",
+  "content_sha256": "dc1d577dee1f4053222b463d764039e34067b5c7e64c0b36b386077ec232a1e5",
+  "result": "verified",
+  "method": "对照 PDF 129–130（原书114–115页）：核正文五段、两幅原图、篇名、陆时万署名和下一篇起头，无原印注音。",
+  "pdf_pages": [
+    129,
+    130
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "吴国芳",
+      "after": "陆时万",
+      "why": "吴国芳为前一篇原书署名，本篇署名在印115。"
+    },
+    {
+      "target": "p002",
+      "before": "酶也因水渗入",
+      "after": "酶也因水的渗入",
+      "why": "印114补一漏字。"
+    },
+    {
+      "target": "fig001–fig002",
+      "before": "原图未入正文",
+      "after": "原书两张独立插图与内部图标保留",
+      "why": "分别属于印114和115。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 129,
+      "view": "full_page",
+      "note": "前篇署名后另起题头，首图和首两段。"
+    },
+    {
+      "pdf_page": 130,
+      "view": "full_page",
+      "note": "续文、种子结构图、署名和另起篇名。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b546-plants-ii-059-title.png",
+      "sha256": "885843b369642cf0d6df0c6089b9fb3791f5cbf6dbba13929bbd980646c738e7",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b546-plants-ii-059-byline.png",
+      "sha256": "22895b039d7564f93873227784eaf9d15193de1f887f7322900a44544e4acfbc",
+      "pdf_pages": [
+        130
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b546-seed-and-water.png",
+      "sha256": "636cd6e351d57a9ebd19b0c5a5091ceaf2d33836f9adb393f40603178ec0b7cb",
+      "pdf_pages": [
+        129
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b546-seed-anatomy.png",
+      "sha256": "27ee5428736dd5438a49ac3e06566fc0850255504adc869f1247cf1401340374",
+      "pdf_pages": [
+        130
+      ]
+    }
+  ]
+}

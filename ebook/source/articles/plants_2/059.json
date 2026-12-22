@@ -4,7 +4,7 @@
   "volume_id": "植物_2",
   "legacy_n": 59,
   "title": "为什么蓖麻籽在播种前要先在水里浸泡？",
-  "author": "吴国芳",
+  "author": "陆时万",
   "blocks": [
     {
       "id": "p001",
@@ -13,9 +13,19 @@
       "pdf_pages": null
     },
     {
+      "id": "fig001",
+      "kind": "illustration",
+      "text": "种子吸水示意图（原书无图注）",
+      "pdf_pages": [
+        129
+      ],
+      "asset": "assets/restored/植物_2/059-seed-and-water.png",
+      "asset_sha256": "636cd6e351d57a9ebd19b0c5a5091ceaf2d33836f9adb393f40603178ec0b7cb"
+    },
+    {
       "id": "p002",
       "kind": "paragraph",
-      "text": "干蓖麻籽在没有接触水以前，它的含水量是很少的，一般约在10%左右，因此，它的呼吸作用也不显著，看不出什么活泼的生命现象。可是，它一旦吸收了大量水分，就完全不同了，种皮逐渐软化，胚和胚乳开始膨胀，酶也因水渗入而进行活动，这样，贮存在胚乳内的养料就能经过酶的作用而溶解，然后输送到胚那里。由于养料的源源供应，胚芽和胚根的细胞就不断地生长和分裂，新细胞也就不断地大量增加，种皮最后被胀破，胚根和胚芽伸出，胚也就成长为幼苗了。",
+      "text": "干蓖麻籽在没有接触水以前，它的含水量是很少的，一般约在10%左右，因此，它的呼吸作用也不显著，看不出什么活泼的生命现象。可是，它一旦吸收了大量水分，就完全不同了，种皮逐渐软化，胚和胚乳开始膨胀，酶也因水的渗入而进行活动，这样，贮存在胚乳内的养料就能经过酶的作用而溶解，然后输送到胚那里。由于养料的源源供应，胚芽和胚根的细胞就不断地生长和分裂，新细胞也就不断地大量增加，种皮最后被胀破，胚根和胚芽伸出，胚也就成长为幼苗了。",
       "pdf_pages": null
     },
     {
@@ -31,6 +41,16 @@
       "pdf_pages": null
     },
     {
+      "id": "fig002",
+      "kind": "illustration",
+      "text": "蓖麻种子结构示意图（原书无独立图注）",
+      "pdf_pages": [
+        130
+      ],
+      "asset": "assets/restored/植物_2/059-seed-anatomy.png",
+      "asset_sha256": "27ee5428736dd5438a49ac3e06566fc0850255504adc869f1247cf1401340374"
+    },
+    {
       "id": "p005",
       "kind": "paragraph",
       "text": "蓖麻籽的萌发过程和其他植物的种子一样，除去水分外，还需要适合的温度和空气呢！",
@@ -44,7 +64,7 @@
     "printed_last": 115,
     "legacy_end_exclusive": 115,
     "pdf_offset": 15,
-    "mapping_status": "unverified"
+    "mapping_status": "verified"
   },
   "provenance": {
     "baseline_path": "docs/migration/baseline.json",
@@ -72,8 +92,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B546-植物_2-059-full"
+    ]
   },
   "publication": {
     "cids": [
