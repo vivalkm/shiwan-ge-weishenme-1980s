@@ -1,6 +1,6 @@
 # OCR verification status
 
-**Last checked:** 2026-12-21 (Pacific). The installed reader’s exact source revision is in its build marker.
+**阅读器数据入口**：书架直接读取 `ebook/data/library/` 下每册的 JSON。切换时对照了现有 1,888 篇的正文、插图和搜索范围，待审清单不变。先以 10 篇在桌面和手机验证，再验收完整 14 册。更新文章后刷新本地 HTTP 阅读器即可。
 
 The goal is a faithful digital edition of the 14 scanned books in the existing
 reader. OCR verification, modern context, and publication are separate decisions.
@@ -13,7 +13,7 @@ reader. OCR verification, modern context, and publication are separate decisions
 | Searchable reader entries | 1,888 |
 | Figures in the reader | 2,981 |
 | Dated modern notes bound to verified originals | 290 |
-| Original errata shown alongside the text | 7 |
+| Original errata shown alongside the text | 0 |
 | Curated related-reading links | 46 |
 | Review-index entries without an available reader article | 39 |
 

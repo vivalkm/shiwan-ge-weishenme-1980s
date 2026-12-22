@@ -78,6 +78,7 @@
     const hist = data.historicalRoutes;
     const exact = entryAt(data, request.id, onMissing);
     if (exact) return exact;
+    if (request.id) return {n: onMissing, blocked: true, id: request.id, scan: null};
     if (request.last === true) return {n: count};
     function atOrdinal(ordinal) {
       if (!ordinal) return null;

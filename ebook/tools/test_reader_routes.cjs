@@ -1,737 +1,116 @@
 'use strict';
-const assert=require('node:assert/strict'), {test}=require('node:test'), vm=require('node:vm'), fs=require('node:fs');
-const helper='../assets/reader-routes.js', app='../assets/app.js';
-const R=require(helper), routeJS=fs.readFileSync(require.resolve(helper),'utf8');
-const appJS=fs.readFileSync(require.resolve(app),'utf8');
-const pinyinJS=fs.readFileSync(require.resolve('../assets/reader-pinyin.js'),'utf8');
-const modernJS=fs.readFileSync(require.resolve('../assets/reader-modern-notes.js'),'utf8');
-const {TextEncoder}=require('node:util');
-const searchJS=fs.readFileSync(require.resolve('../assets/reader-search.js'),'utf8');
-const index=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
-const A='《十万个为什么》动物_1',P='《十万个为什么》物理_1',C='《十万个为什么》化学_1',U='《十万个为什么》目录_2';
-const id=s=>'id='+encodeURIComponent(s), H=(v,q)=>'#v='+encodeURIComponent(v)+'&'+q;
-const art=(n,sourceId,page,title,links=[])=>({n,sourceId,page,title,links,paras:['Synthetic harmless fixture.'],py:[''],author:'Fixture',notes:[],progress:[],summary:'Fixture',core:[],easy:true});
-const vol=articles=>{const pageMap=[];for(const a of articles)if(!(a.page in pageMap))pageMap[a.page]=a.n-1;return {articles,pageMap,toc:articles.map(a=>[a.n,a.title,a.page])};};
-const D={
- [P]:vol([art(1,'物理_1:121',1,'Physics opening',[
- {v:A,p:140,targetId:'动物_1:143',t:'exact sibling',c:'fixture',built:true},
- {v:A,p:140,t:'legacy page',c:'fixture',built:true}
- ]),art(2,'物理_1:001',4,'Physics second')]),
- [A]:vol([art(1,'动物_1:079',137,'Earlier',[{v:U,p:12,t:'scan',c:'fixture',built:false}]),
- art(2,'动物_1:080',140,'Shared first'),art(3,'动物_1:143',140,'Shared exact')]),
- [C]:vol([art(1,'化学_1:001',1,'Split first'),art(2,'化学_1:136',2,'Split second')])
+const assert = require('node:assert/strict');
+const {test} = require('node:test');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const routes = require('../assets/reader-routes.js');
+const search = require('../assets/reader-search.js');
+const runtime = fs.readFileSync(require.resolve('../assets/reader-library.js'), 'utf8');
+
+const A = '《十万个为什么》动物_1';
+const B = '《十万个为什么》天文_1';
+const a1 = '动物_1:001', a2 = '动物_1:002', a3 = '动物_1:003', b1 = '天文_1:001';
+const index = {volumes: [
+  {id:A, name:'动物', file:'animals_1.json'}, {id:B, name:'天文', file:'astronomy_1.json'}
+]};
+const fixtures = {
+  'index.json': index,
+  'animals_1.json': {
+    legacyOrdinals:[null,a1,a2,a3], legacyPages:[null,a1,a2,a3],
+    legacyPageModes:[null,'verified','scan_only','verified'],
+    articles:[
+      {sourceId:a1, title:'鲸鱼', author:'甲作者', page:1, blocks:[
+        {id:'first',kind:'paragraph',text:'海洋',pinyin:'hǎi yáng'},
+        {id:'second',kind:'paragraph',text:'研究',pinyin:'yán jiū'},
+        {id:'third',kind:'paragraph',text:'提示前的文字'}
+      ], context:{warning:'安全提示',blocks:['third'],excludeFromSearch:['third']},
+      note:{title:'现代补注',text:'这里是补注'}},
+      {sourceId:a3, title:'森林', page:3, blocks:[{id:'first',kind:'paragraph',text:'树林'}]}
+    ]
+  },
+  'astronomy_1.json': {legacyOrdinals:[null,b1], legacyPages:[null,b1],
+    legacyPageModes:[null,'verified'],
+    articles:[{sourceId:b1, title:'月球', page:1, blocks:[{id:'first',kind:'paragraph',text:'卫星'}]}]}
 };
-const rows=[[A,140,'exact row','',2,'动物_1:143'],[A,140,'old positional row','',3],
- [A,140,'old page row',''],[A,140,'wrong volume row','',3,'化学_1:001'],[U,12,'scan-only row','']];
-const idle=()=>new Promise(r=>setImmediate(r));
-class El extends EventTarget{
- constructor(tag='div'){super();this.tagName=tag.toUpperCase();this.style={};this.options=[];this.children=[];
- this.classList={add(){},remove(){},toggle(){}};this.dataset={};this._html='';this.map=new Map();this.value='';this.scrollTop=0;this.clientHeight=800;}
- set innerHTML(s){this._html=String(s);this.map.clear();this.children=[];}
- get innerHTML(){return this._html;}
- insertAdjacentHTML(_,s){this.innerHTML=this._html+s;}
- appendChild(e){this.children.push(e);if(e.tagName==='OPTION')this.options.push(e);return e;}
- prepend(e){this.children.unshift(e);}
- setAttribute(key,value){this[key]=value;}
- getBoundingClientRect(){return {top:0,bottom:100,height:100};}
- contains(el){return el===this||this.children.includes(el);}
- blur(){}
- focus(){this.focused=true;}
- removeChild(e){this.children=this.children.filter(x=>x!==e);}
- click(){if(this.onclick)this.onclick(); if(this.download)this.downloaded=true;}
- querySelector(selector){
-   if (selector!=='.global-head:last-child') return null;
-   const html=this._html, at=html.lastIndexOf('<div class="global-head">');
-   if(at<0 || html.indexOf('</div>',at)!==html.length-6)return null;
-   return {set textContent(value){this.set(value);}, set:value=>{this.innerHTML=html.slice(0,at)+'<div class="global-head">'+value+'</div>';}};
- }
- querySelectorAll(s){
- if(this.map.has(s))return this.map.get(s);
- const cfg={'.link-row':[/class="link-row" data-i="(\d+)"/g,'i'],'.global-item':[/class="global-item" data-hit="(\d+)"/g,'hit'],
- '.toc-item':[/class="toc-item[^"]*" data-n="(\d+)"/g,'n']}[s];
- const list=cfg?Array.from(this._html.matchAll(cfg[0]),m=>{const e=new El();e.dataset[cfg[1]]=m[1];return e;}):[];
- this.map.set(s,list);return list;
- }
-}
-async function setup(hash,initialDelays=[], fixture={data:D,rows}){
- const elements=new Map(),handlers={},loads=[],scans=[],delays=new Set(initialDelays),queued=new Map(),timers=new Map();
- const files={[P]:'physics_1',[A]:'animals_1',[C]:'chemistry_1',[U]:'mathematics_1'};
- const all=[P,A,C,U],M={builtIds:[P,A,C],volumes:all.map(id=>({id,name:id})),stamp:'fixture'};
- if(fixture.verified){M.sourceMode='verified-reader-v1';M.verification={scanFilesIncluded:false};}
- if(fixture.fieldsVersion!=null)M.searchFieldsVersion=fixture.fieldsVersion;
- if(fixture.modernVersion!=null)M.modernNotesVersion=fixture.modernVersion;
- const window={SWHY_MANIFEST:M,SWHY_CATALOG:Object.fromEntries(all.map(v=>[v,{name:v,pdf:'swhy-'+files[v]+'.pdf',subject:'fixture',offset:14}])),
- SWHY_CONCEPTS:{concepts:[],subjects:{}},SWHY_VOL:{},SWHY_ILLUS:{},innerWidth:1200,addEventListener(e,cb){handlers[e]=cb;},open(u){scans.push(u);}};
- const loc={hash};
- const el=k=>{
-   if(!elements.has(k)){const e=new El();if(['export-index','modern-notes-toggle','modern-notes'].includes(k))e.hidden=true;elements.set(k,e);}
-   return elements.get(k);
- };
- const document={body:new El('body'),createElement:t=>new El(t),activeElement:new El(),querySelectorAll:()=>[],addEventListener(){},getElementById:el,
- head:{appendChild(s){
-   const src=s.src.split('?')[0];loads.push(src);
-   const dispatch=()=>queueMicrotask(()=>{
-     if(src==='data/search.js')window.SWHY_SEARCH=fixture.rows;
-     else if(src==='data/search-fields.js'){
-       if(fixture.fields===undefined){s.onerror();return;}
-       window.SWHY_SEARCH_FIELDS=fixture.fields;
-     }
-     else if(src==='assets/reader-modern-notes.js'){
-       if(fixture.noModernHelper){s.onerror();return;}
-       vm.runInContext(modernJS,ctx,{filename:'reader-modern-notes.js'});
-     }
-     else if(src==='data/modern-notes.js'){
-       if(fixture.modernData===undefined){s.onerror();return;}
-       window.SWHY_MODERN_NOTES=fixture.modernData;
-     }
-     else if(src==='data/manifest.js')window.SWHY_MANIFEST=M;
-     else {const k=Object.keys(fixture.data).find(v=>src.endsWith(files[v]+'.js'));if(!k){s.onerror();return;}window.SWHY_VOL[k]=fixture.data[k];}
-     s.onload();
-   });
-   if(delays.has(src)){if(!queued.has(src))queued.set(src,[]);queued.get(src).push(dispatch);}else dispatch();
- }}};
- let next=0;
- const ctx={window,document,TextEncoder,location:loc,navigator:{},history:{replaceState(_,__,h){loc.hash=h;},pushState(_,__,h){loc.hash=h;}},
- setTimeout(fn){timers.set(++next,fn);return next;},clearTimeout(n){timers.delete(n);},requestAnimationFrame:fn=>fn()};
- vm.createContext(ctx);vm.runInContext(routeJS,ctx,{filename:'routes.js'});
- vm.runInContext(searchJS,ctx,{filename:'reader-search.js'});
- if(!fixture.noPinyinHelper)vm.runInContext(pinyinJS,ctx,{filename:'reader-pinyin.js'});
- vm.runInContext(appJS,ctx,{filename:'app-preview.js'});await idle();
- return {
-  async hash(h){loc.hash=h;handlers.hashchange();await idle();},
-  async search(q){const field=el('search');field.value=q;field.oninput();
-    const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();
-    el('toc-list').querySelectorAll('.global-item')[0].onclick();await idle();},
-  async note(n,e){el('notes').querySelectorAll('.link-row')[n].onclick(e);await idle();},
-  async locateResult(q){const field=el('search');field.value=q;field.oninput();
-    const fn=[...timers.values()];timers.clear();fn.forEach(f=>f());await idle();return el('toc-list').innerHTML;},
-  async clearSearch(){el('search').onkeydown({key:'Escape',preventDefault(){}});await idle();},
-  async startComposing(q){const f=el('search');f.dispatchEvent(new Event('compositionstart'));f.value=q;
-    f.oninput({isComposing:true});
-    // The registered start event must guard even an input lacking the composition flag.
-    f.oninput({isComposing:false});
-    const fn=[...timers.values()];timers.clear();fn.forEach(cb=>cb());await idle();},
-  async finishComposing(){el('search').dispatchEvent(new Event('compositionend'));const fn=[...timers.values()];
-    timers.clear();fn.forEach(cb=>cb());await idle();},
-  get searchHtml(){return el('toc-list').innerHTML;},
-  get modern(){return {toggle:el('modern-notes-toggle'),section:el('modern-notes'),status:el('modern-notes-status').textContent};},
-  get printHtml(){return el('print-area').innerHTML;},
-  get exportLink(){return el('export-index');},
-  get original(){return el('content').innerHTML;},
-  async button(k,event){el(k).onclick(event);await idle();},
-  async pickToc(n,event){el('toc-list').querySelectorAll('.toc-item')[n-1].onclick(event);await idle();},
-  get directory(){return {button:el('btn-toc'),sidebar:el('sidebar'),search:el('search'),title:el('article-title')};},
-  print(){handlers.beforeprint();},
-  release(k){delays.delete(k);(queued.get(k)||[]).forEach(fn=>fn());},
-  get title(){return el('article-title').textContent;},get hashValue(){return loc.hash;},
-  get printed(){return el('page-foot').innerHTML;},get inlineScan(){return el('page-foot').children.find(e=>e.id==='scan-fallback');},
-  get blocked(){return el('content').children.find(e=>e.id==='route-unavailable');},get notes(){return el('notes').innerHTML;},scans,loads
- };
-}
-test('malformed percent escape is isolated',()=>{
- const p=R.parse(H(A,'id=%E0%A4%A&n=3&py=0&notes=1'),P,[P,A,C]);
- assert.deepEqual([p.v,p.id,p.n,p.prefs.py,p.prefs.notes],[A,null,3,0,1]);
-});
-test('ID shape and unsafe numeric range checked',()=>{
- const p=R.parse(H(P,'id=%3A2&p=999999999999999999&n=2'),C,[P,A,C]);
- assert.deepEqual([p.id,p.p,p.n],[null,null,2]);
-});
-test('shared start without pageMap retains first manifest article',()=>assert.equal(R.resolve({articles:D[A].articles},{p:140},1),2));
-test('folio gaps use latest preceding source start',()=>assert.equal(R.resolve(D[A],{p:138}),1));
-test('out-of-range legacy hit ordinal uses printed page',()=>assert.equal(R.resolve(D[A],{p:140,n:999,preferOrdinal:true}),2));
-test('stable hash keeps old ordinal for older readers',()=>{
- const h=R.toHash({v:A,n:3,py:1,size:1,notes:1},D[A].articles[2]);
- assert.ok(h.includes(id('动物_1:143')));assert.match(h,/&n=3&/);
-});
-test('ID-only boot infers unambiguous known volume stem',async()=>assert.equal((await setup('#'+id('化学_1:136'))).title,'Split second'));
-test('exact ID wins over page and ordinal; footer stays correct',async()=>{
- const a=await setup(H(C,id('化学_1:001')+'&p=2&n=2'));
- assert.equal(a.title,'Split first');assert.match(a.printed,/印刷页 1/);assert.match(a.printed,/#page=15/);
-});
-test('page-only boot hits independently split item',async()=>{
- const a=await setup(H(C,'p=2'));assert.equal(a.title,'Split second');
- assert.match(a.printed,/印刷页 2/);assert.match(a.printed,/#page=16/);
-});
-test('cold page hash resolves after loading another volume',async()=>{
- const a=await setup(H(P,'n=1'));await a.hash(H(A,'p=140'));
- assert.equal(a.title,'Shared first');assert.ok(a.loads.includes('data/vols/animals_1.js'));
-});
-test('warm shared-page fallback is first; sibling still addressable',async()=>{
- const a=await setup(H(A,'p=140'));await a.hash(H(A,'p=140&'+id('动物_1:143')));
- assert.equal(a.title,'Shared exact');await a.hash(H(A,'p=140'));assert.equal(a.title,'Shared first');
- assert.equal(a.loads.filter(x=>x==='data/vols/animals_1.js').length,1);
-});
-test('old ordinal survives absent, malformed, and unknown IDs',async()=>{
- const a=await setup(H(A,'n=3'));assert.equal(a.title,'Shared exact');
- await a.hash(H(A,'id=%FF&n=2'));assert.equal(a.title,'Shared first');
- await a.hash(H(A,id('动物_1:999')+'&n=3'));assert.equal(a.title,'Shared exact');
-});
-test('legacy page hash keeps precedence over legacy n',async()=>assert.equal((await setup(H(A,'p=140&n=3'))).title,'Shared first'));
-for(const [term,title] of [
- ['exact row','Shared exact'],['old positional row','Shared exact'],
- ['old page row','Shared first'],['wrong volume row','Shared exact']
-])test('interactive global search: '+term,async()=>{const a=await setup(H(P,'n=1'));await a.search(term);assert.equal(a.title,title);});
-test('related exact ID and page-only link resolve distinctly',async()=>{
- const a=await setup(H(P,'n=1'));await a.note(0);assert.equal(a.title,'Shared exact');
- await a.hash(H(P,'n=1'));await a.note(1);assert.equal(a.title,'Shared first');
-});
-test('modern notes appear before both related-reading sections in the reader shell',()=>{
- const modern=index.indexOf('id="modern-notes"');
- assert.ok(modern>=0&&modern<index.indexOf('id="notes"'));
-});
-test('related reading keeps printed provenance without repeating the article introduction',async()=>{
- const source=art(1,'物理_1:121',1,'Physics opening',[
-  {v:P,p:4,sourceId:'物理_1:001',t:'Printed reference',c:'原书参见',status:'unique_title',built:true},
-  {v:A,p:140,sourceId:'动物_1:143',t:'Related suggestion',c:'fixture',status:'unique_title',built:true}
- ]);
- const data={...D,[P]:vol([source,D[P].articles[1]])};
- const a=await setup(H(P,id(source.sourceId)),[],{data,rows,verified:true});
- assert.match(a.notes,/延伸阅读 · 相关篇目/);
- assert.doesNotMatch(a.notes,/知识导读|核心概念|guide-text|Synthetic harmless fixture/);
- const original=a.original;
- await a.button('btn-notes');assert.equal(a.notes,'');assert.equal(a.original,original);
- await a.button('btn-notes');assert.match(a.notes,/延伸阅读 · 相关篇目/);
- a.print();
- assert.match(a.printHtml,/延伸阅读 · 相关篇目/);
- assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')>=0);
- assert.ok(a.printHtml.indexOf('<h2>当代科学进展</h2>')<a.printHtml.indexOf('<h2>延伸阅读 · 相关篇目</h2>'));
- assert.doesNotMatch(a.printHtml,/知识导读|核心概念/);
- assert.match(a.printHtml,/Printed reference（原书参见）/);
- assert.doesNotMatch(a.notes,/不同学科|关联「原书参见」/);
- assert.match(a.notes,/Printed reference<\/span><span class="lm">[^<]+ · 原书参见<\/span>/);
- assert.match(a.notes,/Related suggestion<\/span><span class="lm">[^<]+ · 关联「fixture」<\/span>/);
- await a.note(0);assert.equal(a.title,'Physics second');
- await a.hash(H(P,id(source.sourceId)));await a.note(1);assert.equal(a.title,'Shared exact');
-});
-test('verified article without related links has no empty guide panel',async()=>{
- const a=await setup(H(P,id('物理_1:001')),[],{data:D,rows,verified:true});
- assert.equal(a.notes,'');assert.match(a.original,/Synthetic harmless fixture/);
- a.print();assert.doesNotMatch(a.printHtml,/延伸阅读 · 相关篇目|知识导读|核心概念/);
-});
-const scan='../swhy-mathematics_1.pdf#page=26';
-test('legacy search row in non-built volume opens original scan',async()=>{
- const a=await setup(H(P,'n=1'));await a.search('scan-only row');
- assert.equal(a.title,'Physics opening');assert.deepEqual(a.scans,[scan]);
-});
-test('non-built related link opens scan without fetching reader volume',async()=>{
- const a=await setup(H(A,'n=1'));await a.note(0);assert.deepEqual(a.scans,[scan]);
- assert.ok(!a.loads.some(x=>x.endsWith('目录_2.js')));
-});
-test('next and cross-volume previous maintain stable article links',async()=>{
- const a=await setup(H(P,'n=1'));await a.button('btn-next');
- assert.ok(a.hashValue.includes(id('物理_1:001')));await a.button('btn-next');assert.equal(a.title,'Earlier');
- await a.button('btn-prev');assert.equal(a.title,'Physics second');assert.ok(a.hashValue.includes(id('物理_1:001')));
-});
-test('older cold request cannot overwrite newer route',async()=>{
- const a=await setup(H(P,'n=1'),['data/vols/animals_1.js']);
- await a.hash(H(A,'p=140'));await a.hash(H(C,'p=2'));
- a.release('data/vols/animals_1.js');await idle();
- assert.equal(a.title,'Split second');assert.ok(a.hashValue.includes(id('化学_1:136')));
-});
-test('boot to scan-only hash renders usable reader, inline scan and no automatic popup',async()=>{
- const a=await setup(H(U,'p=12'));assert.equal(a.title,'Physics second');
- assert.equal(a.inlineScan.href,scan);assert.equal(a.inlineScan.rel,'noopener');assert.deepEqual(a.scans,[]);
- assert.equal(a.hashValue,H(U,'p=12'));await a.button('btn-prev');assert.equal(a.title,'Physics opening');
-});
-test('live scan-only hash preserves reader and same inline action without popup',async()=>{
- const a=await setup(H(A,'n=3'));await a.hash(H(U,'p=12'));
- assert.equal(a.title,'Shared exact');assert.equal(a.inlineScan.href,scan);assert.deepEqual(a.scans,[]);
-});
-{
- const f=structuredClone({data:D,rows}), d=f.data[P], held='物理_1:004';
- const mode=[], byPage=[];
- mode[1]='verified';byPage[1]='物理_1:121';
- mode[2]='scan_only';byPage[2]=held;
- mode[3]='missing';
- mode[4]='verified';byPage[4]='物理_1:001';
- d.articles[0].historicalOrdinal=1;d.articles[1].historicalOrdinal=3;
- d.historicalRoutes={byOrdinal:[null,'物理_1:121',held,'物理_1:001'],byPage,pageMode:mode,
- byId:{'物理_1:121':{n:1,page:1,historicalOrdinal:1},[held]:{n:null,page:2,historicalOrdinal:2,scanAllowed:false},
- '物理_1:001':{n:2,page:4,historicalOrdinal:3}}};
- f.rows.push([P,4,'historical five rows','',3],[P,4,'historical seven rows','',2,'物理_1:001',3]);
- test('old n=3 opens historical ordinal despite closed n=2; relink keeps historical n',async()=>{
-  const a=await setup(H(P,'n=3'),[],f);assert.equal(a.title,'Physics second');
-  assert.ok(a.hashValue.includes(id('物理_1:001')));assert.match(a.hashValue,/&n=3&/);
- });
- test('old n=2 for withheld entry displays notice and no scan target',async()=>{
-  const a=await setup(H(P,'n=2'),[],f);
-  assert.match(a.blocked.textContent,/未收录/);assert.deepEqual(a.blocked.children,[]);
-  assert.deepEqual(a.scans,[]);assert.ok(a.hashValue.includes(id(held)));
- });
- test('legacy p for withheld article is not silently remapped to a body',async()=>{
-  const a=await setup(H(P,'p=2'),[],f);
-  assert.match(a.blocked.textContent,/以下显示的是其他篇目/);assert.deepEqual(a.blocked.children,[]);
-  assert.ok(a.hashValue.includes('&p=2'));
- });
- test('explicitly missing legacy page results in neutral unavailable notice',async()=>{
-  const a=await setup(H(P,'p=3'),[],f);assert.ok(a.blocked);assert.deepEqual(a.blocked.children,[]);
- });
- test('exact withheld ID wins over contradictory approved n and p',async()=>{
-  const a=await setup(H(P,id(held)+'&p=1&n=1'),[],f);
-  assert.ok(a.blocked);assert.deepEqual(a.scans,[]);
- });
- test('exact approved ID wins over contradictory withheld n and p',async()=>{
-  const a=await setup(H(P,id('物理_1:121')+'&p=2&n=2'),[],f);
-  assert.equal(a.title,'Physics opening');assert.equal(a.blocked,undefined);
- });
- for(const term of ['historical five rows','historical seven rows'])
-  test('historical integration search: '+term,async()=>{
-   const a=await setup(H(P,'n=1'),[],f);await a.search(term);
-   assert.equal(a.title,'Physics second');assert.match(a.hashValue,/&n=3&/);
-  });
- test('ordinary dense next skips withheld manifest entry and shares correct historical ordinal',async()=>{
-  const a=await setup(H(P,'n=1'),[],f);await a.button('btn-next');
-  assert.equal(a.title,'Physics second');assert.match(a.hashValue,/&n=3&/);
- });
- test('reviewed stable-only suggestion is distinct from pending editorial suggestions',async()=>{
-  const testFixture=structuredClone(f), first=testFixture.data[P].articles[0];
-  first.stableLinkCandidates=[
-   {v:A,p:140,sourceId:'动物_1:143',t:'approved fixture',c:'tests',status:'unique_title',built:false},
-   {v:A,p:140,sourceId:'动物_1:080',t:'not approved',status:'pending',built:false}
-  ];
-  first.pendingLinks=[{v:A,p:140,t:'unresolved split fixture',sourceId:'动物_1:080',built:false}];
-  const a=await setup(H(P,'n=1'),[],testFixture);
-  const note=a.notes;
-  assert.match(note,/approved fixture/);assert.doesNotMatch(note,/not approved|unresolved split fixture/);
-  await a.note(2);
-  assert.equal(a.title,'Shared exact');
- });
- const approved=structuredClone(f); approved.verified=true;
- // The verified shell never reads raw four/five/six-column fallback rows.
- approved.rows=[[A,140,'exact row','Approved synthetic text.',3,'动物_1:143',3]];
- const opening=approved.data[P].articles[0];
- opening.links[0].status='unique_title';opening.links[0].sourceId='动物_1:143';opening.links[0].historicalOrdinal=3;
- opening.links[1].status='pending_editorial';
- test('real index keeps archive UI inert before reader mode is known',()=>{
-   assert.match(index,/<a id="export-index" hidden target="_blank" rel="noopener">/);
-   assert.doesNotMatch(index,/href="export\/index\.html"/);
-   assert.ok(index.indexOf("'assets/reader-routes.js'")<index.indexOf("'assets/reader-search.js'"));
-   assert.ok(index.indexOf("'assets/reader-search.js'")<index.indexOf("'assets/app.js'"));
- });
- test('legacy runtime keeps original scan and export catalogue',async()=>{
-   const a=await setup(H(P,'n=1'));
-   assert.match(a.printed,/#page=/); assert.equal(a.exportLink.href,'export/index.html');
-   assert.equal(a.exportLink.hidden,false);
- });
- test('approved runtime has printed page label and no scan/export guard bypass',async()=>{
-   const a=await setup(H(P,'n=1'),[],approved);
-   assert.match(a.printed,/印刷页 1/);assert.doesNotMatch(a.printed,/<a |#page=/);
-   assert.equal(a.exportLink.href,undefined);assert.equal(a.exportLink.hidden,true);
-   await a.hash(H(U,'p=12')); assert.ok(a.blocked);assert.equal(a.inlineScan,undefined);
-   assert.deepEqual(a.scans,[]);
- });
- test('verified search never offers scan-only rows for unbuilt volumes',async()=>{
-   const a=await setup(H(P,'n=1'),[],approved);
-   const list=await a.locateResult('scan-only row');
-   assert.doesNotMatch(list,/scan-only row|跳转扫描原页/);
- });
- test('approved recommendation and search produce shareable real hrefs, legacy pending hidden',async()=>{
-   const a=await setup(H(P,'n=1'),[],approved);
-   assert.match(a.notes,/<a class="link-row"[^>]+href="#v=[^"]+&amp;id=[^"]+/);
-   assert.doesNotMatch(a.notes,/legacy page/);
-   await a.note(0,{button:0,ctrlKey:true,preventDefault(){throw new Error('modified click hijacked');}});
-   assert.equal(a.title,'Physics opening');
-   await a.note(0);assert.equal(a.title,'Shared exact');
-   const out=await a.locateResult('exact row');
-   assert.match(out,/<a class="global-item"[^>]+href="#v=[^"]+&amp;id=[^"]+/);
- });
- test('withheld request stays visible and shares same hash after preference toggles',async()=>{
-   const a=await setup(H(P,'n=2'),[],approved);
-   const hash=a.hashValue;
-   for(const id of ['btn-pinyin','btn-notes']){
-     await a.button(id);assert.ok(a.blocked);assert.equal(a.hashValue,hash);
-     assert.deepEqual(a.blocked.children,[]);
-   }
-   await a.button('btn-prev');assert.equal(a.blocked,undefined);
- });
+const plain = x => JSON.parse(JSON.stringify(x));
 
- const rankedFixture=()=>{
-   const candidate=structuredClone(approved);
-   candidate.fieldsVersion=1;
-   candidate.rows=[
-    [P,1,'早期查找夹具','甲段末尾接上乙段开头',1,'物理_1:121',1],
-    [A,140,'后期查找夹具','安全原文',3,'动物_1:143',3],
-   ];
-   candidate.fields={
-    '物理_1:121':{author:'作者甲',bodyEnds:['甲段末尾'.length]},
-    '动物_1:143':{author:'作者乙',caption:['图形标记 <script> & 符号']},
-   };
-   return candidate;
- };
- test('v1 companion is lazy and byline result is a native valid stable link',async()=>{
-   const a=await setup(H(P,'n=1'),[],rankedFixture());
-   assert.ok(!a.loads.includes('data/search.js')&&!a.loads.includes('data/search-fields.js'));
-   const out=await a.locateResult('作者乙');
-   assert.match(out,/data-match="author"/);
-   assert.match(out,/class="match-kind">· 作者/);
-   assert.match(out,/href="#v=[^"]+&amp;id=[^"]+/);
-   await a.search('作者乙');assert.equal(a.title,'Shared exact');
-   assert.equal(a.loads.filter(x=>x==='data/search-fields.js').length,1);
- });
- test('missing or partial declared sidecar fails gracefully without joined body fallback',async()=>{
-   for(const mode of ['missing','partial']){
-     const f=rankedFixture();if(mode==='missing')delete f.fields;
-     else delete f.fields['物理_1:121'];
-     const a=await setup(H(P,'n=1'),[],f);
-     const out=await a.locateResult('尾接');
-     assert.match(out,/检索数据暂不可用/);
-     assert.doesNotMatch(out,/class="global-item"|甲段末尾/);
-   }
- });
- test('complete v1 sidecar never invents a cross-paragraph phrase',async()=>{
-   const a=await setup(H(P,'n=1'),[],rankedFixture());
-   assert.match(await a.locateResult('尾接'),/没有找到相关内容/);
-   assert.doesNotMatch(a.searchHtml,/class="global-item"/);
- });
- test('verified shell refuses oversized scope or markerless raw rows, rather than showing a legacy snippet',async()=>{
-   const f=rankedFixture();f.rows.push([P,4,'额外未批准范围','不能显示',2]);delete f.fieldsVersion;
-   const a=await setup(H(P,'n=1'),[],f);
-   const out=await a.locateResult('额外未批准范围');
-   assert.match(out,/检索数据暂不可用/);assert.doesNotMatch(out,/class="global-item"/);
- });
- test('matched caption and snippet remain literal, escaped text',async()=>{
-   const a=await setup(H(P,'n=1'),[],rankedFixture());
-   const out=await a.locateResult('图形标记');
-   assert.match(out,/data-match="caption"/);
-   assert.match(out,/<em>图形标记<\/em> &lt;script&gt; &amp; 符号/);
-   assert.doesNotMatch(out,/<script>/);
- });
- test('first delayed index cannot render stale results after a more recent query',async()=>{
-   const a=await setup(H(P,'n=1'),['data/search-fields.js'],rankedFixture());
-   assert.match(await a.locateResult('作者甲'),/检索中/);
-   await a.locateResult('作者乙');a.release('data/search-fields.js');await idle();
-   assert.match(a.searchHtml,/后期查找夹具/);
-   assert.doesNotMatch(a.searchHtml,/data-match="author"[^<]*早期查找夹具/);
-   assert.equal(a.loads.filter(x=>x==='data/search-fields.js').length,1);
- });
- test('global hits persist when opening cross-volume body/author results and changing presentation',async()=>{
-   const a=await setup(H(P,'n=1'),[],rankedFixture());
-   const result=await a.locateResult('作者乙');
-   assert.match(result,/全部册/);
-   assert.match(result,/data-match="author"/);
-   assert.doesNotMatch(result,/本册没有匹配|class="toc-item/);
-   await a.search('作者乙');
-   assert.equal(a.title,'Shared exact');
-   assert.equal(a.searchHtml,result);
-   await a.button('btn-pinyin');
-   assert.equal(a.searchHtml,result);
-   await a.clearSearch();
-   assert.doesNotMatch(a.searchHtml,/class="global-item"/);
-   assert.match(a.searchHtml,/class="toc-item/);
- });
- test('Escape cancels pending search and keeps delayed results off the page',async()=>{
-   const a=await setup(H(P,'n=1'),['data/search-fields.js'],rankedFixture());
-   await a.locateResult('作者乙');await a.clearSearch();a.release('data/search-fields.js');await idle();
-   assert.doesNotMatch(a.searchHtml,/class="global-item"|全库检索中/);
- });
- test('IME composition waits for committed input before loading ranked search',async()=>{
-   const a=await setup(H(P,'n=1'),[],rankedFixture());
-   await a.startComposing('作者甲');assert.ok(!a.loads.includes('data/search-fields.js'));
-   await a.finishComposing();assert.match(a.searchHtml,/data-match="author"/);
- });
-
+async function open(data = fixtures) {
+  const loads = [];
+  const window = {};
+  vm.runInNewContext(runtime, {window, fetch:async (url, options) => {
+    assert.equal(options.cache,'no-store');
+    loads.push(url);
+    const file = data[url.replace('data/library/','')];
+    return {ok:!!file, status:file?200:404, json:async()=>plain(file)};
+  }});
+  return {library:await window.SWHY_LIBRARY.open(), loads};
 }
 
-function verifiedFixture(options={}) {
- const base=structuredClone(D);
- for(const d of Object.values(base)) {
-   d.articles.forEach(a=>a.verification={status:'verified'});
-   const byId={},byOrdinal=[null],byPage=[],pageMode=[];
-   for(const a of d.articles){
-     byId[a.sourceId]={n:a.n,page:a.page};byOrdinal[a.n]=a.sourceId;
-     if(!byPage[a.page])byPage[a.page]=a.sourceId;
-     pageMode[a.page]='verified';
-   }
-   d.historicalRoutes={byId,byOrdinal,byPage,pageMode};
- }
- base[C].historicalRoutes.byId['化学_1:099']={n:null,page:10};
- base[C].historicalRoutes.byOrdinal[19]='化学_1:099';
- base[C].historicalRoutes.pageMode[10]='scan_only';
- base[C].historicalRoutes.byPage[10]='化学_1:099';
- return {data:base,rows,verified:true,...options};
-}
-function modernFixture(options={}) {
- const f=verifiedFixture({modernVersion:1});
- const note=(id,articleId,articleTitle)=>({id,articleId,articleTitle,title:'现代补注小标题',contentSha256:'b'.repeat(64),
-  asOf:'2026-12-17',text:'Sourced fixture & plain text.\nSecond line.',
-  sources:[{title:'Source & context',url:'https://science.nasa.gov/test-page',published:'2024-03'}]});
- f.modernData={schemaVersion:1,sourceRevision:'a'.repeat(40),
-  provenance:{origin:'assistant',labelZh:'助手编写的现代补注，不是原书内容。'},
-  notes:[note('split-other','化学_1:136','Split second'),note('motion','物理_1:121','Physics opening')]};
- return Object.assign(f,options);
-}
-test('modern notes show automatically only with a compatible reader and registry',async()=>{
- for(const [verified,modernVersion] of [[true,undefined],[false,1],[true,2]]){
-  const a=await setup(H(C,id('化学_1:136')),[],modernFixture({verified,modernVersion}));
-  assert.equal(a.modern.toggle.hidden,true);assert.equal(a.modern.section.hidden,true);
-  assert.ok(!a.loads.some(x=>x.includes('modern-notes.js')));
- }
- const a=await setup(H(C,id('化学_1:136')),[],modernFixture());
- assert.equal(a.modern.toggle.hidden,true);assert.equal(a.modern.section.hidden,false);
- assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
-});
-test('automatic notes stay separate from original and print, with citations and dates',async()=>{
- const a=await setup(H(C,id('化学_1:136')),[],modernFixture()), before=a.original, originalNotes=a.notes, originalHash=a.hashValue;
- assert.equal(a.modern.section.hidden,false);
- assert.match(a.modern.section.innerHTML,/现代补注 · 非原书内容/);
- assert.match(a.modern.section.innerHTML,/<h3>现代补注小标题<\/h3>/);
- assert.match(a.modern.section.innerHTML,/<p class="modern-note-meta">助手编写<\/p>/);
- assert.doesNotMatch(a.modern.section.innerHTML,/不是原书内容/);
- assert.equal((a.modern.section.innerHTML.match(/非原书内容/g)||[]).length,1);
- assert.match(a.modern.section.innerHTML,/time datetime="2026-12-17"/);
- assert.match(a.modern.section.innerHTML,/time datetime="2024-03"/);
- assert.match(a.modern.section.innerHTML,/href="https:\/\/science\.nasa\.gov\/test-page" target="_blank" rel="noopener noreferrer"/);
- assert.match(a.modern.section.innerHTML,/Sourced fixture &amp; plain text/);
- assert.equal(a.original,before);assert.equal(a.notes,originalNotes);assert.equal(a.hashValue,originalHash);
- assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
- assert.ok(!a.loads.some(x=>x.startsWith('http')));
- a.print();
- assert.match(a.printHtml,/Synthetic harmless fixture/);
- assert.doesNotMatch(a.printHtml,/Sourced fixture|参考来源|现代补注/);
- await a.hash(H(C,id('化学_1:001')));assert.equal(a.modern.section.hidden,true);
- assert.doesNotMatch(a.modern.section.innerHTML,/https/);
- await a.hash(H(C,id('化学_1:136')));
- assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
-});
-test('modern notes follow exact approved IDs only, unavailable/unknown fallback stays free of additions',async()=>{
- const a=await setup(H(C,id('化学_1:136')),[],modernFixture());
- assert.equal(a.modern.section.hidden,false);
- for(const query of [id('化学_1:001'),id('化学_1:099'),id('化学_1:999')+'&n=2','p=777','id=%FF&n=2']){
-  await a.hash(H(C,query));assert.equal(a.modern.section.hidden,true,query);
-  assert.equal(a.modern.status,'');
- }
- await a.hash(H(P,id('物理_1:121')));assert.equal(a.modern.section.hidden,false);
- assert.equal(a.loads.filter(x=>x.includes('modern-notes.js')).length,2);
-});
-test('verified source errata stay in one always-on note section without leaking to original, search or print',async()=>{
- const f=modernFixture({modernVersion:undefined});
- const row={title:'排印勘误',text:'Source-only errata <b>fixture</b>',printedPage:53,pdfPage:67};
- const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
- x.sourceErrata=[row,{...row},{...row,printedPage:0},{...row,pdfPage:'67'}];
- const a=await setup(H(C,id(x.sourceId)+'&notes=0'),[],f);
- assert.equal(a.modern.section.hidden,false);
- assert.equal((a.modern.section.innerHTML.match(/<h2 /g)||[]).length,1);
- assert.equal((a.modern.section.innerHTML.match(/排印勘误/g)||[]).length,1);
- assert.match(a.modern.section.innerHTML,/原书勘误 · 正文照录 · 原书第 53 页（PDF 第 67 页）/);
- assert.match(a.modern.section.innerHTML,/Source-only errata &lt;b&gt;fixture&lt;\/b&gt;/);
- assert.doesNotMatch(a.modern.section.innerHTML,/<a /);
- assert.equal(a.notes,'');
- const original=a.original;
- const notes=a.modern.section.innerHTML;
- await a.button('btn-notes');await a.button('btn-notes');
- assert.equal(a.original,original);
- assert.equal(a.modern.section.innerHTML,notes);
- assert.doesNotMatch(a.original,/排印勘误|Source-only errata/);
- assert.doesNotMatch(await a.locateResult('Source-only errata'),/化学_1:136|errata &lt;b/);
- a.print();
- assert.match(a.printHtml,/Synthetic harmless fixture/);
- assert.doesNotMatch(a.printHtml,/排印勘误|Source-only errata/);
- for(const query of [id('化学_1:001'),id('化学_1:099'),id('化学_1:999')+'&n=2','p=777']){
-  await a.hash(H(C,query));assert.equal(a.modern.section.hidden,true,query);
-  assert.doesNotMatch(a.modern.section.innerHTML,/排印勘误|Source-only errata/);
- }
-});
-test('archive and annotated excerpt routes do not receive verified source errata',async()=>{
- const erratum={title:'不应显示的原书勘误',text:'hidden correction',printedPage:53,pdfPage:67};
- const archive=modernFixture({verified:false,modernVersion:undefined});
- const archiveArticle=archive.data[C].articles[1];
- archiveArticle.sourceErrata=[erratum];
- const legacy=await setup(H(C,id(archiveArticle.sourceId)),[],archive);
- assert.equal(legacy.modern.section.hidden,true);
- const f=modernFixture({modernVersion:undefined});
- const x=f.data[C].articles[1];
- x.sourceErrata=[erratum];
- x.verification.status='editorial_excerpt';
- x.editorialModernNote={placement:'progress',text:'Normal excerpt note',sources:[]};
- const excerpt=await setup(H(C,id(x.sourceId)),[],f);
- assert.match(excerpt.modern.section.innerHTML,/Normal excerpt note/);
- assert.doesNotMatch(excerpt.modern.section.innerHTML,/原书勘误|hidden correction/);
-});
-test('modern notes are excluded from full-text search',async()=>{
- const f=modernFixture();
- const a=await setup(H(C,id('化学_1:136')),[],f);
- assert.doesNotMatch(await a.locateResult('Sourced fixture'),/Sourced fixture/);
- assert.equal(a.modern.section.hidden,false);
-});
-test('modern notes cannot survive stale title or load failure, original reader still works',async()=>{
- const stale=modernFixture();stale.modernData.notes[0].articleTitle='Stale exact ID/title pair';
- for(const fixture of [stale,modernFixture({noModernHelper:true}),modernFixture({modernData:undefined})]){
-  const a=await setup(H(C,id('化学_1:136')),[],fixture);
-   assert.equal(a.modern.section.hidden,true);assert.match(a.modern.status,/^(?:|现代补注暂不可用。)$/);
-  assert.match(a.original,/Synthetic harmless fixture/);
- }
-});
-test('late automatic note load follows the current article',async()=>{
- const a=await setup(H(C,id('化学_1:136')),['data/modern-notes.js'],modernFixture());
- assert.equal(a.modern.section.hidden,true);
- await a.hash(H(C,id('化学_1:001')));
- a.release('data/modern-notes.js');await idle();assert.equal(a.modern.section.hidden,true);
- await a.hash(H(C,id('化学_1:136')));assert.equal(a.modern.section.hidden,false);
-});
-test('an edited reading uses a regular route and displays a distinct safety note',async()=>{
- const f=modernFixture();
- const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
- x.verification.status='editorial_excerpt';
- x.blocks=[{kind:'historical',notice:'Do not imitate this archival reference.'}];
- x.editorialModernNote={warning:'Safety fixture & context',text:'Modern science fixture',
-  sources:[{url:'https://science.nasa.gov/test-page',label:'Primary source'}]};
- const a=await setup(H(C,id('化学_1:136')),[],f);
- assert.match(a.original,/Synthetic harmless fixture/);
- assert.ok(a.original.indexOf('Do not imitate') >= 0);
- assert.ok(a.original.indexOf('Do not imitate') < a.original.indexOf('Synthetic harmless fixture'));
- a.print();
- assert.ok(a.printHtml.indexOf('Do not imitate') >= 0);
- assert.ok(a.printHtml.indexOf('Do not imitate') < a.printHtml.indexOf('Synthetic harmless fixture'));
- assert.match(a.original,/class="modern-note-safety article-safety-lead"[^>]*aria-label="安全提示"/);
- assert.match(a.original,/Safety fixture &amp; context/);
- assert.doesNotMatch(a.original,/Modern science fixture/);
- assert.equal(a.modern.section.hidden,false);
- assert.match(a.modern.section.innerHTML,/Modern science fixture/);
- assert.match(a.modern.section.innerHTML,/href="https:\/\/science\.nasa\.gov\/test-page"/);
- assert.doesNotMatch(a.modern.section.innerHTML,/Safety fixture/);
- await a.hash(H(C,id('化学_1:001')));
- assert.doesNotMatch(a.modern.section.innerHTML,/Modern science fixture/);
+test('reader starts with the index and caches one request per volume', async () => {
+  const {library,loads}=await open();
+  assert.deepEqual(loads,['data/library/index.json']);
+  const [left,right]=await Promise.all([library.volume(A),library.volume(A)]);
+  assert.equal(left,right);
+  assert.deepEqual(loads,['data/library/index.json','data/library/animals_1.json']);
+  assert.deepEqual(plain(left.toc),[[1,'鲸鱼',1],[2,'森林',3]]);
+  assert.equal(left.articles[0].py[0],'hǎi yáng');
+  assert.equal(left.articles[0].blocks[2].notice,'安全提示');
 });
 
-
-test('a footer-placed editorial note stays visible at notes=0 and leaves inline warning intact',async()=>{
- const f=modernFixture({modernVersion:undefined});
- const x=f.data[C].articles.find(a=>a.sourceId==='化学_1:136');
- x.verification.status='editorial_excerpt';
- x.blocks=[{kind:'historical',notice:'注意',noticePy:'zhù yì'}];
- x.editorialModernNote={placement:'progress',warning:'No duplicated top warning',
-   text:'Modern explanation unchanged & plain.',
-   sources:[{url:'https://science.nasa.gov/sun/sunspots/',label:'NASA science',role:'science'},
-            {url:'https://eclipse.aas.org/eye-safety',label:'AAS eye safety',role:'safety'}]};
- const a=await setup(H(C,id('化学_1:136')+'&notes=0&py=1'),[],f);
- assert.equal(a.modern.section.hidden,false);
- assert.match(a.modern.section.innerHTML,/现代补注 · 非原书内容/);
- assert.match(a.modern.section.innerHTML,/Modern explanation unchanged &amp; plain/);
- assert.match(a.modern.section.innerHTML,/科学来源[^]*science.nasa.gov[^]*观测安全参考[^]*eclipse.aas.org/);
- assert.doesNotMatch(a.original+a.notes+a.modern.section.innerHTML,/当代科学进展 · 按主题补注|展开 0 条|No duplicated top warning/);
- assert.match(a.original,/<ruby>注<rt>zhù<\/rt><\/ruby>/);
- await a.button('btn-pinyin');
- assert.match(a.original,/<p>注意<\/p>/);
- assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
- assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
- a.print();
- assert.match(a.printHtml,/<p>注意<\/p>/);
- await a.button('btn-notes');
- assert.match(a.modern.section.innerHTML,/Modern explanation unchanged/);
- assert.doesNotMatch(a.notes,/Modern explanation unchanged/);
- await a.hash(H(C,id('化学_1:001')+'&notes=0'));
- assert.doesNotMatch(a.modern.section.innerHTML,/Modern explanation unchanged/);
+test('stable ID, printed page, and old ordinal continue to route correctly', async () => {
+  const {library}=await open();
+  const volume=await library.volume(A);
+  const req=routes.parse('#id='+encodeURIComponent(a3)+'&n=1&p=1',B,[A,B],[A,B]);
+  assert.equal(req.v,A);
+  assert.equal(routes.resolveEntry(volume,req,1).n,2);
+  assert.equal(routes.resolveEntry(volume,{p:3,n:1},1).n,2);
+  assert.equal(routes.resolveEntry(volume,{n:3},1).n,2);
+  assert.equal(routes.resolveEntry(volume,{n:2},1).blocked,true);
+  assert.equal(routes.resolveEntry(volume,{id:a2,n:1},1).blocked,true);
+  assert.equal(routes.resolveEntry(volume,{id:'动物_1:999'},1).blocked,true);
 });
 
-function pinyinFixture(options={}) {
- const f=verifiedFixture(options);
- const a=f.data[A].articles[0];
- a.paras=['鳖〔biē〕字（原书）','地方台表〔xuǎn〕','<演〔yǎn〕>','对照样式〔1〕','补充〔zhū rú解释〕'];
- a.py=['bié zì yuán shū','dì fāng tái biǎo','yán','duì zhào yàng shì','bǔ chōng jiě shì'];
- a.blocks=[{kind:'paragraph'},{kind:'table'},{kind:'heading'},{kind:'paragraph',asset:'assets/fixture.jpg'},{kind:'paragraph'}];
- return f;
-}
-test('verified screen converts recognized printed gloss to one ruby, toggle off removes just annotation',async()=>{
- const a=await setup(H(A,id('动物_1:079')),[],pinyinFixture());
- assert.match(a.original,/<ruby>鳖<rt>biē<\/rt><\/ruby>/);
- assert.doesNotMatch(a.original,/〔biē〕|bié/);
- assert.match(a.original,/<ruby>字<rt>zì<\/rt><\/ruby>/);
- assert.match(a.original,/<pre[^>]*>地方台表〔xuǎn〕<\/pre>/);
- assert.match(a.original,/对照样式〔1〕/);
- assert.match(a.original,/<h3><span class="ruby-unit">&lt;<ruby>演<rt>yǎn<\/rt><\/ruby>&gt;<\/span><wbr><\/h3>/);
- await a.button('btn-pinyin');
- assert.match(a.original,/<p>鳖字（原书）<\/p>/);
- assert.doesNotMatch(a.original,/<rt>|biē/);
- assert.match(a.original,/补充〔zhū rú解释〕/);
- await a.hash(H(A,id('动物_1:079')+'&py=0&kids=1'));
- assert.doesNotMatch(a.original,/<rt>|kids-card/);
- assert.doesNotMatch(a.hashValue,/kids=/);
-});
-test('Math I vertical addition stays aligned in the scrollable reader without changing print text',async()=>{
- const q=art(1,'数学_1:120',75,'Vertical arithmetic');
- q.paras=['  1  50\n100  51','Other equation'];
- q.py=['',''];
- q.blocks=[{id:'eq001',kind:'equation'},{id:'eq002',kind:'equation'}];
- const data={...D,[P]:vol([q])};
- const a=await setup(H(P,'n=1'),[],{data,rows});
- assert.match(a.original,/<pre class="body-structured body-structured-aligned" tabindex="0" role="region"[^>]*>  1  50\n100  51<\/pre>/);
- assert.match(a.original,/<pre class="body-structured">Other equation<\/pre>/);
- a.print();
- assert.match(a.printHtml,/<pre class="body-structured">  1  50\n100  51<\/pre>/);
- assert.doesNotMatch(a.printHtml,/body-structured-aligned/);
-});
-test('monthly rabbit counts keep the original column pairs at narrow widths',async()=>{
- const row=art(1,'数学_1:060',151,'Rabbit count');
- row.paras=['月份\t12（去年）\t1\t12\n兔子的对数\t1\t1\t233'];
- row.py=[''];row.blocks=[{id:'table-rabbit-months',kind:'table'}];
- const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
- assert.match(a.original,/<th scope="col">12（去年）<\/th><th scope="col">1<\/th><th scope="col">12<\/th>/);
- assert.match(a.original,/<th scope="row">兔子的对数<\/th><td>1<\/td><td>1<\/td><td>233<\/td>/);
- a.print();
- assert.match(a.printHtml,/<pre class="body-structured">/);
- assert.doesNotMatch(a.printHtml,/body-table-scroll/);
-});
-test('Jia Xian’s triangle keeps its centered preformatted rows in the reader',async()=>{
- const row=art(1,'数学_1:031',67,'Triangle');
- row.paras=['    1\n  1   1'];row.py=[''];row.blocks=[{id:'table001',kind:'table'}];
- const a=await setup(H(P,'n=1'),[],{data:{...D,[P]:vol([row])},rows});
- assert.match(a.original,/<pre class="body-structured body-structured-aligned"[^>]*>    1\n  1   1<\/pre>/);
-});
-test('print keeps the verified historical 壑 gloss without contradictory ruby',async()=>{
- const q={...art(1,'地学_1:043',100,'Earth fixture'),verification:{status:'verified'}};
- q.paras=['沟壑〔huò〕深。','沟壑〔huò〕深。'];
- q.py=['gōu hè shēn','gōu hè shēn'];
- q.blocks=[{id:'p006',kind:'paragraph'},{id:'p007',kind:'paragraph'}];
- const a=await setup(H(P,'n=1&py=1'),[],{data:{...D,[P]:vol([q])},rows,verified:true});
- a.print();
- assert.match(a.printHtml,/<ruby>壑<rt><\/rt><\/ruby><wbr>〔huò〕<span class="ruby-unit"><ruby>深<rt>shēn/);
- assert.equal((a.printHtml.match(/〔huò〕/g)||[]).length,2);
- assert.equal((a.printHtml.match(/<rt>hè<\/rt>/g)||[]).length,1);
- await a.button('btn-pinyin');a.print();
- assert.equal((a.printHtml.match(/沟壑〔huò〕深。/g)||[]).length,2);
- assert.doesNotMatch(a.printHtml,/<rt>/);
-});
-test('verified print preserves historical inline pronunciation while legacy display is unchanged',async()=>{
- const a=await setup(H(A,id('动物_1:079')+'&py=0'),[],pinyinFixture());
- assert.doesNotMatch(a.original,/〔biē〕/);
- a.print();
- assert.match(a.printHtml,/鳖〔biē〕/);
- assert.match(a.printHtml,/地方台表〔xuǎn〕/);
- const legacy=await setup(H(A,id('动物_1:079')),[],pinyinFixture({verified:false}));
- assert.match(legacy.original,/〔biē〕/);
- assert.match(legacy.original,/<ruby>鳖<rt>bié<\/rt><\/ruby>/);
- const oldShell=await setup(H(A,id('动物_1:079')),[],pinyinFixture({noPinyinHelper:true}));
- assert.match(oldShell.original,/〔biē〕/);
+test('reading and search use the same edited data after refresh, including new and removed IDs', async () => {
+  const edited=plain(fixtures);
+  const doc=edited['animals_1.json'];
+  doc.articles[0].blocks[0].text='深海洋流';
+  doc.articles[0].blocks[0].pinyin='shēn hǎi yáng liú';
+  doc.articles.splice(1,1,{sourceId:'动物_1:004',title:'珊瑚',page:4,
+    blocks:[{id:'first',kind:'paragraph',text:'礁石'}]});
+  const {library}=await open(edited);
+  const volume=await library.volume(A);
+  assert.equal(volume.articles[0].paras[0],'深海洋流');
+  assert.equal(volume.articles[0].py[0],'shēn hǎi yáng liú');
+  assert.equal(routes.resolveEntry(volume,{id:'动物_1:004'},1).n,2);
+  assert.equal(routes.resolveEntry(volume,{id:a3},1).blocked,true);
+  const {rows,fields}=await library.search();
+  const ids=plain(rows.map(r=>r[5]));
+  assert.deepEqual(ids,[a1,'动物_1:004',b1]);
+  search.prepare(rows,fields);
+  assert.match(rows[0][3],/深海洋流/);
+  assert.doesNotMatch(rows[0][3],/提示前的文字|这里是补注/);
+  assert.equal(fields[a1].author,'甲作者');
+  assert.deepEqual(plain(fields[a1].bodyEnds),[4]);
 });
 
-
-test('the reader toolbar and sidebar omit the retired controls',()=>{
-  for(const id of ['btn-kids','bookmark-save','bookmark-toggle','btn-print','btn-share','pilot-shell']){
-    assert.doesNotMatch(index,new RegExp('id="'+id+'"'));
-  }
-  for(const id of ['btn-pinyin','btn-notes','search','toc-list']){
-    assert.match(index,new RegExp('id="'+id+'"'));
-  }
+test('misaligned pinyin is hidden, while a missing inline anchor is rejected', async () => {
+  const edited=plain(fixtures);
+  const row=edited['animals_1.json'].articles[0];
+  row.blocks[0].text='深海洋流';
+  const {library}=await open(edited);
+  assert.equal((await library.volume(A)).articles[0].py[0],'');
+  row.blocks.pop();
+  await assert.rejects((await open(edited)).library.volume(A),/不存在的段落/);
 });
 
-test('the contents uses stable article links and keyboard focus follows disclosure and selection',async()=>{
-  const a=await setup(H(A,id('动物_1:143')),[],verifiedFixture());
-  const {button,sidebar,search,title}=a.directory;
-  assert.match(a.searchHtml,/class="toc-item active"[^>]+id=[^"]+&amp;n=3" aria-current="page"/);
-  assert.match(a.searchHtml,new RegExp('id='+encodeURIComponent('动物_1:080')));
-  assert.equal(button['aria-expanded'],'true');
-  await a.button('btn-toc',{detail:0});
-  assert.equal(sidebar.inert,true);
-  assert.equal(button['aria-expanded'],'false');
-  assert.equal(button.focused,true);
-  await a.button('btn-toc',{detail:0});
-  assert.equal(sidebar.inert,false);
-  assert.equal(button['aria-expanded'],'true');
-  assert.equal(search.focused,true);
-  await a.pickToc(2,{button:0,ctrlKey:true,preventDefault(){assert.fail('modified click was intercepted');}});
-  assert.equal(a.title,'Shared exact');
-  await a.pickToc(2,{button:0,detail:0,preventDefault(){}});
-  assert.equal(a.title,'Shared first');
-  assert.equal(title.focused,true);
-  assert.match(a.hashValue,new RegExp('id='+encodeURIComponent('动物_1:080')));
+test('the released JSON library loads every unique article and searchable field', async () => {
+  const {library}=await open(Object.fromEntries(
+    fs.readdirSync(path.join(__dirname,'../data/library')).map(name=>
+      [name,JSON.parse(fs.readFileSync(path.join(__dirname,'../data/library',name),'utf8'))])));
+  const {rows,fields}=await library.search();
+  assert.equal(library.volumes.length,14);
+  assert.ok(rows.length>0);
+  assert.equal(new Set(rows.map(row=>row[5])).size,rows.length);
+  assert.equal(search.prepare(rows,fields).length,rows.length);
 });

@@ -7,20 +7,15 @@
 <meta http-equiv="x-dns-prefetch-control" content="off">
 <title>十万个为什么 · 电子版</title>
 <link rel="icon" href="data:,">
-<script>
-  // 本地静态站点：给数据脚本加版本号，避免改完数据仍看到浏览器缓存的旧文件
-  window.SWHY_VOL = {};
-  window.SWHY_VER = String(Date.now());  // file:// 也支持带查询参数的脚本，实测可用
-  (function () {
-    var v = window.SWHY_VER ? '?v=' + window.SWHY_VER : '';
-    document.write('<link rel="stylesheet" href="assets/app.css' + v + '">');
-    ['data/manifest.js', 'data/concepts.js', 'data/catalog.js', 'data/illus.js', 'assets/reader-routes.js', 'assets/reader-search.js', 'assets/reader-pinyin.js', 'assets/app.js'].forEach(function (s) {
-      document.write('<script src="' + s + v + '"><\/script>');
-    });
-  })();
-</script>
+<link rel="stylesheet" href="assets/app.css">
+<script defer src="assets/reader-routes.js"></script>
+<script defer src="assets/reader-search.js"></script>
+<script defer src="assets/reader-pinyin.js"></script>
+<script defer src="assets/reader-library.js"></script>
+<script defer src="assets/app.js"></script>
 </head>
 <body>
+<p id="startup-error" role="status" hidden></p>
 <main id="bookshelf" class="bookshelf" hidden>
   <header class="shelf-header shelf-width">
     <span class="shelf-mark" aria-hidden="true">问</span>

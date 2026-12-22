@@ -1,7 +1,18 @@
 /* 十万个为什么 · 电子版阅读器：目录 / 拼音 / 注记分层 / 跨学科关联 / 当代科学进展 */
-(function () {
+(async function () {
   'use strict';
-  var M = window.SWHY_MANIFEST, C = window.SWHY_CONCEPTS, CAT = window.SWHY_CATALOG;
+  var library;
+  try {
+    library = await window.SWHY_LIBRARY.open();
+  } catch (error) {
+    var notice = document.getElementById('startup-error');
+    notice.hidden = false;
+    notice.textContent = '无法打开书架：' + error.message;
+    return;
+  }
+  var M = {volumes: library.volumes, builtIds: library.volumes.map(function (v) { return v.id; }),
+    sourceMode: 'verified-reader-v1', verification: {scanFilesIncluded: false}};
+  var CAT = Object.fromEntries(library.volumes.map(function (v) { return [v.id, v]; }));
   var $ = function (id) { return document.getElementById(id); };
   var state = { v: M.builtIds[0], n: 22, py: 1, size: 1, notes: 1, toc: 1 };
   var routes = window.SWHY_ROUTES, readerSearch = window.SWHY_READER_SEARCH;
@@ -12,24 +23,12 @@
   var verifiedMode = M.sourceMode === 'verified-reader-v1';
   var archiveLinks = !verifiedMode && !(M.verification && M.verification.scanFilesIncluded === false);
   var verifiedReader = verifiedMode && !!M.verification && M.verification.scanFilesIncluded === false;
-  var modernNotesEnabled = verifiedReader && M.modernNotesVersion === 1;
-  var modernNotesData = null, modernNotesLoading = null, modernNotesError = false;
-  var conceptMap = {};
-  C.concepts.forEach(function (c) { conceptMap[c.id] = c; });
+  var contextNoteIds = new Set();
   var volCache = {}, searchData = null, loadingSearch = null;
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
-  function loadScript(src, force) {
-    return new Promise(function (res, rej) {
-      var s = document.createElement('script');
-      s.src = src + (force ? '?v=' + Date.now() : (window.SWHY_VER ? '?v=' + window.SWHY_VER : ''));
-      s.onload = res;
-      s.onerror = function () { rej(new Error('无法加载 ' + src)); };
-      document.head.appendChild(s);
     });
   }
   function assetPath(path) {
@@ -38,16 +37,11 @@
     return path.replace(/《十万个为什么》/g, 'swhy-').replace(/(动物|化学|医学|地学|天文|数学|植物|气象|物理)(?=_[12])/g,
       function (name) { return names[name]; });
   }
-  function volFile(v) {
-    var m = /《十万个为什么》(.+)_([12])/.exec(v);
-    return 'data/vols/' + assetPath(m ? m[1] + '_' + m[2] : v) + '.js';
-  }
   function getVol(v) {
     if (volCache[v]) return Promise.resolve(volCache[v]);
-    return loadScript(volFile(v)).then(function () {
-      volCache[v] = window.SWHY_VOL[v];
-      if (!volCache[v]) throw new Error('册数据为空：' + v);
-      return volCache[v];
+    return library.volume(v).then(function (data) {
+      volCache[v] = data;
+      return data;
     });
   }
   function volName(v) { return (CAT[v] || {}).name || v; }
@@ -75,24 +69,6 @@
         event.shiftKey || event.altKey) return false;
     event.preventDefault();
     return true;
-  }
-  // 长期开着的标签页可能还停留在旧数据上：回到页面时核对构建指纹
-  var checking = false, stampAtLoad = M.stamp || '';
-  function checkUpdate() {
-    if (checking) return;  // 旧页面可能没有 stamp，也要能检测
-    checking = true;
-    loadScript('data/manifest.js', true).then(function () {
-      checking = false;
-      var fresh = window.SWHY_MANIFEST;
-      if (!fresh || (fresh.stamp || '') === stampAtLoad) return;
-      var b = document.getElementById('update-bar');
-      if (!b) {
-        b = document.createElement('div'); b.id = 'update-bar';
-        b.textContent = '数据已更新，点击刷新到最新版';
-        b.onclick = function () { location.reload(); };
-        document.body.appendChild(b);
-      }
-    }).catch(function () { checking = false; /* 离线或尚未构建，忽略 */ });
   }
   function toast(msg) {
     var t = $('toast'); t.textContent = msg; t.classList.add('show');
@@ -231,26 +207,10 @@
     } catch (_) {}
     return {title: source, href: href};
   }
-  function legacyModernNotes(a, v) {
-    var cards = (a.notes || []).map(function (note) {
-      return {title:(note.kind === 'correction' ? '今天的认识（更正）：' : '') + note.title,
-        text:note.text, meta:note.year || '今天', quote:note.kind === 'correction' && note.quote,
-        sourceGroups:[(note.sources || []).map(legacyModernSource)]};
-    });
-    function topical(note, name) {
-      if (!note) return;
-      cards.push({title:note.title, text:note.text, meta:[note.year, name].filter(Boolean).join(' · '),
-        sourceGroups:note.source ? [[legacyModernSource(note.source)]] : []});
-    }
-    (a.progress || []).forEach(function (cid) {
-      var concept = conceptMap[cid];
-      if (concept) topical(concept.note, concept.name);
-    });
-    topical(C.subjects[(CAT[v] || {}).subject]);
-    return cards;
-  }
   function editorialModernNote(note) {
-    var refs = note.sources.map(function (s) { return {title:s.label, href:s.url, role:s.role}; });
+    var refs = note.sources.map(function (s) {
+      return {title:s.label, href:legacyModernSource(s.url).href, role:s.role};
+    });
     var groups = [refs];
     if (refs.some(function (s) { return s.role; })) {
       groups = [refs.filter(function (s) { return s.role === 'science'; }),
@@ -292,10 +252,7 @@
       '<h2 id="related-reading-heading">延伸阅读 · 相关篇目</h2>' + rows + '</section>' : '';
     return html;
   }
-  function illusOf(a) {
-    var m = window.SWHY_ILLUS || {};
-    return (m[state.v] || {})[a ? a.n : 0] || [];
-  }
+  function illusOf(a) { return a ? a.figures || [] : []; }
   function cleanCaption(s) {
     // Editable captions are authoritative; rendering must not filter their text.
     return String(s || '');
@@ -394,11 +351,7 @@
       });
       sel.onchange = function () {
         var v = sel.value;
-        if (M.builtIds.indexOf(v) >= 0) switchVol(v, 1, 1);
-        else if (archiveLinks && CAT[v]) {
-          window.open('export/' + volFile(v).split('/').pop().replace('.js', '') + '/index.html', '_blank', 'noopener');
-          sel.value = state.v; toast('该册尚未电子化，已打开它的目录（可跳扫描原页）');
-        } else { sel.value = state.v; }
+        switchVol(v, 1, 1);
       };
     }
     sel.value = v;
@@ -430,8 +383,7 @@
       (originalPage ? '<a href="' + esc(originalPage) + '" target="_blank" rel="noopener">对照扫描原页 ↗</a>' : '');
     if (scanNotice) $('page-foot').appendChild(scanAnchor(scanNotice.url, 'scan-fallback', '打开指定扫描原页 ↗'));
     $('bottom-label').textContent = a ? '第 ' + a.n + ' / ' + data.articles.length + ' 篇' : cat.name;
-    $('side-foot').textContent = (archiveLinks ? '文本由扫描件识别生成 · 可对照原页' : '只收录已校对篇目') +
-      ' · 版本 ' + (M.stamp || '—');
+    $('side-foot').textContent = '《十万个为什么》电子版';
     setToc(state.toc);
     $('btn-pinyin').className = 'tool' + (state.py ? ' on' : '');
     $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
@@ -449,63 +401,21 @@
     });
   }
 
-  /* Modern additions stay outside original article, index and print. */
-  function ensureModernNotes() {
-    if (modernNotesData) return Promise.resolve(modernNotesData);
-    if (modernNotesLoading) return modernNotesLoading;
-    var helper = window.SWHY_READER_MODERN_NOTES ? Promise.resolve() : loadScript('assets/reader-modern-notes.js');
-    modernNotesLoading = Promise.all([helper, loadScript('data/modern-notes.js')]).then(function () {
-      modernNotesData = window.SWHY_READER_MODERN_NOTES.read(window.SWHY_MODERN_NOTES, M.builtIds);
-      return modernNotesData;
-    }).catch(function (error) {
-      modernNotesLoading = null;
-      throw error;
-    });
-    return modernNotesLoading;
-  }
-  function sourceErratumCards(verified) {
-    if (!verified || verified.verification.status !== 'verified' || !Array.isArray(verified.sourceErrata)) return [];
-    var seen = new Set(), cards = [];
-    verified.sourceErrata.forEach(function (row) {
-      if (!row || typeof row.title !== 'string' || !row.title.trim() ||
-          typeof row.text !== 'string' || !row.text.trim() ||
-          !Number.isSafeInteger(row.printedPage) || row.printedPage < 1 ||
-          !Number.isSafeInteger(row.pdfPage) || row.pdfPage < 1) return;
-      var key = JSON.stringify([row.title.trim(), row.text.trim(), row.printedPage, row.pdfPage]);
-      if (seen.has(key)) return;
-      seen.add(key);
-      cards.push({title:row.title, text:row.text, meta:'原书勘误 · 正文照录 · 原书第 ' +
-        row.printedPage + ' 页（PDF 第 ' + row.pdfPage + ' 页）'});
-    });
-    return cards;
-  }
   function renderModernNotes() {
-    var box = $('modern-notes'), status = $('modern-notes-status');
-    if (!box || !status) return;
-    var verified = activeVerifiedArticle();
-    var data = volCache[state.v];
-    var a = verifiedReader ? verified :
-      (data && !pendingArticleNavigation && !routeMessage && !scanNotice ? currentArticle(data) : null);
-    var cards = a ? legacyModernNotes(a, state.v) : [];
-    if (a && a.editorialModernNote) cards.unshift(editorialModernNote(a.editorialModernNote));
-    cards.push.apply(cards, sourceErratumCards(verified));
-    var sourced = modernNotesData && verified ?
-      window.SWHY_READER_MODERN_NOTES.notes(modernNotesData, verified) : [];
-    sourced.forEach(function (note) {
-      cards.push({title:note.title, text:note.text, meta:'助手编写',
-        asOf:note.asOf, sourceGroups:[note.sources]});
-    });
+    var box = $('modern-notes');
+    var article = activeVerifiedArticle();
+    var cards = [];
+    if (article && article.editorialModernNote) cards.push(editorialModernNote(article.editorialModernNote));
+    if (article && article.note) {
+      var note = article.note;
+      cards.push({title: note.title, text: note.text, asOf: note.asOf,
+        sourceGroups: [(note.sources || []).map(function (source) {
+          return {title: source.title, href: legacyModernSource(source.url).href};
+        })]});
+    }
     box.hidden = !cards.length;
     box.innerHTML = cards.length ? '<h2 id="modern-notes-heading">现代补注 · 非原书内容</h2>' +
       cards.map(modernNoteCard).join('') : '';
-    status.textContent = a && modernNotesError ? (cards.length ? '部分现代补注暂不可用。' : '现代补注暂不可用。') : '';
-  }
-  function bindModernNotes() {
-    if (!modernNotesEnabled) return;
-    ensureModernNotes().then(renderModernNotes).catch(function () {
-      modernNotesError = true;
-      renderModernNotes();
-    });
   }
 
   function invalidVerifiedRoute(hash) {
@@ -571,37 +481,12 @@
 
   /* ---------- 全库检索 ---------- */
   var matchLabels = {author:'作者', caption:'图注', formula:'公式', table:'表格', body:'原文', context:'标题＋原文'};
-  function usableSearchRow(row) {
-    if (!Array.isArray(row) || typeof row[0] !== 'string' || !Number.isSafeInteger(row[1]) ||
-        row[1] <= 0 || typeof row[2] !== 'string' || !row[2].trim()) return false;
-    var built = M.builtIds.indexOf(row[0]) >= 0;
-    if (archiveLinks) return built || !!pdfUrl(row[0], row[1]);
-    // Never use position-only/title-only archive data from a verified shell.
-    var hit = routes.fromHit(row);
-    return built && row.length === 7 && typeof row[3] === 'string' && hit.id &&
-      row[0] === '《十万个为什么》' + hit.id.split(':')[0] &&
-      Number.isSafeInteger(row[4]) && row[4] > 0 && Number.isSafeInteger(row[6]) && row[6] > 0;
-  }
   function ensureSearch() {
     if (searchData) return Promise.resolve(searchData);
     if (loadingSearch) return loadingSearch;
-    var version = M.searchFieldsVersion;
-    if (version != null && version !== 1) return Promise.reject(new Error('unsupported search index'));
-    var companion = version === 1 ? loadScript('data/search-fields.js') : Promise.resolve(null);
-    loadingSearch = Promise.all([loadScript('data/search.js'), companion]).then(function () {
-      var raw = window.SWHY_SEARCH, fields = version === 1 ? window.SWHY_SEARCH_FIELDS : null;
-      if (!Array.isArray(raw) || (version === 1 && (!fields || typeof fields !== 'object' || Array.isArray(fields)))) {
-        throw new Error('incomplete reader search data');
-      }
-      var rows = raw.filter(usableSearchRow);
-      if (!archiveLinks) {
-        var expected = M.verification && (M.verification.renderedArticles ?? M.verification.verifiedArticles);
-        if (rows.length !== raw.length || new Set(rows.map(function (r) { return r[5]; })).size !== rows.length ||
-            (Number.isSafeInteger(expected) && expected !== rows.length)) {
-          throw new Error('verified search scope mismatch');
-        }
-      }
-      searchData = readerSearch.prepare(rows, fields);
+    loadingSearch = library.search().then(function (data) {
+      contextNoteIds = new Set(data.contextNoteIds);
+      searchData = readerSearch.prepare(data.rows, data.fields);
       return searchData;
     }).catch(function (error) {
       loadingSearch = null;
@@ -656,7 +541,7 @@
           (built ? '' : ' target="_blank" rel="noopener"') + '>' +
           esc(h.row[2]) + '<span class="meta">《' + esc(volName(hit.v)) + '》· 第 ' + hit.p + ' 页' +
           (!built ? ' · 跳转扫描原页' : '') +
-          ((M.contextNoteArticleIds || []).includes(hit.id) ? ' · 有现代安全补注' : '') +
+          (contextNoteIds.has(hit.id) ? ' · 有现代安全补注' : '') +
           (label ? ' <span class="match-kind">· ' + label + '</span>' : '') + '</span>' +
           (label ? '<span class="snip">' + snippetHtml(h.match) + '</span>' : '') + '</a>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
@@ -715,13 +600,9 @@
           (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
-    html += '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
-        return '<div class="pi">' + esc(x.year || '') + ' ' + esc(x.title) + '：' + esc(x.text) +
-          '（来源：' + (x.sources || []).map(esc).join('；') + '）</div>';
-      }).join('') + (a.progress || []).map(function (cid) {
-        var c = conceptMap[cid]; return c ? '<div class="pi">' + esc(c.note.year) + ' ' +
-          esc(c.note.title) + '：' + esc(c.note.text) + '（来源：' + esc(c.note.source) + '）</div>' : '';
-      }).join('');
+    if (a.note) html += '<h2>' + esc(a.note.title) + '</h2><p>' + esc(a.note.text) + '</p>';
+    if (a.editorialModernNote) html += '<h2>背景与说明</h2><p>' +
+      esc(a.editorialModernNote.text) + '</p>';
     var related = readerLinks(a);
     if (related.length) {
       html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + related.map(function (l) {
@@ -750,7 +631,6 @@
   }
   function bind() {
     window.addEventListener('beforeprint', preparePrint);
-    bindModernNotes();
     var exportIndex = $('export-index');
     if (archiveLinks && exportIndex) {
       exportIndex.href = 'export/index.html';
@@ -835,8 +715,6 @@
         ticking = false;
       });
     }, { passive: true });
-    window.addEventListener('focus', checkUpdate);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) checkUpdate(); });
     var wasNarrow = isNarrowReader();
     window.addEventListener('resize', function () {
       var narrow = isNarrowReader();
@@ -848,11 +726,10 @@
     if (list.firstChild) return;
     $('shelf-count').textContent = M.builtIds.length + ' 册';
     list.innerHTML = M.builtIds.map(function (v) {
-      var cat = CAT[v], slug = assetPath(v.replace('《十万个为什么》', ''));
+      var slug = assetPath(v.replace('《十万个为什么》', ''));
       return '<li><a class="shelf-book" href="' + esc(articleHref(v)) + '">' +
         '<span class="shelf-book-cover"><img src="assets/covers/' + esc(slug) + '.jpg" alt="" loading="lazy"></span>' +
-        '<span class="shelf-book-name">' + esc(volName(v)) + '</span>' +
-        '<span class="shelf-book-count">' + cat.entries.length + ' 篇</span></a></li>';
+        '<span class="shelf-book-name">' + esc(volName(v)) + '</span></a></li>';
     }).join('');
   }
 
@@ -875,7 +752,6 @@
     navigate(request).then(function (d) {
       if (!d) return;
       if (focus && changedView) $('article-title').focus({preventScroll:true});
-      checkUpdate();
     }).catch(function (e) {
       if (!app.hidden) $('content').innerHTML = '<p>数据加载失败：' + esc(e.message) + '</p>';
     });
