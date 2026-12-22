@@ -6244,6 +6244,17 @@
         "excludeFromSearch": [
           "p006"
         ]
+      },
+      "note": {
+        "title": "溶解吸热，嘴里就会感觉凉",
+        "text": "葡萄糖晶体溶解时，要让分子彼此分开，水分子又会围绕葡萄糖分子。分离和重新相互作用涉及的能量变化可以互相抵消一部分。若总过程从唾液吸收热量，嘴里就会感觉凉。糖水是均匀的混合物，吸热并不意味着糖和水之间生成了新的化合物。",
+        "sources": [
+          {
+            "title": "OpenStax《化学》：溶解的能量变化",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -6622,7 +6633,35 @@
           "sourceId": "化学_2:101",
           "historicalOrdinal": 102
         }
-      ]
+      ],
+      "note": {
+        "title": "看得见的是细小雾滴，酸蒸气不一定看得见",
+        "text": "盐酸释放出的氯化氢气体遇到潮湿空气，会混入微小水滴，形成白雾。普通硝酸溶液中的主要酸是硝酸本身，也可形成有腐蚀性的酸雾或蒸气。硝酸产生的棕红色气体还可能含二氧化氮。雾的多少和湿度有关，眼睛看不到雾不能说明周围没有酸蒸气。",
+        "sources": [
+          {
+            "title": "美国 NIOSH 化学危害指南：氯化氢",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0332.html"
+          },
+          {
+            "title": "美国 NIOSH 化学危害指南：硝酸",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0447.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "这两种酸对眼睛、皮肤和呼吸道有很强的刺激和腐蚀作用。",
+        "warning": "不要靠近闻酸雾，也不要打开容器来观察冒雾。",
+        "blocks": [
+          "p006"
+        ],
+        "sources": [
+          {
+            "label": "美国 NIOSH 化学危害指南：硝酸",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0447.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:040",
@@ -6771,6 +6810,17 @@
           "p003",
           "p006"
         ]
+      },
+      "note": {
+        "title": "金属表面会不会钝化，影响它和酸的反应",
+        "text": "有时金属表面与周围介质作用后，形成很薄而致密的保护膜。膜可以隔开下面的金属，使反应慢下来，这叫钝化。膜是否稳定，要结合金属或合金的种类与所处环境来判断。原书靠一个笼统的“化学能”差异来解释浓酸和稀酸的表现，忽略了表面保护膜和具体酸的性质。",
+        "sources": [
+          {
+            "title": "OpenStax《化学》：金属腐蚀和表面保护膜",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -7274,6 +7324,21 @@
           "p009",
           "p010"
         ]
+      },
+      "note": {
+        "title": "酸使纤维变脆，普通工作服未必能挡住酸",
+        "text": "棉麻的主要成分是纤维素。酸可能使长分子链断裂，让衣料失去强度。不同合成纤维对不同化学品的耐受性也不同，普通涤纶或尼龙衣物不能当作防酸服。在可能接触化学品的工作场所，防护用品须根据化学品和接触方式，选用有相应测试数据的材料。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：怎样选择化学防护服",
+            "url": "https://www.osha.gov/otm/section-8-ppe/chapter-1"
+          },
+          {
+            "title": "纤维素的组成与水解",
+            "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/cellulose"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -7413,7 +7478,24 @@
           "sourceId": "化学_2:044",
           "historicalOrdinal": 44
         }
-      ]
+      ],
+      "context": {
+        "text": "烧碱是氢氧化钠，纯碱是碳酸钠。碳酸钠在水里也能产生碱性，但二者的腐蚀性和用途不同。两种固体都可能呈白色，仅凭外形和有没有潮解不能可靠辨认。",
+        "warning": "不要用触摸、尝味或自行溶解来辨别不明白色粉末。使用前查看原包装和标签。",
+        "blocks": [
+          "p006"
+        ],
+        "sources": [
+          {
+            "label": "美国 NIOSH：氢氧化钠的危害",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0565.html"
+          },
+          {
+            "label": "美国 PubChem：碳酸钠的化学性质和危害",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/compound/SodiumCarbonate"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:046",
