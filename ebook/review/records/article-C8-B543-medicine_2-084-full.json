@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B543-医学_2-084-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:084",
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "content_sha256": "81eba1e5d7f1a3f7bbb1be9f1f4e60e65c504d651f57a99a2a7c3c02a4c5210a",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:30:37.765948+00:00",
+  "method": "逐段对照 PDF 150–151（印刷页136–137）：李雅卿、四段正文、两幅无印刷图注的本篇原图及下一篇独立题头。",
+  "pdf_pages": [
+    150,
+    151
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "此外没有",
+      "after": "此外，没有",
+      "why": "据原页。"
+    },
+    {
+      "target": "p002",
+      "before": "蛔虫卵抵抗力",
+      "after": "蛔虫卵的抵抗力",
+      "why": "据原页。"
+    },
+    {
+      "target": "p002",
+      "before": "酱菜咸菜",
+      "after": "酱菜、咸菜",
+      "why": "据原页。"
+    },
+    {
+      "target": "p003",
+      "before": "随着你大便",
+      "after": "随着你的大便",
+      "why": "据原页。"
+    },
+    {
+      "target": "author",
+      "before": "缺署名",
+      "after": "李雅卿",
+      "why": "据原书137页署名。"
+    },
+    {
+      "target": "fig001",
+      "before": "旧插图库归集或漏图",
+      "after": "恢复本篇对应原页插图",
+      "why": "图出自 PDF 150，并非后篇。"
+    },
+    {
+      "target": "fig002",
+      "before": "旧插图库归集或漏图",
+      "after": "恢复本篇对应原页插图",
+      "why": "图出自 PDF 151，并非后篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 150,
+      "view": "full_page",
+      "note": "核对原文与插图、署名和篇界。"
+    },
+    {
+      "pdf_page": 151,
+      "view": "full_page",
+      "note": "核对原文与插图、署名和篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b543-medicine-ii-084-title.png",
+      "sha256": "7ee56649604ab062ce7062eecba31a823ff42db66b0091f371f0fb59b3f01a32",
+      "pdf_pages": [
+        150
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b543-medicine-ii-084-byline.png",
+      "sha256": "07f3766cd6cf7542683be1d8e44eed5d6404824f141d94a7cd95767cb8310153",
+      "pdf_pages": [
+        151
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b543-medicine-ii-084-handwashing.png",
+      "sha256": "8d3bf52179524a40b556854fc6368b49c97501735f1f625207b3bac16329ded5",
+      "pdf_pages": [
+        150
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b543-medicine-ii-084-roundworm-and-egg.png",
+      "sha256": "093f58b9698bab617b799ae5d5918b09a25170e1685b3985c9505f7bdd130c05",
+      "pdf_pages": [
+        151
+      ]
+    }
+  ]
+}

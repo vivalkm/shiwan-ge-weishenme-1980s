@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B542-植物_2-124-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:124",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f9c691bf8fac3dadccd3b45cd75a2eec91bd9da17074fdbfc6c4947ad9c0884f",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:30:37.765948+00:00",
+  "method": "逐段对照 PDF 246–247（印刷页231–232）：熊助功署名，原书五段，一幅无印刷图注的病株线描原图；下篇在印232另起。",
+  "pdf_pages": [
+    246,
+    247
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "放大几万倍后才能",
+      "after": "放大几万倍后，才能",
+      "why": "据原页。"
+    },
+    {
+      "target": "p004",
+      "before": "当这些带毒蚜虫",
+      "after": "当这些带毒的蚜虫",
+      "why": "据原页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 246,
+      "view": "full_page",
+      "note": "核对原文与插图、署名和篇界。"
+    },
+    {
+      "pdf_page": 247,
+      "view": "full_page",
+      "note": "核对原文与插图、署名和篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b542-plants-ii-124-title.png",
+      "sha256": "12133705b878a95d5c8fc269cc3e959e44643d90e4d9a26dde232645f407167c",
+      "pdf_pages": [
+        246
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b542-plants-ii-124-byline.png",
+      "sha256": "3de8457d7eb70f41b1c3e19a66be590ede9f33a1e5fa803501c8af4745e8c20f",
+      "pdf_pages": [
+        247
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b542-plants-ii-124-native-drawing.png",
+      "sha256": "6d29ecf346cb9ec19c700bd8506c6ebff1cac848f240e2f78ac86e5fd9d398dc",
+      "pdf_pages": [
+        246
+      ]
+    }
+  ]
+}
