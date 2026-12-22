@@ -14578,7 +14578,18 @@
           "sourceId": "物理_2:052",
           "historicalOrdinal": 54
         }
-      ]
+      ],
+      "note": {
+        "title": "多孔玻璃可以按孔的大小和连通性来选用",
+        "text": "微小孔道能给一小块玻璃提供很大的内表面。孔能不能互相连通、大小是否一致、表面能吸附什么，会影响材料更适合过滤、吸附还是承载催化剂。书里给的孔径和比表面积描述的是某些材料，不是多孔玻璃的固定数值。把酶固定到多孔材料上也是多种回收和重复使用方式之一。",
+        "sources": [
+          {
+            "title": "《Chemical Reviews》：纳米孔的结构和应用",
+            "url": "https://pubs.acs.org/doi/full/10.1021/acs.chemrev.2c00155"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:101",
@@ -14743,7 +14754,35 @@
           "sourceId": "化学_2:024",
           "historicalOrdinal": 24
         }
-      ]
+      ],
+      "note": {
+        "title": "钢化玻璃的表面本来就保留压应力",
+        "text": "钢化时，玻璃表面比内部更快冷却，最终形成表面受压、内部受拉的应力分布。这是钢化玻璃强度增大的原因，不是只有淬火不好才会出现应力。边缘受损、温差或玻璃中极少见的硫化镍夹杂，都可能触发破裂。许多细小碎片也可能割伤人。",
+        "sources": [
+          {
+            "title": "美国国家玻璃协会：玻璃类型、安装与损伤",
+            "url": "https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf"
+          },
+          {
+            "title": "Vitro 建筑玻璃技术资料：硫化镍与自发破裂",
+            "url": "https://glassed.vitroglazings.com/nickel-sulfide-and-spontaneous-breakage"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "钢化玻璃仍可能突然破裂，尤其是边缘受到撞击之后。",
+        "warning": "不要摔玻璃杯或用重物砸玻璃试验其强度。",
+        "blocks": [
+          "p002"
+        ],
+        "sources": [
+          {
+            "label": "美国国家玻璃协会：玻璃的损伤与安全使用",
+            "url": "https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:102",
@@ -14873,7 +14912,22 @@
           "sourceId": "化学_2:023",
           "historicalOrdinal": 23
         }
-      ]
+      ],
+      "note": {
+        "title": "织玻璃布的纤维和传光的光纤有不同结构",
+        "text": "玻璃拉成很细的丝后，可以弯成比玻璃板更小的弧度。一根细丝能承受的总拉力还受截面积和表面缺陷影响，越细并不意味着能拉动更重的东西。通信或成像用的光纤还要有折射率较高的芯和折射率较低的包层，使光主要限制在细芯中。",
+        "sources": [
+          {
+            "title": "光纤协会：光纤的芯、包层和全反射",
+            "url": "https://www.foa.org/tech/ref/basic/total_internal_reflection.html"
+          },
+          {
+            "title": "《Marks 机械工程师手册》：纤维复合材料的性质",
+            "url": "https://iem.ca/pdf/resources/Marks-standard-handbook-for-mechanical-engineers.pdf#page=552"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:103",
@@ -14964,7 +15018,18 @@
           "sourceId": "物理_2:052",
           "historicalOrdinal": 54
         }
-      ]
+      ],
+      "note": {
+        "title": "玻璃钢有强度优势，也有各向异性",
+        "text": "玻璃钢由玻璃纤维和树脂组成。纤维的排列方向、体积分数和树脂会改变材料的抗拉强度、刚度和受热表现。沿纤维方向很强的板材，沿其他方向可能容易变形或分层。工程上需要按部件实际承载、耐久和维修要求选择材料，不能因玻璃钢较轻就把它与钢一概互换。",
+        "sources": [
+          {
+            "title": "《Marks 机械工程师手册》：纤维复合材料的方向性",
+            "url": "https://iem.ca/pdf/resources/Marks-standard-handbook-for-mechanical-engineers.pdf#page=552"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:104",
@@ -15104,7 +15169,22 @@
           "sourceId": "化学_2:010",
           "historicalOrdinal": 10
         }
-      ]
+      ],
+      "note": {
+        "title": "玻璃纤维的用途取决于制品结构和额定性能",
+        "text": "做隔热层时，玻璃棉纤维间的空气有助于减少传热。做复合材料时，长纤维提供增强作用。光纤则用芯和低折射率包层限住光。不同产品的承载、耐温和耐化学腐蚀性不能从“玻璃纤维”这四个字推断。承重或救援应使用具备相应额定性能和检测标志的装备。",
+        "sources": [
+          {
+            "title": "机械工程师手册：玻璃纤维复合材料",
+            "url": "https://iem.ca/pdf/resources/Marks-standard-handbook-for-mechanical-engineers.pdf#page=552"
+          },
+          {
+            "title": "光纤协会：光在玻璃光纤中怎样传播",
+            "url": "https://www.foa.org/tech/ref/basic/total_internal_reflection.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:105",
@@ -15461,7 +15541,22 @@
           "sourceId": "化学_2:058",
           "historicalOrdinal": 58
         }
-      ]
+      ],
+      "note": {
+        "title": "金刚石难以划伤，也可以沿特定方向裂开",
+        "text": "金刚石中的每个碳原子都通过共价键与四个邻居形成三维网络。石墨的碳原子在单层内也有很强的键，但整层之间可以滑动。这解释了划痕硬度的差别。金刚石的硬度很高，却仍可能沿某些晶面劈裂或崩角；是天然还是人造，也不能单独决定一块金刚石的划痕硬度。",
+        "sources": [
+          {
+            "title": "美国宝石研究院：金刚石硬度和抗崩裂性",
+            "url": "https://www.gia.edu/gia-news-research/how-protect-diamond-chipping"
+          },
+          {
+            "title": "OpenStax《化学》：共价网络晶体",
+            "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/10-5-the-solid-state-of-matter"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:109",
@@ -15645,6 +15740,21 @@
         "excludeFromSearch": [
           "p004"
         ]
+      },
+      "note": {
+        "title": "祖母绿只是绿柱石的一种宝石品种",
+        "text": "绿柱石含铍。祖母绿是其中绿色达到宝石要求的品种，海蓝宝石和其他颜色的绿柱石也含有相同的基本成分。工业上可以用含铍的矿物作原料，无须消耗宝石级的祖母绿。原文说的“猫儿眼”指可见的光带效应，并非绿柱石的同义词。",
+        "sources": [
+          {
+            "title": "美国宝石研究院：祖母绿的矿物和颜色",
+            "url": "https://www.gia.edu/emerald"
+          },
+          {
+            "title": "英国皇家化学会：铍的来源和用途",
+            "url": "https://periodic-table.rsc.org/element/4/beryllium"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -15742,6 +15852,17 @@
           "p002",
           "p003"
         ]
+      },
+      "note": {
+        "title": "同一种元素在不同晶体里可以显出不同颜色",
+        "text": "铬离子在红宝石的刚玉晶体里会产生红色，在祖母绿的绿柱石结构里却能产生绿色。周围原子的排列和相互作用改变了离子吸收可见光的范围。杂质元素、晶体缺陷和包裹体都可能影响颜色，单凭颜色不能确定某种元素是否存在，也不能鉴定宝石是否经过处理。",
+        "sources": [
+          {
+            "title": "美国宝石研究院：宝石的着色离子和晶体环境",
+            "url": "https://www.gia.edu/doc/An-Update-on-Color-in-Gems-Part-1-Introduction-and-Colors-Caused-by-Dispersed-Metal-Ions.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -15873,7 +15994,26 @@
           "sourceId": "植物_1:107",
           "historicalOrdinal": 127
         }
-      ]
+      ],
+      "note": {
+        "title": "刚玉宝石与铝土矿含有同一种元素，矿物结构不同",
+        "text": "红宝石和蓝宝石是刚玉的宝石品种，主要成分为结晶的氧化铝。铝土矿则由多种含铝矿物和杂质组成，可用作制取纯氧化铝的矿物原料。机械表使用合成刚玉作轴承主要是为减少摩擦和磨损，钻数和机芯设计有关，不能只凭钻数判断走时好坏。",
+        "sources": [
+          {
+            "title": "俄勒冈州立大学：铝土矿的组成",
+            "url": "https://volcano.oregonstate.edu/bauxite"
+          },
+          {
+            "title": "美国宝石研究院：刚玉宝石的颜色来源",
+            "url": "https://www.gia.edu/gems-gemology/spring-2020-corundum-chromophores"
+          },
+          {
+            "title": "Hodinkee：机芯的钻数与轴承作用",
+            "url": "https://www.hodinkee.com/articles/watch-specs-what-they-mean-why-they-matter"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:112",
