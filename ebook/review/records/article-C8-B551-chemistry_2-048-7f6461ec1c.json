@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B551-化学_2-048-7f6461ec1c",
+  "kind": "article_transcription",
+  "article_id": "化学_2:048",
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "content_sha256": "7f6461ec1c47162603d45aa4c8bcaf12fceb75915d9351c0ef3705f6f776b237",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T04:50:16.927647+00:00",
+  "method": "直接比对化学下册原扫描 PDF 113–114 与可编辑正文，逐段核对原书字词、标点、图文归属与署名。\ntitle_author: 第 113 页读篇名，第 114 页末读署名史山。\nbody: 核对全部五段，复核四处文字或标点更正。\nformulas_tables: 没有独立公式或表格，正文百分数与书页一致。\nfigures_captions: 第 114 页两幅原图均在正文，青霉、曲霉标签保留在图内，第二幅图随应用段落。\nomissions_duplicates: 没有缺段、多段或重复署名，已删除旧图集中的同一图和伪图注。\narticle_boundaries: 从第 113 页下半的独立标题开始，第 114 页史山署名结束。",
+  "pdf_pages": [
+    113,
+    114
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004 / PDF 114",
+      "before": "汞有机化合物",
+      "after": "汞的有机化合物",
+      "why": "从印刷第 101 页核实字形及标点。"
+    },
+    {
+      "target": "p004 / PDF 114",
+      "before": "油酸苯汞硬脂酸苯汞",
+      "after": "油酸苯汞、硬脂酸苯汞",
+      "why": "从印刷第 101 页核实字形及标点。"
+    },
+    {
+      "target": "p004 / PDF 114",
+      "before": "防霍剂",
+      "after": "防霉剂",
+      "why": "从印刷第 101 页核实字形及标点。"
+    },
+    {
+      "target": "p005 / PDF 114",
+      "before": "电设备",
+      "after": "电器设备",
+      "why": "从印刷第 101 页核实字形及标点。"
+    },
+    {
+      "target": "fig-industrial-use / PDF 114",
+      "before": "旧篇末图集条目含误作图注的正文与署名",
+      "after": "原图随第五段，图注留空",
+      "why": "纸本把图排在第五段左侧，图上的标签已经包含在原图中。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "印刷第 100 页，独立篇名、第一段及第二段前半。"
+    },
+    {
+      "pdf_page": 114,
+      "view": "full_page",
+      "note": "印刷第 101 页，第二段后半、第三至第五段、两幅插图及署名。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/c8/chemistry-2-048-molds.png",
+      "sha256": "8a1eeff52833162dda2ca170c520ac3b7e6945193c808784bafe40165da402c9",
+      "pdf_pages": [
+        114
+      ]
+    },
+    {
+      "path": "review/evidence/c8/chemistry-2-048-industrial-use.png",
+      "sha256": "75da350020b571df2ec0089c87f88a95736c421440fa3ef55ad5203cecf78f9c",
+      "pdf_pages": [
+        114
+      ]
+    }
+  ]
+}
