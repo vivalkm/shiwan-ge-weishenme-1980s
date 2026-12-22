@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:05:26.922414+00:00",
+  "id": "article-C8-B536-医学_1-102-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:102",
+  "content_sha256": "5bfea21bee5d5f2e0997d3d1583e793d96862a542b19a716bc29028799ebbe06",
+  "result": "verified",
+  "method": "逐段对照 PDF 180–181（原书166–167）：十三段、篇名、叶永烈署名和篇尾全部核对。无原图、公式、表格或注音；历史胃液研究叙述保留，旧反酸解释和用药在原文之外另注。",
+  "pdf_pages": [
+    180,
+    181
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p007",
+      "before": "海绵里汁水",
+      "after": "海绵里的汁水",
+      "why": "据原书167页补回漏字。"
+    },
+    {
+      "target": "p008",
+      "before": "这时汁液",
+      "after": "这时的汁液",
+      "why": "据原书167页补回漏字。"
+    },
+    {
+      "target": "source.printed_last",
+      "before": "168",
+      "after": "167",
+      "why": "原书167页叶永烈署名即篇尾，下一页是另一篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 180,
+      "view": "full_page",
+      "note": "原书166页另起题头，正文开头及中段。"
+    },
+    {
+      "pdf_page": 181,
+      "view": "full_page",
+      "note": "原书167页续完全文，页末叶永烈署名；本篇没有插图。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b536-medicine-i-102-title.png",
+      "sha256": "8013021df6044a1b8ce1912a8645861d12e722f9e16540ca2ca1f952d8864277",
+      "pdf_pages": [
+        180
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b536-medicine-i-102-byline.png",
+      "sha256": "a1e79f5a2828041308f3ca6b6a27ce1d7cbad4f6ebc12ec17ce871ecff49783f",
+      "pdf_pages": [
+        181
+      ]
+    }
+  ]
+}

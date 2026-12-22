@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》医学_1.pdf",
   "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
   "pdf_page_count": 226,
-  "source_extent_sha256": "7be1407cacbacfa8bce2208af3309e3fc7ea4122bd7da3048ffb5aa58a83f633",
+  "source_extent_sha256": "1e0b8aa194f774906d7683cf0167e8895e640cf549fef570f2fda075526297db",
   "legacy_offset": 14,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -4005,12 +4005,14 @@
       "candidate_article_ids": [
         "医学_1:102"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 166,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B536-医学_1-folios-180-181"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -4025,12 +4027,14 @@
       "candidate_article_ids": [
         "医学_1:102"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 167,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B536-医学_1-folios-180-181"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -4043,7 +4047,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 168,
       "candidate_article_ids": [
-        "医学_1:102",
         "医学_1:103"
       ],
       "classification": "body",

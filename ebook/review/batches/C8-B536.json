@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "C8-B536",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:102"
+  ],
+  "pdf_pages": [
+    180,
+    181
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:102": "a7a412d6dca930e5cd8bde9d9177690f405d0e185bfd7ed7b3badfa5bf06d636"
+  },
+  "created_at": "2026-12-22T02:05:26.922414+00:00",
+  "completed": [
+    "医学_1:102"
+  ],
+  "sealed_articles": {
+    "医学_1:102": "article-C8-B536-医学_1-102-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F114"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/102.json",
+    "review/records/article-C8-B536-medicine_1-102-full.json",
+    "review/records/mapping-C8-B536-medicine_1-folios-180-181.json",
+    "review/findings/F114.json",
+    "knowledge/modern-notes.json",
+    "review/coverage/medicine_1.json",
+    "review/batches/C8-B536.json",
+    "review/evidence/pilot/c8-b536-medicine-i-102-title.png",
+    "review/evidence/pilot/c8-b536-medicine-i-102-byline.png",
+    "review/evidence/mapping/c8-b536-medicine-i-folio-180.png",
+    "review/evidence/mapping/c8-b536-medicine-i-folio-181.png"
+  ],
+  "reviewed_pdf_pages": [
+    180,
+    181
+  ],
+  "record_ids": [
+    "article-C8-B536-医学_1-102-full",
+    "mapping-C8-B536-医学_1-folios-180-181"
+  ],
+  "observations": [
+    "全文十三段保留；按印刷166–167页补两处漏字，校正篇尾。"
+  ],
+  "next_action": "构建并核对全文入口与末段现代补注。"
+}
