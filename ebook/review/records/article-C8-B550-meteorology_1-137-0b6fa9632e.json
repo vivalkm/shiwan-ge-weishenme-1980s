@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B550-气象_1-137-0b6fa9632e",
+  "kind": "article_transcription",
+  "article_id": "气象_1:137",
+  "volume_id": "气象_1",
+  "pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "content_sha256": "0b6fa9632ef78c3daa2d8aca8fc867d33ebfa7dd96a07c82605281369f8157f6",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T04:15:44.170505+00:00",
+  "method": "全文根据原 PDF 逐页新核。\ntitle_author: PDF 279 标题与 PDF 281 许以平署名。\nbody: PDF 279–281 的十一段原文逐段核读。\nformulas_tables: 无独立公式或表格，原书估算数值与正文单位如实保留。\nfigures_captions: PDF 280–281 两幅原图无独立图题。\nomissions_duplicates: 补五处「的」，拆分误并的提问段，清除重复图挂载。\narticle_boundaries: 起于 PDF 279 王鹏飞署名以下，止于 PDF 281 许以平署名，为本卷最后一篇。",
+  "pdf_pages": [
+    279,
+    280,
+    281
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p004",
+      "before": "闪电两端电位差",
+      "after": "闪电两端的电位差",
+      "why": "按原 PDF 恢复漏字。"
+    },
+    {
+      "target": "p004",
+      "before": "1000瓦“小太阳”",
+      "after": "1000瓦的“小太阳”",
+      "why": "按原 PDF 恢复漏字。"
+    },
+    {
+      "target": "p004",
+      "before": "1000瓦小太阳",
+      "after": "1000瓦的小太阳",
+      "why": "按原 PDF 恢复漏字。"
+    },
+    {
+      "target": "p006",
+      "before": "发生巨大爆炸",
+      "after": "发生巨大的爆炸",
+      "why": "按原 PDF 恢复漏字。"
+    },
+    {
+      "target": "p008",
+      "before": "做过闪电制肥实验",
+      "after": "做过闪电制肥的实验",
+      "why": "按原 PDF 恢复漏字。"
+    },
+    {
+      "target": "p007 / p011",
+      "before": "省略号后仍为同段",
+      "after": "恢复印刷第 266 页另起短段",
+      "why": "「那么，我们能不能利用大气中的巨大能量呢？」在原页另起。"
+    },
+    {
+      "target": "original figures",
+      "before": "正文一幅、附图区一幅",
+      "after": "按两幅原图所在语段分别挂入正文",
+      "why": "两幅原图无独立图题。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 279,
+      "view": "full_page",
+      "note": "印刷 264，前篇收束、本篇标题，至闪电估算的跨页句。"
+    },
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "印刷 265，续闪电估算、台风与龙卷风段，包含龙卷风原图和跨页的台风比较。"
+    },
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "印刷 266，台风续文和原图，另起的提问、历史试验和许以平署名。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/c8/meteorology-1-137-p280-tornado-original.png",
+      "sha256": "ef13b1844e069057212cce144e25b6c04aa809d8db5eb398ffbca527165ee9db",
+      "pdf_pages": [
+        280
+      ]
+    },
+    {
+      "path": "review/evidence/c8/meteorology-1-137-p281-wind-original.png",
+      "sha256": "17e12e21d42b277f19a71a7e4031456b29286d0e80c3172773c9487d621e26f3",
+      "pdf_pages": [
+        281
+      ]
+    }
+  ]
+}
