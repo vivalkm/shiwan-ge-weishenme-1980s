@@ -181,7 +181,7 @@ paragraphs when useful. Remove notes that repeat an adequate explanation.
 | Batch | Range | Status |
 | --- | --- | --- |
 | MN-R01 | Animals I 001–058 | Rechecked 44 dated notes. Clarified 007 (coral and symbiotic algae), 027 (how hermit crabs obtain shells), and 040 (cuticle hardening). Removed 047 (the original already explains the observed dipping) and 053 (the original explains the digging valves and soil selection). Retained the other 39, including the revised 043. Edge verified six edited, retained, or cleared routes at desktop and mobile widths. |
-| MN-R02 | Animals I 059–098 | Rechecked 28 dated notes. Revised 085 (carriage versus infection), 093 (how the dance encodes location), 094 (queen longevity and worker reproduction), and 095 (self-pollination, fruit set, and the field comparison). Removed 075 because the original already describes local nerve function and identifies the long survival time as a single observation. Retained the other 23 and the contextual safety rows. Resume MN-015 at 099. Reader verification pending. |
+| MN-R02 | Animals I 059–098 | Rechecked 28 dated notes. Revised 085 (carriage versus infection), 093 (how the dance encodes location), 094 (queen longevity and worker reproduction), and 095 (self-pollination, fruit set, and the field comparison). Removed 075 because the original already describes local nerve function and identifies the long survival time as a single observation. Retained the other 23 and the contextual safety rows. Resume MN-015 at 099. Edge verified the four revised cards and the cleared 075 route at desktop and mobile widths. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
 The reader now has 1,866 articles and 252 dated notes. The first fourteen
