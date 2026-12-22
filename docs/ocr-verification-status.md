@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,867 |
-| Searchable reader entries | 1,867 |
-| Figures in the reader | 2,953 |
-| Dated modern notes bound to verified originals | 236 |
+| Scan-verified original articles | 1,870 |
+| Searchable reader entries | 1,870 |
+| Figures in the reader | 2,957 |
+| Dated modern notes bound to verified originals | 245 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 60 |
+| Review-index entries without an available reader article | 57 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-51 legacy rows for review, not a count of missing independent originals.
+48 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-217 now have a verified full-text route, 8 have their independent originals
+220 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 51 are still open (31 editorial holds and 20 earlier-batch
+owner. The other 48 are still open (30 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,15 +45,15 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,867 篇全文，无节选。以下是当前 51 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,870 篇全文，无节选。以下是当前 48 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不等同于 52 篇均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 31 条、早期批次例外 20 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 30 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
 - `049` 为什么蟑螂爬过的食物上，有股难闻的气味？
 
-### 化学上册（14）
+### 化学上册（12）
 
 - `007` 空气里有些什么东西？
 - `024` 菜窖为什么会闷死人？
@@ -67,8 +67,6 @@ question for manual review rather than counting a partial fix as admission.
 - `127` “鬼火”是怎么回事？
 - `128` 鞭炮点燃后，为什么就噼噼啪啪地响？
 - `129` 为什么焰火有各种各样的颜色？
-- `130` 氯气、高锰酸钾和食盐为什么有杀菌能力？
-- `134` 夜光表为什么会发光？
 
 ### 化学下册（5）
 
@@ -127,11 +125,12 @@ question for manual review rather than counting a partial fix as admission.
 - `086` 为什么一般飞机希望飞得高，有的飞机却要飞得低？
 - `103` 为什么超声波能清洗精密零件？
 
-### 物理下册（3）
+### 物理下册（2）
 
-- `124` 原子能可以控制吗？
 - `126` 原子弹和氢弹有什么不同？
 - `127` 什么是中子弹？
+
+顺序核对从化学上册 024 接续：024–129 依据既有原页审校记录区分可核正文和仍需人工的操作段。正文核完并已收录的篇目已从人工清单移除；其余原档不动。
 
 ## Work queue
 
@@ -248,6 +247,12 @@ was displayed once before the historical advice, which is absent from search
 data.
 
 ## Scan follow-up checkpoint
+
+- [C8-B532](../ebook/review/batches/C8-B532.json) — 物理下册 124《原子能可以控制吗？》对照 PDF 230–232（原书 216–218），核对全文及原图。核对五段、署名和反应堆原理图；公开版保留民用原理说明。
+
+- [C8-B531](../ebook/review/batches/C8-B531.json) — 化学上册 134《夜光表为什么会发光？》对照 PDF 281–282（原书 267–268），核对全文及原图。保留历史说明，校正同位素上标与正文，并在末段加旧表安全提示。
+
+- [C8-B533](../ebook/review/batches/C8-B533.json) — 化学上册 130《氯气、高锰酸钾和食盐为什么有杀菌能力？》对照 PDF 273–275（原书 259–261），核对全文及原图。恢复两幅原图；旧清洗建议前加现代食品卫生提示。
 
 - [C8-B530](../ebook/review/batches/C8-B530.json) — 植物 II 133《庄稼田里为什么要点“黑光灯”？》对照 PDF 265–266（原书 250–251）核完四段，补回末句和一幅原图、去掉误挂上篇图；旧农药段加提示，关闭 F056。
 

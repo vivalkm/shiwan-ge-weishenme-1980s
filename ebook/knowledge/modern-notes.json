@@ -10921,6 +10921,63 @@
           "p003"
         ]
       }
+    },
+    {
+      "articleId": "化学_1:130",
+      "articleTitle": "氯气、高锰酸钾和食盐为什么有杀菌能力？",
+      "contentSha256": "d692729396a86bd620d863763f3c062f6a3fc17e24c2b4b6d5def8a64eb3a6fa",
+      "note": {
+        "text": "现代食品卫生不把盐水浸泡当作灭菌，也不建议自行用消毒剂清洗水果。清洗可以减少表面污物和部分微生物，但不能保证去除所有致病菌。",
+        "sources": [
+          {
+            "title": "美国食品药品监督管理局：蔬果安全选购和处理",
+            "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+          }
+        ],
+        "safety": {
+          "warning": "不要照原书的旧方法用高锰酸钾等消毒剂处理生吃的水果。消毒剂残留可能被误食，盐水浸泡也不能保证食品安全。按今天的建议，用干净的流动水冲洗新鲜蔬果。",
+          "affectedBlocks": [
+            "p006",
+            "p007",
+            "p009"
+          ]
+        },
+        "protectedBlocks": [
+          "p006",
+          "p007",
+          "p009"
+        ]
+      }
+    },
+    {
+      "articleId": "化学_1:134",
+      "articleTitle": "夜光表为什么会发光？",
+      "contentSha256": "403532a2852f1edfe9c3f5813565dd08c774645abdc9af79dd2d75b55539a046",
+      "note": {
+        "text": "原书介绍的是历史上的自发光表盘。不能凭夜光亮度或原书的概括判断一件旧表的辐射风险。表盘完好、涂层密封，与拆开后接触或吸入涂层粉尘，是不同的情况。",
+        "sources": [
+          {
+            "title": "美国环境保护署：古董中的放射性",
+            "url": "https://www.epa.gov/radtown/radioactivity-antiques"
+          },
+          {
+            "title": "美国核管理委员会：镭与早期表盘的历史",
+            "url": "https://www.nrc.gov/education-regulatory-research/history-101/radium-part-i-opening-pandoras-box"
+          }
+        ],
+        "safety": {
+          "warning": "不要拆开疑似含镭的老式夜光表，也不要刮取或打磨表盘涂层。老涂层剥落会产生可能被吸入或误食的粉尘；有破损时，向当地辐射防护部门询问处置办法。",
+          "affectedBlocks": [
+            "p004",
+            "p006"
+          ]
+        },
+        "protectedBlocks": [
+          "p004",
+          "p005",
+          "p006"
+        ]
+      }
     }
   ]
 }

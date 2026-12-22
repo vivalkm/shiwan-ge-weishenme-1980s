@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "volume_id": "物理_2",
+  "pdf_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:34:45.311825Z",
+  "id": "article-C8-B532-物理_2-124-full",
+  "kind": "article_transcription",
+  "article_id": "物理_2:124",
+  "content_sha256": "27ba10da885ada84ce646b8043ba2c1299396105f57d0043440f5a6489571586",
+  "result": "verified",
+  "method": "直接逐段比对 PDF230–232（印216–218）：核对篇名、吴桂刚署名、五段正文、同位素上标、跨页边界及原图。无原书注音、表格或独立图注。",
+  "pdf_pages": [
+    230,
+    231,
+    232
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p002",
+      "before": "开动火车话",
+      "after": "开动火车的话",
+      "why": "PDF230 补回漏字。"
+    },
+    {
+      "target": "p004",
+      "before": "同位素编号残缺，铀字误作钻",
+      "after": "恢复原书同位素编号及上标；钻改铀",
+      "why": "PDF231 原页。"
+    },
+    {
+      "target": "p005",
+      "before": "个别漏字、乱码、误连句和错标点",
+      "after": "按原文恢复完整上下文及跨页标点",
+      "why": "PDF231–232 逐行核对。"
+    },
+    {
+      "target": "fig001",
+      "before": "正文未记录原图位置",
+      "after": "恢复 PDF231 段旁原图，置于对应正文块前；原书无独立图注",
+      "why": "保留原图与全部印刷标识。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 230,
+      "view": "full_page",
+      "note": "印216：前一篇署名之后开始本篇；第一页至第二段「360万度」。"
+    },
+    {
+      "pdf_page": 231,
+      "view": "full_page",
+      "note": "印217：页首续第二段「电」。第五段旁有一幅无独立图注的反应堆示意图，标注镉棒、中子、铀棒。原页 190 dpi 灰度像素框 (1007,1737,658,680)，SHA-256 ad17f79d56c5c5b449d6b4e2b1f34021c95f5c0e697c04a45b1e2898386c4f94。"
+    },
+    {
+      "pdf_page": 232,
+      "view": "full_page",
+      "note": "印218：第五段续至吴桂刚署名；之后是另一标题。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b532-physics-ii-124-title.png",
+      "sha256": "b2c837105a773dbf6fbca63271df6f408f59627beae6d8b9cf14c4fe1dbad3df",
+      "pdf_pages": [
+        230
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b532-physics-ii-124-byline.png",
+      "sha256": "43d810ebcb13931910f9b73f20a8d9871109a1cc64a2773f3eba911352f53505",
+      "pdf_pages": [
+        232
+      ]
+    }
+  ]
+}

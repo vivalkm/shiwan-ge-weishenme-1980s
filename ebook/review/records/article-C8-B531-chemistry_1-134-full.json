@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B531-化学_1-134-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:134",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "403532a2852f1edfe9c3f5813565dd08c774645abdc9af79dd2d75b55539a046",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:35:53.868211Z",
+  "method": "对照原书 PDF 第281–282页（印267–268页）逐段核对全文、题名、叶永烈署名、同位素上标、无图注的手表原图及前后篇界。无公式、表格或原书注音。保留历史原文；旧健康判断与现代读者提示分开记录。",
+  "pdf_pages": [
+    281,
+    282
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001,p003,p005,p006",
+      "before": "标点和虚词漏录",
+      "after": "恢复原印标点及用字",
+      "why": "对照原页。"
+    },
+    {
+      "target": "p004,p007",
+      "before": "同位素上标损毁，另段合并",
+      "after": "恢复原印上标与独立段落",
+      "why": "对照印267页末及268页上部。"
+    },
+    {
+      "target": "fig001",
+      "before": "原表图列作篇末附图",
+      "after": "放回跨页段落之后、下一段之前；不添加图注",
+      "why": "对照印268页左上原图。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "印267：前篇末、篇题、p001–p003 与 p004 开头。"
+    },
+    {
+      "pdf_page": 282,
+      "view": "full_page",
+      "note": "印268：p004 续接、左上手表图、p007、p005–p006、叶永烈署名及下一篇篇题。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b037-watch-heading.png",
+      "sha256": "afd12128f8214dc75ee5f2a1964d47a2e65919866bf7606626773cc7a85e3e50",
+      "pdf_pages": [
+        281
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b037-watch-drawing.png",
+      "sha256": "212a4201f9ae24a2b32a9fa972ffeed48fc5f87323af5ba89798a8a202f5983a",
+      "pdf_pages": [
+        282
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b037-next-heading.png",
+      "sha256": "039846cbe71c3c130944b72f486a75a70881a8c3c1a32e522c6098684bd3220f",
+      "pdf_pages": [
+        282
+      ]
+    }
+  ]
+}

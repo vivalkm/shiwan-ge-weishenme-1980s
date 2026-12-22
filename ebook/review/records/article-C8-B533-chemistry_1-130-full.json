@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B533-化学_1-130-full",
+  "kind": "article_transcription",
+  "article_id": "化学_1:130",
+  "volume_id": "化学_1",
+  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+  "content_sha256": "d692729396a86bd620d863763f3c062f6a3fc17e24c2b4b6d5def8a64eb3a6fa",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:36:29.248655+00:00",
+  "method": "对照 PDF273–275（印259–261）全页逐段核读，复核标题、王缉民署名、十段正文、两处原图和前后篇界。无公式、表格、独立图注及原书印刷注音。只复原原文，不更新历史主张。",
+  "pdf_pages": [
+    273,
+    274,
+    275
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001",
+      "before": "龙头拧开",
+      "after": "龙头打开",
+      "why": "PDF273：「打开」是印本措辞。"
+    },
+    {
+      "target": "p006",
+      "before": "嫣红可爱溶液",
+      "after": "嫣红可爱的溶液",
+      "why": "PDF274：补形容词后的漏字。"
+    },
+    {
+      "target": "p007",
+      "before": "差不多也",
+      "after": "差不多，也",
+      "why": "PDF274：「差不多」在行末，仍保留逗号。"
+    },
+    {
+      "target": "p010",
+      "before": "用浓盐水灭菌道理",
+      "after": "用浓盐水灭菌的道理",
+      "why": "PDF275：补印本中的漏字。"
+    },
+    {
+      "target": "fig001",
+      "before": "正文中未记录插图",
+      "after": "PDF274 页左上原图恢复至 p004 前（无独立图注）",
+      "why": "原页图文位置直接核对。"
+    },
+    {
+      "target": "fig002",
+      "before": "正文中未记录插图",
+      "after": "PDF274 页右下原图恢复至 p009 前（无独立图注）",
+      "why": "原页图文位置直接核对。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 273,
+      "view": "full_page",
+      "note": "印259：前篇署名后见跨两行本篇标题；本篇 p001–p003。"
+    },
+    {
+      "pdf_page": 274,
+      "view": "full_page",
+      "note": "印260：p004–p009 和 p010 开头；页左上与右下两幅无独立图注的原图，按其邻接文字分别插入 p004、p009 前。190 dpi 原页灰度坐标框为 (182, 354, 580, 440) 和 (1103, 1920, 438, 480)。"
+    },
+    {
+      "pdf_page": 275,
+      "view": "full_page",
+      "note": "印261：p010 续至王缉民署名；紧接下一篇独立标题。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b533-chemistry-i-130-tap-water.png",
+      "sha256": "bca6dac7512a1fabdc00e4c93ef867f864e21d49efcccc86b78969a230c7138e",
+      "pdf_pages": [
+        274
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b533-chemistry-i-130-salt-and-food.png",
+      "sha256": "d41e6aedc5253bb921e7e2ebe4654b1ffcc87f87401ef22652ba0c8ef99e6aa6",
+      "pdf_pages": [
+        274
+      ]
+    }
+  ]
+}
