@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,882 |
-| Searchable reader entries | 1,882 |
-| Figures in the reader | 2,971 |
-| Dated modern notes bound to verified originals | 253 |
+| Scan-verified original articles | 1,883 |
+| Searchable reader entries | 1,883 |
+| Figures in the reader | 2,973 |
+| Dated modern notes bound to verified originals | 254 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 45 |
+| Review-index entries without an available reader article | 44 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-36 legacy rows for review, not a count of missing independent originals.
+35 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-232 now have a verified full-text route, 8 have their independent originals
+233 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 36 are still open (18 editorial holds and 18 earlier-batch
+owner. The other 35 are still open (17 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,882 篇全文，无节选。以下是当前 36 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,883 篇全文，无节选。以下是当前 35 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 18 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 17 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
 
 ### 动物上册（1）
 
@@ -86,10 +86,9 @@ question for manual review rather than counting a partial fix as admission.
 
 - `118` 为什么地球资源卫星能侦察地球资源？
 
-### 植物下册（6）
+### 植物下册（5）
 
 - `054` 为什么发霉或发芽的花生不宜吃？
-- `059` 为什么蓖麻籽在播种前要先在水里浸泡？
 - `060` 为什么蓖麻要分批收获？
 - `061` 为什么蓖麻籽不能吃？
 - `093` 枇杷、桃、杏的种仁为什么不宜生吃？
@@ -127,6 +126,8 @@ question for manual review rather than counting a partial fix as admission.
 **C8-B542–543：植物下册 124、医学下册 084 全文收录。** 正文按原 PDF 核对，三幅原图完整保留；传播原理与现代防护说明分开，后者放在文末。
 
 **C8-B544–545：医学下册 057、098 全文收录。** 恢复皮试篇两幅原图，并在两篇文末分别补充现代诊疗及急救提示。
+
+**C8-B546：植物下册 059 全文收录。** 照原页保留五段及两幅原图，署名由误串的前篇作者改回陆时万；文末说明蓖麻籽不可食用。
 
 ## Work queue
 
