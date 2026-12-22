@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B548-地学_1-118-f6097e75af",
+  "kind": "article_transcription",
+  "article_id": "地学_1:118",
+  "volume_id": "地学_1",
+  "pdf_sha256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+  "content_sha256": "f6097e75afbdf398b7875d9b26e068eea0e94dfbc0b67ae6a8f282c44dbd1c83",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T04:06:37.126720+00:00",
+  "method": "新一轮直接对照原 PDF 扫描，逐段重核。\ntitle_author: PDF 280 标题与 284 篇末赵不亿署名。\nbody: 逐页对读 PDF 280–284 的十二段。\nformulas_tables: 无独立公式或表格，正文内日期、角度、距离和周期照原书。\nfigures_captions: 一幅流程图，保留全部图内标签，原书无单独图题。\nomissions_duplicates: 逐段核到正文结束，恢复误并的一段及完整图，移除重复的旧图挂载。\narticle_boundaries: PDF 280 接在李天任署名后，PDF 284 到赵不亿署名止，下方为空中拍摄相片篇。",
+  "pdf_pages": [
+    280,
+    281,
+    282,
+    283,
+    284
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001 / p012",
+      "before": "一段（PDF 280）",
+      "after": "分为两段，第二段跨 PDF 280–281",
+      "why": "印刷 267 的「1962年」另起一段，末句续在 268 页页首。"
+    },
+    {
+      "target": "fig-satellite-data",
+      "before": "篇末两张分离的旧图",
+      "after": "从 PDF 283 恢复带原图内标签的一张流程图，放在传感器和成像段落后",
+      "why": "原书将卫星、接收站和两条数据处理路线连续画在同一版面，无独立图题。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 280,
+      "view": "full_page",
+      "note": "印刷 267，前篇收束、本篇标题、第一段及第二段开头。"
+    },
+    {
+      "pdf_page": 281,
+      "view": "full_page",
+      "note": "印刷 268，接 1962 年段落，后为遥感与航空应用。"
+    },
+    {
+      "pdf_page": 282,
+      "view": "full_page",
+      "note": "印刷 269，航空遥感续文、发射年月、轨道参数。"
+    },
+    {
+      "pdf_page": 283,
+      "view": "full_page",
+      "note": "印刷 270，轨道续文、传感器和本篇卫星处理流程图。"
+    },
+    {
+      "pdf_page": 284,
+      "view": "full_page",
+      "note": "印刷 271，传感器段落收束、应用、地面验证、赵不亿署名及下篇标题。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/c8/earth-118-p283-satellite-data.png",
+      "sha256": "161e3e290e04057a12a7f7bca4a38c3341c9aac7a9dc511f1a25c7c6c15ccc98",
+      "pdf_pages": [
+        283
+      ]
+    }
+  ]
+}
