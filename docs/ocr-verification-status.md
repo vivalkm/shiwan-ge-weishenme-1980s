@@ -165,7 +165,8 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-012 | `动物_1:075`–`动物_1:082` | Five new notes. `动物_1:078`, `动物_1:080`, and `动物_1:081` reviewed with no note needed for larval reserves, adult feeding, and bag construction. Added adjacent safety context and protected the dated advice in `动物_1:077` `p008` and `动物_1:082` `p002`–`p003` from search previews. |
 | MN-013 | `动物_1:083`–`动物_1:090` | Six new notes. `动物_1:086` and `动物_1:089` reviewed with no note needed for flesh fly larviposition and mosquito mating swarms. |
 | MN-014 | `动物_1:091`–`动物_1:098` | Three new dated notes. Retained `动物_1:093` after checking the original dance study. Added a contextual warning before `动物_1:091` `p004` and protected that block from search previews. `动物_1:092`, `动物_1:096`, and `动物_1:098` reviewed with no note needed for honey bee stings, parasitoid wasps, and ant navigation. |
-| MN-015 | Starts at `动物_1:099` | Review how ants recognize nestmates and recheck the fish scale age note in `动物_1:104`. |
+| MN-015 | `动物_1:099`–`动物_1:106` | Six dated notes. Retained the note in 104 after checking the coelacanth and pike studies. Reviewed 100 without adding a note: the account presents the use of ants and the measured effect as a historical field report. Reader verification pending. |
+| MN-016 | Starts at `动物_1:107` | Review fish dispersal into ditches and recheck the existing deep-sea bioluminescence note in 108. |
 
 **Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
 
@@ -184,11 +185,11 @@ paragraphs when useful. Remove notes that repeat an adequate explanation.
 | MN-R02 | Animals I 059–098 | Rechecked 28 dated notes. Revised 085 (carriage versus infection), 093 (how the dance encodes location), 094 (queen longevity and worker reproduction), and 095 (self-pollination, fruit set, and the field comparison). Removed 075 because the original already describes local nerve function and identifies the long survival time as a single observation. Retained the other 23 and the contextual safety rows. Resume MN-015 at 099. Edge verified the four revised cards and the cleared 075 route at desktop and mobile widths. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,866 articles and 252 dated notes. The first fourteen
-batches have 65 retained additions after the re-review, with eleven further
+The reader now has 1,866 articles and 258 dated notes. The first fifteen
+batches have 71 retained additions after the re-review, with twelve further
 articles reviewed with no note needed. The parallel reviews added eight notes
-outside Animals I. Four of the 169 earlier notes have been reviewed in the
-Animals I pass, leaving 165 on that checklist.
+outside Animals I. Five of the 169 earlier notes have been reviewed in the
+Animals I pass, leaving 164 on that checklist.
 
 Re-review of Animals I 001–058: checked all 57 dated notes against the
 corresponding verified text. Retained 44 that correct a substantive point,
