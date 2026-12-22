@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "C8-B537",
+  "status": "complete",
+  "volume_id": "植物_1",
+  "article_ids": [
+    "植物_1:060"
+  ],
+  "pdf_pages": [
+    142,
+    143,
+    144
+  ],
+  "input_pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "input_article_sha256": {
+    "植物_1:060": "0b06bd939d35a45e09f56022d750746f25b210b2e658cb67030f244751a512f5"
+  },
+  "created_at": "2026-12-22T02:11:01.403036+00:00",
+  "completed": [
+    "植物_1:060"
+  ],
+  "sealed_articles": {
+    "植物_1:060": "article-C8-B537-植物_1-060-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F013"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/plants_1/060.json",
+    "review/records/article-C8-B537-plants_1-060-full.json",
+    "review/records/mapping-C8-B537-plants_1-folio-143.json",
+    "review/findings/F013.json",
+    "knowledge/modern-notes.json",
+    "review/coverage/plants_1.json",
+    "review/batches/C8-B537.json",
+    "source/context/illus.json",
+    "review/evidence/pilot/c8-b537-plants-i-060-title.png",
+    "review/evidence/pilot/c8-b537-plants-i-060-byline.png",
+    "review/evidence/mapping/c8-b537-plants-i-folio-143.png"
+  ],
+  "reviewed_pdf_pages": [
+    142,
+    143,
+    144
+  ],
+  "record_ids": [
+    "article-C8-B537-植物_1-060-full",
+    "mapping-C8-B537-植物_1-folio-143"
+  ],
+  "observations": [
+    "恢复原书八段，核对署名与篇界，已上线的独立夜花两篇不变。"
+  ],
+  "next_action": "构建标准阅读器并核对原文、提示及索引。"
+}

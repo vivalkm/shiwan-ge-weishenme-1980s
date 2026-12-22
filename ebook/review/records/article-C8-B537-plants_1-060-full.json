@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:11:01.403036+00:00",
+  "id": "article-C8-B537-植物_1-060-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:060",
+  "content_sha256": "0690024f5dbf7e14f19d9bec4422cff8c0a83ed61b1c9e0081c35e59f0d5ccf8",
+  "result": "verified",
+  "method": "逐段对照原 PDF 142–144（原书127–129），核对八段、篇名、褚瑞芝署名、原字、百分数与另起篇名；本篇无图、表、公式或独立注音。植物防御和历史用途保留原文。",
+  "pdf_pages": [
+    142,
+    143,
+    144
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "133",
+      "after": "129",
+      "why": "原书129页褚瑞芝署名为本篇结尾；其后两篇均已有独立全文。"
+    },
+    {
+      "target": "p009–p020 and legacy figures",
+      "before": "后两篇被误合入旧正文，旧篇并入两幅属于后篇的图",
+      "after": "本篇原书八段、无插图；148、149及其原图不改",
+      "why": "据 PDF 144 页署名及另起题头复原篇界。"
+    },
+    {
+      "target": "p006",
+      "before": "利用它这种毒液",
+      "after": "利用它的这种毒液",
+      "why": "对照原书129页。"
+    },
+    {
+      "target": "p007",
+      "before": "大戟属绿玉树",
+      "after": "大戟属的绿玉树",
+      "why": "对照原书129页。"
+    },
+    {
+      "target": "p007",
+      "before": "30~40%",
+      "after": "30～40%",
+      "why": "对照原书129页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 142,
+      "view": "full_page",
+      "note": "印127：前篇署名后独立题头和第一段开头。"
+    },
+    {
+      "pdf_page": 143,
+      "view": "full_page",
+      "note": "印128：第一段续及中段；无原图。"
+    },
+    {
+      "pdf_page": 144,
+      "view": "full_page",
+      "note": "印129：末段及褚瑞芝署名；夜来香另起题头。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b537-plants-i-060-title.png",
+      "sha256": "56b1cc7948f435d9a43d8741a03be1308594aafcc007e836dafc593606a285d8",
+      "pdf_pages": [
+        142
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b537-plants-i-060-byline.png",
+      "sha256": "9d407717bb6bf72e00600e0937a42242de24c59a697593908ef1c954fc807109",
+      "pdf_pages": [
+        144
+      ]
+    }
+  ]
+}
