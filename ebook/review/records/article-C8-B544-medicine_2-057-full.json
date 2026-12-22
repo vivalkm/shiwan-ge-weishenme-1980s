@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:42:38.052048+00:00",
+  "id": "article-C8-B544-医学_2-057-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:057",
+  "content_sha256": "e8577e8033528f7fbf027fa08a0fd3103dcee6392a725acfe18cd2cccf62c3bd",
+  "result": "verified",
+  "method": "逐段对照原 PDF 106–107。原书92–93页六段，李树莱署名，无插图或注音。",
+  "pdf_pages": [
+    106,
+    107
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "source.printed_last",
+      "before": "94",
+      "after": "93",
+      "why": "印93署名即篇尾。"
+    },
+    {
+      "target": "p005",
+      "before": "治癣特效药—",
+      "after": "治癣的特效药——",
+      "why": "据原页。"
+    },
+    {
+      "target": "p006",
+      "before": "从手、足癣等直接传来，所以",
+      "after": "从手、足癣等直接传来的，所以",
+      "why": "据原页。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 106,
+      "view": "full_page",
+      "note": "对照原页正文、图文、署名或篇界。"
+    },
+    {
+      "pdf_page": 107,
+      "view": "full_page",
+      "note": "对照原页正文、图文、署名或篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b544-medicine-ii-057-title.png",
+      "sha256": "4d1fe84278e48dc4dcee9d793baced0804665b2ba4a309e07690470f25a881b7",
+      "pdf_pages": [
+        106
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b544-medicine-ii-057-byline.png",
+      "sha256": "0fbb365274d551f6d61b845d323f16fd5640d0bd7de5b125468fe3bc778cda41",
+      "pdf_pages": [
+        107
+      ]
+    }
+  ]
+}

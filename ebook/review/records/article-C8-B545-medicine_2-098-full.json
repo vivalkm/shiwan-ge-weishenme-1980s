@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_2",
+  "pdf_sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:42:38.052048+00:00",
+  "id": "article-C8-B545-医学_2-098-full",
+  "kind": "article_transcription",
+  "article_id": "医学_2:098",
+  "content_sha256": "129bba3f3c5baf9cc88da8957aedab6d2ec76cf0ee6bdf6da3e9b2de6a51450b",
+  "result": "verified",
+  "method": "逐段对照原 PDF 171–173。印157–159六段、李树莱署名、两幅无原书图注的诊疗图和下一篇边界。",
+  "pdf_pages": [
+    171,
+    172,
+    173
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "李树荣",
+      "after": "李树莱",
+      "why": "高倍对照印159末字，与同册印93的署名一致。"
+    },
+    {
+      "target": "p003",
+      "before": "烦燥不安甚至",
+      "after": "烦躁不安，甚至",
+      "why": "据原页。"
+    },
+    {
+      "target": "p005",
+      "before": "是普鲁卡因青霉素那么",
+      "after": "是普鲁卡因青霉素，那么",
+      "why": "据原页。"
+    },
+    {
+      "target": "fig001–fig002",
+      "before": "旧索引只含右图",
+      "after": "复原158页原书左右两图",
+      "why": "前篇注射器图未混入。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 171,
+      "view": "full_page",
+      "note": "对照原页正文、图文、署名或篇界。"
+    },
+    {
+      "pdf_page": 172,
+      "view": "full_page",
+      "note": "对照原页正文、图文、署名或篇界。"
+    },
+    {
+      "pdf_page": 173,
+      "view": "full_page",
+      "note": "对照原页正文、图文、署名或篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b545-medicine-ii-098-title.png",
+      "sha256": "cf7fa34f51b6a146c5a3da683d8c842e17378f1332eb3d887b2d93826fd4ea85",
+      "pdf_pages": [
+        171
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b545-medicine-ii-098-byline.png",
+      "sha256": "7a23832e8ae4b489493055342240b19a2ac3c0049f1e3804d70ca709addfe4c2",
+      "pdf_pages": [
+        173
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b545-medicine-ii-098-left-clinic.png",
+      "sha256": "654d73b887d49116e6ff1fb7ef595de056006e1d957bd1b52a8bf0e89caa63f1",
+      "pdf_pages": [
+        172
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b545-medicine-ii-098-right-clinic.png",
+      "sha256": "6c424a8e7f55398e947b27a8bf366e06f9be5a6761606543d39508da1f0fe20e",
+      "pdf_pages": [
+        172
+      ]
+    }
+  ]
+}
