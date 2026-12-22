@@ -170,9 +170,21 @@ transcription for this pass and leave scan review to the separate OCR workstream
 
 **Parallel modern-context review (MN-P02, 2026-12-21):** added dated notes for 天文 I 008 (circumpolar stars) and 气象 I 001 (the age of Earth and the rise of atmospheric oxygen). No original text or admission status changed.
 
+### Editorial re-review against Animals I 043
+
+Use the revised Animals I 043 note as the model. Read the whole verified
+article and check each claim that materially affects its answer. Explain the
+mechanism or evidence in plain language. Give distinct corrections their own
+paragraphs when useful. Remove notes that repeat an adequate explanation.
+
+| Batch | Range | Status |
+| --- | --- | --- |
+| MN-R01 | Animals I 001–058 | Rechecked 44 dated notes. Clarified 007 (coral and symbiotic algae), 027 (how hermit crabs obtain shells), and 040 (cuticle hardening). Removed 047 (the original already explains the observed dipping) and 053 (the original explains the digging valves and soil selection). Retained the other 39, including the revised 043. Reader verification pending. |
+| MN-R02 | Starts at Animals I 059 | Recheck the existing 059–098 notes before resuming MN-015 at 099. |
+
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,866 articles and 245 dated notes. The first fourteen
-batches have 68 retained additions after the re-review, with eleven further
+The reader now has 1,866 articles and 252 dated notes. The first fourteen
+batches have 66 retained additions after the re-review, with eleven further
 articles reviewed with no note needed. The parallel reviews added eight notes
 outside Animals I. Four of the 169 earlier notes have been reviewed in the
 Animals I pass, leaving 165 on that checklist.
