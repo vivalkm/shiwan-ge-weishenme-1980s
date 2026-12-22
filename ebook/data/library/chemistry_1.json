@@ -4195,7 +4195,20 @@
           "sourceId": "物理_2:065",
           "historicalOrdinal": 67
         }
-      ]
+      ],
+      "context": {
+        "text": "干冰在常压下会直接变成二氧化碳气体。它冷却周围的空气，形成肉眼可见的小水滴。二氧化碳本身看不见，仍会在通风不足的地方积聚。若将干冰密封在不透气的容器里，产生的气体还会使容器内压升高。",
+        "warning": "不要徒手接触干冰，不要将干冰装入密闭容器，或在不通风的室内、车厢中存放和使用。",
+        "blocks": [
+          "p005"
+        ],
+        "sources": [
+          {
+            "label": "爱丁堡大学：干冰的冻伤、积气和压力风险",
+            "url": "https://health-safety.ed.ac.uk/guidance/hazardous-substances/dry-ice"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:023",
@@ -4347,6 +4360,17 @@
         "excludeFromSearch": [
           "p009"
         ]
+      },
+      "note": {
+        "title": "制冷机把热量从室内搬到室外",
+        "text": "制冷剂在蒸发器内吸热，压缩机做功后，制冷剂能在温度较高的一侧凝结并放出热。影院的集中设备可先冷却循环水，再让冷水隔着盘管给空气降温。家用空调则常由制冷剂直接通过室内盘管。原书的喷水冷却是特定设备的做法，制冷时也不一定让室内空气更湿。",
+        "sources": [
+          {
+            "title": "美国能源部机械科学手册：蒸气压缩制冷",
+            "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=82"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -4619,7 +4643,18 @@
           "sourceId": "植物_1:043",
           "historicalOrdinal": 43
         }
-      ]
+      ],
+      "note": {
+        "title": "开瓶后，为什么有的地方先冒泡？",
+        "text": "密封瓶内二氧化碳的压力较高，饮料中能溶进更多二氧化碳。开盖后，液面上二氧化碳的分压骤降，液体里的气体会逐渐逸出。瓶壁划痕或液体里原有的微小气泡常是气泡开始长大的地方。低温能让饮料保留更多二氧化碳，至于倒出来时泡沫有多少，还和摇晃、倒法及杯壁有关。",
+        "sources": [
+          {
+            "title": "OpenStax《化学》：温度、分压与气体溶解度",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:026",
@@ -4741,7 +4776,22 @@
           "sourceId": "物理_1:087",
           "historicalOrdinal": 96
         }
-      ]
+      ],
+      "note": {
+        "title": "酵母用的是面团里的可发酵糖",
+        "text": "面粉中的酶会把一部分淀粉变成较小的糖分子，酵母利用这些糖产生二氧化碳。面团的筋性让不少气泡暂时留住，蒸熟后内部组织定形。加盐可以调味并影响面团的粘弹性，但它往往会减慢酵母发酵，并不是原书所说的给酵母额外的营养、使它大量产气。",
+        "sources": [
+          {
+            "title": "犹他州立大学推广部：酵母面团中的糖与发酵",
+            "url": "https://extension.usu.edu/boxelder/files/fn283.pdf"
+          },
+          {
+            "title": "King Arthur Baking 烘焙技术资料：盐的作用",
+            "url": "https://www.kingarthurbaking.com/pro/reference/salt"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:027",
@@ -4931,6 +4981,21 @@
         "excludeFromSearch": [
           "p003"
         ]
+      },
+      "note": {
+        "title": "蜡烛的碳和氢最后到了哪里？",
+        "text": "石蜡汽化后在火焰里燃烧。燃烧充分时，石蜡中的碳大多进入二氧化碳，氢大多进入水，氧则来自空气。烛焰还可能出现不完全燃烧，留下烟炱等物质。讨论质量守恒时，要把进入反应的氧气和逸出的气体、微粒一起计入。",
+        "sources": [
+          {
+            "title": "美国国家标准与技术研究院：蜡烛火焰的测量",
+            "url": "https://www.nist.gov/publications/characterization-candle-flames"
+          },
+          {
+            "title": "OpenStax《化学》：燃烧热和燃烧产物",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -5033,7 +5098,20 @@
           "sourceId": "医学_2:071",
           "historicalOrdinal": 75
         }
-      ]
+      ],
+      "context": {
+        "text": "煤燃烧后可能放出一氧化碳。这种气体无色无味，不能从火焰的颜色或有没有烟来判断空气是否安全。",
+        "warning": "不要在没有合格排烟系统的室内炉具中烧煤取暖。若怀疑一氧化碳中毒，应立即离开到室外并联系急救。",
+        "blocks": [
+          "p007"
+        ],
+        "sources": [
+          {
+            "label": "美国疾控中心：一氧化碳中毒及预防",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:029",
@@ -5171,7 +5249,22 @@
           "sourceId": "化学_2:095",
           "historicalOrdinal": 96
         }
-      ]
+      ],
+      "note": {
+        "title": "比较煤的用途，也要把排放和废物算进去",
+        "text": "原书从化工原料的角度比较不同用途。现代比较还会看开采和加工耗多少能量、排出多少温室气体和其他污染物、怎样处理固体废物。煤用于发电和煤用于化工虽然产生的产品不同，额外回收副产品也不能自动抵消开采、加工或使用造成的排放。",
+        "sources": [
+          {
+            "title": "美国能源信息署：煤的环境影响",
+            "url": "https://www.eia.gov/energyexplained/coal/coal-and-the-environment.php"
+          },
+          {
+            "title": "国际能源署：煤炭项目与排放",
+            "url": "https://www.iea.org/reports/coal-2025/investments-in-coal-projects-and-emissions-abatement"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:030",
@@ -5325,7 +5418,24 @@
           "sourceId": "数学_1:134",
           "historicalOrdinal": 76
         }
-      ]
+      ],
+      "context": {
+        "text": "只看火焰偶尔蹿高，不能说明湿煤更容易点燃，或者能提供更多有用的热。煤中水分升温和蒸发会消耗一部分热量，实际炉具的表现还和供氧、炉温及燃料组成有关。",
+        "warning": "不要为试验书里的说法往炉内添水。使用燃烧设备时按说明操作，确保排烟畅通并留意一氧化碳报警。",
+        "blocks": [
+          "p010"
+        ],
+        "sources": [
+          {
+            "label": "肯塔基地质调查局：煤中水分怎样影响热值",
+            "url": "https://www.uky.edu/KGS/coal/coal-analyses-moisture.php"
+          },
+          {
+            "label": "美国疾控中心：一氧化碳中毒预防",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:031",
@@ -5696,6 +5806,17 @@
           "p011",
           "p013"
         ]
+      },
+      "note": {
+        "title": "现代灭火器根据火灾种类选用",
+        "text": "原书写的是早期一些灭火器的构造和操作。如今不同灭火剂靠冷却、覆盖燃料表面或抑制燃烧反应来发挥作用，适用的着火物各有不同。使用现有器材应看机身标识和说明，不应照搬旧式灭火器倒置使用的做法。只有火势小、能确保撤离时才考虑使用手提灭火器。",
+        "sources": [
+          {
+            "title": "美国消防管理局：如何选择和使用灭火器",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/index.html"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
