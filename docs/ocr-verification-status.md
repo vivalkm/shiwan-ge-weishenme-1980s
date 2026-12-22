@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,878 |
-| Searchable reader entries | 1,878 |
-| Figures in the reader | 2,966 |
-| Dated modern notes bound to verified originals | 249 |
+| Scan-verified original articles | 1,880 |
+| Searchable reader entries | 1,880 |
+| Figures in the reader | 2,969 |
+| Dated modern notes bound to verified originals | 251 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 49 |
+| Review-index entries without an available reader article | 47 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-40 legacy rows for review, not a count of missing independent originals.
+38 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-228 now have a verified full-text route, 8 have their independent originals
+230 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 40 are still open (22 editorial holds and 18 earlier-batch
+owner. The other 38 are still open (20 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,878 篇全文，无节选。以下是当前 40 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,880 篇全文，无节选。以下是当前 38 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 22 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 20 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
@@ -76,11 +76,10 @@ question for manual review rather than counting a partial fix as admission.
 - `061` 汽油、酒精能结冻吗？
 - `073` 甘油为什么能润肤？
 
-### 医学下册（6）
+### 医学下册（5）
 
 - `057` 为什么有的人会生灰指甲？
 - `062` 为什么有的人头发会突然成片脱落？
-- `084` 为什么饭前便后不洗手容易得蛔虫病？
 - `098` 为什么注射青霉素之前要做皮肤试验？
 - `099` 为什么要打预防针？
 - `101` 为什么种牛痘后会发痒？
@@ -89,14 +88,13 @@ question for manual review rather than counting a partial fix as admission.
 
 - `118` 为什么地球资源卫星能侦察地球资源？
 
-### 植物下册（7）
+### 植物下册（6）
 
 - `054` 为什么发霉或发芽的花生不宜吃？
 - `059` 为什么蓖麻籽在播种前要先在水里浸泡？
 - `060` 为什么蓖麻要分批收获？
 - `061` 为什么蓖麻籽不能吃？
 - `093` 枇杷、桃、杏的种仁为什么不宜生吃？
-- `124` 为什么青菜会得病毒病？
 - `128` 为什么能以菌治虫？
 
 ### 气象（2）
@@ -127,6 +125,8 @@ question for manual review rather than counting a partial fix as admission.
 **C8-B538–539：植物上册 007、医学上册 117 全文收录。** 各保留一幅原图；原书「莽」的注音按拼音开关呈现。两篇的现代提醒均放在文末，不改原文。
 
 **C8-B540–541：植物上册 055、物理上册 103 全文收录。** 复原五组原图和印刷篇界，现代提醒均放在文末。
+
+**C8-B542–543：植物下册 124、医学下册 084 全文收录。** 正文按原 PDF 核对，三幅原图完整保留；传播原理与现代防护说明分开，后者放在文末。
 
 ## Work queue
 
