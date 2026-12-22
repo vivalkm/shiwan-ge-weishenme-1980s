@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,880 |
-| Searchable reader entries | 1,880 |
-| Figures in the reader | 2,969 |
-| Dated modern notes bound to verified originals | 251 |
+| Scan-verified original articles | 1,882 |
+| Searchable reader entries | 1,882 |
+| Figures in the reader | 2,971 |
+| Dated modern notes bound to verified originals | 253 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 47 |
+| Review-index entries without an available reader article | 45 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-38 legacy rows for review, not a count of missing independent originals.
+36 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-230 now have a verified full-text route, 8 have their independent originals
+232 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 38 are still open (20 editorial holds and 18 earlier-batch
+owner. The other 36 are still open (18 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,880 篇全文，无节选。以下是当前 38 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,882 篇全文，无节选。以下是当前 36 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 20 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 18 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
 
 ### 动物上册（1）
 
@@ -76,11 +76,9 @@ question for manual review rather than counting a partial fix as admission.
 - `061` 汽油、酒精能结冻吗？
 - `073` 甘油为什么能润肤？
 
-### 医学下册（5）
+### 医学下册（3）
 
-- `057` 为什么有的人会生灰指甲？
 - `062` 为什么有的人头发会突然成片脱落？
-- `098` 为什么注射青霉素之前要做皮肤试验？
 - `099` 为什么要打预防针？
 - `101` 为什么种牛痘后会发痒？
 
@@ -127,6 +125,8 @@ question for manual review rather than counting a partial fix as admission.
 **C8-B540–541：植物上册 055、物理上册 103 全文收录。** 复原五组原图和印刷篇界，现代提醒均放在文末。
 
 **C8-B542–543：植物下册 124、医学下册 084 全文收录。** 正文按原 PDF 核对，三幅原图完整保留；传播原理与现代防护说明分开，后者放在文末。
+
+**C8-B544–545：医学下册 057、098 全文收录。** 恢复皮试篇两幅原图，并在两篇文末分别补充现代诊疗及急救提示。
 
 ## Work queue
 
@@ -511,7 +511,7 @@ data.
 | 植物 I 060 | 060 植物乳汁、148 夜花香、149 夜花颜色 | 三篇均按原书独立篇界收录 |
 | 植物 II 042 | 152 甘薯作垄、154 甘薯储藏 | 两篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 II 123 | 153 阴暗处的菜叶 | 后接的大蒜篇 |
-| 医学 II 057 | 123 生热疮 | 后接的灰指甲篇仍待审 |
+| 医学 II 057 | 123 生热疮、057 灰指甲 | 两篇均已按原书篇界独立收录 |
 | 植物 I 097 | 151 黄连、153 薄荷 | 两篇均按其原书篇界独立收录；旧合并档不重复收录 |
 | 医学 II 120 | 127 肌肉可以搬家吗、128 为什么烫伤后不可以乱涂红药水或紫药水？、129 为什么人烫伤后，有的要包扎，有的不要包扎？ | 三篇各按原书篇界上线，合并底稿不重复收录 |
 | 植物 I 092 | 152 蟹爪水仙、154 水仙变色 | 两篇按原书篇界独立收录，旧合并档不重复收录 |
