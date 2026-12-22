@@ -12734,7 +12734,20 @@
           "sourceId": "医学_1:106",
           "historicalOrdinal": 112
         }
-      ]
+      ],
+      "context": {
+        "text": "即使同样是浆糊，配方、含水量和存放条件也会影响它能放多久。原文列举了旧式工业防腐原料。",
+        "warning": "别把石炭酸（苯酚）加进自制浆糊。它能灼伤皮肤，也能经皮肤吸收而引起中毒。",
+        "blocks": [
+          "p005"
+        ],
+        "sources": [
+          {
+            "label": "美国国家职业安全卫生研究所：苯酚的皮肤接触风险",
+            "url": "https://www.cdc.gov/niosh/docs/2011-136/default.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_2:093",
@@ -12855,16 +12868,24 @@
         }
       ],
       "note": {
-        "title": "旧纸发黄时，纸里的分子变了",
-        "text": "原书说，纸里的纤维素会慢慢氧化。2012年，研究人员比较古纸和实验室里老化的纸样反射的光，再用计算模型辨认出几种氧化后形成、会吸收部分光线的分子结构。它们改变了纸反射回来的光，因此纸看起来发黄。纸张用料不同，发黄的原因也不一定都一样。",
+        "title": "现代补注：新闻纸发黄，木质素也有影响",
+        "text": "老纸中纤维素氧化后可产生吸收可见光的结构，让纸看起来发黄。机械木浆做的新闻纸还保留了较多木质素，接触光和氧时也容易变色。纸变脆则与纤维素链逐渐断裂有关，酸性成分会加快这一过程。旧报纸的用料、光照和存放条件都影响它能保存多久。",
         "sources": [
           {
-            "title": "Mosca Conte et al.: Role of Cellulose Oxidation in the Yellowing of Ancient Paper",
+            "title": "《物理评论快报》：纤维素氧化与纸张变黄",
             "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.108.158301",
             "published": "2012-04-09"
+          },
+          {
+            "title": "美国国会图书馆：纸张劣化与保存",
+            "url": "https://wwws.loc.gov/preservation/care/deterioratebrochure.html"
+          },
+          {
+            "title": "澳大利亚维多利亚州立图书馆：报纸的保存",
+            "url": "https://www.slv.vic.gov.au/sites/default/files/Storing%20newspapers_0.pdf"
           }
         ],
-        "asOf": "2026-12-18"
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -12967,7 +12988,18 @@
           "sourceId": "化学_1:035",
           "historicalOrdinal": 36
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：医院里的纸制品要按是否污染分类",
+        "text": "医院也有可以按普通垃圾分类处理的物品，例如未受污染的包装。接触过病人血液或体液的床单、工作服和一次性材料可能属于感染性废物，应按医疗机构的分类和处置要求处理。原书说可以直接回炉造纸，漏掉了这个条件。",
+        "sources": [
+          {
+            "title": "世界卫生组织：医疗卫生废物的种类和处理",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:095",
@@ -13388,7 +13420,30 @@
           "sourceId": "化学_1:042",
           "historicalOrdinal": 43
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：水果变甜、变软、变香是几件同时发生的事",
+        "text": "以葡萄为例，果粒积累糖，部分苹果酸在呼吸过程中被消耗，甜味就更显著。细胞壁里的果胶等成分会被多种酶改造，使果肉变软。柿子的涩味减弱与可溶性单宁减少有关。果香来自多类挥发成分，由果实自身的代谢形成，正常成熟不需要先让果糖发酵。",
+        "sources": [
+          {
+            "title": "弗吉尼亚理工大学：葡萄成熟时糖与酸的变化",
+            "url": "https://enology.fst.vt.edu/downloads/wm_issues/Fruit%20Maturity/Evaluation%20of%20Grape%20Maturity%20and%20the%20Factors%20Impacting%20Maturity.pdf"
+          },
+          {
+            "title": "Cells：肉质果实成熟的调节机制",
+            "url": "https://www.mdpi.com/2073-4409/10/5/1136"
+          },
+          {
+            "title": "《植物科学前沿》：柿果单宁与涩味",
+            "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1260644/full"
+          },
+          {
+            "title": "《新植物学家》：鲜果香气的形成",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03281.x/full"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:098",
@@ -13651,7 +13706,22 @@
           "sourceId": "物理_1:087",
           "historicalOrdinal": 96
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：让果皮变褐的是被氧化的酚类",
+        "text": "香蕉受到撞击后，有些细胞原本分隔开的物质会接触。多酚氧化酶利用氧气促进酚类物质氧化，产物继续反应，形成褐色或深色的物质。冷害也会造成果皮变色，香蕉即使没有冻成冰也可能受冷害。",
+        "sources": [
+          {
+            "title": "《采后生物学与技术》：香蕉果皮碰伤与褐变",
+            "url": "https://www.sciencedirect.com/science/article/pii/S092552141300255X"
+          },
+          {
+            "title": "加州大学戴维斯分校：香蕉的冷害和机械损伤",
+            "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/banana-specialty"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:100",
@@ -13735,7 +13805,22 @@
           "sourceId": "化学_1:057",
           "historicalOrdinal": 58
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：吃起来更酸，不等于产生了更多酸",
+        "text": "番茄本身含有柠檬酸和苹果酸。煮制时，蒸发会浓缩原有的成分，加水则可能稀释。糖和香气也会影响我们对酸味的感受，因此“煮过一定更酸”并非通则。仅凭尝起来的差异，也无法确定是不是果胶释出了更多酸。",
+        "sources": [
+          {
+            "title": "《新植物学家》：番茄的风味与糖、酸及挥发物",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03281.x/full"
+          },
+          {
+            "title": "《土耳其农业与林业杂志》：鲜番茄的风味化学",
+            "url": "https://journals.tubitak.gov.tr/agriculture/vol25/iss3/1/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:101",
@@ -13881,6 +13966,21 @@
           "p003",
           "p008"
         ]
+      },
+      "note": {
+        "title": "现代补注：腌菜的乳酸菌可以原本就在菜叶上",
+        "text": "蔬菜表面本来就可能有乳酸菌。腌制发酵开始后，不同种类的乳酸菌陆续占优势，利用原有的糖形成乳酸等产物，让菜变酸。酵母可能参与某些发酵并影响风味，原文把乳酸同样归给酵母，混淆了常见蔬菜发酵中的主要分工。",
+        "sources": [
+          {
+            "title": "不列颠哥伦比亚省疾控中心：酸菜发酵",
+            "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.2%20Sauerkraut.pdf"
+          },
+          {
+            "title": "美国农业部：家庭食品安全发酵",
+            "url": "https://www.nifa.usda.gov/sites/default/files/resource/Safely%20Fermenting%20Food%20at%20Home%20508.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
