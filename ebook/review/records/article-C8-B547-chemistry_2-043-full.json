@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "volume_id": "化学_2",
+  "pdf_sha256": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T03:31:43.825931+00:00",
+  "id": "article-C8-B547-化学_2-043-full",
+  "kind": "article_transcription",
+  "article_id": "化学_2:043",
+  "content_sha256": "409fc9c8900da59a797631d39f5af6d1483aed29d6de3ec66737f3e65770767c",
+  "result": "verified",
+  "method": "逐段对照原 PDF 103–104（印90–91）：核实九段、原图、题名、叶永烈署名和下一篇篇界。",
+  "pdf_pages": [
+    103,
+    104
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p005",
+      "before": "还有少量硫化钙",
+      "after": "还有少量的硫化钙",
+      "why": "按原书扫描校正。"
+    },
+    {
+      "target": "p006",
+      "before": "发生电石气",
+      "after": "发生的电石气",
+      "why": "按原书扫描校正。"
+    },
+    {
+      "target": "fig001",
+      "before": "未收录原图",
+      "after": "恢复原书无图注电石灯图",
+      "why": "核对印91的原图与位置。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 103,
+      "view": "full_page",
+      "note": "独立篇名和前半正文。"
+    },
+    {
+      "pdf_page": 104,
+      "view": "full_page",
+      "note": "续文、原灯图、署名和下一篇篇界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b144-odor-punctuation.png",
+      "sha256": "45509314f5677c2a4b9b85c9338cb30365a24e4cb9325d76dd6fc162db4caaad",
+      "pdf_pages": [
+        103
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b144-fire-warning-wording.png",
+      "sha256": "4b36f20903116696caea124883e514db3fd417c226d9e2e04d66c7ab9da6a8fe",
+      "pdf_pages": [
+        104
+      ]
+    },
+    {
+      "path": "assets/restored/chemistry_2/043-carbide-lamp.png",
+      "sha256": "277097173bd62a7529a01ab6af362ca2e905d209df98aed70d591c5888fd2291",
+      "pdf_pages": [
+        104
+      ]
+    }
+  ]
+}

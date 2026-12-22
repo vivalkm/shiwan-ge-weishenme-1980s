@@ -41,7 +41,7 @@
     {
       "id": "p005",
       "kind": "paragraph",
-      "text": "电石中除含有大量碳化钙以外，还有少量硫化钙、磷化钙等杂质。这些杂质和水也能发生化学变化，生成一些恶臭的硫化氢和磷化氢等气体。这些气体混在乙炔中，所以把乙炔也弄臭了。",
+      "text": "电石中除含有大量碳化钙以外，还有少量的硫化钙、磷化钙等杂质。这些杂质和水也能发生化学变化，生成一些恶臭的硫化氢和磷化氢等气体。这些气体混在乙炔中，所以把乙炔也弄臭了。",
       "pdf_pages": [
         103,
         104
@@ -50,10 +50,20 @@
     {
       "id": "p006",
       "kind": "paragraph",
-      "text": "把电石装进电石灯中，发生电石气从小管导出，引火点燃，就发出耀眼的光辉。",
+      "text": "把电石装进电石灯中，发生的电石气从小管导出，引火点燃，就发出耀眼的光辉。",
       "pdf_pages": [
         104
       ]
+    },
+    {
+      "id": "fig001",
+      "kind": "illustration",
+      "text": "",
+      "pdf_pages": [
+        104
+      ],
+      "asset": "assets/restored/chemistry_2/043-carbide-lamp.png",
+      "asset_sha256": "277097173bd62a7529a01ab6af362ca2e905d209df98aed70d591c5888fd2291"
     },
     {
       "id": "p007",
@@ -87,7 +97,7 @@
     "printed_last": 91,
     "legacy_end_exclusive": 91,
     "pdf_offset": 13,
-    "mapping_status": "unverified"
+    "mapping_status": "verified"
   },
   "provenance": {
     "baseline_path": "docs/migration/baseline.json",
@@ -115,8 +125,10 @@
     ]
   },
   "verification": {
-    "status": "unverified",
-    "record_ids": []
+    "status": "verified",
+    "record_ids": [
+      "article-C8-B547-化学_2-043-full"
+    ]
   },
   "publication": {
     "cids": [
