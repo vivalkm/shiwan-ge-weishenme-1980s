@@ -151,9 +151,12 @@ def project_registry(raw,verified,is_ancestor,block_ids):
             available=block_ids(aid)
             if 'safety' in note:
                 safety=note['safety']
-                shape(safety,'warning affectedBlocks')
+                shape(safety,'warning affectedBlocks',('indexAffectedBlocks',))
                 item.update(warning=text(safety['warning'],600),
                             affectedBlocks=validate_block_list(safety['affectedBlocks'],available))
+                if 'indexAffectedBlocks' in safety:
+                    require(type(safety['indexAffectedBlocks']) is bool,'Invalid context search setting')
+                    item['indexAffectedBlocks']=safety['indexAffectedBlocks']
             if 'protectedBlocks' in note:
                 item['protectedBlocks']=validate_block_list(note['protectedBlocks'],available)
             contextual[aid]=item

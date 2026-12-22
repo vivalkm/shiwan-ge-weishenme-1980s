@@ -340,8 +340,11 @@ def build(root,revision,output,shell=None,knowledge_pilot=False,modern_notes=Non
                 imgs.append({'src':f['asset_path'],'caption':f['caption'] or '', 'page':f['printed_page'] or p})
             if imgs:gallery[stem][str(n)]=imgs
             correction=context_notes.get(aid)
-            affected=set(correction.get('affectedBlocks',())) if correction else set()
-            protected=affected | set(correction.get('protectedBlocks',()) if correction else ())
+            protected=set()
+            if correction:
+                protected.update(correction.get('protectedBlocks',()))
+                if not correction.get('indexAffectedBlocks'):
+                    protected.update(correction.get('affectedBlocks',()))
             searchable=[b for b in blocks if b['id'] not in protected]
             focused=focused_fields(dict(canon,blocks=searchable),imgs)
             search_fields[aid]=focused
