@@ -4059,7 +4059,18 @@
           "sourceId": "物理_1:029",
           "historicalOrdinal": 30
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：出生时重要的是开始有效呼吸",
+        "text": "胎儿在子宫里通过胎盘交换氧和二氧化碳。出生后肺液逐渐清除，肺开始充气，并接过气体交换的任务。哭声常伴着最初的几次呼吸，但有的新生儿不哭也能正常呼吸。医护人员会看呼吸是否有效，同时评估心率和整体状态。",
+        "sources": [
+          {
+            "title": "美国心脏协会：新生儿出生时的评估与复苏指南",
+            "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:032",
@@ -4177,7 +4188,18 @@
           "sourceId": "动物_1:022",
           "historicalOrdinal": 22
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：呵欠可以提示困倦，和有没有上进心无关",
+        "text": "打呵欠是一个不由自主的动作，困倦和疲劳时较常见，但仅凭一个呵欠不能判断一个人是否睡够、身体是否虚弱，更不能判断他对学习和工作有多积极。持续出现异常多的呵欠，特别是同时有明显的白天嗜睡，需要考虑睡眠等方面的原因。",
+        "sources": [
+          {
+            "title": "美国国家医学图书馆 MedlinePlus：打呵欠过多",
+            "url": "https://medlineplus.gov/ency/article/003096.htm"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:033",
@@ -4287,7 +4309,31 @@
           "sourceId": "植物_1:002",
           "historicalOrdinal": 2
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：血红蛋白运氧，二氧化碳主要以另一种形式运走",
+        "text": "血红蛋白是红细胞里的蛋白质，其中的血红素能结合氧。在组织里放掉部分氧后，血的颜色变深。二氧化碳有一部分与血红蛋白结合，但大部分在红细胞的帮助下转成碳酸氢根，由血液运回肺。原文用血红素直接结合二氧化碳来解释暗红色，不符合这两种气体的运输方式。",
+        "sources": [
+          {
+            "title": "OpenStax《生物学》：血液中的氧和二氧化碳运输",
+            "url": "https://openstax.org/books/biology/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "燃料燃烧产生的一氧化碳无色、无味，可在室内积聚。",
+        "warning": "不要在室内用炭火盆或无排烟的燃烧器具取暖。怀疑一氧化碳中毒时应尽快离开现场，到室外求助。",
+        "blocks": [
+          "p008"
+        ],
+        "sources": [
+          {
+            "label": "美国疾控中心：一氧化碳中毒的预防",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "医学_1:134",
@@ -4471,7 +4517,18 @@
           "sourceId": "医学_2:051",
           "historicalOrdinal": 54
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：止血先靠血小板堵住破口，再由纤维蛋白加固",
+        "text": "血管受伤时，血小板可以黏附在暴露的损伤面上，受到激活后聚在一起形成初步的塞子，不需要先全部破裂。同时，凝血因子依次被激活，生成凝血酶，后者把可溶的纤维蛋白原变成纤维蛋白。纤维蛋白织成的网把初步的血小板塞固定下来。",
+        "sources": [
+          {
+            "title": "默沙东诊疗手册：止血机制概述",
+            "url": "https://www.merckmanuals.com/professional/hematology/hemostasis/overview-of-hemostasis"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:035",
@@ -4600,7 +4657,18 @@
           "sourceId": "化学_2:029",
           "historicalOrdinal": 29
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：父母血型通常只能推断子女的可能血型",
+        "text": "A、B、O 是同一个 ABO 基因的常见等位类型。A 型可为 AA 或 AO，B 型可为 BB 或 BO。父母如果恰好是 AO 和 BO，孩子才有可能分别得到两个 O 而呈 O 型。单知道父母是 A 型和 B 型，无法确定孩子是哪一型。血型还存在少见的变异，不能仅凭这张表判断亲缘关系。",
+        "sources": [
+          {
+            "title": "美国国家医学图书馆：ABO 血型系统",
+            "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580518/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:036",
@@ -4744,8 +4812,8 @@
         "text": "原书以 ABO 血型解释输血反应。现代临床还要考虑血液成分、RhD 血型和其他抗体，并按具体情况进行相容性评估。原书的「万能」是简化说法，不适用于所有情况。",
         "sources": [
           {
-            "label": "加拿大血液服务机构：输血前检查与相容性",
-            "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing"
+            "label": "澳大利亚红十字会 Lifeblood：血型与输血相容性",
+            "url": "https://www.lifeblood.com.au/patients-recipients/blood-plasma-platelets/blood-for-transfusion/matching-blood-groups"
           }
         ],
         "warning": "不要凭 ABO 血型或原书描述的简单化验判断能否输血；现代输血相容性必须由医院评估。",
@@ -4764,6 +4832,17 @@
           "p010",
           "p011"
         ]
+      },
+      "note": {
+        "title": "现代补注：血型不相容时，红细胞可能被破坏",
+        "text": "原文用 A 和 B 两组“冤家”比喻抗原与抗体。输错红细胞时，受血者的某些抗体会结合供者红细胞表面的抗原，引起凝集或使红细胞被破坏。输血浆时方向不同，要考虑供者血浆里的抗体是否会攻击受血者的红细胞。不能认为输入的抗体一经稀释就总是没有影响。",
+        "sources": [
+          {
+            "title": "澳大利亚红十字会 Lifeblood：血型与输血相容性",
+            "url": "https://www.lifeblood.com.au/patients-recipients/blood-plasma-platelets/blood-for-transfusion/matching-blood-groups"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -4838,7 +4917,22 @@
           "sourceId": "医学_2:042",
           "historicalOrdinal": 45
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：献血前要筛查，血浆水分与铁储备恢复速度不同",
+        "text": "符合条件者在正规机构献血通常是安全的，也可能暂时头晕或在针口附近出现瘀青。献全血会带走红细胞和其中的铁，体液恢复较快，铁储备可能恢复得更慢，特别是频繁献血的人。献血量、间隔和是否适合献血，以当地血液机构的筛查为准。原文的失血百分比不能用来判断意外出血是否安全。",
+        "sources": [
+          {
+            "title": "美国红十字会：献血与铁",
+            "url": "https://www.redcrossblood.org/donate-blood/blood-donation-process/before-during-after/iron-blood-donation.html"
+          },
+          {
+            "title": "美国红十字会：献血过程中与献血后的反应",
+            "url": "https://www.redcrossblood.org/donate-blood/blood-donation-process/before-during-after.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:038",
@@ -5005,7 +5099,18 @@
           "sourceId": "医学_2:032",
           "historicalOrdinal": 34
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：儿童的心脏每跳一次，泵出的血通常比成人少",
+        "text": "心脏一分钟泵出的血量，由每次泵出的量和每分钟跳几次共同决定。儿童的心脏较小，每跳一次泵出的血量通常较少，因此即使坐着不动，心率也往往比成年人快。心率还随年龄、发热、活动和情绪变化，不能用原书列举的单个数字给每个孩子划定正常值。",
+        "sources": [
+          {
+            "title": "克利夫兰医学中心：儿童心率与每搏输出量",
+            "url": "https://health.clevelandclinic.org/pushing-childs-heart-rate-high"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:040",
@@ -5088,7 +5193,22 @@
           "sourceId": "医学_2:042",
           "historicalOrdinal": 45
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：紧张会加快心跳，心悸也可能有别的原因",
+        "text": "紧张时，交感神经活动增强，副交感神经对心率的减慢作用也可能减弱。心率短时间升高是常见反应。心悸还可能与药物、发热或心律失常等有关，不能凭原书所列的一个心率上限判断安全。心悸伴随胸痛、明显呼吸困难或晕厥时，应立即求助急救。",
+        "sources": [
+          {
+            "title": "美国国家心肺血液研究所：心跳的调节",
+            "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+          },
+          {
+            "title": "梅奥诊所：心悸的症状与何时就医",
+            "url": "https://www.mayoclinic.org/diseases-conditions/heart-palpitations/symptoms-causes/syc-20373196"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "医学_1:041",
