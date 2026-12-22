@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,866 |
-| Searchable reader entries | 1,866 |
-| Figures in the reader | 2,952 |
+| Scan-verified original articles | 1,867 |
+| Searchable reader entries | 1,867 |
+| Figures in the reader | 2,953 |
 | Dated modern notes bound to verified originals | 236 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 61 |
+| Review-index entries without an available reader article | 60 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-52 legacy rows for review, not a count of missing independent originals.
+51 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-216 now have a verified full-text route, 8 have their independent originals
+217 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 52 are still open (32 editorial holds and 20 earlier-batch
+owner. The other 51 are still open (31 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,866 篇全文，无节选。以下是当前 52 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,867 篇全文，无节选。以下是当前 51 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不等同于 52 篇均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 32 条、早期批次例外 20 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不等同于 52 篇均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 31 条、早期批次例外 20 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
@@ -102,7 +102,7 @@ question for manual review rather than counting a partial fix as admission.
 - `055` 为什么有些植物有毒？
 - `060` 有些植物的乳汁是什么东西？
 
-### 植物下册（10）
+### 植物下册（9）
 
 - `051` 赤豆、绿豆生了虫怎么办？
 - `054` 为什么发霉或发芽的花生不宜吃？
@@ -113,7 +113,6 @@ question for manual review rather than counting a partial fix as admission.
 - `122` 为什么“隔夜愁”的番茄能变成“百日鲜”？
 - `124` 为什么青菜会得病毒病？
 - `128` 为什么能以菌治虫？
-- `133` 庄稼田里为什么要点“黑光灯”？
 
 ### 气象（2）
 
@@ -249,6 +248,8 @@ was displayed once before the historical advice, which is absent from search
 data.
 
 ## Scan follow-up checkpoint
+
+- [C8-B530](../ebook/review/batches/C8-B530.json) — 植物 II 133《庄稼田里为什么要点“黑光灯”？》对照 PDF 265–266（原书 250–251）核完四段，补回末句和一幅原图、去掉误挂上篇图；旧农药段加提示，关闭 F056。
 
 - [C8-B529](../ebook/review/batches/C8-B529.json) — 物理 I 050《杂技演员为什么能用头顶住从高处落下的坛子？》对照 PDF 99–100（原书85–86），核完六段，恢复两幅原图；随文说明勿模仿与平均力不是撞击安全判据，关闭 F073。
 

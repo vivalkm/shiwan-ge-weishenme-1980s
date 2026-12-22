@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B530-植物_2-133-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:133",
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "content_sha256": "f67e4134fe2e64e9ecd59494645564f2b94f34349253409508d7d0938883d068",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:28:11.633751Z",
+  "method": "直接逐段比对 PDF265–266（印250–251），回查 PDF267 下一篇。核对标题、四段、张根桥署名、原图、断页及篇界；无公式、表格、独立图注或原书注音。",
+  "pdf_pages": [
+    265,
+    266
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p001–p004",
+      "before": "两段合并；末句缺字；个别连词与标点讹脱",
+      "after": "恢复四段及末句「改进的地方」",
+      "why": "逐行对照印250–251。"
+    },
+    {
+      "target": "fig001",
+      "before": "上篇的天敌图误挂，原灯图裁切混入正文",
+      "after": "仅保留正文段间的一幅无图注黑光灯原图",
+      "why": "原图位于印251右上，和前一篇插图分开。"
+    },
+    {
+      "target": "article range",
+      "before": "印250–252",
+      "after": "印250–251",
+      "why": "印252开头已是《为什么种子、苗木要经过检疫才能用？》。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 265,
+      "view": "full_page",
+      "note": "印250：上文署名之后为本篇标题、第一段及第二段起。"
+    },
+    {
+      "pdf_page": 266,
+      "view": "full_page",
+      "note": "印251：第二段续、第三至第四段、张根桥署名。田间原图为灰度3× Rect(296,117,664,380)，SHA-256 4296b2ea2490db8c7c243ad5db1423030e676592ea5a13e849878cab22668440；无独立图注。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b530-plants-ii-133-title.png",
+      "sha256": "afc1d9737e3d416474ff27d5db4ece6c84feda0d7794a6ca7ab68c72f6b56e40",
+      "pdf_pages": [
+        265
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b530-plants-ii-133-byline.png",
+      "sha256": "c2eace6b33f278cbd1b9ab95676bbfdcaf756297f640d39891b1157db3835383",
+      "pdf_pages": [
+        266
+      ]
+    }
+  ]
+}

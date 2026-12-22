@@ -4,7 +4,7 @@
   "pdf_path": "《十万个为什么》植物_2.pdf",
   "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
   "pdf_page_count": 289,
-  "source_extent_sha256": "9b11734f2f973f0c436cb6a603ea457fa2f1c81feb570a81b74b295416a4bbe8",
+  "source_extent_sha256": "79b5f17dc2c1795dc66b211721b4a22ca454da92149bf503f60a334fc7887e47",
   "legacy_offset": 15,
   "offset_status": "sample_checked",
   "exceptions": [],
@@ -5909,12 +5909,14 @@
       "candidate_article_ids": [
         "植物_2:133"
       ],
-      "classification": "body_candidate",
+      "classification": "body",
       "inclusion": "included",
-      "inclusion_basis": "legacy_article_extent",
-      "observed_printed_page": null,
-      "mapping_status": "unverified",
-      "mapping_record_ids": [],
+      "inclusion_basis": "visual_mapping_observation",
+      "observed_printed_page": 251,
+      "mapping_status": "verified",
+      "mapping_record_ids": [
+        "mapping-C8-B530-植物_2-folio-266"
+      ],
       "transcription_status": "unreviewed"
     },
     {
@@ -5927,7 +5929,6 @@
       "embedded_text_characters": 0,
       "candidate_printed_page": 252,
       "candidate_article_ids": [
-        "植物_2:133",
         "植物_2:134"
       ],
       "classification": "body",
