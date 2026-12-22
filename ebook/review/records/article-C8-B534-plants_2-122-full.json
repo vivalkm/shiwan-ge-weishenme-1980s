@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:56:58.357575Z",
+  "id": "article-C8-B534-植物_2-122-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:122",
+  "content_sha256": "93b59c2f374e1880d2296906c3595b596aa0957635dab3e2af6999b8a2b2cef9",
+  "result": "verified",
+  "method": "直接逐段对照 PDF 241–243（原书226–228）；核对题头、金成忠署名、七段正文、数字、跨页篇界和段旁原图。无表格或原书注音。保留历史记述，现代提示另备。",
+  "pdf_pages": [
+    241,
+    242,
+    243
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003, p007",
+      "before": "两段合并，标点有讹",
+      "after": "还原印刷段界及原标点",
+      "why": "PDF 242 由成熟观察转入独立的气调原理段。"
+    },
+    {
+      "target": "p004–p006",
+      "before": "三处漏字",
+      "after": "按印刷补回三处「的」",
+      "why": "逐行比对 PDF 242–243；历史措辞和数字保持原样。"
+    },
+    {
+      "target": "fig001",
+      "before": "缺图",
+      "after": "恢复印 227 的整幅番茄和贮藏示意图及图中文字",
+      "why": "图在气调原理段右侧，置于该段后与历史应用之间。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 241,
+      "view": "full_page",
+      "note": "印226：上一篇署名之后是本篇两行题目，随后前两段及第三段开头。"
+    },
+    {
+      "pdf_page": 242,
+      "view": "full_page",
+      "note": "印227：第三段续、独立原理段、历史应用开头；段旁示意图灰度3×裁框(512,467,663,690)，SHA-256 00c380afa7c1183b5345c380cf45911c61ff8b5694e5b1d4d5f93f430b23e831。"
+    },
+    {
+      "pdf_page": 243,
+      "view": "full_page",
+      "note": "印228：跨页段收尾、旧工业应用段和末段，金成忠署名后另起「为什么种在阴暗处的菜叶子颜色会发白？」。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b534-plants-ii-122-title.png",
+      "sha256": "16ab41b080c4c8eeceb5060cbc3c9e30eaba6835245f5a776efa0284e0c533cf",
+      "pdf_pages": [
+        241
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b534-plants-ii-122-byline.png",
+      "sha256": "c1632f800b4e3db0f2c0b737acc13bdbe64622dad5018a54a8faba27c228a0d0",
+      "pdf_pages": [
+        243
+      ]
+    }
+  ]
+}

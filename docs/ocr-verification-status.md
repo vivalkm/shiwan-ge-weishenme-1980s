@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,870 |
-| Searchable reader entries | 1,870 |
-| Figures in the reader | 2,957 |
+| Scan-verified original articles | 1,871 |
+| Searchable reader entries | 1,871 |
+| Figures in the reader | 2,958 |
 | Dated modern notes bound to verified originals | 245 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 57 |
+| Review-index entries without an available reader article | 56 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-48 legacy rows for review, not a count of missing independent originals.
+47 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-220 now have a verified full-text route, 8 have their independent originals
+221 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 48 are still open (30 editorial holds and 18 earlier-batch
+owner. The other 47 are still open (29 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,870 篇全文，无节选。以下是当前 48 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,871 篇全文，无节选。以下是当前 47 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 30 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 29 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
@@ -100,7 +100,7 @@ question for manual review rather than counting a partial fix as admission.
 - `055` 为什么有些植物有毒？
 - `060` 有些植物的乳汁是什么东西？
 
-### 植物下册（9）
+### 植物下册（8）
 
 - `051` 赤豆、绿豆生了虫怎么办？
 - `054` 为什么发霉或发芽的花生不宜吃？
@@ -108,7 +108,6 @@ question for manual review rather than counting a partial fix as admission.
 - `060` 为什么蓖麻要分批收获？
 - `061` 为什么蓖麻籽不能吃？
 - `093` 枇杷、桃、杏的种仁为什么不宜生吃？
-- `122` 为什么“隔夜愁”的番茄能变成“百日鲜”？
 - `124` 为什么青菜会得病毒病？
 - `128` 为什么能以菌治虫？
 
@@ -247,6 +246,8 @@ was displayed once before the historical advice, which is absent from search
 data.
 
 ## Scan follow-up checkpoint
+
+- [C8-B534](../ebook/review/batches/C8-B534.json) — 植物 II 122《为什么“隔夜愁”的番茄能变成“百日鲜”？》，对照 PDF 241–243（原书 226–228）核对全文和原图；区分现代果实贮藏原理与旧工业处理，在原文相关位置加醒目安全提示，关闭 F051。
 
 - [C8-B532](../ebook/review/batches/C8-B532.json) — 物理下册 124《原子能可以控制吗？》对照 PDF 230–232（原书 216–218），核对全文及原图。核对五段、署名和反应堆原理图；公开版保留民用原理说明。
 
