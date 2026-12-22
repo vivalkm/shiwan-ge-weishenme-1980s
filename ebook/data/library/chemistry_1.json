@@ -11289,6 +11289,21 @@
           "p002",
           "p003"
         ]
+      },
+      "note": {
+        "title": "早期用黄铜和制出金属锌是两件事",
+        "text": "黄铜里有锌，但古人可以利用含锌矿物制得黄铜，并不一定先取得金属锌。考古研究在印度扎瓦尔和中国长江上中游等地都找到了早期炼锌的证据。《天工开物》是研究中国炼锌史的重要文献，欧洲专利则能说明当时的工业活动，仅凭这些记录不能确定欧洲工艺一定直接从中国传入。",
+        "sources": [
+          {
+            "title": "《Antiquity》：中国长江上中游的古代炼锌遗址",
+            "url": "https://www.cambridge.org/core/journals/antiquity/article/ancient-zinc-smelting-in-the-upper-and-middle-yangtze-river-region/C5960CB35D581CE96D074949B79145D3"
+          },
+          {
+            "title": "基尔大学：印度古代冶金与扎瓦尔炼锌",
+            "url": "https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/metallurg_heritage_india/metallurgical_heritage_india.html"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -11410,7 +11425,18 @@
           "sourceId": "植物_1:043",
           "historicalOrdinal": 43
         }
-      ]
+      ],
+      "note": {
+        "title": "锌作为牺牲阳极，先发生氧化",
+        "text": "与钢铁相连、有水或其他电解质时，锌可以先发生氧化，通过电路向钢提供电子，减慢钢铁自身的氧化。这叫牺牲阳极保护。铁在潮湿和氧气分布不均的环境也能腐蚀，铁里的杂质只是影响腐蚀的一种因素。锌耗尽后，保护作用就会减弱，所以工程上需要监测维护。",
+        "sources": [
+          {
+            "title": "OpenStax《化学》：腐蚀和牺牲阳极保护",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:077",
@@ -11502,7 +11528,22 @@
           "sourceId": "动物_1:039",
           "historicalOrdinal": 39
         }
-      ]
+      ],
+      "note": {
+        "title": "钨丝蒸发后落在较冷的玻璃上",
+        "text": "旧式白炽灯的钨丝长期在高温下工作，部分钨会离开灯丝，沉积在冷一些的灯泡内壁。灯丝失去材料后常会在局部变细，细处更容易成为过热并最终断裂的位置。这个过程只适用于有炽热灯丝的灯泡，LED 灯具没有相同的钨丝蒸发机制。",
+        "sources": [
+          {
+            "title": "史密森尼美国历史博物馆：白炽灯的灯丝和灯泡气体",
+            "url": "https://americanhistory.si.edu/lighting/webnotes/webnote7.htm"
+          },
+          {
+            "title": "美国能源部：白炽灯与 LED 替代品的比较",
+            "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/ssl/a-type_benchmark_11-08.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:078",
@@ -11676,7 +11717,18 @@
           "sourceId": "物理_1:062",
           "historicalOrdinal": 63
         }
-      ]
+      ],
+      "note": {
+        "title": "元素的地壳丰度和可开采储量不能互换",
+        "text": "地壳平均含量说的是许多岩石合起来平均含多少。要称为可开采储量，还要有足够集中的矿体，以及在当时经济和技术条件下能开采的证据。一个元素在地壳中不算罕见，也可能因为矿床分散、分离困难或加工集中而供应紧张。原书列的 53 种属于特定的工业分类。",
+        "sources": [
+          {
+            "title": "美国地质调查局：矿产资源评估和可开采储量",
+            "url": "https://www.usgs.gov/science/science-explorer/minerals/Assessments-of-Mineral-Resources"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:079",
@@ -12073,7 +12125,31 @@
           "sourceId": "动物_1:067",
           "historicalOrdinal": 68
         }
-      ]
+      ],
+      "note": {
+        "title": "钛在结构件、表面耐蚀和白色颜料中扮演的角色不同",
+        "text": "金属钛和钛合金的特点是强度相对重量较高，表面还容易形成一层薄氧化膜，因此用于部分航空结构和耐腐蚀设备。性能会随合金牌号、温度和介质而变。原文的钛白是二氧化钛颜料，属于钛的化合物，和金属钛的用途要分开看。",
+        "sources": [
+          {
+            "title": "英国皇家化学会：钛的物理性质、化合物和用途",
+            "url": "https://periodic-table.rsc.org/element/22/titanium.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "四氯化钛遇到空气中的水汽会释放腐蚀性烟雾，能损伤皮肤、眼睛与呼吸道。",
+        "warning": "不要把原书提到的工业化学品当作家用防霜剂或杀虫剂。",
+        "blocks": [
+          "p006"
+        ],
+        "sources": [
+          {
+            "label": "英国卫生安全局：四氯化钛的危害",
+            "url": "https://www.gov.uk/government/publications/titanium-tetrachloride-properties-and-incident-management/titanium-tetrachloride-general-information"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_1:083",
@@ -12341,7 +12417,22 @@
           "sourceId": "动物_1:022",
           "historicalOrdinal": 22
         }
-      ]
+      ],
+      "note": {
+        "title": "铝锅变黑不一定是表面镀上了铁",
+        "text": "沸水会改变铝表面氧化层及其含水成分，水质和铝合金内的微量元素也会影响表面颜色。煮沸实验中，不同水质下会出现颜色不同的表层，不能光凭灰黑色就断定它是从水中析出的金属铁。锅具是否适合继续使用，应看是否为食品接触用品、涂层是否受损并遵照使用说明。",
+        "sources": [
+          {
+            "title": "《日本轻金属学会志》：铝表面在沸水中的变色",
+            "url": "https://www.jstage.jst.go.jp/article/jilm1951/1953/8/1953_8_64/_article/-char/en"
+          },
+          {
+            "title": "加拿大卫生部：安全使用炊具",
+            "url": "https://www.canada.ca/en/health-canada/services/household-products/safe-use-cookware.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:085",
@@ -12426,7 +12517,18 @@
           "sourceId": "物理_2:008",
           "historicalOrdinal": 8
         }
-      ]
+      ],
+      "note": {
+        "title": "盐分可能使铝器表面出现点蚀",
+        "text": "盐中的氯离子可能在局部破坏铝表面的保护层，留下小蚀点。酸度、高温和接触时间也会影响铝向食物中迁移。对无涂层铝器，食品安全机构建议避免久放高盐或酸性食物。有覆层的铝锅和容器则要按标签使用，涂层受损时要留意厂商的更换说明。",
+        "sources": [
+          {
+            "title": "德国联邦风险评估研究所：铝制食品接触材料",
+            "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faqs-about-aluminium-in-food-and-products-intended-for-consumers/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:086",
@@ -12628,7 +12730,22 @@
           "sourceId": "气象_1:019",
           "historicalOrdinal": 19
         }
-      ]
+      ],
+      "note": {
+        "title": "温度低于临界值，并不会立刻得“锡疫”",
+        "text": "白锡在约 13°C 以下可以逐渐转变成灰锡。相变伴随体积膨胀，会使材料碎裂，但转变通常要先在少数位置开始，速度受温度、时间和合金成分影响。所谓“传染”，是灰锡晶体可能促进相邻的白锡开始转变。军服纽扣和南极探险油桶的故事不能只凭相变原理认定为史实。",
+        "sources": [
+          {
+            "title": "英国皇家化学会：锡的两种常见晶体形式",
+            "url": "https://periodic-table.rsc.org/element/50/tin"
+          },
+          {
+            "title": "马里兰大学材料可靠性研究中心：锡疫的起始与扩展",
+            "url": "https://calce.umd.edu/tin-pests"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_1:087",
