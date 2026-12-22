@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_2",
+  "pdf_sha256": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T01:27:10.563Z",
+  "id": "article-C8-B535-植物_2-051-full",
+  "kind": "article_transcription",
+  "article_id": "植物_2:051",
+  "content_sha256": "770789d23f995e6978a98fd0052aa0593edb225d2377f9590b3e5419aa45b5aa",
+  "result": "verified",
+  "method": "逐段对照原页 PDF 111–113（原书96–98），核对五段、篇界、署名、原图及正文数字。旧专业熏蒸仅点名、明确不能在普通库房和居民家中采用，未给施用技术或参数。无公式、表格或原书注音。",
+  "pdf_pages": [
+    111,
+    112,
+    113
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "author",
+      "before": "OCR 缺署名",
+      "after": "朱耀炳",
+      "why": "印98 可辨署名。"
+    },
+    {
+      "target": "p003",
+      "before": "豆内幼虫",
+      "after": "豆内的幼虫",
+      "why": "印97 逐行补一漏字。"
+    },
+    {
+      "target": "fig001",
+      "before": "篇末旧图归集",
+      "after": "正文首段位置恢复一幅无图注原图",
+      "why": "印96 题头之后，与正文第一段并排。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 111,
+      "view": "full_page",
+      "note": "印96：上篇署名后另起题头及第一段；题头之下原图灰度3×裁框(51,786,263,890)，SHA-256 80e95e1d58d88c157cc7d0f4e729d19feaf745254d05a99f015795cb5e0426ad。"
+    },
+    {
+      "pdf_page": 112,
+      "view": "full_page",
+      "note": "印97：第一段续、第二至第四段和末段开头；核对标点和正文数字。"
+    },
+    {
+      "pdf_page": 113,
+      "view": "full_page",
+      "note": "印98：末段收尾，朱耀炳署名；随后下一篇题头，不混入正文。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b535-plants-ii-051-title.png",
+      "sha256": "f52104f60d6e573fe82187092ab7e7e692ac8fdbdffa0b84130cc210c0c2e626",
+      "pdf_pages": [
+        111
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b535-plants-ii-051-byline.png",
+      "sha256": "7de93531d99e8326efd6ab4104b1c2dd661dfcecb6b5eaa69a3bfd559c8d7ae5",
+      "pdf_pages": [
+        113
+      ]
+    }
+  ]
+}
