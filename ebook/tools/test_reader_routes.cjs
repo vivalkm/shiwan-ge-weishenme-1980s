@@ -105,9 +105,20 @@ test('misaligned pinyin is hidden, while a missing inline anchor is rejected', a
 });
 
 test('the released JSON library loads every unique article and searchable field', async () => {
-  const {library}=await open(Object.fromEntries(
+  const data=Object.fromEntries(
     fs.readdirSync(path.join(__dirname,'../data/library')).map(name=>
-      [name,JSON.parse(fs.readFileSync(path.join(__dirname,'../data/library',name),'utf8'))])));
+      [name,JSON.parse(fs.readFileSync(path.join(__dirname,'../data/library',name),'utf8'))]));
+  for (const {articles} of Object.values(data)) {
+    for (const article of articles || []) {
+      const images = [...article.blocks.map(block => block.asset).filter(Boolean),
+        ...(article.figures || []).map(figure => figure.src)];
+      for (const image of images) {
+        assert.match(image, /^assets\/(?:[\w.-]+\/)*[\w.-]+$/, article.sourceId);
+        assert.ok(!image.split('/').includes('..') && fs.existsSync(path.join(__dirname, '..', image)), image);
+      }
+    }
+  }
+  const {library}=await open(data);
   const {rows,fields}=await library.search();
   assert.equal(library.volumes.length,14);
   assert.ok(rows.length>0);

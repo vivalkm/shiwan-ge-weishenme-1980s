@@ -31,12 +31,6 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function assetPath(path) {
-    var names = {'动物':'animals', '化学':'chemistry', '医学':'medicine', '地学':'earth-science',
-      '天文':'astronomy', '数学':'mathematics', '植物':'plants', '气象':'meteorology', '物理':'physics'};
-    return path.replace(/《十万个为什么》/g, 'swhy-').replace(/(动物|化学|医学|地学|天文|数学|植物|气象|物理)(?=_[12])/g,
-      function (name) { return names[name]; });
-  }
   function getVol(v) {
     if (volCache[v]) return Promise.resolve(volCache[v]);
     return library.volume(v).then(function (data) {
@@ -49,7 +43,7 @@
     var c = CAT[v], page = Number(p), offset = Number(c && c.offset);
     if (!archiveLinks || !c || typeof c.pdf !== 'string' || !c.pdf ||
         !Number.isSafeInteger(page) || page <= 0 || !Number.isSafeInteger(offset)) return null;
-    return '../' + encodeURIComponent(assetPath(c.pdf)) + '#page=' + (page + offset);
+    return '../' + encodeURIComponent(c.pdf) + '#page=' + (page + offset);
   }
   function openPdf(v, p) {
     var url = pdfUrl(v, p);
@@ -261,7 +255,7 @@
     var b = a.blocks && a.blocks[i], kind = b ? b.kind : 'paragraph';
     if (b && b.notice) {
       var warningPyOn = readerView && readerView.pronunciationOn;
-      var original = b.asset ? '<img src="' + esc(assetPath(b.asset)) + '" alt="' + esc(txt) + '">' :
+      var original = b.asset ? '<img src="' + esc(b.asset) + '" alt="' + esc(txt) + '">' :
         '<blockquote>' + rich(txt, py) + '</blockquote>';
       var contextual = a.verification && a.verification.status === 'verified' &&
         a.editorialModernNote && a.editorialModernNote.warning === b.notice;
@@ -278,7 +272,7 @@
         '</p></aside>' + original + '</div>';
     }
     if (b && b.asset) {
-      return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(assetPath(b.asset)) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
+      return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
     }
     if (kind === 'equation' || kind === 'table') {
       if (readerView && kind === 'table' && a.sourceId === '数学_1:060' && b.id === 'table-rabbit-months') {
@@ -310,7 +304,7 @@
       '<span>按印刷页归集</span></div><div class="illus-grid">' +
       list.map(function (x) {
         var cap = cleanCaption(x.caption);
-        return '<figure><img loading="lazy" src="' + esc(assetPath(x.src)) + '" alt="' + esc(cap || '插图') + '">' +
+        return '<figure><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(cap || '插图') + '">' +
           '<figcaption>' + (cap ? '图注（识别）：' + esc(cap) + '<br>' : '') +
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
@@ -596,7 +590,7 @@
     if (imgs.length) {
       html += '<h2>本篇插图</h2>' + imgs.map(function (x) {
         var cap = cleanCaption(x.caption);
-        return '<div class="pfig"><img src="' + esc(assetPath(x.src)) + '"><div>' +
+        return '<div class="pfig"><img src="' + esc(x.src) + '"><div>' +
           (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
@@ -726,9 +720,9 @@
     if (list.firstChild) return;
     $('shelf-count').textContent = M.builtIds.length + ' 册';
     list.innerHTML = M.builtIds.map(function (v) {
-      var slug = assetPath(v.replace('《十万个为什么》', ''));
+      var cover = CAT[v].file.replace(/\.json$/, '.jpg');
       return '<li><a class="shelf-book" href="' + esc(articleHref(v)) + '">' +
-        '<span class="shelf-book-cover"><img src="assets/covers/' + esc(slug) + '.jpg" alt="" loading="lazy"></span>' +
+        '<span class="shelf-book-cover"><img src="assets/covers/' + esc(cover) + '" alt="" loading="lazy"></span>' +
         '<span class="shelf-book-name">' + esc(volName(v)) + '</span></a></li>';
     }).join('');
   }
