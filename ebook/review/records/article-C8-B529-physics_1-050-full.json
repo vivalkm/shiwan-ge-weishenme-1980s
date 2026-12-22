@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "article-C8-B529-物理_1-050-full",
+  "kind": "article_transcription",
+  "article_id": "物理_1:050",
+  "volume_id": "物理_1",
+  "pdf_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "content_sha256": "8f7b8d6a692286c8afabf0fb7b26520d585b607294beceb1f1240b0aac175dfc",
+  "result": "verified",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T00:10:46.565089Z",
+  "method": "逐段对照 PDF99–100（印85–86）；核对六段、费冰如署名、两幅无独立图注的原图及真实篇界。无公式表格或原书注音。原书表演描述只作历史科普阅读，保留不要尝试的原文，另加现代安全提示与平均力说明。",
+  "pdf_pages": [
+    99,
+    100
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p006",
+      "before": "马档与个别虚词漏字",
+      "after": "复原原印用字及虚词",
+      "why": "按原印书页。"
+    },
+    {
+      "target": "fig001,fig002",
+      "before": "缺图",
+      "after": "恢复两幅原书图",
+      "why": "两页各一幅，均无独立图注。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 99,
+      "view": "full_page",
+      "note": "印85：题头、p001、p002 与 p003起；原图 SHA-256 cf77f8cfbba64ba6259355d63f1fcc3ee8a500a628c16dfdaf59bcc266582d06。"
+    },
+    {
+      "pdf_page": 100,
+      "view": "full_page",
+      "note": "印86：p003续、p004–p006、费冰如署名与篇尾；原图 SHA-256 2784128df5c83744a4f9b517f2502be09a2c25a99b5efed2c48d99f379230999。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b529-physics-1-050-title.png",
+      "sha256": "32a23520ae8d94b4e4cc9b76e6e245116ff441fe8650969585c17e9bacca1517",
+      "pdf_pages": [
+        99
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b529-physics-1-050-author.png",
+      "sha256": "bf81a4cde20ad28cac0f8e6984aadd5767f4de225abfd3ef9a1578c9d3e4ef61",
+      "pdf_pages": [
+        100
+      ]
+    }
+  ]
+}

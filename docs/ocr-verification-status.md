@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,865 |
-| Searchable reader entries | 1,865 |
-| Figures in the reader | 2,950 |
+| Scan-verified original articles | 1,866 |
+| Searchable reader entries | 1,866 |
+| Figures in the reader | 2,952 |
 | Dated modern notes bound to verified originals | 236 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 62 |
+| Review-index entries without an available reader article | 61 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-53 legacy rows for review, not a count of missing independent originals.
+52 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-215 now have a verified full-text route, 8 have their independent originals
+216 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 53 are still open (33 editorial holds and 20 earlier-batch
+owner. The other 52 are still open (32 editorial holds and 20 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -85,7 +85,7 @@ transcription for this pass and leave scan review to the separate OCR workstream
 **Parallel modern-context review (MN-P02, 2026-12-21):** added dated notes for 天文 I 008 (circumpolar stars) and 气象 I 001 (the age of Earth and the rise of atmospheric oxygen). No original text or admission status changed.
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,865 articles and 245 dated notes. The first fourteen
+The reader now has 1,866 articles and 245 dated notes. The first fourteen
 batches have 68 retained additions after the re-review, with eleven further
 articles reviewed with no note needed. The parallel reviews added eight notes
 outside Animals I. Four of the 169 earlier notes have been reviewed in the
@@ -158,6 +158,8 @@ was displayed once before the historical advice, which is absent from search
 data.
 
 ## Scan follow-up checkpoint
+
+- [C8-B529](../ebook/review/batches/C8-B529.json) — 物理 I 050《杂技演员为什么能用头顶住从高处落下的坛子？》对照 PDF 99–100（原书85–86），核完六段，恢复两幅原图；随文说明勿模仿与平均力不是撞击安全判据，关闭 F073。
 
 - [C8-B528](../ebook/review/batches/C8-B528.json) — 植物 I 099《洋金花为什么能麻醉？》对照 PDF 241–243（原书226–228），恢复独立原文六段、朱承伟署名、原书图及莨菪注音；另加曼陀罗中毒与现代用药补注，关闭 F024。
 
