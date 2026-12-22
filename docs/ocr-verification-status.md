@@ -168,7 +168,8 @@ transcription for this pass and leave scan review to the separate OCR workstream
 | MN-015 | `动物_1:099`–`动物_1:106` | Six dated notes. Retained the note in 104 after checking the coelacanth and pike studies. Reviewed 100 without adding a note: the account presents the use of ants and the measured effect as a historical field report. Edge verified all eight routes at desktop and mobile widths, including the retained card at 104 and the route without a note at 100. |
 | MN-016 | `动物_1:107`–`动物_1:114` | Five new notes. Retained 108 after checking the evidence for chemical light production and luminous symbionts. Reviewed 107 and 113 without a new note: the original gives plausible fish entry routes and distinguishes different responses to lights. Edge verified all eight routes at desktop and mobile widths, including the retained card at 108 and the two routes without notes. |
 | MN-017 | `动物_1:115`–`动物_1:122` | Eight dated notes on cave habitats, buoyancy, migration, fish passage, spawning, shark reproduction, stingray injuries, and electric organs. Added adjacent safety context in 121 `p001` and 122 `p006` and excluded those passages from search previews. Edge verified all eight reader routes at desktop and mobile widths, including warning placement, and checked that the protected passages are absent from search previews. |
-| MN-018 | Starts at `动物_1:123` | Read the verified article 《鲥鱼以体肥肉美著称，为什么有时却体瘦如鲞？》 and check its seasonal explanation and historical fishery context. |
+| MN-018 | `动物_1:123`–`动物_1:130` | Five dated notes. Reviewed 124 (historical gear selection), 125 (several plausible reasons for jumping), and 128 (pond polyculture and stocking constraints) without adding notes. Added adjacent safety context to 129 `p004` and protected the historical chemical advice in search previews. Reader verification pending. |
+| MN-019 | Starts at `动物_1:131` | Review sex change in the verified text of 《为什么雌黄鳝会变成雄黄鳝？》. |
 
 **Parallel modern-context review (MN-P01, 2026-12-21):** added six dated notes for 天文 I 003/007, 地学 I 002/008, and 气象 I 005/010. Rechecked the existing 地学 I 006 note against IERS and its cited paper; retained it without adding a duplicate. No original text or admission status changed.
 
@@ -187,8 +188,8 @@ paragraphs when useful. Remove notes that repeat an adequate explanation.
 | MN-R02 | Animals I 059–098 | Rechecked 28 dated notes. Revised 085 (carriage versus infection), 093 (how the dance encodes location), 094 (queen longevity and worker reproduction), and 095 (self-pollination, fruit set, and the field comparison). Removed 075 because the original already describes local nerve function and identifies the long survival time as a single observation. Retained the other 23 and the contextual safety rows. Resume MN-015 at 099. Edge verified the four revised cards and the cleared 075 route at desktop and mobile widths. |
 
 The dated registry started this pass with 169 of 1,862 reader articles covered.
-The reader now has 1,884 articles and 271 dated notes. The first seventeen
-batches have 84 retained additions after the re-review, with fourteen further
+The reader now has 1,884 articles and 276 dated notes. The first eighteen
+batches have 89 retained additions after the re-review, with seventeen further
 articles reviewed with no note needed. The parallel reviews added eight notes
 outside Animals I. Six of the 169 earlier notes have been reviewed in the
 Animals I pass, leaving 163 on that checklist.
