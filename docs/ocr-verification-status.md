@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,876 |
-| Searchable reader entries | 1,876 |
-| Figures in the reader | 2,961 |
-| Dated modern notes bound to verified originals | 247 |
+| Scan-verified original articles | 1,878 |
+| Searchable reader entries | 1,878 |
+| Figures in the reader | 2,966 |
+| Dated modern notes bound to verified originals | 249 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 51 |
+| Review-index entries without an available reader article | 49 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-42 legacy rows for review, not a count of missing independent originals.
+40 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-226 now have a verified full-text route, 8 have their independent originals
+228 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 42 are still open (24 editorial holds and 18 earlier-batch
+owner. The other 40 are still open (22 editorial holds and 18 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,876 篇全文，无节选。以下是当前 42 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,878 篇全文，无节选。以下是当前 40 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 24 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 22 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。灰指甲篇（医学下册 057）和金属与酸篇（化学上册 041）仍未收录，本轮未改原档。
 
 ### 动物上册（1）
 
@@ -89,10 +89,6 @@ question for manual review rather than counting a partial fix as admission.
 
 - `118` 为什么地球资源卫星能侦察地球资源？
 
-### 植物上册（1）
-
-- `055` 为什么有些植物有毒？
-
 ### 植物下册（7）
 
 - `054` 为什么发霉或发芽的花生不宜吃？
@@ -108,13 +104,12 @@ question for manual review rather than counting a partial fix as admission.
 - `132` 气象与战争有什么关系？
 - `137` 大气中蕴藏的巨大能量能利用吗？
 
-### 物理上册（5）
+### 物理上册（4）
 
 - `045` 为什么枪筒、炮简里有一圈圈的螺旋线？
 - `059` 为什么薄壳型屋顶特别坚牢？
 - `083` 火箭和导弹是一回事吗？
 - `086` 为什么一般飞机希望飞得高，有的飞机却要飞得低？
-- `103` 为什么超声波能清洗精密零件？
 
 ### 物理下册（2）
 
@@ -130,6 +125,8 @@ question for manual review rather than counting a partial fix as admission.
 **C8-B537：植物上册 060 全文收录。** PDF 142–144（原书127–129）独立恢复褚瑞芝的八段原文，补两处漏字。两篇已上线的相邻夜花文章不改，不把它们的插图错挂到本篇。
 
 **C8-B538–539：植物上册 007、医学上册 117 全文收录。** 各保留一幅原图；原书「莽」的注音按拼音开关呈现。两篇的现代提醒均放在文末，不改原文。
+
+**C8-B540–541：植物上册 055、物理上册 103 全文收录。** 复原五组原图和印刷篇界，现代提醒均放在文末。
 
 ## Work queue
 
