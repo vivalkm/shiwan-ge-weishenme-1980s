@@ -9,23 +9,23 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
-| Scan-verified original articles | 1,883 |
-| Searchable reader entries | 1,883 |
-| Figures in the reader | 2,973 |
-| Dated modern notes bound to verified originals | 254 |
+| Scan-verified original articles | 1,884 |
+| Searchable reader entries | 1,884 |
+| Figures in the reader | 2,974 |
+| Dated modern notes bound to verified originals | 253 |
 | Original errata shown alongside the text | 7 |
 | Curated related-reading links | 46 |
-| Review-index entries without an available reader article | 44 |
+| Review-index entries without an available reader article | 43 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-35 legacy rows for review, not a count of missing independent originals.
+34 legacy rows for review, not a count of missing independent originals.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-233 now have a verified full-text route, 8 have their independent originals
+234 now have a verified full-text route, 8 have their independent originals
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 35 are still open (17 editorial holds and 18 earlier-batch
+owner. The other 34 are still open (17 editorial holds and 17 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,9 +45,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,883 篇全文，无节选。以下是当前 35 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+截至 2026-12-21（太平洋时间），阅读器已收录 1,884 篇全文，无节选。以下是当前 34 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 17 条、早期批次例外 18 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
+清单按当前阅读器索引核对，只列篇目和现状。不表示所列篇目均已逐字核完，也不表示它们因同一种原因未收录。编辑保留 17 条、早期批次例外 17 条；这两类是旧记录的归类，不是对原文的重新判定。金属与酸篇（化学上册 041）仍未收录。
 
 ### 动物上册（1）
 
@@ -68,10 +68,9 @@ question for manual review rather than counting a partial fix as admission.
 - `128` 鞭炮点燃后，为什么就噼噼啪啪地响？
 - `129` 为什么焰火有各种各样的颜色？
 
-### 化学下册（5）
+### 化学下册（4）
 
 - `036` 棉花为什么能制炸药？
-- `043` 为什么电石气有臭味？
 - `048` 防霉剂为什么能防霉？
 - `061` 汽油、酒精能结冻吗？
 - `073` 甘油为什么能润肤？
@@ -128,6 +127,8 @@ question for manual review rather than counting a partial fix as admission.
 **C8-B544–545：医学下册 057、098 全文收录。** 恢复皮试篇两幅原图，并在两篇文末分别补充现代诊疗及急救提示。
 
 **C8-B546：植物下册 059 全文收录。** 照原页保留五段及两幅原图，署名由误串的前篇作者改回陆时万；文末说明蓖麻籽不可食用。
+
+**C8-B547：化学下册 043 全文收录。** 对照印刷第 90–91 页核实九段及原图，补两处漏字，篇末另附现代安全说明。另核对化学上册 007 和物理上册 059 原页，仍保留在待审清单，未改正文及原档。
 
 ## Work queue
 
