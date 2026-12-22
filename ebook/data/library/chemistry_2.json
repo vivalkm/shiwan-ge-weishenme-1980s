@@ -3220,6 +3220,17 @@
         "excludeFromSearch": [
           "p004"
         ]
+      },
+      "note": {
+        "title": "镀好后的金属表层，与塑料内部是两种材料",
+        "text": "电镀时，表面需要导电。塑料制品本身通常不导电，工业上会先形成可以导电、又能附着于塑料的表层，再在其上形成金属镀层。ABS 是常见基材，但并非唯一；也有适合金属化处理的其他塑料。制品闪亮的表面可能来自一层很薄的金属，主体仍是塑料。",
+        "sources": [
+          {
+            "title": "德国塑料电镀行业协会：塑料金属镀层及基材",
+            "url": "https://fgk.zvo.org/en/plastic-electroplating"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -3410,6 +3421,17 @@
         "excludeFromSearch": [
           "p008"
         ]
+      },
+      "note": {
+        "title": "合成橡胶有多种，性能随应用而变",
+        "text": "石油加工可提供制造某些合成橡胶所需的原料。聚丁二烯、丁苯橡胶和丁腈橡胶是不同的材料，有的适合要求耐磨的制品，有的更适合接触油类。实际制品往往还会混合不同橡胶和其他成分。合成品和天然胶各有用途，不能笼统地说一种可以代替另一种。",
+        "sources": [
+          {
+            "title": "美国化学会：合成橡胶的工业史和不同应用",
+            "url": "https://www.acs.org/education/whatischemistry/landmarks/syntheticrubber.html"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -3565,6 +3587,17 @@
           "p002",
           "p004"
         ]
+      },
+      "note": {
+        "title": "橡胶为什么能拉回去，却不会像一团线一样散开？",
+        "text": "拉伸时，原先蜷曲的分子链被拉得更直，能采取的形状变少。松手后，热运动使链更常回到可以自由蜷曲的状态。链与链之间少量的交联像固定点，能防止整条链相互滑脱。原书的绒线团比喻解释了伸长，交联则帮助理解为什么松手后制品还能恢复形状。",
+        "sources": [
+          {
+            "title": "OpenStax《有机化学》：弹性高分子与交联",
+            "url": "https://openstax.org/books/organic-chemistry/pages/31-7-polymer-structure-and-physical-properties"
+          }
+        ],
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -3648,7 +3681,31 @@
           "sourceId": "物理_2:080",
           "historicalOrdinal": 84
         }
-      ]
+      ],
+      "note": {
+        "title": "掺入导电颗粒以后，橡胶里可能形成导电通路",
+        "text": "多数普通橡胶导电性很低。碳或金属颗粒在材料里形成连通路径后，电荷就比较容易通过。有些材料受压时颗粒之间的接触改变，电阻也会变。这解释了为什么有的橡胶用于传感器或导走静电，另一些则专门做电气绝缘。",
+        "sources": [
+          {
+            "title": "Cabot 材料技术资料：橡胶制品的导电性",
+            "url": "https://www.cabotcorp.com/solutions/applications/industrial-rubber-products/electrical-conductivity"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "普通橡胶手套、鞋底的绝缘性能没有按电气防护要求验证。",
+        "warning": "不要把家用橡胶手套或胶鞋当成电工防护用品来接触带电设备。",
+        "blocks": [
+          "p001"
+        ],
+        "sources": [
+          {
+            "label": "美国职业安全与健康管理局：电气防护用品要求",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.137"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_2:024",
@@ -3845,7 +3902,22 @@
           "sourceId": "植物_1:036",
           "historicalOrdinal": 36
         }
-      ]
+      ],
+      "note": {
+        "title": "日晒会加快一些橡胶的老化，变化不只有断链",
+        "text": "紫外线和热可以加快橡胶表面氧化，空气中的臭氧也可能让某些受拉的橡胶从表面开裂。老化时，分子链既可能断裂，也可能增加交联，成品可能变硬、变脆或变软，取决于配方和环境。原书把这归为阳光把硫分开，不能涵盖这些不同变化。",
+        "sources": [
+          {
+            "title": "聚合物氧化老化机制研究综述",
+            "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2021.797335/full"
+          },
+          {
+            "title": "轮胎橡胶老化研究综述",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2215098625001569"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "化学_2:026",
@@ -4125,7 +4197,35 @@
           "sourceId": "地学_1:059",
           "historicalOrdinal": 65
         }
-      ]
+      ],
+      "note": {
+        "title": "去掉离子与生产饮用水，是两项不同的任务",
+        "text": "树脂上的带电位点能交换水中的离子，但交换位点有限，遇到高含盐量的进水会更快耗尽。大规模海水淡化通常采用反渗透等方法，离子交换更常用于软化水或进一步去除指定离子。去离子不能保证去除病原体或不带电的污染物。",
+        "sources": [
+          {
+            "title": "美国地质调查局：海水淡化",
+            "url": "https://www.usgs.gov/water-science-school/science/desalination"
+          },
+          {
+            "title": "美国环境保护署：饮用水处理技术",
+            "url": "https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies"
+          }
+        ],
+        "asOf": "2026-12-22"
+      },
+      "context": {
+        "text": "味道变淡不能证明水达到饮用标准。",
+        "warning": "不要通过品尝来判断试验处理后的海水或盐水是否可以饮用。",
+        "blocks": [
+          "p001"
+        ],
+        "sources": [
+          {
+            "label": "美国疾控中心：家庭水处理系统能够去除什么",
+            "url": "https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html"
+          }
+        ]
+      }
     },
     {
       "sourceId": "化学_2:028",
