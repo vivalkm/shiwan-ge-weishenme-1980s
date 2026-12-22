@@ -9,23 +9,26 @@ reader. OCR verification, modern context, and publication are separate decisions
 
 | Measure | Current |
 | --- | ---: |
+| Articles in the reader | 1,891 |
 | Scan-verified original articles | 1,889 |
-| Searchable reader entries | 1,889 |
-| Figures in the reader | 2,982 |
+| Articles added by the maintainer, independent scan review pending | 2 |
+| Searchable reader entries | 1,891 |
+| Figures in the reader | 2,983 |
 | Dated modern notes | 291 |
 | Original errata shown alongside the text | 0 |
 | Curated related-reading links | 46 |
-| Historical entries without an available reader article | 38 |
+| Historical entries without an available reader article | 36 |
 
 Eight of these old IDs are complete splits whose originals are already readable.
 One more, Medicine II 070, is intentionally archived by the owner’s decision;
 the standard reader retains the verified Medicine I 105 version. This leaves
-29 legacy rows for review, not a count of missing independent originals.
+27 legacy rows remain outside the reader.
 
 Progress against the original 277 unresolved records (checkpoint `8ede4e0b`):
-239 now have a verified full-text route, 8 have their independent originals
+241 now have a full-text route, including 2 added by the maintainer. For 8 more,
+the independent originals are
 available through verified splits, and 1 was intentionally archived by the
-owner. The other 29 are still open (15 editorial holds and 14 earlier-batch
+owner. The other 27 are still open (13 editorial holds and 14 earlier-batch
 exceptions). These totals were reconciled by stable ID using the frozen
 checkpoint and current review index; no later entries were added to the 277.
 The review-index count tracks old IDs without a public route, not missing
@@ -45,13 +48,9 @@ question for manual review rather than counting a partial fix as admission.
 
 ## 人工接手清单
 
-截至 2026-12-21（太平洋时间），阅读器已收录 1,889 篇全文，无节选。以下是当前 29 条仍无独立阅读页的旧记录，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
+当前阅读器已收录 1,891 篇。以下 27 条仍无独立阅读页，按册和稳定编号列出。已拆分并全部收录的 8 条旧记录，以及按决定仅存档的医学下册 070，不在此清单。
 
-清单按当前阅读器核对。编辑保留 15 条、早期批次例外 14 条，为旧记录的归类。涉及正文的人工复核位置见下表。
-
-### 动物上册（1）
-
-- `049` 为什么蟑螂爬过的食物上，有股难闻的气味？
+清单按当前阅读器核对。编辑保留 13 条、早期批次例外 14 条，为旧记录的归类。涉及正文的人工复核位置见下表。
 
 ### 化学上册（11）
 
@@ -87,10 +86,6 @@ question for manual review rather than counting a partial fix as admission.
 - `093` 枇杷、桃、杏的种仁为什么不宜生吃？
 - `128` 为什么能以菌治虫？
 
-### 气象（1）
-
-- `132` 气象与战争有什么关系？
-
 ### 物理上册（3）
 
 - `059` 为什么薄壳型屋顶特别坚牢？
@@ -104,6 +99,8 @@ question for manual review rather than counting a partial fix as admission.
 
 本轮用原 PDF 逐篇重核正文与图文，并在篇目实际进入阅读器后更新清单。旧审校结论不作为采信依据。化学上册 108 已独立查看 PDF 229–231，按读者指示跳过，仍留在清单。
 
+**维护者手动收录。** 动物上册 049《为什么蟑螂爬过的食物上，有股难闻的气味？》和气象 132《气象与战争有什么关系？》已随 `f830b6c0` 进入书架。两篇计入收录总数，独立 PDF 复核状态保留。
+
 **物理上册 045 已收录。** 对照 PDF 91–93（原书 77–79）核实七段正文与两端篇界，改正标题中的「炮简」，把误挂的上篇署名换回王燮山，并恢复 PDF 92 的原图。桌面和手机均验证了旧页码入口、作者检索、原图、原有拼音和篇末补注。
 
 ### 剩余篇目复核位置
@@ -112,7 +109,6 @@ question for manual review rather than counting a partial fix as admission.
 
 | 册与篇号 | PDF 页 | 复核点 |
 | --- | --- | --- |
-| 动物上册 049 | 103 | 旧式含毒诱饵配制 |
 | 化学上册 007、033、041、127 | 32–34、91、105–106、266–268 | 有害或可燃气体的产生、旧实验或处理做法 |
 | 化学上册 061、069、108 | 138–139、155、231 | 爆炸实验、早期闪光配料或工业爆炸做法 |
 | 化学上册 081 | 176–178 | 武器技术段 |
@@ -123,7 +119,6 @@ question for manual review rather than counting a partial fix as admission.
 | 医学下册 099、101 | 174、177 | 历史病原体实验和接种细节 |
 | 植物下册 054、128 | 118、256 | 产毒霉菌生长条件或微生物传播做法 |
 | 植物下册 060、061、093 | 131–132、132–135、192–193 | 含毒材料的采收、处理或定量毒理内容。060 的作物正文止于 PDF 132 页上方，下面是独立的 061 |
-| 气象 132 | 270 | 定量射击影响和战时武器应用 |
 | 物理上册 059、083、086 | 115–116、173、181 | 活体负重演示、历史武器构造或军事规避细节 |
 | 物理下册 126、127 | 235、236 | 核武器内部结构与配图 |
 
