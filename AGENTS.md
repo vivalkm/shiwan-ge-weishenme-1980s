@@ -18,8 +18,7 @@ Preserve stable article and block IDs. Keep existing pinyin in the corresponding
 block, and revise it if the reading changes. The browser reads the JSON directly
 over HTTP and derives the table of contents and search data in memory.
 Use the actual English asset path in each image reference. Check the live JSON
-references before moving or removing files under `ebook/assets/illus/` or
-`ebook/assets/restored/`.
+references before moving or removing files under `ebook/assets/restored/`.
 
 Start `python -m http.server 8000 --bind 127.0.0.1` from the repository root
 and refresh `/ebook/` to verify edits. Keep one editable record per article.
