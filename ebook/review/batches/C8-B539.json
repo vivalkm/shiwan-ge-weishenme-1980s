@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "C8-B539",
+  "status": "complete",
+  "volume_id": "医学_1",
+  "article_ids": [
+    "医学_1:117"
+  ],
+  "pdf_pages": [
+    202,
+    203
+  ],
+  "input_pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "input_article_sha256": {
+    "医学_1:117": "bd5dde33b3f01a5e55e5a1c5683a3911e30c6639a2f2a9d82162caf7b787a02e"
+  },
+  "created_at": "2026-12-22T02:14:26.144743+00:00",
+  "completed": [
+    "医学_1:117"
+  ],
+  "sealed_articles": {
+    "医学_1:117": "article-C8-B539-医学_1-117-full"
+  },
+  "remaining": [],
+  "findings": [
+    "F119"
+  ],
+  "unresolved": [],
+  "changed_files": [
+    "source/articles/medicine_1/117.json",
+    "review/batches/C8-B539.json",
+    "review/findings/F119.json",
+    "knowledge/modern-notes.json",
+    "assets/restored/medicine_1/117-scallion-and-garlic.png",
+    "review/evidence/pilot/c8-b539-medicine-i-117-figure.png",
+    "review/records/article-C8-B539-medicine_1-117-full.json",
+    "review/evidence/pilot/c8-b539-medicine-i-117-title.png",
+    "review/evidence/pilot/c8-b539-medicine-i-117-byline.png"
+  ],
+  "reviewed_pdf_pages": [
+    202,
+    203
+  ],
+  "record_ids": [
+    "article-C8-B539-医学_1-117-full"
+  ],
+  "observations": [
+    "七段正文、一幅无原图注的葱蒜图和叶永烈署名；后一篇另起题头。"
+  ],
+  "next_action": "构建并验证全文、原图、文末补注及索引。"
+}

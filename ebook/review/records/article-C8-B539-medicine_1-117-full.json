@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "volume_id": "医学_1",
+  "pdf_sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:14:26.144743+00:00",
+  "id": "article-C8-B539-医学_1-117-full",
+  "kind": "article_transcription",
+  "article_id": "医学_1:117",
+  "content_sha256": "44a88b2e191da108b419ffccaaae9c75687ca4d1266ed521a196558e3325bca4",
+  "result": "verified",
+  "method": "逐页对照 PDF 202–203（原书188–189）。七段正文、一幅无原图注的葱蒜图和叶永烈署名；后一篇另起题头。",
+  "pdf_pages": [
+    202,
+    203
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "p003",
+      "before": "在显微镜下可以看见",
+      "after": "在显微镜下，可以看见",
+      "why": "据原扫描页恢复。"
+    },
+    {
+      "target": "p007",
+      "before": "脓疱、疮时",
+      "after": "脓疱、疮疖时",
+      "why": "据原扫描页恢复。"
+    },
+    {
+      "target": "fig001",
+      "before": "原图未入正文",
+      "after": "恢复原书189页右上葱蒜图",
+      "why": "原图与本篇前半段并排；不属于后面的豆腐菠菜篇。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 202,
+      "view": "full_page",
+      "note": "确认题头、篇首及初段。"
+    },
+    {
+      "pdf_page": 203,
+      "view": "full_page",
+      "note": "确认续文、末段、署名与下篇边界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b539-medicine-i-117-title.png",
+      "sha256": "7f98e4e9bbc56fe87c9cf2c892c4cac037818649878bd4894691660c73b49ae4",
+      "pdf_pages": [
+        202
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b539-medicine-i-117-byline.png",
+      "sha256": "ae0fbdaf69b95abe2e778e57dc051885b8765f8cc5ef228d92aa9b5424908103",
+      "pdf_pages": [
+        203
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b539-medicine-i-117-figure.png",
+      "sha256": "392a50a5b9ccd950807e67c25143e4e5f72a68989013c7ba493fda79c777e066",
+      "pdf_pages": [
+        203
+      ]
+    }
+  ]
+}

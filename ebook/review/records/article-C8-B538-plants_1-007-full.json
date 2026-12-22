@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "volume_id": "植物_1",
+  "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-22T02:14:26.144743+00:00",
+  "id": "article-C8-B538-植物_1-007-full",
+  "kind": "article_transcription",
+  "article_id": "植物_1:007",
+  "content_sha256": "101a423b7a78505b20a707d61b5d911099d823a2cfbd3fb82e2a85e49bdf08bd",
+  "result": "verified",
+  "method": "逐页对照 PDF 29–30（原书14–15）。两段正文与现有源文相符；一幅同篇原图，图注萝芙木；原书在莽草的莽字后印有 mǎng，保存在原页证据，由阅读器拼音开关呈现。",
+  "pdf_pages": [
+    29,
+    30
+  ],
+  "checks": {
+    "title_author": true,
+    "body": true,
+    "formulas_tables": true,
+    "figures_captions": true,
+    "omissions_duplicates": true,
+    "article_boundaries": true
+  },
+  "changes": [
+    {
+      "target": "fig001",
+      "before": "原图在旧篇末图集中",
+      "after": "同一幅萝芙木原图随正文开头显示一次",
+      "why": "PDF29 图与本篇首段并排；标注“萝芙木”。"
+    }
+  ],
+  "unresolved": [],
+  "evidence": [
+    {
+      "pdf_page": 29,
+      "view": "full_page",
+      "note": "确认题头、篇首及初段。"
+    },
+    {
+      "pdf_page": 30,
+      "view": "full_page",
+      "note": "确认续文、末段、署名与下篇边界。"
+    }
+  ],
+  "images": [
+    {
+      "path": "review/evidence/pilot/c8-b538-plants-i-007-title.png",
+      "sha256": "e6c20c143d13b82d89fb57de2f23e1dbcc7860eb4d636c0d78acc0acf78af82f",
+      "pdf_pages": [
+        29
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b538-plants-i-007-byline.png",
+      "sha256": "e3dabef8e1a07ed935f46ba1bd12f29f4711112b7a870e1eadf5c535404d1479",
+      "pdf_pages": [
+        30
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b003-rauwolfia-caption.png",
+      "sha256": "8cee76ad0ecb8d4935f42d9fb7346d61fd521c9b236a5fbd6791bd9ccdc2eb8e",
+      "pdf_pages": [
+        29
+      ]
+    },
+    {
+      "path": "review/evidence/pilot/c8-b003-mang-gloss.png",
+      "sha256": "6f8ae0a08be7f2bb8396c70ae1bc80310d81519db4722df5c1b51465630c6ae2",
+      "pdf_pages": [
+        30
+      ]
+    }
+  ]
+}

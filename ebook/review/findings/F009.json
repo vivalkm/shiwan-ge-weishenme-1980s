@@ -1,6 +1,6 @@
 {
   "id": "F009",
-  "status": "open",
+  "status": "resolved",
   "severity": "normal",
   "kind": "editorial_hold",
   "volume_id": "植物_1",
@@ -16,8 +16,17 @@
     "植物_1:007"
   ],
   "summary": "Plant I article 007 contains an outdated toxicity example with a dangerous quantitative detail. The existing archive is preserved unchanged.",
-  "evidence_record_ids": ["mapping-C6-B195", "article-C8-B003-植物_1-007-partial"],
+  "evidence_record_ids": [
+    "mapping-C6-B195",
+    "article-C8-B003-植物_1-007-partial",
+    "article-C8-B538-植物_1-007-full"
+  ],
   "pdf_sha256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
   "recorded_at": "2026-12-18T00:02:25.682740+00:00",
-  "next_action": "Review safe non-procedural treatment before publishing; do not reproduce the quantity."
+  "next_action": "None.",
+  "resolved_at": "2026-12-22T02:14:26.144743+00:00",
+  "resolved_article_ids": [
+    "植物_1:007"
+  ],
+  "resolution": "该段用外观相近的有毒植物说明不能随意替代食用八角，是防误食警示，不是投毒操作或可靠的用量说明。原文、原图和原书注音均保留。"
 }
