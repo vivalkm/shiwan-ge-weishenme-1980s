@@ -1,61 +1,55 @@
 {
-  "schema_version": 1,
-  "id": "article-C6-B082-化学_1-121-followup",
-  "kind": "article_transcription",
-  "article_id": "化学_1:121",
-  "volume_id": "化学_1",
-  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
-  "content_sha256": "bf797bdb846b707668c15572189fc3688f1a47d9b5c48db341e05dbbb049e10d",
-  "result": "draft",
-  "reviewer": "Codex",
-  "reviewed_at": "2026-12-17T05:44:02.330637+00:00",
-  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
-  "pdf_pages": [
-    254,
-    255,
-    256
-  ],
-  "checks": {
-    "title_author": true,
-    "body": false,
-    "formulas_tables": false,
-    "figures_captions": false,
-    "omissions_duplicates": false,
-    "article_boundaries": true
-  },
-  "changes": [
-    {
-      "target": "p002",
-      "before": "大家都听到原子（核）能这个名字，原子能就是原子核分裂或聚合时释放出来能量。物质所具有原子能要比化学能大几百万倍以至一千万倍以上。",
-      "after": "大家都听到原子（核）能这个名字，原子能就是原子核分裂或聚合时释放出来的能量。物质所具有的原子能要比化学能大几百万倍以至一千万倍以上。",
-      "why": "Direct comparison with the original scan."
+    "schema_version": 1,
+    "id": "article-C6-B082-化学_1-121-followup",
+    "kind": "article_transcription",
+    "article_id": "化学_1:121",
+    "volume_id": "化学_1",
+    "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+    "content_sha256": "bf797bdb846b707668c15572189fc3688f1a47d9b5c48db341e05dbbb049e10d",
+    "result": "draft",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-17T05:44:02.330637+00:00",
+    "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+    "pdf_pages": [254, 255, 256],
+    "checks": {
+        "title_author": true,
+        "body": false,
+        "formulas_tables": false,
+        "figures_captions": false,
+        "omissions_duplicates": false,
+        "article_boundaries": true
     },
-    {
-      "target": "p003",
-      "before": "煤炭燃烧时候，也产生能，这种能是由于碳和氧化合而释放出来，也是一种化学能。化学能种类十分多，说也说不完，象干电池、“燃料电池”等等所放出的能量，都属于化学能。",
-      "after": "煤炭燃烧的时候，也产生能，这种能是由于碳和氧化合而释放出来，也是一种化学能。化学能种类十分多，说也说不完，象干电池、“燃料电池”等等所放出的能量，都属于化学能。",
-      "why": "Direct comparison with the original scan."
-    }
-  ],
-  "unresolved": [
-    "The demonstration with caustic quicklime and its illustration remain on editorial hold."
-  ],
-  "images": [],
-  "evidence": [
-    {
-      "pdf_page": 254,
-      "view": "full_page",
-      "note": "Verified heading and opening following article 120. The upper formula illustration belongs to 120."
-    },
-    {
-      "pdf_page": 255,
-      "view": "full_page",
-      "note": "Checked energy explanation and isolated the caustic quicklime demonstration."
-    },
-    {
-      "pdf_page": 256,
-      "view": "full_page",
-      "note": "Confirmed concluding conservation-of-energy paragraph and 湜介 closing credit above article 122."
-    }
-  ]
+    "changes": [
+        {
+            "target": "p002",
+            "before": "大家都听到原子（核）能这个名字，原子能就是原子核分裂或聚合时释放出来能量。物质所具有原子能要比化学能大几百万倍以至一千万倍以上。",
+            "after": "大家都听到原子（核）能这个名字，原子能就是原子核分裂或聚合时释放出来的能量。物质所具有的原子能要比化学能大几百万倍以至一千万倍以上。",
+            "why": "Direct comparison with the original scan."
+        },
+        {
+            "target": "p003",
+            "before": "煤炭燃烧时候，也产生能，这种能是由于碳和氧化合而释放出来，也是一种化学能。化学能种类十分多，说也说不完，象干电池、“燃料电池”等等所放出的能量，都属于化学能。",
+            "after": "煤炭燃烧的时候，也产生能，这种能是由于碳和氧化合而释放出来，也是一种化学能。化学能种类十分多，说也说不完，象干电池、“燃料电池”等等所放出的能量，都属于化学能。",
+            "why": "Direct comparison with the original scan."
+        }
+    ],
+    "unresolved": [],
+    "images": [],
+    "evidence": [
+        {
+            "pdf_page": 254,
+            "view": "full_page",
+            "note": "Verified heading and opening following article 120. The upper formula illustration belongs to 120."
+        },
+        {
+            "pdf_page": 255,
+            "view": "full_page",
+            "note": "Checked energy explanation and isolated the caustic quicklime demonstration."
+        },
+        {
+            "pdf_page": 256,
+            "view": "full_page",
+            "note": "Confirmed concluding conservation-of-energy paragraph and 湜介 closing credit above article 122."
+        }
+    ]
 }

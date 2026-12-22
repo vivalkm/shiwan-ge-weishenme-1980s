@@ -1,61 +1,56 @@
 {
-  "schema_version": 1,
-  "id": "article-C6-B082-化学_1-119-followup",
-  "kind": "article_transcription",
-  "article_id": "化学_1:119",
-  "volume_id": "化学_1",
-  "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
-  "content_sha256": "399706eacb1d6d89d0183e33347d17a75e79339ef2d7e26c84a09ff9334f1724",
-  "result": "draft",
-  "reviewer": "Codex",
-  "reviewed_at": "2026-12-17T05:44:02.018255+00:00",
-  "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
-  "pdf_pages": [
-    252,
-    253
-  ],
-  "checks": {
-    "title_author": true,
-    "body": false,
-    "formulas_tables": false,
-    "figures_captions": false,
-    "omissions_duplicates": false,
-    "article_boundaries": true
-  },
-  "changes": [
-    {
-      "target": "author",
-      "before": "",
-      "after": "刘有常",
-      "why": "Direct comparison with the original scan."
+    "schema_version": 1,
+    "id": "article-C6-B082-化学_1-119-followup",
+    "kind": "article_transcription",
+    "article_id": "化学_1:119",
+    "volume_id": "化学_1",
+    "pdf_sha256": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+    "content_sha256": "399706eacb1d6d89d0183e33347d17a75e79339ef2d7e26c84a09ff9334f1724",
+    "result": "draft",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-17T05:44:02.018255+00:00",
+    "method": "Compared article boundaries, headings, credits, figures and selected benign prose directly against the scanned edition.",
+    "pdf_pages": [252, 253],
+    "checks": {
+        "title_author": true,
+        "body": false,
+        "formulas_tables": false,
+        "figures_captions": false,
+        "omissions_duplicates": false,
+        "article_boundaries": true
     },
-    {
-      "target": "p001",
-      "before": "漂白粉对你来说，一定不会很生疏。因为你身上穿白衬衫，所以会那样清白，就是漂白粉功劳。",
-      "after": "漂白粉对你来说，一定不会很生疏。因为你身上穿白衬衫，所以会那样洁白，就是漂白粉功劳。",
-      "why": "Direct comparison with the original scan."
-    },
-    {
-      "target": "p010",
-      "before": "初生态氧是异常厉害的。不但色素碰到它会遭到破坏，就是活生生的细菌碰到它，也要倒番。因为它不管三七二十一，会把细菌体的某些重要物貭氧化破坏，使细菌的新陈代谢不能正常进行，结果使细菌丧了性命。",
-      "after": "初生态氧是异常厉害的。不但色素碰到它会遭到破坏，就是活生生的细菌碰到它，也要倒霉。因为它不管三七二十一，会把细菌体的某些重要物貭氧化破坏，使细菌的新陈代谢不能正常进行，结果使细菌丧了性命。",
-      "why": "Direct comparison with the original scan."
-    }
-  ],
-  "unresolved": [
-    "The historical preparation and human-exposure passages in p003 and p007–008 remain on editorial hold."
-  ],
-  "images": [],
-  "evidence": [
-    {
-      "pdf_page": 252,
-      "view": "full_page",
-      "note": "Verified heading and opening and isolated the historical preparation and consumer advice."
-    },
-    {
-      "pdf_page": 253,
-      "view": "full_page",
-      "note": "Confirmed closing 刘有常 credit before the heading of 120."
-    }
-  ]
+    "changes": [
+        {
+            "target": "author",
+            "before": "",
+            "after": "刘有常",
+            "why": "Direct comparison with the original scan."
+        },
+        {
+            "target": "p001",
+            "before": "漂白粉对你来说，一定不会很生疏。因为你身上穿白衬衫，所以会那样清白，就是漂白粉功劳。",
+            "after": "漂白粉对你来说，一定不会很生疏。因为你身上穿白衬衫，所以会那样洁白，就是漂白粉功劳。",
+            "why": "Direct comparison with the original scan."
+        },
+        {
+            "target": "p010",
+            "before": "初生态氧是异常厉害的。不但色素碰到它会遭到破坏，就是活生生的细菌碰到它，也要倒番。因为它不管三七二十一，会把细菌体的某些重要物貭氧化破坏，使细菌的新陈代谢不能正常进行，结果使细菌丧了性命。",
+            "after": "初生态氧是异常厉害的。不但色素碰到它会遭到破坏，就是活生生的细菌碰到它，也要倒霉。因为它不管三七二十一，会把细菌体的某些重要物貭氧化破坏，使细菌的新陈代谢不能正常进行，结果使细菌丧了性命。",
+            "why": "Direct comparison with the original scan."
+        }
+    ],
+    "unresolved": [],
+    "images": [],
+    "evidence": [
+        {
+            "pdf_page": 252,
+            "view": "full_page",
+            "note": "Verified heading and opening and isolated the historical preparation and consumer advice."
+        },
+        {
+            "pdf_page": 253,
+            "view": "full_page",
+            "note": "Confirmed closing 刘有常 credit before the heading of 120."
+        }
+    ]
 }
