@@ -3329,7 +3329,18 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "自然数一定要从1开始吗？",
+        "text": "原书把1、2、3……叫作自然数。现代教材也常把0放进去，像从0编号的数列就用0、1、2、3……。两种约定都在使用，遇到符号ℕ，要看作者有没有说明从哪里开始。若想让条件一目了然，可以直接说“正整数”或“非负整数”。",
+        "sources": [
+          {
+            "title": "牛津大学数学研究所：自然数与归纳法",
+            "url": "https://courses.maths.ox.ac.uk/mod/page/view.php?id=65660"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:018",
@@ -3602,7 +3613,18 @@
           "sourceId": "医学_2:112",
           "historicalOrdinal": 116
         }
-      ]
+      ],
+      "note": {
+        "title": "空集用什么符号表示？",
+        "text": "现在通常用∅表示空集，也可以写成{}。它看起来像倾斜划线的圆，和希腊字母φ是不同的符号。再看一个容易弄混的写法：{∅}里面装着一个元素，这个元素本身就是空集，所以{∅}并不是空集。",
+        "sources": [
+          {
+            "title": "OpenStax《现代数学》：集合的基本概念",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/1-1-basic-set-concepts"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:019",
@@ -4269,7 +4291,18 @@
           "sourceId": "医学_1:027",
           "historicalOrdinal": 28
         }
-      ]
+      ],
+      "note": {
+        "title": "素数的乘积加1之后，哪一部分留下余数1？",
+        "text": "把假定已经列出的素数全乘起来，这个乘积对表里每个素数都能整除。再加上1，除以它们时才都余1。原文说“p＋1被任何素数除所得的余数为1”，那里应当只看新数末尾加上的那个1。新数本身可能是合数，但它至少有一个素因数，而且这个素因数不可能已在表中。",
+        "sources": [
+          {
+            "title": "Raji《初等数论》：素数有无穷多个",
+            "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_%28Raji%29/02%3A_Prime_Numbers/2.02%3A_The_Infinitude_of_Primes"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:024",
@@ -4380,7 +4413,22 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "两个哥德巴赫猜想，哪一个已经证明？",
+        "text": "原书把偶数写成两个素数之和，把大于5的奇数写成三个素数之和。这两条今天的地位不同。赫尔夫戈特在2013年给出了奇数版本的证明，补上了原书所说“充分大”没有覆盖的范围。偶数版本仍没有公认的一般证明。陈景润证明的“1＋2”也不能直接当成“1＋1”，因为其中一项还可能是两个素数的乘积。",
+        "sources": [
+          {
+            "title": "赫尔夫戈特：三元哥德巴赫猜想的证明",
+            "url": "https://arxiv.org/abs/1312.7748"
+          },
+          {
+            "title": "美国数学会：数学会取得怎样的进展？",
+            "url": "https://mathvoices.ams.org/featurecolumn/2026/02/01/does-mathematics-progress/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:025",
@@ -4699,7 +4747,18 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "式子里有两处需要分开看",
+        "text": "第一次列出的演算中，从a²＝ab出发，等号两边都减去b²，左边应是a²－b²。改正后可以把等式写成（a＋b）（a－b）＝b（a－b）。这个等式的两边都等于0。因为a－b＝0，不能约掉它，于是算不出a＋b＝b。",
+        "sources": [
+          {
+            "title": "OpenStax《代数与三角学》：实数运算与除法",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-1-real-numbers-algebra-essentials"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:027",
@@ -5281,7 +5340,18 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "方程有两个根，根号通常只取主值",
+        "text": "在复数范围里，方程x²＝－1的两个解是i和－i。许多现代教材也用√（－1）表示其中选定的主平方根i。按这个约定，√（－2）等于√2乘i；解x²＝－2时再在它前面加±，把两个解都列出来。选了主值，也不能把实数中熟悉的根号乘法规则随意搬到负数上。例如√（－1）乘√（－1）是－1，而√1是1。",
+        "sources": [
+          {
+            "title": "OpenStax《代数与三角学》：复数与负数的平方根",
+            "url": "https://openstax.org/books/algebra-and-trigonometry/pages/2-4-complex-numbers"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:031",
@@ -5749,7 +5819,18 @@
           "sourceId": "天文_1:122",
           "historicalOrdinal": 123
         }
-      ]
+      ],
+      "note": {
+        "title": "循环节开头的零也算一位",
+        "text": "分母该写几个9，要数整个循环节的位数。例如0.030303……一直重复的是“03”，所以是3/99，不能因为分子写成3就把分母写成9。也可以设原小数为x，把它乘100得到3.030303……。用100x减去x，循环尾巴正好消掉，得到99x＝3。",
+        "sources": [
+          {
+            "title": "多伦多大学数学系：如何把循环小数写成分数",
+            "url": "https://www.math.utoronto.ca/mathnet/questionCorner/dectofract.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:033",
@@ -6021,7 +6102,18 @@
           "sourceId": "天文_1:122",
           "historicalOrdinal": 123
         }
-      ]
+      ],
+      "note": {
+        "title": "算整除时为什么可以用负数代替余数？",
+        "text": "用正整数作除数时，通常把余数取成非负数。例如10除以11的余数是10。原文把它记成－1，是因为10和－1正好相差一个11，检查能不能整除时可以把一个换成另一个。同理，1000除以7余6，而6和－1相差一个7，用－1可以让心算更短。",
+        "sources": [
+          {
+            "title": "南安普敦大学：模运算",
+            "url": "https://www.southampton.ac.uk/~wright/1001/modular-arithmetic.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:120",
