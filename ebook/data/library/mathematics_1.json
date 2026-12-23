@@ -6213,7 +6213,18 @@
           ],
           "pinyin": "gāo sī hé hěn duō yǒu míng de kē xué jiā yī yàng tā men dōu shì cóng xiǎo jiù fēi cháng xì xīn dì guān chá hé zhù yì zhōu wéi fā shēng de yī qiè xiàn xiàng wǎng wǎng cóng zhè xiē xiàn xiàng lǐ dé dào qǐ fā ér zuò chū le wěi dà de gòng xiàn de"
         }
-      ]
+      ],
+      "note": {
+        "title": "形如a＋bi的数都叫高斯整数吗？",
+        "text": "从1加到100的配对算法没有变。原文在介绍高斯的其他工作时，把a＋bi形式的数都叫作高斯整数。这里还要加一个条件：a和b都得是整数。3＋2i是高斯整数，1/2＋2i也是复数，却不是高斯整数。",
+        "sources": [
+          {
+            "title": "戈登学院《数论导论》：复数与高斯整数",
+            "url": "https://www.math-cs.gordon.edu/ntic/ntic2021/section-complex-sums.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:034",
@@ -7610,7 +7621,18 @@
           ],
           "pinyin": "jiǎn chá yí gè shù néng bù néng ràng zhěng chú shì hěn fāng biàn de suǒ yǐ lǎo shī néng jiào kuài dì pàn bié hái zi men de jì suàn shì bú shì zhǔn què xiàn zài chú le xiǎo huá shuō de zhī wài xiǎo míng xiǎo zhēn hé xiǎo qín suǒ bào chū lái de shù dōu bù néng ràng zhěng chú suǒ yǐ shuō tā men de jì suàn shì cuò de"
         }
-      ]
+      ],
+      "note": {
+        "title": "总和能被11整除，就能确定算对了吗？",
+        "text": "原文的推导说明，不能被11整除的结果一定有错。反过来，能整除只表示通过了这一项检查。比如1234＋2341的正确和是3575，如果误写成3586，比正确答案多了11，还是能被11整除。要认定某人一定算对，还得知道他原先选的数，再核对实际的加法。",
+        "sources": [
+          {
+            "title": "西安大略大学《计算用离散结构》：整除与同余",
+            "url": "https://csd.uwo.ca/~abrandt5/teaching/DiscreteStructures/Chapter4/div-mod.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:125",
@@ -7701,7 +7723,18 @@
           ],
           "pinyin": "zhè yàng zhè wèi xiǎo péng yǒu rú guǒ zài dào zhī jiān dào dá diàn chē zhàn tā chéng dào de bì dìng shì hóng sè diàn chē zhǐ yǒu zài dào zhī jiān dào dá tā cái néng chéng dào lán sè diàn chē suǒ yǐ tā men de jī huì shì yǔ zhī bǐ wèn tí de guān jiàn yě jiù zài zhè lǐ"
         }
-      ]
+      ],
+      "note": {
+        "title": "什么时候红车占九成，什么时候未必？",
+        "text": "按原书时刻，先到红车的时段有9分钟，先到蓝车的时段有1分钟。如果乘客在每个十分钟周期内的到站时间没有偏好，各段的乘车机会才按时间长度分配，红车约九成、蓝车约一成。若乘客每天习惯6点08分到站，他几乎总赶上红车；若通常6点09分之后到站，则可能更常坐蓝车。知道两条线路班次一样多，并不足以确定乘哪一辆车的机会。",
+        "sources": [
+          {
+            "title": "OpenStax《统计学》：均匀分布与区间长度",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-2-the-uniform-distribution"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:126",
@@ -7766,7 +7799,18 @@
           ],
           "pinyin": "suǒ yǐ yì bān shuō lái xià qí cóng tóu dào wěi wán quán xiāng tóng de qí jú qí kě néng xìng shì jí xiǎo de"
         }
-      ]
+      ],
+      "note": {
+        "title": "棋谱可能很多，为什么还是能重演一盘？",
+        "text": "原书按每一步固定有若干选项，粗估了棋局数量。真实棋局中每一步的合法选择会变，棋手也不会等概率地挑选所有走法。很多人会选择相同的常见开局；若两人照同一份棋谱下，整盘当然可以逐步重现。所以可能棋谱的数量很大，并不能直接给出两个实际对局恰好相同的概率。",
+        "sources": [
+          {
+            "title": "Blasius 与 Tönjes：国际象棋对局的走法统计",
+            "url": "https://pdodds.w3.uvm.edu/research/papers/others/2009/blasius2009a.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:039",
@@ -8820,7 +8864,18 @@
           "id": "p012",
           "pinyin": "wǒ men yě kě yǐ cǎi yòng èr jìn wèi zhì zài èr jìn wèi zhì zhōng suǒ yòng de wèi lǜ shì féng èr jìn yī de tā men shì yī èr sì bā wèi děng děng suǒ yòng de shù mǎ yī gòng zhǐ yǒu liǎng gè tā men shì hé yòng le zhè xiē wèi lǜ hé shù mǎ tóng yàng kě yǐ xiě chū rèn hé yí gè zì rán shù lì rú děng yú de hé yīn cǐ yòng èr jìn wèi zhì xiě chū lái jiù shì duì yú zhè ge èr jìn wèi zhì de shù cóng yòu biān xiàng zuǒ biān kàn zài dì yī èr sān wǔ děng gè shù wèi shàng de shù mǎ dōu shì qí tā de shù wèi shàng shù mǎ dōu shì yīn cǐ zài shàng miàn fēn zhuāng pán zi de wèn tí zhōng dì hào sì zhǐ xiāng zi lǐ yī gòng yǒu zhǐ pán zi"
         }
-      ]
+      ],
+      "note": {
+        "title": "489只的第十箱，怎样补上前九箱不够的数？",
+        "text": "前九箱能凑出0到511只。加上第十箱的489只，就能凑出489到1000只，因为还能从前九箱任选0到511只。两个范围有重叠，所以中间没有缺漏。这也解释了为什么1000只时第十箱不用装512只：最后一箱加进去以后，只要新范围没与原范围隔开，并能覆盖所需的最大数，就可以。",
+        "sources": [
+          {
+            "title": "密歇根州立大学数学资料库：完全序列的判定条件",
+            "url": "https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:044",
@@ -13395,7 +13450,18 @@
           ],
           "pinyin": "zài wǒ guó sì gè xiàn dài huà de guò chéng zhōng luó jí dài shù zhè yàng de shù xué zhī shí jiāng zhú bù biàn wéi rén rén dōu yīng gāi zhī dào yě kě yǐ rén rén liǎo jiě de cháng shí le cóng luó jí dài shù lǐ wǒ men zhī dào hé zhè xiē yuán lái de shù zì bìng bú shì dài biǎo shù ér shì dài biǎo yī zhǒng qíng kuàng yīn cǐ yǒu xǔ duō yǒu guān shù zì jì suàn xí guàn yòng de fǎ zé zài luó jí dài shù lǐ jiù fā shēng le yī xiē xīn de gài niàn"
         }
-      ]
+      ],
+      "note": {
+        "title": "1＋1＝1，哪个加号要换一种读法？",
+        "text": "逻辑代数里的加号在这篇文章中表示“或”。两个开关只要至少一个处于接通状态，灯亮这一结论就记成1，两个都接通也一样。这里记的是灯亮不亮，没测量亮了多少。若把1当作数量来做二进制加法，1＋1写成10，数值仍然是二。这两种写法描述的是不同的运算。",
+        "sources": [
+          {
+            "title": "OpenStax《Python 程序设计导论》：布尔运算",
+            "url": "https://openstax.org/books/introduction-python-programming/pages/4-3-boolean-operations"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:136",
@@ -21083,7 +21149,22 @@
           ],
           "pinyin": "wèi shén me bì xū yòng sì zhǒng yán sè yòu zhǐ xū yòng sì zhǒng yán sè ne cóng shù xué de guān diǎn lái shuō yīng gāi yǒu yí gè luó jí de zhèng míng zhè ge wèn tí cháng qī yǐ lái xǔ duō shù xué jiā men jìn xíng tàn tǎo céng jīng zhèng míng guò yǒu wǔ zhǒng yán sè jiù gòu yòng le jiào zuò wǔ sè dìng lǐ dàn yào cóng wǔ sè suō jiǎn dào sì sè shí jiàn shàng suī rán jué de shì kě xíng de lǐ lùn shàng què shǐ xǔ duō shù xué jiā men bèi kùn rǎo zhe suǒ yǐ zhè ge sì sè wèn tí cháng qī yǐ lái chéng wéi shù xué shàng xǔ duō wèi jiě jué de zhù míng wèn tí zhī yī kùn nán diǎn shì xū yào fēi cháng fán fù de jì suàn sì hū shì rén men suǒ bù néng kè fú de kùn nán dàn suí zhe jì suàn gōng jù de bù duàn fā zhǎn nián zhōng yú zài diàn zi jì suàn jī de bāng zhù xià bǎ zhè ge wèn tí jiě jué le zhè shì nián shì jiè shù xué lǐng yù de yī jiàn dà shì xiàn zài wǒ men yǐ bǎ zhè ge sì sè wèn tí biàn chéng sì sè dìng lǐ le"
         }
-      ]
+      ],
+      "note": {
+        "title": "四色定理说每张地图都要用四种颜色吗？",
+        "text": "四色定理说的是至多四种颜色就能涂好一张平面地图，两个区域仅在一个点碰到时，不算必须用不同的颜色。只分左右两块的地图用两色就够了；如果有四个区域每两个都共享一段边界，就一个颜色也省不掉。1976年的计算机辅助证明以后，数学家又写出了改进的证明，并用形式化证明系统逐步检查了推理。",
+        "sources": [
+          {
+            "title": "Robertson 等：四色定理的后续证明",
+            "url": "https://thomas.math.gatech.edu/PAP/fc.pdf"
+          },
+          {
+            "title": "Gonthier：四色定理的形式化证明",
+            "url": "https://www.cs.cornell.edu/courses/JavaAndDS/files/Gonthier4ColorCoq.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:112",
@@ -21460,7 +21541,18 @@
           ],
           "pinyin": "zài yòng zhé zhǐ fǎ zuò shì yàn shí bù lùn nǐ diū le nǎ yī duàn shèng xià de zhǐ tiáo de cháng dù zǒng shì yuán lái zhǐ tiáo cháng dù de bèi diū diào de zhǐ tiáo cháng dù shì yuán lái zhǐ tiáo cháng dù de bèi zhè ge fāng fǎ yě jiù shì jiāng cháng dù wèi de xiàn duàn fēn chéng èr bù fèn qí fēn diǎn wèi zài píng miàn jǐ hé xué shàng chēng tā wèi huáng jīn fēn gē fǎ yīn ér zhè zhǒng yōu xuǎn fǎ yě kě chēng wéi huáng jīn fēn gē fǎ"
         }
-      ]
+      ],
+      "note": {
+        "title": "0.618是怎样省下下一次测量的？",
+        "text": "从总长度的约38.2%和61.8%处各测一次。不论留下左段还是右段，留下的长度都不会超过原来的约61.8%，而且还保有一个已测的点。这个点在缩短后的区间里恰好处于下一轮需要的比例位置，所以后面每轮只要再测一个新点。这里取对称位置是为了让两种舍弃结果留下同样长的区间，不必假定哪边赢的机会恰好各占一半。",
+        "sources": [
+          {
+            "title": "伊利诺伊大学：黄金分割搜索",
+            "url": "https://heath.web.engr.illinois.edu/iem/optimization/GoldenSection/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:113",
@@ -22133,7 +22225,18 @@
           ],
           "pinyin": "zhè shuō míng rén zào dì qiú wèi xīng rào dì qiú yùn dòng de zhōu qī bù néng xiǎo yú fēn zhōng yīn wèi dì qiú zhōu wéi yǒu yī céng dà qì bāo wéi zhe dāng wèi xīng de yùn xíng zhōu qī jiē jìn yú fēn zhōng shí wèi xīng jiù yào jìn rù lí dì miàn gōng lǐ de dà qì céng yóu yú dà qì céng de mó cā huì shǐ wèi xīng fā rè ér yǔn luò suǒ yǐ wèi xīng de yùn xíng zhōu qī bù néng rèn yì suō duǎn ér shì yǒu yí dìng xiàn dù de"
         }
-      ]
+      ],
+      "note": {
+        "title": "周期相同，为什么两颗卫星离地最近时的高度还会不同？",
+        "text": "开普勒定律把周期和轨道半长轴联系起来。椭圆轨道的偏心率还会改变近地点的高度；半长轴大于地球半径，仍可能在近地点钻入大气甚至和地球相交。原书算出的约84分钟，是把地球近似成球、又把轨道放在地表的理想圆轨道周期。实际低轨道上，大气没有整齐的边界，阻力还会随高度、太阳活动和卫星形状等改变，不能用87分钟作所有卫星的存续界线。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：卫星轨道的高度和形状",
+            "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:115",
@@ -23424,7 +23527,18 @@
           "sourceId": "物理_2:122",
           "historicalOrdinal": 126
         }
-      ]
+      ],
+      "note": {
+        "title": "穿孔纸带换了，计算机执行指令的过程还在吗？",
+        "text": "原书用纸带送入程序和数据，算完用打印机输出，记录的是当时常见的方式。今天程序通常从存储设备载入，算出的结果可以送到屏幕、文件或网络。处理器仍要取得指令、解释指令要做的操作，再执行它。有的处理器会把不同指令的这些步骤交叠起来执行，但不能因此跳过计算中必须先取得的结果。",
+        "sources": [
+          {
+            "title": "OpenStax《计算机科学导论》：计算机系统的组织",
+            "url": "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:119",
@@ -23498,7 +23612,22 @@
           "sourceId": "物理_2:122",
           "historicalOrdinal": 126
         }
-      ]
+      ],
+      "note": {
+        "title": "机器会下人没教过的棋，就比人更聪明了吗？",
+        "text": "原书以录入棋谱和经验规则来解释机器如何工作。后来有些下棋程序先学棋的规则，再通过反复自我对弈调整走法；AlphaZero就是这样的例子。它可以找到训练前没有被逐步写入程序的走法，并在特定的比赛条件下超过许多强棋手。下棋成绩说明它能做好这项任务，不能据此推定它能在别的领域独立判断。比如用人工智能辅助诊疗，仍需针对实际用途验证，保留专业人员的监督。",
+        "sources": [
+          {
+            "title": "Silver 等：通过自我对弈掌握国际象棋、将棋和围棋",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30523106/"
+          },
+          {
+            "title": "世界卫生组织：健康领域的人工智能伦理与治理",
+            "url": "https://www.who.int/publications/i/item/9789240029200"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     }
   ]
 }
