@@ -12039,7 +12039,18 @@
           "sourceId": "动物_1:068",
           "historicalOrdinal": 69
         }
-      ]
+      ],
+      "note": {
+        "title": "程序找不到拼法，就能判定拼不出来吗？",
+        "text": "电脑可以很快试过很多摆法，但程序有时只按某种经验挑选尝试顺序，没找到拼法还不能当成不可能。要证明拼不出来，得说明没有遗漏其他合法摆法，或指出所有拼法都必须满足的一条条件，而目标图形不满足。原书说只能拼成13种凸多边形，就是对全部可能形状的结论，不是试过13个图案的记录。",
+        "sources": [
+          {
+            "title": "《Aequationes Mathematicae》：七巧板五边形的完整分类",
+            "url": "https://link.springer.com/article/10.1007/s13366-020-00528-1"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:062",
@@ -12184,7 +12195,18 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "为什么三支队伍会互相克制？",
+        "text": "这里的“胜过”是比较两队交手的胜场，不是在比较同一个可排顺序的分数。三队的段位总和都为15，可甲胜丙5场、丙胜乙5场、乙胜甲5场。换一支对手，九场比较都换了，所以不能像比较三个实数那样，把两次胜负关系接成第三次。这种循环也会出现在两两比较的骰子游戏里。",
+        "sources": [
+          {
+            "title": "Wolfram MathWorld：非传递骰子",
+            "url": "https://mathworld.wolfram.com/NontransitiveDice.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:063",
@@ -12662,7 +12684,18 @@
           "sourceId": "天文_1:045",
           "historicalOrdinal": 45
         }
-      ]
+      ],
+      "note": {
+        "title": "空棋盘上的步数为什么不能直接套到实战？",
+        "text": "原书的坐标法先考虑能够走出的各个方向，适合在没有其他棋子挡路时分析。实战里，马先沿直线迈出的一步如果被棋子挡住，就不能沿这一方向拐出去，叫作“蹩马腿”。另外，哪怕没有其他棋子，也要逐步确认每一格都留在棋盘内。横纵坐标差只能给出可能的步数，还需要实际走通一条路线。",
+        "sources": [
+          {
+            "title": "世界象棋联合会：棋子的走法",
+            "url": "https://www.wxf-xiangqi.org/images/free_download_books/xiangqi_introduction_chessplayers_20150323.pdf#page=17"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:065",
@@ -12738,7 +12771,18 @@
           "sourceId": "数学_1:066",
           "historicalOrdinal": 74
         }
-      ]
+      ],
+      "note": {
+        "title": "邮递员得回邮局，为什么奇点一个也不能剩？",
+        "text": "一条路线只要回到出发点，每次进入一处路口，就要有一次离开，经过的边会成对出现。因而想不重复地走遍所有道路并返回，所有路口都得是偶点。恰有两个奇点时可以不重复地走完，但必须从一个奇点出发、到另一个奇点结束。必须返回时，可把奇点两两配对，补上各对之间最短的重复路线，再选总长度最少的一种配对。",
+        "sources": [
+          {
+            "title": "Edmonds 与 Johnson：匹配、欧拉回路和中国邮递员问题",
+            "url": "https://web.eecs.umich.edu/~pettie/matching/Edmonds-Johnson-chinese-postman.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:066",
@@ -13625,7 +13669,18 @@
           "sourceId": "地学_1:008",
           "historicalOrdinal": 8
         }
-      ]
+      ],
+      "note": {
+        "title": "地图放大后，还能用原来的比例数字量距离吗？",
+        "text": "把地图和图上的线段比例尺一起等比放大，线段比例尺也会一同变长，可以继续用来读距离。但印着“1比58000000”的数字并不会随放大变化，这时要重新换算。地球表面还有一个问题：平面地图使用投影，跨很远的两地时，不同地点或方向的缩放程度可能不同。原书的换算适合把图上比例看成固定的情况。",
+        "sources": [
+          {
+            "title": "美国地质调查局：地图投影各保留什么性质",
+            "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:129",
@@ -13873,7 +13928,18 @@
           "sourceId": "物理_2:078",
           "historicalOrdinal": 82
         }
-      ]
+      ],
+      "note": {
+        "title": "一边的缝有多宽？",
+        "text": "原文算出的1/π米是直径增加的量。如果把新箍和原来的圆环摆成同心，圆心两边各分一半，所以一边的缝是1/（2π）米，约16厘米。在要求同心的情形下，两边都一样宽，与球的原直径无关。若把箍推到紧贴球的一边，紧贴的一侧没有缝，对面才会留出整个直径差。",
+        "sources": [
+          {
+            "title": "OpenStax《大学物理》：圆的半径、弧长和角度",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:070",
@@ -13957,7 +14023,18 @@
           "sourceId": "天文_1:048",
           "historicalOrdinal": 48
         }
-      ]
+      ],
+      "note": {
+        "title": "相邻跑道的起点都相差同样的距离吗？",
+        "text": "原书用等间隔半圆说明外道为何要提前起跑。正式比赛的跑道长度按规定的测量线计算。世界田联规定，标准跑道宽1.22米；第一道有内缘突沿时，从突沿向外0.30米量，其余各道从内侧道线向外0.20米量。所以第一道与第二道的测量半径之差，和其他相邻两道并不完全相同，实际标线应按场地和规则测定。",
+        "sources": [
+          {
+            "title": "世界田联《竞赛与技术规则》：标准跑道的测量",
+            "url": "https://worldathletics.org/download/download?filename=e7faf2e8-0385-4686-bbd0-acdb5d958e8f.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2026+Edition#page=104"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:071",
@@ -14151,7 +14228,22 @@
           "sourceId": "天文_1:103",
           "historicalOrdinal": 103
         }
-      ]
+      ],
+      "note": {
+        "title": "1/3和π都写不完，为什么只有π是无理数？",
+        "text": "1/3可以写成两个整数的比，所以是有理数；它的小数虽然也没有最后一位，却会循环。π不能写成两个整数的比，小数也不会循环。维特给出了逼近π的无限乘积，证明π是无理数的是18世纪的朗伯。原书提到的祖冲之密率355/113是很准的分数近似；约率22/7约等于3.142857，也只是近似值。",
+        "sources": [
+          {
+            "title": "圣安德鲁斯大学数学史档案：圆周率简史",
+            "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/"
+          },
+          {
+            "title": "圣安德鲁斯大学数学史档案：祖冲之",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:072",
@@ -14307,7 +14399,18 @@
           "sourceId": "动物_1:068",
           "historicalOrdinal": 69
         }
-      ]
+      ],
+      "note": {
+        "title": "图形可以越来越接近，长度也一定跟着接近吗？",
+        "text": "把AB等分成n段后，每个半圆离AB最远只有a/（2n）。所以这些曲线在位置上确实越来越接近线段AB，极限图形就是AB。每一条由有限个半圆拼起的曲线长度却都是πa/2。先取图形的极限再量长度，得到a；先量每条曲线再看长度的极限，则得到πa/2。两种次序在这个例子中给出不同结果。",
+        "sources": [
+          {
+            "title": "匹兹堡大学：曲线逼近与长度的反例",
+            "url": "https://sites.pitt.edu/~jdnorton/teaching/paradox/chapters/measure_curves/measure_curves.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:073",
