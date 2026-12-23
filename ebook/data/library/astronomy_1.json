@@ -13912,7 +13912,22 @@
           "sourceId": "气象_1:009",
           "historicalOrdinal": 9
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：颜色偏红的恒星，一定比较冷吗？",
+        "text": "比较没有受到明显遮挡的恒星时，从光谱中蓝光和红光的相对强弱确实可以估计温度。星光途中如果经过尘埃，短波长的光通常减弱得更多，恒星会显得比原来更红。天文学家会把多个波段的亮度和恒星光谱里的谱线一起比较，尽量把真实温度和尘埃造成的变红区分开。原书的颜色表适合粗略认识规律。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：用光谱和颜色研究恒星",
+            "url": "https://science.nasa.gov/exoplanets/stars/"
+          },
+          {
+            "title": "美国国家航空航天局：用红外观测被尘埃遮挡的恒星",
+            "url": "https://science.nasa.gov/missions/webb/piercing-the-dark-birthplaces-of-massive-stars-with-webb/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:103",
@@ -14088,7 +14103,18 @@
           "sourceId": "植物_1:040",
           "historicalOrdinal": 40
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：一个星等数，在任何波段都一样吗？",
+        "text": "原书给出的星等差与亮度比关系仍然适用，前提是比较同一种波段。天文学家会说明用了哪种滤光片。同一颗红星在红光波段的星等可能较小、显得较亮，在蓝光波段却较暗。仪器究竟能测到多暗，也要看曝光时间、天空背景等条件，原书的23等是当时举的观测值。",
+        "sources": [
+          {
+            "title": "美国变星观测者协会：用滤光片测量星等",
+            "url": "https://www.aavso.org/sites/default/files/publications_files/pep_guide/PEP_Guide_V1.0.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:105",
@@ -14694,7 +14720,18 @@
           "sourceId": "物理_1:129",
           "historicalOrdinal": 95
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：怎样测出恒星正向我们靠近还是远离？",
+        "text": "测量恒星在天空中的位置怎样逐年移动，得到的是垂直于视线的角位移，叫自行。恒星沿视线靠近或远离时，光谱中的谱线会稍微偏向蓝端或红端，可以换算出沿视线方向的速度。两种观测再加上距离，才能拼出恒星相对于我们的三维运动。盖亚任务对大量恒星做了这类测量，用来研究银河系的结构和历史。",
+        "sources": [
+          {
+            "title": "欧洲空间局：盖亚怎样研究银河系",
+            "url": "https://www.esa.int/ga/articles/about-us/directorates/science/gaia/how-does-gaia-study-the-milky-way"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:110",
