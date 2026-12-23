@@ -14750,7 +14750,22 @@
           "sourceId": "动物_1:024",
           "historicalOrdinal": 24
         }
-      ]
+      ],
+      "note": {
+        "title": "能折叠的四边形和牢固的闸门不矛盾吗？",
+        "text": "边长不变而形状能变，说的是四条杆在端点用可以转动的铰链连接。拉闸就是借这个自由度伸缩；关上后如果锁定连接，机构就不能再自由折叠。焊接成一体的方框，或加了对角撑的方框，情况不同。原文举的纸盒是否容易压扁，还取决于纸的厚度、折痕和受力方向，不能仅凭它的外形判断。",
+        "sources": [
+          {
+            "title": "卡内基梅隆大学：平面连杆和铰链",
+            "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html"
+          },
+          {
+            "title": "TeachEngineering：四边形框架与三角支撑",
+            "url": "https://www.teachengineering.org/lessons/cub_trusses_lesson01"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:076",
@@ -14925,7 +14940,18 @@
           "sourceId": "动物_1:134",
           "historicalOrdinal": 137
         }
-      ]
+      ],
+      "note": {
+        "title": "砖一定得是这三种形状吗？",
+        "text": "原书的三种结果有一个前提：只用一种正多边形，按边对边的方式铺满平面。如果允许混用，正八边形之间的空隙就能用正方形填上，围在同一顶点的角是135°、135°和90°。不用正多边形时，长方形等也能铺满地面。",
+        "sources": [
+          {
+            "title": "加州州立大学北岭分校：正铺砌与阿基米德铺砌",
+            "url": "https://www.csun.edu/~ac53971/courses/math311/20091019_tilings-reg.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:078",
@@ -15054,16 +15080,19 @@
         }
       ],
       "note": {
-        "title": "把平面分成等面积小格，怎样最省边线？",
-        "text": "原书比较了蜂房形状怎样节省材料。2001年发表的一项数学证明回答了一个平面问题：如果要把整个平面分成面积相同的小格，正六边形蜂窝铺法最省边界长度。它研究的是平面上的边界长度，不是实际蜂房三维底部的形状，也没有说明蜜蜂是怎样把巢房建成的。",
+        "title": "省蜡的数学结论能解释蜜蜂怎样筑巢吗？",
+        "text": "把平面分成面积相同的小格，正六边形铺法最省边界长度。这是数学家黑尔斯证明的二维结论。真实蜂巢不全是规整六边形：工蜂连接不同大小或方向的巢区时，也会筑出五边格、七边格等过渡形状。数学定理解释了为什么规整六边格省边线；这些真实的过渡区，则要靠观察工蜂如何建造来解释。",
         "sources": [
           {
-            "title": "Thomas C. Hales: The Honeycomb Conjecture",
-            "url": "https://link.springer.com/article/10.1007/s004540010071",
-            "published": "2001"
+            "title": "Thomas C. Hales：蜂巢猜想",
+            "url": "https://link.springer.com/article/10.1007/s004540010071"
+          },
+          {
+            "title": "《美国国家科学院院刊》：不规则巢房与蜜蜂筑巢行为",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346884/"
           }
         ],
-        "asOf": "2026-12-19"
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -15756,7 +15785,22 @@
           "sourceId": "地学_1:009",
           "historicalOrdinal": 9
         }
-      ]
+      ],
+      "note": {
+        "title": "五种正多面体，为什么要加“凸”这条条件？",
+        "text": "原书数的是凸的正多面体，也就是面不向内部穿插、外壳向外凸的立体。在凸多面体的一个顶点，围拢的面角加起来必须小于360°，不然就不能在那里折成立体的角。这限制了正多边形的边数和每个顶点能围几张面。欧拉公式V－E＋F＝2适用于凸多面体这样的表面，不能把它直接用到有贯穿孔洞的立体上。若允许面交错的星形正多面体，“只有五种”也不再适用。",
+        "sources": [
+          {
+            "title": "宾夕法尼亚大学：欧拉的多面体公式",
+            "url": "https://www2.math.upenn.edu/~kazdan/proof/notes/Euler-polyhedra.pdf"
+          },
+          {
+            "title": "Wolfram MathWorld：星形正多面体",
+            "url": "https://mathworld.wolfram.com/Kepler-PoinsotSolid.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:081",
@@ -16044,7 +16088,18 @@
           "sourceId": "动物_1:115",
           "historicalOrdinal": 118
         }
-      ]
+      ],
+      "note": {
+        "title": "从式子里提出2b，前一步应是什么？",
+        "text": "设露出水面的长度为s＝c－b。从勾股关系a²＝c²－b²减去一个s²，展开后是2bc－2b²＝2b（c－b），原文这一行写成了2bc－2b³。于是水深b＝（a²－s²）/（2s）。古题中的a＝5尺、s＝1尺，代入就得水深12尺；再加露出水面的一尺，得到芦苇长13尺。",
+        "sources": [
+          {
+            "title": "圣安德鲁斯大学数学史档案：《九章算术》勾股章",
+            "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:083",
@@ -16264,7 +16319,18 @@
           "sourceId": "动物_2:103",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "随便挑两个整数，都能得到互素的勾股数组吗？",
+        "text": "用末段的2uv、u²－v²、u²＋v²公式时，先取正整数u＞v，三条边才都为正。若要得到两两互素的一组，还要让u和v互素，并且一个是奇数、另一个是偶数。比如u＝3、v＝1时算出6、8、10，这仍是勾股数组，但三数都能除以2。取u＝2、v＝1则直接得到3、4、5。",
+        "sources": [
+          {
+            "title": "戈登学院《数论导论》：勾股数组的通式",
+            "url": "https://math.gordon.edu/ntic/ntic/section-pyth-triples.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:084",
@@ -16531,7 +16597,18 @@
           "sourceId": "天文_1:084",
           "historicalOrdinal": 84
         }
-      ]
+      ],
+      "note": {
+        "title": "从金字塔的哪一点开始量影长？",
+        "text": "在这个几何模型里，要量的是从塔尖垂直落到地面的点，到影子尖端的水平距离。这个起点在塔底中央，被塔身占着。原书的图假定影子方向垂直于底座的一条边，所以可以用底边的一半加上塔外的影长；若方向斜过底座，中央到边缘那一段要另算。泰勒斯用影子测金字塔见于较晚的记述，书中仪式的细节无法由这套几何方法证实。",
+        "sources": [
+          {
+            "title": "圣安德鲁斯大学数学史档案：泰勒斯生平与测影记述",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:086",
@@ -16676,7 +16753,22 @@
           "sourceId": "天文_1:054",
           "historicalOrdinal": 54
         }
-      ]
+      ],
+      "note": {
+        "title": "为什么两地的影长不能按平地模型推出日地距离？",
+        "text": "正午时南北两地的竖杆都沿当地竖直方向，但地球是弯曲的，两根竖杆并不平行。相隔很远时，即使把太阳光近似当作平行光，两地也会有不同影长。原文的重差术适合把地面近似看作平面、用两个观测位置测较近物体的高度。把它用于太阳，平地假设就成了主要误差。文中把刘徽写作公元前第三世纪；他注释《九章算术》是在公元263年前后。",
+        "sources": [
+          {
+            "title": "圣安德鲁斯大学数学史档案：刘徽与《海岛算经》",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/"
+          },
+          {
+            "title": "洛克菲勒大学：埃拉托斯特尼怎样用影子测地球",
+            "url": "https://rockedu.rockefeller.edu/stem-activities/build-the-foundations-of-experimental-design/how-eratosthenes-measured-the-size-of-the-earth-with-a-stick/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:087",
@@ -17477,7 +17569,18 @@
           "sourceId": "物理_2:122",
           "historicalOrdinal": 126
         }
-      ]
+      ],
+      "note": {
+        "title": "只量三个截面，什么时候能算准体积？",
+        "text": "原书的公式相当于对横截面积随高度的变化用一次辛普森公式。圆锥、圆台和球的截面面积都能用高度的二次式表示，所以这几个例子恰好能算准。如果一个物体在上底、中部和下底的面积都和圆柱相同，中间其他位置却向外鼓出，实际体积就更大。只量三个截面不会看到这处鼓包，公式也就只能估算。",
+        "sources": [
+          {
+            "title": "OpenStax《微积分》：辛普森公式与数值积分",
+            "url": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:091",
@@ -17971,7 +18074,20 @@
           "sourceId": "气象_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "context": {
+        "warning": "用刀处理裹在粉笔上的纸容易割伤手。做折纸部分只要用纸，不用刀。",
+        "warningPinyin": "yòng dāo chǔ lǐ guǒ zài fěn bǐ shàng de zhǐ róng yì gē shāng shǒu zuò zhé zhǐ bù fen zhǐ yào yòng zhǐ bú yòng dāo",
+        "blocks": [
+          "p003"
+        ],
+        "sources": [
+          {
+            "label": "英国全国艺术与设计教育协会：课堂切割工具安全",
+            "url": "https://www.nsead.org/resources/health-safety/h-s-machines-equipment-tools-and-processes/h-s-cutting-tools/"
+          }
+        ]
+      }
     },
     {
       "sourceId": "数学_1:095",
