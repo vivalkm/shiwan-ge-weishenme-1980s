@@ -18322,7 +18322,18 @@
           "sourceId": "动物_1:132",
           "historicalOrdinal": 135
         }
-      ]
+      ],
+      "note": {
+        "title": "用料最省，为什么得先说明有没有盖？",
+        "text": "原书把池底、池盖和侧壁都按同样的材料用量计算，才得到直径等于高。如果不计池盖，面积式开头的2πr²就要改成πr²。用原文同样的比较方法，会得到高等于半径。实际容器的盖、底和侧壁厚度可能不同，承重等条件也会改变最合适的尺寸，不能直接照搬这个几何比例。",
+        "sources": [
+          {
+            "title": "OpenStax《微积分》：固定容积时怎样使容器面积最小",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:097",
@@ -18534,7 +18545,18 @@
           "sourceId": "植物_2:034",
           "historicalOrdinal": 34
         }
-      ]
+      ],
+      "note": {
+        "title": "三角形排列更密，能保证这块田里种得最多吗？",
+        "text": "如果每两株要至少相隔1尺，可以把每株看成半径半尺的圆心，两个圆不能重叠。在没有边界的平面上，这些等大的圆排成三角形网格时最密。原书的120株说明这种排法在例子里比列出的两种更密，尚不能仅以此证明120就是这个正方形里可能的最多株数。有限地块的最佳排法还受边缘空间和田间道路影响。",
+        "sources": [
+          {
+            "title": "Wolfram MathWorld：平面与有限区域的圆堆积",
+            "url": "https://mathworld.wolfram.com/CirclePacking.html"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:099",
@@ -18643,7 +18665,20 @@
           "sourceId": "动物_1:015",
           "historicalOrdinal": 15
         }
-      ]
+      ],
+      "context": {
+        "warning": "这个例子用于理解曲线展开。剪切或焊接金属涉及割伤、烫伤和烟尘，不适合在家照做。",
+        "warningPinyin": "zhè ge lì zi yòng yú lǐ jiě qū xiàn zhǎn kāi jiǎn qiē huò hàn jiē jīn shǔ shè jí gē shāng tàng shāng hé yān chén bù shì hé zài jiā zhào zuò",
+        "blocks": [
+          "p004"
+        ],
+        "sources": [
+          {
+            "label": "美国职业安全与健康管理局：焊接与切割的危险",
+            "url": "https://www.osha.gov/welding-cutting-brazing/hazards-solutions/"
+          }
+        ]
+      }
     },
     {
       "sourceId": "数学_1:100",
@@ -18737,7 +18772,18 @@
           "sourceId": "物理_1:053",
           "historicalOrdinal": 54
         }
-      ]
+      ],
+      "note": {
+        "title": "108根原料为什么已经不可能再少？",
+        "text": "只把三种方案互相比，还不能证明第三种最优。在原题条件下，可以给58、40、32厘米的成品分别记4、3、2分。逐一看一根原料上放两根、一根或不放58厘米轴的情况，能截出的组合总分都不超过10。三种轴各要120根，总需求是120×（4＋3＋2）＝1080分，所以至少要108根。原书的第三种排法刚好用了108根，才足以证明它最省。这是按题目尺寸、忽略切缝损耗的结论。",
+        "sources": [
+          {
+            "title": "Gilmore 与 Gomory：下料问题的线性规划方法",
+            "url": "https://pages.stern.nyu.edu/~rgomory/academic_papers/10_cutting_stock.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:101",
@@ -19337,7 +19383,18 @@
           "sourceId": "医学_2:102",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "抽到2的比例，为什么只会接近四分之一？",
+        "text": "纸片每次放回并充分混匀，模型里每张纸片都有相同机会，抽到2的概率就是四分之一。在一次实验里，用抽中次数除以总次数，得到的是这一次的相对频率。100次里抽到2可能是23次，也可能是30次。只要每次仍按相同条件独立地抽，次数增加，相对频率通常会更接近四分之一，但不会保证每增加一次就更接近。",
+        "sources": [
+          {
+            "title": "OpenStax《统计学》：概率和相对频率",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:104",
@@ -19503,7 +19560,18 @@
           "sourceId": "植物_1:152",
           "historicalOrdinal": 104
         }
-      ]
+      ],
+      "note": {
+        "title": "为什么多取几块地，还可能估错整田的产量？",
+        "text": "如果样地都挑在长得最好的地方，再多取几块也可能高估产量。测产时要先确定抽样范围，可以在田中随机选点；若水肥或地势差别大，也可先把田分成几个区域，在各区域取样，再按区域面积加权。谷粒的重量还会随含水量变动，比较不同样地或年份的产量时，应按同一含水率换算。",
+        "sources": [
+          {
+            "title": "亚洲开发银行：水稻面积与产量估计手册",
+            "url": "https://www.adb.org/sites/default/files/publication/496976/remote-sensing-paddy-area-production-handbook.pdf#page=110"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:105",
@@ -19968,7 +20036,18 @@
           "sourceId": "气象_1:067",
           "historicalOrdinal": 69
         }
-      ]
+      ],
+      "note": {
+        "title": "等比排布的理论数，为什么和买到的电阻略有差别？",
+        "text": "电阻的标称值按约等比的系列安排，再取便于生产和标记的数字。原文那组每跨十倍有12档的数，接近标准E12系列，其中1.2后的第三档应为1.5。还要分清标称值与实测值：买到标着1.5欧的电阻，实际阻值可在厂家标明的容差范围内偏离1.5欧。",
+        "sources": [
+          {
+            "title": "Vishay：常用电阻的标称值系列表",
+            "url": "https://wwwlegacy.vishay.com/docs/26529/gentecin.pdf#page=10"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:108",
@@ -20808,7 +20887,18 @@
           "sourceId": "地学_1:107",
           "historicalOrdinal": 113
         }
-      ]
+      ],
+      "note": {
+        "title": "最短的路为什么不一定最快？",
+        "text": "在通常的最速降线模型里，球从静止出发，只有重力改变它的速度。路径一开始较陡，物体较早获得速度，后续即使路程更长也可能先到。末段变平时，只要物体仍在下降，速度不会因为坡变缓就立刻变小，只是继续加速得更慢。摆线说的是这种理想模型中的结果；真实装置还可能有滑动、滚动阻力和其他能量损失。",
+        "sources": [
+          {
+            "title": "《物理教育》：用实验检验最速降线",
+            "url": "https://iopscience.iop.org/article/10.1088/1361-6552/ad2cf3"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:130",
@@ -21212,7 +21302,18 @@
           "sourceId": "物理_2:034",
           "historicalOrdinal": 36
         }
-      ]
+      ],
+      "note": {
+        "title": "什么时候可以把不如另一点的一侧直接剪掉？",
+        "text": "黄金分割搜索要先假定试验范围内只有一个峰，最佳点两侧的结果分别向峰值靠近。如果有两个峰，一次比较就可能把更高的峰剪掉；如果测量波动很大，也可能把本来更好的一侧判成较差。原书比较的是在这些假设下区间缩得有多快，不能把试验次数当成保证找到实际最优配方的结论。",
+        "sources": [
+          {
+            "title": "伊利诺伊大学：黄金分割搜索与单峰条件",
+            "url": "https://heath.web.engr.illinois.edu/iem/optimization/GoldenSection/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:132",
@@ -22171,7 +22272,18 @@
           "sourceId": "物理_2:122",
           "historicalOrdinal": 126
         }
-      ]
+      ],
+      "note": {
+        "title": "0和1一定表示断电与通电吗？",
+        "text": "很多数字电路把一段较低的电压范围认作0，把一段较高的电压范围认作1。信号受一点干扰后只要还落在原来的范围，读出的位就不会变。这比要求区分许多相近的电压更容易。至于某个数有多少个0，取决于这个数和它的表示长度，不能把零的多少当成计算机选择二进制的主要理由。",
+        "sources": [
+          {
+            "title": "麻省理工学院：数字信号的电压范围与噪声余量",
+            "url": "https://web.mit.edu/6.111/volume2/www/f2018/handouts/L01.pdf"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:116",
@@ -22571,7 +22683,18 @@
           "sourceId": "天文_1:103",
           "historicalOrdinal": 103
         }
-      ]
+      ],
+      "note": {
+        "title": "找二的幂时，遇到恰好等于余下的数怎么办？",
+        "text": "要选不超过当前余数的2的最大整数次幂，等于的时候也要取。比如换算32时，直接选32＝2⁵，减完为0，因此它是二进制的100000。如果像原文说的那样只找严格小于32的幂，就会错过应该填1的那一位。原文算23时，等到剩下1正好等于2⁰，也采用了这个规则。",
+        "sources": [
+          {
+            "title": "OpenStax《现代数学》：把十进制转换成其他进位制",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "数学_1:117",
