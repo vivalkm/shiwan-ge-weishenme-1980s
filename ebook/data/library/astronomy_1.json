@@ -5317,7 +5317,18 @@
           "sourceId": "气象_1:121",
           "historicalOrdinal": 127
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：卫星进入轨道时，为什么只知道速率还不够？",
+        "text": "在同一高度，两颗卫星即使速率相同，一个朝前飞，另一个还在向斜上方飞，它们之后走出的轨道也可能不同。因此要同时知道卫星的位置、速度大小和方向。原书给出的速率范围并不适用于所有高度和轨道。有些卫星还带有推进装置，可以在运行中调整轨道；没有必要调整时，卫星会主要在地球引力作用下继续绕行。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：地球卫星轨道的类型和高度",
+            "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:036",
@@ -5403,7 +5414,22 @@
           "sourceId": "物理_1:129",
           "historicalOrdinal": 95
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：为什么有些卫星会降下来，有些能绕行很久？",
+        "text": "月球和人造卫星都在地球引力作用下绕行，速度没有把引力抵消。低轨卫星还会穿过很稀薄的大气，长期受到阻力，轨道能量逐渐减少，轨道降低后又遇到更稠密的空气。离地很远的卫星，大气阻力往往小得多。月球的距离远到这种阻力对它可以忽略；今天测到它反而在缓慢远离地球，主要与地月之间的潮汐作用有关。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：地球卫星轨道与大气阻力",
+            "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/"
+          },
+          {
+            "title": "Williams 等：从激光测距分析地月系统的变化",
+            "url": "https://link.springer.com/article/10.1186/s13535-014-0002-5"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:037",
@@ -5471,7 +5497,22 @@
           "sourceId": "物理_2:106",
           "historicalOrdinal": 110
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：搬到太空的望远镜，真正多看到了什么？",
+        "text": "哈勃太空望远镜于1990年进入轨道。离开地面的大气后，图像避开了空气扰动造成的模糊，还能观察地面大气会吸收的部分紫外和红外波段。望远镜能分清多小的细节，仍取决于镜面口径、观测波长等条件；增大放大倍率不会凭空增加细节。太空望远镜和地面望远镜各有所长，可以用不同波段的观测结果相互补充。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：为什么把望远镜送进太空？",
+            "url": "https://science.nasa.gov/mission/hubble/overview/why-have-a-telescope-in-space/"
+          },
+          {
+            "title": "美国国家航空航天局：哈勃任务时间线",
+            "url": "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:038",
@@ -5544,7 +5585,18 @@
           "sourceId": "气象_1:025",
           "historicalOrdinal": 25
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：两颗卫星之间的距离，怎样反映地球重力？",
+        "text": "重力随地球内部和地表的质量分布而变化。以GRACE后续任务为例，两颗卫星沿近似相同的轨道前后飞行；经过重力略强的区域时，前一颗先受影响，两颗之间的间距会产生微小变化。精密测量这些变化，就能推算地球重力场，也能追踪冰盖或地下水等质量随时间的变化。参考椭球描述地球整体略扁的形状，重力测量则能反映这个光滑模型表述不了的地区差异。",
+        "sources": [
+          {
+            "title": "美国喷气推进实验室：GRACE后续任务如何量重力",
+            "url": "https://gracefo.jpl.nasa.gov/mission/overview/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:039",
