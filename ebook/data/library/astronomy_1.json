@@ -14891,21 +14891,19 @@
         }
       ],
       "note": {
-        "title": "韦布在猎户座星云里看见了什么",
-        "text": "原书提到，猎户座星云里有正在形成的恒星。2023年，天文学家用詹姆斯·韦布空间望远镜的红外光谱，首次在太空中探测到甲基阳离子（CH₃⁺）。它位于猎户座星云一颗年轻恒星周围的原行星盘里。研究表明，附近大质量恒星发出的紫外线能推动这个盘里的含碳化学反应。",
+        "title": "现代补注：为什么“仙女座星云”和“猎户座星云”不是一类？",
+        "text": "早期望远镜把一些模糊的光斑都叫作“星云”。今天，仙女座星云通常叫仙女座星系，它是一个独立的恒星系统。猎户座星云则是一片气体和尘埃，其中有恒星正在形成。星云可以因气体受到照射而发光，也可以反射星光或遮住背景。行星状星云的名字来自望远镜里近似圆盘的外形；它往往是类似太阳的恒星在演化晚期抛出的外层气体，被留下的炽热星核照亮。",
         "sources": [
           {
-            "title": "Webb Makes First Detection of Crucial Carbon Molecule",
-            "url": "https://science.nasa.gov/missions/webb/webb-makes-first-detection-of-crucial-carbon-molecule/",
-            "published": "2023-06-26"
+            "title": "美国国家航空航天局：怎样区分各类星云",
+            "url": "https://science.nasa.gov/universe/stories/quick-reads/decoding-nebulae/"
           },
           {
-            "title": "Formation of the methyl cation by photochemistry in a protoplanetary disk",
-            "url": "https://www.nature.com/articles/s41586-023-06307-x",
-            "published": "2023-06-26"
+            "title": "美国国家航空航天局：行星状星云怎样形成",
+            "url": "https://science.nasa.gov/missions/hubble/stellar-voyage-of-a-butterfly-like-planetary-nebula/"
           }
         ],
-        "asOf": "2026-12-18"
+        "asOf": "2026-12-22"
       }
     },
     {
@@ -17268,15 +17266,15 @@
       ],
       "note": {
         "title": "现代补注：奥古斯都真的从二月拿走了一天吗？",
-        "text": "原书记录了一个流传很广的故事。按保留下来的罗马历法资料，在凯撒改革前，二月通常就只有28天，凯撒改革后也保留了这个月的平年长度。后来八月确实改用奥古斯都的名字，但现有证据不支持他为了把八月加到31天而从二月挪走一天。",
+        "text": "早期罗马历里的二月本来就比许多月份短，后来的儒略历也把闰日放在二月。八月后来确实用奥古斯都的名字命名，但现存的史料不足以证明他为了让八月有31天，从二月挪走了一天。月长何时变成今天的安排，史料并不完整。",
         "sources": [
+          {
+            "title": "牛津科学史博物馆：罗马历与儒略历",
+            "url": "https://www.mhs.ox.ac.uk/epact/article.php?ArticleID=19"
+          },
           {
             "title": "比利时皇家天文台：罗马历与儒略历",
             "url": "https://robinfo.oma.be/en/astro-info/calendar/the-roman-and-julian-calendars/"
-          },
-          {
-            "title": "芝加哥大学罗马百科：罗马历的月长",
-            "url": "https://penelope.uchicago.edu/encyclopaedia_romana/calendar/romancalendar.html"
           }
         ],
         "asOf": "2026-12-22"
@@ -17795,7 +17793,22 @@
           "sourceId": "物理_2:106",
           "historicalOrdinal": 110
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：看见更暗的星星，靠的是口径还是倍率？",
+        "text": "望远镜的物镜口径越大，就能从同一颗恒星收集到更多的光。换一只能放得更大的目镜，并不会让物镜收到更多光；能看到多暗的星，还受天空亮度、镜片损耗和眼睛适应黑暗的程度影响。原书的6米是当时大型望远镜的尺度，后来建成的加纳利大望远镜主镜直径约10.4米。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：望远镜怎样收集光",
+            "url": "https://science.nasa.gov/universe/telescopes-101/"
+          },
+          {
+            "title": "加纳利大望远镜：主镜与望远镜结构",
+            "url": "https://www.gtc.iac.es/gtc/gtc_es.php"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:133",
@@ -17918,7 +17931,22 @@
           "sourceId": "气象_1:009",
           "historicalOrdinal": 9
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：为什么主镜够大，还不一定拍得到附近的行星？",
+        "text": "有些大望远镜把许多镜片拼成主镜。每块镜片都要精密对齐，才能把星光聚到一起。要直接拍系外行星，还得把暗得多的行星从主星的强光里分辨出来。韦布望远镜的日冕仪会在仪器内部压低主星的光，让某些行星能在红外图像上显出来。能否拍到还和行星的亮度及它离主星看起来有多远有关。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：韦布望远镜的结构",
+            "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview/"
+          },
+          {
+            "title": "美国国家航空航天局：韦布的日冕仪怎样拍系外行星",
+            "url": "https://science.nasa.gov/blogs/webb/2023/03/24/how-webbs-coronagraphs-reveal-exoplanets-in-the-infrared/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:134",
@@ -18019,7 +18047,22 @@
           "sourceId": "气象_1:121",
           "historicalOrdinal": 127
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：为什么要反复拍同一片天空？",
+        "text": "原书说的玻璃底片可以积累微弱的星光。现在许多望远镜用电子探测器把收集的光存成数字图像。把多张照片对齐叠加，可以看见单张照片里太暗的天体；把不同时刻的照片互相比较，则可以找出位置移动或突然变亮的目标。鲁宾天文台就是用反复拍摄来追踪天空的变化。",
+        "sources": [
+          {
+            "title": "鲁宾天文台：巡天相机",
+            "url": "https://rubinobservatory.org/explore/how-rubin-works/technology/camera"
+          },
+          {
+            "title": "鲁宾天文台：观测天空中的变化",
+            "url": "https://rubinobservatory.org/explore/science-goals/transients"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:135",
@@ -18156,7 +18199,22 @@
           "sourceId": "医学_2:018",
           "historicalOrdinal": 19
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：多面天线合起来，等于一面同样大的天线吗？",
+        "text": "甚大阵把各面天线接收到的信号合起来，从它们的相位差等信息重建射电图像。相距越远的天线，通常越有助于分辨小的结构；能不能测到很弱的信号，则还要看天线真正收集信号的面积、接收机和观测时间。天线之间的空地不会接收信号。能看到多远，也取决于目标在所观测波段发出的辐射有多强。",
+        "sources": [
+          {
+            "title": "美国国家射电天文台：甚大阵的天线与观测",
+            "url": "https://www.vla.nrao.edu/genpub/overview/"
+          },
+          {
+            "title": "阿塔卡马大型毫米波阵列：射电干涉观测入门",
+            "url": "https://almascience.nrao.edu/documents-and-tools/cycle11/alma-science-primer"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     },
     {
       "sourceId": "天文_1:136",
@@ -18258,7 +18316,22 @@
           "sourceId": "动物_2:058",
           "historicalOrdinal": 59
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：空间望远镜都只在离地几百公里处吗？",
+        "text": "地球大气会吸收来自天体的绝大部分X射线，钱德拉等望远镜因此要在太空观测。不同任务选的轨道也不同。韦布望远镜绕日地第二拉格朗日点附近运行，距地球约150万公里。这样太阳和地球在它看来大致位于同一侧，遮阳板就能同时挡住两者的热和光。离开地球大气开辟了新的观测波段，但每台仪器仍只能观测自己设计的波段。",
+        "sources": [
+          {
+            "title": "美国国家航空航天局：X射线观测",
+            "url": "https://science.nasa.gov/ems/11_xrays/"
+          },
+          {
+            "title": "美国国家航空航天局：韦布的轨道",
+            "url": "https://science.nasa.gov/mission/webb/orbit/"
+          }
+        ],
+        "asOf": "2026-12-22"
+      }
     }
   ]
 }
