@@ -796,7 +796,18 @@
           "sourceId": "化学_1:105",
           "historicalOrdinal": 106
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：少起雾是因为内侧玻璃没那么冷",
+        "text": "双层窗中间夹着密封的空气或其他气体，能够减少两侧的热交换。冬天，靠车厢里的玻璃因此比较暖，潮湿空气碰到它时就没那么容易冷到结露。窗框缝隙漏风是另一回事，能否挡风还取决于窗框和密封条。",
+        "sources": [
+          {
+            "title": "美国能源部：窗户玻璃和密封结构",
+            "url": "https://www.energy.gov/energysaver/window-types-and-technologies"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:003",
@@ -924,25 +935,19 @@
         }
       ],
       "note": {
-        "title": "从热水瓶到国际空间站：真空中怎样散热？",
-        "text": "热水瓶想留住热量，空间站却需要把多余的热量送走。真空夹层大幅减弱了气体的导热和对流，但挡不住热辐射，所以瓶胆还要有反射层。国际空间站美国舱段则用舱内水回路把热量送到热交换器，再由舱外液氨回路把热量带到散热器，最后由散热器以红外辐射把热量送入太空。NASA 在 2026 年报告，一台先前停用的散热器于 2025 年 1 月重新接入系统，以增加散热能力。",
+        "title": "现代补注：真空能挡住气体传热，仍挡不住热辐射",
+        "text": "热水敞着时，热量既会被流动的水和空气带走，也会随水分蒸发而失去。塞子能减少热空气和水蒸气跑出，真空夹层能削弱气体导热和对流，反射层能减小热辐射。瓶口、瓶塞和连接内外层的固体仍会传热，所以热水还是会慢慢凉下来。空间站散热器所利用的，正是真空中也可以传递热量的辐射。",
         "sources": [
           {
-            "title": "Mechanisms of Heat Transfer",
+            "title": "OpenStax 大学物理：传热的三种方式",
             "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
           },
           {
-            "title": "Astronaut Mike Hopkins on Dec. 24 Spacewalk",
-            "url": "https://www.nasa.gov/image-article/astronaut-mike-hopkins-dec-24-spacewalk/",
-            "published": "2013-12-24"
-          },
-          {
-            "title": "ISS Radiator Face Sheet Anomaly Investigation and Return to Function",
-            "url": "https://ntrs.nasa.gov/citations/20260005213",
-            "published": "2026-07-12"
+            "title": "NASA：空间站散热器的运行和修复",
+            "url": "https://ntrs.nasa.gov/citations/20260005213"
           }
         ],
-        "asOf": "2026-12-18"
+        "asOf": "2026-12-23"
       }
     },
     {
@@ -1151,7 +1156,18 @@
           "sourceId": "化学_2:032",
           "historicalOrdinal": 32
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：炎热会抬高胎压，爆胎还要看车胎状态",
+        "text": "车胎体积变化不大时，里面的空气受热会使胎压升高。但夏天响一声漏气，也可能是外胎受损或被扎破，不能只归因于天气。给自行车打气时要同时看外胎和轮圈的标识与说明，以其中更低的限值为准。",
+        "sources": [
+          {
+            "title": "Schwalbe：自行车胎压和轮圈限制",
+            "url": "https://www.schwalbe.com/en/technology-faq/tire-pressure/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:006",
@@ -1353,7 +1369,18 @@
           "sourceId": "化学_2:067",
           "historicalOrdinal": 67
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：水变成蒸汽时会把油甩出来",
+        "text": "关键是水滴从热油吸热后很快汽化。蒸汽要占据远大于液态水的空间，膨胀时会把周围的热油推成飞溅的小滴。水滴即使没到锅底，也可能发生这种事。",
+        "sources": [
+          {
+            "title": "美国国家标准与技术研究院：水滴与热食用油的相互作用",
+            "url": "https://www.nist.gov/publications/interaction-liquid-droplet-pool-hot-cooking-oil-0"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:008",
@@ -1425,7 +1452,18 @@
           "sourceId": "动物_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：鸡蛋好不好剥，也跟新鲜程度有关",
+        "text": "非常新鲜的鸡蛋煮熟后，蛋白往往更容易黏在壳膜上。存放时二氧化碳逐渐从蛋壳逸出，蛋白的酸碱度随之改变，所以储存了一段时间的鸡蛋往往更好剥。冷水能帮助冷却，但不能只用蛋壳和蛋白的收缩差解释剥壳的难易。",
+        "sources": [
+          {
+            "title": "北卡罗来纳州立大学推广部：怎样剥煮熟的鸡蛋",
+            "url": "https://brunswick.ces.ncsu.edu/news/peeling-a-hard-cooked-egg/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:129",
@@ -1585,7 +1623,18 @@
           "sourceId": "物理_1:021",
           "historicalOrdinal": 22
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：无缝线路仍要承受钢轨热胀冷缩的力",
+        "text": "留缝的短轨可以在接头处略微伸缩。现代无缝线路把许多段钢轨焊成一条长轨，用扣件和道床等结构限制自由伸缩；温度变化仍会在钢轨里产生拉力或压力。原书举的长轨长度和接头间距不能当作现代无缝线路的统一标准。",
+        "sources": [
+          {
+            "title": "挪威铁路工程手册：连续焊接轨道",
+            "url": "https://railwayengineering.no/chapters/11-continuously-welded-track/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:010",
@@ -1695,7 +1744,18 @@
           "sourceId": "地学_1:087",
           "historicalOrdinal": 93
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：测温范围和响应快慢是两件事",
+        "text": "选择液柱温度计，要看液体在测量范围里是否保持液态，也要看仪器的刻度和准确度。读数多久能稳定，还取决于感温球大小、外壳和周围介质，不能只比较酒精和水银的比热。现代测温还常用电阻、热电偶等传感器。",
+        "sources": [
+          {
+            "title": "美国国家标准与技术研究院：怎样选择水银温度计的替代仪器",
+            "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/mercury-thermometer-alternatives/mercury-thermometer-3"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:011",
@@ -2033,7 +2093,18 @@
           "sourceId": "医学_1:057",
           "historicalOrdinal": 61
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：稀饭冒泡只说明局部很热",
+        "text": "锅底附近可以先沸腾，比较稠的稀饭却不容易上下翻动，所以表面的气泡不能告诉你整锅是否热透。剩饭和稀饭应尽快冷却并冷藏。即使后来重新煮到滚开，也不能补救在室温久放时已经形成的某些毒素。",
+        "sources": [
+          {
+            "title": "英国政府食品安全问答：米饭和剩菜再加热",
+            "url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:015",
@@ -2237,7 +2308,22 @@
           "sourceId": "植物_2:020",
           "historicalOrdinal": 20
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：当地气压决定水的沸点",
+        "text": "水在饱和蒸汽压达到周围压强时沸腾。在压强大致不变的开口锅里继续加热，主要会让更多水变成蒸汽。海平面气压会随天气变化，井下气压也取决于实际条件；原书的每千米升高 3 ℃只能当作粗略估算。",
+        "sources": [
+          {
+            "title": "国际水和水蒸气性质协会：水和蒸汽常见问题",
+            "url": "https://iapws.org/faqs/faq1"
+          },
+          {
+            "title": "OpenStax 化学：相变与饱和蒸汽压",
+            "url": "https://openstax.org/books/chemistry-atoms-first/pages/10-3-phase-transitions"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:017",
