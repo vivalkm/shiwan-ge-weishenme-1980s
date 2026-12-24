@@ -10661,7 +10661,18 @@
           "sourceId": "数学_1:115",
           "historicalOrdinal": 132
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：供电用直流，电动机仍可用交流",
+        "text": "早期电车常用直流电动机，因为当时比较容易调节起步和速度。现代电车可以先把架空线送来的直流变成频率可调的交流，再驱动交流电动机。看架空线用哪种电，不能直接判断电机用哪种电。",
+        "sources": [
+          {
+            "title": "Japan Railway & Transport Review：电动车组的电动机与驱动方式",
+            "url": "https://www.ejrcf.or.jp/jrtr/jrtr17/f40_technology.html"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:092",
@@ -10779,7 +10790,18 @@
           "sourceId": "化学_2:043",
           "historicalOrdinal": 43
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：两根线分别用于供电和回流",
+        "text": "无轨电车的橡胶轮胎不能像有轨电车的钢轮和钢轨那样给牵引电流提供回路，所以架空供电时需要两根线，电流经回线回到供电系统。配备车载电池的车型脱线后还能继续开一段。",
+        "sources": [
+          {
+            "title": "旧金山市政交通局：无轨电车",
+            "url": "https://www.sfmta.com/getting-around/muni/munis-electric-trolley-buses"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:093",
@@ -10852,7 +10874,18 @@
           "sourceId": "植物_1:107",
           "historicalOrdinal": 127
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：蓝绿色弧光从哪里来",
+        "text": "集电杆离开导线时，间隙里的气体可能被电离，短时间内继续导电。电弧中的原子和离子受到激发后会发光，铜质接触线带来的铜也能产生蓝绿色的光。绿色弧光不一定意味着导线正在燃烧。",
+        "sources": [
+          {
+            "title": "受电弓电弧的电学与光谱",
+            "url": "https://www.mdpi.com/1996-1073/16/3/1465"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:094",
@@ -10945,7 +10978,22 @@
           "sourceId": "化学_2:043",
           "historicalOrdinal": 43
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：断电后，铁芯的磁性通常会减弱",
+        "text": "通电时，线圈的磁场让铁芯里原本朝向不同的磁畴更多地朝同一方向排列，铁芯的磁性随之增强。电子的自旋是量子性质，不能想成小球绕轴旋转。断电后软磁铁芯的磁性大幅减弱，但也可能保留一点剩磁。",
+        "sources": [
+          {
+            "title": "OpenStax 大学物理：物质中的磁性",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"
+          },
+          {
+            "title": "OpenStax 化学：电子自旋",
+            "url": "https://openstax.org/books/chemistry/pages/6-3-development-of-quantum-theory"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:095",
@@ -11395,7 +11443,18 @@
           "sourceId": "气象_1:119",
           "historicalOrdinal": 125
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：低音效果还取决于振膜行程和箱体",
+        "text": "口径较大时，同样的振幅通常能推动更多空气，有利于产生较强的低音。小振膜可以用更大的行程弥补一部分，箱体还能减少振膜前后的低频声互相抵消。小扬声器没有统一的 150 赫兹下限。",
+        "sources": [
+          {
+            "title": "佐治亚州立大学 HyperPhysics：扬声器及箱体",
+            "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/Audio/spk2.html"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:099",
@@ -11486,7 +11545,32 @@
           "sourceId": "物理_1:101",
           "historicalOrdinal": 110
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：银灰色薄膜仍会吸收残余气体",
+        "text": "许多玻璃真空管里的银灰斑是含钡的吸气膜。它在造管时沉积到玻璃上，此后还能和残留或慢慢释放出来的一些气体反应，帮助维持真空。",
+        "sources": [
+          {
+            "title": "英国历史无线电学会馆藏：真空管吸气剂",
+            "url": "https://archive.bvws.org.uk/thevalvepage/valvetek/getter/getter.htm"
+          }
+        ],
+        "asOf": "2026-12-23"
+      },
+      "context": {
+        "text": "有些旧式电器里的电容在拔掉插头后仍可能存留电荷。观察银灰色吸气膜可用书中的插图或单独的展示样品。",
+        "warning": "旧式电子管收音机即使拔掉插头，内部电容也可能带电。请勿为了看电子管而拆开机壳。",
+        "blocks": [
+          "p001"
+        ],
+        "warningPinyin": "jiù shì diàn zǐ guǎn shōu yīn jī jí shǐ bá diào chā tóu nèi bù diàn róng yě kě néng dài diàn qǐng wù wèi le kàn diàn zǐ guǎn ér chāi kāi jī ké",
+        "sources": [
+          {
+            "label": "美国职业安全与健康管理局：电气设备中的残余储能",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+          }
+        ]
+      }
     },
     {
       "sourceId": "物理_2:100",
@@ -11633,7 +11717,18 @@
           "sourceId": "物理_1:093",
           "historicalOrdinal": 102
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：调高音量会多耗多少电",
+        "text": "音量提高时，扬声器通常要得到更多功率。整机增加多少耗电，还要看通电后即使没声音也在消耗多少，以及放大电路在这个音量下的效率。仅凭用了几只晶体管，不能判断这台收音机会多耗多少电。",
+        "sources": [
+          {
+            "title": "Analog Devices：音频放大器效率与输出功率",
+            "url": "https://www.analog.com/en/resources/analog-dialogue/articles/class-d-audio-amplifiers.html"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:102",
@@ -11744,7 +11839,22 @@
           "sourceId": "地学_1:087",
           "historicalOrdinal": 93
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：半导体中，电子和空穴都能导电",
+        "text": "在纯硅里，加热或照光能使一些电子跨过叫作带隙的能量差，从而能在材料里移动。电子离开的空位称为空穴；邻近电子依次填入，效果像带正电的空穴在移动。加入少量特定杂质也能改变两种载流子的数目，所以导电能力可以调节。",
+        "sources": [
+          {
+            "title": "OpenStax 大学物理：能带与带隙",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids"
+          },
+          {
+            "title": "OpenStax 大学物理：半导体与掺杂",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:103",
@@ -11835,7 +11945,22 @@
           "sourceId": "化学_1:124",
           "historicalOrdinal": 125
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：大功率射频设备也能使用晶体管",
+        "text": "一些原来用真空管的大功率设备，已改用多个固态放大模块合成输出。例如欧洲同步辐射装置用固态模块代替了部分速调管设备，也有大功率加速器仍使用速调管。工程上要根据频率、功率、效率和使用条件来选器件。",
+        "sources": [
+          {
+            "title": "欧洲同步辐射装置：大功率固态射频放大器",
+            "url": "https://www.esrf.fr/UsersAndScience/Publications/Highlights/2011/axs/axs3"
+          },
+          {
+            "title": "乌普萨拉大学：加速器射频技术综述",
+            "url": "https://cern.ch/ess-rf-systems/reports/ess-rf-development.pdf#page=9"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:104",
