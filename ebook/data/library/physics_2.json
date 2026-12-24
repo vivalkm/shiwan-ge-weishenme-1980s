@@ -12143,7 +12143,18 @@
           "sourceId": "物理_1:113",
           "historicalOrdinal": 122
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：电视伴音曾用模拟调频，也可随数字信号传送",
+        "text": "原书讲的是特定制式的模拟电视。收音机的调谐范围和调频方式都得合适，才可能收到伴音。数字电视会把声音和画面编码在同一个数字广播信号里；普通调频收音机即使调得到频段，也不能从中解码出声音。",
+        "sources": [
+          {
+            "title": "美国联邦通信委员会：数字电视与接收设备",
+            "url": "https://docs.fcc.gov/public/attachments/DOC-273677A1.pdf#page=1"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:106",
@@ -12298,7 +12309,22 @@
           "sourceId": "天文_1:078",
           "historicalOrdinal": 78
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：静止卫星并不能覆盖全球每个地方",
+        "text": "要使卫星总停在地面观察者同一个方向，它的轨道必须是赤道上空的圆轨道，绕行方向与地球自转相同，周期也要相同。从两极望出去，这样的卫星在地平线以下，多几颗也补不上这一空白。其他地方能收到哪些电视信号，还取决于天线照射的区域。",
+        "sources": [
+          {
+            "title": "NASA：卫星轨道",
+            "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit/"
+          },
+          {
+            "title": "美国国家海洋和大气管理局：静止轨道和极轨卫星",
+            "url": "https://www.noaa.gov/jetstream/weather-satellites"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:107",
@@ -12574,7 +12600,32 @@
           "sourceId": "医学_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：同一种反射，模拟和数字电视的表现不同",
+        "text": "模拟电视收到迟到的反射信号时，可能把同一轮廓画在旁边，形成重影。数字电视也会收到从不同路径来的信号，但能在一定程度上校正它们的影响。超出接收能力时，更可能丢失数据，导致画面出现方块、停住或消失。",
+        "sources": [
+          {
+            "title": "美国联邦通信委员会：地面数字电视的多径接收实验",
+            "url": "https://docs.fcc.gov/public/attachments/FCC-05-199A4.pdf#page=78"
+          }
+        ],
+        "asOf": "2026-12-23"
+      },
+      "context": {
+        "text": "架空电线附近搬动或转动室外天线时，金属部件碰到电线可能造成致命电击。",
+        "warning": "不要在架空电线附近安装或转动室外天线。金属天线碰到电线可能致命。",
+        "blocks": [
+          "p002"
+        ],
+        "warningPinyin": "bú yào zài jià kōng diàn xiàn fù jìn ān zhuāng huò zhuǎn dòng shì wài tiān xiàn jīn shǔ tiān xiàn pèng dào diàn xiàn kě néng zhì mìng",
+        "sources": [
+          {
+            "label": "美国消费品安全委员会：架空电线的触电风险",
+            "url": "https://www.cpsc.gov/Newsroom/News-Releases/2002/National-Electrical-Safety-Month-CPSC-Alerts-Consumers-To-Electrocution-Hazards-From-Overhead-Power-Lines"
+          }
+        ]
+      }
     },
     {
       "sourceId": "物理_2:110",
@@ -12639,7 +12690,18 @@
           "sourceId": "医学_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：隔行扫描的一场只有一半扫描线",
+        "text": "老式 625 线模拟电视先扫一场奇数线，再扫一场偶数线。每秒 50 场合成 25 个完整画面。周期干扰的频率若接近场频，干扰与扫描的相对时刻会缓慢改变，横条就像在屏幕上移动。",
+        "sources": [
+          {
+            "title": "VHF Communications：625 线电视的隔行扫描",
+            "url": "https://www.worldradiohistory.com/Archive-DX/VHF-Communications/VHF-COMM.1972.3.pdf#page=59"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:111",
@@ -12854,7 +12916,18 @@
           "sourceId": "天文_1:135",
           "historicalOrdinal": 136
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：旋转的磁头才能在磁带上记下画面的细节",
+        "text": "录音机通常让磁带滑过固定的磁头。录像信号变化更快，录像机让磁头飞快扫过磁带，使两者的相对速度提高。家用录像机常用的螺旋扫描，会在磁带上写下一条条斜着的磁迹。",
+        "sources": [
+          {
+            "title": "计算机历史博物馆：旋转磁头和螺旋扫描",
+            "url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:113",
@@ -12972,7 +13045,18 @@
           "sourceId": "物理_1:077",
           "historicalOrdinal": 85
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：蝙蝠能用回声定位，也能看见",
+        "text": "雷达用电波往返的时间测距离，蝙蝠可以借助声音的回声辨认周围环境。蝙蝠也有视力；对会回声定位的种类来说，视觉和听觉能在不同光照条件下互相补充。",
+        "sources": [
+          {
+            "title": "美国国家公园管理局：蝙蝠的视力和回声定位",
+            "url": "https://www.nps.gov/subjects/bats/myth-busters.htm"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:114",
@@ -13065,7 +13149,22 @@
           "sourceId": "物理_1:080",
           "historicalOrdinal": 88
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：雷达提供位置，进近还要靠导航信息",
+        "text": "地面监视雷达可以帮助管制员了解飞机的位置；现代系统还可以接收飞机主动广播的位置和高度。仪表着陆系统能给飞机提供跑道方向和下滑指示。管制员通过雷达观察并给飞行员口头引导，是多种做法中的一种。",
+        "sources": [
+          {
+            "title": "美国联邦航空管理局：广播式自动相关监视",
+            "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs410/ads-b"
+          },
+          {
+            "title": "美国联邦航空管理局：仪表着陆系统",
+            "url": "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gbng/ils"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:115",
@@ -13181,19 +13280,23 @@
       ],
       "note": {
         "title": "看得清，比放得大更重要",
-        "text": "原书解释了电子显微镜为什么能比普通光学显微镜看见更小的细节。不过，把一张模糊的图放大，并不会让它变清楚。2021年，研究人员用计算机把电子穿过晶体后形成的衍射图样重建成一张投影图。图上的亮点对应沿观察方向排列的一列列原子；在这次实验中，限制这些亮点清晰度的主要因素是原子本身的热振动。",
+        "text": "放大只能让图像变大，分辨率才决定两个相邻细节能不能分开。普通光学显微镜的分辨率和光的波长、镜头的收光能力有关；采用不同成像方式的超分辨荧光显微镜，能把过去分不开的细节区分开。2021 年，研究人员用电子显微镜记录电子穿过晶体后的衍射图样，再用计算机重建投影图。图上的亮点对应沿观察方向排列的一列列原子；这次实验里，影响亮点清晰度的主要因素是原子本身的热振动。",
         "sources": [
           {
-            "title": "Chen et al.: Electron ptychography achieves atomic-resolution limits set by lattice vibrations",
+            "title": "诺贝尔化学奖科学背景：超分辨荧光显微镜",
+            "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2014.pdf#page=3"
+          },
+          {
+            "title": "Chen 等：由晶格振动限定的电子显微分辨率",
             "url": "https://doi.org/10.1126/science.abg2533"
           },
           {
-            "title": "Cornell University: Cornell researchers see atoms at record resolution",
-            "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution",
+            "title": "康奈尔大学：原子成像的分辨率纪录",
+            "url": "https://news.cornell.edu/stories/2021/05/20/cornell-researchers-see-atoms-record-resolution",
             "published": "2021-05-20"
           }
         ],
-        "asOf": "2026-12-18"
+        "asOf": "2026-12-23"
       }
     },
     {
@@ -13422,7 +13525,18 @@
           "sourceId": "物理_1:036",
           "historicalOrdinal": 37
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：今天的可视电话把声音和画面分包传送",
+        "text": "早期的模拟可视电话常需要专门线路。现代视频通话把声音和画面压缩成数字数据，再拆成小包，经同一个网络连接传送。接收端用数据包里的时间信息把声音和画面对上。",
+        "sources": [
+          {
+            "title": "互联网工程任务组：实时音视频的媒体传输",
+            "url": "https://datatracker.ietf.org/doc/rfc8095/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:118",
@@ -13542,7 +13656,18 @@
           "sourceId": "化学_1:124",
           "historicalOrdinal": 125
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：集成度表示能装下多少元件",
+        "text": "小、中、大规模是早期用来描述集成度的粗略称呼，分界会随用途和技术改变。随着器件缩小，同样面积可以布置更多晶体管；计算机历史博物馆馆藏的一款处理器已包含约 18 亿只晶体管。",
+        "sources": [
+          {
+            "title": "计算机历史博物馆：AMD Opteron 6100 芯片",
+            "url": "https://www.computerhistory.org/revolution/artifact/272/1346"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:119",
