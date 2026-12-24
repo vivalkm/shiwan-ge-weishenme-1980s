@@ -8967,7 +8967,18 @@
           "sourceId": "数学_1:095",
           "historicalOrdinal": 108
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：油罐车防静电，不能只靠拖地铁链",
+        "text": "燃油流动时可能积累静电，放电产生的火花可能点燃油气。专业装卸规程会专门控制设备之间的电势差，避免静电积累。原书的拖地铁链不能代替这些措施。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：易燃液体的装卸保护",
+            "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.106"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:076",
@@ -9050,7 +9061,18 @@
           "sourceId": "气象_1:068",
           "historicalOrdinal": 70
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：避雷针给雷电流一条通向大地的路",
+        "text": "装了避雷针，建筑仍可能遭雷击。屋顶的接闪装置接住闪电，导体把雷电流引到大地，减少电流穿过建筑物造成的损害。防雷靠整个系统，不能指望针尖把雷云的电放光。",
+        "sources": [
+          {
+            "title": "美国国家气象局：建筑防雷系统",
+            "url": "https://www.weather.gov/safety/lightning-rods"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:077",
@@ -9151,7 +9173,18 @@
           "sourceId": "医学_2:006",
           "historicalOrdinal": 6
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：测出光有多强，还不等于测出颜色",
+        "text": "普通光传感器只有一路信号，弱一些的绿光可能与强一些的红光给出相同读数。色度计可用多个滤光通道分别测量，再比较读数；光谱仪则分开许多波长来测。用仪器比较物体颜色时，还要考虑照明条件。",
+        "sources": [
+          {
+            "title": "美国国家标准局：三通道光电色度测量",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular429.pdf"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:078",
@@ -9242,7 +9275,22 @@
           "sourceId": "物理_1:030",
           "historicalOrdinal": 31
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：真空里同速，通过材料时可能不同",
+        "text": "无线电波和可见光都是电磁波，在真空中的传播速度相同，约每秒 30 万公里。在玻璃等材料中，传播速度会受到材料和频率影响；棱镜能分开不同颜色的光，就与这种差别有关。无线电波也不限于几兆赫以下。",
+        "sources": [
+          {
+            "title": "OpenStax 大学物理：电磁波谱",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum"
+          },
+          {
+            "title": "OpenStax：棱镜和色散",
+            "url": "https://openstax.org/books/college-physics-ap-courses/pages/25-5-dispersion-the-rainbow-and-prisms"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:079",
@@ -9343,7 +9391,22 @@
           "sourceId": "地学_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：空穴会移动，原子不必跟着跑",
+        "text": "空穴是半导体里本可被电子占据的位置空了。邻近的电子补上这个位置，原先的位置又空出来，效果像带正电的空位在移动。不同材料里的载流子对温差的反应不同，产生的电压方向和大小也可能不同。金属热电偶的电压虽小，仍能用来测温。",
+        "sources": [
+          {
+            "title": "OpenStax 大学物理：半导体与掺杂",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping"
+          },
+          {
+            "title": "美国国家标准与技术研究院：热电偶",
+            "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/mercury-thermometer-alternatives/mercury-thermometer-5"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:080",
@@ -9444,7 +9507,22 @@
           "sourceId": "地学_1:013",
           "historicalOrdinal": 13
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：水电站不都需要大水库",
+        "text": "水力发电让水流驱动水轮机，发电能力受水量和落差影响。有些电站利用河道原有的落差引水，不必用大型水库蓄水。波浪发电另用装置从海浪的运动中取能，发电量随海况变化，环境影响要按地点和装置评估。",
+        "sources": [
+          {
+            "title": "美国能源部：水电站的类型",
+            "url": "https://www.energy.gov/cmei/water/types-hydropower-plants"
+          },
+          {
+            "title": "美国能源部：海洋能的潜在环境影响",
+            "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/doe_eisa_633b.pdf"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:081",
@@ -9553,7 +9631,22 @@
           "sourceId": "化学_1:077",
           "historicalOrdinal": 78
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：电荷还在，电能已经变成光、热或运动",
+        "text": "电路里的电荷本来就存在。发电机把转动的机械能转成电能，用电器再把电能转为光、热或运动。家里的交流电让导线中的电荷来回移动；电厂要持续供电，就得继续从水流、风或燃料等来源取得能量。",
+        "sources": [
+          {
+            "title": "美国能源信息署：电怎样产生",
+            "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+          },
+          {
+            "title": "美国能源信息署：电怎样送到用户",
+            "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:082",
@@ -9617,7 +9710,18 @@
           "sourceId": "动物_1:122",
           "historicalOrdinal": 125
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：漏电还没熔断保险丝，也可能使人触电",
+        "text": "电流可以沿受潮的绝缘层、金属外壳或接触外壳的人流到地面。即使电流还没大到能熔断保险丝，也可能造成伤害。漏电保护装置会比较线路送出和流回的电流，发现其中一部分从其他路径流走时就切断电路。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：漏电保护装置",
+            "url": "https://www.osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters/"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:083",
@@ -9703,6 +9807,17 @@
         "excludeFromSearch": [
           "p002"
         ]
+      },
+      "note": {
+        "title": "现代补注：零线和保护地线各有作用",
+        "text": "零线可以在设备正常工作时承载电流；保护地线用于故障时保护，正常情况下不承担这种工作电流。原书把两者混称为「地线或零线」，容易让人误以为零线可以碰。不能根据一根线的名称判断它是否安全。",
+        "sources": [
+          {
+            "title": "美国职业安全与健康管理局：电气术语",
+            "url": "https://www.osha.gov/electrical/glossary"
+          }
+        ],
+        "asOf": "2026-12-23"
       }
     },
     {
@@ -10163,7 +10278,18 @@
           "sourceId": "天文_1:031",
           "historicalOrdinal": 31
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：灯还亮着，外壳破损也可能有危险",
+        "text": "放电逐渐提高灯内的温度和水银蒸气压，水银灯才逐渐变亮。带外玻壳的汞灯还靠外壳挡住有害紫外线。发现外壳破损而灯仍亮着，应远离并通知负责管理的人。",
+        "sources": [
+          {
+            "title": "美国食品药品监督管理局：汞蒸气灯外壳与紫外线",
+            "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/mercury-vapor-lamps-mercury-vapor-light-bulbs"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:088",
@@ -10255,7 +10381,18 @@
           "sourceId": "动物_1:039",
           "historicalOrdinal": 39
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：氙灯像日光，因为可见光谱覆盖得宽",
+        "text": "氙是单原子气体。氙弧灯能产生覆盖可见光区的宽谱光，其中也有较强的谱线。太阳模拟器有时用氙灯作光源，再用滤光片匹配需要的太阳光谱。",
+        "sources": [
+          {
+            "title": "Newport：氙弧灯光谱及用途",
+            "url": "https://www.newport.com/p/6272"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:089",
@@ -10383,7 +10520,18 @@
           "sourceId": "天文_1:048",
           "historicalOrdinal": 48
         }
-      ]
+      ],
+      "note": {
+        "title": "现代补注：卤素循环能减轻灯壁发黑",
+        "text": "钨蒸发后与卤素形成化合物，化合物在靠近热灯丝时分解，钨就重新沉积。这能让灯壁保持透明，但钨未必恰好回到灯丝变细的地方，灯丝仍会老化、断裂。",
+        "sources": [
+          {
+            "title": "岛津：卤钨灯的原理和光谱",
+            "url": "https://www.ssi.shimadzu.com/service-support/faq/uv-vis/instrument-design/4/index.html"
+          }
+        ],
+        "asOf": "2026-12-23"
+      }
     },
     {
       "sourceId": "物理_2:090",
