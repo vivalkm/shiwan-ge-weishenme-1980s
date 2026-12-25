@@ -75,12 +75,13 @@
         const lookup = {};
         if (article.author) lookup.author = article.author;
         const excluded = new Set(article.context?.excludeFromSearch);
-        const captions = [], formulas = [], tables = [], ends = [];
+        const captions = [], formulas = [], tables = [], ends = [], ids = [];
         let body = '';
         for (const block of article.blocks) {
           if (excluded.has(block.id) || !block.text) continue;
           body += block.text;
           ends.push(body.length);
+          ids.push(block.id);
           if (block.kind === 'illustration' || block.kind === 'caption') captions.push(block.text);
           if (block.kind === 'equation') formulas.push(block.text);
           if (block.kind === 'table') tables.push(block.text);
@@ -91,6 +92,8 @@
         if (captions.length) lookup.caption = [...new Set(captions)];
         if (formulas.length) lookup.formula = [...new Set(formulas)];
         if (tables.length) lookup.table = [...new Set(tables)];
+        if (article.note) lookup.note = [article.note.title, article.note.text].filter(Boolean);
+        if (ids.length) lookup.bodyIds = ids;
         if (ends.length > 1) lookup.bodyEnds = ends.slice(0, -1);
         fields[article.sourceId] = lookup;
         rows.push([volume.meta.id, article.page, article.title, body,

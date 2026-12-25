@@ -26,7 +26,8 @@
     <div class="shelf-intro">
       <h1 id="shelf-title" tabindex="-1">十万个<span>为什么</span></h1>
       <p>从身边的动物和植物，到遥远的星空。选一本书，翻开一个问题。</p>
-      <button type="button" id="shelf-browse">浏览书架 <span aria-hidden="true">↓</span></button>
+      <div id="shelf-search"></div>
+      <a class="shelf-browse" href="#shelf-heading" id="shelf-browse">浏览书架 ↓</a>
     </div>
     <div class="shelf-feature" aria-hidden="true">
       <img src="assets/covers/plants_1.jpg" alt="" loading="lazy">
@@ -52,6 +53,7 @@
     <select class="vol-select" id="vol-select" title="切换册"></select>
     <span class="vol-name" id="vol-name">动物（上）</span>
     <button class="tool toc-toggle" id="btn-toc" aria-controls="sidebar" aria-expanded="false"><span class="hamb" aria-hidden="true">☰</span> 目录</button>
+    <button class="tool" id="btn-search" aria-controls="sidebar" aria-expanded="false">搜索</button>
     <div class="tools">
       <button class="tool" id="btn-pinyin" title="为正文逐字标注汉语拼音">拼音</button>
       <button class="tool size-btn active" data-size="1" title="标准字号">小</button>
@@ -63,7 +65,8 @@
   <div class="layout no-toc" id="layout">
     <aside class="sidebar" id="sidebar" aria-label="检索与目录" inert>
       <div class="side-search">
-        <input id="search" type="search" placeholder="搜索全部册：标题、作者、原文" aria-label="全库检索" autocomplete="off">
+        <input id="search" type="search" placeholder="搜索标题、作者、原文或补注" aria-label="全库检索" autocomplete="off">
+        <select id="search-volume" aria-label="按书册筛选搜索结果" hidden></select>
       </div>
       <div class="toc-head"><span id="toc-count">— 篇</span><a id="export-index" hidden target="_blank" rel="noopener">全书目录 ↗</a></div>
       <nav class="toc-list" id="toc-list" aria-label="本册篇目与检索结果"></nav>

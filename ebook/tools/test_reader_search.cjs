@@ -59,6 +59,19 @@ test('Chinese substring and ordered nearby title keywords', () => {
   assert.deepEqual(ranked(rows,null,'分子 原子'),[[stable(1),'title']]);
   assert.deepEqual(ranked(rows,null,'原子 分子'),[]);
 });
+test('library search supports reversed Chinese keywords, note matches, block IDs and volume filters', () => {
+  const rows = [row(1, '太阳上的黑子是什么？', '演示。光合作用。'), row(2, '电脑')];
+  rows[1][0] = '另一册';
+  const fields = {
+    [stable(1)]: {bodyEnds:['演示。'.length], bodyIds:['intro', 'photosynthesis']},
+    [stable(2)]: {note:['以 AlphaZero 为例。']}
+  };
+  const records = S.prepare(rows, fields);
+  assert.equal(S.search(records, S.query('黑子 太阳')).hits[0].kind, 'title');
+  assert.equal(S.search(records, S.query('光合作用')).hits[0].blockId, 'photosynthesis');
+  assert.equal(S.search(records, S.query('AlphaZero'), 18, '另一册').hits[0].kind, 'note');
+  assert.equal(S.search(records, S.query('光合作用'), 18, '另一册').total, 0);
+});
 test('literal scientific notation and unit case remain distinct', () => {
   const rows=[row(1,'公式'),row(2,'单位'),row(3,'公式差异')];
   const f={[stable(1)]:{formula:['A×B=4', 'm² − 1']},[stable(2)]:{table:['3 mA', 'NaCl', '150 s']},

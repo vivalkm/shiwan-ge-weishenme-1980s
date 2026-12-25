@@ -37,6 +37,14 @@ button{font-family:inherit;cursor:pointer}
 .side-search input{width:100%;border:1px solid #dfe7e3;border-radius:6px;padding:10px 12px;font-size:13px;background:#fff;outline:none;font-family:var(--ui)}
 .side-search input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(15,122,96,.08)}
 .side-search input::placeholder{color:var(--muted);opacity:1}
+.side-search select{width:100%;margin-top:8px;padding:7px;border:1px solid var(--line);border-radius:6px;background:#fff;color:inherit;font:inherit}
+.search-more{display:block;margin:10px auto 0;border:1px solid var(--line)}
+.search-target{scroll-margin:16px;outline:2px solid #d9ad50;outline-offset:4px;border-radius:3px}
+::highlight(reader-search-hit){background:#ffe4a0;color:#302315}
+#shelf-search .sidebar{position:static;width:100%;background:#fffdf7;box-shadow:none;border:1px solid #dacdbb;border-radius:8px}
+#shelf-search .side-search{padding:8px}
+#shelf-search .toc-head,#shelf-search .side-foot,#shelf-search .search-idle .toc-list{display:none}
+#shelf-search .toc-list{max-height:22rem}
 .toc-head{display:flex;justify-content:space-between;padding:6px 18px 10px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line)}
 .toc-list{flex:1;overflow-y:auto;padding:8px 8px 24px;scrollbar-width:thin}
 .toc-item{display:flex;align-items:baseline;gap:8px;padding:7px 10px;border-radius:5px;font-size:13.5px;line-height:1.5;color:#394441;text-decoration:none;border-left:3px solid transparent}
@@ -257,11 +265,12 @@ a.link-row:focus-visible, a.global-item:focus-visible { outline:2px solid var(--
 }
 .shelf-intro h1 span{display:block;color:var(--shelf-red)}
 .shelf-intro p{color:var(--shelf-muted);line-height:1.85;font-size:15px;max-width:23em;margin:0 0 24px}
-#shelf-browse{
+.shelf-browse{
   display:inline-flex;align-items:center;gap:18px;background:var(--shelf-red);
-  color:white;border:0;border-radius:4px;padding:11px 16px;font-weight:650;font-size:14px;
+  color:white;border:0;border-radius:4px;padding:8px 12px;margin-top:12px;
+  font-weight:650;font-size:14px;text-decoration:none;
 }
-#shelf-browse:hover{background:#782016}
+.shelf-browse:hover{background:#782016}
 .shelf-feature{
   height:clamp(240px,31vw,365px);position:relative;isolation:isolate;
   background:radial-gradient(ellipse at 57% 62%,#e2c9a8 0%,#efe1cc 63%,#f4e9da 100%);

@@ -6,8 +6,8 @@
 })(typeof window === 'object' ? window : globalThis, function () {
   'use strict';
 
-  const focus = ['author', 'caption', 'formula', 'table'];
-  const rank = {'exact-title': 4, title: 3, author: 2, caption: 2, formula: 2, table: 2, body: 1, context: 0};
+  const focus = ['author', 'caption', 'formula', 'table', 'note'];
+  const rank = {'exact-title': 4, title: 3, author: 2, caption: 2, formula: 2, table: 2, body: 1, note: 1, context: 0};
   const identifiers = /[A-Za-z0-9_]/;
   const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
   const object = v => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -77,6 +77,19 @@
       if (spans.length !== q.terms.length) continue;
       if (!best || (prev - begin) < width(best)) best = {value, start, end, literal: false, ranges: spans};
     }
+    if (best || !q.unordered) return best;
+    for (const anchor of q.terms) {
+      for (let begin = find(s, anchor, start, end, start); begin >= 0;
+        begin = find(s, anchor, begin + 1, end, start)) {
+        const ranges = q.terms.map(term => {
+          const at = term === anchor ? begin : find(s, term, begin, end, start, begin + limit);
+          return [at, at + term.length];
+        }).sort((a, b) => a[0] - b[0]);
+        if (ranges[0][0] < 0 || ranges.some((r, i) => i && r[0] < ranges[i - 1][1])) continue;
+        const candidate = {value, start, end, literal:false, ranges};
+        if (!best || width(candidate) < width(best)) best = candidate;
+      }
+    }
     return best;
   }
 
@@ -100,8 +113,10 @@
       if (!indices.has(id) || !object(side)) throw Error('search metadata is outside reader scope');
       for (const [k, v] of Object.entries(side)) {
         if (k === 'author' && typeof v === 'string') continue;
-        if (['caption', 'formula', 'table'].includes(k) && Array.isArray(v) &&
+        if (['caption', 'formula', 'table', 'note'].includes(k) && Array.isArray(v) &&
           v.every(s => typeof s === 'string')) continue;
+        if (k === 'bodyIds' && Array.isArray(v) && v.length === (side.bodyEnds?.length || 0) + 1 &&
+          v.every(id => typeof id === 'string' && id)) continue;
         if (k === 'bodyEnds' && Array.isArray(v)) {
           const raw = indices.get(id)[3];
           let prior = 0;
@@ -130,6 +145,7 @@
       }
       const body = valueOf(typeof row[3] === 'string' ? row[3] : '');
       return {row, order, title: valueOf(row[2]), body, focused, scoped: !!fields,
+        bodyIds: meta?.bodyIds || [],
         bodyEnds: meta && meta.bodyEnds ? meta.bodyEnds.concat(body.raw.length) : [body.raw.length]};
     });
   }
@@ -140,11 +156,16 @@
       a.order - b.order;
   }
 
-  function search(records, q, limit = 18) {
+  function search(records, q, limit = 18, volume = '') {
     if (!q) return {total: 0, hits: []};
+    if (!q.tight && q.terms.every(term => /^\p{Script=Han}{2,}$/u.test(term)) &&
+      new Set(q.terms).size === q.terms.length && records.some(record => record.scoped)) {
+      q = {...q, unordered: true};
+    }
     const hits = [];
     for (const record of records) {
-      const {row, title, focused, body, bodyEnds, scoped, order} = record;
+      const {row, title, focused, body, bodyEnds, bodyIds, scoped, order} = record;
+      if (volume && row[0] !== volume) continue;
       const hit = (kind, m, whole = false) => ({row, kind, match: m, whole, order});
       let m = match(title, q, 0, title.raw.length, 44);
       if (m || (q.title && exactTitle(title.norm) === q.title)) {
@@ -160,12 +181,12 @@
         const h = hit(field.kind, m, field.value.norm.trim().replace(/ +/g, ' ') === q.text);
         if (!best || better(h, best) < 0) best = h;
       }
-      if (best) { hits.push(best); continue; }
+      if (best && best.kind !== 'note') { hits.push(best); continue; }
       let start = 0;
-      for (const end of bodyEnds) {
+      for (const [i, end] of bodyEnds.entries()) {
         m = match(body, q, start, end, 86);
         if (m) {
-          const h = hit('body', m);
+          const h = {...hit('body', m), blockId:bodyIds[i]};
           if (!best || better(h, best) < 0) best = h;
         }
         start = end;
@@ -177,10 +198,10 @@
         for (const [prefix, suffix] of q.splits) {
           if (!match(title, prefix, 0, title.raw.length, 44)) continue;
           start = 0;
-          for (const end of bodyEnds) {
+          for (const [i, end] of bodyEnds.entries()) {
             m = match(body, suffix, start, end, 65);
             if (m) {
-              const h = hit('context', m);
+              const h = {...hit('context', m), blockId:bodyIds[i]};
               if (!best || better(h, best) < 0) best = h;
             }
             start = end;
