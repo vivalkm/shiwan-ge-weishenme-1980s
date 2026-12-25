@@ -246,7 +246,8 @@
       return '<a class="link-row" data-i="' + i + '" href="' + esc(href) + '"' +
         (internal ? '' : ' target="_blank" rel="noopener"') + '><span class="lt">' + esc(l.t) +
         '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· 第 ' + l.p +
-        ' 页 · ' + (l.c === '原书参见' ? '原书参见' : '关联「' + esc(l.c) + '」') + '</span></a>';
+        ' 页' + (l.reason ? '' : ' · ' + (l.c === '原书参见' ? '原书参见' : '关联「' + esc(l.c) + '」')) +
+        '</span>' + (l.reason ? '<span class="lm related-reason">' + esc(l.reason) + '</span>' : '') + '</a>';
     }).join('');
     var html = rows ? '<section class="note-card related-reading" aria-labelledby="related-reading-heading">' +
       '<h2 id="related-reading-heading">延伸阅读 · 相关篇目</h2>' + rows + '</section>' : '';
@@ -679,7 +680,7 @@
     if (related.length) {
       html += '<h2>延伸阅读 · 相关篇目</h2><div class="pi">' + related.map(function (l) {
         return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) +
-          (l.c === '原书参见' ? '（原书参见）' : '（关联「' + esc(l.c) + '」）');
+          (l.reason ? ' — ' + esc(l.reason) : l.c === '原书参见' ? '（原书参见）' : '（关联「' + esc(l.c) + '」）');
       }).join('；') + '</div>';
     }
     $('print-area').innerHTML = html;
