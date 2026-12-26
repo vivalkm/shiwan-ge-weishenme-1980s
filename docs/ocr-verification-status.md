@@ -137,7 +137,9 @@
 
 | 031–032 | `031-p084-ocr-13.svg`、`032-foam-extinguisher.png`、`032-acid-soda-extinguisher.png`、`032-vehicle-extinguisher.png`。核对两种燃烧状态及三种灭火器的引线、液面和药剂位置，用标准字体重排三图的「碳酸氢钠」。 | 对照 PDF 第 84、86、88、89 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 57 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《为什么煤气厂送来的煤气总有股臭味？》的 `034-gas-odor-illustration.png`（PDF 第 93 页）继续。
+| 034–036 | `034-gas-odor-illustration.png`、`035-stove-venting-comparison.png`、`036-acid-exothermic.png`、`036-glucose-heat.png`、`036-glucose-spoon.png`。核对煤气图的「有机硫和苯」「煤气」、通风图的两处烟气路线，以及葡萄糖和硫酸各图的构图与符号。所有汉字和化学式用标准字体排版 | 对照 PDF 第 93、94、96 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+化学上册已替换 62 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《一匙糖为什么能把整杯水变甜？》首图 `037-p098-ocr-01.svg`（PDF 第 98 页）继续。
 
 ### 文末插图归位
 
