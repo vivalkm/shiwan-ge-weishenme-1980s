@@ -23,8 +23,9 @@
 | 动物上册 030–033 | 替换 `030-sea-cucumber-habitat.png`、`031-sea-cucumber-defense.png`、`032-spider-bridge.png`、`033-spider-prey.png`。按原书第 72、73、75、76 页核对，保留海参栖地剖面、海参排出防御丝的方向、蜘蛛搭网的三幅步骤和网中猎物的位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 034–037 | 替换 `034-mite-migration.png`、`034-red-spider-mite.png`、`035-spider-insect-anatomy.png`、`037-insect-mouth-and-antennae.png`。按原书第 78、79、82 页核对，保留红蜘蛛由田边杂草向棉株迁移的箭头、螨的八条腿，并逐字核对蜘蛛、昆虫的体区和口器标注及两种触角名称。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 037–038 | 替换 `037-antenna-comparison.png`、`037-hearing-location.png`、`037-bat.png`、`037-moths.png`、`038-sound-organs.png`。按原书第 83、84、86 页核对，复核蚊、蜜蜂、蝶的触角名称和形状、两处听觉器官的指示位置、蝙蝠与三只蛾的构图，以及发声器放大图的标注。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 039–042 | 替换 `039-insects-at-lamp.png`、`039-light-trap.png`、`041-insect-in-sun.png`、`042-feigning-death.png`。按原书第 87、88、90、92 页核对，保留灯下虫群、诱虫灯结构、土栖昆虫失水箭头及昆虫从叶上跌落卷曲的三个姿态。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 039，`039-insects-at-lamp.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 044，`044-amber-specimens.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
