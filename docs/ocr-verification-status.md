@@ -37,8 +37,9 @@
 | 动物上册 073–074 | 替换 `072-hairstreak-and-skipper.png`、`072-brush-footed-butterfly.png`、`073-moth-stages.png`、`073-butterfly-stages.png`、`073-day-butterfly.png`、`073-night-moth.png`。按 PDF 第 142–145 页核对，确认灰蝶、弄蝶、蛱蝶的原有标注与主要翅纹，两组发育图各保留三阶段与两支向下箭头，昼蝶和夜蛾保留原来的日月与花叶构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 075–078 | 替换 `074-butterfly-at-paper.png`、`074-butterflies-at-cabbage.png`、`075-butterfly-observation.png`、`076-silkworm-and-mulberry.png`、`077-silk-gland.png`、`077-silkworm-on-leaf.png`。按 PDF 第 146–148、150 页核对，保留菜粉蝶与气味线、观察图中两只蝴蝶和探针接触处、桑叶对蚕的气味示意，以及丝腺的走向、引线和原标注。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 079–082 | 替换 `078-cocoon-life-cycle.png`、`079-male-female-silkworms.png`、`080-silkworm-moth-eggs.png`、`143-corn-borer-and-stalk.png`、`143-burning-stalks.png`。按 PDF 第 152–155 页核对，保留家蚕结茧的四幅形态、雌雄对照图的箭头和卵块、蚕蛾及卵粒，以及玉米螟成虫与茎内两条幼虫的相对位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 083–085 | 替换 `081-bagworm-on-branch.png`、`081-bagworm-case.png`、`082-stinging-caterpillar.png`、`082-caterpillar-sting.png`、`144-butterfly-in-flight.png`、`144-fly-and-mosquito.png`。按 PDF 第 156、158、159 页核对，保留蓑蛾虫囊的悬挂位置与幼虫露出方向、刺蛾幼虫的刺毛及原图场景，并核对飞行凤蝶、蝇与蚊的轮廓。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 083，`081-bagworm-on-branch.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 087，`084-fly-and-hairs.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
