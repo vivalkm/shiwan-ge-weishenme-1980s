@@ -126,7 +126,9 @@
 | 013–015 | `013-discharge-color-plate.png`、`013-discharge-tube.png`、`013-neon-star.png`、`015-water-heavy-water-boiling.png`、`015-water-heavy-water-composition.png`。核对霓虹灯五种发光颜色对应的标注与管内气体、弯管的两极，以及重水图的 `H₂O`、`D₂O`、`100°C` 和 `101.4°C` | 对照 PDF 第 47、48、53 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 016–018 | `016-hydrogen-fuel-cartoon.png`、`016-water-molecule-decomposition.png`、`017-coal-comparison.png`、`017-fusion-concept.png`、`018-p060-ocr-14.svg`、`018-p060-ocr-15.svg`。核对水分子的 `H`、`O` 和分解箭头、氘与氦的标注、原书煤量比数及十辆小车，以及水垢图的「碳酸氢镁」「碳酸氢钙」、水面和锅底沉积 | 对照 PDF 第 55、56、58、60 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 32 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。水电解图 `014-water-electrolysis.png`（PDF 第 50 页）初稿画成等高水位，暂留原图，另候复核重绘稿。下一批从《明矾为什么能净水？》搅拌图 `019-p062-ocr-01.svg`（PDF 第 62 页）继续。
+| 014 补验 | `014-water-electrolysis.png`。二稿恢复两管水位高度差，核对左侧标注「氧」与正极符号、右侧标注「氢」、管路与电源接线。 | 对照 PDF 第 50 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+化学上册已替换 33 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。下一批从《明矾为什么能净水？》搅拌图 `019-p062-ocr-01.svg`（PDF 第 62 页）继续。
 
 ### 文末插图归位
 
