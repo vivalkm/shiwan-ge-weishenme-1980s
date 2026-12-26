@@ -27,8 +27,9 @@
 | 动物上册 044–045 | 替换 `044-amber-specimens.png`、`044-pine-tree.png`、`044-amber-inclusions.png`、`045-clothes-moth.png`、`045-airing-clothes.png`。按原书第 95–97 页核对，保留两组琥珀中各个虫体的位置、松树枝干和树脂痕迹、衣蛾及幼虫图和晾晒衣物的原构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 046–048 | 替换 `046-dragonfly-pair.png`、`046-dragonfly-water.png`、`047-dragonfly-development.png`、`048-mayfly.png`、`048-mayfly-habitat.png`。按 PDF 第 98–101 页核对，保留蜻蜓配对环的两处连接、点水时腹端与水面的接触、蜕羽与水下稚虫的位置，以及蜉蝣的三条尾丝与水边场景。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 049–051 | 替换 `049-cockroaches.png`、`050-termite-damage.png`、`050-termite-castes.png`、`051-termite-nest.png`、`051-termites-emerging.png`、`051-termite-wings.png`。按 PDF 第 102、104–106 页核对，保留蟑螂的气味示意线、木材蛀痕、白蚁巢和群飞场景，逐字确认工蚁、兵蚁、雄蚁、雌蚁及白蚁寄生原虫标注，并核对三片脱落翅的位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 052–054 | 替换 `052-distant-locust-swarm.png`、`052-locust-swarm.png`、`053-locust-egg-laying.png`、`054-mole-cricket.png`、`054-jumping-locusts.png`。按 PDF 第 107–109、111 页核对，保留两幅蝗群远近景、蝗虫产卵瓣和土中卵块的相对位置、蝼蛄的铲状前足以及蝗虫的跳跃姿态。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 052，`052-distant-locust-swarm.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 055，`055-cricket.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
