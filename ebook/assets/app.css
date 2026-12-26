@@ -107,6 +107,8 @@ button{font-family:inherit;cursor:pointer}
 .body-table-scroll th,.body-table-scroll td{padding:4px 9px;border:1px solid var(--line);text-align:center}
 .body-structured-asset{text-align:center;text-indent:0!important}
 .body-structured-asset img{max-width:90%;max-height:300px;object-fit:contain}
+figure.body-structured-asset{margin:1em 0}
+figure.body-structured-asset figcaption{font-family:var(--ui);font-size:.85em;color:var(--muted);line-height:1.5}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:pre}
 .art-head{font-family:var(--ui);font-size:19px;font-weight:600;color:var(--green-d);text-align:center;margin:1.1em 0 .8em;line-height:1.6}
 .art-head small{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:4px}
