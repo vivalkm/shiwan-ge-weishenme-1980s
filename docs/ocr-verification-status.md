@@ -40,8 +40,9 @@
 | 动物上册 083–085 | 替换 `081-bagworm-on-branch.png`、`081-bagworm-case.png`、`082-stinging-caterpillar.png`、`082-caterpillar-sting.png`、`144-butterfly-in-flight.png`、`144-fly-and-mosquito.png`。按 PDF 第 156、158、159 页核对，保留蓑蛾虫囊的悬挂位置与幼虫露出方向、刺蛾幼虫的刺毛及原图场景，并核对飞行凤蝶、蝇与蚊的轮廓。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 087–091 | 替换 `084-fly-and-hairs.svg`、`085-flies.svg`、`086-flesh-fly.svg`、`087-clothing.svg`、`088-mouthparts.svg`、`088-on-plant.svg`。按 PDF 第 162–167 页核对，保留苍蝇体毛放大图、麻蝇与幼虫、衣色对照，以及雌雄蚊的触角、口器和标注。此批沿用原 SVG 文件名和画布尺寸，更新其中嵌入的位图；同名备份保留完整原 SVG。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 092–094 | 替换 `089-mosquito-flight.svg`、`089-swarm.svg`、`090-mosquito.svg`、`090-outdoors.svg`、`091-wasp-on-leaf.svg`、`091-wasp-nest.svg`。按 PDF 第 168–170 页核对，保留蚊虫并飞与蚊群位置、团扇和蚊香图的原构图，并保持马蜂对照图原本浅色的脸部，避免颜色暗示原图未注明的雌雄。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 095–097 | 替换 `092-stinging.svg`、`092-stinger.svg`、`093-bee-castes.svg`、`093-bee-dances.svg`、`094-queen-and-workers.svg`。按 PDF 第 171–174 页核对，保留蜜蜂螫人过程的四幅姿态、螫针倒钩和两处引线、工蜂与蜂王及雄蜂的标注、两种蜂舞的线型与箭头，以及蜂王与工蜂围聚的构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 095，`092-stinging.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 098，`095-sunflower.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
