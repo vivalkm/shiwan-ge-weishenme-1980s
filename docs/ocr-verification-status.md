@@ -145,7 +145,9 @@
 
 | 043 | `043-acid-bottle-weighing-before.png`、`043-acid-bottle-moisture.png`、`043-acid-bottle-weighing-after.png`。核对称重前后的瓶子姿态、托盘与秤砣，以及水汽进入瓶口的方向。同一瓶液体统一用淡蓝色；「浓硫酸」「水汽」均重新排字 | 对照 PDF 第 109 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 75 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《酸液为什么会烂破衣服？》首图 `044-glucose-cellulose.png`（PDF 第 110 页）继续。
+| 044–045 | `044-glucose-cellulose.png`、`044-historical-textile-demonstration.png`、`044-dilute-acid-fiber-diagram.png`、`045-p113-ocr-07.svg`、`045-p113-ocr-08.svg`。核对葡萄糖与棉纤维图的分子构图、历史演示图及烧碱和纯碱比较图的原有引线、温度和液面。所有图中文字重新用标准字体排版 | 对照 PDF 第 110、111、113 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+化学上册已替换 80 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《为什么过早加盐，豆会煮不烂？》萝卜图 `046-p114-radish-detail.svg`（PDF 第 114 页）继续。
 
 ### 文末插图归位
 
