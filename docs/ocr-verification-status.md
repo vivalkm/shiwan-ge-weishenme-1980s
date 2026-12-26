@@ -143,7 +143,9 @@
 
 | 040–042 | `040-dilute-concentrated-wood-comparison.png`、`040-concentrated-acid-panel.png`、`040-dilute-acid-panel.png`、`042-acid-dilution-historical-drawing.png`。核对浓、稀硫酸两组示意图的器具、木条变化、引导箭头和液面，核对稀释图的人物手势与玻璃棒位置。用标准字体重排全部图内标注 | 对照 PDF 第 103、104、108 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 72 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《为什么敞口瓶装浓硫酸会越来越多？》首图 `043-acid-bottle-weighing-before.png`（PDF 第 109 页）继续。
+| 043 | `043-acid-bottle-weighing-before.png`、`043-acid-bottle-moisture.png`、`043-acid-bottle-weighing-after.png`。核对称重前后的瓶子姿态、托盘与秤砣，以及水汽进入瓶口的方向。同一瓶液体统一用淡蓝色；「浓硫酸」「水汽」均重新排字 | 对照 PDF 第 109 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+化学上册已替换 75 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《酸液为什么会烂破衣服？》首图 `044-glucose-cellulose.png`（PDF 第 110 页）继续。
 
 ### 文末插图归位
 
