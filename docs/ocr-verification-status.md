@@ -72,8 +72,9 @@
 | 005–007 | `005-frog-in-rain.svg`、`006-tadpoles.svg`、`006-frogs-and-prey.svg`、`007-tongue-stages.svg`、`007-frog-jump.svg`。核对雨景中四只青蛙的位置和姿势，保留四只蝌蚪、五种猎物、捕虫图的三阶段与两支箭头，以及跃起青蛙的四肢。 | 对照 PDF 第 23、25–27 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 008–012 | `008-frog-life-cycle.svg`、`008-toad-life-cycle.svg`、`010-tree-frog.svg`、`012-flying-reptiles.svg`、`012-long-neck-dinosaur.svg`、`012-dinosaurs.svg`。区分团状蛙卵与带状蟾蜍卵，核对树蛙抱枝的姿势、两只翼龙的翅形、长颈恐龙图的远景个体及两只恐龙对峙的原构图。 | 对照 PDF 第 28、31、34、35 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 013–014 | `013-crocodile.svg`、`013-den-eggs.svg`、`013-crocodile-at-waterline.svg`、`014-snake-and-eggs.svg`、`014-snake-and-young.svg`。逐字核对鳄穴的气洞、进出口洞、岔洞与鳄卵标注，保留水面与鳄的眼、鼻位置关系，以及蛇盘绕在卵和幼蛇旁的两幅构图。 | 对照 PDF 第 36、37、39 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 015–017、142 | `015-snake-island.svg`、`016-snake-and-foliage.svg`、`142-snake-and-prey.svg`、`142-snake-jaws.svg`、`017-shed-skin.svg`。核对蛇岛登陆场景及船只位置、蛇身与草叶的遮挡、猎物和蛇尾的区分、蛇颌的两种张开角度，以及枝上活蛇与垂挂蛇蜕的相对位置。第 142 篇在阅读器中排在第 016、017 篇之间。 | 对照 PDF 第 41、42、44–46 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-动物下册已替换 21 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 015 篇 `015-snake-island.svg`（PDF 第 41 页）继续。
+动物下册已替换 26 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 018 篇 `018-grass-and-snake.svg`（PDF 第 47 页）继续。
 
 ### 文末插图归位
 
