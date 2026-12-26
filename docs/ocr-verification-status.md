@@ -32,8 +32,9 @@
 | 动物上册 057–060 | 替换 `057-cicada.png`、`057-cicada-life-cycle.png`、`058-aphids-and-leaves.png`、`059-ants-and-aphids.png`、`060-aphid-wing-labels.png`。按 PDF 第 116、118–120 页核对，确认蝉发育图的四支箭头和羽化、入土位置，保留两幅卷叶和蚂蚁取食蜜露的细节，并核对雌成虫、雄虫图中文字。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 061–062 | 替换 `061-gall-aphids.png`、`061-gall-aphid-cycle.png`、`062-stink-bug-dorsal.png`、`062-stink-bug-ventral.png`。按 PDF 第 122–124 页核对，保留五倍子蚜虫图的四支箭头与四处标注，并逐项核对蝽象背面、腹面及臭腺放大图的引线位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 063–066 | 替换 `142-bedbug.png`、`063-flea-jump.png`、`064-rolling-dung.png`、`065-click-beetle-flip.png`、`065-click-beetle-and-larvae.png`。按 PDF 第 125、127、128、130 页核对，保留臭虫与跳蚤的原有体形、跳蚤翻身的虚线方向、两只蜣螂推球的位置，以及叩头虫翻身的四个姿态、三个箭头和根际的两条幼虫。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 067–069 | 替换 `066-burying-beetle.png`、`066-beetles-and-mouse.png`、`067-glowing-firefly-stages.png`、`068-fireflies-at-water.png`、`068-firefly-and-snail.png`。按 PDF 第 131–135 页核对。埋葬虫单体图复绘后按原图区分带红纹的翅鞘与深色腹部；保留观察图的五只甲虫、萤火虫的发光部位与发育箭头，以及水边萤火虫和蜗牛图的原构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 067，`066-burying-beetle.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 070，`069-spotted-ladybug.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
