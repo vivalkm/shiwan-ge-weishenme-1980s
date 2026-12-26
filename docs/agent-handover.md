@@ -14,7 +14,7 @@
 
 卷册 JSON 的 `articles` 数组按正文阅读顺序排列。增减普通篇目时只改这个数组。保留已有文章的 `sourceId`，同一册中 ID 不得重复。已分享的链接依赖这个 ID。`legacyOrdinals`、`legacyPages` 和 `legacyPageModes` 用于旧链接，日常增减篇目时无需同步维护。
 
-每篇文章的 `blocks` 数组表示正文顺序。每块有唯一的 `id`、`kind` 和 `text`。插图的 `asset` 和篇末图集的 `src` 直接填写磁盘上的英文相对路径，例如 `assets/restored/earth-science_1/118-p283-satellite-data.png`。原书没有图注时无需补写。公式和表格保留原有块类型和换行。
+每篇文章的 `blocks` 数组表示正文顺序。每块有唯一的 `id`、`kind` 和 `text`。按扫描页顺序，将插图作为 `illustration` 块放在正文中。原书绕排的图放在相邻的段落边界。`asset` 直接填写磁盘上的英文相对路径，例如 `assets/restored/earth-science_1/118-p283-satellite-data.png`。原图注未裁入图片时，将图注写入 `text` 并设 `showCaption: true`。原书没有图注时无需补写。公式和表格保留原有块类型和换行。
 
 - `pinyin` 是该块已存的拼音，与汉字逐个对应，以空格分隔。改字后如需更正读音，直接编辑该块的拼音；留空则该块只显示正文。
 - `note` 是有来源的篇末补注。`context` 放需要随正文展示的提示，`blocks` 使用对应段落或图的 ID。
