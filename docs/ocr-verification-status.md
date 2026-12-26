@@ -69,8 +69,9 @@
 | 篇号 | 已替换 | 验证 |
 | --- | --- | --- |
 | 001–004 | `001-water-to-land-full.png`、`002-osmosis-diagram.svg`、`003-salamander-habitat.svg`、`003-giant-salamander.svg`、`004-frog-breathing.svg`。保留鱼类登陆的三个画面和两支箭头，去掉原裁图混入的一行正文；复核渗透图的「淡水」「盐水」与五支由袋内指向袋外的箭头、两幅大鲵图，以及青蛙呼吸图的口部箭头和虚线。 | 对照 PDF 第 16、18、20、21 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 005–007 | `005-frog-in-rain.svg`、`006-tadpoles.svg`、`006-frogs-and-prey.svg`、`007-tongue-stages.svg`、`007-frog-jump.svg`。核对雨景中四只青蛙的位置和姿势，保留四只蝌蚪、五种猎物、捕虫图的三阶段与两支箭头，以及跃起青蛙的四肢。 | 对照 PDF 第 23、25–27 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-动物下册已替换 5 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 005 篇 `005-frog-in-rain.svg`（PDF 第 23 页）继续。
+动物下册已替换 10 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 008 篇 `008-frog-life-cycle.svg`（PDF 第 28 页）继续。
 
 ### 文末插图归位
 
