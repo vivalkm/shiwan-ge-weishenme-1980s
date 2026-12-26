@@ -53,8 +53,9 @@
 | 动物上册 122–124 | 替换 `119-salmon-and-wakasagi.svg`、`119-waterfall.svg`、`120-shark.svg`、`121-stingray.svg`。按 PDF 第 221–223、225 页核对，确认大马哈鱼和银鱼图的原标注、跃过瀑布的鱼群次序、鲨鱼及幼鱼的位置，以及魟鱼的尾部和周围鱼形。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 125–127 | 替换 `122-electric-organ.svg`、`122-electric-ray.svg`、`122-electric-fish.svg`、`123-shad-and-ilee.svg`、`124-fish-in-net.svg`、`124-fishing-boats.svg`。按 PDF 第 226、227、229、230 页核对，保留电鳐的两处器官引线、发电示意的鱼形与位置、鲥鱼和鳓鱼原标，以及渔网和船只的原构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 128–132 | 替换 `125-jumping-fish.svg`、`125-jump-panels.svg`、`126-fish-mussel.svg`、`127-cage-fishing.svg`、`128-fish-species.svg`、`129-fish-farm.svg`。按 PDF 第 231–233、235、238、239 页核对，保留三幅跃水场景、鳑鲏与两只河蚌的连线、网箱构图、五种混养鱼类的原标注和养鱼厂水池布局。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 133–135 | 替换 `130-loach-breathing.svg`、`131-eels.svg`、`131-flatfish-sex-full.png`、`132-goldfish-varieties.svg`、`132-goldfish-school.svg`。按 PDF 第 242–246 页核对，保留泥鳅呼吸示意的原有引线、黄鳝和比目鱼图的符号与箭头，并核对四幅金鱼形态与场景中的七条金鱼。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 133，`130-loach-breathing.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 136，`133-flying-fish-path.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
