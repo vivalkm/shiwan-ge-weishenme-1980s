@@ -127,8 +127,9 @@
 | 016–018 | `016-hydrogen-fuel-cartoon.png`、`016-water-molecule-decomposition.png`、`017-coal-comparison.png`、`017-fusion-concept.png`、`018-p060-ocr-14.svg`、`018-p060-ocr-15.svg`。核对水分子的 `H`、`O` 和分解箭头、氘与氦的标注、原书煤量比数及十辆小车，以及水垢图的「碳酸氢镁」「碳酸氢钙」、水面和锅底沉积 | 对照 PDF 第 55、56、58、60 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
 | 014 补验 | `014-water-electrolysis.png`。二稿恢复两管水位高度差，核对左侧标注「氧」与正极符号、右侧标注「氢」、管路与电源接线。 | 对照 PDF 第 50 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 019–022 | `019-p062-ocr-01.svg`、`019-p063-ocr-02.svg`、`020-p064-ocr-03.svg`、`021-plaster-mold-complete.png`、`022-dry-ice-industry.png`。核对净水图的电荷符号、沉降箭头，酒精灯的分子组成、产物名称，石膏图三处步骤文字，以及干冰图的管路方向和 `−78.5°C` | 对照 PDF 第 62、63、64、66、68 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 33 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。下一批从《明矾为什么能净水？》搅拌图 `019-p062-ocr-01.svg`（PDF 第 62 页）继续。
+化学上册已替换 38 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从冷气机图 `023-cooling-system.png`（PDF 第 70 页）继续。
 
 ### 文末插图归位
 
