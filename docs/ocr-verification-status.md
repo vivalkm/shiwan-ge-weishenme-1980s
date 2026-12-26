@@ -76,8 +76,9 @@
 | 018 | `018-grass-and-snake.svg`、`018-snake.svg`、`018-snake-heads.svg`、`018-snake-jaw.svg`。核对两幅草丛中的蛇的盘绕与朝向、蛇头对照图的左右顺序，以及毒腺囊和毒牙的原标注与引线。 | 对照 PDF 第 47–48 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 019–021 | `019-boy-and-snake.svg`、`019-snake-anatomy.svg`、`020-shopfront.svg`、`021-whistle.svg`、`021-rattlesnake.svg`。保留人物与蛇的原图姿态、蛇内脏图的标注和引线、店面招牌的原有字样，以及口哨和响尾蛇尾端的声线。 | 对照 PDF 第 50–53 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 022–025 | `022-coiled-snake.svg`、`023-chameleon.svg`、`024-turtle.svg`、`024-salt-gland.svg`、`025-turtle-on-shore.svg`。核对蛇的盘绕、避役与枝叶的位置、海龟的滴液与排盐虚线，以及海滩图的五只海龟和两个人。避役图下半部沿用扫描可见轮廓。 | 对照 PDF 第 54、57、58、60 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 026–029 | `026-geckos-and-toes.svg`、`027-boy-and-gecko.svg`、`028-lizard.svg`、`029-phoenix.svg`、`029-pheasants.svg`。核对壁虎趾垫和原有放大图、蜥蜴背部纵纹、凤凰的翼尾与祥云，以及两只雉鸟的相对位置。 | 对照 PDF 第 61–63、65 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-动物下册已替换 40 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 026 篇 `026-geckos-and-toes.svg`（PDF 第 61 页）继续。
+动物下册已替换 45 / 226 幅。第 004 篇 `004-air-pump.svg`（PDF 第 22 页）的重绘请求被工具拦截，暂留黑白。下一批从第 030 篇 `030-bird.svg`（PDF 第 66 页）继续。
 
 ### 文末插图归位
 
