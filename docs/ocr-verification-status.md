@@ -42,8 +42,9 @@
 | 动物上册 092–094 | 替换 `089-mosquito-flight.svg`、`089-swarm.svg`、`090-mosquito.svg`、`090-outdoors.svg`、`091-wasp-on-leaf.svg`、`091-wasp-nest.svg`。按 PDF 第 168–170 页核对，保留蚊虫并飞与蚊群位置、团扇和蚊香图的原构图，并保持马蜂对照图原本浅色的脸部，避免颜色暗示原图未注明的雌雄。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 095–097 | 替换 `092-stinging.svg`、`092-stinger.svg`、`093-bee-castes.svg`、`093-bee-dances.svg`、`094-queen-and-workers.svg`。按 PDF 第 171–174 页核对，保留蜜蜂螫人过程的四幅姿态、螫针倒钩和两处引线、工蜂与蜂王及雄蜂的标注、两种蜂舞的线型与箭头，以及蜂王与工蜂围聚的构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 098–100 | 替换 `095-sunflower.svg`、`095-pollination.svg`、`096-adult-parasitic-wasp.svg`、`096-cocoon.svg`、`097-ant-head.svg`、`097-trail-upright-full.png`。按 PDF 第 176、177、179 页核对，保留向日葵上的四只蜜蜂、授粉箭头方向和蚂蚁头部结构。从第 177 页找回原先误裁成正文的茧内示意图；从第 179 页补回原先截断的蚂蚁路线、箭头和下方蚁对，并去掉误带入画面的相邻正文。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 101–103 | 替换 `098-sun-orientation.svg`、`098-scent-trail.svg`、`099-ant-trails-native-dcb589b07310.png`、`099-ant-nest.svg`、`100-moths.svg`、`100-sugarcane-ants.svg`。按 PDF 第 181–185 页核对，保留蚂蚁辨路的日照场景、气味路线被划断的位置、两巢路线朝向交汇处的箭头，以及蔗螟和甘蔗上的红蚂蚁。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 101，`098-sun-orientation.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 104，`101-fish-anatomy.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
