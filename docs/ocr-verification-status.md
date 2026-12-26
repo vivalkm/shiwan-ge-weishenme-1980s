@@ -57,8 +57,9 @@
 | 动物上册 136–137 | 替换 `133-flying-fish-path.svg`、`133-flying-fish-school.svg`、`134-eel-and-loach.svg`、`134-snakehead.svg`、`134-climbing-perch.svg`、`134-lungfish.svg`。按 PDF 第 247–251 页核对，保留飞鱼出水的连续姿态与群飞图的鱼数，核对鳝鱼、泥鳅、黑鱼、攀鲈及肺鱼原标、气泡和鳔的引线。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 138–140 | 替换 `135-deepwater-fish-native-3340f6448c73.png`、`136-otolith-and-fish.svg`、`137-flounder-eyes.svg`、`137-flounder-pair.svg`、`137-sole-pair.svg`。按 PDF 第 252、253、255、256 页核对，保留深水图的上下构图和鱼数、耳石双引线、比目鱼眼睛移位的四阶段和三支箭头，以及鲆、鲽、鳎、舌鳎原标。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 141–142 | 替换 `138-remora-and-shark.svg`、`138-remora-and-disc.svg`、`138-suction-cup.svg`、`139-seahorse.svg`、`139-seahorses-in-habitat.svg`。按 PDF 第 257–259 页核对，保留鮣鱼附在鲨鱼身下的位置、吸盘原有纹理及演示图，核对海马育儿袋、卷尾和周围小海马的原位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 143–144 | 替换 `140-pufferfish-panels.svg`、`140-pufferfish-defense.svg`、`141-pufferfish-profile.svg`、`141-pufferfish-anatomy.svg`。按 PDF 第 260–262 页核对，保留河豚的两种体形与原斑纹，校订水面图只保留原有的一支箭头，核对剖面图的原标注与两处引线。全册顺序重绘已到末篇。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 143，`140-pufferfish-panels.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 009，`009-anatomy.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
