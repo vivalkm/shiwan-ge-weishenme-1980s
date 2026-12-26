@@ -30,8 +30,9 @@
 | 动物上册 052–054 | 替换 `052-distant-locust-swarm.png`、`052-locust-swarm.png`、`053-locust-egg-laying.png`、`054-mole-cricket.png`、`054-jumping-locusts.png`。按 PDF 第 107–109、111 页核对，保留两幅蝗群远近景、蝗虫产卵瓣和土中卵块的相对位置、蝼蛄的铲状前足以及蝗虫的跳跃姿态。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 055–056 | 替换 `055-cricket.png`、`055-cricket-fight.png`、`055-cricket-anatomy.png`、`056-mantis-young.png`、`056-mantis-hunting.png`。按 PDF 第 112–114 页核对，保留两只蟋蟀的原有姿态、雌雄尾部的区别、产卵器及左右翅摩擦器标注，并对照螳螂出卵鞘与捕食图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 057–060 | 替换 `057-cicada.png`、`057-cicada-life-cycle.png`、`058-aphids-and-leaves.png`、`059-ants-and-aphids.png`、`060-aphid-wing-labels.png`。按 PDF 第 116、118–120 页核对，确认蝉发育图的四支箭头和羽化、入土位置，保留两幅卷叶和蚂蚁取食蜜露的细节，并核对雌成虫、雄虫图中文字。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 061–062 | 替换 `061-gall-aphids.png`、`061-gall-aphid-cycle.png`、`062-stink-bug-dorsal.png`、`062-stink-bug-ventral.png`。按 PDF 第 122–124 页核对，保留五倍子蚜虫图的四支箭头与四处标注，并逐项核对蝽象背面、腹面及臭腺放大图的引线位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 061，`061-gall-aphids.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 063，`142-bedbug.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
