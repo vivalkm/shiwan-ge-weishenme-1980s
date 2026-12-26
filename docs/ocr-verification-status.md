@@ -45,8 +45,9 @@
 | 动物上册 101–103 | 替换 `098-sun-orientation.svg`、`098-scent-trail.svg`、`099-ant-trails-native-dcb589b07310.png`、`099-ant-nest.svg`、`100-moths.svg`、`100-sugarcane-ants.svg`。按 PDF 第 181–185 页核对，保留蚂蚁辨路的日照场景、气味路线被划断的位置、两巢路线朝向交汇处的箭头，以及蔗螟和甘蔗上的红蚂蚁。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 104–105 | 替换 `101-fish-anatomy.svg`、`101-not-fish.svg`、`102-fish-eyes.svg`、`102-fish-top.svg`、`102-fish-bottom.svg`。按 PDF 第 187–190 页核对，逐项确认鱼体图的十个标注和引线，保留乌贼、鳄、海星、鲸的原有文字及相对位置，以及睡鱼的三幅姿态和图中鱼数。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 106–109 | 替换 `103-handling-fish.svg`、`103-mucus-fish.svg`、`104-scale-rings.svg`、`105-scale-types.svg`、`106-fish-skeleton.svg`、`106-fish-bones.svg`。按 PDF 第 191、193、195、196 页核对，保留鱼离手和游动的原图场景、五条鱼与鱼鳞年轮之间的五组引导线、六种鱼的原书名称和鳞片分布，以及鱼骨和三类鱼的原标注。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 110–112 | 替换 `107-water-and-fish.svg`、`108-anglerfish.svg`、`108-luminous-fish.svg`、`109-fish-colors.svg`。按 PDF 第 197、199、201 页核对，保留原画中沟渠的进水口和人物姿态、鮟鱇诱饵及两条小鱼、发光示意线和珊瑚礁图的六条鱼。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 110，`107-water-and-fish.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 113，`110-lateral-line-panels.svg`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
