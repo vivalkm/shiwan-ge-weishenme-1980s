@@ -156,8 +156,9 @@
 | 059–062 | `059-p135-ocr-12.svg`、`060-historical-steel-bluing-factory.png`、`060-steel-blue-observation.png`、`062-mercury-element.png`、`062-historical-amalgamation.png`。核对焊接处图的粒子与箭头、发蓝图的冷水与皂油、汞元素卡的 `Hg`、`80`、`200.59`，以及汞齐图的 `Au`、`Hg` 和正负极。用标准字体完成全部可读标注 | 对照 PDF 第 135、136、137、140、141 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 004 补验 | `004-element-discovery-1869.png`。用 SVG 标准字体重排八个元素符号 `Hg`、`Co`、`Se`、`As`、`H`、`Be`、`Fe`、`Cu`，再导出同名 PNG | 对照 PDF 第 25 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 048 补验 | `048-p117-ocr-12.svg`。沿用用户确认的第二版彩图及其电荷配对示意，照原书用标准字体补齐文字和引线 | 对照 PDF 第 117 页核对标注；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 063–065 | `063-gold-element.png`、`063-metals-cartoon.png`、`064-silver-element.png`、`064-silver-ions.png`、`065-mirror-history.png`、`065-mirror-factory.png`。按原书排印金的 `Au`、`79`、`196.9665`，银的 `Ag`、`47`、`107.868`。核对氧化对照的 `Pb`、`Au`、`Fe`、氧气与两支箭头，复核银离子放大图的两根引线及两幅镜子图的构图。 | 对照 PDF 第 142、143、144、146、147 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 103 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。焊接冷热处理对照 `059-p135-ocr-11.svg`（PDF 第 135 页）被图像工具拦截，保留黑白原图。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。下一批从《金、银为什么不会生锈？》的金元素图 `063-gold-element.png`（PDF 第 142 页）继续。
+化学上册已替换 109 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。焊接冷热处理对照 `059-p135-ocr-11.svg`（PDF 第 135 页）被图像工具拦截，保留黑白原图。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。下一批从《照相胶卷为什么一定要用黑纸包起来？》的胶卷包装图 `066-p149-ocr-01.svg`（PDF 第 149 页）继续。
 
 ### 文末插图归位
 
