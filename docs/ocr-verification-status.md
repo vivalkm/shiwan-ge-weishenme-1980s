@@ -141,7 +141,9 @@
 
 | 037–039 | `037-p098-ocr-01.svg`、`037-p098-ocr-02.svg`、`037-p098-ocr-03.svg`、`038-p100-ocr-04.svg`、`039-p101-ocr-05.svg`、`039-p102-ocr-06.svg`。对照三幅糖水图的器具、颗粒和引线，核对硝酸钾与食盐加热前后的画法、盐酸瓶和气团。用标准字体重排「糖分子」「水分子」「硝酸钾」「食盐」「盐酸」「氯化氢分子」和「浓盐酸」 | 对照 PDF 第 98、100、101、102 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 68 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《为什么浓酸和稀酸与金属反应的结果不同？》木条对照图 `040-dilute-concentrated-wood-comparison.png`（PDF 第 103 页）继续。
+| 040–042 | `040-dilute-concentrated-wood-comparison.png`、`040-concentrated-acid-panel.png`、`040-dilute-acid-panel.png`、`042-acid-dilution-historical-drawing.png`。核对浓、稀硫酸两组示意图的器具、木条变化、引导箭头和液面，核对稀释图的人物手势与玻璃棒位置。用标准字体重排全部图内标注 | 对照 PDF 第 103、104、108 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+化学上册已替换 72 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。下一批从《为什么敞口瓶装浓硫酸会越来越多？》首图 `043-acid-bottle-weighing-before.png`（PDF 第 109 页）继续。
 
 ### 文末插图归位
 
