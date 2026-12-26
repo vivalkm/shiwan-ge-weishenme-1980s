@@ -35,8 +35,9 @@
 | 动物上册 067–069 | 替换 `066-burying-beetle.png`、`066-beetles-and-mouse.png`、`067-glowing-firefly-stages.png`、`068-fireflies-at-water.png`、`068-firefly-and-snail.png`。按 PDF 第 131–135 页核对。埋葬虫单体图复绘后按原图区分带红纹的翅鞘与深色腹部；保留观察图的五只甲虫、萤火虫的发光部位与发育箭头，以及水边萤火虫和蜗牛图的原构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 070、072 | 替换 `069-spotted-ladybug.png`、`069-ladybug-on-stem.png`、`071-wing-scales.png`、`071-butterfly-colors.png`。按 PDF 第 136、140 页核对，保留两幅瓢虫的黑斑位置、枝上蚜虫，蝴蝶翅鳞图的排列及缺鳞区域，以及花丛上方四只蝴蝶的数目、翅纹和相对位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 073–074 | 替换 `072-hairstreak-and-skipper.png`、`072-brush-footed-butterfly.png`、`073-moth-stages.png`、`073-butterfly-stages.png`、`073-day-butterfly.png`、`073-night-moth.png`。按 PDF 第 142–145 页核对，确认灰蝶、弄蝶、蛱蝶的原有标注与主要翅纹，两组发育图各保留三阶段与两支向下箭头，昼蝶和夜蛾保留原来的日月与花叶构图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 075–078 | 替换 `074-butterfly-at-paper.png`、`074-butterflies-at-cabbage.png`、`075-butterfly-observation.png`、`076-silkworm-and-mulberry.png`、`077-silk-gland.png`、`077-silkworm-on-leaf.png`。按 PDF 第 146–148、150 页核对，保留菜粉蝶与气味线、观察图中两只蝴蝶和探针接触处、桑叶对蚕的气味示意，以及丝腺的走向、引线和原标注。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 075，`074-butterfly-at-paper.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 079，`078-cocoon-life-cycle.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
