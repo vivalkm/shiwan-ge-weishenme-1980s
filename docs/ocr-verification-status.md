@@ -15,8 +15,9 @@
 | 动物上册 009、012–013 | 替换 `009-cross-section.png`、`012-snail.png`、`012-observation.png`、`013-pond-snails.png`。 | 对照原图和压缩后的标注及引线；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 014–015 | 替换 `014-aquarium.png`、`014-water-openings.png`、`015-mussel-exterior.png`。河蚌的入水孔和出水孔保留原图的两向箭头。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 015–016 | 替换 `015-snail-foot.png`、`016-pearl-shell.png`、`016-pearl-formation.png`。对照确认珍珠形成图的两处箭头方向。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 017–018 | 替换 `017-rock-borers.png`、`018-boat.png`、`018-shipworm.png`、`018-gribble.png`。船蛆与蛀木水虱沿用阅读器已有的独立图注。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 017，`017-rock-borers.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 019，`019-ink-cloud.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
