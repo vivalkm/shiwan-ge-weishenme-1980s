@@ -124,8 +124,9 @@
 | 008–010 | `008-ping-long-ren-title.png`、`009-p038-ocr-04.svg`、`009-p039-ocr-05.svg`、`010-p040-ocr-06.svg`、`010-p040-ocr-07.svg`、`010-p041-ocr-08.svg`。核对署名三字、集气装置与水面、树图三支箭头及「氧」「二氧化碳」两处标注、雷云正负号与闪电方向，以及臭氧两图的标注和角色数量 | 对照 PDF 第 36、38、39、40、41 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 011–012 | `011-p042-ocr-09.svg`、`011-p042-ocr-10.svg`、`011-p043-ocr-11.svg`、`012-p044-ocr-12.svg`、`012-p046-ocr-13.svg`。核对氮的 `7`、`N`、`14.0067`、`N₂`，雷雨图的化学标注和箭头，`Na⁺` 与 `Cl⁻` 的每层电子数，以及惰性气体图六个元素的符号、原子序数和各圈点数（氡按原书简图保留）。将惰性气体六个中文元素名统一用 SVG 文字重排为「氦、氖、氩、氪、氙、氡」，并在 Edge 放大逐字复核 | 对照 PDF 第 42、43、44、46 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 013–015 | `013-discharge-color-plate.png`、`013-discharge-tube.png`、`013-neon-star.png`、`015-water-heavy-water-boiling.png`、`015-water-heavy-water-composition.png`。核对霓虹灯五种发光颜色对应的标注与管内气体、弯管的两极，以及重水图的 `H₂O`、`D₂O`、`100°C` 和 `101.4°C` | 对照 PDF 第 47、48、53 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 016–018 | `016-hydrogen-fuel-cartoon.png`、`016-water-molecule-decomposition.png`、`017-coal-comparison.png`、`017-fusion-concept.png`、`018-p060-ocr-14.svg`、`018-p060-ocr-15.svg`。核对水分子的 `H`、`O` 和分解箭头、氘与氦的标注、原书煤量比数及十辆小车，以及水垢图的「碳酸氢镁」「碳酸氢钙」、水面和锅底沉积 | 对照 PDF 第 55、56、58、60 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 26 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。水电解图 `014-water-electrolysis.png`（PDF 第 50 页）初稿画成等高水位，暂留原图，另候复核重绘稿。下一批从《水为什么能变成燃料？》的 `016-hydrogen-fuel-cartoon.png`（PDF 第 55 页）继续。
+化学上册已替换 32 / 231 幅。1869 年图 `004-element-discovery-1869.png`（PDF 第 25 页）重绘两次仍改动元素符号，保留原图。`007-air-composition.png` 只被未收录的稿件引用，保留原图。水电解图 `014-water-electrolysis.png`（PDF 第 50 页）初稿画成等高水位，暂留原图，另候复核重绘稿。下一批从《明矾为什么能净水？》搅拌图 `019-p062-ocr-01.svg`（PDF 第 62 页）继续。
 
 ### 文末插图归位
 
