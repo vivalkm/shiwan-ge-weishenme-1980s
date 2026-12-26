@@ -21,8 +21,9 @@
 | 动物上册 025–027 | 替换 `025-river-sea-migration.png`、`026-water-gate.png`、`026-crab-growth.png`、`027-hermit-shells.png`。按原书第 61、63、64、66 页核对，保留河蟹成体入海与幼蟹溯河的相反箭头、河海标注、捕蟹水闸场景、五个生长阶段及寄居蟹换壳与海葵图。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 028 | 替换 `028-color-crab.png`、`028-color-shrimp.png`、`028-cooking-crab.png`。按原书第 68–69 页核对，保留活蟹、活虾的原有构图和蟹煮熟前后的两幅对照。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 动物上册 030–033 | 替换 `030-sea-cucumber-habitat.png`、`031-sea-cucumber-defense.png`、`032-spider-bridge.png`、`033-spider-prey.png`。按原书第 72、73、75、76 页核对，保留海参栖地剖面、海参排出防御丝的方向、蜘蛛搭网的三幅步骤和网中猎物的位置。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 动物上册 034–037 | 替换 `034-mite-migration.png`、`034-red-spider-mite.png`、`035-spider-insect-anatomy.png`、`037-insect-mouth-and-antennae.png`。按原书第 78、79、82 页核对，保留红蜘蛛由田边杂草向棉株迁移的箭头、螨的八条腿，并逐字核对蜘蛛、昆虫的体区和口器标注及两种触角名称。 | 对照原图与彩图；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-下一批从 **动物上册 034，`034-mite-migration.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
+下一批从 **动物上册 037，`037-antenna-comparison.png`** 接续。按卷册 JSON 中的文章与插图顺序，跳过已替换的文件。
 
 暂缓动物上册 002 的 `002-green.png`（首张样图误写一个标注，校订请求被图像工具拦截）、`002-ciliate.png`（图像工具拦截），以及 009 的 `009-anatomy.png`（背血管等引线端点偏离原图）。这些图仍显示原件。
 
