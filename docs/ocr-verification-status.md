@@ -228,8 +228,9 @@
 | 001–007 | `001-brain-and-body-function-illustration.png`、`002-child-recalls-a-picture.png`、`005-people-debating-at-table.png`、`006-two-children-walking-and-talking.png`、`007-school-bell.png`。保留大脑图的七幅活动和连接位置、回忆图中的猫、辩论图五人构图、同行儿童和下课铃的原有轮廓 | 对照 PDF 第 16、18、22、23、25 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 007–011 | `007-students-leaving-class-for-recess.png`、`008-mother-soothing-baby.png`、`008-sleepy-railway-passenger.png`、`010-fig01-pdf0029.png`、`011-fig01-pdf0031.png`。从扫描页补全出教室学生的脚部；移除两张裁图误带的相邻正文，重排梅子和大脑兴奋灶字标 | 对照 PDF 第 25–27、29、31 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 012–016 | `012-fig01-pdf0033.png`、`012-fig02-pdf0033.png`、`013-motion-sickness.png`、`014-young-flute-player.png`、`015-looking-down-from-height.png`、`016-snoring-sleeper.png`。保留蹲下和站起图中方向相反的血液箭头及字标，并核对舷窗、笛子、崖边三人和鼾声图 | 对照 PDF 第 33、34、36、37、39 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 018–021 | `017-infant-and-older-adult.png`、`018-salivary-gland-diagram.png`、`018-sleeping-child-and-bed.png`、`018-infant-and-caregiver.png`、`019-child-rising-from-bed.png`、`020-sleeping-child-curtain.png`。按 PDF 核对摇篮、护理场景和睡姿，分别着色并重排腮腺、颌下腺和舌下腺，逐一核对三条引线端点 | 对照 PDF 第 41–45 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 16 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 018 篇老人和婴儿图（PDF 第 41 页，`017-infant-and-older-adult.png`）接续。
+医学上册已替换 22 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 021 篇窗前醒着的孩子图（PDF 第 45 页，`020-sleeping-child-window.png`）接续。
 
 ### 文末插图归位
 
