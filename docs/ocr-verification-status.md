@@ -174,8 +174,9 @@
 | 109–110 | `109-beryllium-heat.png`、`109-beryllium-reactor-symbol.png`、`109-beryllium-alloy.png`、`110-gem-examples.png`、`110-gem-bearings.png`。核对铍的耐热示意和铍铜合金三种制品，重排 `Be` 与 `Cu`。铍示意图沿用原书环内小箭头，保留其方向。宝石组图按原书保留晶面和玛瑙条带，红宝石轴承保留两件轮廓。 | 对照 PDF 第 232、233、235 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 111–113 | `111-p236-ocr-01.svg`、`111-p237-ocr-02.svg`、`112-p238-ocr-03.svg`、`112-p239-ocr-04.svg`、`112-p239-ocr-05.svg`、`113-p240-ocr-06.svg`。核对人造宝石两幅图的设备数量、主体轮廓与晶体位置。保留云母层理、剥片姿势、电熨斗的零件与「云母片」引线，以及水晶簇和独立晶柱的晶面。 | 对照 PDF 第 236–240 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 113–115 | `113-p241-ocr-07.svg`、`114-mineral-photo.png`、`114-asbestos-historical-products.png`、`114-asbestos-historical-workplace.png`、`115-p245-ocr-08.svg`、`115-p245-ocr-09.svg`。复核水晶眼镜与镜片、矿样的纤维纹理、石棉制品及历史炉前场景。保留大理石华表的底座、雕纹和顶饰，以及石板原有纹理。 | 对照 PDF 第 241–245 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 116–120 | `116-p247-ocr-10.svg`、`116-p247-ocr-11.svg`、`117-sodium-lamp.png`、`118-cermet-cartoon.png`、`118-space-launch-and-machining.png`、`120-p254-ocr-12.svg`。核对花纹瓷器和绘瓷场景、钠灯剖面与街灯作业构图。金属陶瓷对照重排粘土、金属和金属陶瓷，生石灰图逐项校核 `CaO + H₂O = Ca(OH)₂` 和熟石灰标注。 | 对照 PDF 第 247、249、250、251、254 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 203 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。焊接冷热处理对照 `059-p135-ocr-11.svg`（PDF 第 135 页）被图像工具拦截，保留黑白原图。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。胶卷包装图 `066-p149-ocr-01.svg`（PDF 第 149 页）的包装细字暂无法辨清，原图保留。铅字合金两图 `074-type-metal-alloy.png`、`074-type-metal-cartoon.png`（PDF 第 164 页）的活字顶面和人物头部细节暂无法确认，保留黑白原图。下一批从《为什么在陶瓷器皿上，可以烧出各种美丽的颜色？》的瓷器图 `116-p247-ocr-10.svg`（PDF 第 247 页）继续。
+化学上册已替换 209 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。焊接冷热处理对照 `059-p135-ocr-11.svg`（PDF 第 135 页）被图像工具拦截，保留黑白原图。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。胶卷包装图 `066-p149-ocr-01.svg`（PDF 第 149 页）的包装细字暂无法辨清，原图保留。铅字合金两图 `074-type-metal-alloy.png`、`074-type-metal-cartoon.png`（PDF 第 164 页）的活字顶面和人物头部细节暂无法确认，保留黑白原图。下一批从《为什么生石灰一加水就发热？》的工地插图 `121-quicklime-workplace-illustration.png`（PDF 第 255 页）继续。
 
 ### 文末插图归位
 
