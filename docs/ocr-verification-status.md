@@ -229,8 +229,9 @@
 | 007–011 | `007-students-leaving-class-for-recess.png`、`008-mother-soothing-baby.png`、`008-sleepy-railway-passenger.png`、`010-fig01-pdf0029.png`、`011-fig01-pdf0031.png`。从扫描页补全出教室学生的脚部；移除两张裁图误带的相邻正文，重排梅子和大脑兴奋灶字标 | 对照 PDF 第 25–27、29、31 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 012–016 | `012-fig01-pdf0033.png`、`012-fig02-pdf0033.png`、`013-motion-sickness.png`、`014-young-flute-player.png`、`015-looking-down-from-height.png`、`016-snoring-sleeper.png`。保留蹲下和站起图中方向相反的血液箭头及字标，并核对舷窗、笛子、崖边三人和鼾声图 | 对照 PDF 第 33、34、36、37、39 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 018–021 | `017-infant-and-older-adult.png`、`018-salivary-gland-diagram.png`、`018-sleeping-child-and-bed.png`、`018-infant-and-caregiver.png`、`019-child-rising-from-bed.png`、`020-sleeping-child-curtain.png`。按 PDF 核对摇篮、护理场景和睡姿，分别着色并重排腮腺、颌下腺和舌下腺，逐一核对三条引线端点 | 对照 PDF 第 41–45 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 021–026 | `020-sleeping-child-window.png`、`021-sleeping-child-and-elephant-in-dream-full-recheck.png`、`022-sleep-talking-child-and-listener.png`、`023-four-timepoints-of-study-fatigue-rest-and-study.png`、`024-child-sweating-after-waking.png`、`025-adult-sleep-posture-with-and-without-pillow.png`。重排午睡图四个钟面的刻度与指针，补齐醒后出汗图中原裁图截断的脚和席面，保留有无枕头对照的原结构 | 对照 PDF 第 45、47、49、51、52、54 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 22 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 021 篇窗前醒着的孩子图（PDF 第 45 页，`020-sleeping-child-window.png`）接续。
+医学上册已替换 28 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 028 篇狩猎图（PDF 第 56 页，`027-historical-hunting-illustration-handedness.png`）接续。
 
 ### 文末插图归位
 
