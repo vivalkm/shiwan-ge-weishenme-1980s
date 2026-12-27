@@ -178,8 +178,9 @@
 | 121–124 | `121-quicklime-workplace-illustration.png`、`122-p256-ocr-13.svg`、`123-p258-ocr-14.svg`、`123-p259-ocr-15.svg`、`123-p259-ocr-16.svg`、`124-lead-battery-cutaway.png`。核对石灰工地与砌墙姿势，重排行人止步与水泥标注。水泥颗粒沿用同色，按原书表现从松散到紧密的间隙变化。保留蓄电池剖面的两条中性引线与极板组合。 | 对照 PDF 第 255、256、258、259、261 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 124–131 | `124-lead-battery-charge-discharge.png`、`126-safety-match-diagram.png`、`130-tap-water.png`、`130-salt-and-food.png`、`131-iodine-bottle.png`、`131-iodine-skin-observation.png`。核对充放电两侧的正负极、四支箭头和铅化合物标注，按原书重排火柴部位和瓶罐文字。在碘酊图保留瓶口三支向上箭头及皮肤观察的两幅顺序。 | 对照 PDF 第 262、264、274–276 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 132–134 | `132-violet-dye-bottle.png`、`132-historical-application.png`、`132-dried-dye-cartoon.png`、`133-radium-element.png`、`133-radiotherapy-illustration.png`、`134-luminous-watch.jpg`。照原书重排紫色药水瓶标、`Ra`、`88` 和 `226.0254`。核对放射治疗画面构图和夜光表的两根发光指针、细秒针、表带与扣环；夜光表保留原 JPG 文件名。顺序重绘已到本册最后一幅。 | 对照 PDF 第 278–280、282 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 059、074 补验 | `059-p135-ocr-11.svg`、`074-type-metal-alloy.png`。重试后核对钢管折缝、锤子和局部加热两幅构图；保留活字顶面轮廓，按原书重排锑、铅、锡。 | 对照 PDF 第 135、164 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-化学上册已替换 227 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。焊接冷热处理对照 `059-p135-ocr-11.svg`（PDF 第 135 页）被图像工具拦截，保留黑白原图。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。胶卷包装图 `066-p149-ocr-01.svg`（PDF 第 149 页）的包装细字暂无法辨清，原图保留。铅字合金两图 `074-type-metal-alloy.png`、`074-type-metal-cartoon.png`（PDF 第 164 页）的活字顶面和人物头部细节暂无法确认，保留黑白原图。下一批从暂缓复核的《钢铁为什么会生锈？》冷热处理对照图 `059-p135-ocr-11.svg`（PDF 第 135 页）继续。
+化学上册已替换 229 / 231 幅。`007-air-composition.png` 只被未收录的稿件引用，保留原图。`021-plaster-mold.png` 未被现行阅读器数据引用，保留原图。`046-p114-ocr-09.svg` 未被现行阅读器引用，保留原文件。`061-gas-cartoon.png`、`061-palladium-cartoon.png` 仅被未收录稿件引用，保留原文件。胶卷包装图 `066-p149-ocr-01.svg`（PDF 第 149 页）的包装细字暂无法辨清，原图保留。铅字图 `074-type-metal-cartoon.png`（PDF 第 164 页）的人物头部细节仍无法确认，保留黑白原图。化学上册的顺序重绘已到末幅。再次复核时从第 149 页胶卷包装图开始，再查第 164 页铅字图。
 
 ### 文末插图归位
 
