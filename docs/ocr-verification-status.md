@@ -231,8 +231,9 @@
 | 018–021 | `017-infant-and-older-adult.png`、`018-salivary-gland-diagram.png`、`018-sleeping-child-and-bed.png`、`018-infant-and-caregiver.png`、`019-child-rising-from-bed.png`、`020-sleeping-child-curtain.png`。按 PDF 核对摇篮、护理场景和睡姿，分别着色并重排腮腺、颌下腺和舌下腺，逐一核对三条引线端点 | 对照 PDF 第 41–45 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 021–026 | `020-sleeping-child-window.png`、`021-sleeping-child-and-elephant-in-dream-full-recheck.png`、`022-sleep-talking-child-and-listener.png`、`023-four-timepoints-of-study-fatigue-rest-and-study.png`、`024-child-sweating-after-waking.png`、`025-adult-sleep-posture-with-and-without-pillow.png`。重排午睡图四个钟面的刻度与指针，补齐醒后出汗图中原裁图截断的脚和席面，保留有无枕头对照的原结构 | 对照 PDF 第 45、47、49、51、52、54 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 028–035 | `027-historical-hunting-illustration-handedness.png`、`137-covered-sleep.png`、`138-airway-exchange.png`、`030-fig01-pdf0064.png`、`031-fig01-pdf0066.png`、`032-fig01-pdf0068.png`。核对狩猎场景、蒙被图、婴儿啼哭及打呵欠；在两幅呼吸图中逐一核对进出箭头并重排氧与二氧化碳等字标 | 对照 PDF 第 56、60、63、64、66、68 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 036–040 | `033-red-blood-cells-sketch.png`、`134-six-white-cell-and-bacteria-vignettes.png`、`134-white-cells-fighting-bacteria-cartoon.png`、`034-two-clotting-fibrin-mesh-illustrations.png`、`035-historical-blood-group-slide-conceptual-sketch.png`、`036-abo-chart.png`。从原页补全血细胞与凝血原图裁切；核对吞噬的六个步骤、玻片 A/B 字标及血型表八格的点状和凝集分布 | 对照 PDF 第 69、72、73、75、77 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 34 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 036 篇红细胞图（PDF 第 69 页，`033-red-blood-cells-sketch.png`）接续。
+医学上册已替换 40 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 041 篇献血图（PDF 第 79 页，`037-supervised-blood-donation.png`）接续。
 
 ### 文末插图归位
 
