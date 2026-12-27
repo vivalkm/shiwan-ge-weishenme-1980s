@@ -233,8 +233,9 @@
 | 028–035 | `027-historical-hunting-illustration-handedness.png`、`137-covered-sleep.png`、`138-airway-exchange.png`、`030-fig01-pdf0064.png`、`031-fig01-pdf0066.png`、`032-fig01-pdf0068.png`。核对狩猎场景、蒙被图、婴儿啼哭及打呵欠；在两幅呼吸图中逐一核对进出箭头并重排氧与二氧化碳等字标 | 对照 PDF 第 56、60、63、64、66、68 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 036–040 | `033-red-blood-cells-sketch.png`、`134-six-white-cell-and-bacteria-vignettes.png`、`134-white-cells-fighting-bacteria-cartoon.png`、`034-two-clotting-fibrin-mesh-illustrations.png`、`035-historical-blood-group-slide-conceptual-sketch.png`、`036-abo-chart.png`。从原页补全血细胞与凝血原图裁切；核对吞噬的六个步骤、玻片 A/B 字标及血型表八格的点状和凝集分布 | 对照 PDF 第 69、72、73、75、77 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 041–044 | `037-supervised-blood-donation.png`、`038-heart-anatomy.png`、`038-heart-contraction-stages.png`、`039-adult-and-child-heartbeat-comparison.png`、`040-startled-child-and-snake.png`、`040-autonomic-balance-seesaw.png`。核对心脏开口和三幅收缩图的箭头，沿用扫描原图的两条心跳波形，并重排跷跷板图的迷走神经与交感神经标注 | 对照 PDF 第 79、81、83、84 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 044–050 | `040-brain-and-autonomic-nerves.png`、`041-blood-circulation-cartoon.png`、`042-clinical-illustration.png`、`043-evening-height-measurement.png`、`045-historical-adult-height-comparison.png`、`046-historical-illustration-of-people-over-90.png`。核对神经引线和血液循环拟人图，重排肝、脾及年龄字标；按扫描重排身高图的钟面和两侧箭头 | 对照 PDF 第 85、86、89、90、93、95 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 46 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 044 篇脑与自主神经图（PDF 第 85 页，`040-brain-and-autonomic-nerves.png`）接续。
+医学上册已替换 52 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。下一批从第 052 篇指纹分类图（PDF 第 99 页，`048-fingerprint-arches-whorls-and-loops.png`）接续。
 
 ### 文末插图归位
 
