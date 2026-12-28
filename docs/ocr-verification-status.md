@@ -262,8 +262,9 @@
 | 016–019 | `015-historical-eye-care-a.png`、`015-historical-eye-care-b.png`、`016-historical-eye-care.png`、`017-historical-eye-care.png`、`018-historical-corneal-inflammation-figure.png`、`018-clinician-examines-patient-eye.png`。对照原书保留眼部插图的构图和检查场景，恢复角膜炎框图下方图签 | 对照 PDF 第 38、40、42、43 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 020–028 | `019-historical-stye-eye-illustration.png`、`021-welding-eye-protection.png`、`023-earwax-caution-cartoon.png`、`025-ear-examination.png`、`026-hearing-thunder.png`、`027-original-figure.png`。按原页重排麦粒肿图签，核对焊工面罩和耳部插图构图，清理掏耳警示图上的扫描水印 | 对照 PDF 第 44、46、48、51、52、54 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 030–034 | `029-stack-of-nosebleed-cause-cards.png`、`122-two-airway-and-esophagus-section-drawings.png`、`031-fishbone-exam.png`、`031-fishbone-anatomy.png`、`032-child-and-dental-habits-display-full-recheck.png`。重排鼻出血原因卡片四个题签，从原页补齐两幅气管与食管剖面，核对气流箭头、鱼刺图引线及牙齿习惯图签 | 对照 PDF 第 56、58、60、62 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 035–038 | `033-orthodontic-model-comparison.png`、`034-dental-filling.png`、`126-primary-and-permanent-teeth.png`、`035-child-eating-sweets-before-bed.png`、`035-assorted-sweets.png`、`035-tooth-cross-section-with-bacteria.png`。核对两副牙列模型、补牙四幅分格与牙齿剖面，按原书排印乳齿、永久齿和细菌图签 | 对照 PDF 第 65、66、68、70 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 34 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 035 篇牙列模型对照图（PDF 第 65 页，`033-orthodontic-model-comparison.png`）接续。
+医学下册已替换 40 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 039 篇牙刷对照图（PDF 第 71 页，`036-manual-toothbrushes.png`）接续。
 
 ### 文末插图归位
 
