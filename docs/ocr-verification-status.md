@@ -257,8 +257,9 @@
 | 篇目 | 已替换插图及核对重点 | 验证 |
 | --- | --- | --- |
 | 001–005 | `001-child-color-discrimination-reading-illustration.png`、`004-historical-panel-1.png`、`004-historical-panel-2.png`、`004-historical-panel-3.png`、`004-historical-panel-4.png`、`005-astigmatism-fan-examples.png`。沿用两页辨色图的原点阵与三幅散光图的原放射线，按原书重排四幅眼保健操图签和散光标注 | 对照 PDF 第 15、20、21、22 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 002、008–010 | `002-four-reading-posture-panels.png`、`121-professional-eye-exam.png`、`008-contact-lenses.png`、`009-child-eye-alignment.png`、`009-eye-muscle-tug.png`。从完整 PDF 页恢复四个阅读场景边框，核对验光、隐形眼镜与眼肌拔河图中两队各三人 | 对照 PDF 第 17、26、28、29 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 6 / 136 幅。下一批从第 002 篇四幅阅读姿势图（PDF 第 17 页，`002-four-reading-posture-panels.png`）接续。
+医学下册已替换 11 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。下一批从第 006 篇老花眼阅读图（PDF 第 24 页，`006-older-person-reading.png`）接续。
 
 ### 文末插图归位
 
