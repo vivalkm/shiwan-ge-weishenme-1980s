@@ -264,8 +264,9 @@
 | 030–034 | `029-stack-of-nosebleed-cause-cards.png`、`122-two-airway-and-esophagus-section-drawings.png`、`031-fishbone-exam.png`、`031-fishbone-anatomy.png`、`032-child-and-dental-habits-display-full-recheck.png`。重排鼻出血原因卡片四个题签，从原页补齐两幅气管与食管剖面，核对气流箭头、鱼刺图引线及牙齿习惯图签 | 对照 PDF 第 56、58、60、62 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 035–038 | `033-orthodontic-model-comparison.png`、`034-dental-filling.png`、`126-primary-and-permanent-teeth.png`、`035-child-eating-sweets-before-bed.png`、`035-assorted-sweets.png`、`035-tooth-cross-section-with-bacteria.png`。核对两副牙列模型、补牙四幅分格与牙齿剖面，按原书排印乳齿、永久齿和细菌图签 | 对照 PDF 第 65、66、68、70 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 039–042 | `036-manual-toothbrushes.png`、`036-toothbrush-motion-panels.png`、`037-fig01-pdf0073.png`、`038-fig01-pdf0074.png`、`038-fig02-pdf0075.png`、`039-fig01-pdf0076.png`。核对刷牙六分格的顺序和牙刷角度，复核牙髓剖面与牙痛插图，按原书重排「细菌」「氟」图签 | 对照 PDF 第 71、73、74、75、76 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 043–047 | `040-fig01-pdf0078.png`、`042-periodontal-support-comparison-complete-ab599ed7a0e4.png`、`043-toothpick-vignette.png`、`043-teeth-spacing.png`、`044-halitosis-conversation.png`、`044-halitosis-cause-panels.png`。对照牙周对比图的牙槽骨分界、牙齿间隙和口臭成因四个圆格，保留原诊室与人物构图 | 对照 PDF 第 78、81、82、83、84 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 46 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 043 篇诊室插图（PDF 第 78 页，`040-fig01-pdf0078.png`）接续。
+医学下册已替换 52 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 049 篇洗浴后擦干图（PDF 第 88 页，`046-adult-drying-child-next-to-wash-basin.png`）接续。
 
 ### 文末插图归位
 
