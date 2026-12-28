@@ -241,8 +241,9 @@
 | 076–081 | `070-seasonal-heat-appetite-and-sleep.png`、`071-winter-wind-scarf-and-hat.png`、`073-fig01-pdf0137.png`、`074-fig01-pdf0138.png`、`075-fig01-pdf0139.png`。核对夏日三景和风雪线，按原书排印书页「笑话」和泪腺图签，保留卧读构图 | 对照 PDF 第 133、135、137、138、139 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 094 | `088-nasal-nerve-anatomy.png`。按原书逐项重排九处鼻腔神经标注，核对「嗅神经」的「经」字和各条引线端点 | 对照 PDF 第 157 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 082–085 | `076-fig02-pdf0141.png`、`077-visual-acuity-chart-examiner-and-child.png`、`077-child-covering-each-eye-in-turn.png`、`078-child-waking-and-rubbing-eyes.png`、`079-student-looking-out-at-greenery.png`。从 PDF 补齐视力测验图的人物和原版视标，核对交替遮眼、晨起和窗前远眺构图 | 对照 PDF 第 141、142、143、144、145 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 086–093 | `080-visitors-entering-dark-cinema.png`、`081-child-underwater-cartoon.png`、`082-historical-eye-care.png`、`083-lacrimal-puncta-eye.png`、`085-ear-anatomy-cross-section.png`、`087-hearing-and-speech-classroom.png`。从原页补齐游泳和泪点图，重排影院座号、耳部八处字标及课堂黑板上的两个字母，并核对八组引线 | 对照 PDF 第 146、147、149、150、152、155 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 85 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 082 篇眼肌图（PDF 第 141 页，`076-fig01-pdf0141.png`）初稿的右侧视神经引线指错，复画被生成工具拦截。第 084 篇睑板图（PDF 第 143 页，`078-eyelid-and-tarsal-plate-anatomy.png`）未取得完整合格的彩图。两幅暂留扫描原图。下一批从第 086 篇影院插图（PDF 第 146 页，`080-visitors-entering-dark-cinema.png`）接续。
+医学上册已替换 91 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 082 篇眼肌图（PDF 第 141 页，`076-fig01-pdf0141.png`）初稿的右侧视神经引线指错，复画被生成工具拦截。第 084 篇睑板图（PDF 第 143 页，`078-eyelid-and-tarsal-plate-anatomy.png`）未取得完整合格的彩图。两幅暂留扫描原图。下一批从第 093 篇手势字母图（PDF 第 155 页，`087-fingerspelling-letters.png`）接续。
 
 ### 文末插图归位
 
