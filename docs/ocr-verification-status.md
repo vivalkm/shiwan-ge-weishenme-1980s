@@ -260,8 +260,9 @@
 | 002、008–010 | `002-four-reading-posture-panels.png`、`121-professional-eye-exam.png`、`008-contact-lenses.png`、`009-child-eye-alignment.png`、`009-eye-muscle-tug.png`。从完整 PDF 页恢复四个阅读场景边框，核对验光、隐形眼镜与眼肌拔河图中两队各三人 | 对照 PDF 第 17、26、28、29 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 006、011–014 | `006-older-person-reading.png`、`006-lens-accommodation-diagram.png`、`010-trachoma-clinical-signs.png`、`011-inward-turning-eyelashes.png`、`013-fig01-pdf0035.png`、`013-fig02-pdf0035.png`。核对老花眼图中调节前后的光路实虚线，按原页排印沙眼和睫毛内倒图注 | 对照 PDF 第 24、31、33、35 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 016–019 | `015-historical-eye-care-a.png`、`015-historical-eye-care-b.png`、`016-historical-eye-care.png`、`017-historical-eye-care.png`、`018-historical-corneal-inflammation-figure.png`、`018-clinician-examines-patient-eye.png`。对照原书保留眼部插图的构图和检查场景，恢复角膜炎框图下方图签 | 对照 PDF 第 38、40、42、43 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 020–028 | `019-historical-stye-eye-illustration.png`、`021-welding-eye-protection.png`、`023-earwax-caution-cartoon.png`、`025-ear-examination.png`、`026-hearing-thunder.png`、`027-original-figure.png`。按原页重排麦粒肿图签，核对焊工面罩和耳部插图构图，清理掏耳警示图上的扫描水印 | 对照 PDF 第 44、46、48、51、52、54 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 23 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 020 篇麦粒肿眼部图（PDF 第 44 页，`019-historical-stye-eye-illustration.png`）接续。
+医学下册已替换 29 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 030 篇鼻出血原因卡片（PDF 第 56 页，`029-stack-of-nosebleed-cause-cards.png`）接续。
 
 ### 文末插图归位
 
