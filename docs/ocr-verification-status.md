@@ -404,8 +404,9 @@
 | 第 040–043 篇 | `037-original-division-example-quotient-remainder-ad19cd05d916.png`、`123-number-guessing-cartoon.png`、`038-age-guessing-cartoon.png`、`038-original-age-table-five-boxes-1cdcc55c3d72.png`、`124-teacher-pupils.png`。逐行核对商与余数竖式的左右栏、分隔线和补数 11，按原书重排两张手持算式和五张年龄表，逐列核对 1–31 的收录顺序。 | 对照 PDF 第 102、103、104、106、107 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 044–046、048 篇 | `125-trolley-stop.png`、`126-chess-players.png`、`039-table-tennis-arena.png`、`041-july-1921-calendar-leaf.png`、`041-october-1949-calendar-leaf.png`。核对电车站牌上的红、蓝，保留棋盘与乒乓球场的原线稿和布局。逐字对照两张日历的年份、月日和星期。 | 对照 PDF 第 109、111、112、118 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 049–052 篇 | `042-original-diophantus-epitaph-table-8a0ad2a98b6d.png`、`043-gnawed-manuscripts.png`、`127-numbered-boxes-full.png`、`044-oil-vessels.png`、`044-oil-puzzle-full.png`。按原书重排墓碑表的七条叙述和对应分式。保留鼠咬纸张、尚未编号的箱子及各容器轮廓，核对箱号与两道油题的容量。 | 对照 PDF 第 120、122、125、128、129 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 053–055 篇 | `045-balance.png`、`046-performers-and-matches-full.png`、`046-three-objects-full.png`、`047-candy-group.png`、`047-circular-allocation.png`、`047-original-candy-adjustment-eb0df444d164.png`。核对天平插画的对白、表演者牌号和物件的 A–C 标签。按原书确认分糖的甲→乙→丙→丁→甲方向，并逐格核对四轮调整数据。 | 对照 PDF 第 130、132、134、135 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 70 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 053 篇「045-balance.png」图（PDF 第 130 页，`045-balance.png`）接续。
+数学已替换 76 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 056 篇「048-five-lakes-board.png」图（PDF 第 136 页，`048-five-lakes-board.png`）接续。
 
 ### 文末插图归位
 
