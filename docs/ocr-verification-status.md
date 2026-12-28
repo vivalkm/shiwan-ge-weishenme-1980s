@@ -269,8 +269,9 @@
 | 057–070 | `054-original-figure.png`、`055-itchy-healing-knee-full-recheck.png`、`056-scar-tissue-cross-section-complete-b7ac8cbc7122.png`、`058-child-washing-foot-at-basin.png`、`060-underarm-hygiene-illustration.png`、`061-fig01-pdf0112.png`、`064-fig01-pdf0118.png`、`066-historical-stool-microscopy-illustration.png`。核对皮肤护理、洗脚、步态与显微镜插图，疤痕剖面和第 068 篇五组标注按原书排字；第 056、063 篇彩图另行补足被裁图边 | 对照 PDF 第 100、101、104、108、111、112、118、121 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 056–063 | `053-bruise-after-a-fall.png`、`059-shoe-fitting-and-foot-pain-three-scene-comic.png`。对照 PDF 完整重绘跌倒后淤青图的肘部放大圈，以及试鞋图的三段人物、四道脚印和鞋子 | 对照 PDF 第 99、109 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 075–080 | `071-person-shivering-in-bed-full-recheck.png`、`072-caregiver-giving-water-at-bedside.png`、`074-common-cold-sneeze.png`、`075-respiratory-hygiene-scene.png`、`076-rooftop-heat-exposure.png`。核对寒战床景、床边喂水、喷嚏、呼吸卫生和屋顶图；保留第 078 篇显微照片 | 对照 PDF 第 131、132、134、136、137 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 080–083 | `076-window-shade.png`、`077-child-with-soup-and-adult-drying-clothes.png`、`079-sleeping-child-beneath-window.png`。核对窗帘剖面、室内生活场景及窗下睡眠图；对照第 070–073 篇显微图，保留存在细节偏差的原扫描 | 对照 PDF 第 138、139、142 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 73 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。下一批从第 070–073 篇显微形态待验稿及第 080 篇第二幅窗帘图（PDF 第 138 页）接续。
+医学下册已替换 76 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 070 篇两张寄生虫、第 071 篇细菌、第 072 篇呼吸道细菌及第 073 篇双联细菌形态图（PDF 第 122、123、126、128 页，共五幅）重绘稿改变了细小轮廓或颗粒分布，暂留原扫描；第 073 篇还需从 PDF 重取完整下边。下一批从第 084 篇梦游图（PDF 第 144 页，`080-sleepwalker-and-crescent-moon.png`）接续。
 
 ### 文末插图归位
 
