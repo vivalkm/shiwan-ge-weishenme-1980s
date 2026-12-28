@@ -399,8 +399,9 @@
 | 第 019–021 篇 | `019-weekday-mapping.png`、`019-doubling-mapping.png`、`019-composite-mapping.png`、`020-two-color-triangles-full.png`、`021-integers-even-numbers.png`。按原书核对 1979 年日历与星期的对应、翻倍与复合映射的每条箭头和公式。保留三角形图的虚实线及阴影，重排顶点标签，并核对整数与偶数的 14 组对应。 | 对照 PDF 第 59、60、61、63、64 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 022–024 篇 | `022-factor-list-cartoon.png`、`022-factor-strip-cartoon.png`、`023-sieve.png`、`024-goldbach-letter-full.png`。保留因数列表面对人物的朝向，重排 3003 的逐次除法及长纸带上的连乘。逐格核对筛法图的 1–100 及划除记号，按原书保留信纸上的两条表述和署名。 | 对照 PDF 第 65、66、68、69 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 025、028–030 篇 | `025-square-blackboard.png`、`028-exponents-board.png`、`029-negative-root-crossed.png`、`029-positive-root.png`、`030-imaginary-unit.png`。按原书重排四数连乘、嵌套指数和三幅根式图，核对指数层级，保留划错符号和原图的 ±i 写法。 | 对照 PDF 第 73、77、78、80 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 031–033、035 篇 | `031-jia-xian-triangle-dialogue.png`、`032-calculating-recurring-decimals.png`、`033-divisibility-rules.png`、`034-palindromic-sum-chalkboard.png`。重排贾宪三角各行、循环小数、整除规则和往返相加算式。贾宪三角末行中央保留原书的 250，按上一行 126 + 126 则应为 252。 | 对照 PDF 第 83、85、87、91 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 45 / 272 幅。下一批从第 031 篇「031-jia-xian-triangle-dialogue.png」图（PDF 第 83 页，`031-jia-xian-triangle-dialogue.png`）接续。
+数学已替换 49 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。下一批从第 039 篇「122-case-one-areas.png」图（PDF 第 98 页，`122-case-one-areas.png`）接续。
 
 ### 文末插图归位
 
