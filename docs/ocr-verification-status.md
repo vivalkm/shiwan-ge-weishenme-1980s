@@ -250,8 +250,9 @@
 | 132–134 | `126-daily-expenditure-occupations.png`、`126-meal-after-work.png`、`127-worker-hand-blister.png`、`128-digesting-person-silhouette.png`、`128-active-person-silhouette.png`。从 PDF 补齐劳动图下部，核对三处职业、数值和卡字，并保留就餐图和活动前后身体示意的点状区别 | 对照 PDF 第 215、216、217、218 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 135–138 | `129-children-jumping-elastic-band.png`、`129-child-skipping-rope.png`、`130-musculature-and-athletic-training.png`、`131-exercise-sore-leg.png`、`132-player-reaching-with-racket.png`。对照跳橡皮筋三人构图、绳的位置、肌肉轮廓和两幅运动姿势图，完成本册顺序巡查 | 对照 PDF 第 220、221、223、224 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 084 篇 | 采用确认的睑板彩图，在原有两条引线汇合处排印「睑板」。 | 对照 PDF 第 143 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 082 篇 | 将右侧视神经引线从外侧眼肌移回眼球后方的浅色神经束，排印其余原书标注。 | 对照 PDF 第 141 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 130 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 082 篇眼肌图（PDF 第 141 页，`076-fig01-pdf0141.png`）初稿的右侧视神经引线指错，复画被生成工具拦截。第 097 篇游泳换气图（PDF 第 161 页，`091-swimming-breath-sequence.png`）彩图生成被工具拦截，暂留扫描原图。第 102 篇牙胚图（PDF 第 171 页，`096-developing-teeth-jaw.png`）的扫描层次不足以可靠辨认牙胚边界，暂留原图。第 116 篇胃形对照图（PDF 第 192 页，`110-stomach-shape.png`）彩图生成被工具拦截，暂留扫描原图。第 131 篇洗杨梅图（PDF 第 213 页，`125-washing-bayberries.png`）的瓶签放大后仍不能可靠辨认，暂留扫描原图。医学上册已逐张审到册末。下一批从《医学下册》第 001 篇辨色图（PDF 第 15 页，`001-child-color-discrimination-reading-illustration.png`）接续。
+医学上册已替换 131 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 097 篇游泳换气图（PDF 第 161 页，`091-swimming-breath-sequence.png`）彩图生成被工具拦截，暂留扫描原图。第 102 篇牙胚图（PDF 第 171 页，`096-developing-teeth-jaw.png`）的扫描层次不足以可靠辨认牙胚边界，暂留原图。第 116 篇胃形对照图（PDF 第 192 页，`110-stomach-shape.png`）彩图生成被工具拦截，暂留扫描原图。第 131 篇洗杨梅图（PDF 第 213 页，`125-washing-bayberries.png`）的瓶签放大后仍不能可靠辨认，暂留扫描原图。医学上册已逐张审到册末。下一批从《医学下册》第 001 篇辨色图（PDF 第 15 页，`001-child-color-discrimination-reading-illustration.png`）接续。
 
 #### 医学下册
 
@@ -282,8 +283,9 @@
 | 第 119–125 篇 | `124-flat-and-normal-footprints.png`、`117-bone-layers-and-injured-leg-resting-in-support.png`、`118-bone-fixation.png`、`118-vessel-sutures.png`、`119-muscle-response-figure.png`。核对足印轮廓、骨层三条引线、固定部件、四幅缝合编号及蛙腿反应；按原书重排全部标注 | 对照 PDF 第 206、212、214、215、217 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 070–073、093 篇 | 按确认的彩图补排六幅的原书标注。第 073 篇两处圆形视野下缘沿用已确认稿的裁切，完整图见原 PDF。 | 对照 PDF 第 122、123、126、128、157 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 004、099、106 篇 | 采用确认的彩图，排印九个穴位名、「腰子病」「要忌盐」及「每日三次」、两处「药」和一处「病菌」。 | 对照 PDF 第 20、168、178 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 124 篇 | 采用无引线底图，逐条比对原图重画七条引线并排印结构名称。 | 对照 PDF 第 213 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 127 / 136 幅。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 097 篇碘盐图（PDF 第 164 页，`093-historical-iodized-salt.png`）因图像工具拦截保留原扫描。第 113 篇舌面结构图（PDF 第 192 页，`109-tongue-anatomy.png`）因图像工具拦截保留原扫描。第 115 篇小儿推拿图（PDF 第 198 页，`111-historical-pediatric-massage.png`）和第 117 篇两幅阑尾图（PDF 第 202 页，`113-appendix-fecalith.png`、`113-appendix-location.png`）因图像工具拦截保留原扫描。第 124 篇手腕结构图（PDF 第 213 页，`118-wrist-anatomy.png`）两稿在尺侧神经与血管的相对位置、引线端点上仍有偏差，暂留原扫描。本册 136 幅已逐张审到册末，9 幅保留原扫描，具体原因见上。下一批从《地学》第 001 篇「地球和比地球年长的恒星」图（PDF 第 15 页，`001-p015-ocr-01.svg`）接续。
+医学下册已替换 128 / 136 幅。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 097 篇碘盐图（PDF 第 164 页，`093-historical-iodized-salt.png`）因图像工具拦截保留原扫描。第 113 篇舌面结构图（PDF 第 192 页，`109-tongue-anatomy.png`）因图像工具拦截保留原扫描。第 115 篇小儿推拿图（PDF 第 198 页，`111-historical-pediatric-massage.png`）和第 117 篇两幅阑尾图（PDF 第 202 页，`113-appendix-fecalith.png`、`113-appendix-location.png`）因图像工具拦截保留原扫描。本册 136 幅已逐张审到册末，8 幅保留原扫描，具体原因见上。下一批从《地学》第 001 篇「地球和比地球年长的恒星」图（PDF 第 15 页，`001-p015-ocr-01.svg`）接续。
 
 #### 地学
 
