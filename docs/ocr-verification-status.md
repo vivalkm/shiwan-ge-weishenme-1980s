@@ -363,8 +363,9 @@
 | 第 079–080 篇 | `079-great-red-spot.png`、`079-jupiter-from-io.png`、`080-saturn-ring-orientations.png`、`080-saturn-rings-cartoon.png`。核对木星大红斑、木卫一视角和土星环示意；保留阴影和光环倾角，按原顺序重排 1980 至 2007 年的十六个年份 | 对照 PDF 第 187、188、189、190 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 082、084 篇 | `082-planet-orbits.png`、`082-pluto-track.png`、`082-telescope-observer.png`、`084-uranus-rings.png`、`084-saturn-rings.png`、`084-jupiter-rings.png`。对照 PDF 放大确认冥王星、海王星、天王星及「快」「慢」小字，沿用原轨道、虚线位置与全部箭头。保留星图点位及三幅行星环影像纹理 | 对照 PDF 第 192、194、199、200 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 085–089 篇 | `085-planetary-atmospheres.png`、`086-pluto-satellite-photo.png`、`087-venus-phases.png`、`088-imagined-space-settlement.png`、`088-alien-terrain.png`、`089-asteroid-orbits.png`。核对行星大气层、冥王星卫星影像、金星盈亏、太空城与小行星轨道；重排行星名称、「上合」和火箭上的 CHINA，保留轨道和相位轮廓 | 对照 PDF 第 202、204、206、208、210、212 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 089–091 篇 | `089-asteroid-jiangsu.png`、`089-asteroid-nanjing.png`、`090-comet-tail-orbit.png`、`090-comet-watchers.png`、`091-halley-orbit.png`、`091-earth-and-comet-tail.png`。核对江苏、南京两张小行星照片的箭头指向和星点，以及两幅彗尾示意。重排哈雷彗星轨道中的五颗行星名称和「地球」，复核轨道交点和箭头方向 | 对照 PDF 第 214、216、219 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-天文已替换 151 / 233 幅。第 031 篇「黑白圆形的光渗错觉」图（PDF 第 81 页，`031-p081-ocr-08.svg`）保留黑白原图以维持黑底白圆与白底黑圆的原对照条件。第 053 篇「太阳内部氢转变为氦示意」图（PDF 第 122 页，`053-solar-element-diagram-full-f885f70f0da7.png`）暂留黑白原图，PDF 放大后两组中间圆及下方圆内的核素字仍不能逐字确认。第 057 篇「日全食和日偏食」图（PDF 第 132 页，`057-p132-ocr-19.svg`）暂留黑白原图，PDF 放大后 3、4 清晰，但本影边缘 1、2 的字形与端点仍难分辨。第 057 篇「日环食和日偏食」图（PDF 第 133 页，`057-p133-ocr-20.svg`）暂留黑白原图，PDF 放大后 3、4 清晰，斜线填充中靠近地球的内侧编号仍无法确认。下一批从第 089 篇「小行星江苏观测照片」图（PDF 第 214 页，`089-asteroid-jiangsu.png`）接续。
+天文已替换 157 / 233 幅。第 031 篇「黑白圆形的光渗错觉」图（PDF 第 81 页，`031-p081-ocr-08.svg`）保留黑白原图以维持黑底白圆与白底黑圆的原对照条件。第 053 篇「太阳内部氢转变为氦示意」图（PDF 第 122 页，`053-solar-element-diagram-full-f885f70f0da7.png`）暂留黑白原图，PDF 放大后两组中间圆及下方圆内的核素字仍不能逐字确认。第 057 篇「日全食和日偏食」图（PDF 第 132 页，`057-p132-ocr-19.svg`）暂留黑白原图，PDF 放大后 3、4 清晰，但本影边缘 1、2 的字形与端点仍难分辨。第 057 篇「日环食和日偏食」图（PDF 第 133 页，`057-p133-ocr-20.svg`）暂留黑白原图，PDF 放大后 3、4 清晰，斜线填充中靠近地球的内侧编号仍无法确认。下一批从第 092 篇「仰望流星的孩子」图（PDF 第 220 页，`092-meteor-watchers.png`）接续。
 
 ### 文末插图归位
 
