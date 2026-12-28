@@ -236,8 +236,9 @@
 | 044–050 | `040-brain-and-autonomic-nerves.png`、`041-blood-circulation-cartoon.png`、`042-clinical-illustration.png`、`043-evening-height-measurement.png`、`045-historical-adult-height-comparison.png`、`046-historical-illustration-of-people-over-90.png`。核对神经引线和血液循环拟人图，重排肝、脾及年龄字标；按扫描重排身高图的钟面和两侧箭头 | 对照 PDF 第 85、86、89、90、93、95 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 052–054 | `048-fingerprint-arches-whorls-and-loops.png`、`049-fig01-pdf0100.png`、`049-fig02-pdf0100.png`、`049-fig03-pdf0100.png`、`050-fig01-pdf0101.png`。保留三枚指纹的原始纹线并重排弓型、斗型、箕型，核对寒冷场景及触热前后两幅手部图 | 对照 PDF 第 99–101 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 055–062 | `051-stove-warning.png`、`054-standing-child-body-shape-illustration.png`、`056-children-dressed-for-changing-seasons.png`、`057-cold-wash-basin.png`、`058-comb-and-scalp-flakes.png`。核对暖炉、站姿、换季穿衣、冷水擦洗和头屑场景，去掉换季图误裁入的邻近正文 | 对照 PDF 第 103、107、109、112、113 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 063–069 | `059-seated-hair-combing.png`、`060-steelworker-drinking-water.png`、`062-original-follicle-anatomy.png`、`063-beach-sun-historical.png`、`065-winter-child-in-mittens-short.png`、`065-winter-children-bundled-together.png`。逐一核对毛囊剖面的五处字标和端点，并核清梳头、钢厂、海滨及两幅冬日插图 | 对照 PDF 第 114、116、119、120、123 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 62 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。下一批从第 063 篇坐姿梳头图（PDF 第 114 页，`059-seated-hair-combing.png`）接续。
+医学上册已替换 68 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。下一批从第 070 篇冷风与鸡皮疙瘩图（PDF 第 125 页，`135-cold-wind-and-goosebumps.png`）接续。
 
 ### 文末插图归位
 
