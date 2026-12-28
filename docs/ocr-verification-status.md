@@ -406,8 +406,9 @@
 | 第 049–052 篇 | `042-original-diophantus-epitaph-table-8a0ad2a98b6d.png`、`043-gnawed-manuscripts.png`、`127-numbered-boxes-full.png`、`044-oil-vessels.png`、`044-oil-puzzle-full.png`。按原书重排墓碑表的七条叙述和对应分式。保留鼠咬纸张、尚未编号的箱子及各容器轮廓，核对箱号与两道油题的容量。 | 对照 PDF 第 120、122、125、128、129 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 053–055 篇 | `045-balance.png`、`046-performers-and-matches-full.png`、`046-three-objects-full.png`、`047-candy-group.png`、`047-circular-allocation.png`、`047-original-candy-adjustment-eb0df444d164.png`。核对天平插画的对白、表演者牌号和物件的 A–C 标签。按原书确认分糖的甲→乙→丙→丁→甲方向，并逐格核对四轮调整数据。 | 对照 PDF 第 130、132、134、135 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 056–060 篇 | `048-five-lakes-board.png`、`049-elimination-diagram.png`、`050-horse-matchup.png`、`051-loquat-remainders.png`、`052-counting-beans.png`。保留五湖原书轮廓并重排 1–5；逐格核对排除法的候选、划除和最终答案，以及三场赛马的田王标记与比分；按原图果实和豆子的轮廓着色。 | 对照 PDF 第 136、140、141、142、145 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 061–063 篇 | `053-crt-3-5-7.png`、`053-crt-2-3-11.png`、`054-weaving-scroll.png`、`055-hundred-chicken-students.png`、`055-hundred-chicken-price-panels.png`。核对两张余数图的分格、人物数字、对白和指向，保留织布图原有纹样和布带走势；重排百鸡题的总价、总只数和三种售价。 | 对照 PDF 第 146、149、150、151 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 81 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 061 篇「053-crt-3-5-7.png」图（PDF 第 146 页，`053-crt-3-5-7.png`）接续。
+数学已替换 86 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 063 篇「055-hundred-chicken-original-solution-braces-63fe4d16ed5d.png」图（PDF 第 152 页，`055-hundred-chicken-original-solution-braces-63fe4d16ed5d.png`）接续。
 
 ### 文末插图归位
 
