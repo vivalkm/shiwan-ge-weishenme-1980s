@@ -400,8 +400,9 @@
 | 第 022–024 篇 | `022-factor-list-cartoon.png`、`022-factor-strip-cartoon.png`、`023-sieve.png`、`024-goldbach-letter-full.png`。保留因数列表面对人物的朝向，重排 3003 的逐次除法及长纸带上的连乘。逐格核对筛法图的 1–100 及划除记号，按原书保留信纸上的两条表述和署名。 | 对照 PDF 第 65、66、68、69 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 025、028–030 篇 | `025-square-blackboard.png`、`028-exponents-board.png`、`029-negative-root-crossed.png`、`029-positive-root.png`、`030-imaginary-unit.png`。按原书重排四数连乘、嵌套指数和三幅根式图，核对指数层级，保留划错符号和原图的 ±i 写法。 | 对照 PDF 第 73、77、78、80 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 031–033、035 篇 | `031-jia-xian-triangle-dialogue.png`、`032-calculating-recurring-decimals.png`、`033-divisibility-rules.png`、`034-palindromic-sum-chalkboard.png`。重排贾宪三角各行、循环小数、整除规则和往返相加算式。贾宪三角末行中央保留原书的 250，按上一行 126 + 126 则应为 252。 | 对照 PDF 第 83、85、87、91 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 039 篇 | `122-case-one-areas.png`、`122-original-vertical-108-103-d605528bed9f.png`、`122-case-two-areas.png`、`122-original-vertical-1006-995-d2875102db9a.png`、`122-case-three-areas.png`、`122-original-vertical-998-987-8168cf1e26a4.png`。逐组核对三幅面积图和三组竖式的边长、顶点、移动箭头、补数与结果。按原书用划线标示省略的首位 1，并保留竖式各步的列对齐。 | 对照 PDF 第 98、99、100 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 49 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。下一批从第 039 篇「122-case-one-areas.png」图（PDF 第 98 页，`122-case-one-areas.png`）接续。
+数学已替换 55 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。下一批从第 040 篇「037-original-division-example-quotient-remainder-ad19cd05d916.png」图（PDF 第 102 页，`037-original-division-example-quotient-remainder-ad19cd05d916.png`）接续。
 
 ### 文末插图归位
 
