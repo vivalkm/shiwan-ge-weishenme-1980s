@@ -408,8 +408,9 @@
 | 第 056–060 篇 | `048-five-lakes-board.png`、`049-elimination-diagram.png`、`050-horse-matchup.png`、`051-loquat-remainders.png`、`052-counting-beans.png`。保留五湖原书轮廓并重排 1–5；逐格核对排除法的候选、划除和最终答案，以及三场赛马的田王标记与比分；按原图果实和豆子的轮廓着色。 | 对照 PDF 第 136、140、141、142、145 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 061–063 篇 | `053-crt-3-5-7.png`、`053-crt-2-3-11.png`、`054-weaving-scroll.png`、`055-hundred-chicken-students.png`、`055-hundred-chicken-price-panels.png`。核对两张余数图的分格、人物数字、对白和指向，保留织布图原有纹样和布带走势；重排百鸡题的总价、总只数和三种售价。 | 对照 PDF 第 146、149、150、151 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 063–065 篇 | `055-hundred-chicken-original-solution-braces-63fe4d16ed5d.png`、`056-gift-price-figure.png`、`057-original-counting-rod-grids-fd16943581ea.png`、`057-traditional-and-modern-table.png`。核对百鸡题三组解、礼物的 12 元价签与分式，逐格核对两张筹算图的横筹、直筹、左右栏顺序和现代数字。 | 对照 PDF 第 152、153、157 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 067–068 篇 | `059-chessboard-carrying-inventor.png`、`059-chessboard-rice-growth.png`、`059-original-rice-sixty-four-underbrace-6eab1fd11263.png`、`060-original-rabbit-months-table-2202bacfb58e.png`、`060-two-rabbits-to-233.png`。保留棋盘格与人物，重绘米粒增长柱并逐项核对 1 至 512、对应的指数、64 次下括注及总数。核对兔子月表从去年十二月到 233 对的所有单元格与题图文字。 | 对照 PDF 第 162、163、164、165、166 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 90 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 067 篇「059-chessboard-carrying-inventor.png」图（PDF 第 162 页，`059-chessboard-carrying-inventor.png`）接续。
+数学已替换 95 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 069 篇「061-seven-tangram-pieces.png」图（PDF 第 169 页，`061-seven-tangram-pieces.png`）接续。
 
 ### 文末插图归位
 
