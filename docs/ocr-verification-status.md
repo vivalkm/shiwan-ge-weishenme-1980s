@@ -283,9 +283,9 @@
 | 第 119–125 篇 | `124-flat-and-normal-footprints.png`、`117-bone-layers-and-injured-leg-resting-in-support.png`、`118-bone-fixation.png`、`118-vessel-sutures.png`、`119-muscle-response-figure.png`。核对足印轮廓、骨层三条引线、固定部件、四幅缝合编号及蛙腿反应；按原书重排全部标注 | 对照 PDF 第 206、212、214、215、217 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 070–073、093 篇 | 按确认的彩图补排六幅的原书标注。第 073 篇两处圆形视野下缘沿用已确认稿的裁切，完整图见原 PDF。 | 对照 PDF 第 122、123、126、128、157 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 004、099、106 篇 | 采用确认的彩图，排印九个穴位名、「腰子病」「要忌盐」及「每日三次」、两处「药」和一处「病菌」。 | 对照 PDF 第 20、168、178 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
-| 第 124 篇 | 采用无引线底图，逐条比对原图重画七条引线并排印结构名称。 | 对照 PDF 第 213 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 124 篇 | 试稿的引线端点经复核有误，已恢复手腕结构黑白原图。 | 对照 PDF 第 213 页；恢复文件与原备份逐字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 128 / 136 幅。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 097 篇碘盐图（PDF 第 164 页，`093-historical-iodized-salt.png`）因图像工具拦截保留原扫描。第 113 篇舌面结构图（PDF 第 192 页，`109-tongue-anatomy.png`）因图像工具拦截保留原扫描。第 115 篇小儿推拿图（PDF 第 198 页，`111-historical-pediatric-massage.png`）和第 117 篇两幅阑尾图（PDF 第 202 页，`113-appendix-fecalith.png`、`113-appendix-location.png`）因图像工具拦截保留原扫描。本册 136 幅已逐张审到册末，8 幅保留原扫描，具体原因见上。下一批从《地学》第 001 篇「地球和比地球年长的恒星」图（PDF 第 15 页，`001-p015-ocr-01.svg`）接续。
+医学下册已替换 127 / 136 幅。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 097 篇碘盐图（PDF 第 164 页，`093-historical-iodized-salt.png`）因图像工具拦截保留原扫描。第 113 篇舌面结构图（PDF 第 192 页，`109-tongue-anatomy.png`）因图像工具拦截保留原扫描。第 115 篇小儿推拿图（PDF 第 198 页，`111-historical-pediatric-massage.png`）和第 117 篇两幅阑尾图（PDF 第 202 页，`113-appendix-fecalith.png`、`113-appendix-location.png`）因图像工具拦截保留原扫描。第 124 篇手腕结构图（PDF 第 213 页，`118-wrist-anatomy.png`）引线端点仍有偏差，已恢复黑白原图。本册 136 幅已逐张审到册末，9 幅保留原扫描，具体原因见上。下一批从《地学》第 001 篇「地球和比地球年长的恒星」图（PDF 第 15 页，`001-p015-ocr-01.svg`）接续。
 
 #### 地学
 
