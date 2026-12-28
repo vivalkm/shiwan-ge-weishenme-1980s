@@ -397,8 +397,9 @@
 | 第 015–017 篇 | `015-positive-number-parade.png`、`015-signed-number-parade.png`、`016-diagonal-enumeration.png`、`017-natural-numbers.png`、`017-natural-number-sequence.png`、`017-natural-number-set.png`。核对两列数字人物及 1–9 号旗帜、分数斜线列举的全部节点和箭头，并按原书次序重排自然数、自然数列与自然数集。 | 对照 PDF 第 48、49、51、52、53 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 018 篇 | `018-student-set.png`、`018-subset-diagram.png`、`018-union-diagram.png`、`018-intersection-diagram.png`。核对人物图圈内五人及圈外一人，重排子集、并集和交集的标签与元素，逐个确认数字所在区域。 | 对照 PDF 第 55、56、57 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 019–021 篇 | `019-weekday-mapping.png`、`019-doubling-mapping.png`、`019-composite-mapping.png`、`020-two-color-triangles-full.png`、`021-integers-even-numbers.png`。按原书核对 1979 年日历与星期的对应、翻倍与复合映射的每条箭头和公式。保留三角形图的虚实线及阴影，重排顶点标签，并核对整数与偶数的 14 组对应。 | 对照 PDF 第 59、60、61、63、64 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 022–024 篇 | `022-factor-list-cartoon.png`、`022-factor-strip-cartoon.png`、`023-sieve.png`、`024-goldbach-letter-full.png`。保留因数列表面对人物的朝向，重排 3003 的逐次除法及长纸带上的连乘。逐格核对筛法图的 1–100 及划除记号，按原书保留信纸上的两条表述和署名。 | 对照 PDF 第 65、66、68、69 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 36 / 272 幅。下一批从第 022 篇「022-factor-list-cartoon.png」图（PDF 第 65 页，`022-factor-list-cartoon.png`）接续。
+数学已替换 40 / 272 幅。下一批从第 025 篇「025-square-blackboard.png」图（PDF 第 73 页，`025-square-blackboard.png`）接续。
 
 ### 文末插图归位
 
