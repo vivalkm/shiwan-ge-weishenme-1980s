@@ -391,8 +391,9 @@
 | 篇目 | 已替换插图及核对重点 | 验证 |
 | --- | --- | --- |
 | 第 001–005 篇 | `001-merchant.png`、`001-vertical-addition.png`、`002-temperature.png`、`003-clock.png`、`004-counting-fingers.png`、`005-watch-compass-angle.png`。核对原书直式加法的列序、摄氏与华氏温标、罗马钟面指针、八个方位和 0°–360° 的标注。从 PDF 补齐方位示意图下缘，数手指图沿用原书姿势。 | 对照 PDF 第 16、17、19、20、23、25 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 006–008 篇 | `006-rods-and-abaci.png`、`006-rod-before.png`、`006-rod-after.png`、`007-odd-even.png`、`008-gcd.png`、`008-lcm.png`。逐格核对算筹和算盘，从 PDF 补齐两张被截断的算筹排法。用标准字体重排奇偶数路牌、公约数算式、公倍数方柱上的数字；保留虚线及方柱分段。 | 对照 PDF 第 28、29、30、32 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 6 / 272 幅。下一批从第 006 篇「006-rods-and-abaci.png」图（PDF 第 28 页，`006-rods-and-abaci.png`）接续。
+数学已替换 12 / 272 幅。下一批从第 009 篇「009-order-of-operations-overbraces-89139fd3d4c5.png」图（PDF 第 36 页，`009-order-of-operations-overbraces-89139fd3d4c5.png`）接续。
 
 ### 文末插图归位
 
