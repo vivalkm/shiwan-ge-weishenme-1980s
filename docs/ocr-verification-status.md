@@ -395,8 +395,9 @@
 | 第 009–012 篇 | `009-order-of-operations-overbraces-89139fd3d4c5.png`、`010-question.png`、`011-twins-and-age.png`、`012-decimal-balance.png`、`012-decimal-interval-number-line.png`。按原书重排三行算式和括号注，保留问号及人物线稿；核对天平两侧的 0.1 与 0.10，以及数轴两组近似值的刻度、端点和指向。 | 对照 PDF 第 36、38、41、42、43 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 013–014 篇 | `013-grain-sacks.png`、`013-percentage-comparison.png`、`014-three-times-versus-three-times-more.png`、`014-fraction-and-multiples-diagram.png`。核对粮袋「甲」「乙」及 1000 斤、800 斤，重排两式的不同分母及 20%、25%。保留黑板上的苹果数量，按原书排「是三倍」「大三倍」及分数和倍数的箭头。 | 对照 PDF 第 44、45、46 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 015–017 篇 | `015-positive-number-parade.png`、`015-signed-number-parade.png`、`016-diagonal-enumeration.png`、`017-natural-numbers.png`、`017-natural-number-sequence.png`、`017-natural-number-set.png`。核对两列数字人物及 1–9 号旗帜、分数斜线列举的全部节点和箭头，并按原书次序重排自然数、自然数列与自然数集。 | 对照 PDF 第 48、49、51、52、53 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 018 篇 | `018-student-set.png`、`018-subset-diagram.png`、`018-union-diagram.png`、`018-intersection-diagram.png`。核对人物图圈内五人及圈外一人，重排子集、并集和交集的标签与元素，逐个确认数字所在区域。 | 对照 PDF 第 55、56、57 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 27 / 272 幅。下一批从第 018 篇「018-student-set.png」图（PDF 第 55 页，`018-student-set.png`）接续。
+数学已替换 31 / 272 幅。下一批从第 019 篇「019-weekday-mapping.png」图（PDF 第 59 页，`019-weekday-mapping.png`）接续。
 
 ### 文末插图归位
 
