@@ -272,8 +272,9 @@
 | 080–083 | `076-window-shade.png`、`077-child-with-soup-and-adult-drying-clothes.png`、`079-sleeping-child-beneath-window.png`。核对窗帘剖面、室内生活场景及窗下睡眠图；对照第 070–073 篇显微图，保留存在细节偏差的原扫描 | 对照 PDF 第 138、139、142 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 084–087 | `080-sleepwalker-and-crescent-moon.png`、`081-fig01-pdf0145.png`、`082-salt-crystallization.png`、`083-fig01-pdf0148.png`。核对梦游、卧床、析盐三阶段和第 087 篇首图，逐一核对烧瓶液面、瓶底晶粒和引线 | 对照 PDF 第 144、145、147、148 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 087–091 | `083-fig02-pdf0149.png`、`084-handwashing.png`、`084-roundworm-and-egg.png`、`085-historical-roundworm-in-intestine-diagram.png`、`086-anatomical-bile-duct-and-roundworm.png`、`087-pinworm-male-and-female-anatomy.png`。核对洗手图两条毛巾的原编号、蛔虫及虫卵外形、放大框和胆道六处标注，以及雌雄蛲虫外形 | 对照 PDF 第 149、150、151、153、154 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 092–095 | `088-hookworm-male-and-female-anatomy.png`、`090-schistosomiasis-life-cycle.png`、`091-chilled-person-despite-sunshine.png`、`091-feverish-person-in-bed.png`。核对雌雄钩虫、血吸虫各阶段图形及箭头、寒战和发热场景；原书图注用标准字体排版 | 对照 PDF 第 155、159、160、161 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 86 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 070 篇两张寄生虫、第 071 篇细菌、第 072 篇呼吸道细菌及第 073 篇双联细菌形态图（PDF 第 122、123、126、128 页，共五幅）重绘稿改变了细小轮廓或颗粒分布，暂留原扫描；第 073 篇还需从 PDF 重取完整下边。下一批从第 092 篇雌雄钩虫图（PDF 第 155 页，`088-hookworm-male-and-female-anatomy.png`）接续。
+医学下册已替换 90 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。第 078 篇感冒显微照片（PDF 第 135 页，`074-common-cold-micrograph.png`）保留原扫描。第 071 篇病毒显微图（PDF 第 124 页，`067-viruses-original.png`）保留原扫描。第 070 篇两张寄生虫、第 071 篇细菌、第 072 篇呼吸道细菌及第 073 篇双联细菌形态图（PDF 第 122、123、126、128 页，共五幅）重绘稿改变了细小轮廓或颗粒分布，暂留原扫描；第 073 篇还需从 PDF 重取完整下边。第 093 篇丝虫幼体图（PDF 第 157 页，`089-larval-filarial-worm-drawing.png`）彩图改变了细点分布与尾梢轮廓，暂留原扫描。下一批从第 096 篇第一幅疟原虫示意图（PDF 第 162 页，`092-conceptual-malarial-parasite-red-cell-drawings.png`）接续。
 
 ### 文末插图归位
 
