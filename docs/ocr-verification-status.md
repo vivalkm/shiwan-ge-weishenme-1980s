@@ -402,8 +402,17 @@
 | 第 031–033、035 篇 | `031-jia-xian-triangle-dialogue.png`、`032-calculating-recurring-decimals.png`、`033-divisibility-rules.png`、`034-palindromic-sum-chalkboard.png`。重排贾宪三角各行、循环小数、整除规则和往返相加算式。贾宪三角末行中央保留原书的 250，按上一行 126 + 126 则应为 252。 | 对照 PDF 第 83、85、87、91 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 039 篇 | `122-case-one-areas.png`、`122-original-vertical-108-103-d605528bed9f.png`、`122-case-two-areas.png`、`122-original-vertical-1006-995-d2875102db9a.png`、`122-case-three-areas.png`、`122-original-vertical-998-987-8168cf1e26a4.png`。逐组核对三幅面积图和三组竖式的边长、顶点、移动箭头、补数与结果。按原书用划线标示省略的首位 1，并保留竖式各步的列对齐。 | 对照 PDF 第 98、99、100 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 040–043 篇 | `037-original-division-example-quotient-remainder-ad19cd05d916.png`、`123-number-guessing-cartoon.png`、`038-age-guessing-cartoon.png`、`038-original-age-table-five-boxes-1cdcc55c3d72.png`、`124-teacher-pupils.png`。逐行核对商与余数竖式的左右栏、分隔线和补数 11，按原书重排两张手持算式和五张年龄表，逐列核对 1–31 的收录顺序。 | 对照 PDF 第 102、103、104、106、107 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 044–046、048 篇 | `125-trolley-stop.png`、`126-chess-players.png`、`039-table-tennis-arena.png`、`041-july-1921-calendar-leaf.png`、`041-october-1949-calendar-leaf.png`。核对电车站牌上的红、蓝，保留棋盘与乒乓球场的原线稿和布局。逐字对照两张日历的年份、月日和星期。 | 对照 PDF 第 109、111、112、118 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 60 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。下一批从第 044 篇「125-trolley-stop.png」图（PDF 第 109 页，`125-trolley-stop.png`）接续。
+数学已替换 65 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。下一批从第 049 篇「墓碑上的语言	代数方程中的各项
+1. 过路人！这儿埋着刁藩都的骨灰。下面的数目可以告诉你，他一生寿命究竟有多长。	x
+2. 他的生命的六分之一是幸福的童年。	x/6
+3. 再活了他寿命的十二分之一，颊上长起了细细的胡须。	x/12
+4. 刁藩都结了婚，可是还不曾有孩子，这样又度过了一生的七分之一。	x/7
+5. 再过五年，他得了头生儿子，感到很幸福。	5
+6. 可是命运给这孩子在这世界上的光辉灿烂的生命，只有他父亲的一半。	x/2
+7. 自从儿子死了以后，这老头儿在深深的悲痛中活了四年，也结束了尘世的生涯。	4
+请你讲一讲，刁藩都活了多少岁？	x＝x/6＋x/12＋x/7＋5＋x/2＋4」图（PDF 第 120 页，`042-original-diophantus-epitaph-table-8a0ad2a98b6d.png`）接续。
 
 ### 文末插图归位
 
