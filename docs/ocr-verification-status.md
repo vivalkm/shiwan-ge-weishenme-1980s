@@ -411,8 +411,9 @@
 | 第 067–068 篇 | `059-chessboard-carrying-inventor.png`、`059-chessboard-rice-growth.png`、`059-original-rice-sixty-four-underbrace-6eab1fd11263.png`、`060-original-rabbit-months-table-2202bacfb58e.png`、`060-two-rabbits-to-233.png`。保留棋盘格与人物，重绘米粒增长柱并逐项核对 1 至 512、对应的指数、64 次下括注及总数。核对兔子月表从去年十二月到 233 对的所有单元格与题图文字。 | 对照 PDF 第 162、163、164、165、166 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 069–070 篇 | `061-seven-tangram-pieces.png`、`061-four-tangram-examples-full.png`、`061-two-tangram-wheelbarrows.png`、`062-luo-shu-tortoise.png`。按原书核对两大、一中、两小三角形以及正方形、平行四边形，重绘七块的共边和尺寸。拼图示例保留原有分线，无分线处沿用轮廓；洛书龟保留九组黑白点及原连线。 | 对照 PDF 第 169、170、171 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 071–072 篇 | `063-nine-rings-full.png`、`063-ring-sequence-abcd-full.png`、`064-original-knight-move-table-be62399a3d0c.png`、`064-horse-board.png`、`064-two-moves.png`、`064-example-one.png`。逐环核对九连环器具和 A–D 的穿套、遮挡与虚线。核对象棋马步表的坐标条件和例外、两步图的 H₁–H₅、例一坐标和虚线路径。 | 对照 PDF 第 174、175、179、180 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 072–074 篇 | `064-example-two.png`、`065-postal-map.png`、`065-two-walks-full.png`、`066-weaving-and-floor-plan-full.png`、`066-one-stroke-examples.png`、`066-parity-graph.png`。核对象棋例二坐标与虚线，重排邮递图的点名、方向与里数；保留织布车间图的原走道、虚线箭头，核对一笔画示例和奇偶点图的交点。 | 对照 PDF 第 181、182、183、184 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 105 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 072 篇「064-example-two.png」图（PDF 第 181 页，`064-example-two.png`）接续。
+数学已替换 111 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 074 篇「066-closed-loop-full.png」图（PDF 第 185 页，`066-closed-loop-full.png`）接续。
 
 ### 文末插图归位
 
