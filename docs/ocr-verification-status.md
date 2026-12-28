@@ -266,8 +266,9 @@
 | 039–042 | `036-manual-toothbrushes.png`、`036-toothbrush-motion-panels.png`、`037-fig01-pdf0073.png`、`038-fig01-pdf0074.png`、`038-fig02-pdf0075.png`、`039-fig01-pdf0076.png`。核对刷牙六分格的顺序和牙刷角度，复核牙髓剖面与牙痛插图，按原书重排「细菌」「氟」图签 | 对照 PDF 第 71、73、74、75、76 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 043–047 | `040-fig01-pdf0078.png`、`042-periodontal-support-comparison-complete-ab599ed7a0e4.png`、`043-toothpick-vignette.png`、`043-teeth-spacing.png`、`044-halitosis-conversation.png`、`044-halitosis-cause-panels.png`。对照牙周对比图的牙槽骨分界、牙齿间隙和口臭成因四个圆格，保留原诊室与人物构图 | 对照 PDF 第 78、81、82、83、84 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 049–055 | `046-adult-drying-child-next-to-wash-basin.png`、`047-caregiver-and-child-skin-care-illustration.png`、`049-winter-runners.png`、`050-urticaria-bedside.png`、`051-worker-with-lacquered-vessel.png`、`052-windborne-caterpillar-hairs.png`。核对护理场景、冬日跑步、皮疹局部放大以及漆器与毛虫插图 | 对照 PDF 第 88、89、92、93、95、97 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 057–070 | `054-original-figure.png`、`055-itchy-healing-knee-full-recheck.png`、`056-scar-tissue-cross-section-complete-b7ac8cbc7122.png`、`058-child-washing-foot-at-basin.png`、`060-underarm-hygiene-illustration.png`、`061-fig01-pdf0112.png`、`064-fig01-pdf0118.png`、`066-historical-stool-microscopy-illustration.png`。核对皮肤护理、洗脚、步态与显微镜插图，疤痕剖面和第 068 篇五组标注按原书排字；第 056、063 篇彩图另行补足被裁图边 | 对照 PDF 第 100、101、104、108、111、112、118、121 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学下册已替换 58 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 056 篇跌倒后淤青图（PDF 第 99 页，`053-bruise-after-a-fall.png`）接续。
+医学下册已替换 66 / 136 幅。第 004 篇穴位总图（PDF 第 20 页，`004-historical-labels.png`）两稿均未准确保留原图眼周引线端点，暂留扫描原图。第 011 篇沙眼衣原体图（PDF 第 31 页，`010-trachoma-organism.png`）为网点印刷的显微照片，保留原扫描。下一批从第 056 篇跌倒后淤青图（PDF 第 99 页）和第 063 篇试鞋三格图（PDF 第 109 页）的完整彩图验收。
 
 ### 文末插图归位
 
