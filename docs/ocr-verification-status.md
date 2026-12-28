@@ -252,6 +252,14 @@
 
 医学上册已替换 129 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 082 篇眼肌图（PDF 第 141 页，`076-fig01-pdf0141.png`）初稿的右侧视神经引线指错，复画被生成工具拦截。第 084 篇睑板图（PDF 第 143 页，`078-eyelid-and-tarsal-plate-anatomy.png`）未取得完整合格的彩图。两幅暂留扫描原图。第 097 篇游泳换气图（PDF 第 161 页，`091-swimming-breath-sequence.png`）彩图生成被工具拦截，暂留扫描原图。第 102 篇牙胚图（PDF 第 171 页，`096-developing-teeth-jaw.png`）的扫描层次不足以可靠辨认牙胚边界，暂留原图。第 116 篇胃形对照图（PDF 第 192 页，`110-stomach-shape.png`）彩图生成被工具拦截，暂留扫描原图。第 131 篇洗杨梅图（PDF 第 213 页，`125-washing-bayberries.png`）的瓶签放大后仍不能可靠辨认，暂留扫描原图。医学上册已逐张审到册末。下一批从《医学下册》第 001 篇辨色图（PDF 第 15 页，`001-child-color-discrimination-reading-illustration.png`）接续。
 
+#### 医学下册
+
+| 篇目 | 已替换插图及核对重点 | 验证 |
+| --- | --- | --- |
+| 001–005 | `001-child-color-discrimination-reading-illustration.png`、`004-historical-panel-1.png`、`004-historical-panel-2.png`、`004-historical-panel-3.png`、`004-historical-panel-4.png`、`005-astigmatism-fan-examples.png`。沿用两页辨色图的原点阵与三幅散光图的原放射线，按原书重排四幅眼保健操图签和散光标注 | 对照 PDF 第 15、20、21、22 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+
+医学下册已替换 6 / 136 幅。下一批从第 002 篇四幅阅读姿势图（PDF 第 17 页，`002-four-reading-posture-panels.png`）接续。
+
 ### 文末插图归位
 
 | 范围 | 处理 | 验证 |
