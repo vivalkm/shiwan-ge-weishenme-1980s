@@ -250,7 +250,7 @@
 | 132–134 | `126-daily-expenditure-occupations.png`、`126-meal-after-work.png`、`127-worker-hand-blister.png`、`128-digesting-person-silhouette.png`、`128-active-person-silhouette.png`。从 PDF 补齐劳动图下部，核对三处职业、数值和卡字，并保留就餐图和活动前后身体示意的点状区别 | 对照 PDF 第 215、216、217、218 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 135–138 | `129-children-jumping-elastic-band.png`、`129-child-skipping-rope.png`、`130-musculature-and-athletic-training.png`、`131-exercise-sore-leg.png`、`132-player-reaching-with-racket.png`。对照跳橡皮筋三人构图、绳的位置、肌肉轮廓和两幅运动姿势图，完成本册顺序巡查 | 对照 PDF 第 220、221、223、224 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 084 篇 | 采用确认的睑板彩图，在原有两条引线汇合处排印「睑板」。 | 对照 PDF 第 143 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
-| 第 082 篇 | 将右侧视神经引线从外侧眼肌移回眼球后方的浅色神经束，排印其余原书标注。 | 对照 PDF 第 141 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 082 篇 | 将右侧视神经引线从外侧眼肌移回眼球后方的浅色神经束，另按原图把左侧「上直肌」引线移至外直肌右侧的肌束，排印其余原书标注。 | 对照 PDF 第 141 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
 医学上册已替换 131 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。第 097 篇游泳换气图（PDF 第 161 页，`091-swimming-breath-sequence.png`）彩图生成被工具拦截，暂留扫描原图。第 102 篇牙胚图（PDF 第 171 页，`096-developing-teeth-jaw.png`）的扫描层次不足以可靠辨认牙胚边界，暂留原图。第 116 篇胃形对照图（PDF 第 192 页，`110-stomach-shape.png`）彩图生成被工具拦截，暂留扫描原图。第 131 篇洗杨梅图（PDF 第 213 页，`125-washing-bayberries.png`）的瓶签放大后仍不能可靠辨认，暂留扫描原图。医学上册已逐张审到册末。下一批从《医学下册》第 001 篇辨色图（PDF 第 15 页，`001-child-color-discrimination-reading-illustration.png`）接续。
 
