@@ -238,8 +238,9 @@
 | 055–062 | `051-stove-warning.png`、`054-standing-child-body-shape-illustration.png`、`056-children-dressed-for-changing-seasons.png`、`057-cold-wash-basin.png`、`058-comb-and-scalp-flakes.png`。核对暖炉、站姿、换季穿衣、冷水擦洗和头屑场景，去掉换季图误裁入的邻近正文 | 对照 PDF 第 103、107、109、112、113 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 063–069 | `059-seated-hair-combing.png`、`060-steelworker-drinking-water.png`、`062-original-follicle-anatomy.png`、`063-beach-sun-historical.png`、`065-winter-child-in-mittens-short.png`、`065-winter-children-bundled-together.png`。逐一核对毛囊剖面的五处字标和端点，并核清梳头、钢厂、海滨及两幅冬日插图 | 对照 PDF 第 114、116、119、120、123 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 070–075 | `135-cold-wind-and-goosebumps.png`、`067-children-and-tickle-response.png`、`068-girl-with-dimples.png`、`136-sun-beside-freckles-article.png`、`136-child-points-to-freckles.png`、`069-caregiver-holding-child.png`。对照冷风示意线、呵痒动作、酒涡与雀斑细节，并保留日头与小孩两幅独立插图 | 对照 PDF 第 125、128、129、130、132 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 076–081 | `070-seasonal-heat-appetite-and-sleep.png`、`071-winter-wind-scarf-and-hat.png`、`073-fig01-pdf0137.png`、`074-fig01-pdf0138.png`、`075-fig01-pdf0139.png`。核对夏日三景和风雪线，按原书排印书页「笑话」和泪腺图签，保留卧读构图 | 对照 PDF 第 133、135、137、138、139 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-医学上册已替换 74 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。下一批从第 076 篇夏日食欲与睡眠图（PDF 第 133 页，`070-seasonal-heat-appetite-and-sleep.png`）接续。
+医学上册已替换 79 / 138 幅。第 009 篇洗浴图（PDF 第 28 页，`009-fig01-pdf0028.png`）的彩图生成未通过工具检查，保留黑白原图。第 054 篇触觉小体图（PDF 第 102 页，`050-fig02-pdf0102.png`）与第 059 篇阑尾示意图（PDF 第 108 页，`055-digestive-tract-and-appendix-inset.png`）的彩图生成被工具拦截，保留黑白原图。下一批从第 082 篇眼肌图（PDF 第 141 页，`076-fig01-pdf0141.png`）接续。
 
 ### 文末插图归位
 
