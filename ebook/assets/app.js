@@ -278,12 +278,14 @@
         '</strong><p>' + rich(b.notice, warningPyOn ? b.noticePy : null) +
         '</p></aside>' + original + '</div>';
     }
-    if (b && b.asset && kind === 'illustration' && b.showCaption && txt) {
-      return '<figure class="body-structured-asset"><img alt="" src="' + esc(b.asset) + '">' +
-        '<figcaption>' + esc(txt) + '</figcaption></figure>';
-    }
     if (b && b.asset) {
-      return '<p class="body-structured-asset"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
+      var illustration = kind === 'illustration';
+      var assetClass = 'body-structured-asset' + (illustration && b.displaySize === 'large' ? ' body-structured-asset--large' : '');
+      if (illustration && b.showCaption && txt) {
+        return '<figure class="' + assetClass + '"><img alt="" src="' + esc(b.asset) + '">' +
+          '<figcaption>' + esc(txt) + '</figcaption></figure>';
+      }
+      return '<p class="' + assetClass + '"><img aria-hidden="true" alt="" src="' + esc(b.asset) + '"><span class="sr-only">' + esc(txt) + '</span></p>';
     }
     if (kind === 'equation' || kind === 'table') {
       if (readerView && kind === 'table' && a.sourceId === '数学_1:060' && b.id === 'table-rabbit-months') {
