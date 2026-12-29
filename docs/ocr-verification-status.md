@@ -459,8 +459,9 @@
 | 第 033–037 篇 | `033-radicle-emergence-stages-full.png`、`034-open-and-covered-germination-dishes-full.png`、`035-citrus-polyembryony-full.png`、`036-phototropism-and-gel-block-full.png`、`037-sun-and-flat-leaves-full.png`、`037-sun-and-upright-leaves-full.png`。核对胚根萌发的三阶段、培养皿遮盖与开口形状、柑橘多胚幼苗和根系、向光实验的五个步骤与「胶冻」引线，以及平展和直立叶的受光与放大结构。 | 对照 PDF 第 86、87、89、91、93、94 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 037–039 篇 | `037-sun-and-forest-conifers-full.png`、`037-sun-and-climbing-foliage-full.png`、`038-leaf-photosynthesis-gas-exchange-full.png`、`038-early-land-plants-landscape-full.png`、`039-red-leafed-tree.png`、`039-leaf-pigment-demonstration.png`。核对针叶林和攀援叶的日光方向、叶片吸收二氧化碳和放出氧气的箭头，复核早期陆生植物景观、红叶轮廓及叶片色素实验的容器与水位。 | 对照 PDF 第 94、95、96、98 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 040–042 篇 | `040-photosynthesis-on-land-full.png`、`040-photosynthesis-in-water.png`、`041-child-and-goldfish-bowl.png`、`041-aquatic-plant-in-two-light-conditions.png`、`042-plant-gas-exchange-at-night.png`、`042-leaf-surface-and-stomata.png`。核对陆生与水生光合作用图的箭头和原书用字、水草对照的水位和气泡、夜间呼吸的气体方向及叶表气孔原轮廓。 | 对照 PDF 第 99、100、101、102、103 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 043–045 篇 | `043-leaf-stomata.png`、`043-plant-under-cover.png`、`043-uncovered-plant.png`、`044-young-plant-buds.png`、`044-children-examining-sapling.png`、`045-autumn-fragrant-hills.png`。核对气孔放大框和图中文字、罩内外植株区别、红嫩叶和观察幼苗的人物手势，以及香山秋景中山脊、树木与人物位置。 | 对照 PDF 第 104、105、106、107、108 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 71 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 043 篇「气孔在呼吸」图（PDF 第 104 页，`043-leaf-stomata.png`）接续。
+植物上册已替换 77 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 045 篇「045-smoketree-botanical-drawing.png」图（PDF 第 109 页，`045-smoketree-botanical-drawing.png`）接续。
 
 ### 文末插图归位
 
