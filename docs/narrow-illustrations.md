@@ -10,6 +10,7 @@
 | 数学 | 020 | `020-two-color-triangles-full.png` | 295 / 729 px | 前三步和两个备选图分两行，红实线和蓝虚线各自保持一致。 |
 | 数学 | 021 | `021-integers-even-numbers.png` | 198 / 198 px | 保留整列双向对应，放大整图。 |
 | 数学 | 022 | `022-factor-list-cartoon.png` | 214 / 214 px | 保留从孩子手边展开的卷纸及短除方向，放大整图。 |
+| 数学 | 054 | `046-performers-and-matches-full.png` | 295 / 729 px | 三名观众及 24 根火柴按原顺序重排为四格。 |
 
 ## 初测清单
 
