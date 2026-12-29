@@ -449,8 +449,9 @@
 | --- | --- | --- |
 | 第 001–003、005 篇 | `001-cell.png`、`002-cell-wall.png`、`002-vibration.png`、`003-pollen-development.png`、`005-lower-plants.png`、`005-higher-plants.png`。核对植物细胞四条引线、细胞壁处理条件与振动前后对照、花粉发育的箭头和标注，以及原书高等、低等植物分类图内的各名称。 | 对照 PDF 第 16、19、20、24、25 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 006–010 篇 | `006-desert-plant-families.png`、`006-daisy-and-pea-families.png`、`007-complete-rauvolfia.png`、`008-garden-labels.png`、`009-five-family-podium.png`、`010-metasequoia-tree.png`。核对三科耐旱植物、菊科与豆科的花果结构，保留萝芙木枝叶花序、植物园两块标牌的原扫描点画、水杉树形；重排五科科名及 1–5 名次。 | 对照 PDF 第 27、28、29、31、35、36 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 010–011、013–014 篇 | `010-metasequoia-branch.png`、`011-ginkgo-trees-full.png`、`011-ginkgo-male-female-full.png`、`013-wheat-seedling-and-plant-full.png`、`013-bean-seedling-and-plant-full.png`、`014-wheat-fibrous-root-system-full.png`。核对水杉枝叶与两枚球果、银杏树形及雌雄枝的原有位置、小麦与菜豆幼苗和成株，以及小麦须根分层图。按原书保留枝叶、根系与土壤界线，重排雌雄标注。 | 对照 PDF 第 36、38、43、45 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 12 / 242 幅。下一批从第 010 篇「010-metasequoia-branch.png」图（PDF 第 36 页，`010-metasequoia-branch.png`）接续。
+植物上册已替换 18 / 242 幅。下一批从第 014 篇「根部横断面的一部」图（PDF 第 45 页，`014-root-cross-section-full.png`）接续。
 
 ### 文末插图归位
 
