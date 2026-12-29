@@ -466,6 +466,8 @@
 | 第 056–058 篇 | `054-smelling-flower-garden-524726261cde.png`、`054-rose-volatile-oils-88f11301792c.png`、`054-jasmine-volatile-oils-360fdcc4556b.png`、`055-toxicity-left-plate.png`、`055-toxicity-right-plate.png`、`056-seedling-root-electrical-polarity-d02ff2265aff.png`。核对闻花、玫瑰和茉莉的构图，重排烟草、毒蕈、瞿麦、蓖麻、巴豆、颠茄、曼陀罗、罂粟及氯化钾字样，核对根部放大图的正负号与箭头。 | 对照 PDF 第 130、132、133、134、136 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 059–063 篇 | `057-luminous-willow-stumps-66852ce9c45e.png`、`057-underwater-diver-bioluminescence.png`、`058-halophytes-triptych-full.png`、`059-chicken-blood-vine-leaves-and-pods.png`、`148-night-fragrance.png`、`149-gourd.png`。核对柳树桩、盐生植物、鸡血藤、夜来香和瓠瓜。潜水员图从 PDF 第 138 页恢复旧裁图漏掉的脚蹼及海底轮廓，并去掉误裁入的正文半行。图内原标注用标准字体重排。 | 对照 PDF 第 137、138、140、141、145、147 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
+往前复验第 037–055 篇 36 幅，其中 33 幅修正针叶、叶片、衣物、水面及树干等处的越界色块。开口轮廓中无法确认边界的部分保留原有底色。33 幅均通过 Edge 390 / 1440 像素加载检查，同名黑白备份经比对一致。
+
 复验第 056–063 篇近两批共 12 幅。清理花瓣、枝叶、人物衣袖、潜水员装备及根部示意图的越界色块，逐张对照原图检查轮廓与留白。Edge 390 / 1440 像素加载通过，原有同名备份经比对一致。
 
 植物上册已替换 107 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 063 篇「扁豆」图（PDF 第 147 页，`149-hyacinth-bean.png`）接续。
