@@ -460,8 +460,9 @@
 | 第 037–039 篇 | `037-sun-and-forest-conifers-full.png`、`037-sun-and-climbing-foliage-full.png`、`038-leaf-photosynthesis-gas-exchange-full.png`、`038-early-land-plants-landscape-full.png`、`039-red-leafed-tree.png`、`039-leaf-pigment-demonstration.png`。核对针叶林和攀援叶的日光方向、叶片吸收二氧化碳和放出氧气的箭头，复核早期陆生植物景观、红叶轮廓及叶片色素实验的容器与水位。 | 对照 PDF 第 94、95、96、98 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 040–042 篇 | `040-photosynthesis-on-land-full.png`、`040-photosynthesis-in-water.png`、`041-child-and-goldfish-bowl.png`、`041-aquatic-plant-in-two-light-conditions.png`、`042-plant-gas-exchange-at-night.png`、`042-leaf-surface-and-stomata.png`。核对陆生与水生光合作用图的箭头和原书用字、水草对照的水位和气泡、夜间呼吸的气体方向及叶表气孔原轮廓。 | 对照 PDF 第 99、100、101、102、103 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 043–045 篇 | `043-leaf-stomata.png`、`043-plant-under-cover.png`、`043-uncovered-plant.png`、`044-young-plant-buds.png`、`044-children-examining-sapling.png`、`045-autumn-fragrant-hills.png`。核对气孔放大框和图中文字、罩内外植株区别、红嫩叶和观察幼苗的人物手势，以及香山秋景中山脊、树木与人物位置。 | 对照 PDF 第 104、105、106、107、108 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 045–047 篇 | `045-smoketree-botanical-drawing.png`、`046-transplanting-tree-saplings.png`、`047-autumn-tree.png`、`047-dry-tree.png`、`047-tropical-trees-full.png`、`047-evergreen.png`。核对黄栌原图名称、叶形与花序、道路两侧移栽画面、秋风落叶及旱季树形，保留热带树与常绿树的原书构图。 | 对照 PDF 第 109、111、112、113、114 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 77 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 045 篇「045-smoketree-botanical-drawing.png」图（PDF 第 109 页，`045-smoketree-botanical-drawing.png`）接续。
+植物上册已替换 83 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 048 篇「048-sapling.png」图（PDF 第 116 页，`048-sapling.png`）接续。
 
 ### 文末插图归位
 
