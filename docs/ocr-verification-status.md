@@ -414,8 +414,9 @@
 | 第 072–074 篇 | `064-example-two.png`、`065-postal-map.png`、`065-two-walks-full.png`、`066-weaving-and-floor-plan-full.png`、`066-one-stroke-examples.png`、`066-parity-graph.png`。核对象棋例二坐标与虚线，重排邮递图的点名、方向与里数；保留织布车间图的原走道、虚线箭头，核对一笔画示例和奇偶点图的交点。 | 对照 PDF 第 181、182、183、184 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 074–075 篇 | `066-closed-loop-full.png`、`066-closed-loop-rest-full.png`、`066-odd-vertices.png`、`128-dual-scale-thermometer.png`、`128-resistor-nomogram-full.png`、`128-convex-lens-full.png`。核对闭回路分解、奇点和虚线；逐项核对双温标的对应刻度、电阻图的单位和可见刻度，以及凸透镜图的光线方向、交点和标尺。 | 对照 PDF 第 185、186、187、188 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 076–077、079 篇 | `134-paper-loops.png`、`134-paper-cuts.png`、`135-boolean-or-circuit.png`、`136-staircase-sequence.png`、`136-switch-logic-circuit.png`。逐图对照普通纸环与扭转纸环的表面、接缝、虚线和剪切顺序，保留交叠处的遮挡；重排电路标签和楼梯灯的四幅顺序，按原图区分亮灯与熄灯。 | 对照 PDF 第 189、190、191、193、194 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 079–080 篇 | `136-switch-logic-formula.png`、`136-switch-logic-table.png`、`068-map-scale.png`、`068-paper-scale.png`、`068-diagonal-scale.png`。核对楼梯灯方程的上下标和四种开关状态，重排地图比例、三段里程标尺、五种图纸比例与对角尺的分度和测距标注。 | 对照 PDF 第 194、195、196、198 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 122 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。下一批从第 079 篇「z = x上·y上 + x下·y下」图（PDF 第 194 页，`136-switch-logic-formula.png`）接续。
+数学已替换 127 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。第 080 篇「068-triangular-scale-full.png」图（PDF 第 197 页，`068-triangular-scale-full.png`）放大扫描后多面刻度的细字仍无法逐项读清，保留黑白原图。下一批从第 081 篇「129-wheel-radius.png」图（PDF 第 199 页，`129-wheel-radius.png`）接续。
 
 ### 文末插图归位
 
