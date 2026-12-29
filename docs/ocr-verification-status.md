@@ -453,8 +453,9 @@
 | 第 014–017 篇 | `014-root-cross-section-full.png`、`015-gravity-orientation-comparison-full.png`、`015-horizontal-seedling-stem-bend.png`、`016-stem-structure-reed-and-wheat-full.png`、`016-bamboo-stems-and-cutaway-full.png`、`017-wind-and-cylindrical-trunk-full.png`。核对根横断面的原细胞轮廓及「水」字、花盆实验的四种朝向与旋转线、幼苗弯曲与双箭头，复核芦苇、小麦、竹节剖面和树干周围的风向。 | 对照 PDF 第 45、47、48、49、50、51 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 018–021 篇 | `018-old-hollow-willow-full.png`、`018-hollow-trunk-anatomy-full.png`、`019-bamboo-shoot-and-culm-sections.png`、`019-mature-bamboo-clump.png`、`020-bamboo-grove-and-foresters-full.png`、`021-annual-rings-and-trunk-cross-section.png`。核对空心老柳的树洞和树干剖面的四条引线、竹笋及竹茎切面、成竹和竹林人物，逐条核对年轮与树干横断面的七个标注。 | 对照 PDF 第 53、54、55、56、59 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 023–025 篇 | `023-poplar-willow-branches.png`、`023-poplar-willow-trees.png`、`024-ivy-on-house.png`、`024-ivy-leaves-and-roots-full.png`、`025-calla-lily-bract-and-flowers.png`、`025-poinsettia-flower-and-bracts.png`。核对杨、柳标注和枝叶树形、常春藤攀附位置与局部原线，以及马蹄莲和象牙红苞片、真花和叶的引线。 | 对照 PDF 第 61、62、63、65 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 026–028 篇 | `026-birthwort-plant.png`、`026-birthwort-section-and-fly.png`、`027-barberry-stamens.png`、`027-barberry-branch.png`、`028-lily-child.png`、`028-lily-veins.png`。核对马兜铃全株和剖面、苍蝇上的花粉引线、小檗触发雄蕊的花和枝叶，以及大王莲浮叶上的人物、放射叶脉和放大框。 | 对照 PDF 第 66、67、69、70、72 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 36 / 242 幅。下一批从第 026 篇「026-birthwort-plant.png」图（PDF 第 66 页，`026-birthwort-plant.png`）接续。
+植物上册已替换 42 / 242 幅。下一批从第 029 篇「029-lotus-pulled-strands.png」图（PDF 第 73 页，`029-lotus-pulled-strands.png`）接续。
 
 ### 文末插图归位
 
