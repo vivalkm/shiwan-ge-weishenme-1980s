@@ -462,8 +462,9 @@
 | 第 043–045 篇 | `043-leaf-stomata.png`、`043-plant-under-cover.png`、`043-uncovered-plant.png`、`044-young-plant-buds.png`、`044-children-examining-sapling.png`、`045-autumn-fragrant-hills.png`。核对气孔放大框和图中文字、罩内外植株区别、红嫩叶和观察幼苗的人物手势，以及香山秋景中山脊、树木与人物位置。 | 对照 PDF 第 104、105、106、107、108 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 045–047 篇 | `045-smoketree-botanical-drawing.png`、`046-transplanting-tree-saplings.png`、`047-autumn-tree.png`、`047-dry-tree.png`、`047-tropical-trees-full.png`、`047-evergreen.png`。核对黄栌原图名称、叶形与花序、道路两侧移栽画面、秋风落叶及旱季树形，保留热带树与常绿树的原书构图。 | 对照 PDF 第 109、111、112、113、114 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 048–052 篇 | `048-sapling.png`、`048-late-foliage.png`、`049-transplanting.png`、`050-winter-pine.png`、`137-water-in-hot-weather-full.png`、`051-leaf-observation.png`。逐张对照 PDF 第 116–122 页，核对树苗与晚落叶树的枝干、移栽人物和树林、雪中松枝、浇花场景和叶片滴液实验；原图均无图内文字。 | 对照 PDF 第 116、117、118、121、122 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 052、054–055 篇 | `051-root-observation-image.png`、`051-leaf-cross-section.png`、`138-plant-flavors-botanical-and-produce-full.png`、`053-flower-trio.png`、`053-morning-glory.png`、`053-hibiscus.png`。逐张对照 PDF 第 122、123、126、128–129 页，核对根系照片、叶片剖面、植物与果实及四组花图。用标准字体重排上表皮、气孔、下表皮及金鸡纳、黄连、石榴、梨花、迎春花、牵牛花、芙蓉花。 | 对照 PDF 第 122、123、126、128、129 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 89 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 052 篇「051-root-observation-image.png」图（PDF 第 122 页，`051-root-observation-image.png`）接续。
+植物上册已替换 95 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 056 篇「054-smelling-flower-garden-524726261cde.png」图（PDF 第 130 页，`054-smelling-flower-garden-524726261cde.png`）接续。
 
 ### 文末插图归位
 
