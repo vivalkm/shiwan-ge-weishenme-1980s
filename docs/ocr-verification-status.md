@@ -439,8 +439,9 @@
 | 第 131–133 篇 | `133-earth-orbit-period-diagram-full.png`、`115-original-decimal-binary-digit-conversion-grid-7c1ad8c1776b.png`、`116-eq-23-division-layout-full.png`、`116-original-integer-place-value-table-db68b780f449.png`、`116-eq-08125-multiplication-layout-full.png`、`116-original-fractional-place-value-table-9d1de3664229.png`。核对卫星椭圆与地球半径标注、十进制数字的二进制对应、两张位值表及两套转写竖式，保留余数和整数位箭头各自的指向。 | 对照 PDF 第 318、321、324、325、326 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 133–134 篇 | `116-eq-1101-multiply-and-add-full.png`、`116-eq-fraction-add-and-divide-full.png`、`117-annotated-decimal-format.png`、`117-annotated-binary-format.png`、`117-fixed-point-bit-fields.png`、`117-floating-point-bit-fields.png`。核对二进制转回十进制的中间值、乘二和除二的箭头，重排十进制与二进制浮点示意的阶符、阶数、数符、尾数，以及两张位栏图的位序。 | 对照 PDF 第 327、328、329、330、331、332 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 135–136 篇 | `118-functional-block-diagram.png`、`118-stored-program-computer-cartoon.png`、`118-original-instructions-and-memory-table-grid-8d4db242b15f.png`、`119-robot-and-child-playing-chess.png`。逐项核对计算机方框图的实线、虚线、指令与结果流向，重排存贮器和输出设备标注、1.24 的纸带读数及指令区、数据区各栏。核对卷末机器人与儿童下棋图的棋盘和人物构图。 | 对照 PDF 第 336、338、339、343 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 034、050、080、112 篇 | `120-gauss-paired-sums.png`、`043-damaged-receipt-full.png`、`068-triangular-scale-full.png`、`099-developed-elbow-geometry.png`。四幅对照稿获确认。高斯图重排近处四组配对，保留远处难辨的扫描数字。米票保留破损与手写原迹，三棱尺保留原刻度和难辨数字。弯头展开图重排 16 等分及各点编号，部分模糊下标和撇号依据正文与图中次序排字。 | 对照 PDF 第 90、122、197、269 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-数学已替换 268 / 272 幅。第 034 篇「120-gauss-paired-sums.png」图（PDF 第 90 页，`120-gauss-paired-sums.png`）后排纸盒的细字被透视压缩，扫描中无法逐个确认，保留黑白原图。第 050 篇「043-damaged-receipt-full.png」图（PDF 第 122 页，`043-damaged-receipt-full.png`）是题目用来推算的残损米票，字迹和缺损均作为线索，保留黑白原图。第 080 篇「068-triangular-scale-full.png」图（PDF 第 197 页，`068-triangular-scale-full.png`）放大扫描后多面刻度的细字仍无法逐项读清，保留黑白原图。第 112 篇「099-developed-elbow-geometry.png」图（PDF 第 269 页，`099-developed-elbow-geometry.png`）弯头展开图的右侧 A 系列标注和部分上边缘截点下标与细线叠在一起，350 dpi 放大后仍无法逐个确认，保留黑白原图。已顺序核对至全册末图。
+数学已替换 272 / 272 幅。已顺序核对至全册末图。
 
 ### 文末插图归位
 
