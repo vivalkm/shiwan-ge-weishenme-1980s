@@ -464,8 +464,9 @@
 | 第 048–052 篇 | `048-sapling.png`、`048-late-foliage.png`、`049-transplanting.png`、`050-winter-pine.png`、`137-water-in-hot-weather-full.png`、`051-leaf-observation.png`。逐张对照 PDF 第 116–122 页，核对树苗与晚落叶树的枝干、移栽人物和树林、雪中松枝、浇花场景和叶片滴液实验；原图均无图内文字。 | 对照 PDF 第 116、117、118、121、122 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 052、054–055 篇 | `051-root-observation-image.png`、`051-leaf-cross-section.png`、`138-plant-flavors-botanical-and-produce-full.png`、`053-flower-trio.png`、`053-morning-glory.png`、`053-hibiscus.png`。逐张对照 PDF 第 122、123、126、128–129 页，核对根系照片、叶片剖面、植物与果实及四组花图。用标准字体重排上表皮、气孔、下表皮及金鸡纳、黄连、石榴、梨花、迎春花、牵牛花、芙蓉花。 | 对照 PDF 第 122、123、126、128、129 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 | 第 056–058 篇 | `054-smelling-flower-garden-524726261cde.png`、`054-rose-volatile-oils-88f11301792c.png`、`054-jasmine-volatile-oils-360fdcc4556b.png`、`055-toxicity-left-plate.png`、`055-toxicity-right-plate.png`、`056-seedling-root-electrical-polarity-d02ff2265aff.png`。核对闻花、玫瑰和茉莉的构图，重排烟草、毒蕈、瞿麦、蓖麻、巴豆、颠茄、曼陀罗、罂粟及氯化钾字样，核对根部放大图的正负号与箭头。 | 对照 PDF 第 130、132、133、134、136 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
+| 第 059–063 篇 | `057-luminous-willow-stumps-66852ce9c45e.png`、`057-underwater-diver-bioluminescence.png`、`058-halophytes-triptych-full.png`、`059-chicken-blood-vine-leaves-and-pods.png`、`148-night-fragrance.png`、`149-gourd.png`。核对柳树桩、盐生植物、鸡血藤、夜来香和瓠瓜。潜水员图从 PDF 第 138 页恢复旧裁图漏掉的脚蹼及海底轮廓，并去掉误裁入的正文半行。图内原标注用标准字体重排。 | 对照 PDF 第 137、138、140、141、145、147 页；备份字节一致；Edge 390 / 1440 像素检查加载。 |
 
-植物上册已替换 101 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 059 篇「057-luminous-willow-stumps-66852ce9c45e.png」图（PDF 第 137 页，`057-luminous-willow-stumps-66852ce9c45e.png`）接续。
+植物上册已替换 107 / 242 幅。第 032 篇「032-seed-foods-and-oil-full.png」图（PDF 第 83 页，`032-seed-foods-and-oil-full.png`）罐头及油瓶小字放大后仍有笔画粘连，无法逐字确认，保留黑白原图。下一批从第 063 篇「扁豆」图（PDF 第 147 页，`149-hyacinth-bean.png`）接续。
 
 ### 文末插图归位
 
