@@ -23,6 +23,8 @@
 | 植物上册 | 057 | `055-toxicity-right-plate.png` | 295 / 655 px | 三组图按原顺序排成两行，重新排字。 |
 | 植物上册 | 068 | `063-flowering-methods-left.png` | 295 / 296 px | 由 64 px 加宽，四种方法按原顺序排成四格。 |
 | 植物上册 | 068 | `063-flowering-methods-right.png` | 295 / 300 px | 由 81 px 加宽，四种方法按原顺序排成四格。 |
+| 植物上册 | 104 | `152-narcissus-drawings.png` | 295 / 405 px | 由 98 px 加宽，四步分两行，重排花苞与花茎引线。 |
+| 植物上册 | 107 | `094-cordyceps-fungi-on-insect-hosts-full.png` | 295 / 588 px | 由 81 px 加宽，三个标本按原顺序并排，重排引线。 |
 
 ## 初测清单
 
