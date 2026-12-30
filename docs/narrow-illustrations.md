@@ -32,6 +32,9 @@
 | 植物上册 | 140 | `120-giant-sequoia-with-trunk-tunnel.png` | 213 / 213 px | 由 94 px 加宽，保留树冠、树干和通车孔关系。 |
 | 植物下册 | 024 | `024-young-and-grown-wheat-flooding-f1d9ac14c7c8.png` | 295 / 729 px | 由 92 px 加宽，幼苗和成株并排，保留水位与根系比例。 |
 | 植物下册 | 048 | `046-potato-seed-degeneration-over-four-years.png` | 295 / 697 px | 由 73 px 加宽，四年对照按原顺序重排为四格。 |
+| 植物下册 | 084 | `076-sugarcane-cutting-segment-full.png` | 214 / 214 px | 由 62 px 放大，保留连续蔗茎和做种范围。 |
+| 植物下册 | 087 | `079-grafting-methods.png` | 295 / 729 px | 由 61 px 加宽，切接、芽接、靠接按原顺序横排。 |
+| 植物下册 | 089 | `081-fruit-tree-seed-dormancy-cycle-full.png` | 295 / 450 px | 由 78 px 加宽，依原顺序排成六格。 |
 
 ## 初测清单
 
