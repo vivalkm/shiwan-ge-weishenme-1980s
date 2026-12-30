@@ -16,6 +16,7 @@
 | 数学 | 071 | `063-ring-sequence-abcd-full.png` | 295 / 691 px | A–D 按原顺序排成四格，保持环和杆的前后关系。 |
 | 数学 | 075 | `128-dual-scale-thermometer.png` | 245 / 245 px | 保留摄氏、华氏刻度的相对位置，放大整幅温度计。 |
 | 数学 | 118 | `105-halving-illustration.png` | 214 / 214 px | 保留四页连续顺序，重排分数、指数和显微镜标注后放大整图。 |
+| 植物上册 | 013 | `013-wheat-seedling-and-plant-full.png` | 295 / 729 px | 小麦萌芽与成株按原顺序并排，保留种子、根部和四枚麦穗。 |
 
 ## 初测清单
 
