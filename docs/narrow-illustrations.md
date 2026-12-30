@@ -15,6 +15,7 @@
 | 数学 | 069 | `061-four-tangram-examples-full.png` | 295 / 729 px | 按原顺序排为两行，保持四幅剪影的比例与轮廓。 |
 | 数学 | 071 | `063-ring-sequence-abcd-full.png` | 295 / 691 px | A–D 按原顺序排成四格，保持环和杆的前后关系。 |
 | 数学 | 075 | `128-dual-scale-thermometer.png` | 245 / 245 px | 保留摄氏、华氏刻度的相对位置，放大整幅温度计。 |
+| 数学 | 118 | `105-halving-illustration.png` | 214 / 214 px | 保留四页连续顺序，重排分数、指数和显微镜标注后放大整图。 |
 
 ## 初测清单
 
