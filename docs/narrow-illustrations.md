@@ -25,6 +25,8 @@
 | 植物上册 | 068 | `063-flowering-methods-right.png` | 295 / 300 px | 由 81 px 加宽，四种方法按原顺序排成四格。 |
 | 植物上册 | 104 | `152-narcissus-drawings.png` | 295 / 405 px | 由 98 px 加宽，四步分两行，重排花苞与花茎引线。 |
 | 植物上册 | 107 | `094-cordyceps-fungi-on-insect-hosts-full.png` | 295 / 588 px | 由 81 px 加宽，三个标本按原顺序并排，重排引线。 |
+| 植物上册 | 071 | `066-morning-glory-twining.png` | 214 / 214 px | 由 96 px 加宽，保留连续藤蔓和原缠绕方向。 |
+| 植物上册 | 110 | `096-whole-ginseng-plant-full.png` | 214 / 214 px | 由 87 px 加宽，保留果序、茎与须根的连续关系。 |
 
 ## 初测清单
 
