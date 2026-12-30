@@ -35,6 +35,8 @@
 | 植物下册 | 084 | `076-sugarcane-cutting-segment-full.png` | 214 / 214 px | 由 62 px 放大，保留连续蔗茎和做种范围。 |
 | 植物下册 | 087 | `079-grafting-methods.png` | 295 / 729 px | 由 61 px 加宽，切接、芽接、靠接按原顺序横排。 |
 | 植物下册 | 089 | `081-fruit-tree-seed-dormancy-cycle-full.png` | 295 / 450 px | 由 78 px 加宽，依原顺序排成六格。 |
+| 植物下册 | 111 | `102-coconut-water-dispersal.png` | 295 / 729 px | 横排落果、漂流和着岸发芽，保留原顺序和边框。 |
+| 植物下册 | 115 | `106-radish-plant-and-hollow-root.png` | 236 / 236 px | 放大原来的纵向构图，保留植株、根内空隙和下方切面。 |
 
 ## 初测清单
 
