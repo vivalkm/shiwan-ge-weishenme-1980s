@@ -27,6 +27,9 @@
 | 植物上册 | 107 | `094-cordyceps-fungi-on-insect-hosts-full.png` | 295 / 588 px | 由 81 px 加宽，三个标本按原顺序并排，重排引线。 |
 | 植物上册 | 071 | `066-morning-glory-twining.png` | 214 / 214 px | 由 96 px 加宽，保留连续藤蔓和原缠绕方向。 |
 | 植物上册 | 110 | `096-whole-ginseng-plant-full.png` | 214 / 214 px | 由 87 px 加宽，保留果序、茎与须根的连续关系。 |
+| 植物上册 | 123 | `104-changbai-zones.png` | 295 / 316 px | 放大连续植被带，保留左侧植物小图。 |
+| 植物上册 | 135 | `115-spruce-and-television-tower-full.png` | 260 / 260 px | 保留云杉与电视塔的全高对照。 |
+| 植物上册 | 140 | `120-giant-sequoia-with-trunk-tunnel.png` | 213 / 213 px | 由 94 px 加宽，保留树冠、树干和通车孔关系。 |
 
 ## 初测清单
 
