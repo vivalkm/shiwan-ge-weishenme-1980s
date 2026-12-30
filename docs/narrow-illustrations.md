@@ -19,6 +19,8 @@
 | 植物上册 | 013 | `013-wheat-seedling-and-plant-full.png` | 295 / 729 px | 小麦萌芽与成株按原顺序并排，保留种子、根部和四枚麦穗。 |
 | 植物上册 | 014 | `014-wheat-fibrous-root-system-full.png` | 213 / 213 px | 保留五层土壤和连续须根，放大整图。 |
 | 植物上册 | 019 | `019-bamboo-shoot-and-culm-sections.png` | 295 / 314 px | 竹笋与竹节剖面改为并列，核对笋腔和竹节隔膜。 |
+| 植物上册 | 057 | `055-toxicity-left-plate.png` | 295 / 655 px | 五组图按原顺序排成两行，重新排字。 |
+| 植物上册 | 057 | `055-toxicity-right-plate.png` | 295 / 655 px | 三组图按原顺序排成两行，重新排字。 |
 
 ## 初测清单
 
