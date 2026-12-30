@@ -37,6 +37,7 @@
 | 植物下册 | 089 | `081-fruit-tree-seed-dormancy-cycle-full.png` | 295 / 450 px | 由 78 px 加宽，依原顺序排成六格。 |
 | 植物下册 | 111 | `102-coconut-water-dispersal.png` | 295 / 729 px | 横排落果、漂流和着岸发芽，保留原顺序和边框。 |
 | 植物下册 | 115 | `106-radish-plant-and-hollow-root.png` | 236 / 236 px | 放大原来的纵向构图，保留植株、根内空隙和下方切面。 |
+| 植物下册 | 120 | `111-garlic-stage-portraits-full.png` | 295 / 729 px | 由 76 px 加宽，四个生长阶段依原顺序横排。 |
 
 ## 初测清单
 
