@@ -18,6 +18,7 @@
 | 数学 | 118 | `105-halving-illustration.png` | 214 / 214 px | 保留四页连续顺序，重排分数、指数和显微镜标注后放大整图。 |
 | 植物上册 | 013 | `013-wheat-seedling-and-plant-full.png` | 295 / 729 px | 小麦萌芽与成株按原顺序并排，保留种子、根部和四枚麦穗。 |
 | 植物上册 | 014 | `014-wheat-fibrous-root-system-full.png` | 213 / 213 px | 保留五层土壤和连续须根，放大整图。 |
+| 植物上册 | 019 | `019-bamboo-shoot-and-culm-sections.png` | 295 / 314 px | 竹笋与竹节剖面改为并列，核对笋腔和竹节隔膜。 |
 
 ## 初测清单
 
