@@ -31,6 +31,7 @@
 | 植物上册 | 135 | `115-spruce-and-television-tower-full.png` | 260 / 260 px | 保留云杉与电视塔的全高对照。 |
 | 植物上册 | 140 | `120-giant-sequoia-with-trunk-tunnel.png` | 213 / 213 px | 由 94 px 加宽，保留树冠、树干和通车孔关系。 |
 | 植物下册 | 024 | `024-young-and-grown-wheat-flooding-f1d9ac14c7c8.png` | 295 / 729 px | 由 92 px 加宽，幼苗和成株并排，保留水位与根系比例。 |
+| 植物下册 | 048 | `046-potato-seed-degeneration-over-four-years.png` | 295 / 697 px | 由 73 px 加宽，四年对照按原顺序重排为四格。 |
 
 ## 初测清单
 
