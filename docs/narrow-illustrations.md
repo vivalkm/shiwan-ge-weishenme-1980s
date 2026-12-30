@@ -21,6 +21,8 @@
 | 植物上册 | 019 | `019-bamboo-shoot-and-culm-sections.png` | 295 / 314 px | 竹笋与竹节剖面改为并列，核对笋腔和竹节隔膜。 |
 | 植物上册 | 057 | `055-toxicity-left-plate.png` | 295 / 655 px | 五组图按原顺序排成两行，重新排字。 |
 | 植物上册 | 057 | `055-toxicity-right-plate.png` | 295 / 655 px | 三组图按原顺序排成两行，重新排字。 |
+| 植物上册 | 068 | `063-flowering-methods-left.png` | 295 / 296 px | 由 64 px 加宽，四种方法按原顺序排成四格。 |
+| 植物上册 | 068 | `063-flowering-methods-right.png` | 295 / 300 px | 由 81 px 加宽，四种方法按原顺序排成四格。 |
 
 ## 初测清单
 
