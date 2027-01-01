@@ -1,6 +1,6 @@
 # 《十万个为什么》1980 年代版 · 彩图电子书
 
-**[打开在线书架](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/ebook/index.html)** · [读一篇《为什么说珊瑚是动物？》](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/ebook/index.html#v=《十万个为什么》动物_1&id=动物_1%3A007&n=7)
+**[打开在线书架](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/ebook/index.html)** · [读一篇《为什么农作物要适时种植？》](https://vivalkm.github.io/shiwan-ge-weishenme-1980s/ebook/index.html#v=《十万个为什么》植物_2&id=植物_2%3A001&n=1)
 
 小时候读过的《十万个为什么》，现在可以在手机和电脑上翻阅了。书架上有 1980 年代版的 **14 册**，目前收录 **1,891 篇文章**。还记得封面，可以按封面挑一本读。只记得问题里的几个字，也能在全套书里搜到原文。
 
@@ -8,11 +8,19 @@
 
 我们以原书扫描本为底本，逐篇对照 PDF 校对篇名、作者和正文，也核对图注、表格、公式和单位。插图放在对应的段落附近，读到书里讲的结构或现象，随手就能对照看图。
 
-全套电子书的 2,961 幅插图中，**2,951 幅已彩色重绘**。以《动物上册》的珊瑚图为例，左右两幅可以点开看大图。
+全套电子书的 2,961 幅插图中，**2,951 幅已彩色重绘**。下面两组图可以点开放大，看看插秧机上的秧苗和大坝上由近及远的支墩。
+
+### 插秧图 · 《植物下册》PDF 第 16 页
 
 | 原书黑白插图 | 电子版彩色重绘 |
 | :---: | :---: |
-| ![《为什么说珊瑚是动物？》黑白原图](ebook/source/original-illustrations/animals_1/007-coral.png) | ![《为什么说珊瑚是动物？》彩色重绘图](ebook/assets/restored/animals_1/007-coral.png) |
+| ![插秧图黑白原图](ebook/source/original-illustrations/plants_2/001-timely-rice-farming-7e0f13ee024f.png) | ![插秧图彩色重绘](ebook/assets/restored/plants_2/001-timely-rice-farming-7e0f13ee024f.png) |
+
+### 佛子岭水库图 · 《地学》PDF 第 96 页
+
+| 原书黑白插图 | 电子版彩色重绘 |
+| :---: | :---: |
+| ![佛子岭水库黑白原图](ebook/source/original-illustrations/earth-science_1/035-fuziling-reservoir-full-16cdd12740bf.png) | ![佛子岭水库彩色重绘](ebook/assets/restored/earth-science_1/035-fuziling-reservoir-full-16cdd12740bf.png) |
 
 重绘时，我们对照原书核对图中的文字、数字、箭头和引线。每幅重绘图都保留了[对应的黑白原图](ebook/source/original-illustrations/)。另有 10 幅沿用原图，其中包括需要保留真实影像的显微照片和依靠黑白反差呈现效果的光渗错觉图。
 
